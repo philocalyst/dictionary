@@ -1,0 +1,27 @@
+dictionary-entry headword="Ale" language="en" script="Latn" is-multiword-expression=false {
+  part-of-speech pos="adjective" {
+    sense definition="An intoxicating liquor made from an infusion of malt by fermentation and the addition of a bitter, usually hops. Note: The word ale, in England and the United States, usually designates a heavier kind of fermented liquor, and the word beer a lighter kind. The word beer is also in common use as the generic name for all malt liquors" {
+    }
+
+    sense definition="A festival in English country places, so called from the liquor drunk. --B. Jonson. --Shak" {
+      example "At wakes and ales."
+      example "On ember eves and holy ales."
+    }
+
+    sense definition="A fermented liquor made from any malted grain, but commonly from barley malt, with hops or some other substance to impart a bitter flavor. Note: Beer has different names, as" {
+      cross-reference type="related term" target="small beer"
+      cross-reference type="related term" target="ale"
+    }
+
+  }
+
+  phrase key="porter" {
+    definition "A fermented extract of the roots and other parts of various plants, as spruce, ginger, sassafras, etc"
+  }
+
+  phrase key="Small beer" {
+    definition "weak beer; (fig.) insignificant matters. --Shak"
+    example "To suckle fools, and chronicle small beer."
+  }
+
+}

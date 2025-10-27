@@ -1,0 +1,41 @@
+dictionary-entry headword="Talus" language="en" script="Latn" is-multiword-expression=false {
+  pronunciation respelling="Ta\"lus" region="General American"
+
+  etymology "L., the ankle, the ankle bone."
+
+  part-of-speech pos="noun" {
+    sense definition="The astragalus" {
+      label type="domain" value="Anat"
+    }
+
+    sense definition="Talipes , n. The deformity called . See . Note: Several varieties are distinguished; as, , in which the foot is drawn up and bent inward" {
+      label type="domain" value="Surgery"
+      cross-reference type="related term" target="clubfoot"
+      cross-reference type="related term" target="Clubfoot"
+      cross-reference type="related term" target="Talipes varus"
+    }
+
+  }
+
+  part-of-speech pos="adjective" {
+    sense definition="A variety of clubfoot (). See the Note under . Talus \\Ta\"lus\\, n. [F.]" {
+      label type="domain" value="Surgery"
+      cross-reference type="related term" target="Talipes calcaneus"
+      cross-reference type="related term" target="Talipes"
+    }
+
+    sense definition="A slope; the inclination of the face of a work" {
+      label type="domain" value="Fort"
+    }
+
+    sense definition="A sloping heap of fragments of rock lying at the foot of a precipice" {
+      label type="domain" value="Geol"
+    }
+
+  }
+
+  phrase key="T. valgus" {
+    definition "in which the foot is bent outward; , in which the sole faces backward and the patient walks upon the balls of the toes; and (called also ), in which the sole faces forward and the patient walks upon the heel"
+  }
+
+}

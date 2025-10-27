@@ -1,0 +1,35 @@
+dictionary-entry headword="Garnishment" language="en" script="Latn" is-multiword-expression=false {
+  pronunciation respelling="Gar\"nish*ment" region="General American"
+
+  etymology "Cf. OF. garnissement protection, guarantee, warning."
+
+  part-of-speech pos="noun" {
+    sense definition="Ornament; embellishment; decoration. --Sir H. Wotton" {
+    }
+
+    sense definition="Trustee , n. A person to whom property is legally committed in trust, to be applied either for the benefit of specified individuals, or for public uses; one who is intrusted with property for the benefit of another; also, a person in whose hands the effects of another are attached in a trustee process" {
+      label type="domain" value="Law"
+    }
+
+  }
+
+  part-of-speech pos="adjective" {
+    sense definition="Warning, or legal notice, to one to appear and give information to the court on any matter. (b) Warning to a person in whose hands the effects of another are attached, not to pay the money or deliver the goods to the defendant, but to appear in court and give information as garnishee" {
+      label type="domain" value="Law"
+    }
+
+    sense definition="A fee. See , n., 4" {
+      cross-reference type="related term" target="Garnish"
+    }
+
+  }
+
+  phrase key="Trustee process" {
+    definition "a process by which a creditor may attach his debtor's goods, effects, and credits, in the hands of a third person; -- called, in some States, the"
+  }
+
+  phrase key="process of foreign attachment" {
+    definition "or"
+  }
+
+}

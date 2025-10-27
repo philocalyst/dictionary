@@ -1,0 +1,31 @@
+dictionary-entry headword="Symptomatology" language="en" script="Latn" is-multiword-expression=false {
+  pronunciation respelling="Symp`tom*a*tol\"o*gy" region="General American"
+
+  etymology "Gr. ?, ?, symptom + -logy: cf. F. symptomatologie."
+
+  part-of-speech pos="noun" {
+    sense definition="Symptomatology , n. The doctrine of symptoms; that part of the science of medicine which treats of the symptoms of diseases; semeiology. Note: It includes diagnosis, or the determination of the disease from its symptoms; and prognosis, or the determination of its probable course and event" {
+      label type="domain" value="Medicine"
+    }
+
+    sense definition="Pathology (-j), n.; pl. (-j[i^]z). [Gr. pa`qos a suffering, disease + -logy: cf. F. pathologie.] The science which treats of diseases, their nature, causes, progress, symptoms, etc. Note: Pathology is general or special, according as it treats of disease or morbid processes in general, or of particular diseases; it is also subdivided into internal and external, or medical and surgical pathology. Its departments are" {
+      label type="domain" value="Medicine"
+      cross-reference type="related term" target="Pathologies"
+      cross-reference type="related term" target="nosology"
+    }
+
+  }
+
+  phrase key="[ae]tiology" {
+    definition "and"
+  }
+
+  phrase key="therapeutics" {
+    definition "which treat respectively of the classification, causation, organic changes, symptoms, and cure of diseases"
+  }
+
+  phrase key="Celluar pathology" {
+    definition "a theory that gives prominence to the vital action of cells in the healthy and diseased function of the body. --Virchow"
+  }
+
+}
