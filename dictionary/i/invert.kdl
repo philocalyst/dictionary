@@ -1,35 +1,54 @@
 dictionary-entry headword="Invert" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"vert" region="General American"
-
-  etymology "imp. & p. p. {Inverted}; p. pr. & vb. n. {Inverting}."
-
+  
+  etymology "[L. invertere, inversum; pref. in- in + vertere to turn. See Verse.]"
+  pronunciation respelling="In-vert′" language="en" script="Latn"
+  pronunciation respelling="In-vert′" language="en" script="Latn"
+  pronunciation respelling="In′vert" language="en" script="Latn"
+  pronunciation respelling="In′vert" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To turn over; to put upside down; to upset; to place in a contrary order or direction; to reverse; as, to invert a cup, the order of words, rules of justice, etc." {
+      
+      example sentence="""
+That doth invert the attest of eyes and ears,
+ As if these organs had deceptious functions.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Such reasoning falls like an inverted cone,
+ Wanting its proper base to stand upon.
+""" {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="To change the position of; – said of tones which form a chord, or parts which compose harmony." {
+    }
+    
+    sense definition="To divert; to convert to a wrong use." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To undergo inversion, as sugar." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="To turn over; to put upside down; to upset; to place in a contrary order or direction; to reverse; as, to invert a cup, the order of words, rules of justice, etc. That doth invert the attest of eyes and ears, As if these organs had deceptious functions. --Shak. Such reasoning falls like an inverted cone, Wanting its proper base to stand upon. --Cowper" {
+    
+    sense definition="Subjected to the process of inversion; inverted; converted; as, invert sugar." {
+      
+      label type="domain" value="Chem."
     }
-
-    sense definition="To change the position of; -- said of tones which form a chord, or parts which compose harmony" {
-      label type="domain" value="Music"
-    }
-
-    sense definition="To divert; to convert to a wrong use. [Obs.] --Knolles" {
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To convert; to reverse; to decompose by, or subject to, inversion. See , n., 10. Invert \\In*vert\"\\, v. i. To undergo inversion, as sugar. Invert \\In\"vert\\, a. Subjected to the process of inversion; inverted; converted; as, invert sugar" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="Inversion"
+    
+    sense definition="An inverted arch." {
     }
-
   }
-
-  phrase key="Invert sugar" {
-    definition "a variety of sugar, consisting of a mixture of dextrose and levulose, found naturally in fruits, and produced artificially by the inversion of cane sugar (sucrose); also, less properly, the grape sugar or dextrose obtained from starch. See"
-  }
-
-  phrase key="Dextrose" {
-    definition "and"
-  }
-
 }

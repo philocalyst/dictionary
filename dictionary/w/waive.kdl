@@ -1,24 +1,43 @@
 dictionary-entry headword="Waive" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Waive}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="A waif; a castaway. [Obs.] --Donne" {
+  
+  etymology "[See Waive, transitive verb ]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A waif; a castaway." {
     }
-
-    sense definition="A woman put out of the protection of the law. See , v. t., 3 (b), and the Note. Waive \\Waive\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="O. Eng. Law"
-      cross-reference type="related term" target="Waive"
-      cross-reference type="related term" target="Waived"
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To relinquish; to give up claim to; not to insist on or claim; to refuse; to forego." {
+      
+      example sentence="He waiveth milk, and flesh, and all." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="We absolutely do renounce or waive our own opinions, absolutely yielding to the direction of others." {
+        citation source="Barrow."
+      }
     }
-
+    
+    sense definition="To throw away; to cast off; to reject; to desert." {
+    }
+    
+    sense definition="To throw away; to relinquish voluntarily, as a right which one may enforce if he chooses." {
+    }
+    
+    sense definition="To desert; to abandon." {
+    }
   }
-
-  phrase key="Waiving" {
-    definition "] [OE. waiven, weiven, to set aside, remove, OF. weyver, quesver, to waive, of Scand. origin; cf. Icel. veifa to wave, to vibrate, akin to Skr. vip to tremble. Cf"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To turn aside; to recede." {
+      
+      example sentence="To waive from the word of Solomon." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Vibrate" {
-    definition "To relinquish; to give up claim to; not to insist on or claim; to refuse; to forego. He waiveth milk, and flesh, and all. --Chaucer. We absolutely do renounce or waive our own opinions, absolutely yielding to the direction of others. --Barrow"
-  }
-
 }

@@ -1,13 +1,29 @@
 dictionary-entry headword="Subserve" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sub*serve\"" region="General American"
-
-  etymology "imp. & p. p. {Subserved}; p. pr. & vb. n. {Subserving}."
-
-  part-of-speech pos="verb" {
-    sense definition="Subserve , v. t. [L. subservire; sub under + servire to serve. See .] To serve in subordination or instrumentally; to be subservient to; to help forward; to promote. It is a great credit to know the ways of captivating Nature, and making her subserve our purposes, than to have learned all the intrigues of policy. --Glanvill. Subserve \\Sub*serve\"\\, v. i. To be subservient or subordinate; to serve in an inferior capacity. Not made to rule, But to subserve where wisdom bears command. --Milton" {
-      cross-reference type="related term" target="Serve"
+  
+  etymology "[L. subservire; sub under + servire to serve. See Serve.]"
+  pronunciation respelling="Sub-serve′" language="en" script="Latn"
+  pronunciation respelling="Sub-serve′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To serve in subordination or instrumentally; to be subservient to; to help forward; to promote." {
+      
+      example sentence="It is a great credit to know the ways of captivating Nature, and making her subserve our purposes, than to have learned all the intrigues of policy." {
+        citation source="Glanvill."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be subservient or subordinate; to serve in an inferior capacity." {
+      
+      example sentence="""
+Not made to rule,
+ But to subserve where wisdom bears command.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

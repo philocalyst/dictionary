@@ -1,28 +1,58 @@
 dictionary-entry headword="Collect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Col*lect\"" region="General American"
-
-  etymology "imp. & p. p. {Collected}; p. pr. & vb. n. {Collecting}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To gather into one body or place; to assemble or bring together; to obtain by gathering. A band of men Collected choicely from each country. --Shak. 'Tis memory alone that enriches the mind, by preserving what our labor and industry daily collect. --Watts" {
+  
+  etymology "[L. collecrus, past participle of collerige to bind together; col- + legere to gather: cf. OF. collecter. See Legend, and cf. Coil, transitive verb, Cull, transitive verb]"
+  pronunciation respelling="(kŏl-lĕkt′)" language="en" script="Latn"
+  pronunciation respelling="Col-lect′ " language="en" script="Latn"
+  pronunciation respelling="Col-lect′" language="en" script="Latn"
+  pronunciation respelling="Col′lect" language="en" script="Latn"
+  
+  part-of-speech pos="past participle" {
+    
+    sense definition="To gather into one body or place; to assemble or bring together; to obtain by gathering." {
+      
+      example sentence="""
+A band of men
+ Collected choicely from each country.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="’Tis memory alone that enriches the mind, by preserving what our labor and industry daily collect." {
+        citation source="Watts."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To demand and obtain payment of, as an account, or other indebtedness; as, to collect taxes" {
+    
+    sense definition="To demand and obtain payment of, as an account, or other indebtedness; as, to collect taxes." {
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To infer from observed facts; to conclude from premises. [Archaic.] --Shak. Which sequence, I conceive, is very ill collected. --Locke" {
+    
+    sense definition="To infer from observed facts; to conclude from premises." {
+      
+      example sentence="Which sequence, I conceive, is very ill collected." {
+        citation source="Locke."
+      }
     }
-
   }
-
-  phrase key="To collect one's self" {
-    definition "To assemble together; as, the people collected in a crowd; to accumulate; as, snow collects in banks"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To assemble together; as, the people collected in a crowd; to accumulate; as, snow collects in banks." {
+    }
+    
+    sense definition="To infer; to conclude." {
+      
+      example sentence="Whence some collect that the former word imports a plurality of persons." {
+        citation source="South."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A short, comprehensive prayer, adapted to a particular day, occasion, or condition, and forming part of a liturgy." {
+      
+      example sentence="The noble poem on the massacres of Piedmont is strictly a collect in verse." {
+        citation source="Macaulay."
+      }
+    }
+  }
 }

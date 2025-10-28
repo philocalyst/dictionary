@@ -1,26 +1,50 @@
 dictionary-entry headword="Retain" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*tain\"" region="General American"
-
-  etymology "imp. & p. p. {Retained}; p. pr. & vb. n. {Retaining}."
-
-  part-of-speech pos="noun" {
-    sense definition="To continue to hold; to keep in possession; not to lose, part with, or dismiss; to retrain from departure, escape, or the like. --Shak. Be obedient, and retain Unalterably firm his love entire. --Milton. An executor may retain a debt due to him from the testator. --Blackstone" {
-      example "Thy shape invisibleretain."
+  
+  etymology "[F. retainir, L. retinere; pref. re- re- + tenere to hold, keep. See Tenable, and cf. Rein of a bridle, Retention, Retinue.]"
+  pronunciation respelling="(rē̍-tān′)" language="en" script="Latn"
+  pronunciation respelling="(rē̍-tānd′)" language="en" script="Latn"
+  pronunciation respelling="Re-tain′ " language="en" script="Latn"
+  pronunciation respelling="Re-tain′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To continue to hold; to keep in possession; not to lose, part with, or dismiss; to restrain from departure, escape, or the like." {
+      
+      example sentence="""
+Be obedient, and retain
+ Unalterably firm his love entire.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="An executor may retain a debt due to him from the testator." {
+        citation source="Blackstone."
+      }
     }
-
-    sense definition="To restrain; to prevent. [Obs.] --Sir W. Temple" {
+    
+    sense definition="To keep in pay; to employ by a preliminary fee paid; to hire; to engage; as, to retain a counselor." {
+      
+      example sentence="A Benedictine convent has now retained the most learned father of their order to write in its defense." {
+        citation source="Addison."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To keep in pay; to employ by a preliminary fee paid; to hire; to engage; as, to retain a counselor. A Benedictine convent has now retained the most learned father of their order to write in its defense. --Addison" {
+    
+    sense definition="To restrain; to prevent." {
+      
+      label type="domain" value="Arch. & Engin."
     }
-
   }
-
-  phrase key="Retaining wall" {
-    definition "To belong; to pertain. A somewhat languid relish, retaining to bitterness. --Boyle"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To belong; to pertain." {
+      
+      example sentence="A somewhat languid relish, retaining to bitterness." {
+        citation source="Boyle."
+      }
+    }
+    
+    sense definition="To keep; to continue; to remain." {
+    }
   }
-
 }

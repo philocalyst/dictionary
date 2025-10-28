@@ -1,23 +1,34 @@
 dictionary-entry headword="Abound" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*bound\"" region="General American"
-
-  etymology "imp. & p. p. {Abounded}; p. pr. & vb. n. {Abounding}."
-
-  part-of-speech pos="noun" {
-    sense definition="To be in great plenty; to be very prevalent; to be plentiful. The wild boar which abounds in some parts of the continent of Europe. --Chambers. Where sin abounded grace did much more abound. --Rom. v. 20" {
+  
+  etymology "[OE. abounden, F. abonder, fr. L. abundare to overflow, abound; ab + unda wave. Cf. Undulate.]"
+  pronunciation respelling="A-bound′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be in great plenty; to be very prevalent; to be plentiful." {
+      
+      example sentence="The wild boar which abounds in some parts of the continent of Europe." {
+        citation source="Chambers."
+      }
+      
+      example sentence="Where sin abounded grace did much more abound." {
+        citation source="Rom. v. 20."
+      }
     }
-
-    sense definition="To be copiously supplied; -- followed by in or with" {
+    
+    sense definition="To be copiously supplied; – followed by in or with." {
+      
+      example sentence="Men abounding in natural courage." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="A faithful man shall abound with blessings." {
+        citation source="Prov. xxviii. 20."
+      }
+      
+      example sentence="It abounds with cabinets of curiosities." {
+        citation source="Addison."
+      }
     }
-
   }
-
-  phrase key="To abound in" {
-    definition "to possess in such abundance as to be characterized by"
-  }
-
-  phrase key="To abound with" {
-    definition "to be filled with; to possess in great numbers. Men abounding in natural courage. --Macaulay. A faithful man shall abound with blessings. --Prov. xxviii. 20. It abounds with cabinets of curiosities. --Addison"
-  }
-
 }

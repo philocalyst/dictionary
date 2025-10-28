@@ -1,18 +1,36 @@
 dictionary-entry headword="Congeal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*geal\"" region="General American"
-
-  etymology "imp. & p. p. {Congealed}; p. pr. & vb. n. {Congealing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To change from a fluid to a solid state by cold; to freeze. A vapory deluge lies to snow congealed. --Thomson" {
+  
+  etymology "[F. congeler, L. congelare, -gelatumn; con- + gelare to freeze, gelu frost. See Gelid.]"
+  pronunciation respelling="Con-geal′" language="en" script="Latn"
+  pronunciation respelling="Con-geal′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To change from a fluid to a solid state by cold; to freeze." {
+      
+      example sentence="A vapory deluge lies to snow congealed." {
+        citation source="Thomson."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To affect as if by freezing; to check the flow of, or cause to run cold; to chill. As if with horror to congeal his blood. --Stirling" {
+    
+    sense definition="To affect as if by freezing; to check the flow of, or cause to run cold; to chill." {
+      
+      example sentence="As if with horror to congeal his blood." {
+        citation source="Stirling."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To grow hard, stiff, or thick, from cold or other causes; to become solid; to freeze; to cease to flow; to run cold; to be chilled." {
+      
+      example sentence="""
+Lest zeal, now melted . . .
+ Cool and congeal again to what it was.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

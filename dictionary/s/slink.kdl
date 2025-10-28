@@ -1,15 +1,48 @@
 dictionary-entry headword="Slink" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Slink , v. t. [imp. , Archaic ; p. p" {
-      cross-reference type="related term" target="Slunk"
-      cross-reference type="related term" target="Slank"
+  
+  etymology "[AS. slincan; probably akin to G. schleichen, E. sleek. See Sleek, adjective]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To creep away meanly; to steal away; to sneak." {
+      
+      example sentence="""
+Back to the thicket slunk
+ The guilty serpent.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="There were some few who slank obliquely from them as they passed." {
+        citation source="Landor."
+      }
     }
-
+    
+    sense definition="To miscarry; – said of female beasts." {
+    }
   }
-
-  phrase key="Slunk" {
-    definition "To creep away meanly; to steal away; to sneak. --Tale of Beryn. Back to the thicket slunk The guilty serpent. --Milton. There were some few who slank obliquely from them as they passed. --Landor"
-    example "To slink away and hide."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cast prematurely; – said of female beasts; as, a cow that slinks her calf." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Produced prematurely; as, a slink calf." {
+    }
+    
+    sense definition="Thin; lean." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The young of a beast brought forth prematurely, esp. a calf brought forth before its time." {
+    }
+    
+    sense definition="A thievish fellow; a sneak." {
+    }
+  }
 }

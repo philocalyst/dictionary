@@ -1,14 +1,39 @@
 dictionary-entry headword="Thew" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. thew, þeau, manner, habit, strength, AS. þeáw manner, habit (cf. þȳwan to drive); akin to OS. thau custom, habit, OHG. dou. √56.]"
+  pronunciation respelling="(thū)" language="en" script="Latn"
+  pronunciation respelling="(thūz)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Manner; custom; habit; form of behavior; qualities of mind; disposition; specifically, good qualities; virtues. [Obs.] For her great light Of sapience, and for her thews clear. --Chaucer. Evil speeches destroy good thews. --Wyclif (1 Cor. xv. 33). To be upbrought in gentle thews and martial might. --Spenser" {
+    
+    sense definition="Manner; custom; habit; form of behavior; qualities of mind; disposition; specifically, good qualities; virtues." {
+      
+      example sentence="""
+For her great light
+ Of sapience, and for her thews clear.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Evil speeches destroy good thews." {
+        citation source="Wyclif (1 Cor. xv. 33)."
+      }
+      
+      example sentence="To be upbrought in gentle thews and martial might." {
+        citation source="Spenser."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Muscle or strength; nerve; brawn; sinew. --Shak. And I myself, who sat apart And watched them, waxed in every limb; I felt the thews of Anakim, The pules of a Titan's heart. --Tennyson" {
+    
+    sense definition="Muscle or strength; nerve; brawn; sinew." {
+      
+      example sentence="""
+And I myself, who sat apart
+ And watched them, waxed in every limb;
+ I felt the thews of Anakim,
+ The pules of a Titan’s heart.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
 }

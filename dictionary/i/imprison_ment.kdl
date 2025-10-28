@@ -1,16 +1,24 @@
 dictionary-entry headword="Imprison ment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*pris\"on ment" region="General American"
-
-  etymology "OE. enprisonment; F. emprisonnement."
-
+  
+  etymology "[OE. enprisonment; F. emprisonnement.]"
+  pronunciation respelling="Im-pris′on ment" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Imprison ment , n. The act of imprisoning, or the state of being imprisoned; confinement; restraint. His sinews waxen weak and raw Through long imprisonment and hard constraint. --Spenser. Every confinement of the person is an imprisonment, whether it be in a common prison, or in a private house, or even by foreibly detaining one in the public streets. --Blackstone" {
+    
+    sense definition="The act of imprisoning, or the state of being imprisoned; confinement; restraint." {
+      
+      example sentence="""
+His sinews waxen weak and raw
+ Through long imprisonment and hard constraint.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Every confinement of the person is an imprisonment, whether it be in a common prison, or in a private house, or even by foreibly detaining one in the public streets." {
+        citation source="Blackstone."
+      }
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="False imprisonment" {
-    definition "See under . Syn: Incarceration; custody; confinement; durance; restraint"
-  }
-
 }

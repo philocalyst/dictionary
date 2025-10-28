@@ -1,14 +1,34 @@
 dictionary-entry headword="Innocence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"no*cence" region="General American"
-
+  
+  etymology "[F. innocence, L. innocentia. See Innocent.]"
+  pronunciation respelling="In′no-cence" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Innocence , n. [F. innocence, L. innocentia. See" {
+    
+    sense definition="The state or quality of being innocent; freedom from that which is harmful or infurious; harmlessness." {
     }
-
+    
+    sense definition="The state or quality of being morally free from guilt or sin; purity of heart; blamelessness." {
+      
+      example sentence="""
+The silence often of pure innocence
+ Persuades when speaking fails.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Banished from man’s life his happiest life,
+ Simplicity and spotless innocence!
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The state or quality of being not chargeable for, or guilty of, a particular crime or offense; as, the innocence of the prisoner was clearly shown." {
+    }
+    
+    sense definition="Simplicity or plainness, bordering on weakness or silliness; artlessness; ingenuousness." {
+    }
   }
-
-  phrase key="Innocent" {
-    definition "The state or quality of being innocent; freedom from that which is harmful or infurious; harmlessness"
-  }
-
 }

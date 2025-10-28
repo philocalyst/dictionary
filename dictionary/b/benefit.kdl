@@ -1,32 +1,51 @@
 dictionary-entry headword="Benefit" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ben\"e*fit" region="General American"
-
-  etymology "OE. benefet, benfeet, bienfet, F. bienfait, fr. L. benefactum; bene well (adv. of bonus good) + factum, p. p. of facere to do. See {Bounty}, and {Fact}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An act of kindness; a favor conferred. Bless the Lord, O my soul, and forget not all his benefits. --Ps. ciii. 2" {
-    }
-
-    sense definition="A theatrical performance, a concert, or the like, the proceeds of which do not go to the lessee of the theater or to the company, but to some individual actor, or to some charitable use" {
-    }
-
-  }
-
+  
+  etymology "[OE. benefet, benfeet, bienfet, F. bienfait, fr. L. benefactum; bene well (adv. of bonus good) + factum, p. p. of facere to do. See Bounty, and Fact.]"
+  pronunciation respelling="Ben′e-fit" language="en" script="Latn"
+  pronunciation respelling="Ben′e-fit" language="en" script="Latn"
+  pronunciation respelling="Ben′e-fit" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Whatever promotes prosperity and personal happiness, or adds value to property; advantage; profit. Men have no right to what is not for their benefit. --Burke" {
+    
+    sense definition="An act of kindness; a favor conferred." {
+      
+      example sentence="Bless the Lord, O my soul, and forget not all his benefits." {
+        citation source="Ps. ciii. 2."
+      }
     }
-
-    sense definition="Beneficence; liberality. [Obs.] --Webster (1623)" {
+    
+    sense definition="Whatever promotes prosperity and personal happiness, or adds value to property; advantage; profit." {
+      
+      example sentence="Men have no right to what is not for their benefit." {
+        citation source="Burke."
+      }
     }
-
-    sense definition="pl. Natural advantages; endowments; accomplishments. [R.] --Shak" {
-      example "The benefits of your own country."
+    
+    sense definition="A theatrical performance, a concert, or the like, the proceeds of which do not go to the lessee of the theater or to the company, but to some individual actor, or to some charitable use." {
     }
-
+    
+    sense definition="Beneficence; liberality." {
+    }
+    
+    sense definition="Natural advantages; endowments; accomplishments." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Benefit of clergy" {
-    definition "See under . Syn: Profit; service; use; avail. See . Benefit \\Ben\"e*fit\\, v. t. To be beneficial to; to do good to; to advantage; to advance in health or prosperity; to be useful to; to profit. I will repent of the good, wherewith I said I would benefit them. --Jer. xviii. 10"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be beneficial to; to do good to; to advantage; to advance in health or prosperity; to be useful to; to profit." {
+      
+      example sentence="I will repent of the good, wherewith I said I would benefit them." {
+        citation source="Jer. xviii. 10."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To gain advantage; to make improvement; to profit; as, he will benefit by the change." {
+    }
+  }
 }

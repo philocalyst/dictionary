@@ -1,27 +1,61 @@
 dictionary-entry headword="Merit" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mer\"it" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[F. mérite, L. meritum, fr. merere, mereri, to deserve, merit; prob. originally, to get a share; akin to Gr. � part, � fate, doom, � to receive as one’s portion. Cf. Market, Merchant, Mercer, Mercy.]"
+  pronunciation respelling="Mer′it" language="en" script="Latn"
+  pronunciation respelling="Mer′it" language="en" script="Latn"
+  pronunciation respelling="Mer′it" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The quality or state of deserving well or ill; desert. Here may men see how sin hath his merit. --Chaucer. Be it known, that we, the greatest, are misthought For things that others do; and when we fall, We answer other's merits in our name. --Shak" {
+    
+    sense definition="The quality or state of deserving well or ill; desert." {
+      
+      example sentence="Here may men see how sin hath his merit." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+Be it known, that we, the greatest, are misthought
+ For things that others do; and when we fall,
+ We answer other's merits in our name.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Reward deserved; any mark or token of excellence or approbation; as, his teacher gave him ten merits. Those laurel groves, the merits of thy youth. --Prior. Merit \\Mer\"it\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Merited"
+    
+    sense definition="The quality or state of deserving well; worth; excellence." {
+      
+      example sentence="Reputation is . . . oft got without merit, and lost without deserving." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+To him the wit of Greece and Rome was known,
+ And every author's merit, but his own.
+""" {
+        citation source="Pope."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Esp. in a good sense: The quality or state of deserving well; worth; excellence. Reputation is . . . oft got without merit, and lost without deserving. --Shak. To him the wit of Greece and Rome was known, And every author's merit, but his own. --Pope" {
+    
+    sense definition="Reward deserved; any mark or token of excellence or approbation; as, his teacher gave him ten merits." {
+      
+      example sentence="Those laurel groves, the merits of thy youth." {
+        citation source="Prior."
+      }
     }
-
   }
-
-  phrase key="Meriting" {
-    definition "To earn by service or performance; to have a right to claim as reward; to deserve; sometimes, to deserve in a bad sense; as, to merit punishment. --Shak"
-    example "This kindness merits thanks."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To earn by service or performance; to have a right to claim as reward; to deserve; sometimes, to deserve in a bad sense; as, to merit punishment." {
+    }
+    
+    sense definition="To reward." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To acquire desert; to gain value; to receive benefit; to profit." {
+    }
+  }
 }

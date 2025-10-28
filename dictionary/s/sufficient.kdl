@@ -1,24 +1,39 @@
 dictionary-entry headword="Sufficient" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Suf*fi\"cient" region="General American"
-
-  etymology "L. sufficiens, -entis, p. pr. of sufficere: cf. F. suffisant. See {Suffice}."
-
-  part-of-speech pos="noun" {
-    sense definition="Equal to the end proposed; adequate to wants; enough; ample; competent; as, provision sufficient for the family; an army sufficient to defend the country. My grace is sufficient for thee. --2 Cor. xii" {
+  
+  etymology "[L. sufficiens, -entis, p. pr. of sufficere: cf. F. suffisant. See Suffice.]"
+  pronunciation respelling="Suf-fi′cient" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Equal to the end proposed; adequate to wants; enough; ample; competent; as, provision sufficient for the family; an army sufficient to defend the country." {
+      
+      example sentence="My grace is sufficient for thee." {
+        citation source="2 Cor. xii. 9."
+      }
     }
-
-    sense definition="2. Possessing adequate talents or accomplishments; of competent power or ability; qualified; fit. Who is sufficient for these things? --2 Cor. ii" {
+    
+    sense definition="Possessing adequate talents or accomplishments; of competent power or ability; qualified; fit." {
+      
+      example sentence="Who is sufficient for these things?" {
+        citation source="2 Cor. ii. 16."
+      }
     }
-
+    
+    sense definition="Capable of meeting obligations; responsible." {
+      
+      example sentence="The man is, notwithstanding, sufficient . . . I think I may take his bond." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Self-sufficient; self-satisfied; content." {
+      
+      example sentence="""
+Thou art the most sufficient (I’ll say for thee),
+ Not to believe a thing.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="3. Capable of meeting obligations; responsible. The man is, notwithstanding, sufficient . . . I think I may take his bond. --Shak" {
-    }
-
-    sense definition="Self-sufficient; self-satisfied; content. [R.] Thou art the most sufficient (I'll say for thee), Not to believe a thing. --Beau. & Fl. Syn: Enough; adequate; competent; full; satisfactory; ample" {
-    }
-
-  }
-
 }

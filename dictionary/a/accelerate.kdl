@@ -1,24 +1,19 @@
 dictionary-entry headword="Accelerate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*cel\"er*ate" region="General American"
-
-  etymology "imp. & p. p. {Accelerated}; p. pr. & vb. n. {Accelerating}."
-
-  part-of-speech pos="verb" {
-    sense definition="Accelerate , v. t. [L. acceleratus, p. p. of accelerare; ad + celerare to hasten; celer quick. See" {
+  
+  etymology "[L. acceleratus, p. p. of accelerare; ad + celerare to hasten; celer quick. See Celerity.]"
+  pronunciation respelling="Ac-cel′er-ate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause to move faster; to quicken the motion of; to add to the speed of; – opposed to retard." {
     }
-
+    
+    sense definition="To quicken the natural or ordinary progression or process of; as, to accelerate the growth of a plant, the increase of wealth, etc." {
+    }
+    
+    sense definition="To hasten, as the occurrence of an event; as, to accelerate our departure." {
+      
+      label type="domain" value="Mech."
+    }
   }
-
-  phrase key="Celerity" {
-    definition "To cause to move faster; to quicken the motion of; to add to the speed of; -- opposed to"
-  }
-
-  phrase key="Accelerated motion" {
-    definition "motion with a continually increasing velocity"
-  }
-
-  phrase key="Accelerating force" {
-    definition "the force which causes accelerated motion. --Nichol. Syn: To hasten; expedite; quicken; dispatch; forward; advance; further"
-  }
-
 }

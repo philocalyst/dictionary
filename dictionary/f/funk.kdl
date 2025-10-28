@@ -1,30 +1,39 @@
 dictionary-entry headword="Funk" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Colloq."
-
-  part-of-speech pos="adjective" {
-    sense definition="To funk at; to flinch at; to shrink from (a thing or person); as, to funk a task. [Colloq.]" {
-    }
-
-    sense definition="To be frightened, and shrink back; to flinch; as, to funk at the edge of a precipice. [Colloq.] --C. Kingsley" {
-    }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To frighten; to cause to flinch. [Colloq.] Funk \\Funk\\, v. i" {
-    }
-
-  }
-
+  
+  etymology "[OE. funke a little fire; akin to Prov. E. funk touchwood, G. funke spark, and perh. to Goth. fōn fire.]"
+  pronunciation respelling="(fŭṉk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To emit an offensive smell; to stink" {
+    
+    sense definition="An offensive smell; a stench." {
     }
-
+    
+    sense definition="One who funks; a shirk; a coward." {
+    }
   }
-
-  phrase key="To funk out" {
-    definition "to back out in a cowardly fashion. To funk right out o' political strife. --Lowell . Funk \\Funk\\, Funking \\Funk\"ing\\, n. A shrinking back through fear. [Colloq.] --De Quincey. Funk \\Funk\\, n. [OE. funke a little fire; akin to Prov. E. funk touchwood, G. funke spark, and perh. to Goth. f?n fire.] An offensive smell; a stench. [Low] Funk \\Funk\\, v. t. To envelop with an offensive smell or smoke. [Obs.] --King"
-    example "The horrid panic, or funk (as the men of Eton call it)."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To envelop with an offensive smell or smoke." {
+    }
+    
+    sense definition="To funk at; to flinch at; to shrink from (a thing or person); as, to funk a task." {
+    }
+    
+    sense definition="To frighten; to cause to flinch." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To emit an offensive smell; to stink." {
+    }
+    
+    sense definition="To be frightened, and shrink back; to flinch; as, to funk at the edge of a precipice." {
+      
+      example sentence="To funk right out o’ political strife." {
+        citation source="Lowell (Biglow Papers)."
+      }
+    }
+  }
 }

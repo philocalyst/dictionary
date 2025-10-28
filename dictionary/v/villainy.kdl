@@ -1,16 +1,43 @@
 dictionary-entry headword="Villainy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vil\"lain*y" region="General American"
-
+  
+  etymology "[OE. vilanie, OF. vilanie, vilainie, vileinie, vilanie, LL. villania. See Villain, noun]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Vil′lain-y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Villainy , n.; pl. . [OE. vilanie, OF. vilanie, vilainie, vileinie, vilanie, LL. villania. See" {
-      cross-reference type="related term" target="Villainies"
+    
+    sense definition="The quality or state of being a villain, or villainous; extreme depravity; atrocious wickedness; as, the villainy of the seducer." {
+      
+      example sentence="The commendation is not in his wit, but in his villainy." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Abusive, reproachful language; discourteous speech; foul talk." {
+      
+      example sentence="""
+He never yet not vileinye ne said
+ In all his life, unto no manner wight.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="In our modern language, it [foul language] is termed villainy, as being proper for rustic boors, or men of coarsest education and employment." {
+        citation source="Barrow."
+      }
+      
+      example sentence="Villainy till a very late day expressed words foul and disgraceful to the utterer much oftener than deeds." {
+        citation source="Trench."
+      }
+    }
+    
+    sense definition="The act of a villain; a deed of deep depravity; a crime." {
+      
+      example sentence="Such villainies roused Horace into wrath." {
+        citation source="Dryden."
+      }
+      
+      example sentence="That execrable sum of all villainies commonly called a slave trade."
+    }
   }
-
-  phrase key="Villain" {
-    definition "The quality or state of being a villain, or villainous; extreme depravity; atrocious wickedness; as, the villainy of the seducer. --Chaucer. The commendation is not in his wit, but in his villainy. --Shak"
-    example "Lucre of vilanye."
-  }
-
 }

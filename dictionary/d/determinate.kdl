@@ -1,39 +1,56 @@
 dictionary-entry headword="Determinate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*ter\"mi*nate" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[L. determinatus, p. p. of determinare. See Determine.]"
+  pronunciation respelling="De-ter′mi-nate" language="en" script="Latn"
+  pronunciation respelling="De-ter′mi-nate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Having defined limits; not uncertain or arbitrary; fixed; established; definite. Quantity of words and a determinate number of feet. --Dryden" {
+    
+    sense definition="Having defined limits; not uncertain or arbitrary; fixed; established; definite." {
+      
+      example sentence="Quantity of words and a determinate number of feet." {
+        citation source="Dryden."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Conclusive; decisive; positive. The determinate counsel and foreknowledge of God. --Acts ii. 23" {
+    
+    sense definition="Conclusive; decisive; positive." {
+      
+      example sentence="The determinate counsel and foreknowledge of God." {
+        citation source="Acts ii. 23."
+      }
     }
-
-    sense definition="Determined or resolved upon. [Obs.] My determinate voyage. --Shak" {
+    
+    sense definition="Determined or resolved upon." {
+      
+      example sentence="My determinate voyage." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="pronoun" {
-    sense definition="Of determined purpose; resolute. [Obs.] More determinate to do than skillful how to do. --Sir P. Sidney" {
+    
+    sense definition="Of determined purpose; resolute." {
+      
+      example sentence="More determinate to do than skillful how to do." {
+        citation source="Sir P. Sidney."
+      }
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Math."
     }
-
   }
-
-  phrase key="Determinate inflorescence" {
-    definition "that in which the flowering commences with the terminal bud of a stem, which puts a limit to its growth; -- also called"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To bring to an end; to determine. See Determine." {
+      
+      example sentence="""
+The sly, slow hours shall not determinate
+ The dateless limit of thy dear exile.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Determinate problem" {
-    definition "a problem which admits of a limited number of solutions"
-  }
-
-  phrase key="Determinate quantities" {
-    definition "those that are finite in the number of values or solutions, that is, in which the conditions of the problem or equation determine the number"
-  }
-
 }

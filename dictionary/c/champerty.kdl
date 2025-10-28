@@ -1,23 +1,21 @@
 dictionary-entry headword="Champerty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cham\"per*ty" region="General American"
-
-  etymology "F. champart field rent, L. campipars; champ (L. campus) field + part (L. pars) share."
-
+  
+  etymology "[F. champart field rent, L. campipars; champ (L. campus) field + part (L. pars) share.]"
+  pronunciation respelling="Cham′per-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Partnership in power; equal share of authority. [Obs.] Beaut['e] ne sleighte, strengthe ne hardyness, Ne may with Venus holde champartye. --Chaucer" {
+    
+    sense definition="Partnership in power; equal share of authority." {
+      
+      example sentence="""
+Beauté ne sleighte, strengthe ne hardyness,
+ Ne may with Venus holde champartye.
+""" {
+        citation source="Chaucer."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The prosecution or defense of a suit, whether by furnishing money or personal services, by one who has no legitimate concern therein, in consideration of an agreement that he shall receive, in the event of success, a share of the matter in suit; maintenance with the addition of an agreement to divide the thing in suit. See" {
-      label type="domain" value="Law"
+    
+    sense definition="The prosecution or defense of a suit, whether by furnishing money or personal services, by one who has no legitimate concern therein, in consideration of an agreement that he shall receive, in the event of success, a share of the matter in suit; maintenance with the addition of an agreement to divide the thing in suit. See Maintenance." {
     }
-
   }
-
-  phrase key="Maintenance" {
-    definition "Note: By many authorities champerty is defined as an agreement of this nature. From early times the offence of champerty has been forbidden and punishable"
-  }
-
 }

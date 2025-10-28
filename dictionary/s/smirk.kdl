@@ -1,14 +1,26 @@
 dictionary-entry headword="Smirk" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Smirk , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Smirked"
+  
+  etymology "[OE. smirken, ASS. smercian, smearcian; cf. MHG. smieren, smielen, to smile. See Smile, intransitive verb]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To smile in an affected or conceited manner; to smile with affected complaisance; to simper." {
     }
-
   }
-
-  phrase key="Smirking" {
-    definition "] To smile in an affected or conceited manner; to smile with affected complaisance; to simper. Smirk \\Smirk\\, n. A forced or affected smile; a simper. The bride, all smirk and blush, had just entered. --Sir W. Scott. Smirk \\Smirk\\, a. Nice,; smart; spruce; affected; simpering. --Spenser"
-    example "So smirk, so smooth."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A forced or affected smile; a simper." {
+      
+      example sentence="The bride, all smirk and blush, had just entered." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Nice,; smart; spruce; affected; simpering." {
+    }
+  }
 }

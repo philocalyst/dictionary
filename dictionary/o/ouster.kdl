@@ -1,27 +1,17 @@
 dictionary-entry headword="Ouster" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Oust\"er" region="General American"
-
-  etymology "Prob. fr. the OF. infin. oster, used substantively. See {Oust}."
-
+  
+  etymology "[Prob. fr. the OF. infin. oster, used substantively. See Oust.]"
+  pronunciation respelling="Oust′er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Ouster , n. A putting out of possession; dispossession; ejection; disseizin. Ouster of the freehold is effected by abatement, intrusion, disseizin, discontinuance, or deforcement. --Blackstone" {
-    }
-
-    sense definition="The act of putting out of possession; the state of being dispossessed. --Bp. Hall" {
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The putting out of possession, wrongfully or otherwise, of one who is in possession of a freehold, no matter in what title; -- called also" {
+    
+    sense definition="A putting out of possession; dispossession; disseizin; – of a person." {
+      
+      example sentence="Ouster of the freehold is effected by abatement, intrusion, disseizin, discontinuance, or deforcement." {
+        citation source="Blackstone."
+      }
+      
       label type="domain" value="Law"
-      cross-reference type="related term" target="ouster"
     }
-
   }
-
-  phrase key="Ouster le main" {
-    definition "A delivery of lands out of the hands of a guardian, or out of the king's hands, or a judgement given for that purpose. --Blackstone"
-  }
-
 }

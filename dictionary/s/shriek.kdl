@@ -1,17 +1,53 @@
 dictionary-entry headword="Shriek" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Shriek , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Shrieked"
+  
+  etymology "[OE. shriken, originallythe same word as E. screech. See Screech, and cf. Screak.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To utter a loud, sharp, shrill sound or cry, as do some birds and beasts; to scream, as in a sudden fright, in horror or anguish." {
+      
+      example sentence="It was the owl that shrieked." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+At this she shrieked aloud; the mournful train
+ Echoed her grief.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Shrieking" {
-    definition "] To utter a loud, sharp, shrill sound or cry, as do some birds and beasts; to scream, as in a sudden fright, in horror or anguish. It was the owl that shrieked. --Shak. At this she shrieked aloud; the mournful train Echoed her grief. --Dryden. Shriek \\Shriek\\, v. t. To utter sharply and shrilly; to utter in or with a shriek or shrieks. On top whereof aye dwelt the ghostly owl, Shrieking his baleful note. --Spenser. She shrieked his name To the dark woods. --Moore. Shriek \\Shriek\\, n. A sharp, shrill outcry or scream; a shrill wild cry such as is caused by sudden or extreme terror, pain, or the like. Shrieks, clamors, murmurs, fill the frighted town. --Dryden"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter sharply and shrilly; to utter in or with a shriek or shrieks." {
+      
+      example sentence="""
+On top whereof aye dwelt the ghostly owl,
+ Shrieking his baleful note.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+She shrieked his name
+ To the dark woods.
+""" {
+        citation source="Moore."
+      }
+    }
   }
-
-  phrase key="Shriek owl" {
-    definition "The screech owl. (b) The swift; -- so called from its cry"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sharp, shrill outcry or scream; a shrill wild cry such as is caused by sudden or extreme terror, pain, or the like." {
+      
+      example sentence="Shrieks, clamors, murmurs, fill the frighted town." {
+        citation source="Dryden."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
 }

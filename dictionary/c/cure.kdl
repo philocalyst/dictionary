@@ -1,47 +1,114 @@
-dictionary-entry headword="Cur'e" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cu`r['e]\"" region="General American"
-
+dictionary-entry headword="Cure" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OF, cure care, F., also, cure, healing, cure of souls, L. cura care, medical attendance, cure; perh. akin to cavere to pay heed, E. cution. Cure is not related to care.]"
+  pronunciation respelling="(kūr)" language="en" script="Latn"
+  pronunciation respelling="(kūrd)" language="en" script="Latn"
+  pronunciation respelling="(kụˊrā̍′)" language="en" script="Latn"
+  pronunciation respelling="Cuˊré′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Cur'e (k`r[asl]\"), n. [F., fr. LL. curatus. See" {
+    
+    sense definition="Care, heed, or attention." {
+      
+      example sentence="Of study took he most cure and most heed." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Vicarages of greatcure, but small value." {
+        citation source="Fuller."
+      }
     }
-
-    sense definition="Care, heed, or attention. [Obs.] Of study took he most cure and most heed. --Chaucer. Vicarages of greatcure, but small value. --Fuller" {
+    
+    sense definition="Spiritual charge; care of soul; the office of a parish priest or of a curate; hence, that which is committed to the charge of a parish priest or of a curate; a curacy; as, to resign a cure; to obtain a cure." {
+      
+      example sentence="The appropriator was the incumbent parson, and had the cure of the souls of the parishioners." {
+        citation source="Spelman."
+      }
     }
-
-    sense definition="Kneippism , n. Also Kneipp's \\Kneipp's\\, or Kneipp \\Kneipp\\, cure \\cure\\ Treatment of disease by forms of hydrotherapy, as walking barefoot in the morning dew, baths, wet compresses, cold affusions, etc.; -- so called from its originator, Sebastian Kneipp (1821-97), a German priest" {
+    
+    sense definition="Medical or hygienic care; remedial treatment of disease; a method of medical treatment; as, to use the water cure." {
     }
-
+    
+    sense definition="Act of healing or state of being healed; restoration to health from disease, or to soundness after injury." {
+      
+      example sentence="Past hope! pastcure! past help." {
+        citation source="Shak."
+      }
+      
+      example sentence="I do cures to-day and to-morrow." {
+        citation source="Luke xii. 32."
+      }
+    }
+    
+    sense definition="Means of the removal of disease or evil; that which heals; a remedy; a restorative." {
+      
+      example sentence="Cold, hunger, prisons, ills without a cure." {
+        citation source="Dryden."
+      }
+      
+      example sentence="The proper cure of such prejudices." {
+        citation source="Bp. Hurd."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Spiritual charge; care of soul; the office of a parish priest or of a curate; hence, that which is committed to the charge of a parish priest or of a curate; a curacy; as, to resign a cure; to obtain a cure. The appropriator was the incumbent parson, and had the cure of the souls of the parishioners. --Spelman" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To heal; to restore to health, soundness, or sanity; to make well; – said of a patient." {
+      
+      example sentence="The child was cured from that very hour." {
+        citation source="Matt. xvii. 18."
+      }
     }
-
-    sense definition="Medical or hygienic care; remedial treatment of disease; a method of medical treatment; as, to use the water cure" {
+    
+    sense definition="To subdue or remove by remedial means; to remedy; to remove; to heal; – said of a malady." {
+      
+      example sentence="To cure this deadly grief." {
+        citation source="Shak."
+      }
+      
+      example sentence="Then he called his twelve disciples together, and gave them power . . . to cure diseases." {
+        citation source="Luke ix. 1."
+      }
     }
-
-    sense definition="5. Means of the removal of disease or evil; that which heals; a remedy; a restorative. Cold, hunger, prisons, ills without a cure. --Dryden. The proper cure of such prejudices. --Bp. Hurd. Cure \\Cure\\, v. t. [imp. & p. p. (k?rd); p. pr. & vb. n" {
-      cross-reference type="related term" target="Cured"
+    
+    sense definition="To set free from (something injurious or blameworthy), as from a bad habit." {
+      
+      example sentence="I never knew any man cured of inattention." {
+        citation source="Swift."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Act of healing or state of being healed; restoration to health from disease, or to soundness after injury. Past hope! pastcure! past help. --Shak. I do cures to-day and to-morrow. --Luke xii" {
+    
+    sense definition="To prepare for preservation or permanent keeping; to preserve, as by drying, salting, etc.; as, to cure beef or fish; to cure hay." {
     }
-
   }
-
-  phrase key="Curate" {
-    definition "] A curate; a pardon"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pay heed; to care; to give attention." {
+    }
+    
+    sense definition="To restore health; to effect a cure." {
+      
+      example sentence="""
+Whose smile and frown, like to Achilles’ spear,
+ Is able with the change to kill and cure.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To become healed." {
+      
+      example sentence="One desperate grief cures with another's languish." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Curing" {
-    definition "] [OF. curer to take care, to heal, F., only, to cleanse, L. curare to take care, to heal, fr. cura. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A curate; a pardon." {
+    }
   }
-
-  phrase key="Cure" {
-    definition "To heal; to restore to health, soundness, or sanity; to make well; -- said of a patient. The child was cured from that very hour. --Matt. xvii. 18"
-  }
-
 }

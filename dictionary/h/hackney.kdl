@@ -1,18 +1,47 @@
 dictionary-entry headword="Hackney" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hack\"ney" region="General American"
-
-  etymology "OE. haceney, hacenay; cf. F. haquen['e"
-
+  
+  etymology "[OE. hakeney, hakenay; cf. F. haguenée a pacing horse, an ambling nag, OF. also haquenée, Sp. hacanea, OSp. facanea, D. hakkenei, also OF. haque horse, Sp. haca, OSp. faca; perh. akin to E. hack to cut, and nag, and orig. meaning, a jolting horse. Cf. Hack a horse, Nag.]"
+  pronunciation respelling="(-ny̆)" language="en" script="Latn"
+  pronunciation respelling="(-nĭz)" language="en" script="Latn"
+  pronunciation respelling="(-nĭd)" language="en" script="Latn"
+  pronunciation respelling="Hack′ney " language="en" script="Latn"
+  pronunciation respelling="Hack′ney" language="en" script="Latn"
+  pronunciation respelling="Hack′ney" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Hackney , n.; pl. . e a pacing horse, an ambling nag, OF. also haquen['e]e, Sp. hacanea, OSp. facanea, D. hakkenei, also OF. haque horse, Sp. haca, OSp. faca; perh akin to E. hack to cut, and orig. meaning, a jolting horse. Cf. a horse" {
-      cross-reference type="related term" target="Hackneys"
-      cross-reference type="related term" target="Hack"
+    
+    sense definition="A horse for riding or driving; a nag; a pony." {
     }
-
+    
+    sense definition="A horse or pony kept for hire." {
+    }
+    
+    sense definition="A carriage kept for hire; a hack; a hackney coach." {
+    }
+    
+    sense definition="A hired drudge; a hireling; a prostitute." {
+    }
   }
-
-  phrase key="Nag" {
-    definition "A horse for riding or driving; a nag; a pony. --Chaucer"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Let out for hire; devoted to common use; hence, much used; trite; mean; as, hackney coaches; hackney authors." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To devote to common or frequent use, as a horse or carriage; to wear out in common service; to make trite or commonplace; as, a hackneyed metaphor or quotation." {
+      
+      example sentence="""
+Had I so lavish of my presence been,
+ So common-hackneyed in the eyes of men.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To carry in a hackney coach." {
+    }
+  }
 }

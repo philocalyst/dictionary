@@ -1,10 +1,20 @@
 dictionary-entry headword="Snib" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. snibben; cf. Dan. snibbe, and E. snub, v. t."
-
-  part-of-speech pos="verb" {
-    sense definition="Snib , v. t. To check; to sneap; to sneb. [Obs.] Him would he snib sharply for the nones. --Chaucer. Snib \\Snib\\, n. A reprimand; a snub. [Obs.] --Marston" {
+  
+  etymology "[OE. snibben; cf. Dan. snibbe, and E. snub, transitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To check; to sneap; to sneb." {
+      
+      example sentence="Him would he snib sharply for the nones." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A reprimand; a snub." {
+    }
+  }
 }

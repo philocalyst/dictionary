@@ -1,28 +1,70 @@
 dictionary-entry headword="Darken" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dark\"en" region="General American"
-
+  
+  etymology "[AS. deorcian. See Dark, adjective]"
+  pronunciation respelling="(därk′’n)" language="en" script="Latn"
+  pronunciation respelling="(-’nd)" language="en" script="Latn"
+  pronunciation respelling="(-n-ĭng)" language="en" script="Latn"
+  pronunciation respelling="Dark′en " language="en" script="Latn"
+  pronunciation respelling="Dark′en" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To make dark or black; to deprive of light; to obscure; as, a darkened room. They [locusts] covered the face of the whole earth, so that the land was darkened. --Ex. x. 15. So spake the Sovran Voice; and clouds began To darken all the hill. --Milton" {
+    
+    sense definition="To make dark or black; to deprive of light; to obscure; as, a darkened room." {
+      
+      example sentence="They [locusts] covered the face of the whole earth, so that the land was darkened." {
+        citation source="Ex. x. 15."
+      }
+      
+      example sentence="""
+So spake the Sovran Voice; and clouds began
+ To darken all the hill.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To cast a gloom upon. With these forced thoughts, I prithee, darken not The mirth of the feast. --Shak" {
+    
+    sense definition="To render dim; to deprive of vision." {
+      
+      example sentence="Let their eyes be darkened, that they may not see." {
+        citation source="Rom. xi. 10."
+      }
     }
-
+    
+    sense definition="To cloud, obscure, or perplex; to render less clear or intelligible." {
+      
+      example sentence="Such was his wisdom that his confidence did seldom darkenhis foresight." {
+        citation source="Bacon."
+      }
+      
+      example sentence="Who is this that darkeneth counsel by words without knowledge?" {
+        citation source="Job. xxxviii. 2."
+      }
+    }
+    
+    sense definition="To cast a gloom upon." {
+      
+      example sentence="""
+With these forced thoughts, I prithee, darken not
+ The mirth of the feast.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To make foul; to sully; to tarnish." {
+      
+      example sentence="""
+I must not think there are
+ Evils enough to darken all his goodness.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To render dim; to deprive of vision. Let their eyes be darkened, that they may not see. --Rom. xi. 10" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To grow or darker." {
     }
-
-    sense definition="To cloud, obscure, or perplex; to render less clear or intelligible. Such was his wisdom that his confidence did seldom darkenhis foresight. --Bacon. Who is this that darkeneth counsel by words without knowledge? --Job. xxxviii. 2" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To make foul; to sully; to tarnish. I must not think there are Evils enough to darken all his goodness. --Shak" {
-    }
-
-  }
-
 }

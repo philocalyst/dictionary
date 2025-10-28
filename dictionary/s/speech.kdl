@@ -1,35 +1,70 @@
 dictionary-entry headword="Speech" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. speche, AS. sp?c, spr?, fr. specan, sprecan, to speak; akin to D. spraak speech, OHG. spr[=a"
-
+  
+  etymology "[OE. speche, AS. sp�c, spr�, fr. specan, sprecan, to speak; akin to D. spraak speech, OHG. sprāhha, G. sprache, Sw. spr�k, Dan. sprog. See Speak.]"
+  
   part-of-speech pos="noun" {
-    sense definition="The faculty of uttering articulate sounds or words; the faculty of expressing thoughts by words or articulate sounds; the power of speaking. There is none comparable to the variety of instructive expressions by speech, wherewith man alone is endowed for the communication of his thoughts. --Holder" {
+    
+    sense definition="The faculty of uttering articulate sounds or words; the faculty of expressing thoughts by words or articulate sounds; the power of speaking." {
+      
+      example sentence="There is none comparable to the variety of instructive expressions by speech, wherewith man alone is endowed for the communication of his thoughts." {
+        citation source="Holder."
+      }
     }
-
-    sense definition="he act of speaking; that which is spoken; words, as expressing ideas; language; conversation. Note: Speech is voice modulated by the throat, tongue, lips, etc., the modulation being accomplished by changing the form of the cavity of the mouth and nose through the action of muscles which move their walls. O goode God! how gentle and how kind Ye seemed by your speech and your visage The day that maked was our marriage. --Chaucer. The acts of God . . . to human ears Can nort without process of speech be told. --Milton" {
+    
+    sense definition="he act of speaking; that which is spoken; words, as expressing ideas; language; conversation." {
+      
+      example sentence="""
+O goode God! how gentle and how kind
+ Ye seemed by your speech and your visage
+ The day that maked was our marriage.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+The acts of God . . . to human ears
+ Can nort without process of speech be told.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="4. Talk; mention; common saying. The duke . . . did of me demand What was the speech among the Londoners Concerning the French journey. --Shak" {
+    
+    sense definition="A particular language, as distinct from others; a tongue; a dialect." {
+      
+      example sentence="People of a strange speech and of an hard language." {
+        citation source="Ezek. iii. 6."
+      }
     }
-
-    sense definition="formal discourse in public; oration; harangue. The constant design of these orators, in all their speeches, was to drive some one particular point. --Swift" {
+    
+    sense definition="Talk; mention; common saying." {
+      
+      example sentence="""
+The duke . . . did of me demand
+ What was the speech among the Londoners
+ Concerning the French journey.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="formal discourse in public; oration; harangue." {
+      
+      example sentence="The constant design of these orators, in all their speeches, was to drive some one particular point." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Any declaration of thoughts." {
+      
+      example sentence="I. with leave of speech implored, . . . replied." {
+        citation source="Milton."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A particular language, as distinct from others; a tongue; a dialect. People of a strange speech and of an hard language. --Ezek. iii" {
+  
+  part-of-speech pos="intransitive or transitive verb" {
+    
+    sense definition="To make a speech; to harangue." {
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="ny declaration of thoughts. I. with leave of speech implored, . . . replied. --Milton. Syn: Syn. Harangue; language; address; oration. See" {
-    }
-
-  }
-
-  phrase key="Harangue" {
-    definition "and . Speech \\Speech\\, v. i. & t. To make a speech; to harangue"
-  }
-
 }

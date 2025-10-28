@@ -1,10 +1,17 @@
 dictionary-entry headword="Famine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fam\"ine" region="General American"
-
-  etymology "F. famine, fr. L. fames hunger; cf. Gr. ????? want, need, Skr. h[=a"
-
-  phrase key="Famine fever" {
-    definition "typhus fever"
+  
+  etymology "[F. famine, fr. L. fames hunger; cf. Gr. ����� want, need, Skr. hāni loss, lack, hā to leave.]"
+  pronunciation respelling="Fam′ine" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="General scarcity of food; dearth; a want of provisions; destitution." {
+      
+      example sentence="There was a famine in the land." {
+        citation source="Gen. xxvi. 1."
+      }
+      
+      label type="domain" value="Med."
+    }
   }
-
 }

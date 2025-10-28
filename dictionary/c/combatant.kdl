@@ -1,13 +1,22 @@
 dictionary-entry headword="Combatant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"bat*ant" region="General American"
-
-  etymology "F. combattant, p. pr."
-
+  
+  etymology "[F. combattant, p. pr.]"
+  pronunciation respelling="Com′bat-ant" language="en" script="Latn"
+  pronunciation respelling="Com′bat-ant" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Combatant , a. Contending; disposed to contend. --B. Jonson. Combatant \\Com\"bat*ant\\, n. [F. combattant.] One who engages in combat. --Milton. A controversy which long survived the original combatants. --Macaulay" {
-      example "The mighty combatants."
+    
+    sense definition="Contending; disposed to contend." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who engages in combat. IN military use, opposed to noncombatant." {
+      
+      example sentence="A controversy which long survived the original combatants." {
+        citation source="Macaulay"
+      }
+    }
+  }
 }

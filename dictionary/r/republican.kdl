@@ -1,23 +1,38 @@
 dictionary-entry headword="Republican" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*pub\"lic*an" region="General American"
-
-  etymology "F. r['e"
-
+  
+  etymology "[F. républicain.]"
+  pronunciation respelling="(-l?-kan)" language="en" script="Latn"
+  pronunciation respelling="(r?-p?b′l?-kan)" language="en" script="Latn"
+  pronunciation respelling="Re-pub′lic-an " language="en" script="Latn"
+  pronunciation respelling="Re-pub′lic-an " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to a republic. The Roman emperors were republican magistrates named by the senate. --Macaulay" {
+    
+    sense definition="Of or pertaining to a republic." {
+      
+      example sentence="The Roman emperors were republican magistrates named by the senate." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="Consonant with the principles of a republic; as, republican sentiments or opinions; republican manners" {
+    
+    sense definition="Consonant with the principles of a republic; as, republican sentiments or opinions; republican manners." {
+      
+      label type="domain" value="U.S. Politics"
     }
-
   }
-
-  phrase key="Republican party" {
-    definition "One who favors or prefers a republican form of government"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who favors or prefers a republican form of government." {
+    }
+    
+    sense definition="A member of the Republican party." {
+    }
+    
+    sense definition="The American cliff swallow. The cliff swallows build their nests side by side, many together." {
+    }
+    
+    sense definition="A South African weaver bird (Philetaerus socius). These weaver birds build many nests together, under a large rooflike shelter, which they make of straw." {
+    }
   }
-
-  phrase key="Red republican" {
-    definition "See under"
-  }
-
 }

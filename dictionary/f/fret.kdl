@@ -1,19 +1,143 @@
 dictionary-entry headword="Fret" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. freten to eat, consume; AS. fretan, for foretan; pref. for- + etan to eat; akin to D. vreten, OHG. frezzan, G. fressen, Sw. fräta, Goth. fra-itan. See For, and Eat, transitive verb]"
+  pronunciation respelling="(frĕt)" language="en" script="Latn"
+  pronunciation respelling="(frĕt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fret (frt), n. [Obs.] See 1st . Fret \\Fret\\ (fr[e^]t), v. t. [imp. & p. p. ; p. pr. & vb. n. .] [OE. freten to eat, consume; AS. fretan, for foretan; pref. for- + etan to eat; akin to D. vreten, OHG. frezzan, G. fressen, Sw. fr[\"a]ta, Goth. fra-itan. See" {
-      cross-reference type="related term" target="Frith"
-      cross-reference type="related term" target="Fretted"
-      cross-reference type="related term" target="Fretting"
+    
+    sense definition="See 1st Frith." {
     }
-
   }
-
-  phrase key="For" {
-    definition "To devour. The sow frete the child right in the cradle. --Chaucer"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To devour." {
+      
+      example sentence="The sow frete the child right in the cradle." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="To rub; to wear away by friction; to chafe; to gall; hence, to eat away; to gnaw; as, to fret cloth; to fret a piece of gold or other metal; a worm frets the plants of a ship." {
+      
+      example sentence="With many a curve my banks I fret." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To impair; to wear away; to diminish." {
+      
+      example sentence="""
+By starts
+ His fretted fortunes give him hope and fear.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To make rough, agitate, or disturb; to cause to ripple; as, to fret the surface of water." {
+    }
+    
+    sense definition="To tease; to irritate; to vex." {
+      
+      example sentence="Fret not thyself because of evil doers." {
+        citation source="Ps. xxxvii. 1."
+      }
+    }
   }
-
-  phrase key="Fretwork" {
-    definition "An ornament consisting of smmall fillets or slats intersecting each other or bent at right angles, as in classical designs, or at obilique angles, as often in Oriental art. His lady's cabinet is a adorned on the fret, ceiling, and chimney-piece with . . . carving. --Evelyn. Fret \\Fret\\, n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be worn away; to chafe; to fray; as, a wristband frets on the edges." {
+    }
+    
+    sense definition="To eat in; to make way by corrosion." {
+      
+      example sentence="Many wheals arose, and fretted one into another with great excoriation." {
+        citation source="Wiseman."
+      }
+    }
+    
+    sense definition="To be agitated; to be in violent commotion; to rankle; as, rancor frets in the malignant breast." {
+    }
+    
+    sense definition="To be vexed; to be chafed or irritated; to be angry; to utter peevish expressions." {
+      
+      example sentence="He frets, he fumes, he stares, he stamps the ground." {
+        citation source="Dryden."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The agitation of the surface of a fluid by fermentation or other cause; a rippling on the surface of water." {
+    }
+    
+    sense definition="Agitation of mind marked by complaint and impatience; disturbance of temper; irritation; as, he keeps his mind in a continual fret." {
+      
+      example sentence="Yet then did Dennis rave in furious fret." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Herpes; tetter." {
+    }
+    
+    sense definition="The worn sides of river banks, where ores, or stones containing them, accumulate by being washed down from the hills, and thus indicate to the miners the locality of the veins." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To ornament with raised work; to variegate; to diversify." {
+      
+      example sentence="Whose skirt with gold was fretted all about." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Yon gray lines,
+ That fret the clouds, are messengers of day.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Ornamental work in relief, as carving or embossing. See Fretwork." {
+    }
+    
+    sense definition="An ornament consisting of small fillets or slats intersecting each other or bent at right angles, as in classical designs, or at oblique angles, as often in Oriental art." {
+      
+      example sentence="His lady’s cabinet is a adorned on the fret, ceiling, and chimney-piece with . . . carving." {
+        citation source="Evelyn."
+      }
+    }
+    
+    sense definition="The reticulated headdress or net, made of gold or silver wire, in which ladies in the Middle Ages confined their hair." {
+      
+      example sentence="A fret of gold she had next her hair." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A saltire interlaced with a mascle." {
+    }
+    
+    sense definition="A short piece of wire, or other material fixed across the finger board of a guitar or a similar instrument, to indicate where the finger is to be placed." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To furnish with frets, as an instrument of music." {
+    }
+  }
 }

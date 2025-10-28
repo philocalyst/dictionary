@@ -1,37 +1,88 @@
 dictionary-entry headword="Date" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Date , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Dated"
+  
+  etymology "[F. datte, L. dactylus, fr. Gr. �, prob. not the same word as δάκτυλοσ finger, but of Semitic origin.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The fruit of the date palm; also, the date palm itself." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Dating" {
-    definition "To note the time of writing or executing; to express in an instrument the time of its execution; as, to date a letter, a bond, a deed, or a charter"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That addition to a writing, inscription, coin, etc., which specifies the time (as day, month, and year) when the writing or inscription was given, or executed, or made; as, the date of a letter, of a will, of a deed, of a coin. etc." {
+      
+      example sentence="And bonds without a date, they say, are void." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="The point of time at which a transaction or event takes place, or is appointed to take place; a given point of time; epoch; as, the date of a battle." {
+      
+      example sentence="""
+He at once,
+ Down the long series of eventful time,
+ So fixed the dates of being, so disposed
+ To every living soul of every kind
+ The field of motion, and the hour of rest.
+""" {
+        citation source="Akenside."
+      }
+    }
+    
+    sense definition="Assigned end; conclusion." {
+      
+      example sentence="What Time would spare, from Steel receives its date." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Given or assigned length of life; duration." {
+      
+      example sentence="Good luck prolonged hath thy date." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Through his life’s whole date." {
+        citation source="Chapman."
+      }
+    }
   }
-
-  phrase key="Datum" {
-    definition "That addition to a writing, inscription, coin, etc., which specifies the time (as day, month, and year) when the writing or inscription was given, or executed, or made; as, the date of a letter, of a will, of a deed, of a coin. etc. And bonds without a date, they say, are void. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To note the time of writing or executing; to express in an instrument the time of its execution; as, to date a letter, a bond, a deed, or a charter." {
+    }
+    
+    sense definition="To note or fix the time of, as of an event; to give the date of; as, to date the building of the pyramids." {
+      
+      example sentence="The letter is dated at Philadephia." {
+        citation source="G. T. Curtis."
+      }
+      
+      example sentence="You will be suprised, I don't question, to find among your correspondencies in foreign parts, a letter dated from Blois." {
+        citation source="Addison."
+      }
+      
+      example sentence="In the countries of his jornal seems to have been written; parts of it are dated from them." {
+        citation source="M. Arnold."
+      }
+    }
   }
-
-  phrase key="To bear date" {
-    definition "to have the date named on the face of it; -- said of a writing. Date \\Date\\, n. The fruit of the date palm; also, the date palm itself. Note: This fruit is somewhat in the shape of an olive, containing a soft pulp, sweet, esculent, and wholesome, and inclosing a hard kernel"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have beginning; to begin; to be dated or reckoned; – with from." {
+      
+      example sentence="The Batavian republic dates from the successes of the French arms." {
+        citation source="E. Everett."
+      }
+    }
   }
-
-  phrase key="Date palm" {
-    definition "or , the genus of palms which bear dates, of which common species is . See Illust"
-  }
-
-  phrase key="Date plum" {
-    definition "the fruit of several species of"
-  }
-
-  phrase key="Diospyros" {
-    definition "including the American and Japanese persimmons, and the European lotus ()"
-  }
-
-  phrase key="Date shell" {
-    definition "or , a bivalve shell, or its inhabitant, of the genus , and allied genera. See . Date \\Date\\, v. i. To have beginning; to begin; to be dated or reckoned; -- with from. The Batavian republic dates from the successes of the French arms. --E. Everett"
-  }
-
 }

@@ -1,21 +1,34 @@
 dictionary-entry headword="Conceited" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*ceit\"ed" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Endowed with fancy or imagination. He was . . . pleasantly conceited, and sharp of wit. --Knolles" {
-    }
-
-  }
-
+  pronunciation respelling="Con-ceit′ed" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Entertaining a flattering opinion of one's self; vain. If you think me too conceited Or to passion quickly heated. --Swift. Conceited of their own wit, science, and politeness. --Bentley" {
+    
+    sense definition="Endowed with fancy or imagination." {
+      
+      example sentence="He was . . . pleasantly conceited, and sharp of wit." {
+        citation source="Knolles."
+      }
     }
-
-    sense definition="Curiously contrived or designed; fanciful. [Obs.] A conceited chair to sleep in. --Evelyn. Syn: Vain; proud; opinionated; egotistical" {
+    
+    sense definition="Entertaining a flattering opinion of one’s self; vain." {
+      
+      example sentence="""
+If you think me too conceited
+ Or to passion quickly heated.
+""" {
+        citation source="Swift."
+      }
+      
+      example sentence="Conceited of their own wit, science, and politeness." {
+        citation source="Bentley."
+      }
     }
-
+    
+    sense definition="Curiously contrived or designed; fanciful." {
+      
+      example sentence="A conceited chair to sleep in." {
+        citation source="Evelyn."
+      }
+    }
   }
-
 }

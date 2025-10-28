@@ -1,14 +1,40 @@
 dictionary-entry headword="Lax" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Laxer}; superl. {Laxest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Lax , n. A looseness; diarrhea. Lax \\Lax\\, a. [L. laxus Cf" {
+  
+  etymology "[L. laxus Cf. Laches, Languish, Lease, transitive verb, Leash.]"
+  pronunciation respelling="(lăks)" language="en" script="Latn"
+  pronunciation respelling="(lăks′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Not tense, firm, or rigid; loose; slack; as, a lax bandage; lax fiber." {
+      
+      example sentence="The flesh of that sort of fish being lax and spongy." {
+        citation source="Ray."
+      }
     }
-
+    
+    sense definition="Not strict or stringent; not exact; loose; weak; vague; equivocal." {
+      
+      example sentence="The discipline was lax." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Society at that epoch was lenient, if not lax, in matters of the passions." {
+        citation source="J. A. Symonds."
+      }
+      
+      example sentence="The word “æternus” itself is sometimes of a lax signification." {
+        citation source="Jortin."
+      }
+    }
+    
+    sense definition="Having a looseness of the bowels; diarrheal." {
+    }
   }
-
-  phrase key="Laches" {
-    definition "Not tense, firm, or rigid; loose; slack; as, a lax bandage; lax fiber. The flesh of that sort of fish being lax and spongy. --Ray"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A looseness; diarrhea." {
+    }
   }
-
 }

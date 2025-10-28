@@ -1,29 +1,54 @@
 dictionary-entry headword="Skim" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Skim , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Skimmed"
+  
+  etymology "[Cf. Sw. skymma to darken. √158. See Scum.]"
+  pronunciation respelling="(skĭm)" language="en" script="Latn"
+  pronunciation respelling="(skĭmd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To clear (a liquid) from scum or substance floating or lying thereon, by means of a utensil that passes just beneath the surface; as, to skim milk; to skim broth." {
     }
-
+    
+    sense definition="To take off by skimming; as, to skim cream." {
+    }
+    
+    sense definition="To pass near the surface of; to brush the surface of; to glide swiftly along the surface of." {
+      
+      example sentence="Homer describes Mercury as flinging himself from the top of Olympus, and skimming the surface of the ocean." {
+        citation source="Hazlitt."
+      }
+    }
+    
+    sense definition="Fig.: To read or examine superficially and rapidly, in order to cull the principal facts or thoughts; as, to skim a book or a newspaper." {
+    }
   }
-
-  phrase key="Skimming" {
-    definition "] 158. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pass lightly; to glide along in an even, smooth course; to glide along near the surface." {
+      
+      example sentence="""
+Not so when swift Camilla scours the plain,
+ Flies o’er the unbending corn, and skims along the main.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To hasten along with superficial attention." {
+      
+      example sentence="They skim over a science in a very superficial survey." {
+        citation source="I. Watts."
+      }
+    }
+    
+    sense definition="To put on the finishing coat of plaster." {
+    }
   }
-
-  phrase key="Scum" {
-    definition "To clear (a liquid) from scum or substance floating or lying thereon, by means of a utensil that passes just beneath the surface; as, to skim milk; to skim broth"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Contraction of Skimming and Skimmed." {
+    }
   }
-
-  phrase key="Skim coat" {
-    definition "the final or finishing coat of plaster"
-  }
-
-  phrase key="Skim colter" {
-    definition "a colter for paring off the surface of land"
-  }
-
-  phrase key="Skim milk" {
-    definition "skimmed milk; milk from which the cream has been taken"
-  }
-
 }

@@ -1,21 +1,43 @@
 dictionary-entry headword="Tremble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Trem\"ble" region="General American"
-
-  etymology "imp. & p. p. {Trembled}; p. pr. & vb. n. {Trembling}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To shake involuntarily, as with fear, cold, or weakness; to quake; to quiver; to shiver; to shudder; -- said of a person or an animal. I tremble still with fear. --Shak. Frighted Turnus trembled as he spoke. --Dryden" {
+  
+  etymology "[F. trembler, fr. L. tremulus trembling, tremulous, fr. tremere to shake, tremble; akin to Gr. �, Lith. trimti. Cf. Tremulous, Tremor.]"
+  pronunciation respelling="Trem′ble" language="en" script="Latn"
+  pronunciation respelling="Trem′ble" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shake involuntarily, as with fear, cold, or weakness; to quake; to quiver; to shiver; to shudder; – said of a person or an animal." {
+      
+      example sentence="I tremble still with fear." {
+        citation source="Shak."
+      }
+      
+      example sentence="Frighted Turnus trembled as he spoke." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To totter; to shake; -- said of a thing. The Mount of Sinai, whose gray top Shall tremble. --Milton" {
+    
+    sense definition="To totter; to shake; – said of a thing." {
+      
+      example sentence="""
+The Mount of Sinai, whose gray top
+ Shall tremble.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To quaver or shake, as sound; to be tremulous; as the voice trembles." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To quaver or shake, as sound; to be tremulous; as the voice trembles. Tremble \\Trem\"ble\\, n. An involuntary shaking or quivering. I am all of a tremble when I think of it. --W. Black" {
+    
+    sense definition="An involuntary shaking or quivering." {
+      
+      example sentence="I am all of a tremble when I think of it." {
+        citation source="W. Black."
+      }
     }
-
   }
-
 }

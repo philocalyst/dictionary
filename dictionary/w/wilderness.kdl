@@ -1,21 +1,28 @@
 dictionary-entry headword="Wilderness" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wil\"der*ness" region="General American"
-
-  etymology "OE. wildernesse, wilderne,probably from AS. wildor a wild beast; cf. D. wildernis wilderness. See {Wilder}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="A tract of land, or a region, uncultivated and uninhabited by human beings, whether a forest or a wide, barren plain; a wild; a waste; a desert; a pathless waste of any kind. The wat'ry wilderness yields no supply. --Waller" {
+  
+  etymology "[OE. wildernesse, wilderne,probably from AS. wildor a wild beast; cf. D. wildernis wilderness. See Wilder, transitive verb]"
+  pronunciation respelling="Wil′der-ness" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A tract of land, or a region, uncultivated and uninhabited by human beings, whether a forest or a wide, barren plain; a wild; a waste; a desert; a pathless waste of any kind." {
+      
+      example sentence="The wat’ry wilderness yields no supply." {
+        citation source="Waller."
+      }
     }
-
-    sense definition="A disorderly or neglected place. --Cowper" {
+    
+    sense definition="A disorderly or neglected place." {
     }
-
+    
+    sense definition="Quality or state of being wild; wildness." {
+      
+      example sentence="""
+These paths and bowers doubt not but our joint hands.
+ Will keep from wilderness with ease.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Quality or state of being wild; wildness. [Obs.] These paths and bowers doubt not but our joint hands. Will keep from wilderness with ease. --Milton" {
-    }
-
-  }
-
 }

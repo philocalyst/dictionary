@@ -1,29 +1,68 @@
 dictionary-entry headword="Medium" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Me\"di*um" region="General American"
-
+  
+  etymology "[L. medium the middle, fr. medius middle. See Mid, and cf. Medius.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Me′di-um" language="en" script="Latn"
+  pronunciation respelling="Me′di-um" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Medium , n.; pl. L. , . . [L. medium the middle, fr. medius middle. See , and cf" {
-      cross-reference type="related term" target="Media"
-      cross-reference type="related term" target="Mediums"
-      cross-reference type="related term" target="Mid"
+    
+    sense definition="That which lies in the middle, or between other things; intervening body or quantity." {
     }
-
+    
+    sense definition="Middle place or degree; mean." {
+      
+      example sentence="The just medium . . . lies between pride and abjection." {
+        citation source="L’Estrange."
+      }
+    }
+    
+    sense definition="See Mean." {
+    }
+    
+    sense definition="The mean or middle term of a syllogism; that by which the extremes are brought into connection." {
+    }
+    
+    sense definition="A substance through which an effect is transmitted from one thing to another; as, air is the common medium of sound." {
+    }
+    
+    sense definition="The condition upon which any event or action occurs; necessary means of motion or action; that through or by which anything is accomplished, conveyed, or carried on;" {
+    }
+    
+    sense definition="in animal magnetism, spiritualism, etc., a person through whom the action of another being is said to be manifested and transmitted." {
+      
+      example sentence="Whether any other liquors, being made mediums, cause a diversity of sound from water, it may be tried." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+I must bring together
+ All these extremes; and must remove all mediums.
+""" {
+        citation source="Denham."
+      }
+    }
+    
+    sense definition="An average." {
+      
+      example sentence="A medium of six years of war, and six years of peace." {
+        citation source="Burke."
+      }
+    }
+    
+    sense definition="A trade name for printing and writing paper of certain sizes. See Paper." {
+    }
+    
+    sense definition="The liquid vehicle with which dry colors are ground and prepared for application." {
+      
+      label type="domain" value="Physics"
+    }
   }
-
-  phrase key="Medius" {
-    definition "That which lies in the middle, or between other things; intervening body or quantity. Hence, specifically: Middle place or degree; mean. The just medium . . . lies between pride and abjection. --L'Estrange. (b) See . (c) The mean or middle term of a syllogism; that by which the extremes are brought into connection"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Having a middle position or degree; mean; intermediate; medial; as, a horse of medium size; a decoction of medium strength." {
+    }
   }
-
-  phrase key="Circulating medium" {
-    definition "a current medium of exchange, whether coin, bank notes, or government notes"
-  }
-
-  phrase key="Ethereal medium" {
-    definition "the ether"
-  }
-
-  phrase key="Medium of exchange" {
-    definition "that which is used for effecting an exchange of commodities -- money or current representatives of money. Medium \\Me\"di*um\\, a. Having a middle position or degree; mean; intermediate; medial; as, a horse of medium size; a decoction of medium strength"
-  }
-
 }

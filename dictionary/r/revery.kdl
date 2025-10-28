@@ -1,18 +1,31 @@
 dictionary-entry headword="Revery" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rev\"er*ie" region="General American"
-
-  etymology "F. r['e"
-
+  
+  etymology "[F. réverie, fr. rêver to dream, rave, be light-headed. Cf. Rave.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Rev′er-ie" language="en" script="Latn"
+  pronunciation respelling="Rev′er-y" language="en" script="Latn"
+  pronunciation respelling="Rev′er-y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Reverie , Revery \\Rev\"er*y\\, n.; pl. . verie, fr. r[^e]ver to dream, rave, be light-headed. Cf" {
-      cross-reference type="related term" target="Reveries"
+    
+    sense definition="A loose or irregular train of thought occurring in musing or mediation; deep musing; daydream." {
+      
+      example sentence="When ideas float in our mind without any reflection or regard of the understanding, it is that which the French call revery, our language has scarce a name for it." {
+        citation source="Locke."
+      }
     }
-
+    
+    sense definition="An extravagant conceit of the fancy; a vision." {
+      
+      example sentence="There are infinite reveries and numberless extravagancies pass through both [wise and foolish minds]." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Rave" {
-    definition "A loose or irregular train of thought occurring in musing or mediation; deep musing; daydream. --Tennyson. When ideas float in our mind without any reflection or regard of the understanding, it is that which the French call revery, our language has scarce a name for it. --Locke"
-    example "Rapt in nameless reveries."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Same as Reverie." {
+    }
   }
-
 }

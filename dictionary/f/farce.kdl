@@ -1,28 +1,48 @@
 dictionary-entry headword="Farce" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. farce, from L. farsus (also sometimes farctus), p. p. pf farcire. See {Farce}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="Stuffing, or mixture of viands, like that used on dressing a fowl; forcemeat" {
-      label type="domain" value="Cookery"
+  
+  etymology "[F. Farcir, L. farcire; akin to Gr. �������� to fence in, stop up. Cf. Force to stuff, Diaphragm, Frequent, Farcy, Farse.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stuff with forcemeat; hence, to fill with mingled ingredients; to fill full; to stuff." {
+      
+      example sentence="The first principles of religion should not be farced with school points and private tenets." {
+        citation source="Bp. Sanderson."
+      }
+      
+      example sentence="His tippet was aye farsed full of knives." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="A low style of comedy; a dramatic composition marked by low humor, generally written with little regard to regularity or method, and abounding with ludicrous incidents and expressions. Farce is that in poetry which is in a picture: the persons and action of a farce are all unnatural, and the manners false. --Dryden" {
-      example "grotesque"
+    
+    sense definition="To render fat." {
+      
+      example sentence="If thou wouldst farce thy lean ribs." {
+        citation source="B. Jonson."
+      }
     }
-
-    sense definition="Ridiculous or empty show; as, a mere farce. --Pope. Farce \\Farce\\, v. t. [imp. & p. p. , p. pr. & vb. n" {
-      example "The farce of state."
-      cross-reference type="related term" target="Farced"
+    
+    sense definition="To swell out; to render pompous." {
+      
+      example sentence="Farcing his letter with fustian." {
+        citation source="Sandys."
+      }
     }
-
   }
-
-  phrase key="Farcing" {
-    definition "] [F. Farcir, L. farcire; akin to Gr. ???????? to fence in, stop up. Cf. to stuff"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Stuffing, or mixture of viands, like that used on dressing a fowl; forcemeat." {
+    }
+    
+    sense definition="A low style of comedy; a dramatic composition marked by low humor, generally written with little regard to regularity or method, and abounding with ludicrous incidents and expressions." {
+      
+      example sentence="Farce is that in poetry which “grotesque” is in a picture: the persons and action of a farce are all unnatural, and the manners false." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Ridiculous or empty show; as, a mere farce." {
+    }
   }
-
-  phrase key="Frequent" {
-    definition "To stuff with forcemeat; hence, to fill with mingled ingredients; to fill full; to stuff. The first principles of religion should not be farced with school points and private tenets. --Bp. Sanderson. His tippet was aye farsed full of knives. --Chaucer"
-  }
-
 }

@@ -1,25 +1,32 @@
 dictionary-entry headword="Sacrament" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sac\"ra*ment" region="General American"
-
-  etymology "L. sacramentum an oath, a sacred thing, a mystery, a sacrament, fr. sacrare to declare as sacred, sacer sacred: cf. F. sacrement. See {Sacred}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The oath of allegiance taken by Roman soldiers; hence, a sacred ceremony used to impress an obligation; a solemn oath-taking; an oath. [Obs.] I'll take the sacrament on't. --Shak" {
-    }
-
-    sense definition="The pledge or token of an oath or solemn covenant; a sacred thing; a mystery. [Obs.] God sometimes sent a light of fire, and pillar of a cloud . . . and the sacrament of a rainbow, to guide his people through their portion of sorrows. --Jer. Taylor" {
-    }
-
-  }
-
+  
+  etymology "[L. sacramentum an oath, a sacred thing, a mystery, a sacrament, fr. sacrare to declare as sacred, sacer sacred: cf. F. sacrement. See Sacred.]"
+  pronunciation respelling="Sac′ra-ment" language="en" script="Latn"
+  pronunciation respelling="Sac′ra-ment" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One of the solemn religious ordinances enjoined by Christ, the head of the Christian church, to be observed by his followers; hence, specifically, the eucharist; the Lord's Supper. Syn: , . Usage: Protestants apply the term sacrament to baptism and the Lord's Supper, especially the latter. The R. Cath. and Greek churches have five other sacraments, viz., confirmation, penance, holy orders, matrimony, and extreme unction. As sacrament denotes an oath or vow, the word has been applied by way of emphasis to the Lord's Supper, where the most sacred vows are renewed by the Christian in commemorating the death of his Redeemer. Eucharist denotes the giving of thanks; and this term also has been applied to the same ordinance, as expressing the grateful remembrance of Christ's sufferings and death. --Jer. Taylor. Sacrament \\Sac\"ra*ment\\, v. t. To bind by an oath. [Obs.] --Laud" {
-      label type="domain" value="Theol"
-      example "Some receive the sacrament as a means to procure great graces and blessings; others as an eucharist and an office of thanksgiving for what they have received."
-      cross-reference type="related term" target="Sacrament"
-      cross-reference type="related term" target="Eucharist"
+    
+    sense definition="The oath of allegiance taken by Roman soldiers; hence, a sacred ceremony used to impress an obligation; a solemn oath-taking; an oath." {
+      
+      example sentence="I’ll take the sacrament on't." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The pledge or token of an oath or solemn covenant; a sacred thing; a mystery." {
+      
+      example sentence="God sometimes sent a light of fire, and pillar of a cloud . . . and the sacrament of a rainbow, to guide his people through their portion of sorrows." {
+        citation source="Jer. Taylor."
+      }
+    }
+    
+    sense definition="One of the solemn religious ordinances enjoined by Christ, the head of the Christian church, to be observed by his followers; hence, specifically, the eucharist; the Lord's Supper." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To bind by an oath." {
+    }
+  }
 }

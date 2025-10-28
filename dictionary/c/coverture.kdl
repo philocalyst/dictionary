@@ -1,21 +1,26 @@
 dictionary-entry headword="Coverture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cov\"er*ture" region="General American"
-
-  etymology "OF. coverture,F. couverture."
-
+  
+  etymology "[OF. coverture,F.couverture.]"
+  pronunciation respelling="(k?v′?r-t?r; 135)" language="en" script="Latn"
+  pronunciation respelling="Cov′er-ture " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Covering; shelter; defense; hiding. Protected by walls or other like coverture. --Woodward. Beatrice, who even now Is couched in the woodbine coverture. --Shak" {
+    
+    sense definition="Covering; shelter; defense; hiding." {
+      
+      example sentence="Protected by walls or other like coverture." {
+        citation source="Woodward."
+      }
+      
+      example sentence="""
+Beatrice, who even now
+ Is couched in the woodbine coverture.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The condition of a woman during marriage, because she is considered under the cover, influence, power, and protection of her husband, and therefore called a , or" {
-      label type="domain" value="Law"
-      cross-reference type="related term" target="feme covert"
-      cross-reference type="related term" target="femme couverte"
+    
+    sense definition="The condition of a woman during marriage, because she is considered under the cover, influence, power, and protection of her husband, and therefore called a feme covert, or femme couverte." {
     }
-
   }
-
 }

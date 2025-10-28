@@ -1,27 +1,42 @@
 dictionary-entry headword="Lucern" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lu\"cern" region="General American"
-
-  etymology "Etymology uncertain."
-
-  part-of-speech pos="adjective" {
-    sense definition="A sort of hunting dog; -- perhaps from Lucerne, in Switzerland. My lucerns, too, or dogs inured to hunt Beasts of most rapine. --Chapman" {
-    }
-
-  }
-
+  
+  etymology "[Etymology uncertain.]"
+  pronunciation respelling="Lu′cern" language="en" script="Latn"
+  pronunciation respelling="Lu′cern" language="en" script="Latn"
+  pronunciation respelling="Lu′cern" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An animal whose fur was formerly much in request (by some supposed to be the lynx). [Written also and" {
-      cross-reference type="related term" target="lusern"
+    
+    sense definition="A sort of hunting dog; – perhaps from Lucerne, in Switzerland." {
+      
+      example sentence="""
+My lucerns, too, or dogs inured to hunt
+ Beasts of most rapine.
+""" {
+        citation source="Chapman."
+      }
     }
-
+    
+    sense definition="An animal whose fur was formerly much in request (by some supposed to be the lynx)." {
+      
+      example sentence="""
+The polecat, mastern, and the richskinned lucern
+ I know to chase.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  phrase key="luzern" {
-    definition "] The polecat, mastern, and the richskinned lucern I know to chase. --Beau. & Fl. Lucern \\Lu\"cern\\, n. A leguminous plant (), having bluish purple cloverlike flowers, cultivated for fodder; -- called also"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A leguminous plant (Medicago sativa), having bluish purple cloverlike flowers, cultivated for fodder; – called also alfalfa." {
+    }
   }
-
-  phrase key="alfalfa" {
-    definition "Lucern \\Lu\"cern\\, n. [L. lucerna.] A lamp. [Obs.] --Lydgate"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A lamp." {
+    }
   }
-
 }

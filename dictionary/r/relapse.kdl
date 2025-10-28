@@ -1,14 +1,44 @@
 dictionary-entry headword="Relapse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*lapse\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Relapse , n. [For sense 2 cf. F. relaps. See" {
+  
+  etymology "[L. relapsus, p. p. of relabi to slip back, to relapse; pref. re- re- + labi to fall, slip, slide. See Lapse.]"
+  pronunciation respelling="(r?-l?ps′)" language="en" script="Latn"
+  pronunciation respelling="(-l?pst′)" language="en" script="Latn"
+  pronunciation respelling="Re-lapse′ " language="en" script="Latn"
+  pronunciation respelling="Re-lapse′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To slip or slide back, in a literal sense; to turn back." {
     }
-
+    
+    sense definition="To slide or turn back into a former state or practice; to fall back from some condition attained; – generally in a bad sense, as from a state of convalescence or amended condition; as, to relapse into a stupor, into vice, or into barbarism; – sometimes in a good sense; as, to relapse into slumber after being disturbed." {
+      
+      example sentence="That task performed, [preachers] relapse into themselves." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="To fall from Christian faith into paganism, heresy, or unbelief; to backslide." {
+      
+      example sentence="They enter into the justified state, and so continue all along, unless they relapse." {
+        citation source="Waterland."
+      }
+    }
   }
-
-  phrase key="Relapse" {
-    definition "A sliding or falling back, especially into a former bad state, either of body or morals; backsliding; the state of having fallen back. Alas! from what high hope to what relapse Unlooked for are we fallen! --Milton"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A sliding or falling back, especially into a former bad state, either of body or morals; backsliding; the state of having fallen back." {
+      
+      example sentence="""
+Alas! from what high hope to what relapse
+ Unlooked for are we fallen!
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="One who has relapsed, or fallen back, into error; a backslider; specifically, one who, after recanting error, returns to it again." {
+    }
   }
-
 }

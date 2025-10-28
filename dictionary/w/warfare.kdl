@@ -1,18 +1,36 @@
 dictionary-entry headword="Warfare" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="War\"fare`" region="General American"
-
-  etymology "War + OE. fare a journey, a passage, course, AS. faru. See {Fare}, n."
-
+  
+  etymology "[War + OE. fare a journey, a passage, course, AS. faru. See Fare, noun]"
+  pronunciation respelling="War′fareˊ" language="en" script="Latn"
+  pronunciation respelling="War′fareˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Military service; military life; contest carried on by enemies; hostilities; war. The Philistines gathered their armies together for warfare, to fight with Israel. --I Sam. xxviii. 1. This day from battle rest; Faithful hath been your warfare. --Milton" {
+    
+    sense definition="Military service; military life; contest carried on by enemies; hostilities; war." {
+      
+      example sentence="The Philistines gathered their armies together for warfare, to fight with Israel." {
+        citation source="I Sam. xxviii. 1."
+      }
+      
+      example sentence="""
+This day from battle rest;
+ Faithful hath been your warfare.
+""" {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Contest; struggle. The weapons of our warfare are not carnal. --2 Cor. x. 4. Warfare \\War\"fare`\\, v. i. To lead a military life; to carry on continual wars. --Camden" {
+    
+    sense definition="Contest; struggle." {
+      
+      example sentence="The weapons of our warfare are not carnal." {
+        citation source="2 Cor. x. 4."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lead a military life; to carry on continual wars." {
+    }
+  }
 }

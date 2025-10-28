@@ -1,25 +1,33 @@
 dictionary-entry headword="Knife" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. knif, AS. cn[=i"
-
-  part-of-speech pos="adjective" {
-    sense definition="An instrument consisting of a thin blade, usually of steel and having a sharp edge for cutting, fastened to a handle, but of many different forms and names for different uses; as, table knife, drawing knife, putty knife, pallet knife, pocketknife, penknife, chopping knife, etc" {
+  
+  etymology "[OE. knif, AS. cnīf; akin to D. knijf, Icel. knīfr, Sw. knif, Dan. kniv.]"
+  pronunciation respelling="(nīf)" language="en" script="Latn"
+  pronunciation respelling="(nīvz)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An instrument consisting of a thin blade, usually of steel and having a sharp edge for cutting, fastened to a handle, but of many different forms and names for different uses; as, table knife, drawing knife, putty knife, pallet knife, pocketknife, penknife, chopping knife, etc.." {
     }
-
-    sense definition="A sword or dagger. The coward conquest of a wretch's knife. --Shak" {
+    
+    sense definition="A sword or dagger." {
+      
+      example sentence="The coward conquest of a wretch’s knife." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Knife grass" {
-    definition "a tropical American sedge (), having leaves with a very sharp and hard edge, like a knife"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To prune with the knife." {
+    }
+    
+    sense definition="To cut or stab with a knife." {
+    }
+    
+    sense definition="Fig.: To stab in the back; to try to defeat by underhand means, esp. in politics; to vote or work secretly against (a candidate of one's own party)." {
+    }
   }
-
-  phrase key="War to the knife" {
-    definition "mortal combat; a conflict carried to the last extremity. Knife \\Knife\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Knifing" {
-    definition "To prune with the knife"
-  }
-
 }

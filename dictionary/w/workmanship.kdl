@@ -1,16 +1,34 @@
 dictionary-entry headword="Workmanship" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Work\"man*ship" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The art or skill of a workman; the execution or manner of making anything. Due reward For her praiseworthy workmanship to yield. --Spenser. Beauty is nature's brag, and must be shown . . . Where most may wonder at the workmanship. --Milton" {
-    }
-
-  }
-
+  pronunciation respelling="Work′man-ship" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is effected, made, or produced; manufacture, something made by manual labor. Not any skilled in workmanship embossed. --Spenser. By how much Adam exceeded all men in perfection, by being the immediate workmanship of God. --Sir W. Raleigh" {
+    
+    sense definition="The art or skill of a workman; the execution or manner of making anything." {
+      
+      example sentence="""
+Due reward
+ For her praiseworthy workmanship to yield.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Beauty is nature’s brag, and must be shown . . . 
+ Where most may wonder at the workmanship.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="That which is effected, made, or produced; manufacture, something made by manual labor." {
+      
+      example sentence="Not any skilled in workmanship embossed." {
+        citation source="Spenser."
+      }
+      
+      example sentence="By how much Adam exceeded all men in perfection, by being the immediate workmanship of God." {
+        citation source="Sir W. Raleigh."
+      }
+    }
   }
-
 }

@@ -1,27 +1,39 @@
 dictionary-entry headword="Athwart" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*thwart\"" region="General American"
-
-  etymology "Pref. a- + thwart."
-
-  part-of-speech pos="noun" {
-    sense definition="Across; from side to side of. Athwart the thicket lone. --Tennyson" {
+  
+  etymology "[Pref. a- + thwart.]"
+  pronunciation respelling="A-thwart′" language="en" script="Latn"
+  pronunciation respelling="A-thwart′" language="en" script="Latn"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="Across; from side to side of." {
+      
+      example sentence="Athwart the thicket lone." {
+        citation source="Tennyson."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Across the direction or course of; as, a fleet standing athwart our course" {
-      label type="domain" value="Nautical"
+    
+    sense definition="Across the direction or course of; as, a fleet standing athwart our course." {
     }
-
   }
-
-  phrase key="Athwart hawse" {
-    definition "across the stem of another vessel, whether in contact or at a small distance"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Across, especially in an oblique direction; sidewise; obliquely." {
+      
+      example sentence="Sometimes athwart, sometimes he strook him straight." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Across the course; so as to thwart; perversely." {
+      
+      example sentence="""
+All athwart there came
+ A post from Wales loaden with heavy news.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Athwart ships" {
-    definition "Across, especially in an oblique direction; sidewise; obliquely. Sometimes athwart, sometimes he strook him straight. --Spenser"
-  }
-
 }

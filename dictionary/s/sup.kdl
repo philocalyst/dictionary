@@ -1,15 +1,48 @@
 dictionary-entry headword="Sup" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Supper}."
-
-  part-of-speech pos="noun" {
-    sense definition="Sup , n. A small mouthful, as of liquor or broth; a little taken with the lips; a sip. Tom Thumb had got a little sup. --Drayton. Sup \\Sup\\, v. i. To eat the evening meal; to take supper. I do entreat that we may sup together. --? Sup \\Sup\\, v. t. To treat with supper. [Obs.] Sup them well and look unto them all. --Shak. Sup \\Sup\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Supped"
+  
+  etymology "[OE. soupen to drink, AS. sūpan; akin to D. zuipen, G. saufen, OHG. sūfan, Icel. sūpa, Sw. supa, Dan. söbe. Cf. Sip, Sop, Soup, Supper.]"
+  pronunciation respelling="(sŭp)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take into the mouth with the lips, as a liquid; to take or drink by a little at a time; to sip." {
+      
+      example sentence="""
+There I’ll sup
+ Balm and nectar in my cup.
+""" {
+        citation source="Crashaw."
+      }
     }
-
   }
-
-  phrase key="Supping" {
-    definition "] be. Cf. , , , .] To take into the mouth with the lips, as a liquid; to take or drink by a little at a time; to sip. There I'll sup Balm and nectar in my cup. --Crashaw"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small mouthful, as of liquor or broth; a little taken with the lips; a sip." {
+      
+      example sentence="Tom Thumb had got a little sup." {
+        citation source="Drayton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To eat the evening meal; to take supper." {
+      
+      example sentence="I do entreat that we may sup together." {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To treat with supper." {
+      
+      example sentence="Sup them well and look unto them all." {
+        citation source="Shak."
+      }
+    }
+  }
 }

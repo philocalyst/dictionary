@@ -1,24 +1,72 @@
 dictionary-entry headword="Gentle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gen\"tle" region="General American"
-
-  etymology "Compar. {Gentler}; superl. {Gentlest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Gentle , a. [OE. gentil, F. gentil noble, pretty, graceful, fr. L. gentilis of the same clan or race, fr. gens, gentis, tribe, clan, race, orig. that which belongs together by birth, fr. the root of genere, gignere, to beget; hence gentle, properly, of birth or family, that is, of good or noble birth. See , and cf" {
-      cross-reference type="related term" target="Gender"
-      cross-reference type="related term" target="Genteel"
-      cross-reference type="related term" target="Gentil"
-      cross-reference type="related term" target="Gentile"
+  
+  etymology "[OE. gentil, F. gentil noble, pretty, graceful, fr. L. gentilis of the same clan or race, fr. gens, gentis, tribe, clan, race, orig. that which belongs together by birth, fr. the root of genere, gignere, to beget; hence gentle, properly, of birth or family, that is, of good or noble birth. See Gender, and cf. Genteel, Gentil, Gentile, Gentoo, Jaunty.]"
+  pronunciation respelling="Gen′tle" language="en" script="Latn"
+  pronunciation respelling="Gen′tle" language="en" script="Latn"
+  pronunciation respelling="Gent′le" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Well-born; of a good family or respectable birth, though not noble." {
+      
+      example sentence="British society is divided into nobility, gentry, and yeomanry, and families are either noble, gentle, or simple." {
+        citation source="Johnson’s Cyc."
+      }
+      
+      example sentence="The studies wherein our noble and gentle youth ought to bestow their time." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Quiet and refined in manners; not rough, harsh, or stern; mild; meek; bland; amiable; tender; as, a gentle nature, temper, or disposition; a gentle manner; a gentle address; a gentle voice." {
+    }
+    
+    sense definition="A compellative of respect, consideration, or conciliation; as, gentle reader." {
+    }
+    
+    sense definition="Not wild, turbulent, or refractory; quiet and docile; tame; peaceable; as, a gentle horse." {
+    }
+    
+    sense definition="Soft; not violent or rough; not strong, loud, or disturbing; easy; soothing; pacific; as, a gentle touch; a gentle gallop ." {
+      
+      example sentence="O sleep! it is a gentle thing." {
+        citation source="Coleridge."
+      }
+    }
   }
-
-  phrase key="Gentoo" {
-    definition "Well-born; of a good family or respectable birth, though not noble. British society is divided into nobility, gentry, and yeomanry, and families are either noble, gentle, or simple. --Johnson's Cyc. The studies wherein our noble and gentle youth ought to bestow their time. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One well born; a gentleman." {
+      
+      example sentence="Gentles, methinks you frown." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A trained falcon. See Falcon-gentil." {
+    }
+    
+    sense definition="A dipterous larva used as fish bait." {
+    }
   }
-
-  phrase key="The gentle craft" {
-    definition "One well born; a gentleman. Gentles, methinks you frown. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make genteel; to raise from the vulgar; to ennoble." {
+    }
+    
+    sense definition="To make smooth, cozy, or agreeable." {
+      
+      example sentence="""
+To gentle life's descent,
+ We shut our eyes, and think it is a plain.
+""" {
+        citation source="Young."
+      }
+    }
+    
+    sense definition="To make kind and docile, as a horse." {
+    }
   }
-
 }

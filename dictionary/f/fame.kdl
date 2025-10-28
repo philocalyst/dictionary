@@ -1,17 +1,42 @@
 dictionary-entry headword="Fame" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OF. fame, L. fama, fr. fari to speak, akin to Gr. ���� a saying, report, φάναι to speak. See Ban, and cf. Fable, Fate, Euphony, Blame.]"
+  pronunciation respelling="(fām)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fame , n. [OF. fame, L. fama, fr. fari to speak, akin to Gr. ???? a saying, report, ????? to speak. See , and cf" {
-      cross-reference type="related term" target="Ban"
+    
+    sense definition="Public report or rumor." {
+      
+      example sentence="The fame thereof was heard in Pharaoh’s house." {
+        citation source="Gen. xlv. 16."
+      }
     }
-
+    
+    sense definition="Report or opinion generally diffused; renown; public estimation; celebrity, either favorable or unfavorable; as, the fame of Washington." {
+      
+      example sentence="I find thou art no less than fame hath bruited." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Fable" {
-    definition "Public report or rumor. The fame thereof was heard in Pharaoh's house. --Gen. xlv"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To report widely or honorably." {
+      
+      example sentence="""
+The field where thou art famed
+ To have wrought such wonders.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To make famous or renowned." {
+      
+      example sentence="Those Hesperian gardens famed of old." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Faming" {
-    definition "To report widely or honorably. The field where thou art famed To have wrought such wonders. --Milton"
-  }
-
 }

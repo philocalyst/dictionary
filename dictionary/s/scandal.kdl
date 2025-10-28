@@ -1,16 +1,57 @@
 dictionary-entry headword="Scandal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Scan\"dal" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="To treat opprobriously; to defame; to asperse; to traduce; to slander. I do fawn on men and hug them hard And after scandal them. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[F. scandale, fr. L. scandalum, Gr. �, a snare laid for an enemy, a stumbling block, offense, scandal: cf. OE. scandle, OF. escandle. See Slander.]"
+  pronunciation respelling="Scan′dal" language="en" script="Latn"
+  pronunciation respelling="Scan′dal" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To scandalize; to offend. [Obs.] --Bp. Story. Syn: To defame; traduce; reproach; slander; calumniate; asperse; vilify; disgrace" {
+    
+    sense definition="Offense caused or experienced; reproach or reprobation called forth by what is regarded as wrong, criminal, heinous, or flagrant: opprobrium or disgrace." {
+      
+      example sentence="""
+O, what a scandal is it to our crown,
+ That two such noble peers as ye should jar!
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+[I] have brought scandal
+ To Israel, diffidence of God, and doubt
+ In feeble hearts.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Reproachful aspersion; opprobrious censure; defamatory talk, uttered heedlessly or maliciously." {
+      
+      example sentence="You must not put another scandal on him." {
+        citation source="Shak."
+      }
+      
+      example sentence="My known virtue is from scandal free." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Anything alleged in pleading which is impertinent, and is reproachful to any person, or which derogates from the dignity of the court, or is contrary to good manners." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To treat opprobriously; to defame; to asperse; to traduce; to slander." {
+      
+      example sentence="""
+I do fawn on men and hug them hard
+ And after scandal them.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To scandalize; to offend." {
+    }
+  }
 }

@@ -1,51 +1,58 @@
-dictionary-entry headword="Canon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Can\"on" region="General American"
-
+dictionary-entry headword="canon" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. canon, canoun, AS. canon rule (cf. F. canon, LL. canon, and, for sense 7, F. chanoine, LL. canonicus), fr. L. canon a measuring line, rule, model, fr. Gr. κανών rule, rod, fr. κάνη, κάννη, reed. See Cane, and cf. Canonical.]"
+  pronunciation respelling="(kăn′ŭn)" language="en" script="Latn"
+  pronunciation respelling="can′on " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Canon , n. [OE. canon, canoun, AS. canon rule (cf. F. canon, LL. canon, and, for sense 7, F. chanoine, LL. canonicus), fr. L. canon a measuring line, rule, model, fr. Gr. ? rule, rod, fr. ?, ?, red. See , and cf" {
-      cross-reference type="related term" target="Cane"
+    
+    sense definition="A law or rule." {
+      
+      example sentence="""
+Or that the Everlasting had not fixed
+ His canon ’gainst self-slaughter.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A law, or rule of doctrine or discipline, enacted by a council and confirmed by the pope or the sovereign; a decision, regulation, code, or constitution made by ecclesiastical authority." {
+      
+      example sentence="Various canons which were made in councils held in the second centry." {
+        citation source="Hook."
+      }
+    }
   }
-
-  phrase key="Canonical" {
-    definition "A law or rule. Or that the Everlasting had not fixed His canon 'gainst self-slaughter. --Shak"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="In monasteries, a book containing the rules of a religious order." {
+    }
+    
+    sense definition="A catalogue of saints acknowledged and canonized in the Roman Catholic Church." {
+    }
+    
+    sense definition="A member of a cathedral chapter; a person who possesses a prebend in a cathedral or collegiate church." {
+    }
+    
+    sense definition="A musical composition in which the voices begin one after another, at regular intervals, successively taking up the same subject. It either winds up with a coda (tailpiece), or, as each voice finishes, commences anew, thus forming a perpetual fugue or round. It is the strictest form of imitation. See Imitation." {
+    }
+    
+    sense definition="The largest size of type having a specific name; – so called from having been used for printing the canons of the church." {
+    }
+    
+    sense definition="The part of a bell by which it is suspended; – called also ear and shank." {
+    }
+    
+    sense definition="See Carom." {
+      
+      label type="domain" value="R. C. Ch."
+      
+      label type="domain" value="Ch. of Eng."
+      
+      label type="domain" value="R. C. Ch."
+      
+      label type="domain" value="R. C. Ch."
+    }
   }
-
-  phrase key="Apostolical canons" {
-    definition "See under"
-  }
-
-  phrase key="Augustinian canons" {
-    definition "See under"
-  }
-
-  phrase key="Canon capitular" {
-    definition "a resident member of a cathedral chapter (during a part or the whole of the year)"
-  }
-
-  phrase key="Canon law" {
-    definition "See under"
-  }
-
-  phrase key="Canon of the Mass" {
-    definition "that part of the mass, following the Sanctus, which never changes"
-  }
-
-  phrase key="Honorary canon" {
-    definition "a canon who neither lived in a monastery, nor kept the canonical hours"
-  }
-
-  phrase key="Minor canon" {
-    definition "(Ch. of Eng.), one who has been admitted to a chapter, but has not yet received a prebend"
-  }
-
-  phrase key="Regular canon" {
-    definition "one who lived in a conventual community and follower the rule of St. Austin; a Black canon"
-  }
-
-  phrase key="Secular canon" {
-    definition "one who did not live in a monastery, but kept the hours. Canon \\Ca*on\"\\, n. [Sp., a tube or hollow, fr. ca[~n]a reed, fr. L. canna. See .] A deep gorge, ravine, or gulch, between high and steep banks, worn by water courses. [Mexico & Western U. S.]"
-  }
-
 }

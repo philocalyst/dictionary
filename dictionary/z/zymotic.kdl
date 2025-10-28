@@ -1,24 +1,17 @@
 dictionary-entry headword="Zymotic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Zy*mot\"ic" region="General American"
-
-  etymology "Gr. ? causing to ferment, fr. ? to ferment, ? ferment, leaven."
-
-  part-of-speech pos="noun" {
-    sense definition="Of, pertaining to, or caused by, fermentation" {
-    }
-
-  }
-
+  
+  etymology "[Gr. ζυμωτικόσ causing to ferment, fr. ζυμοῦν to ferment, ζύμη ferment, leaven.]"
+  pronunciation respelling="(zī̍-mŏt′ĭk)" language="en" script="Latn"
+  pronunciation respelling="Zy-mot′ic " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Designating, or pertaining to, a certain class of diseases. See , below" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Zymotic disease"
+    
+    sense definition="Of, pertaining to, or caused by, fermentation." {
     }
-
+    
+    sense definition="Designating, or pertaining to, a certain class of diseases. See Zymotic disease, below." {
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Zymotic disease" {
-    definition "any epidemic, endemic, contagious, or sporadic affection which is produced by some morbific principle or organism acting on the system like a ferment"
-  }
-
 }

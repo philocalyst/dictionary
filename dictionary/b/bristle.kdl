@@ -1,38 +1,61 @@
 dictionary-entry headword="Bristle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bris\"tle" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A short, stiff, coarse hair, as on the back of swine" {
-    }
-
-    sense definition="A stiff, sharp, roundish hair. --Gray. Bristle \\Bris\"tle\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Bristled"
-      cross-reference type="related term" target="Bristling"
-    }
-
-    sense definition="To fix a bristle to; as, to bristle a thread. Bristle \\Bris\"tle\\, v. i" {
-    }
-
-  }
-
+  
+  etymology "[OE. bristel, brustel, AS. bristl, byrst; akin to D. borstel, OHG. burst, G. borste, Icel. burst, Sw. borst, and to Skr. bhṛshti edge, point, and prob, L. fastigium extremity, Gr. ἄφλαστον stern of a ship, and E. brush, burr, perh. to brad. √96.]"
+  pronunciation respelling="(brĭs′s’l)" language="en" script="Latn"
+  pronunciation respelling="Bris′tle " language="en" script="Latn"
+  pronunciation respelling="Bris′tle" language="en" script="Latn"
+  pronunciation respelling="Bris′tle" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To erect the bristles of; to cause to stand up, as the bristles of an angry hog; -- sometimes with up. Now for the bare-picked bone of majesty Doth dogged war bristle his angry crest. --Shak. Boy, bristle thy courage up. --Shak" {
+    
+    sense definition="A short, stiff, coarse hair, as on the back of swine." {
     }
-
-    sense definition="To rise or stand erect, like bristles. His hair did bristle upon his head. --Sir W. Scott" {
+    
+    sense definition="A stiff, sharp, roundish hair." {
     }
-
-    sense definition="To appear as if covered with bristles; to have standing, thick and erect, like bristles. The hill of La Haye Sainte bristling with ten thousand bayonets. --Thackeray. Ports bristling with thousands of masts. --Macaulay" {
-    }
-
-    sense definition="To show defiance or indignation" {
-    }
-
   }
-
-  phrase key="To bristle up" {
-    definition "to show anger or defiance"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To erect the bristles of; to cause to stand up, as the bristles of an angry hog; – sometimes with up." {
+      
+      example sentence="""
+Now for the bare-picked bone of majesty
+ Doth dogged war bristle his angry crest.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Boy, bristle thy courage up." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To fix a bristle to; as, to bristle a thread." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To rise or stand erect, like bristles." {
+      
+      example sentence="His hair did bristle upon his head." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To appear as if covered with bristles; to have standing, thick and erect, like bristles." {
+      
+      example sentence="The hill of La Haye Sainte bristling with ten thousand bayonets." {
+        citation source="Thackeray."
+      }
+      
+      example sentence="Ports bristling with thousands of masts." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="To show defiance or indignation." {
+    }
+  }
 }

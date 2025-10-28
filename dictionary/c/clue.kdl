@@ -1,27 +1,56 @@
 dictionary-entry headword="Clue" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A ball of thread, yarn, or cord; also, The thread itself. Untwisting his deceitful clew. --Spenser" {
+  
+  etymology "[OE. clewe, clowe, clue, AS. cleowen, cliwen, clywe ball of thread; akin to D. kluwen, OHG. chliwa, chliuwa, G. dim. kleuel, knäuel, and perch. to L. gluma hull, husk, Skr. glaus sort of ball or tumor. Perch. akin to E. claw. √26. Cf. Knawel.]"
+  pronunciation respelling="(klū)" language="en" script="Latn"
+  pronunciation respelling="(klū)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A ball of thread, yarn, or cord; also, The thread itself." {
+      
+      example sentence="Untwisting his deceitful clew." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="That which guides or directs one in anything of a doubtful or intricate nature; that which gives a hint in the solution of a mystery. The clew, without which it was perilous to enter the vast and intricate maze of countinental politics, was in his hands. --Macaulay" {
+    
+    sense definition="That which guides or directs one in anything of a doubtful or intricate nature; that which gives a hint in the solution of a mystery." {
+      
+      example sentence="The clew, without which it was perilous to enter the vast and intricate maze of countinental politics, was in his hands." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="A lower corner of a square sail, or the after corner of a fore-and-aft sail. (b.) A loop and thimbles at the corner of a sail. (c.) A combination of lines or nettles by which a hammock is suspended" {
-      label type="domain" value="Nautical"
+    
+    sense definition="A lower corner of a square sail, or the after corner of a fore-and-aft sail." {
     }
-
+    
+    sense definition="A loop and thimbles at the corner of a sail." {
+    }
+    
+    sense definition="A combination of lines or nettles by which a hammock is suspended." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Clew garnet" {
-    definition "one of the ropes by which the clews of the courses of square-rigged vessels are drawn up to the lower yards"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A ball of thread; a thread or other means of guidance. Same as Clew." {
+      
+      example sentence="You have wound a goodly clue." {
+        citation source="Shak."
+      }
+      
+      example sentence="This clue once found unravels all the rest." {
+        citation source="Pope."
+      }
+      
+      example sentence="Serve as clues to guide us into further knowledge." {
+        citation source="Locke."
+      }
+    }
   }
-
-  phrase key="Clew line" {
-    definition "a rope by which a clew of one of the smaller square sails, as topsail, topgallant sail, or royal, is run up to its yard"
-  }
-
-  phrase key="Clew-line block" {
-    definition "The block through which a clew line reeves. See Illust. of"
-  }
-
 }

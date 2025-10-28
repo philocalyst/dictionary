@@ -1,33 +1,78 @@
 dictionary-entry headword="Compose" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*pose\"" region="General American"
-
-  etymology "imp. & p. p. {Composed}; p. pr. & vb. n. {Composing}."
-
-  part-of-speech pos="noun" {
-    sense definition="To form by putting together two or more things or parts; to put together; to make up; to fashion. Zeal ought to be composed of the highest degrees of all pious affection. --Bp. Sprat" {
+  
+  etymology "[F. composer; com- + poser to place. The sense is that of L. componere, but the origin is different. See Pose, transitive verb]"
+  pronunciation respelling="(kŏm-pōz′)" language="en" script="Latn"
+  pronunciation respelling="Com-pose′ " language="en" script="Latn"
+  pronunciation respelling="Com-pose′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To form by putting together two or more things or parts; to put together; to make up; to fashion." {
+      
+      example sentence="Zeal ought to be composed of the highest degrees of all pious affection." {
+        citation source="Bp. Sprat."
+      }
     }
-
-    sense definition="To form the substance of, or part of the substance of; to constitute. Their borrowed gold composed The calf in Oreb. --Milton. A few useful things . . . compose their intellectual possessions. --I. Watts" {
+    
+    sense definition="To form the substance of, or part of the substance of; to constitute." {
+      
+      example sentence="""
+Their borrowed gold composed
+ The calf in Oreb.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="A few useful things . . . compose their intellectual possessions." {
+        citation source="I. Watts."
+      }
     }
-
-    sense definition="To free from agitation or disturbance; to tranquilize; to soothe; to calm; to quiet. Compose thy mind; Nor frauds are here contrived, nor force designed. --Dryden" {
+    
+    sense definition="To construct by mental labor; to design and execute, or put together, in a manner involving the adaptation of forms of expression to ideas, or to the laws of harmony or proportion; as, to compose a sentence, a sermon, a symphony, or a picture." {
+      
+      example sentence="""
+Let me compose
+ Something in verse as well as prose.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="The genius that composed such works as the “Standard” and “Last Supper”." {
+        citation source="B. R. Haydon."
+      }
     }
-
+    
+    sense definition="To dispose in proper form; to reduce to order; to put in proper state or condition; to adjust; to regulate." {
+      
+      example sentence="In a peaceful grave my corpse compose." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+How in safety best we may
+ Compose our present evils.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To free from agitation or disturbance; to tranquilize; to soothe; to calm; to quiet." {
+      
+      example sentence="""
+Compose thy mind;
+ Nor frauds are here contrived, nor force designed.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To arrange (types) in a composing stick in order for printing; to set (type)." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To construct by mental labor; to design and execute, or put together, in a manner involving the adaptation of forms of expression to ideas, or to the laws of harmony or proportion; as, to compose a sentence, a sermon, a symphony, or a picture. Let me compose Something in verse as well as prose. --Pope. The genius that composed such works as the and . --B. R. Haydon" {
-      example "Standard"
-      example "Last Supper"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To come to terms." {
     }
-
-    sense definition="To dispose in proper form; to reduce to order; to put in proper state or condition; to adjust; to regulate. In a peaceful grave my corpse compose. --Dryden. How in safety best we may Compose our present evils. --Milton" {
-    }
-
-    sense definition="To arrange (types) in a composing stick in order for printing; to set (type). Compose \\Com*pose\"\\, v. i. To come to terms. [Obs.] --Shak" {
-      label type="domain" value="Print"
-    }
-
   }
-
 }

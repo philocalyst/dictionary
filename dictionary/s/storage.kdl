@@ -1,23 +1,17 @@
 dictionary-entry headword="Storage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Stor\"age" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of depositing in a store or warehouse for safe keeping; also, the safe keeping of goods in a warehouse" {
-    }
-
-    sense definition="The price changed for keeping goods in a store" {
-    }
-
-  }
-
+  pronunciation respelling="Stor′age" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Space for the safe keeping of goods" {
+    
+    sense definition="The act of depositing in a store or warehouse for safe keeping; also, the safe keeping of goods in a warehouse." {
     }
-
+    
+    sense definition="Space for the safe keeping of goods." {
+    }
+    
+    sense definition="The price changed for keeping goods in a store." {
+      
+      label type="domain" value="Physics"
+    }
   }
-
-  phrase key="Storage battery" {
-    definition "See the Note under"
-  }
-
 }

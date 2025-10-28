@@ -1,80 +1,102 @@
 dictionary-entry headword="Tone" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F., fr. L. sensibilis, fr. sensus sense."
-
-  part-of-speech pos="adjective" {
-    sense definition="Quality, with respect to attendant feeling; the more or less variable complex of emotion accompanying and characterizing a sensation or a conceptual state; as, feeling tone; color tone" {
-      label type="domain" value="Physiol"
-    }
-
-    sense definition="Color quality proper; -- called also . Also, a gradation of color, either a hue, or a tint or shade. She was dressed in a soft cloth of a gray tone. --Sir G. Parker" {
-      cross-reference type="related term" target="hue"
-    }
-
-    sense definition="The condition of normal balance of a healthy plant in its relations to light, heat, and moisture. Tone \\Tone\\, n. [F. ton, L. tonus a sound, tone, fr. Gr. ? a stretching, straining, raising of the voice, pitch, accent, measure or meter, in pl., modes or keys differing in pitch; akin to ? to stretch or strain. See , and cf" {
-      label type="domain" value="Plant Physiol"
-      cross-reference type="related term" target="Thin"
-    }
-
-    sense definition="Hence: Liable to impression from without; easily affected; having nice perception or acute feeling; sensitive; also, readily moved or affected by natural agents; delicate; as, a sensible thermometer. --Shak" {
-      example "With affection wondrous sensible."
-    }
-
-    sense definition="Possessing or containing sense or reason; giftedwith, or characterized by, good or common sense; intelligent; wise. Now a sensible man, by and by a fool. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[F. ton, L. tonus a sound, tone, fr. Gr. τόνοσ a stretching, straining, raising of the voice, pitch, accent, measure or meter, in pl., modes or keys differing in pitch; akin to τείνειν to stretch or strain. See Thin, and cf. Monotonous, Thunder, Ton fashion, Tune.]"
+  pronunciation respelling="(tōn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Capable of being perceived by the senses; apprehensible through the bodily organs; hence, also, perceptible to the mind; making an impression upon the sense, reason, or understanding; ?????? heat; sensible resistance. Air is sensible to the touch by its motion. --Arbuthnot. The disgrace was more sensible than the pain. --Sir W. Temple. Any very sensible effect upon the prices of things. --A. Smith" {
+    
+    sense definition="Sound, or the character of a sound, or a sound considered as of this or that character; as, a low, high, loud, grave, acute, sweet, or harsh tone." {
+      
+      example sentence="[Harmony divine] smooths her charming tones." {
+        citation source="Milton."
+      }
+      
+      example sentence="Tones that with seraph hymns might blend." {
+        citation source="Keble."
+      }
     }
-
-    sense definition="Having the capacity of receiving impressions from external objects; capable of perceiving by the instrumentality of the proper organs; liable to be affected physsically or mentally; impressible. Would your cambric were sensible as your finger. --Shak" {
+    
+    sense definition="Accent, or inflection or modulation of the voice, as adapted to express emotion or passion." {
+      
+      example sentence="Eager his tone, and ardent were his eyes." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Perceiving or having perception, either by the senses or the mind; cognizant; perceiving so clearly as to be convinced; satisfied; persuaded. He [man] can not think at any time, waking or sleeping, without being sensible of it. --Locke. They are now sensible it would have been better to comply than to refuse. --Addison" {
+    
+    sense definition="A whining style of speaking; a kind of mournful or artificial strain of voice; an affected speaking with a measured rhythm ahd a regular rise and fall of the voice; as, children often read with a tone." {
     }
-
-    sense definition="Having moral perception; capable of being affected by moral good or evil" {
+    
+    sense definition="A sound considered as to pitch; as, the seven tones of the octave; she has good high tones." {
     }
-
+    
+    sense definition="The larger kind of interval between contiguous sounds in the diatonic scale, the smaller being called a semitone as, a whole tone too flat; raise it a tone." {
+    }
+    
+    sense definition="The peculiar quality of sound in any voice or instrument; as, a rich tone, a reedy tone." {
+    }
+    
+    sense definition="A mode or tune or plain chant; as, the Gregorian tones." {
+    }
+    
+    sense definition="That state of a body, or of any of its organs or parts, in which the animal functions are healthy and performed with due vigor." {
+    }
+    
+    sense definition="Tonicity; as, arterial tone." {
+    }
+    
+    sense definition="State of mind; temper; mood." {
+      
+      example sentence="The strange situation I am in and the melancholy state of public affairs, . . . drag the mind down . . . from a philosophical tone or temper, to the drudgery of private and public business." {
+        citation source="Bolingbroke."
+      }
+      
+      example sentence="Their tone was dissatisfied, almost menacing." {
+        citation source="W. C. Bryant."
+      }
+    }
+    
+    sense definition="Tenor; character; spirit; drift; as, the tone of his remarks was commendatory." {
+    }
+    
+    sense definition="General or prevailing character or style, as of morals, manners, or sentiment, in reference to a scale of high and low; as, a low tone of morals; a tone of elevated sentiment; a courtly tone of manners." {
+    }
+    
+    sense definition="The general effect of a picture produced by the combination of light and shade, together with color in the case of a painting; – commonly used in a favorable sense; as, this picture has tone." {
+    }
+    
+    sense definition="Quality, with respect to attendant feeling; the more or less variable complex of emotion accompanying and characterizing a sensation or a conceptual state; as, feeling tone; color tone." {
+    }
+    
+    sense definition="Color quality proper; – called also hue. Also, a gradation of color, either a hue, or a tint or shade." {
+      
+      example sentence="She was dressed in a soft cloth of a gray tone." {
+        citation source="Sir G. Parker."
+      }
+    }
+    
+    sense definition="The condition of normal balance of a healthy plant in its relations to light, heat, and moisture." {
+      
+      label type="domain" value="Mus."
+    }
   }
-
-  phrase key="Monotonous" {
-    definition "Sound, or the character of a sound, or a sound considered as of this or that character; as, a low, high, loud, grave, acute, sweet, or harsh tone. smooths her charming tones. --Milton. Tones that with seraph hymns might blend. --Keble"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To utter with an affected tone." {
+    }
   }
-
-  phrase key="Tone color" {
-    definition "see the Note under def. 4, above"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To bring, as a print, to a certain required shade of color, as by chemical treatment." {
+      
+      example sentence="Its thousand hues toned down harmoniusly." {
+        citation source="C. Kingsley."
+      }
+      
+      example sentence="The best method for the purpose in hand was to employ some one of a character and position suited to get possession of their confidence, and then use it to tone down their religious strictures." {
+        citation source="Palfrey."
+      }
+    }
   }
-
-  phrase key="Tone syllable" {
-    definition "an accented syllable. --M. Stuart. Tone \\Tone\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Toning" {
-    definition "To utter with an affected tone"
-  }
-
-  phrase key="Tune" {
-    definition "To bring, as a print, to a certain required shade of color, as by chemical treatment"
-  }
-
-  phrase key="To tone down" {
-    definition "To cause to give lower tone or sound; to give a lower tone to. (b) To modify, as color, by making it less brilliant or less crude; to modify, as a composition of color, by making it more harmonius. Its thousand hues toned down harmoniusly. --C. Kingsley. (c) Fig.: To moderate or relax; to diminish or weaken the striking characteristics of; to soften. The best method for the purpose in hand was to employ some one of a character and position suited to get possession of their confidence, and then use it to tone down their religious strictures. --Palfrey"
-  }
-
-  phrase key="To tone up" {
-    definition "to cause to give a higher tone or sound; to give a higher tone to; to make more intense; to heighten; to strengthen"
-  }
-
-  phrase key="Sensible note" {
-    definition "or , the major seventh note of any scale; -- so called because, being but a half step below the octave, or key tone, and naturally leading up to that, it makes the ear sensible of its approaching sound. Called also the"
-  }
-
-  phrase key="Sensible horizon" {
-    definition "See , n., 2. . Syn: Intelligent; wise. Usage: , . We call a man sensible whose judgments and conduct are marked and governed by sound judgment or good common semse. We call one intelligent who is quick and clear in his understanding, i. e., who discriminates readily and nicely in respect to difficult and important distinction. The sphere of the sensible man lies in matters of practical concern; of the intelligent man, in subjects of intellectual interest. --Addison. --Woodward"
-    example "I have been tired with accounts from sensible men, furnished with matters of fact which have happened within their own knowledge."
-    example "Trace out numerous footsteps . . . of a most wise and intelligent architect throughout all this stupendous fabric."
-  }
-
 }

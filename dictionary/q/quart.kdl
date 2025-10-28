@@ -1,21 +1,29 @@
 dictionary-entry headword="Quart" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. quart, n. masc., fr. L. quartus the fourth, akin to quattuor four. See Four, and cf. 2d Carte, Quarto.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Quart , n. [F. quart, n. masc., fr. L. quartus the fourth, akin to quattuor four. See , and cf. 2d" {
-      cross-reference type="related term" target="Four"
+    
+    sense definition="The fourth part; a quarter; hence, a region of the earth." {
+      
+      example sentence="Camber did possess the western quart." {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="Carte" {
-    definition "] The fourth part; a quarter; hence, a region of the earth. Camber did possess the western quart. --Spenser. Quart \\Quart\\, n. [F. quarte, n. fem., fr. quart fourth. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A measure of capacity, both in dry and in liquid measure; the fourth part of a gallon; the eighth part of a peck; two pints." {
+    }
+    
+    sense definition="A vessel or measure containing a quart." {
+    }
   }
-
-  phrase key="Quart" {
-    definition "A measure of capacity, both in dry and in liquid measure; the fourth part of a gallon; the eighth part of a peck; two pints. Note: In imperial measure, a quart is forty English fluid ounces; in wine measure, it is thirty-two American fluid ounces. The United States dry quart contains 67.20 cubic inches, the fluid quart 57.75. The English quart contains 69.32 cubic inches"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="In cards, four successive cards of the same suit. Cf. Tierce, 4." {
+    }
   }
-
-  phrase key="Tierce" {
-    definition "4. --Hoyle"
-  }
-
 }

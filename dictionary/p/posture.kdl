@@ -1,30 +1,59 @@
 dictionary-entry headword="Posture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pos\"ture" region="General American"
-
-  etymology "imp. & p. p. {Postured}; p. pr. & vb. n. {Posturing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To assume a particular posture or attitude; to contort the body into artificial attitudes, as an acrobat or contortionist; also, to pose" {
-    }
-
-    sense definition="Fig.: To assume a character; as, to posture as a saint. Posture \\Pos\"ture\\ (?; 135), n. [F., fr. L. positura, fr. ponere, positum, to place. See .]" {
-      cross-reference type="related term" target="Position"
-    }
-
-    sense definition="The position of the body; the situation or disposition of the several parts of the body with respect to each other, or for a particular purpose; especially , the position of a figure with regard to the several principal members by which action is expressed; attitude. Atalanta, the posture of whose limbs was so lively expressed . . . one would have sworn the very picture had run. --Sir P. Sidney. In most strange postures We have seen him set himself. --Shak. The posture of a poetic figure is a description of his heroes in the performance of such or such an action. --Dryden" {
-      label type="domain" value="Fine Arts"
-    }
-
-    sense definition="State or condition, whether of external circumstances, or of internal feeling and will; disposition; mood; as, a posture of defense; the posture of affairs. The several postures of his devout soul. --Atterbury. Syn: Attitude; position. See" {
-      cross-reference type="related term" target="Attitude"
-    }
-
-  }
-
+  
+  etymology "[F., fr. L. positura, fr. ponere, positum, to place. See Position.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Pos′ture " language="en" script="Latn"
+  pronunciation respelling="Pos′ture " language="en" script="Latn"
+  pronunciation respelling="Pos′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Place; position; situation. [Obs.] --Milton. His [man's] noblest posture and station in this world. --Sir M. Hale" {
+    
+    sense definition="The position of the body; the situation or disposition of the several parts of the body with respect to each other, or for a particular purpose; especially (Fine Arts), the position of a figure with regard to the several principal members by which action is expressed; attitude." {
+      
+      example sentence="Atalanta, the posture of whose limbs was so lively expressed . . . one would have sworn the very picture had run." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="""
+In most strange postures
+ We have seen him set himself.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The posture of a poetic figure is a description of his heroes in the performance of such or such an action." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Place; position; situation." {
+      
+      example sentence="His [man’s] noblest posture and station in this world." {
+        citation source="Sir M. Hale."
+      }
+    }
+    
+    sense definition="State or condition, whether of external circumstances, or of internal feeling and will; disposition; mood; as, a posture of defense; the posture of affairs." {
+      
+      example sentence="The several postures of his devout soul." {
+        citation source="Atterbury."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To place in a particular position or attitude; to dispose the parts of, with reference to a particular purpose; as, to posture one's self; to posture a model." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To assume a particular posture or attitude; to contort the body into artificial attitudes, as an acrobat or contortionist; also, to pose." {
+    }
+    
+    sense definition="Fig.: To assume a character; as, to posture as a saint." {
+    }
+  }
 }

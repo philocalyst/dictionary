@@ -1,19 +1,85 @@
 dictionary-entry headword="Nick" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. nicor a marine monster; akin to D. nikker a water spite, Icel. nykr, ONG. nihhus a crocodile, G. nix a water sprite; cf. Gr. ? to wash, Skr. nij. Cf. {Nix}."
-
+  
+  etymology "[AS. nicor a marine monster; akin to D. nikker a water spite, Icel. nykr, ONG. nihhus a crocodile, G. nix a water sprite; cf. Gr. νίπτειν to wash, Skr. nij. Cf. Nix.]"
+  pronunciation respelling="(nĭk)" language="en" script="Latn"
+  pronunciation respelling="(nĭkt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Nick , n. An evil spirit of the waters" {
-      label type="domain" value="Northern Myth"
+    
+    sense definition="An evil spirit of the waters." {
     }
-
   }
-
-  phrase key="Old Nick" {
-    definition "A notch cut into something; as: A score for keeping an account; a reckoning. [Obs.] (b) A notch cut crosswise in the shank of a type, to assist a compositor in placing it properly in the stick, and in distribution. --W. Savage. (c) A broken or indented place in any edge or surface; nicks in china"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A notch cut into something" {
+    }
+    
+    sense definition="A score for keeping an account; a reckoning." {
+    }
+    
+    sense definition="A notch cut crosswise in the shank of a type, to assist a compositor in placing it properly in the stick, and in distribution." {
+    }
+    
+    sense definition="A broken or indented place in any edge or surface; as, nicks in a china plate; a nick in the table top." {
+    }
+    
+    sense definition="A particular point or place considered as marked by a nick; the exact point or critical moment." {
+      
+      example sentence="To cut it off in the very nick." {
+        citation source="Howell."
+      }
+      
+      example sentence="This nick of time is the critical occasion for the gaining of a point." {
+        citation source="L’Estrange."
+      }
+    }
   }
-
-  phrase key="Nicking" {
-    definition "To make a nick or nicks in; to notch; to keep count of or upon by nicks; as, to nick a stick, tally, etc"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a nick or nicks in; to notch; to keep count of or upon by nicks; as, to nick a stick, tally, etc." {
+    }
+    
+    sense definition="To mar; to deface; to make ragged, as by cutting nicks or notches in; to create a nick{2} in, deliberately or accidentally; as, to nick the rim of a teacup." {
+      
+      example sentence="And thence proceed to nicking sashes." {
+        citation source="Prior."
+      }
+      
+      example sentence="""
+The itch of his affection should not then
+ Have nicked his captainship.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To suit or fit into, as by a correspondence of nicks; to tally with." {
+      
+      example sentence="Words nicking and resembling one another are applicable to different significations." {
+        citation source="Camden."
+      }
+    }
+    
+    sense definition="To hit at, or in, the nick; to touch rightly; to strike at the precise point or time." {
+      
+      example sentence="The just season of doing things must be nicked, and all accidents improved." {
+        citation source="L'Estrange."
+      }
+    }
+    
+    sense definition="To make a cross cut or cuts on the under side of (the tail of a horse, in order to make him carry it higher)." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To nickname; to style." {
+      
+      example sentence="For Warbeck, as you nick him, came to me." {
+        citation source="Ford."
+      }
+    }
+  }
 }

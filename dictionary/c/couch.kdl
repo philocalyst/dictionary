@@ -1,59 +1,131 @@
 dictionary-entry headword="Couch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Couched} (koucht); p. pr. & vb. n. {Couching}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To lay upon a bed or other resting place. Where unbruised youth, with unstuffed brain, Does couch his limbs, there golden sleep doth reign. --Shak" {
+  
+  etymology "[F. coucher to lay down, lie down, OF. colchier, fr. L. collocare to lay, put, place; col- + locare to place, fr. locus place. See Locus.]"
+  pronunciation respelling="(kouch)" language="en" script="Latn"
+  pronunciation respelling="(koucht)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lay upon a bed or other resting place." {
+      
+      example sentence="""
+Where unbruised youth, with unstuffed brain,
+ Does couch his limbs, there golden sleep doth reign.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To arrange or dispose as in a bed; -- sometimes followed by the reflexive pronoun. The waters couch themselves as may be to the center of this globe, in a spherical convexity. --T. Burnet" {
+    
+    sense definition="To arrange or dispose as in a bed; – sometimes followed by the reflexive pronoun." {
+      
+      example sentence="The waters couch themselves as may be to the center of this globe, in a spherical convexity." {
+        citation source="T. Burnet."
+      }
     }
-
-    sense definition="To lay or deposit in a bed or layer; to bed. It is at this day in use at Gaza, to couch potsherds, or vessels of earth, in their walls. --Bacon" {
+    
+    sense definition="To lay or deposit in a bed or layer; to bed." {
+      
+      example sentence="It is at this day in use at Gaza, to couch potsherds, or vessels of earth, in their walls." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="To transfer (as sheets of partly dried pulp) from the wire cloth mold to a felt blanket, for further drying" {
-      label type="domain" value="Paper Making"
+    
+    sense definition="To transfer (as sheets of partly dried pulp) from the wire cloth mold to a felt blanket, for further drying." {
     }
-
-    sense definition="To put into some form of language; to express; to phrase; -- used with in and under. A well-couched invective. --Milton. I had received a letter from Flora couched in rather cool terms. --Blackw. Mag" {
+    
+    sense definition="To conceal; to include or involve darkly." {
+      
+      example sentence="There is all this, and more, that lies naturally couched under this allegory." {
+        citation source="L’Estrange."
+      }
     }
-
-    sense definition="To treat by pushing down or displacing the opaque lens with a needle; as, to couch a cataract" {
-      label type="domain" value="Medicine"
+    
+    sense definition="To arrange; to place; to inlay." {
     }
-
-    sense definition="A large, closed, four-wheeled carriage, having doors in the sides, and generally a front and back seat inside, each for two persons, and an elevated outside seat in front for the driver. Note: Coaches have a variety of forms, and differ in respect to the number of persons they can carry. Mail coaches and tallyho coaches often have three or more seats inside, each for two or three persons, and seats outside, sometimes for twelve or more" {
+    
+    sense definition="To put into some form of language; to express; to phrase; – used with in and under." {
+      
+      example sentence="A well-couched invective." {
+        citation source="Milton."
+      }
+      
+      example sentence="I had received a letter from Flora couched in rather cool terms." {
+        citation source="Blackw. Mag."
+      }
     }
-
-    sense definition="A special tutor who assists in preparing a student for examination; a trainer; esp. one who trains a boat's crew for a race. [Colloq.] Wareham was studying for India with a Wancester coach. --G. Eliot" {
+    
+    sense definition="To treat by pushing down or displacing the opaque lens with a needle; as, to couch a cataract." {
+      
+      example sentence="""
+He stooped his head, and couched his spear,
+ And spurred his steed to full career.
+""" {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="A cabin on the after part of the quarter-deck, usually occupied by the captain. [Written also .] [Obs.] The commanders came on board and the council sat in the coach. --Pepys" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="couch"
-    }
-
-    sense definition="A first-class passenger car, as distinguished from a drawing-room car, sleeping car, etc. It is sometimes loosely applied to any passenger car" {
-      label type="domain" value="Railroad"
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To conceal; to include or involve darkly. There is all this, and more, that lies naturally couched under this allegory. --L'Estrange" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lie down or recline, as on a bed or other place of rest; to repose; to lie." {
+      
+      example sentence="Where souls do couch on flowers, we 'll hand in hand." {
+        citation source="Shak."
+      }
+      
+      example sentence="If I court moe women, you 'll couch with moe men." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To arrange; to place; to inlay. [Obs.] --Chaucer" {
+    
+    sense definition="To lie down for concealment; to hide; to be concealed; to be included or involved darkly." {
+      
+      example sentence="We 'll couch in the castle ditch, till we see the light of our fairies." {
+        citation source="Shak."
+      }
+      
+      example sentence="The half-hidden, hallf-revealed wonders, that yet couch beneath the words of the Scripture." {
+        citation source="I. Taylor."
+      }
     }
-
+    
+    sense definition="To bend the body, as in reverence, pain, labor, etc.; to stoop; to crouch." {
+      
+      example sentence="""
+An aged squire
+ That seemed to couch under his shield three-square.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="To couch a" {
-    definition "to lower to the position of attack; to place in rest. He stooped his head, and couched his spear, And spurred his steed to full career. --Sir W. Scott"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A bed or place for repose or sleep; particularly, in the United States, a lounge." {
+      
+      example sentence="""
+Gentle sleep . . . why liest thou with the vile
+ In loathsome beds, and leavest the kingly couch?
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Like one that wraps the drapery of his couch
+ About him, and lies down to pleasant dreams.
+""" {
+        citation source="Bryant."
+      }
+    }
+    
+    sense definition="Any place for repose, as the lair of a beast, etc." {
+    }
+    
+    sense definition="A mass of steeped barley spread upon a floor to germinate, in malting; or the floor occupied by the barley; as, couch of malt." {
+    }
+    
+    sense definition="A preliminary layer, as of color, size, etc." {
+    }
   }
-
-  phrase key="To couch malt" {
-    definition "To lie down or recline, as on a bed or other place of rest; to repose; to lie. Where souls do couch on flowers, we 'll hand in hand. --Shak. If I court moe women, you 'll couch with moe men. --Shak"
-  }
-
 }

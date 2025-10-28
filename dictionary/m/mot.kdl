@@ -1,29 +1,45 @@
 dictionary-entry headword="Mot" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[See Must, verb]"
+  pronunciation respelling="(mōt)" language="en" script="Latn"
+  pronunciation respelling="(mōt)" language="en" script="Latn"
+  pronunciation respelling="(mŏt; mō̍, def. 2)" language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="Mot (mt), v. [Sing. pres. ind. , , (m[=o]t), pl. , , , pres. subj. ; imp. .] [See , v.] [Obs.] May; must; might. He moot as well say one word as another --Chaucer. The wordes mote be cousin to the deed. --Chaucer. Men moot [i.e., one only] give silver to the poore freres. --Chaucer" {
-      cross-reference type="related term" target="Mot"
-      cross-reference type="related term" target="Mote"
-      cross-reference type="related term" target="Moot"
-      cross-reference type="related term" target="Mot"
-      cross-reference type="related term" target="Mote"
-      cross-reference type="related term" target="Moote"
-      cross-reference type="related term" target="Mote"
-      cross-reference type="related term" target="Moste"
-      cross-reference type="related term" target="Must"
+    
+    sense definition="May; must; might." {
+      
+      example sentence="He moot as well say one word as another" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="The wordes mote be cousin to the deed." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Men moot [i.e., one only] give silver to the poore freres." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  phrase key="So mote it be" {
-    definition "so be it; amen; -- a phrase in some rituals, as that of the Freemasons. Mot \\Mot\\ (mt), v. [Sing. pres. ind. , , (m[=o]t), pl. , , , pres. subj. ; imp. .] [See , v.] [Obs.] May; must; might. He moot as well say one word as another --Chaucer. The wordes mote be cousin to the deed. --Chaucer. Men moot [i.e., one only] give silver to the poore freres. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A word; hence, a motto; a device." {
+      
+      example sentence="Tarquin’s eye may read the mot afar." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A pithy or witty saying; a witticism." {
+      
+      example sentence="Here and there turns up a . . . savage mot." {
+        citation source="N. Brit. Rev."
+      }
+    }
+    
+    sense definition="A note or brief strain on a bugle." {
+    }
   }
-
-  phrase key="So mote it be" {
-    definition "so be it; amen; -- a phrase in some rituals, as that of the Freemasons. Mot \\Mot\\ (mt), v. [Sing. pres. ind. , , (m[=o]t), pl. , , , pres. subj. ; imp. .] [See , v.] [Obs.] May; must; might. He moot as well say one word as another --Chaucer. The wordes mote be cousin to the deed. --Chaucer. Men moot [i.e., one only] give silver to the poore freres. --Chaucer"
-  }
-
-  phrase key="So mote it be" {
-    definition "A word; hence, a motto; a device. [Obs.] --Bp. Hall. Tarquin's eye may read the mot afar. --Shak"
-  }
-
 }

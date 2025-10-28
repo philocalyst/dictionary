@@ -1,16 +1,45 @@
 dictionary-entry headword="Scrawl" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Scrawl , v. i. See . --Latimer. Scrawl \\Scrawl\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Crawl"
-      cross-reference type="related term" target="Scrawled"
+  
+  etymology "[Probably corrupted from scrabble.]"
+  pronunciation respelling="(skra̤l)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="See Crawl." {
     }
-
   }
-
-  phrase key="Scrawling" {
-    definition "] To draw or mark awkwardly and irregularly; to write hastily and carelessly; to scratch; to scribble; as, to scrawl a letter. His name, scrawled by himself. --Macaulay. Scrawl \\Scrawl\\, v. i. To write unskillfully and inelegantly. Though with a golden pen you scrawl. --Swift. Scrawl \\Scrawl\\ (skr[add]l), n. Unskillful or inelegant writing; that which is unskillfully or inelegantly written. The left hand will make such a scrawl, that it will not be legible. --Arbuthnot. You bid me write no more than a scrawl to you. --Gray"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To draw or mark awkwardly and irregularly; to write hastily and carelessly; to scratch; to scribble; as, to scrawl a letter." {
+      
+      example sentence="His name, scrawled by himself." {
+        citation source="Macaulay."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To write unskillfully and inelegantly." {
+      
+      example sentence="Though with a golden pen you scrawl." {
+        citation source="Swift."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Unskillful or inelegant writing; that which is unskillfully or inelegantly written." {
+      
+      example sentence="The left hand will make such a scrawl, that it will not be legible." {
+        citation source="Arbuthnot."
+      }
+      
+      example sentence="You bid me write no more than a scrawl to you." {
+        citation source="Gray."
+      }
+    }
+  }
 }

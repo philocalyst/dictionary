@@ -1,15 +1,34 @@
 dictionary-entry headword="Foist" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OF. fuste stick, boat, fr. L. fustis cudgel. Cf. 1st {Fust}."
-
+  
+  etymology "[OF. fuste stick, boat, fr. L. fustis cudgel. Cf. 1st Fust.]"
+  pronunciation respelling="(foist)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Foist (foist), n. A light and fast-sailing ship. [Obs.] --Beau. & Fl. Foist \\Foist\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Foisted"
+    
+    sense definition="A light and fast-sailing ship." {
     }
-
   }
-
-  phrase key="Foisting" {
-    definition "A foister; a sharper. [Obs.] --B. Jonson"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To insert surreptitiously, wrongfully, or without warrant; to interpolate; to pass off (something spurious or counterfeit) as genuine, true, or worthy; – usually followed by in." {
+      
+      example sentence="Lest negligence or partiality might admit or foist in abuses and corruption." {
+        citation source="R. Carew."
+      }
+      
+      example sentence="When a scripture has been corrupted . . . by a supposititious foisting of some words in." {
+        citation source="South."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A foister; a sharper." {
+    }
+    
+    sense definition="A trick or fraud; a swindle." {
+    }
+  }
 }

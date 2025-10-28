@@ -1,26 +1,48 @@
 dictionary-entry headword="Epoch" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ep\"och" region="General American"
-
-  etymology "LL. epocha, Gr. ? check, stop, an epoch of a star, an historical epoch, fr. ? to hold on, check; 'epi` upon + ? to have, hold; akin to Skr. sah to overpower, Goth. sigis victory, AS. sigor, sige, G. sieg: cf. F. ['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A fixed point of time, established in history by the occurrence of some grand or remarkable event; a point of time marked by an event of great subsequent influence; as, the epoch of the creation; the birth of Christ was the epoch which gave rise to the Christian era. In divers ages, . . . divers epochs of time were used. --Usher. Great epochs and crises in the kingdom of God. --Trench. The acquittal of the bishops was not the only event which makes the 30th of June, 1688, a great epoch in history. --Macaulay. Note: Epochs mark the beginning of new historical periods, and dates are often numbered from them" {
+  
+  etymology "[LL. epocha, Gr. ἐποχή check, stop, an epoch of a star, an historical epoch, fr. ἐπέχειν to hold on, check; ἐπί upon + ἔχειν to have, hold; akin to Skr. sah to overpower, Goth. sigis victory, AS. sigor, sige, G. sieg: cf. F. époque. See Scheme.]"
+  pronunciation respelling="(ĕp′ŏk or ē′pŏk; 277)" language="en" script="Latn"
+  pronunciation respelling="Ep′och " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A fixed point of time, established in history by the occurrence of some grand or remarkable event; a point of time marked by an event of great subsequent influence; as, the epoch of the creation; the birth of Christ was the epoch which gave rise to the Christian era." {
+      
+      example sentence="In divers ages, . . . divers epochs of time were used." {
+        citation source="Usher."
+      }
+      
+      example sentence="Great epochs and crises in the kingdom of God." {
+        citation source="Trench."
+      }
+      
+      example sentence="The acquittal of the bishops was not the only event which makes the 30th of June, 1688, a great epoch in history." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="A period of time, longer or shorter, remarkable for events of great subsequent influence; a memorable period; as, the epoch of maritime discovery, or of the Reformation. --F. Harrison. The influence of Chaucer continued to live even during the dreary interval which separates from one another two important epochs of our literary history. --A. W. Ward" {
-      example "So vast an epoch of time."
+    
+    sense definition="A period of time, longer or shorter, remarkable for events of great subsequent influence; a memorable period; as, the epoch of maritime discovery, or of the Reformation." {
+      
+      example sentence="The influence of Chaucer continued to live even during the dreary interval which separates from one another two important epochs of our literary history." {
+        citation source="A. W. Ward."
+      }
     }
-
-    sense definition="A division of time characterized by the prevalence of similar conditions of the earth; commonly a minor division or part of a period. The long geological epoch which stored up the vast coal measures. --J. C. Shairp" {
-      label type="domain" value="Geol"
+    
+    sense definition="A division of time characterized by the prevalence of similar conditions of the earth; commonly a minor division or part of a period." {
+      
+      example sentence="The long geological epoch which stored up the vast coal measures." {
+        citation source="J. C. Shairp."
+      }
     }
-
-    sense definition="The date at which a planet or comet has a longitude or position. (b) An arbitrary fixed date, for which the elements used in computing the place of a planet, or other heavenly body, at any other date, are given; as, the epoch of Mars; lunar elements for the epoch March 1st, 1860. Syn: Era; time; date; period; age. Usage: , . We speak of the era of the Reformation, when we think of it as a period, during which a new order of things prevailed; so also, the era of good feeling, etc. Had we been thinking of the time as marked by certain great events, or as a period in which great results were effected, we should have called the times when these events happened epochs, and the whole period an epoch. The capture of Constantinople is an epoch in the history of Mahometanism; but the flight of Mahomet is its era. --C. J. Smith" {
-      label type="domain" value="Astron"
-      cross-reference type="related term" target="Epoch"
-      cross-reference type="related term" target="Era"
+    
+    sense definition="The date at which a planet or comet has a longitude or position." {
     }
-
+    
+    sense definition="An arbitrary fixed date, for which the elements used in computing the place of a planet, or other heavenly body, at any other date, are given; as, the epoch of Mars; lunar elements for the epoch March 1st, 1860." {
+      
+      example sentence="The capture of Constantinople is an epoch in the history of Mahometanism; but the flight of Mahomet is its era." {
+        citation source="C. J. Smith."
+      }
+    }
   }
-
 }

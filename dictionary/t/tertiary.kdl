@@ -1,32 +1,39 @@
 dictionary-entry headword="Tertiary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ter\"ti*a*ry" region="General American"
-
+  
+  etymology "[L. tertiarius containing a third part, fr. tertius third: cf. F. tertiaire. See Tierce.]"
+  pronunciation respelling="Ter′ti-a-ry" language="en" script="Latn"
+  pronunciation respelling="Ter′ti-a-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A member of the Third Order in any monastic system; as, the Franciscan tertiaries; the Dominican tertiaries; the Carmelite tertiaries. See , under . --Addis & Arnold" {
-      label type="domain" value="R. C. Ch"
-      cross-reference type="related term" target="Third Order"
-      cross-reference type="related term" target="Third"
+    
+    sense definition="Being of the third formation, order, or rank; third; as, a tertiary use of a word." {
     }
-
-    sense definition="One of the quill feathers which are borne upon the basal joint of the wing of a bird. See Illust. of" {
-      label type="domain" value="Zol"
+    
+    sense definition="Possessing some quality in the third degree; having been subjected to the substitution of three atoms or radicals; as, a tertiary alcohol, amine, or salt. Cf. Primary, and Secondary." {
     }
-
+    
+    sense definition="Later than, or subsequent to, the Secondary." {
+    }
+    
+    sense definition="Growing on the innermost joint of a bird’s wing; tertial; – said of quills." {
+      
+      label type="domain" value="Geol."
+      
+      label type="domain" value="Geol."
+      
+      label type="domain" value="Med."
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="The Tertiary era, period, or formation" {
-      label type="domain" value="Geol"
+    
+    sense definition="A member of the Third Order in any monastic system; as, the Franciscan tertiaries; the Dominican tertiaries; the Carmelite tertiaries. See Third Order, under Third." {
     }
-
+    
+    sense definition="The Tertiary era, period, or formation." {
+    }
+    
+    sense definition="One of the quill feathers which are borne upon the basal joint of the wing of a bird. See Illust. of Bird." {
+    }
   }
-
-  phrase key="Bird" {
-    definition "Being of the third formation, order, or rank; third; as, a tertiary use of a word. --Trench"
-  }
-
-  phrase key="Primary" {
-    definition "and"
-  }
-
 }

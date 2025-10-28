@@ -1,15 +1,21 @@
 dictionary-entry headword="Perfidy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Per\"fi*dy" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="Perfidy (pr\"f[i^]*d[y^]), n.; pl. (-d[i^]z). [L. perfidia, fr. L. perfidus faithless; per (cf. Skr. par[=a] away) + fides faith: cf. F. perfidie. See" {
-      cross-reference type="related term" target="Perfidies"
+  
+  etymology "[L. perfidia, fr. L. perfidus faithless; per (cf. Skr. parā away) + fides faith: cf. F. perfidie. See Faith.]"
+  pronunciation respelling="(pẽr′fĭ-dy̆)" language="en" script="Latn"
+  pronunciation respelling="(pẽr′fĭ-dĭz)" language="en" script="Latn"
+  pronunciation respelling="Per′fi-dy " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of violating faith or allegiance; violation of a promise or vow, or of trust reposed; faithlessness; treachery." {
+      
+      example sentence="The ambition and perfidy of tyrants." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="His perfidy to this sacred engagement." {
+        citation source="DeQuincey."
+      }
     }
-
   }
-
-  phrase key="Faith" {
-    definition "] The act of violating faith or allegiance; violation of a promise or vow, or of trust reposed; faithlessness; treachery. The ambition and perfidy of tyrants. --Macaulay. His perfidy to this sacred engagement. --DeQuincey"
-  }
-
 }

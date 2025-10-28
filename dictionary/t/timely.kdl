@@ -1,19 +1,33 @@
 dictionary-entry headword="Timely" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Time\"ly" region="General American"
-
-  etymology "Compar. {Timelier}; superl. {Timeliest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Being or occurring in good time; sufficiently early; seasonable. --Milton" {
-      example "The timely dew of sleep."
+  pronunciation respelling="(tīm′lē)" language="en" script="Latn"
+  pronunciation respelling="(tīm′lē-ẽr)" language="en" script="Latn"
+  pronunciation respelling="Time′ly " language="en" script="Latn"
+  pronunciation respelling="Time′ly" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Being or occurring in good time; sufficiently early; seasonable." {
     }
-
+    
+    sense definition="Keeping time or measure." {
+    }
   }
-
+  
   part-of-speech pos="adverb" {
-    sense definition="Keeping time or measure. --Spenser. Timely \\Time\"ly\\, adv. Early; soon; in good season. Timely advised, the coming evil shun. --Prior. Thanks to you, That called me timelier than my purpose hither, For I have gained by it. --Shak" {
+    
+    sense definition="Early; soon; in good season." {
+      
+      example sentence="Timely advised, the coming evil shun." {
+        citation source="Prior."
+      }
+      
+      example sentence="""
+Thanks to you,
+ That called me timelier than my purpose hither,
+ For I have gained by it.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

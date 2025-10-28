@@ -1,15 +1,44 @@
 dictionary-entry headword="Debauch" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*bauch\"" region="General American"
-
-  etymology "imp. & p. p. {Debauched}; p. pr. & vb. n. {Debauching}."
-
+  
+  etymology "[F. débaucher, prob. originally, to entice away from the workshop; pref. dé- (L. dis- or de) + OF. bauche, bauge, hut, cf. F. bauge lair of a wild boar; prob. from G. or Icel., cf. Icel. bālkr. See Balk, noun]"
+  pronunciation respelling="De-bauch′" language="en" script="Latn"
+  pronunciation respelling="De-bauch′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Excess in eating or drinking; intemperance; drunkenness; lewdness; debauchery. The first physicians by debauch were made. --Dryden" {
+    
+    sense definition="To lead away from purity or excellence; to corrupt in character or principles; to mar; to vitiate; to pollute; to seduce; as, to debauch one’s self by intemperance; to debauch a woman; to debauch an army." {
+      
+      example sentence="Learning not debauched by ambition." {
+        citation source="Burke."
+      }
+      
+      example sentence="A man must have got his conscience thoroughly debauched and hardened before he can arrive to the height of sin." {
+        citation source="South."
+      }
+      
+      example sentence="Her pride debauched her judgment and her eyes." {
+        citation source="Cowley."
+      }
     }
-
-    sense definition="An act or occasion of debauchery. Silenus, from his night's debauch, Fatigued and sick. --Cowley" {
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Excess in eating or drinking; intemperance; drunkenness; lewdness; debauchery." {
+      
+      example sentence="The first physicians by debauch were made." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="An act or occasion of debauchery." {
+      
+      example sentence="""
+Silenus, from his night's debauch,
+ Fatigued and sick.
+""" {
+        citation source="Cowley."
+      }
+    }
+  }
 }

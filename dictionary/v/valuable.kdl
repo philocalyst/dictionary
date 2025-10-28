@@ -1,17 +1,25 @@
 dictionary-entry headword="Valuable" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Val\"u*a*ble" region="General American"
-
+  pronunciation respelling="Val′u-a-ble" language="en" script="Latn"
+  pronunciation respelling="Val′u-a-ble" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Having value or worth; possessing qualities which are useful and esteemed; precious; costly; as, a valuable horse; valuable land; a valuable cargo" {
+    
+    sense definition="Having value or worth; possessing qualities which are useful and esteemed; precious; costly; as, a valuable horse; valuable land; a valuable cargo." {
     }
-
-    sense definition="Worthy; estimable; deserving esteem; as, a valuable friend; a valuable companion" {
+    
+    sense definition="Worthy; estimable; deserving esteem; as, a valuable friend; a valuable companion." {
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Valuable consideration" {
-    definition "an equivalent or compensation having value given for a thing purchased, as money, marriage, services, etc. --Blackstone. --Bouvier"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A precious possession; a thing of value, especially a small thing, as an article of jewelry; – used mostly in the plural." {
+      
+      example sentence="The food and valuables they offer to the gods." {
+        citation source="Tylor."
+      }
+    }
   }
-
 }

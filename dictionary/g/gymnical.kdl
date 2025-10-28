@@ -1,12 +1,21 @@
 dictionary-entry headword="Gymnical" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gym\"nic" region="General American"
-
-  etymology "L. gymnicus, Gr. ?: cf. F. gymnique. See {Gymmasium}."
-
+  
+  etymology "[L. gymnicus, Gr. γυμνικός: cf. F. gymnique. See Gymmasium.]"
+  pronunciation respelling="(jĭm′nĭk)" language="en" script="Latn"
+  pronunciation respelling="(jĭm′nĭ-kal)" language="en" script="Latn"
+  pronunciation respelling="Gym′nic " language="en" script="Latn"
+  pronunciation respelling="Gym′nic-al " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Gymnic , Gymnical \\Gym\"nic*al\\a. Athletic; gymnastic. [Obs.] Have they not swordplayers, and every sort Of gymnic artists, wrestlers, riders, runners ? --Milton" {
+    
+    sense definition="Athletic; gymnastic." {
+      
+      example sentence="""
+Have they not swordplayers, and every sort
+ Of gymnic artists, wrestlers, riders, runners?
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
 }

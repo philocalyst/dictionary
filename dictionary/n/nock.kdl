@@ -1,14 +1,23 @@
 dictionary-entry headword="Nock" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Notch}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A notch. He took his arrow by the nock. --Chapman" {
+  
+  etymology "[See Notch.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A notch." {
+      
+      example sentence="He took his arrow by the nock." {
+        citation source="Chapman."
+      }
     }
-
-    sense definition="The upper fore corner of a boom sail or of a trysail. Nock \\Nock\\, v. t. To notch; to fit to the string, as an arrow; to string, as a bow. --Chapman" {
-      label type="domain" value="Nautical"
+    
+    sense definition="The upper fore corner of a boom sail or of a trysail." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To notch; to fit to the string, as an arrow; to string, as a bow." {
+    }
+  }
 }

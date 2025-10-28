@@ -1,13 +1,44 @@
 dictionary-entry headword="Spouse" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Espouse}, and Spouse, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="A man or woman engaged or joined in wedlock; a married person, husband or wife. At last such grace I found, and means I wrought, That that lady to my spouse had won. --Spenser" {
+  
+  etymology "[OF. espous, espos, fem. espouse, F. époux, épouse, fr. L. sponsus, sponsa, prop. p. p. of spondere, sponsum, to promise solemnly, to engage one’s self. Cf. Despond, Espouse, Respond, Sponsor.]"
+  pronunciation respelling="(spouz)" language="en" script="Latn"
+  pronunciation respelling="(spouz)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A man or woman engaged or joined in wedlock; a married person, husband or wife." {
+      
+      example sentence="""
+At last such grace I found, and means I wrought,
+ That I that lady to my spouse had won.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="A married man, in distinct from a spousess or married woman; a bridegroom or husband. [Obs.] At which marriage was [were] no person present but the spouse, the spousess, the Duchess of Bedford her mother, the priest, two gentlewomen, and a young man. --Fabyan" {
+    
+    sense definition="A married man, in distinction from a spousess or married woman; a bridegroom or husband." {
+      
+      example sentence="At which marriage was [were] no persons present but the spouse, the spousess, the Duchess of Bedford her mother, the priest, two gentlewomen, and a young man." {
+        citation source="Fabyan."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To wed; to espouse." {
+      
+      example sentence="This markis hath her spoused with a ring." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Though spoused, yet wanting wedlock's solemnize." {
+        citation source="Spenser."
+      }
+      
+      example sentence="She was found again, and spoused to Marinell." {
+        citation source="Spenser."
+      }
+    }
+  }
 }

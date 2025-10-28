@@ -1,32 +1,39 @@
 dictionary-entry headword="Fowl" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. foul, fowel, foghel, fuhel, fugel, AS. fugol; akin to OS. fugal D. & G. vogel, OHG. fogal, Icel. & Dan. fugl, Sw. fogel, f[*a"
-
-  part-of-speech pos="interjection" {
-    sense definition="Any bird; esp., any large edible bird. Let them have dominion over the fish of the sea, and over the fowl of the air. --Gen. i. 26. Behold the fowls of the air; for they sow not. --Matt. vi" {
+  
+  etymology "[OE. foul, fowel, foghel, fuhel, fugel, AS. fugol; akin to OS. fugal D. & G. vogel, OHG. fogal, Icel. & Dan. fugl, Sw. fogel, fågel, Goth. fugls; of unknown origin, possibly by loss of l, from the root of E. fly, or akin to E. fox, as being a tailed animal.]"
+  pronunciation respelling="(foul)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any bird; esp., any large edible bird." {
+      
+      example sentence="Let them have dominion over the fish of the sea, and over the fowl of the air." {
+        citation source="Gen. i. 26."
+      }
+      
+      example sentence="Behold the fowls of the air; for they sow not." {
+        citation source="Matt. vi. 26."
+      }
+      
+      example sentence="""
+Like a flight of fowl
+ Scattered by winds and high tempestuous gusts.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Like a flight of fowl Scattered by winds and high tempestuous gusts. --Shak" {
+    
+    sense definition="Any domesticated bird used as food, as a hen, turkey, duck; in a more restricted sense, the common domestic cock or hen (Gallus domesticus)." {
     }
-
-    sense definition="Any domesticated bird used as food, as a hen, turkey, duck; in a more restricted sense, the common domestic cock or hen ()" {
-      cross-reference type="related term" target="Gallus domesticus"
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To catch or kill wild fowl, for game or food, as by shooting, or by decoys, nets, etc." {
+      
+      example sentence="Such persons as may lawfully hunt, fish, or fowl." {
+        citation source="Blackstone."
+      }
     }
-
   }
-
-  phrase key="Barndoor fowl" {
-    definition "or , a fowl that frequents the barnyard; the common domestic cock or hen. Fowl \\Fowl\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Fowling" {
-    definition "] To catch or kill wild fowl, for game or food, as by shooting, or by decoys, nets, etc. Such persons as may lawfully hunt, fish, or fowl. --Blackstone"
-  }
-
-  phrase key="Fowling piece" {
-    definition "a light gun with smooth bore, adapted for the use of small shot in killing birds or small quadrupeds"
-  }
-
 }

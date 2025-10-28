@@ -1,15 +1,47 @@
 dictionary-entry headword="Satiate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sa\"ti*ate" region="General American"
-
+  
+  etymology "[L. satiatus, p. p. of satiare to satisfy, from sat, satis, enough. See Sad, adjective, and cf. Sate.]"
+  pronunciation respelling="Sa′ti-ate" language="en" script="Latn"
+  pronunciation respelling="Sa′ti-ate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Satiate , a. [L. satiatus, p. p. of satiare to satisfy, from sat, satis, enough. See , a., and cf" {
-      cross-reference type="related term" target="Sad"
+    
+    sense definition="Filled to satiety; glutted; sated; – followed by with or of." {
     }
-
   }
-
-  phrase key="Sate" {
-    definition "To satisfy the appetite or desire of; to feed to the full; to furnish enjoyment to, to the extent of desire; to sate; as, to satiate appetite or sense. These [smells] rather woo the sense than satiate it. --Bacon. I may yet survive the malice of my enemies, although they should be satiated with my blood. --Eikon Basilike"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To satisfy the appetite or desire of; to feed to the full; to furnish enjoyment to, to the extent of desire; to sate; as, to satiate appetite or sense." {
+      
+      example sentence="These [smells] rather woo the sense than satiate it." {
+        citation source="Bacon."
+      }
+      
+      example sentence="I may yet survive the malice of my enemies, although they should be satiated with my blood." {
+        citation source="Eikon Basilike."
+      }
+    }
+    
+    sense definition="To full beyond natural desire; to gratify to repletion or loathing; to surfeit; to glut." {
+    }
+    
+    sense definition="To saturate." {
+      
+      example sentence="Content with science in the vale of peace." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+His whole felicity is endless strife;
+ No peace, no satisfaction, crowns his life.
+""" {
+        citation source="Beaumont."
+      }
+      
+      example sentence="He may be satiated, but not satisfied." {
+        citation source="Norris."
+      }
+    }
   }
-
 }

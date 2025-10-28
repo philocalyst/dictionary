@@ -1,18 +1,21 @@
 dictionary-entry headword="Lubricate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lu\"bri*cate" region="General American"
-
-  etymology "L. lubricatus, p. p. of lubricare to lubricate. See {Lubric}."
-
-  part-of-speech pos="noun" {
-    sense definition="To make smooth or slippery; as, mucilaginous and saponaceous remedies lubricate the parts to which they are applied. --S. Sharp. Supples, lubricates, and keeps in play, The various movements of this nice machine. --Young" {
+  
+  etymology "[L. lubricatus, p. p. of lubricare to lubricate. See Lubric.]"
+  pronunciation respelling="Lu′bri-cate" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make smooth or slippery; as, mucilaginous and saponaceous remedies lubricate the parts to which they are applied." {
+      
+      example sentence="""
+Supples, lubricates, and keeps in play,
+ The various movements of this nice machine.
+""" {
+        citation source="Young."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To apply a lubricant to, as oil or tallow" {
+    
+    sense definition="To apply a lubricant to, as oil or tallow." {
     }
-
   }
-
 }

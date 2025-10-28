@@ -1,25 +1,31 @@
 dictionary-entry headword="Arc" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A portion of a curved line; as, the arc of a circle or of an ellipse" {
-      label type="domain" value="Geom"
-    }
-
-    sense definition="A curvature in the shape of a circular arc or an arch; as, the colored arc (the rainbow); the arc of Hadley's quadrant" {
-    }
-
-  }
-
+  
+  etymology "[F. arc, L. arcus bow, arc. See Arch, noun]"
+  pronunciation respelling="(ärk)" language="en" script="Latn"
+  pronunciation respelling="(ärkt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An arch. [Obs.] Statues and trophies, and triumphal arcs. --Milton" {
+    
+    sense definition="A portion of a curved line; as, the arc of a circle or of an ellipse." {
     }
-
-    sense definition="The apparent arc described, above or below the horizon, by the sun or other celestial body. The diurnal arc is described during the daytime, the nocturnal arc during the night" {
+    
+    sense definition="A curvature in the shape of a circular arc or an arch; as, the colored arc (the rainbow); the arc of Hadley’s quadrant." {
     }
-
+    
+    sense definition="An arch." {
+      
+      example sentence="Statues and trophies, and triumphal arcs." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The apparent arc described, above or below the horizon, by the sun or other celestial body. The diurnal arc is described during the daytime, the nocturnal arc during the night." {
+    }
   }
-
-  phrase key="Electric arc" {
-    definition "See under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form a voltaic arc, as an electrical current in a broken or disconnected circuit." {
+    }
   }
-
 }

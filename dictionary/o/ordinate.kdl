@@ -1,23 +1,27 @@
 dictionary-entry headword="Ordinate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Or\"di*nate" region="General American"
-
+  
+  etymology "[L. ordinatus, p. p. of ordinare. See Ordain.]"
+  pronunciation respelling="Or′di-nate" language="en" script="Latn"
+  pronunciation respelling="Or′di-nate" language="en" script="Latn"
+  pronunciation respelling="Or′di-nate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Ordinate , a. [L. ordinatus, p. p. of ordinare. See" {
+    
+    sense definition="Well-ordered; orderly; regular; methodical." {
+      
+      label type="domain" value="Math."
     }
-
   }
-
-  phrase key="Ordain" {
-    definition "] Well-ordered; orderly; regular; methodical. --Chaucer"
-    example "A life blissful and ordinate."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The distance of any point in a curve or a straight line, measured on a line called the axis of ordinates or on a line parallel to it, from another line called the axis of abscissas, on which the corresponding abscissa of the point is measured." {
+    }
   }
-
-  phrase key="Ordinate figure" {
-    definition "a figure whose sides and angles are equal; a regular figure. Ordinate \\Or\"di*nate\\, n. The distance of any point in a curve or a straight line, measured on a line called the axis of ordinates or on a line parallel to it, from another line called the axis of abscissas, on which the corresponding abscissa of the point is measured. Note: The ordinate and abscissa, taken together, are called cordinates, and define the position of the point with reference to the two axes named, the intersection of which is called the origin of co[\"o]rdinates. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To appoint, to regulate; to harmonize." {
+    }
   }
-
-  phrase key="Coordinate" {
-    definition "Ordinate \\Or\"di*nate\\, v. t. To appoint, to regulate; to harmonize. --Bp. Hall"
-  }
-
 }

@@ -1,45 +1,78 @@
 dictionary-entry headword="Coat" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Coat , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Coated"
+  
+  etymology "[OF. cote, F. cotte, petticoat, cotte d’armes coat of arms, cotte de mailles coat of mail, LL. cota, cotta, tunic, prob. of German origin; cf. OHG. chozzo coarse mantle, G. klotze, D. kot, hut, E. cot. Cf. Cot a hut.]"
+  pronunciation respelling="(kōt; 110)" language="en" script="Latn"
+  pronunciation respelling="(kōt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An outer garment fitting the upper part of the body; especially, such a garment worn by men." {
+      
+      example sentence="""
+Let each
+ His adamantine coat gird well.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="A petticoat." {
+    }
+    
+    sense definition="The habit or vesture of an order of men, indicating the order or office; cloth." {
+      
+      example sentence="Men of his coat should be minding their prayers." {
+        citation source="Swift."
+      }
+      
+      example sentence="She was sought by spirits of richest coat." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="An external covering like a garment, as fur, skin, wool, husk, or bark; as, the horses coats were sleek." {
+      
+      example sentence="""
+Fruit of all kinds, in coat
+ Rough or smooth rined, or bearded husk, or shell.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A layer of any substance covering another; a cover; a tegument; as, the coats of the eye; the coats of an onion; a coat of tar or varnish." {
+    }
+    
+    sense definition="Same as Coat of arms. See below." {
+      
+      example sentence="""
+Hark, countrymen! either renew the fight,
+ Or tear the lions out of England's coat.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A coat card. See below." {
+      
+      example sentence="Here's a trick of discarded cards of us! We were ranked with coats as long as old master lived." {
+        citation source="Massinger."
+      }
+      
+      label type="domain" value="Her."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Coating" {
-    definition "To cover with a coat or outer garment"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cover with a coat or outer garment." {
+    }
+    
+    sense definition="To cover with a layer of any substance; as, to coat a jar with tin foil; to coat a ceiling." {
+    }
   }
-
-  phrase key="Cot" {
-    definition "An outer garment fitting the upper part of the body; especially, such a garment worn by men. Let each His adamantine coat gird well. --Milton"
-  }
-
-  phrase key="Coat armor" {
-    definition "See under"
-  }
-
-  phrase key="Coat of arms" {
-    definition "a translation of the French cotte d'armes, a garment of light material worn over the armor in the 15th and 16th centuries. This was often charged with the heraldic bearings of the wearer. Hence, an heraldic achievement; the bearings of any person, taken together"
-  }
-
-  phrase key="Coat card" {
-    definition "a card bearing a coated figure; the king, queen, or knave of playing cards. ```I am a coat card indeed.' `Then thou must needs be a knave, for thou art neither king nor queen.''' --Rowley"
-  }
-
-  phrase key="Coat link" {
-    definition "a pair of buttons or studs joined by a link, to hold together the lappels of a double-breasted coat; or a button with a loop for a single-breasted coat"
-  }
-
-  phrase key="Coat of mail" {
-    definition "a defensive garment of chain mail. See , under"
-  }
-
-  phrase key="Mast coat" {
-    definition "a piece of canvas nailed around a mast, where it passes through the deck, to prevent water from getting below"
-  }
-
-  phrase key="Sail coat" {
-    definition "a canvas cover laced over furled sails, and the like, to keep them dry and clean"
-  }
-
 }

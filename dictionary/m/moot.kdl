@@ -1,37 +1,53 @@
 dictionary-entry headword="Moot" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. m[=o"
-
-  part-of-speech pos="adjective" {
-    sense definition="A meeting for discussion and deliberation; esp., a meeting of the people of a village or district, in Anglo-Saxon times, for the discussion and settlement of matters of common interest; -- usually in composition; as, folk-moot. --J. R. Green" {
+  
+  etymology "[OE. moten, motien, AS. mōtan to meet or assemble for conversation, to discuss, dispute, fr. mōt, gemōt, a meeting, an assembly; akin to Icel. mōt, MHG. muoz. Cf. Meet to come together.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To argue for and against; to debate; to discuss; to propose for discussion." {
+      
+      example sentence="A problem which hardly has been mentioned, much less mooted, in this country." {
+        citation source="Sir W. Hamilton."
+      }
     }
-
+    
+    sense definition="Specifically: To discuss by way of exercise; to argue for practice; to propound and discuss in a mock court." {
+      
+      example sentence="First a case is appointed to be mooted by certain young men, containing some doubtful controversy." {
+        citation source="Sir T. Elyot."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To argue or plead in a supposed case." {
+      
+      example sentence="There is a difference between mooting and pleading; between fencing and fighting." {
+        citation source="B. Jonson."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A meeting for discussion and deliberation; esp., a meeting of the people of a village or district, in Anglo-Saxon times, for the discussion and settlement of matters of common interest; – usually in composition; as, folk-moot." {
+    }
+  }
+  
   part-of-speech pos="verb" {
-    sense definition="[From , v.] A discussion or debate; especially, a discussion of fictitious causes by way of practice. The pleading used in courts and chancery called moots. --Sir T. Elyot" {
-      cross-reference type="related term" target="Moot"
+    
+    sense definition="A discussion or debate; especially, a discussion of fictitious causes by way of practice." {
+      
+      example sentence="The pleading used in courts and chancery called moots." {
+        citation source="Sir T. Elyot."
+      }
     }
-
   }
-
-  phrase key="Moot case" {
-    definition "a case or question to be mooted; a disputable case; an unsettled question. --Dryden"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Subject, or open, to argument or discussion; undecided; debatable; mooted." {
+    }
   }
-
-  phrase key="Moot court" {
-    definition "a mock court, such as is held by students of law for practicing the conduct of law cases"
-  }
-
-  phrase key="Moot point" {
-    definition "a point or question to be debated; a doubtful question. Moot \\Moot\\, v. See 1st . --Chaucer. Moot \\Moot\\, n. A ring for gauging wooden pins. Moot \\Moot\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Mooting" {
-    definition "To argue for and against; to debate; to discuss; to propose for discussion. A problem which hardly has been mentioned, much less mooted, in this country. --Sir W. Hamilton"
-  }
-
-  phrase key="So mote it be" {
-    definition "so be it; amen; -- a phrase in some rituals, as that of the Freemasons"
-  }
-
 }

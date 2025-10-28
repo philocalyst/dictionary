@@ -1,14 +1,29 @@
 dictionary-entry headword="Alliteration" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al*lit`er*a\"tion" region="General American"
-
+  
+  etymology "[L. ad + litera letter. See Letter.]"
+  pronunciation respelling="Al-litˊer-a′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Alliteration , n. [L. ad + litera letter. See" {
+    
+    sense definition="The repetition of the same letter at the beginning of two or more words immediately succeeding each other, or at short intervals; as in the following lines: -" {
+      
+      example sentence="""
+Behemoth, biggest born of earth, upheaved
+ His vastness.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Fly o’er waste fens and windy fields." {
+        citation source="Tennyson."
+      }
+      
+      example sentence="""
+In a somer seson whan soft was the sonne,
+ I shope me in shroudes as I a shepe were.
+""" {
+        citation source="P. Plowman."
+      }
     }
-
   }
-
-  phrase key="Letter" {
-    definition "] The repetition of the same letter at the beginning of two or more words immediately succeeding each other, or at short intervals; as in the following lines: Behemoth, biggest born of earth, upheaved His vastness. --Milton. Fly o'er waste fens and windy fields. --Tennyson. Note: The recurrence of the same letter in accented parts of words is also called alliteration. Anglo-Saxon poetry is characterized by alliterative meter of this sort. Later poets also employed it. In a somer seson whan soft was the sonne, I shope me in shroudes as I a shepe were. --P. Plowman"
-  }
-
 }

@@ -1,50 +1,50 @@
 dictionary-entry headword="Rupture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rup\"ture" region="General American"
-
-  etymology "imp. & p. p. {Ruptured}; p. pr. & vb. n. {Rupturing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To part by violence; to break; to burst; as, to rupture a blood vessel" {
-    }
-
-    sense definition="To produce a hernia in. Rupture \\Rup\"ture\\, v. i. To suffer a breach or disruption. Rupture \\Rup\"ture\\ (?; 135), n. [L. ruptura, fr. rumpere, ruptum to break: cf. F. rupture. See , and cf. a defeat.]" {
-      cross-reference type="related term" target="Reave"
-      cross-reference type="related term" target="Rout"
-    }
-
-    sense definition="The act of breaking apart, or separating; the state of being broken asunder; as, the rupture of the skin; the rupture of a vessel or fiber; the rupture of a lutestring. --Arbuthnot. Hatch from the egg, that soon, Bursting with kindly rupture, forth disclosed Their callow young. --Milton" {
-    }
-
-    sense definition="Breach of peace or concord between individuals; open hostility or war between nations; interruption of friendly relations; as, the parties came to a rupture. He knew that policy would disincline Napoleon from a rupture with his family. --E. Everett" {
-    }
-
-    sense definition="A bursting open, as of a steam boiler, in a less sudden manner than by explosion. See" {
-      cross-reference type="related term" target="Explosion"
-    }
-
-  }
-
+  
+  etymology "[L. ruptura, fr. rumpere, ruptum to break: cf. F. rupture. See Reave, and cf. Rout a defeat.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Rup′ture " language="en" script="Latn"
+  pronunciation respelling="Rup′ture" language="en" script="Latn"
+  pronunciation respelling="Rup′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Hernia. See" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Hernia"
+    
+    sense definition="The act of breaking apart, or separating; the state of being broken asunder; as, the rupture of the skin; the rupture of a vessel or fiber; the rupture of a lutestring." {
+      
+      example sentence="""
+Hatch from the egg, that soon,
+ Bursting with kindly rupture, forth disclosed
+ Their callow young.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Hernia , n.; pl. E. , L. . [L.] A protrusion, consisting of an organ or part which has escaped from its natural cavity, and projects through some natural or accidental opening in the walls of the latter; as, hernia of the brain, of the lung, or of the bowels. Hernia of the abdominal viscera in most common. Called also" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Hernias"
-      cross-reference type="related term" target="Herni"
-      cross-reference type="related term" target="rupture"
+    
+    sense definition="Breach of peace or concord between individuals; open hostility or war between nations; interruption of friendly relations; as, the parties came to a rupture." {
+      
+      example sentence="He knew that policy would disincline Napoleon from a rupture with his family." {
+        citation source="E. Everett."
+      }
     }
-
+    
+    sense definition="Hernia. See Hernia." {
+    }
+    
+    sense definition="A bursting open, as of a steam boiler, in a less sudden manner than by explosion. See Explosion." {
+    }
   }
-
-  phrase key="Modulus of rupture" {
-    definition "See under . Syn: Fracture; breach; break; burst; disruption; dissolution. See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To part by violence; to break; to burst; as, to rupture a blood vessel." {
+    }
+    
+    sense definition="To produce a hernia in." {
+    }
   }
-
-  phrase key="Strangulated hernia" {
-    definition "a hernia so tightly compressed in some part of the channel through which it has been protruded as to arrest its circulation, and produce swelling of the protruded part. It may occur in recent or chronic hernia, but is more common in the latter"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To suffer a breach or disruption." {
+    }
   }
-
 }

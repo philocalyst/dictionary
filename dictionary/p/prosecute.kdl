@@ -1,29 +1,38 @@
 dictionary-entry headword="Prosecute" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pros\"e*cute" region="General American"
-
-  etymology "imp. & p. p. {Prosecuted}; p. pr. & vb. n. {Prosecuting}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To follow or pursue with a view to reach, execute, or accomplish; to endeavor to obtain or complete; to carry on; to continue; as, to prosecute a scheme, hope, or claim. I am beloved Hermia; Why should not I, then, prosecute my right ? --Shak" {
+  
+  etymology "[L. prosecutus, p. p. of prosequi to follow, pursue. See Pursue.]"
+  pronunciation respelling="Pros′e-cute" language="en" script="Latn"
+  pronunciation respelling="Pros′e-cute" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To follow or pursue with a view to reach, execute, or accomplish; to endeavor to obtain or complete; to carry on; to continue; as, to prosecute a scheme, hope, or claim." {
+      
+      example sentence="""
+I am beloved Hermia;
+ Why should not I, then, prosecute my right ?
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To seek to obtain by legal process; as, to prosecute a right or a claim in a court of law" {
+    
+    sense definition="To seek to obtain by legal process; as, to prosecute a right or a claim in a court of law." {
     }
-
-    sense definition="To pursue with the intention of punishing; to accuse of some crime or breach of law, or to pursue for redress or punishment, before a legal tribunal; to proceed against judicially; as, to prosecute a man for trespass, or for a riot. To acquit themselves and prosecute their foes. --Milton. Prosecute \\Pros\"e*cute\\, v. i" {
-      label type="domain" value="Law"
+    
+    sense definition="To pursue with the intention of punishing; to accuse of some crime or breach of law, or to pursue for redress or punishment, before a legal tribunal; to proceed against judicially; as, to prosecute a man for trespass, or for a riot." {
+      
+      example sentence="To acquit themselves and prosecute their foes." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To institute and carry on a legal prosecution; as, to prosecute for public offenses. --Blackstone" {
-      label type="domain" value="Law"
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To follow after. [Obs.] --Latimer" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To follow after." {
     }
-
+    
+    sense definition="To institute and carry on a legal prosecution; as, to prosecute for public offenses." {
+    }
   }
-
 }

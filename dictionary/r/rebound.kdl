@@ -1,25 +1,46 @@
 dictionary-entry headword="Rebound" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*bound\"" region="General American"
-
-  etymology "Pref. re- + bound: cf. F. rebondir."
-
-  part-of-speech pos="adjective" {
-    sense definition="To spring back; to start back; to be sent back or reverberated by elastic force on collision with another body; as, a rebounding echo. Bodies which are absolutely hard, or so soft as to be void of elasticity, will not rebound from one another. --Sir I. Newton" {
+  
+  etymology "[Pref. re- + bound: cf. F. rebondir.]"
+  pronunciation respelling="(rē̍-bound′)" language="en" script="Latn"
+  pronunciation respelling="Re-bound′ " language="en" script="Latn"
+  pronunciation respelling="Re-bound′" language="en" script="Latn"
+  pronunciation respelling="Re-bound′" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To spring back; to start back; to be sent back or reverberated by elastic force on collision with another body; as, a rebounding echo." {
+      
+      example sentence="Bodies which are absolutely hard, or so soft as to be void of elasticity, will not rebound from one another." {
+        citation source="Sir I. Newton."
+      }
     }
-
-    sense definition="To bound again or repeatedly, as a horse. --Pope" {
+    
+    sense definition="To give back an echo." {
     }
-
+    
+    sense definition="To bound again or repeatedly, as a horse." {
+      
+      label type="domain" value="Firearms"
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To send back; to reverberate." {
+      
+      example sentence="Silenus sung; the vales his voice rebound." {
+        citation source="Dryden."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To give back an echo. [R.] --T. Warton" {
+    
+    sense definition="The act of rebounding; resilience." {
+      
+      example sentence="Flew . . . back, as from a rock, with swift rebound." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Rebounding lock" {
-    definition "one in which the hammer rebounds to half cock after striking the cap or primer. Rebound \\Re*bound\"\\, v. t. To send back; to reverberate. Silenus sung; the vales his voice rebound. --Dryden. Rebound \\Re*bound\"\\, n. The act of rebounding; resilience. Flew . . . back, as from a rock, with swift rebound. --Dryden"
-  }
-
 }

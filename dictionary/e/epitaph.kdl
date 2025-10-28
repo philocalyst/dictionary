@@ -1,17 +1,40 @@
 dictionary-entry headword="Epitaph" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ep\"i*taph" region="General American"
-
-  etymology "F. ['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="An inscription on, or at, a tomb, or a grave, in memory or commendation of the one buried there; a sepulchral inscription. Hang her an epitaph upon her tomb. --Shak" {
+  
+  etymology "[F. épitaphe, L. epitaphium a funeral oration, fr. Gr. �, orig. an adj., over or at a tomb; ἐπί upon + � tomb. Cf. Cenotaph.]"
+  pronunciation respelling="Ep′i-taph" language="en" script="Latn"
+  pronunciation respelling="Ep′i-taph" language="en" script="Latn"
+  pronunciation respelling="Ep′i-taph" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An inscription on, or at, a tomb, or a grave, in memory or commendation of the one buried there; a sepulchral inscription." {
+      
+      example sentence="Hang her an epitaph upon her tomb." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A brief writing formed as if to be inscribed on a monument, as that concerning Alexander: Epitaph \\Ep\"i*taph\\, v. t. To commemorate by an epitaph. [R.] Let me be epitaphed the inventor of English hexameters. --G. Harvey. Epitaph \\Ep\"i*taph\\, v. i. To write or speak after the manner of an epitaph. [R.] The common in their speeches epitaph upon him . . . --Bp. Hall" {
-      example "Sufficit huic tumulus, cui non sufficeret orbis."
-      example "He lived as a wolf and died as a dog."
+    
+    sense definition="A brief writing formed as if to be inscribed on a monument, as that concerning Alexander: “Sufficit huic tumulus, cui non sufficeret orbis.”" {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To commemorate by an epitaph." {
+      
+      example sentence="Let me be epitaphed the inventor of English hexameters." {
+        citation source="G. Harvey."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To write or speak after the manner of an epitaph." {
+      
+      example sentence="The common in their speeches epitaph upon him . . . “He lived as a wolf and died as a dog.”" {
+        citation source="Bp. Hall."
+      }
+    }
+  }
 }

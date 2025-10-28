@@ -1,15 +1,28 @@
 dictionary-entry headword="Jointure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Join\"ture" region="General American"
-
+  
+  etymology "[F. jointure a joint, orig., a joining, L. junctura, fr. jungere to join. See Join, and cf. Juncture.]"
+  pronunciation respelling="Join′ture" language="en" script="Latn"
+  pronunciation respelling="Join′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Jointure , n. [F. jointure a joint, orig., a joining, L. junctura, fr. jungere to join. See , and cf" {
-      cross-reference type="related term" target="Join"
+    
+    sense definition="A joining; a joint." {
     }
-
+    
+    sense definition="An estate settled on a wife, which she is to enjoy after husband’s decease, for her own life at least, in satisfaction of dower." {
+      
+      example sentence="""
+The jointure that your king must make,
+ Which with her dowry shall be counterpoised.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Juncture" {
-    definition "A joining; a joint"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To settle a jointure upon." {
+    }
   }
-
 }

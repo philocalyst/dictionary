@@ -1,22 +1,32 @@
 dictionary-entry headword="Definitive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*fin\"i*tive" region="General American"
-
-  etymology "L. definitivus: cf. F. d['e"
-
+  
+  etymology "[L. definitivus: cf. F. définitif.]"
+  pronunciation respelling="De-fin′i-tive" language="en" script="Latn"
+  pronunciation respelling="De-fin′i-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Determinate; positive; final; conclusive; unconditional; express. A strict and definitive truth. --Sir T. Browne. Some definitive . . . scheme of reconciliation. --Prescott" {
+    
+    sense definition="Determinate; positive; final; conclusive; unconditional; express." {
+      
+      example sentence="A strict and definitive truth." {
+        citation source="Sir T. Browne."
+      }
+      
+      example sentence="Some definitive . . . scheme of reconciliation." {
+        citation source="Prescott."
+      }
     }
-
-    sense definition="Limiting; determining; as, a definitive word" {
+    
+    sense definition="Limiting; determining; as, a definitive word." {
     }
-
+    
+    sense definition="Determined; resolved." {
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Determined; resolved. [Obs.] --Shak. Definitive \\De*fin\"i*tive\\, n. A word used to define or limit the extent of the signification of a common noun, such as the definite article, and some pronouns. Note: Definitives . . . are commonly called by grammarians articles. . . . They are of two kinds, either those properly and strictly so called, or else pronominal articles, such as this, that, any, other, some, all, no, none, etc. --Harris" {
-      label type="domain" value="Gram"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A word used to define or limit the extent of the signification of a common noun, such as the definite article, and some pronouns." {
     }
-
   }
-
 }

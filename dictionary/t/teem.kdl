@@ -1,13 +1,56 @@
 dictionary-entry headword="Teem" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Teem , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Teemed"
+  
+  etymology "[Icel. tæma to empty, from tōmr empty; akin to Dan. tömme to empty, Sw. tömma. See Toom to empty.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pour; – commonly followed by out; as, to teem out ale." {
     }
-
+    
+    sense definition="To pour, as steel, from a melting pot; to fill, as a mold, with molten metal." {
+    }
   }
-
-  phrase key="Teeming" {
-    definition "To bring forth young, as an animal; to produce fruit, as a plant; to bear; to be pregnant; to conceive; to multiply. If she must teem, Create her child of spleen. --Shak"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To think fit." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring forth young, as an animal; to produce fruit, as a plant; to bear; to be pregnant; to conceive; to multiply." {
+      
+      example sentence="""
+If she must teem,
+ Create her child of spleen.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To be full, or ready to bring forth; to be stocked to overflowing; to be prolific; to abound." {
+      
+      example sentence="His mind teeming with schemes of future deceit to cover former villainy." {
+        citation source="Sir W. Scott."
+      }
+      
+      example sentence="The young, brimful of the hopes and feeling which teem in our time." {
+        citation source="F. Harrison."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To produce; to bring forth." {
+      
+      example sentence="""
+That [grief] of an hour’s age doth hiss the speaker;
+ Each minute teems a new one.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

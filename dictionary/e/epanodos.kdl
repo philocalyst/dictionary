@@ -1,13 +1,18 @@
 dictionary-entry headword="Epanodos" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*pan\"o*dos" region="General American"
-
-  etymology "L., fr. Gr. ? a rising, return; 'epi` + ? a way up, rising; ? up + ? way."
-
+  
+  etymology "[L., fr. Gr. � a rising, return; ἐπί + � a way up, rising; � up + � way.]"
+  pronunciation respelling="E-pan′o-dos" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Epanodos , n. A figure of speech in which the parts of a sentence or clause are repeated in inverse order, as in the following: O more exceeding love, or law more just? Just law, indeed, but more exceeding love! --Milton" {
-      label type="domain" value="Rhet"
+    
+    sense definition="A figure of speech in which the parts of a sentence or clause are repeated in inverse order" {
+      
+      example sentence="""
+O more exceeding love, or law more just?
+ Just law, indeed, but more exceeding love!
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
 }

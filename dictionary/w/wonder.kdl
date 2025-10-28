@@ -1,35 +1,73 @@
 dictionary-entry headword="Wonder" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Won\"der" region="General American"
-
-  etymology "imp. & p. p. {Wondered}; p. pr. & vb. n. {Wondering}."
-
-  part-of-speech pos="interjection" {
-    sense definition="To be affected with surprise or admiration; to be struck with astonishment; to be amazed; to marvel. I could not sufficiently wonder at the intrepidity of these diminutive mortals. --Swift. We cease to wonder at what we understand. --Johnson" {
-    }
-
-    sense definition="To feel doubt and curiosity; to wait with uncertain expectation; to query in the mind; as, he wondered why they came. I wonder, in my soul, What you would ask me, that I should deny. --Shak. Wonder \\Won\"der\\, n. [OE. wonder, wunder, AS. wundor; akin to D. wonder, OS. wundar, OHG. wuntar, G. wunder, Icel. undr, Sw. & Dan. under, and perhaps to Gr. ? to gaze at.]" {
-    }
-
-    sense definition="Wonder is the effect of novelty upon ignorance. --Johnson. Note: Wonder expresses less than astonishment, and much less than amazement. It differs from admiration, as now used, in not being necessarily accompanied with love, esteem, or approbation" {
-    }
-
-  }
-
+  
+  etymology "[OE. wonder, wunder, AS. wundor; akin to D. wonder, OS. wundar, OHG. wuntar, G. wunder, Icel. undr, Sw. & Dan. under, and perhaps to Gr. � to gaze at.]"
+  pronunciation respelling="Won′der" language="en" script="Latn"
+  pronunciation respelling="Won′der" language="en" script="Latn"
+  pronunciation respelling="Won′der" language="en" script="Latn"
+  pronunciation respelling="Won′der" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That emotion which is excited by novelty, or the presentation to the sight or mind of something new, unusual, strange, great, extraordinary, or not well understood; surprise; astonishment; admiration; amazement. They were filled with wonder and amazement at that which had happened unto him. --Acts iii" {
+    
+    sense definition="That emotion which is excited by novelty, or the presentation to the sight or mind of something new, unusual, strange, great, extraordinary, or not well understood; surprise; astonishment; admiration; amazement." {
+      
+      example sentence="They were filled with wonder and amazement at that which had happened unto him." {
+        citation source="Acts iii. 10."
+      }
+      
+      example sentence="Wonder is the effect of novelty upon ignorance." {
+        citation source="Johnson."
+      }
     }
-
+    
+    sense definition="A cause of wonder; that which excites surprise; a strange thing; a prodigy; a miracle." {
+      
+      example sentence="To try things oft, and never to give over, doth wonders." {
+        citation source="Bacon."
+      }
+      
+      example sentence="I am as a wonder unto many." {
+        citation source="Ps. lxxi. 7."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be affected with surprise or admiration; to be struck with astonishment; to be amazed; to marvel." {
+      
+      example sentence="I could not sufficiently wonder at the intrepidity of these diminutive mortals." {
+        citation source="Swift."
+      }
+      
+      example sentence="We cease to wonder at what we understand." {
+        citation source="Johnson."
+      }
+    }
+    
+    sense definition="To feel doubt and curiosity; to wait with uncertain expectation; to query in the mind; as, he wondered why they came." {
+      
+      example sentence="""
+I wonder, in my soul,
+ What you would ask me, that I should deny.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A cause of wonder; that which excites surprise; a strange thing; a prodigy; a miracle. --Milton. To try things oft, and never to give over, doth wonders. --Bacon. I am as a wonder unto many. --Ps. lxxi. 7" {
-      example "Babylon, the wonder of all tongues."
+    
+    sense definition="Wonderful." {
+      
+      example sentence="After that he said a wonder thing." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  phrase key="Seven wonders of the world" {
-    definition "See in the Dictionary of Noted Names in Fiction. Wonder \\Won\"der\\, a. Wonderful. --Gower. After that he said a wonder thing. --Chaucer. Wonder \\Won\"der\\, adv. Wonderfully. [Obs.] --Chaucer"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Wonderfully." {
+    }
   }
-
 }

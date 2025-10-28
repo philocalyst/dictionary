@@ -1,17 +1,34 @@
 dictionary-entry headword="Lope" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="Lope , imp. of . And, laughing, lope into a tree. Spenser. Lope \\Lope\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Leap"
-      cross-reference type="related term" target="Loped"
+  
+  etymology "[See Leap.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="of Leap." {
+      
+      example sentence="And, laughing, lope into a tree. Spenser."
     }
-
   }
-
-  phrase key="Loping" {
-    definition "To leap; to dance. [Prov. Eng.] --Middleton"
-    example "He that lopes on the ropes."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To leap; to dance." {
+    }
+    
+    sense definition="To move with a leaping or bounding stride, as a horse." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A leap; a long step." {
+    }
+    
+    sense definition="An easy gait, consisting of long running strides or leaps." {
+      
+      example sentence="The mustang goes rollicking ahead, with the eternal lope, . . . a mixture of two or three gaits, as easy as the motions of a cradle." {
+        citation source="T. B. Thorpe."
+      }
+    }
+  }
 }

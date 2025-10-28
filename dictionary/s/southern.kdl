@@ -1,23 +1,25 @@
 dictionary-entry headword="Southern" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="South\"ern" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Southern , n. A Southerner. Southern \\South\"ern\\ (?; 277), a. [AS. s??ern. See .] Of or pertaining to the south; situated in, or proceeding from, the south; situated or proceeding toward the south" {
-      cross-reference type="related term" target="South"
+  
+  etymology "[AS. sūðern. See South.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="South′ern " language="en" script="Latn"
+  pronunciation respelling="South′ern" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to the south; situated in, or proceeding from, the south; situated or proceeding toward the south." {
+      
+      label type="domain" value="Astron."
+      
+      label type="domain" value="Astron."
+      
+      label type="domain" value="U.S. Hist. & Geog."
     }
-
   }
-
-  phrase key="Southern Cross" {
-    definition "a constellation of the southern hemisphere containing several bright stars so related in position as to resemble a cross"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A Southerner." {
+    }
   }
-
-  phrase key="Southern Fish" {
-    definition "a constelation of the southern hemisphere () containing the bright star Fomalhaut"
-  }
-
-  phrase key="Southern States" {
-    definition "(U.S. Hist. & Geog.), the States of the American Union lying south of Pennsylvania and the Ohio River, with Arkansas, Louisiana, and Texas. Before the Civil War, Missouri also, being a slave State, was classed as one of the Southern States"
-  }
-
 }

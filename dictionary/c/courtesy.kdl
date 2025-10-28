@@ -1,26 +1,67 @@
 dictionary-entry headword="Courtesy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Courte\"sy" region="General American"
-
+  
+  etymology "[OE. cortaisie, corteisie, courtesie, OF. curteisie, cortoisie, OF. curteisie, cortoisie, F. courtoisie, fr. curteis, corteis. See Courteous.]"
+  pronunciation respelling="(k?r′t?-s?)" language="en" script="Latn"
+  pronunciation respelling="(-s�z)" language="en" script="Latn"
+  pronunciation respelling="(kûrt′sy̆)" language="en" script="Latn"
+  pronunciation respelling="(-sĭd)" language="en" script="Latn"
+  pronunciation respelling="Cour′te-sy " language="en" script="Latn"
+  pronunciation respelling="Courte′sy " language="en" script="Latn"
+  pronunciation respelling="Courte′sy" language="en" script="Latn"
+  pronunciation respelling="Courte′sy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Politeness; civility; urbanity; courtliness. And trust thy honest-offered courtesy, With oft is sooner found in lowly sheds, With smoky rafters, than in tapestry walls And courts of princes, where it first was named, And yet is most pretended. --Milton. Pardon me, Messer Claudio, if once more I use the ancient courtesies of speech. --Longfellow" {
+    
+    sense definition="Politeness; civility; urbanity; courtliness." {
+      
+      example sentence="""
+And trust thy honest-offered courtesy,
+ With oft is sooner found in lowly sheds,
+ With smoky rafters, than in tapestry walls
+ And courts of princes, where it first was named,
+ And yet is most pretended.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Pardon me, Messer Claudio, if once more
+ I use the ancient courtesies of speech.
+""" {
+        citation source="Longfellow."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="An act of civility or respect; an act of kindness or favor performed with politeness. My lord, for your many courtesies I thank you. --Shak" {
+    
+    sense definition="An act of civility or respect; an act of kindness or favor performed with politeness." {
+      
+      example sentence="My lord, for your many courtesies I thank you." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Favor or indulgence, as distinguished from right; as, a title given one by courtesy" {
+    
+    sense definition="Favor or indulgence, as distinguished from right; as, a title given one by courtesy." {
     }
-
   }
-
-  phrase key="Courtesy title" {
-    definition "a title assumed by a person, or popularly conceded to him, to which he has no valid claim; as, the courtesy title of Lord prefixed to the names of the younger sons of noblemen. Syn: Politiness; urbanity; civility; complaisance; affability; courteousness; elegance; refinement; courtliness; good breeding. See . Courtesy \\Courte\"sy\\, v. t. To treat with civility"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An act of civility, respect, or reverence, made by women, consisting of a slight depression or dropping of the body, with bending of the knees." {
+      
+      example sentence="The lady drops a courtesy in token of obedience, and the ceremony proceeds as usual." {
+        citation source="Golgsmith."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a respectful salutation or movement of respect; esp. (with reference to women), to bow the body slightly, with bending of the knees." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To treat with civility." {
+    }
+  }
 }

@@ -1,13 +1,29 @@
 dictionary-entry headword="Stipendiary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sti*pen\"di*a*ry" region="General American"
-
-  etymology "L. stipendiarius: cf. F. stipendiaire."
-
+  
+  etymology "[L. stipendiarius: cf. F. stipendiaire.]"
+  pronunciation respelling="Sti-pen′di-a-ry" language="en" script="Latn"
+  pronunciation respelling="Sti-pen′di-a-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Stipendiary , a. Receiving wages, or salary; performing services for a stated price or compensation. His great stipendiary prelates came with troops of evil-appointed horseman not half full. --Knolles. Stipendiary \\Sti*pen\"di*a*ry\\, n.; pl. . One who receives a stipend. If thou art become A tyrant's vile stipendiary. --Glover" {
-      cross-reference type="related term" target="Stipendiaries"
+    
+    sense definition="Receiving wages, or salary; performing services for a stated price or compensation." {
+      
+      example sentence="His great stipendiary prelates came with troops of evil-appointed horseman not half full." {
+        citation source="Knolles."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who receives a stipend." {
+      
+      example sentence="""
+If thou art become
+ A tyrant’s vile stipendiary.
+""" {
+        citation source="Glover."
+      }
+    }
+  }
 }

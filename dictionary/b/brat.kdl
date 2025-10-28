@@ -1,22 +1,33 @@
 dictionary-entry headword="Brat" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A coarse garment or cloak; also, coarse clothing, in general. [Obs.] --Chaucer" {
-    }
-
-    sense definition="A coarse kind of apron for keeping the clothes clean; a bib. [Prov. Eng. & Scot.] --Wright" {
-    }
-
-    sense definition="A child; an offspring; -- formerly used in a good sense, but now usually in a contemptuous sense. --Shak. ``A beggar's brat.'' --Swift. O Israel! O household of the Lord! O Abraham's brats! O brood of blessed seed! --Gascoigne" {
-      example "This brat is none of mine."
-    }
-
-  }
-
+  
+  etymology "[OE. bratt coarse garnment, AS. bratt cloak, fr. the Celtic; cf. W. brat clout, rag, Gael. brat cloak, apron, rag, Ir. brat cloak; properly then, a child’s bib or clout; hence, a child.]"
+  pronunciation respelling="(brăt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The young of an animal. [Obs.] --L'Estrange. Brat \\Brat\\, n. A thin bed of coal mixed with pyrites or carbonate of lime" {
-      label type="domain" value="Mining"
+    
+    sense definition="A coarse garment or cloak; also, coarse clothing, in general." {
     }
-
+    
+    sense definition="A coarse kind of apron for keeping the clothes clean; a bib." {
+    }
+    
+    sense definition="A child; an offspring; – formerly used in a good sense, but now usually in a contemptuous sense." {
+      
+      example sentence="""
+O Israel! O household of the Lord!
+ O Abraham's brats! O brood of blessed seed!
+""" {
+        citation source="Gascoigne."
+      }
+    }
+    
+    sense definition="The young of an animal." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A thin bed of coal mixed with pyrites or carbonate of lime." {
+    }
+  }
 }

@@ -1,26 +1,33 @@
 dictionary-entry headword="Ravine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rav\"in" region="General American"
-
-  etymology "See 2d {Raven}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A torrent of water. [Obs.] --Cotgrave" {
-    }
-
-    sense definition="A deep and narrow hollow, usually worn by a stream or torrent of water; a gorge; a mountain cleft" {
-    }
-
-  }
-
+  
+  etymology "[See 2d Raven.]"
+  pronunciation respelling="(răv′’n)" language="en" script="Latn"
+  pronunciation respelling="(rȧ-vēn′)" language="en" script="Latn"
+  pronunciation respelling="Rav′in" language="en" script="Latn"
+  pronunciation respelling="Rav′ine " language="en" script="Latn"
+  pronunciation respelling="Rav′in" language="en" script="Latn"
+  pronunciation respelling="Rav′ine" language="en" script="Latn"
+  pronunciation respelling="Ra-vine′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Raven , n. [Written also , and" {
-      cross-reference type="related term" target="ravin"
+    
+    sense definition="Food obtained by violence; plunder; prey; raven." {
+      
+      example sentence="""
+Though Nature, red in tooth and claw
+ With ravine, shrieked against his creed.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="ravine" {
-    definition "Rapine; rapacity. --Ray"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A torrent of water." {
+    }
+    
+    sense definition="A deep and narrow hollow, usually worn by a stream or torrent of water; a gorge; a mountain cleft." {
+    }
   }
-
 }

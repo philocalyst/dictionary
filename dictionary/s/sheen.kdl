@@ -1,12 +1,40 @@
 dictionary-entry headword="Sheen" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. sehene, AS. sci['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Sheen , n. Brightness; splendor; glitter. --Milton. Sheen \\Sheen\\, a. ne, sc?ne, sc?ne, splendid, beautiful; akin to OFries. sk?ne, sk?ne, OS. sc?ni, D. schoon, G. sch[\"o]n, OHG. sc?ni, Goth, skanus, and E. shew; the original meaning being probably, visible, worth seeing. It is not akin to E. shine. See , v. t.] Bright; glittering; radiant; fair; showy; sheeny. [R., except in poetry.] This holy maiden, that is so bright and sheen. --Chaucer. Up rose each warrier bold and brave, Glistening in filed steel and armor sheen. --Fairfax. Sheen \\Sheen\\, v. i. To shine; to glisten. [Poetic] This town, That, sheening far, celestial seems to be. --Byron" {
-      example "Throned in celestial sheen."
-      cross-reference type="related term" target="Shew"
+  
+  etymology "[OE. sehene, AS. sciéne, sc�ne, sc�ne, splendid, beautiful; akin to OFries. sk�ne, sk�ne, OS. sc�ni, D. schoon, G. schön, OHG. sc�ni, Goth, skanus, and E. shew; the original meaning being probably, visible, worth seeing. It is not akin to E. shine. See Shew, transitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Bright; glittering; radiant; fair; showy; sheeny." {
+      
+      example sentence="This holy maiden, that is so bright and sheen." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+Up rose each warrier bold and brave,
+ Glistening in filed steel and armor sheen.
+""" {
+        citation source="Fairfax."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To shine; to glisten." {
+      
+      example sentence="""
+This town,
+ That, sheening far, celestial seems to be.
+""" {
+        citation source="Byron."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Brightness; splendor; glitter." {
+    }
+  }
 }

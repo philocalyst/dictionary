@@ -1,30 +1,56 @@
 dictionary-entry headword="Courage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cour\"age" region="General American"
-
-  etymology "OE. corage heart, mind, will, courage, OF. corage, F. courage, fr. a LL. derivative of L. cor heart. See {Heart}."
-
+  
+  etymology "[OE. corage heart, mind, will, courage, OF. corage, F. courage, fr. a LL. derivative of L. cor heart. See Heart.]"
+  pronunciation respelling="(kŭr′ā̍j; 48)" language="en" script="Latn"
+  pronunciation respelling="Cour′age " language="en" script="Latn"
+  pronunciation respelling="Cour′age" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The heart; spirit; temper; disposition. [Obs.] So priketh hem nature in here corages. --Chaucer. My lord, cheer up your spirits; our foes are nigh, and this soft courage makes your followers faint. --Shak" {
+    
+    sense definition="The heart; spirit; temper; disposition." {
+      
+      example sentence="So priketh hem nature in here corages." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+My lord, cheer up your spirits; our foes are nigh,
+ and this soft courage makes your followers faint.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="That quality of mind which enables one to encounter danger and difficulties with firmness, or without fear, or fainting of heart; valor; boldness; resolution. The king-becoming graces . . . Devotion, patience, courage, fortitude, I have no relish of them. --Shak. Courage that grows from constitution often forsakes a man when he has occasion for it. --Addison. Syn: Heroism; bravery; intrepidity; valor; gallantry; daring; firmness; hardihood; boldness; dauntlessness; resolution. Usage: See . --" {
-      cross-reference type="related term" target="Heroism"
-      cross-reference type="related term" target="Courage"
-      cross-reference type="related term" target="Bravery"
-      cross-reference type="related term" target="Fortitude"
+    
+    sense definition="Heart; inclination; desire; will." {
+      
+      example sentence="I’d such a courage to do him good." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Heart; inclination; desire; will. [Obs.] --Chaucer. I'd such a courage to do him good. --Shak" {
+    
+    sense definition="That quality of mind which enables one to encounter danger and difficulties with firmness, or without fear, or fainting of heart; valor; boldness; resolution." {
+      
+      example sentence="""
+The king-becoming graces . . . 
+ Devotion, patience, courage, fortitude,
+ I have no relish of them.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Courage that grows from constitution often forsakes a man when he has occasion for it." {
+        citation source="Addison."
+      }
     }
-
   }
-
-  phrase key="Intrepidity" {
-    definition "Courage is that firmness of spirit and swell of soul which meets danger without fear. Bravery is daring and impetuous courage, like that of one who has the reward continually in view, and displays his courage in daring acts. Fortitude has often been styled and consist in the habit of encountering danger and enduring pain with a steadfast and unbroken spirit. Valor is courage exhibited in war, and can not be applied to single combats; it is never used figuratively. Intrepidity is firm, unshaken courage. Gallantry is adventurous courage, which courts danger with a high and cheerful spirit. A man may show courage, fortitude, or intrepidity in the common pursuits of life, as well as in war. Valor, bravery, and gallantry are displayed in the contest of arms. Valor belongs only to battle; bravery may be shown in single combat; gallantry may be manifested either in attack or defense; but in the latter ease, the defense is usually turned into an attack"
-    example "passive courage,"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To inspire with courage; to encourage." {
+      
+      example sentence="Paul writeth unto Timothy . . . to courage him." {
+        citation source="Tyndale."
+      }
+    }
   }
-
 }

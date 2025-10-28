@@ -1,13 +1,37 @@
 dictionary-entry headword="Environ" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="En*vi\"ron" region="General American"
-
-  part-of-speech pos="adverb" {
-    sense definition="Environ , adv. About; around. [Obs.] Lord Godfrey's eye three times environ goes. --Fairfax. Environ \\En*vi\"ron\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. environner, fr. environ about, thereabout; pref. en- (L. in) + OF. viron circle, circuit, fr. OF. & F. virer to turn, LL. virare to turn up and down, topsy-turvy. Cf. .] To surround; to encompass; to encircle; to hem in; to be round about; to involve or envelop. Dwelling in a pleasant glade, With mountains round about environed. --Spenser. Environed he was with many foes. --Shak. Environ me with darkness whilst I write. --Donne" {
-      cross-reference type="related term" target="Environed"
-      cross-reference type="related term" target="Environing"
-      cross-reference type="related term" target="Veer"
+  
+  etymology "[F. environner, fr. environ about, thereabout; pref. en- (L. in) + OF. viron circle, circuit, fr. OF. & F. virer to turn, LL. virare to turn up and down, topsy-turvy. Cf. Veer.]"
+  pronunciation respelling="En-vi′ron" language="en" script="Latn"
+  pronunciation respelling="En-vi′ron" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To surround; to encompass; to encircle; to hem in; to be round about; to involve or envelop." {
+      
+      example sentence="""
+Dwelling in a pleasant glade,
+ With mountains round about environed.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Environed he was with many foes." {
+        citation source="Shak."
+      }
+      
+      example sentence="Environ me with darkness whilst I write." {
+        citation source="Donne."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="About; around." {
+      
+      example sentence="Lord Godfrey’s eye three times environ goes." {
+        citation source="Fairfax."
+      }
+    }
+  }
 }

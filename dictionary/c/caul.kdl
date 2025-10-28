@@ -1,19 +1,29 @@
 dictionary-entry headword="Caul" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A covering of network for the head, worn by women; also, a net. --Spenser" {
-    }
-
-    sense definition="A part of the amnion, one of the membranes enveloping the fetus, which sometimes is round the head of a child at its birth. It is deemed lucky to be with a caul or membrane over the face. This caul is esteemed an infallible preservative against drowning . . . According to Chysostom, the midwives frequently sold it for magic uses. --Grose. I was born with a caul, which was advertised for sale, in the newspapers, at the low price of fifteen guineas. --Dickens" {
-    }
-
-  }
-
+  
+  etymology "[OE. calle, kelle, prob. fr. F. cale; cf. Ir. calla a veil.]"
+  pronunciation respelling="(ka̤l)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The fold of membrane loaded with fat, which covers more or less of the intestines in mammals; the great omentum. See . The caul serves for the warming of the lower belly. --Ray" {
-      label type="domain" value="Anat"
-      cross-reference type="related term" target="Omentum"
+    
+    sense definition="A covering of network for the head, worn by women; also, a net." {
     }
-
+    
+    sense definition="The fold of membrane loaded with fat, which covers more or less of the intestines in mammals; the great omentum. See Omentum." {
+      
+      example sentence="The caul serves for the warming of the lower belly." {
+        citation source="Ray."
+      }
+    }
+    
+    sense definition="A part of the amnion, one of the membranes enveloping the fetus, which sometimes is round the head of a child at its birth; – called also a veil." {
+      
+      example sentence="It is deemed lucky to be with a caul or membrane over the face. This caul is esteemed an infallible preservative against drowning . . . According to Chrysostom, the midwives frequently sold it for magic uses." {
+        citation source="Grose."
+      }
+      
+      example sentence="I was born with a caul, which was advertised for sale, in the newspapers, at the low price of fifteen guineas." {
+        citation source="Dickens."
+      }
+    }
   }
-
 }

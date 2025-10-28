@@ -1,14 +1,53 @@
 dictionary-entry headword="Sermon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ser\"mon" region="General American"
-
+  
+  etymology "[OE. sermoun, sermun, F. sermon, fr. L. sermo, -onis, a speaking, discourse, probably fr. serer, sertum, to join, connect; hence, a connected speech. See Series.]"
+  pronunciation respelling="Ser′mon" language="en" script="Latn"
+  pronunciation respelling="Ser′mon" language="en" script="Latn"
+  pronunciation respelling="Ser′mon" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Sermon , n. [OE. sermoun, sermun, F. sermon, fr. L. sermo, -onis, a speaking, discourse, probably fr. serer, sertum, to join, connect; hence, a connected speech. See" {
+    
+    sense definition="A discourse or address; a talk; a writing; as, the sermons of Chaucer." {
     }
-
+    
+    sense definition="Specifically, a discourse delivered in public, usually by a clergyman, for the purpose of religious instruction and grounded on some text or passage of Scripture." {
+      
+      example sentence="""
+This our life exempt from public haunts
+ Finds tongues in trees, books in the running brooks,
+ Sermons in stones and good in everything.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+His preaching much, but more his practice, wrought,
+ A living sermon of the truths he taught.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Hence, a serious address; a lecture on one’s conduct or duty; an exhortation or reproof; a homily; – often in a depreciatory sense." {
+    }
   }
-
-  phrase key="Series" {
-    definition "A discourse or address; a talk; a writing; as, the sermons of Chaucer. --Chaucer"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To speak; to discourse; to compose or deliver a sermon." {
+      
+      example sentence="What needeth it to sermon of it more?" {
+        citation source="Chaucer."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To discourse to or of, as in a sermon." {
+    }
+    
+    sense definition="To tutor; to lecture." {
+    }
+  }
 }

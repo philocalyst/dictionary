@@ -1,22 +1,70 @@
 dictionary-entry headword="Lime" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imac"
-
+  
+  etymology "[See Leam a string.]"
+  pronunciation respelling="(līm)" language="en" script="Latn"
+  pronunciation respelling="(līmd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Lime (lm), n. [See a string.] A thong by which a dog is led; a leash. --Halliwell. Lime \\Lime\\, n. [Formerly line, for earlier lind. See .] The linden tree. See . Lime \\Lime\\, n. [F. lime; of Persian origin. See .] A fruit allied to the lemon, but much smaller; also, the tree which bears it. There are two kinds; , var. acida which is intensely sour, and the sweet lime (, var. Limetta) which is only slightly sour. Lime \\Lime\\, n. [AS. l[=i]m; akin to D. lijm, G. leim, OHG. l[=i]m, Icel. l[=i]m, Sw. lim, Dan. liim, L. limus mud, linere to smear, and E. loam. [root]126. Cf" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Leam"
-      cross-reference type="related term" target="Linden"
-      cross-reference type="related term" target="Linden"
-      cross-reference type="related term" target="Lemon"
-      cross-reference type="related term" target="Citrus Medica"
-      cross-reference type="related term" target="C. Medica"
-      cross-reference type="related term" target="Loam"
+    
+    sense definition="A thong by which a dog is led; a leash." {
     }
-
   }
-
-  phrase key="Liniment" {
-    definition "Birdlime. Like the lime That foolish birds are caught with. --Wordsworth"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The linden tree. See Linden." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The fruit of the Citrus aurantifolia, allied to the lemon, but greener in color; also, the tree which bears it." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Birdlime." {
+      
+      example sentence="""
+Like the lime
+ That foolish birds are caught with.
+""" {
+        citation source="Wordsworth."
+      }
+    }
+    
+    sense definition="Oxide of calcium, CaO; the white or gray, caustic substance, usually called quicklime, obtained by calcining limestone or shells, the heat driving off carbon dioxide and leaving lime. It develops great heat when treated with water, forming slaked lime, and is an essential ingredient of cement, plastering, mortar, etc." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To smear with a viscous substance, as birdlime." {
+      
+      example sentence="These twigs, in time, will come to be limed." {
+        citation source="L’Estrange."
+      }
+    }
+    
+    sense definition="To entangle; to insnare." {
+      
+      example sentence="""
+We had limed ourselves
+ With open eyes, and we must take the chance.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To treat with lime, or oxide or hydrate of calcium; to manure with lime; as, to lime hides for removing the hair; to lime sails in order to whiten them; to lime the lawn to decrease acidity of the soil." {
+      
+      example sentence="Land may be improved by draining, marling, and liming." {
+        citation source="Sir J. Child."
+      }
+    }
+    
+    sense definition="To cement." {
+    }
+  }
 }

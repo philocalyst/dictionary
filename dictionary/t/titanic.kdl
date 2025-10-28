@@ -1,30 +1,24 @@
-dictionary-entry headword="Titanic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ti*tan\"ic" region="General American"
-
-  etymology "Cf. F. titanique."
-
+dictionary-entry headword="titanic" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Cf. F. titanique.]"
+  pronunciation respelling="(tī̍-tăn′ĭk)" language="en" script="Latn"
+  pronunciation respelling="(tī̍-tăn′ĭk)" language="en" script="Latn"
+  pronunciation respelling="ti-tan′ic " language="en" script="Latn"
+  pronunciation respelling="ti-tan′ic " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Titanic , a. Of or relating to Titans, or fabled giants of ancient mythology; hence, enormous in size or strength; as, Titanic structures. Titanic \\Ti*tan\"ic\\, a. Of or pertaining to titanium; derived from, or containing, titanium; specifically, designating those compounds of titanium in which it has a higher valence as contrasted with the compounds" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="titanous"
+    
+    sense definition="Of or relating to Titans, or fabled giants of ancient mythology; hence, enormous in size or strength; as, Titanic structures." {
     }
-
   }
-
-  phrase key="Titanic acid" {
-    definition "a white amorphous powder, , obtained by decomposing certain titanates; -- called also"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to titanium; derived from, or containing, titanium; specifically, designating those compounds of titanium in which it has a higher valence as contrasted with the titanous compounds." {
+      
+      label type="domain" value="Chem."
+      
+      label type="domain" value="Min."
+    }
   }
-
-  phrase key="normal titanic acid" {
-    definition "By extension, any one of a series of derived acids, called also"
-  }
-
-  phrase key="polytitanic acid" {
-    definition "etc"
-  }
-
-  phrase key="Titanic iron ore" {
-    definition "See"
-  }
-
 }

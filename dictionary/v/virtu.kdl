@@ -1,17 +1,19 @@
 dictionary-entry headword="Virtu" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vir*tu\"" region="General American"
-
-  etymology "It. virt[`u"
-
+  
+  etymology "[It. virtù virtue, excellence, from L. virtus. See Virtue.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Vir-tu′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Virtu (?; 277), n. virtue, excellence, from L. virtus. See .] A love of the fine arts; a taste for curiosities. --J. Spence" {
-      cross-reference type="related term" target="Virtue"
+    
+    sense definition="A love of the fine arts; a taste for curiosities." {
+      
+      example sentence="""
+I had thoughts, in my chambers to place it in view,
+ To be shown to my friends as a piece of virtù.
+""" {
+        citation source="Goldsmith."
+      }
     }
-
   }
-
-  phrase key="An article" {
-    definition "or , , an object of art or antiquity; a curiosity, such as those found in museums or private collections. I had thoughts, in my chambers to place it in view, To be shown to my friends as a piece of virt. --Goldsmith"
-  }
-
 }

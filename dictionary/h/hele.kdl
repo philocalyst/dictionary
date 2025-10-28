@@ -1,13 +1,20 @@
 dictionary-entry headword="Hele" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Heal}, n."
-
+  
+  etymology "[See Heal, noun]"
+  
   part-of-speech pos="noun" {
-    sense definition="Hele , n. Health; welfare. [Obs.] --Chaucer. Hele \\Hele\\, v. t. [AS. helan, akin to D. helen, OHG. helan, G. hehlen, L. celare. [root]17. See , and cf. .] To hide; to cover; to roof. [Obs.] Hide and hele things. --Chaucer" {
-      example "In joy and perfyt hele."
-      cross-reference type="related term" target="Hell"
-      cross-reference type="related term" target="Conceal"
+    
+    sense definition="Health; welfare." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To hide; to cover; to roof." {
+      
+      example sentence="Hide and hele things." {
+        citation source="Chaucer."
+      }
+    }
+  }
 }

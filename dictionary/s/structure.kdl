@@ -1,20 +1,42 @@
 dictionary-entry headword="Structure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Struc\"ture" region="General American"
-
+  
+  etymology "[L. structura, from struere, structum, to arrange, build, construct; perhaps akin to E. strew: cf. F. structure. Cf. Construe, Destroy, Instrument, Obstruct.]"
+  pronunciation respelling="Struc′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Structure , n. [L. structura, from struere, structum, to arrange, build, construct; perhaps akin to E. strew: cf. F. structure. Cf" {
-      cross-reference type="related term" target="Construe"
-      cross-reference type="related term" target="Destroy"
+    
+    sense definition="The act of building; the practice of erecting buildings; construction." {
+      
+      example sentence="""
+His son builds on, and never is content
+ Till the last farthing is in structure spent.
+""" {
+        citation source="J. Dryden, Jr."
+      }
     }
-
+    
+    sense definition="Manner of building; form; make; construction." {
+      
+      example sentence="Want of insight into the structure and constitution of the terraqueous globe." {
+        citation source="Woodward."
+      }
+    }
+    
+    sense definition="Arrangement of parts, of organs, or of constituent particles, in a substance or body; as, the structure of a rock or a mineral; the structure of a sentence." {
+      
+      example sentence="It [basalt] has often a prismatic structure." {
+        citation source="Dana."
+      }
+    }
+    
+    sense definition="Manner of organization; the arrangement of the different tissues or parts of animal and vegetable organisms; as, organic structure, or the structure of animals and plants; cellular structure." {
+    }
+    
+    sense definition="That which is built; a building; esp., a building of some size or magnificence; an edifice." {
+      
+      example sentence="There stands a structure of majestic frame." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Instrument" {
-    definition "The act of building; the practice of erecting buildings; construction. His son builds on, and never is content Till the last farthing is in structure spent. --J. Dryden, Jr"
-  }
-
-  phrase key="Columnar structure" {
-    definition "See under"
-  }
-
 }

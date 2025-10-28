@@ -1,36 +1,41 @@
 dictionary-entry headword="Reservation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Res`er*va\"tion" region="General American"
-
-  etymology "Cf. F. r['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of reserving, or keeping back; concealment, or withholding from disclosure; reserve. --A. Smith. With reservation of an hundred knights. --Shak. Make some reservation of your wrongs. --Shak" {
-    }
-
-    sense definition="A tract of the public land reserved for some special use, as for schools, for the use of Indians, etc. [U.S.]" {
-    }
-
-    sense definition="A clause in an instrument by which some new thing is reserved out of the thing granted, and not in esse before. (b) A proviso. --Kent. Note: This term is often used in the same sense with exception, the technical distinction being disregarded" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="The portion of the sacramental elements reserved for purposes of devotion and for the communion of the absent and sick. (b) A term of canon law, which signifies that the pope reserves to himself appointment to certain benefices" {
-      label type="domain" value="Eccl"
-    }
-
-  }
-
+  
+  etymology "[Cf. F. réservation, LL. reservatio. See Reserve.]"
+  pronunciation respelling="(r?zˊ?r-v?′sh?n)" language="en" script="Latn"
+  pronunciation respelling="Resˊer-va′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Something withheld, either not expressed or disclosed, or not given up or brought forward. --Dryden" {
+    
+    sense definition="The act of reserving, or keeping back; concealment, or withholding from disclosure; reserve." {
+      
+      example sentence="With reservation of an hundred knights." {
+        citation source="Shak."
+      }
+      
+      example sentence="Make some reservation of your wrongs." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The state of being reserved, or kept in store. --Shak" {
+    
+    sense definition="Something withheld, either not expressed or disclosed, or not given up or brought forward." {
     }
-
+    
+    sense definition="A tract of the public land reserved for some special use, as for schools, for the use of Indians, etc." {
+    }
+    
+    sense definition="The state of being reserved, or kept in store." {
+    }
+    
+    sense definition="A clause in an instrument by which some new thing is reserved out of the thing granted, and not in esse before." {
+    }
+    
+    sense definition="A proviso." {
+    }
+    
+    sense definition="The portion of the sacramental elements reserved for purposes of devotion and for the communion of the absent and sick." {
+    }
+    
+    sense definition="A term of canon law, which signifies that the pope reserves to himself appointment to certain benefices." {
+    }
   }
-
-  phrase key="Mental reservation" {
-    definition "the withholding, or failing to disclose, something that affects a statement, promise, etc., and which, if disclosed, would materially change its import"
-  }
-
 }

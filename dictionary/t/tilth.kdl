@@ -1,16 +1,24 @@
 dictionary-entry headword="Tilth" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. til?, fr. tilian to till. See {Till} to cultivate."
-
-  part-of-speech pos="adjective" {
-    sense definition="The state of being tilled, or prepared for a crop; culture; as, land is good tilth. The tilth and rank fertility of its golden youth. --De Quincey" {
-    }
-
-  }
-
+  
+  etymology "[AS. til�, fr. tilian to till. See Till to cultivate.]"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is tilled; tillage ground. [R.] And so by tilth and grange . . . We gained the mother city. --Tennyson" {
+    
+    sense definition="The state of being tilled, or prepared for a crop; culture; as, land is good tilth." {
+      
+      example sentence="The tilth and rank fertility of its golden youth." {
+        citation source="De Quincey."
+      }
     }
-
+    
+    sense definition="That which is tilled; tillage ground." {
+      
+      example sentence="""
+And so by tilth and grange . . . 
+ We gained the mother city.
+""" {
+        citation source="Tennyson."
+      }
+    }
   }
-
 }

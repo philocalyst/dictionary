@@ -1,12 +1,35 @@
 dictionary-entry headword="Flick" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Flick}, v. t."
-
-  part-of-speech pos="verb" {
-    sense definition="Flick , v. t. To throw, snap, or toss with a jerk; to flirt; as, to flick a whiplash. Rude boys were flicking butter pats across chaos. --Kipling. Flick \\Flick\\, n. A light quick stroke or blow, esp. with something pliant; a flirt; also, the sound made by such a blow. She actually took the whip out of his hand and gave a flick to the pony. --Mrs. Humphry Ward. Flick \\Flick\\, n. A flitch; as, a flick of bacon. Flick \\Flick\\ (fl[i^]k), v. t. [imp. & p. p. (fl[i^]kt); p. pr. & vb. n. .] [Cf. Flicker.] To whip lightly or with a quick jerk; to flap; as, to flick a horse; to flick the dirt from boots. --Thackeray" {
-      cross-reference type="related term" target="Flicked"
-      cross-reference type="related term" target="Flicking"
+  
+  etymology "[Cf. Flicker.]"
+  pronunciation respelling="(flĭk)" language="en" script="Latn"
+  pronunciation respelling="(flĭkt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To whip lightly or with a quick jerk; to flap; as, to flick a horse; to flick the dirt from boots." {
     }
-
+    
+    sense definition="To throw, snap, or toss with a jerk; to flirt; as, to flick a whiplash." {
+      
+      example sentence="Rude boys were flicking butter pats across chaos." {
+        citation source="Kipling."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A flitch; as, a flick of bacon." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A light quick stroke or blow, esp. with something pliant; a flirt; also, the sound made by such a blow." {
+      
+      example sentence="She actually took the whip out of his hand and gave a flick to the pony." {
+        citation source="Mrs. Humphry Ward."
+      }
+    }
+  }
 }

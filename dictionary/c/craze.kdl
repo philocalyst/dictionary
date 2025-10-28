@@ -1,35 +1,73 @@
 dictionary-entry headword="Craze" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Burns"
-
+  
+  etymology "[OE. crasen to break, fr. Scand., perh. through OF.; cf. Sw. krasa to crackle, slå i kras, to break to pieces, F. écraser to crush, fr. the Scand. Cf. Crash.]"
+  pronunciation respelling="(krāz)" language="en" script="Latn"
+  pronunciation respelling="(krāzd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To break into pieces; to crush; to grind to powder. See Crase." {
+      
+      example sentence="God, looking forth, will trouble all his host, And craze their chariot wheels." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To weaken; to impair; to render decrepit." {
+      
+      example sentence="""
+Till length of years,
+ And sedentary numbness, craze my limbs.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To derange the intellect of; to render insane." {
+      
+      example sentence="Any man . . . that is crazed and out of his wits." {
+        citation source="Tilloston."
+      }
+      
+      example sentence="Grief hath crazed my wits." {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be crazed, or to act or appear as one that is crazed; to rave; to become insane." {
+      
+      example sentence="She would weep and he would craze." {
+        citation source="Keats."
+      }
+    }
+    
+    sense definition="To crack, as the glazing of porcelain or pottery." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To be crazed, or to act or appear as one that is crazed; to rave; to become insane. She would weep and he would craze. --Keats" {
+    
+    sense definition="Craziness; insanity." {
     }
-
-    sense definition="To crack, as the glazing of porcelain or pottery. Craze \\Craze\\, n" {
+    
+    sense definition="A strong habitual desire or fancy; a crotchet." {
+      
+      example sentence="It was quite a craze with him [Burns] to have his Jean dressed genteelly." {
+        citation source="Prof. Wilson."
+      }
     }
-
-    sense definition="Craziness; insanity" {
+    
+    sense definition="A temporary passion or infatuation, as for same new amusement, pursuit, or fashion; a fad; as, the bric-a-brac craze; the æsthetic craze." {
+      
+      example sentence="Various crazes concerning health and disease." {
+        citation source="W. Pater."
+      }
     }
-
-    sense definition="To break into pieces; to crush; to grind to powder. See" {
+    
+    sense definition="A crack in the glaze or enamel such as is caused by exposure of the pottery to great or irregular heat." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A strong habitual desire or fancy; a crotchet. It was quite a craze with him to have his Jean dressed genteelly. --Prof. Wilson" {
-    }
-
-    sense definition="A temporary passion or infatuation, as for same new amusement, pursuit, or fashion; as, the bric-a-brac craze; the [ae]sthetic craze. Various crazes concerning health and disease. --W. Pater. Craze \\Craze\\ (kr[=a]z), v. t. [imp. & p. p. (kr[=a]zd); p. pr. & vb. n. .] [OE. crasen to break, fr. Scand., perh. through OF.; cf. Sw. krasa to crackle, sl[*a] i kras, to break to pieces, F. ['e]craser to crush, fr. the Scand. Cf. .]" {
-      cross-reference type="related term" target="Crazed"
-      cross-reference type="related term" target="Crazing"
-      cross-reference type="related term" target="Crash"
-    }
-
-  }
-
-  phrase key="Crase" {
-    definition "To weaken; to impair; to render decrepit. Till length of years, And sedentary numbness, craze my limbs. --Milton"
-  }
-
 }

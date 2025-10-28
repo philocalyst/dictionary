@@ -1,15 +1,19 @@
 dictionary-entry headword="Reem" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Heb."
-
+  
+  etymology "[Heb.]"
+  pronunciation respelling="(r?m)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Reem (r?m), n. (Zo[\"o]l.) The Hebrew name of a horned wild animal, probably the Urus. Note: In King James's Version it is called unicorn; in the Revised Version, wild ox. --Job xxxix. 9. Reem \\Reem\\, v. t. [Cf. to make a hole in.] To open (the seams of a vessel's planking) for the purpose of calking them" {
-      cross-reference type="related term" target="Ream"
+    
+    sense definition="The Hebrew name of a horned wild animal, probably the Urus." {
     }
-
   }
-
-  phrase key="Reeming iron" {
-    definition "an iron chisel for reeming the seams of planks in calking ships"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To open (the seams of a vessel's planking) for the purpose of calking them." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
 }

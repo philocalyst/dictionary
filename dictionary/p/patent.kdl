@@ -1,32 +1,63 @@
 dictionary-entry headword="Patent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pat\"ent" region="General American"
-
-  etymology "imp. & p. p. {Patented}; p. pr. & vb. n. {Patenting}."
-
-  part-of-speech pos="verb" {
-    sense definition="Patent , v. t. To grant by patent; to make the subject of a patent; to secure or protect by patent; as, to patent an invention; to patent public lands. Patent \\Pat\"ent\\ (p[a^]t\"ent or p[=a]t\"ent), a. [L. patens, -entis, p. pr. of patere to be open: cf. F. patent. Cf" {
+  
+  etymology "[L. patens, -entis, p. pr. of patere to be open: cf. F. patent. Cf. Fathom.]"
+  pronunciation respelling="(păt′ent or pāt′ent)" language="en" script="Latn"
+  pronunciation respelling="pāt′ent" language="en" script="Latn"
+  pronunciation respelling="Pat′ent " language="en" script="Latn"
+  pronunciation respelling="Pat′ent" language="en" script="Latn"
+  pronunciation respelling="Pat′ent" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Open; expanded; evident; apparent; unconcealed; manifest; public; conspicuous." {
+      
+      example sentence="He had received instructions, both patent and secret." {
+        citation source="Motley."
+      }
     }
-
+    
+    sense definition="Open to public perusal; – said of a document conferring some right or privilege; as, letters patent. See Letters patent, under 3d Letter." {
+    }
+    
+    sense definition="Appropriated or protected by letters patent; secured by official authority to the exclusive possession, control, and disposal of some person or party; patented; as, a patent right; patent medicines." {
+      
+      example sentence="Madder . . . in King Charles the First’s time, was made a patent commodity." {
+        citation source="Mortimer."
+      }
+    }
+    
+    sense definition="Spreading; forming a nearly right angle with the steam or branch; as, a patent leaf." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Fathom" {
-    definition "Note: (Oftener pronounced pt\"ent in this sense) Open; expanded; evident; apparent; unconcealed; manifest; public; conspicuous. He had received instructions, both patent and secret. --Motley"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A letter patent, or letters patent; an official document, issued by a sovereign power, conferring a right or privilege on some person or party." {
+    }
+    
+    sense definition="A writing securing to an invention." {
+    }
+    
+    sense definition="A document making a grant and conveyance of public lands." {
+      
+      example sentence="Four other gentlemen of quality remained mentioned in that patent." {
+        citation source="Fuller."
+      }
+    }
+    
+    sense definition="The right or privilege conferred by such a document; hence, figuratively, a right, privilege, or license of the nature of a patent." {
+      
+      example sentence="If you are so fond over her iniquity, give her patent to offend." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Patent leather" {
-    definition "a varnished or lacquered leather, used for boots and shoes, and in carriage and harness work"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To grant by patent; to make the subject of a patent; to secure or protect by patent; as, to patent an invention; to patent public lands." {
+    }
   }
-
-  phrase key="Patent office" {
-    definition "a government bureau for the examination of inventions and the granting of patents"
-  }
-
-  phrase key="Patent right" {
-    definition "The exclusive right to an invention, and the control of its manufacture. (b) The right, granted by the sovereign, of exclusive control of some business of manufacture, or of the sale of certain articles, or of certain offices or prerogatives"
-  }
-
-  phrase key="Patent rolls" {
-    definition "A letter patent, or letters patent; an official document, issued by a sovereign power, conferring a right or privilege on some person or party. Specifically: A writing securing to an invention. (b) A document making a grant and conveyance of public lands. Four other gentlemen of quality remained mentioned in that patent. --Fuller. Note: In the United States, by the act of 1870, patents for inventions are issued for seventeen years, without the privilege of renewal except by act of Congress"
-  }
-
 }

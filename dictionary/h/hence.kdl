@@ -1,24 +1,60 @@
 dictionary-entry headword="Hence" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. hennes, hens (the s is prop. a genitive ending; cf. {-wards}), also hen, henne, hennen, heonnen, heonene, AS. heonan, heonon, heona, hine; akin to OHG. hinn[=a"
-
-  part-of-speech pos="noun" {
-    sense definition="From this place; away. --Chaucer. Arise, let us go hence. --John xiv" {
-      example "Or that we hence wend."
+  
+  etymology "[OE. hennes, hens (the s is prop. a genitive ending; cf. -wards), also hen, henne, hennen, heonnen, heonene, AS. heonan, heonon, heona, hine; akin to OHG. hinnān, G. hinnen, OHG. hina, G. hin; all from the root of E. he. See He.]"
+  pronunciation respelling="(hĕns)" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="From this place; away." {
+      
+      example sentence="Arise, let us go hence." {
+        citation source="John xiv. 31."
+      }
+      
+      example sentence="I will send thee far hence unto the Gentiles." {
+        citation source="Acts xxii. 21."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="I will send thee far hence unto the Gentiles. --Acts xxii. 21" {
+    
+    sense definition="From this time; in the future; as, a week hence." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="From this time; in the future; as, a week hence. --Shak. Hence \\Hence\\, v. t. To send away. [Obs.] --Sir P. Sidney" {
-      example "Half an hour hence."
+    
+    sense definition="From this reason; therefore; – as an inference or deduction." {
+      
+      example sentence="Hence, perhaps, it is, that Solomon calls the fear of the Lord the beginning of wisdom." {
+        citation source="Tillotson."
+      }
     }
-
+    
+    sense definition="From this source or origin." {
+      
+      example sentence="""
+All other faces borrowed hence
+ Their light and grace.
+""" {
+        citation source="Suckling."
+      }
+      
+      example sentence="Whence come wars and fightings among you? Come they not hence, even of your lusts?" {
+        citation source="James. iv. 1."
+      }
+      
+      example sentence="An ancient author prophesied from hence." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Expelled from hence into a world
+ Of woe and sorrow.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To send away." {
+    }
+  }
 }

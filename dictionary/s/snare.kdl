@@ -1,17 +1,43 @@
 dictionary-entry headword="Snare" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Snare , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Snared"
+  
+  etymology "[AS. sneara cord, a string; akin to D. snoer, G. schnur, OHG. snour a cord, snarahha a noose, Dan. snare, Sw. & Icel. snara, Goth. sn�rj� a basket; and probably also to E. needle. See Needle, and cf. Snarl to entangle.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A contrivance, often consisting of a noose of cord, or the like, by which a bird or other animal may be entangled and caught; a trap; a gin." {
     }
-
+    
+    sense definition="Hence, anything by which one is entangled and brought into trouble." {
+      
+      example sentence="""
+If thou retire, the Dauphin, well appointed,
+ Stands with the snares of war to tangle thee.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The gut or string stretched across the lower head of a drum." {
+    }
+    
+    sense definition="An instrument, consisting usually of a wireloop or noose, for removing tumors, etc., by avulsion." {
+    }
   }
-
-  phrase key="Snaring" {
-    definition "A contrivance, often consisting of a noose of cord, or the like, by which a bird or other animal may be entangled and caught; a trap; a gin"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To catch with a snare; to insnare; to entangle; hence, to bring into unexpected evil, perplexity, or danger." {
+      
+      example sentence="Lest that too heavenly form . . . snare them." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+The mournful crocodile
+ With sorrow snares relenting passengers.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Snare drum" {
-    definition "the smaller common military drum, as distinguished from the bass drum; -- so called because (in order to render it more resonant) it has stretched across its lower head a catgut string or strings"
-  }
-
 }

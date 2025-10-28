@@ -1,13 +1,30 @@
 dictionary-entry headword="Votary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vo\"ta*ry" region="General American"
-
-  etymology "From L. votus, p. p. vovere to vow, to devote. See {Vote}, {Vow}."
-
-  part-of-speech pos="noun" {
-    sense definition="Votary , n.; pl. . One devoted, consecrated, or engaged by a vow or promise; hence, especially, one devoted, given, or addicted, to some particular service, worship, study, or state of life. ``You are already love's firm votary.'' --Shak. 'T was coldness of the votary, not the prayer, that was in fault. --Bp. Fell. But thou, my votary, weepest thou? --Emerson. Votary \\Vo\"ta*ry\\, a. Consecrated by a vow or promise; consequent on a vow; devoted; promised. Votary resolution is made equipollent to custom. --Bacon" {
-      cross-reference type="related term" target="Votaries"
+  
+  etymology "[From L. votus, p. p. vovere to vow, to devote. See Vote, Vow.]"
+  pronunciation respelling="Vo′ta-ry" language="en" script="Latn"
+  pronunciation respelling="Vo′ta-ry" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Consecrated by a vow or promise; consequent on a vow; devoted; promised." {
+      
+      example sentence="Votary resolution is made equipollent to custom." {
+        citation source="Bacon."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One devoted, consecrated, or engaged by a vow or promise; hence, especially, one devoted, given, or addicted, to some particular service, worship, study, or state of life." {
+      
+      example sentence="'T was coldness of the votary, not the prayer, that was in fault." {
+        citation source="Bp. Fell."
+      }
+      
+      example sentence="But thou, my votary, weepest thou?" {
+        citation source="Emerson."
+      }
+    }
+  }
 }

@@ -1,21 +1,19 @@
 dictionary-entry headword="Diffraction" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dif*frac\"tion" region="General American"
-
-  etymology "Cf. F. diffraction."
-
+  
+  etymology "[Cf. F. diffraction.]"
+  pronunciation respelling="Dif-frac′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Diffraction , n. The deflection and decomposition of light in passing by the edges of opaque bodies or through narrow slits, causing the appearance of parallel bands or fringes of prismatic colors, as by the action of a grating of fine lines or bars. Remarked by Grimaldi (1665), and referred by him to a property of light which he called diffraction. --Whewell" {
-      label type="domain" value="Opt"
+    
+    sense definition="The deflection and decomposition of light in passing by the edges of opaque bodies or through narrow slits, causing the appearance of parallel bands or fringes of prismatic colors, as by the action of a grating of fine lines or bars." {
+      
+      example sentence="Remarked by Grimaldi (1665), and referred by him to a property of light which he called diffraction." {
+        citation source="Whewell."
+      }
+      
+      label type="domain" value="Optics"
+      
+      label type="domain" value="Optics"
     }
-
   }
-
-  phrase key="Diffraction grating" {
-    definition "See under"
-  }
-
-  phrase key="Diffraction spectrum" {
-    definition "See under"
-  }
-
 }

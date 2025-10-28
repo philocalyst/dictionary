@@ -1,20 +1,30 @@
 dictionary-entry headword="Wend" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Wended}, Obs. {Went}; p. pr. & vb. n. {Wending}."
-
+  
+  etymology "[AS. wendan to turn, to go, caus. of windan to wind; akin to OS. wendian, OFries. wenda, D. wenden to turn, G. wenden, Icel. venda, Sw. vända, Dan. vende, Goth. wandjan. See Wind to turn, and cf. Went.]"
+  pronunciation respelling="(wĕnd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To go; to pass; to betake one’s self." {
+      
+      example sentence="To Athens shall the lovers wend." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To turn round." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To direct; to betake; – used chiefly in the phrase to wend one's way. Also used reflexively." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To go; to pass; to betake one's self. --Chaucer. To Athens shall the lovers wend. --Shak" {
-      example "To Canterbury they wend."
+    
+    sense definition="A large extent of ground; a perambulation; a circuit." {
     }
-
   }
-
-  part-of-speech pos="pronoun" {
-    sense definition="To turn round. [Obs.] --Sir W. Raleigh. Wend \\Wend\\, obs. p. p. of . --Chaucer. Wend \\Wend\\, v. t. To direct; to betake; -- used chiefly in the phrase to wend one's way. Also used reflexively. --Surrey. Wend \\Wend\\, n. A large extent of ground; a perambulation; a circuit. [Obs.] --Burrill. Wends \\Wends\\, n. pl.; sing. . A Slavic tribe which once occupied the northern and eastern parts of Germany, of which a small remnant exists" {
-      example "Great voyages to wend."
-      cross-reference type="related term" target="Wene"
-      cross-reference type="related term" target="Wend"
-    }
-
-  }
-
 }

@@ -1,12 +1,33 @@
 dictionary-entry headword="Feint" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Feint , v. i. To make a feint, or mock attack. Feint \\Feint\\, a. [F. feint, p. p. of feindre to feign. See" {
+  
+  etymology "[F. feint, p. p. of feindre to feign. See Feign.]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Feigned; counterfeit." {
+      
+      example sentence="Dressed up into any feint appearance of it." {
+        citation source="Locke."
+      }
     }
-
   }
-
-  phrase key="Feign" {
-    definition "That which is feigned; an assumed or false appearance; a pretense; a stratagem; a fetch. Courtley's letter is but a feint to get off. --Spectator"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That which is feigned; an assumed or false appearance; a pretense; a stratagem; a fetch." {
+      
+      example sentence="Courtley’s letter is but a feint to get off." {
+        citation source="Spectator."
+      }
+    }
+    
+    sense definition="A mock blow or attack on one part when another part is intended to be struck; – said of certain movements in fencing, boxing, war, etc." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a feint, or mock attack." {
+    }
+  }
 }

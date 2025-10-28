@@ -1,14 +1,20 @@
 dictionary-entry headword="Rehearsal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*hears\"al" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Rehearsal (r?*h?rs\"a), n. The act of rehearsing; recital; narration; repetition; specifically, a private recital, performance, or season of practice, in preparation for a public exhibition or exercise. --Chaucer. In rehearsal of our Lord's Prayer. --Hooker. Here's marvelous convenient place for our rehearsal. --Shak" {
+  pronunciation respelling="(r?-h?rs′a)" language="en" script="Latn"
+  pronunciation respelling="Re-hears′al " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of rehearsing; recital; narration; repetition; specifically, a private recital, performance, or season of practice, in preparation for a public exhibition or exercise." {
+      
+      example sentence="In rehearsal of our Lord’s Prayer." {
+        citation source="Hooker."
+      }
+      
+      example sentence="Here's marvelous convenient place for our rehearsal." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Theater"
     }
-
   }
-
-  phrase key="Dress rehearsal" {
-    definition "a private preparatory performance of a drama, opera, etc., in costume"
-  }
-
 }

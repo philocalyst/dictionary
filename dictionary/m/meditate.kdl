@@ -1,22 +1,29 @@
 dictionary-entry headword="Meditate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Med\"i*tate" region="General American"
-
-  etymology "imp. & p. p. {Meditated}; p. pr. & vb. n. {Meditating}."
-
-  part-of-speech pos="noun" {
-    sense definition="To contemplate; to keep the mind fixed upon; to study. --Ecclus. xiv. 20" {
-      example "Blessed is the man that doth meditate good things."
+  
+  etymology "[L. meditatus, p. p. of meditari to meditate; cf. Gr. � to learn, E. mind.]"
+  pronunciation respelling="Med′i-tate" language="en" script="Latn"
+  pronunciation respelling="Med′i-tate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To keep the mind in a state of contemplation; to dwell on anything in thought; to think seriously; to muse; to cogitate; to reflect." {
+      
+      example sentence="In his law doth he meditate day and night." {
+        citation source="Ps. i. 2."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To purpose; to intend; to design; to plan by revolving in the mind; as, to meditate a war. I meditate to pass the remainder of life in a state of undisturbed repose. --Washington. Syn: To consider; ponder; weigh; revolve; study. Usage: To , , . We meditate a design when we are looking out or waiting for the means of its accomplishment; we contemplate it when the means are at hand, and our decision is nearly or quite made. To intend is stronger, implying that we have decided to act when an opportunity may offer. A general meditates an attack upon the enemy; he contemplates or intends undertaking it at the earliest convenient season" {
-      cross-reference type="related term" target="Meditate"
-      cross-reference type="related term" target="Contemplate"
-      cross-reference type="related term" target="Intend"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To contemplate; to keep the mind fixed upon; to study." {
     }
-
+    
+    sense definition="To purpose; to intend; to design; to plan by revolving in the mind; as, to meditate a war." {
+      
+      example sentence="I meditate to pass the remainder of life in a state of undisturbed repose." {
+        citation source="Washington."
+      }
+    }
   }
-
 }

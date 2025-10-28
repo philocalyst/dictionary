@@ -1,17 +1,56 @@
 dictionary-entry headword="Frequent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fre\"quent" region="General American"
-
-  etymology "L. frequens, -entis, crowded, frequent, akin to farcire to stuff: cf. F. fr['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="Frequent , a. quent. Cf" {
+  
+  etymology "[L. frequens, -entis, crowded, frequent, akin to farcire to stuff: cf. F. fréquent. Cf. Farce, noun]"
+  pronunciation respelling="Fre′quent" language="en" script="Latn"
+  pronunciation respelling="Fre-quent′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Often to be met with; happening at short intervals; often repeated or occurring; as, frequent visits." {
     }
-
+    
+    sense definition="Addicted to any course of conduct; inclined to indulge in any practice; habitual; persistent." {
+      
+      example sentence="He has been loud and frequent in declaring himself hearty for the government." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Full; crowded; thronged." {
+      
+      example sentence="’T is Cæsar's will to have a frequent senate." {
+        citation source="B. Jonson."
+      }
+    }
+    
+    sense definition="Often or commonly reported." {
+      
+      example sentence="""
+'T is frequent in the city he hath subdued
+ The Catti and the Daci.
+""" {
+        citation source="Massinger."
+      }
+    }
   }
-
-  phrase key="Farce" {
-    definition "Often to be met with; happening at short intervals; often repeated or occurring; as, frequent visits. --Byron"
-    example "Frequent feudal towers."
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To visit often; to resort to often or habitually; as, to frequent a tavern." {
+      
+      example sentence="He frequented the court of Augustus." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To make full; to fill." {
+      
+      example sentence="""
+With their sighs the air
+ Frequenting, sent from hearts contrite.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

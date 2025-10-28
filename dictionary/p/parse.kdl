@@ -1,13 +1,16 @@
-dictionary-entry headword="Parse" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Parse , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Parsed"
+dictionary-entry headword="parse" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. pars a part; pars orationis a part of speech. See Part, noun]"
+  pronunciation respelling="(pärs)" language="en" script="Latn"
+  pronunciation respelling="(pärst)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To resolve into its elements, as a sentence, pointing out the several parts of speech, and their relation to each other by government or agreement; to analyze and describe grammatically." {
+      
+      example sentence="Let him construe the letter into English, and parse it over perfectly." {
+        citation source="Ascham."
+      }
     }
-
   }
-
-  phrase key="Parsing" {
-    definition "] To resolve into its elements, as a sentence, pointing out the several parts of speech, and their relation to each other by government or agreement; to analyze and describe grammatically. Let him construe the letter into English, and parse it over perfectly. --Ascham"
-  }
-
 }

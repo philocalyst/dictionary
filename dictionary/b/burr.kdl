@@ -1,67 +1,76 @@
 dictionary-entry headword="Burr" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. burre burdock; cf. Dan. borre, OSw. borra, burdock, thistle; perh. akin to E. bristle (burr- for burz-), or perh. to F. bourre hair, wool, stuff; also, according to Cotgrave, ``the downe, or hairie coat, wherewith divers herbes, fruits, and flowers, are covered,'' fr. L. burrae trifles, LL. reburrus rough."
-
-  part-of-speech pos="verb" {
-    sense definition="Burr , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Burred"
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Any rough or prickly envelope of the seeds of plants, whether a pericarp, a persistent calyx, or an involucre, as of the chestnut and burdock. Also, any weed which bears burs. Amongst rude burs and thistles. --Milton. Bur and brake and brier. --Tennyson" {
-      label type="domain" value="Botany"
-    }
-
-    sense definition="The thin ridge left by a tool in cutting or shaping metal. See , n., 2" {
-      cross-reference type="related term" target="Burr"
-    }
-
-    sense definition="A ring of iron on a lance or spear. See , n., 4" {
-      cross-reference type="related term" target="Burr"
-    }
-
-    sense definition="A clinker; a partially vitrified brick" {
-    }
-
-    sense definition="A small circular saw. (b) A triangular chisel. (c) A drill with a serrated head larger than the shank; -- used by dentists" {
-      label type="domain" value="Mech"
-    }
-
-    sense definition="[Cf. Gael. borr, borra, a knob, bunch.] (Zo[\"o]l.) The round knob of an antler next to a deer's head. [Commonly written .]" {
-      cross-reference type="related term" target="burr"
-    }
-
-  }
-
+  
+  etymology "[OE. burre burdock; cf. Dan. borre, OSw. borra, burdock, thistle; perh. akin to E. bristle (burr- for burz-), or perh. to F. bourre hair, wool, stuff; also, according to Cotgrave, “the downe, or hairie coat, wherewith divers herbes, fruits, and flowers, are covered,” fr. L. burrae trifles, LL. reburrus rough.]"
+  pronunciation respelling="(bûr)" language="en" script="Latn"
+  pronunciation respelling="(bûr)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The lobe of the ear. See , n., 5" {
-      cross-reference type="related term" target="Burr"
+    
+    sense definition="Any rough or prickly envelope of the seeds of plants, whether a pericarp, a persistent calyx, or an involucre, as of the chestnut and burdock; a seed vessel having hooks or prickles. Also, any weed which bears burs." {
+      
+      example sentence="Amongst rude burs and thistles." {
+        citation source="Milton."
+      }
+      
+      example sentence="Bur and brake and brier." {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="The sweetbread" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The sweetbread." {
     }
-
+    
+    sense definition="A clinker; a partially vitrified brick." {
+    }
+    
+    sense definition="A small circular saw." {
+    }
+    
+    sense definition="A triangular chisel." {
+    }
+    
+    sense definition="A drill with a serrated head larger than the shank; – especially a small drill bit used by dentists." {
+    }
+    
+    sense definition="The round knob of an antler next to a deer’s head." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Burring" {
-    definition "Any rough or prickly envelope of the seeds of plants, whether a pericarp, a persistent calyx, or an involucre, as of the chestnut and burdock. Also, any weed which bears burs. Amongst rude burs and thistles. --Milton. Bur and brake and brier. --Tennyson"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A prickly seed vessel. See Bur, 1." {
+    }
+    
+    sense definition="The thin edge or ridge left by a tool in cutting or shaping metal, as in turning, engraving, pressing, etc.; also, the rough neck left on a bullet in casting." {
+      
+      example sentence="The graver, in plowing furrows in the surface of the copper, raises corresponding ridges or burrs." {
+        citation source="Tomlinson."
+      }
+    }
+    
+    sense definition="A thin flat piece of metal, formed from a sheet by punching; a small washer put on the end of a rivet before it is swaged down." {
+    }
+    
+    sense definition="A broad iron ring on a tilting lance just below the gripe, to prevent the hand from slipping." {
+    }
+    
+    sense definition="The lobe or lap of the ear." {
+    }
+    
+    sense definition="A guttural pronounciation of the letter r, produced by trilling the extremity of the soft palate against the back part of the tongue; rotacism; – often called the Newcastle burr, Northumberland burr, or Tweedside burr." {
+    }
   }
-
-  phrase key="Bur oak" {
-    definition "a useful and ornamental species of oak () with ovoid acorns inclosed in deep cups imbricated with pointed scales. It grows in the Middle and Western United States, and its wood is tough, close-grained, and durable"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To speak with burr; to make a hoarse or guttural murmur." {
+    }
   }
-
-  phrase key="Bur reed" {
-    definition "A prickly seed vessel. See , 1"
-  }
-
-  phrase key="Bur oak" {
-    definition "a useful and ornamental species of oak () with ovoid acorns inclosed in deep cups imbricated with pointed scales. It grows in the Middle and Western United States, and its wood is tough, close-grained, and durable"
-  }
-
-  phrase key="Bur reed" {
-    definition "a plant of the genus , having long ribbonlike leaves"
-  }
-
 }

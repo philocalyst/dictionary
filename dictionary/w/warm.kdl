@@ -1,41 +1,111 @@
 dictionary-entry headword="Warm" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Warmer}; superl. {Warmest}."
-
+  
+  etymology "[AS. wearm; akin to OS., OFries., D., & G. warm, Icel. varmr, Sw. & Dan. varm, Goth. warmjan to warm; probably akin to Lith. virti to cook, boil; or perhaps to Skr. gharma heat, OL. formus warm. ���, ���.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having heat in a moderate degree; not cold as, warm milk." {
+      
+      example sentence="Warm and still is the summer night." {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="Having a sensation of heat, esp. of gentle heat; glowing." {
+    }
+    
+    sense definition="Subject to heat; having prevalence of heat, or little or no cold weather; as, the warm climate of Egypt." {
+    }
+    
+    sense definition="Fig.: Not cool, indifferent, lukewarm, or the like, in spirit or temper; zealous; ardent; fervent; excited; sprightly; irritable; excitable." {
+      
+      example sentence="Mirth, and youth, and warm desire!" {
+        citation source="Milton."
+      }
+      
+      example sentence="Each warm wish springs mutual from the heart." {
+        citation source="Pope."
+      }
+      
+      example sentence="They say he’s warm man and does not care to be mad� mouths at." {
+        citation source="Addison."
+      }
+      
+      example sentence="I had been none of the warmest of partisans." {
+        citation source="Hawthor��."
+      }
+    }
+    
+    sense definition="Violent; vehement; furious; excited; passionate; as, a warm contest; a warm debate." {
+      
+      example sentence="Welcome, daylight; we shall have warm work on't." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Being well off as to property, or in good circumstances; forehanded; rich." {
+      
+      example sentence="Warm householders, every one of them." {
+        citation source="W. Irving."
+      }
+      
+      example sentence="You shall have a draft upon him, payable at sight: and let me tell you he as warm a man as any within five miles round him." {
+        citation source="Goldsmith."
+      }
+    }
+    
+    sense definition="In children's games, being near the object sought for; hence, being close to the discovery of some person, thing, or fact concealed." {
+      
+      example sentence="Here, indeed, young Mr. Dowse was getting “warm,” �� children say at blindman's buff." {
+        citation source="Black."
+      }
+    }
+    
+    sense definition="Having yellow or red for a basis, or in their composition; – said of colors, and opposed to cold which is of blue and its compounds." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="Having heat in a moderate degree; not cold as, warm milk. --Shak. Warm and still is the summer night. --Longfellow" {
-      example "Whose blood is warm within."
+    
+    sense definition="To communicate a moderate degree of heat to; to render warm; to supply or furnish heat to; as, a stove warms an apartment." {
+      
+      example sentence="Then shall it [an ash tree] be for a man to burn; for he will take thereof and warm himself." {
+        citation source="Isa. xliv 15"
+      }
+      
+      example sentence="Enough to warm, but not enough to burn." {
+        citation source="Longfellow."
+      }
     }
-
-    sense definition="Having a sensation of heat, esp. of gentle heat; glowing" {
+    
+    sense definition="To make engaged or earnest; to interest; to engage; to excite ardor or zeal; to enliven." {
+      
+      example sentence="I formerly warmed my head with reading controversial writings." {
+        citation source="Pope."
+      }
+      
+      example sentence="Bright hopes, that erst bosom warmed." {
+        citation source="Keble."
+      }
     }
-
-    sense definition="Violent; vehement; furious; excited; passionate; as, a warm contest; a warm debate. Welcome, daylight; we shall have warm work on't. --Dryden" {
-    }
-
-    sense definition="Being well off as to property, or in good circumstances; forehanded; rich. [Colloq.] Warm householders, every one of them. --W. Irving. You shall have a draft upon him, payable at sight: and let me tell you he as warm a man as any within five miles round him. --Goldsmith" {
-    }
-
-    sense definition="Having yellow or red for a basis, or in their composition; -- said of colors, and opposed to cold which is of blue and its compounds. Syn: Ardent; zealous; fervent; glowing; enthusiastic; cordial; keen; violent; furious; hot. Warm \\Warm\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Paint"
-      cross-reference type="related term" target="Warmed"
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become warm, or moderately heated; as, the earth soon warms in a clear day summer." {
+      
+      example sentence="There shall not be a coal to warm at." {
+        citation source="Isa. xlvii. 14."
+      }
+    }
+    
+    sense definition="To become ardent or animated; as, the speake� warms as he proceeds." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Subject to heat; having prevalence of heat, or little or no cold weather; as, the warm climate of Egypt" {
+    
+    sense definition="The act of warming, or the state of being warmed; a warming; a heating." {
     }
-
-    sense definition="Fig.: Not cool, indifferent, lukewarm, or the like, in spirit or temper; zealous; ardent; fervent; excited; sprightly; irritable; excitable. Mirth, and youth, and warm desire! --Milton. Each warm wish springs mutual from the heart. --Pope. They say he's warm man and does not care to be mad? mouths at. --Addison. I had been none of the warmest of partisans. --Hawthor??" {
-    }
-
-    sense definition="In children's games, being near the object sought for; hence, being close to the discovery of some person, thing, or fact concealed. [Colloq.] Here, indeed, young Mr. Dowse was getting ?? children say at blindman's buff. --Black" {
-    }
-
   }
-
-  phrase key="Warming" {
-    definition "To communicate a moderate degree of heat to; to render warm; to supply or furnish heat to; as, a stove warms an apartment. Then shall it [an ash tree] be for a man to burn; for he will take thereof and warm himself. --Isa. xliv 15 Enough to warm, but not enough to burn. --Longfellow"
-  }
-
 }

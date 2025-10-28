@@ -1,47 +1,79 @@
 dictionary-entry headword="Dissolve" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*solve\"" region="General American"
-
-  etymology "imp. & p. p. {Dissolved}; p. pr. & vb. n. {Dissolving}."
-
-  part-of-speech pos="noun" {
-    sense definition="To waste away; to be dissipated; to be decomposed or broken up" {
+  
+  etymology "[L. dissolvere, dissolutum; dis- + solvere to loose, free. See Solve, and cf. Dissolute.]"
+  pronunciation respelling="Dis-solve′" language="en" script="Latn"
+  pronunciation respelling="Dis-solve′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To separate into competent parts; to disorganize; to break up; hence, to bring to an end by separating the parts, sundering a relation, etc.; to terminate; to destroy; to deprive of force; as, to dissolve a partnership; to dissolve Parliament." {
+      
+      example sentence="Lest his ungoverned rage dissolve the life." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To break the continuity of; to disconnect; to disunite; to sunder; to loosen; to undo; to separate. Nothing can dissolve us. --Shak. Down fell the duke, his joints dissolved asunder. --Fairfax. For one people to dissolve the political bands which have connected them with another. --The Declaration of Independence" {
+    
+    sense definition="To break the continuity of; to disconnect; to disunite; to sunder; to loosen; to undo; to separate." {
+      
+      example sentence="Nothing can dissolve us." {
+        citation source="Shak."
+      }
+      
+      example sentence="Down fell the duke, his joints dissolved asunder." {
+        citation source="Fairfax."
+      }
+      
+      example sentence="For one people to dissolve the political bands which have connected them with another." {
+        citation source="The Declaration of Independence."
+      }
     }
-
-    sense definition="5. To relax by pleasure; to make powerless. Angels dissolved in hallelujahs lie. --Dryden" {
+    
+    sense definition="To convert into a liquid by means of heat, moisture, etc.,; to melt; to liquefy; to soften." {
+      
+      example sentence="As if the world were all dissolved to tears." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To annul; to rescind; to discharge or release; as, to dissolve an injunction. Syn: See" {
-      label type="domain" value="Law"
-      cross-reference type="related term" target="Adjourn"
+    
+    sense definition="To solve; to clear up; to resolve." {
+      
+      example sentence="Make interpretations and dissolve doubts." {
+        citation source="Dan. v. 16."
+      }
     }
-
+    
+    sense definition="To relax by pleasure; to make powerless." {
+      
+      example sentence="Angels dissolved in hallelujahs lie." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To annul; to rescind; to discharge or release; as, to dissolve an injunction." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To become fluid; to be melted; to be liquefied. A figure Trenched in ice, which with an hour's heat Dissolves to water, and doth lose his form. --Shak" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To waste away; to be dissipated; to be decomposed or broken up." {
     }
-
-    sense definition="To separate into competent parts; to disorganize; to break up; hence, to bring to an end by separating the parts, sundering a relation, etc.; to terminate; to destroy; to deprive of force; as, to dissolve a partnership; to dissolve Parliament. Lest his ungoverned rage dissolve the life. --Shak" {
+    
+    sense definition="To become fluid; to be melted; to be liquefied." {
+      
+      example sentence="""
+A figure
+ Trenched in ice, which with an hour’s heat
+ Dissolves to water, and doth lose his form.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To convert into a liquid by means of heat, moisture, etc.,; to melt; to liquefy; to soften. As if the world were all dissolved to tears. --Shak" {
+    
+    sense definition="To fade away; to fall to nothing; to lose power." {
+      
+      example sentence="The charm dissolves apace." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To fade away; to fall to nothing; to lose power. The charm dissolves apace. --Shak. Dissolve \\Dis*solve\"\\, v. t. [L. dissolvere, dissolutum; dis- + solvere to loose, free. See , and cf. .]" {
-      cross-reference type="related term" target="Solve"
-      cross-reference type="related term" target="Dissolute"
-    }
-
-    sense definition="To solve; to clear up; to resolve. --Tennyson. Make interpretations and dissolve doubts. --Dan. v" {
-      example "Dissolved the mystery."
-    }
-
-  }
-
 }

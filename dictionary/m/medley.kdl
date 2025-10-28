@@ -1,18 +1,42 @@
 dictionary-entry headword="Medley" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Med\"ley" region="General American"
-
-  etymology "OE. medlee, OF. mesl['e"
-
+  
+  etymology "[OE. medlee, OF. meslée, medlée, mellée, F. mêlée. See Meddle, and cf. Melée, Mellay.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Med′ley" language="en" script="Latn"
+  pronunciation respelling="Med′ley" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Medley , n.; pl. . e, medl['e]e, mell['e]e, F. m[^e]l['e]e. See , and cf" {
-      cross-reference type="related term" target="Medleys"
-      cross-reference type="related term" target="Meddle"
+    
+    sense definition="A mixture; a mingled and confused mass of ingredients, usually inharmonious; a jumble; a hodgepodge; – often used contemptuously." {
+      
+      example sentence="This medley of philosophy and war." {
+        citation source="Addison."
+      }
+      
+      example sentence="""
+Love is a medley of endearments, jars,
+ Suspicions, reconcilements, wars.
+""" {
+        citation source="W. Walsh."
+      }
     }
-
+    
+    sense definition="The confusion of a hand to hand battle; a brisk, hand to hand engagement; a mêlée." {
+    }
+    
+    sense definition="A composition of passages detached from several different compositions; a potpourri." {
+    }
+    
+    sense definition="A cloth of mixed colors." {
+    }
   }
-
-  phrase key="Mel['E]e" {
-    definition "A mixture; a mingled and confused mass of ingredients, usually inharmonious; a jumble; a hodgepodge; -- often used contemptuously. This medley of philosophy and war. --Addison. Love is a medley of endearments, jars, Suspicions, reconcilements, wars. --W. Walsh"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Mixed; of mixed material or color." {
+    }
+    
+    sense definition="Mingled; confused." {
+    }
   }
-
 }

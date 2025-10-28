@@ -1,15 +1,39 @@
 dictionary-entry headword="Unfold" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un*fold\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Unfold , v. i. To open; to expand; to become disclosed or developed. The wind blows cold While the morning doth unfold. --J. Fletcher. Unfold \\Un*fold\"\\, v. t. [AS. unfealdan. See 1st , and" {
-      cross-reference type="related term" target="Un-"
+  
+  etymology "[AS. unfealdan. See 1st Un-, and Fold, transitive verb]"
+  pronunciation respelling="Un-fold′" language="en" script="Latn"
+  pronunciation respelling="Un-fold′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To open the folds of; to expand; to spread out; as, to unfold a tablecloth." {
+      
+      example sentence="Unfold thy forehead gathered into frowns." {
+        citation source="Herbert."
+      }
     }
-
+    
+    sense definition="To open, as anything covered or close; to lay open to view or contemplation; to bring out in all the details, or by successive development; to display; to disclose; to reveal; to elucidate; to explain; as, to unfold one’s designs; to unfold the principles of a science." {
+      
+      example sentence="Unfold the passion of my love." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To release from a fold or pen; as, to unfold sheep." {
+    }
   }
-
-  phrase key="Fold" {
-    definition "To open the folds of; to expand; to spread out; as, to unfold a tablecloth. Unfold thy forehead gathered into frowns. --Herbert"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To open; to expand; to become disclosed or developed." {
+      
+      example sentence="""
+The wind blows cold
+ While the morning doth unfold.
+""" {
+        citation source="J. Fletcher."
+      }
+    }
   }
-
 }

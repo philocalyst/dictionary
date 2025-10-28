@@ -1,17 +1,36 @@
 dictionary-entry headword="Gender" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gen\"der" region="General American"
-
+  
+  etymology "[OF. genre, gendre (with excrescent d.), F.genre, fr. L. genus, generis, birth, descent, race, kind, gender, fr. the root of genere, gignere, to beget, in pass., to be born, akin to E. kin. See Kin, and cf. Generate, Genre, Gentle, Genus.]"
+  pronunciation respelling="(jĕn′dẽr)" language="en" script="Latn"
+  pronunciation respelling="Gen′der " language="en" script="Latn"
+  pronunciation respelling="Gen′der" language="en" script="Latn"
+  pronunciation respelling="Gen′der" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Gender , n. [OF. genre, gendre (with excrescent d.), F. genre, fr. L. genus, generis, birth, descent, race, kind, gender, fr. the root of genere, gignere, to beget, in pass., to be born, akin to E. kin. See , and cf" {
-      cross-reference type="related term" target="Kin"
-      cross-reference type="related term" target="Generate"
+    
+    sense definition="Kind; sort." {
     }
-
+    
+    sense definition="Sex, male or female." {
+    }
+    
+    sense definition="A classification of nouns, primarily according to sex; and secondarily according to some fancied or imputed quality associated with sex." {
+      
+      example sentence="Gender is a grammatical distinction and applies to words only. Sex is natural distinction and applies to living objects." {
+        citation source="R. Morris."
+      }
+    }
   }
-
-  phrase key="Genre" {
-    definition "Kind; sort. --Shak"
-    example "One gender of herbs."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To beget; to engender." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To copulate; to breed." {
+    }
+  }
 }

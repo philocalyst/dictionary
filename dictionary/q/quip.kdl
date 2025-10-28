@@ -1,15 +1,38 @@
 dictionary-entry headword="Quip" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. W. chwip a quick flirt or turn, chwipio to whip, to move briskly, and E. whip. Cf. {Quib}, {Quibble}."
-
+  
+  etymology "[Cf. W. chwip a quick flirt or turn, chwipio to whip, to move briskly, and E. whip. Cf. Quib, Quibble.]"
+  pronunciation respelling="(kwĭp)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Quip , n. A smart, sarcastic turn or jest; a taunt; a severe retort; a gibe. Quips, and cranks, and wanton wiles. --Milton. He was full of joke and jest, But all his merry quips are o'er. --Tennyson. Quip \\Quip\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Quipped"
+    
+    sense definition="A smart, sarcastic turn or jest; a taunt; a severe retort; a gibe." {
+      
+      example sentence="Quips, and cranks, and wanton wiles." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+He was full of joke and jest,
+ But all his merry quips are o’er.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Quipping" {
-    definition "] To taunt; to treat with quips. The more he laughs, and does her closely quip. --Spenser. Quip \\Quip\\, v. i. To scoff; to use taunts. --Sir H. Sidney"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To taunt; to treat with quips." {
+      
+      example sentence="The more he laughs, and does her closely quip." {
+        citation source="Spenser."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To scoff; to use taunts." {
+    }
+  }
 }

@@ -1,24 +1,94 @@
 dictionary-entry headword="Rap" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Etymol. uncertain."
-
+  
+  etymology "[Etymol. uncertain.]"
+  pronunciation respelling="(răp)" language="en" script="Latn"
+  pronunciation respelling="(răpt)" language="en" script="Latn"
+  pronunciation respelling="(răpt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Rap , n. A lay or skein containing 120 yards of yarn. --Knight. Rap \\Rap\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Rapped"
+    
+    sense definition="A lay or skein containing 120 yards of yarn." {
     }
-
   }
-
-  phrase key="Rapping" {
-    definition "To strike with a quick blow; to knock on. With one great peal they rap the door. --Prior"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strike with a quick, sharp blow; to knock; as, to rap on the door." {
+    }
   }
-
-  phrase key="To rap and ren" {
-    definition "na plunder, fr. r[=a]n plunder, E. ran.] To seize and plunder; to snatch by violence. --Dryden. --Chaucer. All they could rap and rend pilfer. --Hudibras"
-    example "[Ye] waste all that ye may rape and renne."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To strike with a quick blow; to knock on." {
+      
+      example sentence="With one great peal they rap the door." {
+        citation source="Prior."
+      }
+    }
+    
+    sense definition="To free (a pattern) in a mold by light blows on the pattern, so as to facilitate its removal." {
+    }
   }
-
-  phrase key="To rap out" {
-    definition "to utter with sudden violence, as an oath. A judge who rapped out a great oath. --Addison. Rap \\Rap\\, n. A quick, smart blow; a knock. Rap \\Rap\\, n. A popular name for any of the tokens that passed current for a half-penny in Ireland in the early part of the eighteenth century; any coin of trifling value. Many counterfeits passed about under the name of raps. --Swift. Tie it [her money] up so tight that you can't touch a rap, save with her consent. --Mrs. Alexander"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A quick, smart blow; a knock." {
+    }
   }
-
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="To snatch away; to seize and hurry off." {
+      
+      example sentence="""
+And through the Greeks and Ilians they rapt
+ The whirring chariot.
+""" {
+        citation source="Chapman."
+      }
+      
+      example sentence="From Oxford I was rapt by my nephew, Sir Edmund Bacon, to Redgrove." {
+        citation source="Sir H. Wotton."
+      }
+    }
+    
+    sense definition="To hasten." {
+    }
+    
+    sense definition="To seize and bear away, as the mind or thoughts; to transport out of one’s self; to affect with ecstasy or rapture; as, rapt into admiration." {
+      
+      example sentence="I'm rapt with joy to see my Marcia's tears." {
+        citation source="Addison."
+      }
+      
+      example sentence="Rapt into future times, the bard begun." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To exchange; to truck." {
+      
+      example sentence="All they could rap and rend and pilfer." {
+        citation source="Hudibras."
+      }
+      
+      example sentence="A judge who rapped out a great oath." {
+        citation source="Addison."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A popular name for any of the tokens that passed current for a half-penny in Ireland in the early part of the eighteenth century; any coin of trifling value." {
+      
+      example sentence="Many counterfeits passed about under the name of raps." {
+        citation source="Swift."
+      }
+      
+      example sentence="Tie it [her money] up so tight that you can't touch a rap, save with her consent." {
+        citation source="Mrs. Alexander."
+      }
+    }
+  }
 }

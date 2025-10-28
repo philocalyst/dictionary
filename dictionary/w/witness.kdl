@@ -1,50 +1,83 @@
 dictionary-entry headword="Witness" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wit\"ness" region="General American"
-
-  etymology "martyrdom"
-
-  part-of-speech pos="noun" {
-    sense definition="The witnessing of the truth was then so generally attended with this event that martyrdom now signifies not only to witness, but to witness to death. --South. Witness \\Wit\"ness\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="Witnessed"
-      cross-reference type="related term" target="Witnessing"
+  
+  etymology "[AS. witness, gewitnes, from witan to know. √133. See Wit, intransitive verb]"
+  pronunciation respelling="Wit′ness" language="en" script="Latn"
+  pronunciation respelling="Wit′ness" language="en" script="Latn"
+  pronunciation respelling="Wit′ness" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Attestation of a fact or an event; testimony." {
+      
+      example sentence="May we with . . . the witness of a good conscience, pursue him with any further revenge?" {
+        citation source="Shak."
+      }
+      
+      example sentence="If I bear witness of myself, my witness is not true." {
+        citation source="John v. 31."
+      }
     }
-
-    sense definition="To give testimony to; to testify to; to attest. Behold how many things they witness against thee. --Mark xv. 4" {
+    
+    sense definition="That which furnishes evidence or proof." {
+      
+      example sentence="Laban said to Jacob, . . . This heap be witness, and this pillar be witness." {
+        citation source="Gen. xxxi. 51, 52."
+      }
     }
-
-    sense definition="That which furnishes evidence or proof. Laban said to Jacob, . . . This heap be witness, and this pillar be witness. --Gen. xxxi. 51, 52" {
+    
+    sense definition="One who is cognizant; a person who beholds, or otherwise has personal knowledge of, anything; as, an eyewitness; an earwitness." {
+      
+      example sentence="Upon my looking round, I was witness to appearances which filled me with melancholy and regret." {
+        citation source="R. Hall."
+      }
     }
-
+    
+    sense definition="One who testifies in a cause, or gives evidence before a judicial tribunal; as, the witness in court agreed in all essential facts." {
+    }
+    
+    sense definition="One who sees the execution of an instrument, and subscribes it for the purpose of confirming its authenticity by his testimony; one who witnesses a will, a deed, a marriage, or the like." {
+      
+      example sentence="This, I confess, is haste with a witness." {
+        citation source="South."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To see or know by personal presence; to have direct cognizance of. This is but a faint sketch of the incalculable calamities and horrors we must expect, should we ever witness the triumphs of modern infidelity. --R. Hall. General Washington did not live to witness the restoration of peace. --Marshall" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To see or know by personal presence; to have direct cognizance of." {
+      
+      example sentence="This is but a faint sketch of the incalculable calamities and horrors we must expect, should we ever witness the triumphs of modern infidelity." {
+        citation source="R. Hall."
+      }
+      
+      example sentence="General Washington did not live to witness the restoration of peace." {
+        citation source="Marshall."
+      }
     }
-
-    sense definition="To see the execution of, as an instrument, and subscribe it for the purpose of establishing its authenticity; as, to witness a bond or a deed. Witness \\Wit\"ness\\, n. [AS. witness, gewitnes, from witan to know. [root]133. See , v. i.]" {
-      label type="domain" value="Law"
-      cross-reference type="related term" target="Wit"
+    
+    sense definition="To give testimony to; to testify to; to attest." {
+      
+      example sentence="Behold how many things they witness against thee." {
+        citation source="Mark xv. 4."
+      }
     }
-
-    sense definition="Attestation of a fact or an event; testimony. May we with . . . the witness of a good conscience, pursue him with any further revenge? --Shak. If I bear witness of myself, my witness is not true. --John v. 31" {
+    
+    sense definition="To see the execution of, as an instrument, and subscribe it for the purpose of establishing its authenticity; as, to witness a bond or a deed." {
     }
-
-    sense definition="One who is cognizant; a person who beholds, or otherwise has personal knowledge of, anything; as, an eyewitness; an earwitness. --Shak. Upon my looking round, I was witness to appearances which filled me with melancholy and regret. --R. Hall" {
-      example "Thyself art witness I am betrothed."
-    }
-
-    sense definition="One who testifies in a cause, or gives evidence before a judicial tribunal; as, the witness in court agreed in all essential facts. (b) One who sees the execution of an instrument, and subscribes it for the purpose of confirming its authenticity by his testimony; one who witnesses a will, a deed, a marriage, or the like" {
-      label type="domain" value="Law"
-    }
-
   }
-
-  phrase key="Privileged witnesses" {
-    definition "See under"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bear testimony; to give evidence; to testify." {
+      
+      example sentence="The men of Belial witnessed against him." {
+        citation source="1 Kings xxi. 13."
+      }
+      
+      example sentence="The witnessing of the truth was then so generally attended with this event [martyrdom] that martyrdom now signifies not only to witness, but to witness to death." {
+        citation source="South."
+      }
+    }
   }
-
-  phrase key="With a witness" {
-    definition "effectually; to a great degree; with great force, so as to leave some mark as a testimony. This, I confess, is haste with a witness. --South"
-  }
-
 }

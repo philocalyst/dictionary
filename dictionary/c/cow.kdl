@@ -1,17 +1,42 @@
 dictionary-entry headword="Cow" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Cow , v. t. [imp. & p. p. (koud);; p. pr. & vb. n" {
-      cross-reference type="related term" target="Cowed"
+  
+  etymology "[OE. cu, cou, AS. cū; akin to D. koe, G. kuh, OHG. kuo, Icel. kȳr, Dan. & Sw. ko, L. bos ox, cow, Gr. βοῦς, Skr. gō. √223. Cf. Beef, Bovine, Bucolic, Butter, Nylghau.]"
+  pronunciation respelling="(kīn)" language="en" script="Latn"
+  pronunciation respelling="(kou)" language="en" script="Latn"
+  pronunciation respelling="(koud)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The mature female of bovine animals." {
     }
-
+    
+    sense definition="The female of certain large mammals, as whales, seals, etc." {
+    }
   }
-
-  phrase key="Cowing" {
-    definition "] To depress with fear; to daunt the spirits or courage of; to overawe. To vanquish a people already cowed. --Shak. THe French king was cowed. --J. R. Green. Cow \\Cow\\, n. [Prob. from same root as cow, v. t.] A wedge, or brake, to check the motion of a machine or car; a chock. --Knight. Cow \\Cow\\ (kou), n. [See a hood.] A chimney cap; a cowl Cow \\Cow\\, n.; pl. (kouz); old pl. (k[imac]n). [OE. cu, cou, AS. c[=u]; akin to D. koe, G. kuh, OHG. kuo, Icel. k[=y]r, Dan. & Sw. ko, L. bos ox, cow, Gr. boy^s, Skr. g[=o]. [root]223. Cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A chimney cap; a cowl" {
+    }
   }
-
-  phrase key="Nylghau" {
-    definition "The mature female of bovine animals"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To depress with fear; to daunt the spirits or courage of; to overawe." {
+      
+      example sentence="To vanquish a people already cowed." {
+        citation source="Shak."
+      }
+      
+      example sentence="THe French king was cowed." {
+        citation source="J. R. Green."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wedge, or brake, to check the motion of a machine or car; a chock." {
+    }
+  }
 }

@@ -1,19 +1,23 @@
 dictionary-entry headword="Consultation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con`sul*ta\"tion" region="General American"
-
-  etymology "L. consultatio: cf. F. consultation."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of consulting or conferring; deliberation of two or more persons on some matter, with a view to a decision. Thus they doubtful consultations dark Ended. --Milton" {
+  
+  etymology "[L. consultatio: cf. F. consultation.]"
+  pronunciation respelling="Conˊsul-ta′tion" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of consulting or conferring; deliberation of two or more persons on some matter, with a view to a decision." {
+      
+      example sentence="""
+Thus they doubtful consultations dark
+ Ended.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A council or conference, as of physicians, held to consider a special case, or of lawyers restained in a cause" {
+    
+    sense definition="A council or conference, as of physicians, held to consider a special case, or of lawyers restrained in a cause." {
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Writ of consultation" {
-    definition "a writ by which a cause, improperly removed by prohibition from one court to another, is returned to the court from which it came; -- so called because the judges, on consultation, find the prohibition ill-founded"
-  }
-
 }

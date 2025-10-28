@@ -1,34 +1,50 @@
 dictionary-entry headword="Covert" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cov\"ert" region="General American"
-
-  etymology "OF. See {Covert}, a."
-
+  
+  etymology "[OF. covert, F. couvert, p. p. of couvrir. See Cover, transitive verb]"
+  pronunciation respelling="(k?v′?rt)" language="en" script="Latn"
+  pronunciation respelling="Cov′ert " language="en" script="Latn"
+  pronunciation respelling="Cov′ert" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Covered over; private; hid; secret; disguised." {
+      
+      example sentence="How covert matters may be best disclosed." {
+        citation source="Shak."
+      }
+      
+      example sentence="Whether of open war or covert guile." {
+        citation source="Milton"
+      }
+    }
+    
+    sense definition="Sheltered; not open or exposed; retired; protected; as, a covert nook." {
+      
+      example sentence="Of either side the green, to plant a covert alley." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="Under cover, authority or protection; as, a feme covert, a married woman who is considered as being under the protection and control of her husband." {
+      
+      label type="domain" value="Fort."
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A place that covers and protects; a shelter; a defense. A tabernacle . . . for a covert from storm. --Is. iv. 6. The highwayman has darted from his covered by the wayside. --Prescott" {
+    
+    sense definition="A place that covers and protects; a shelter; a defense." {
+      
+      example sentence="A tabernacle . . . for a covert from storm." {
+        citation source="Is. iv. 6."
+      }
+      
+      example sentence="The highwayman has darted from his covered by the wayside." {
+        citation source="Prescott."
+      }
     }
-
-    sense definition="[Cf. F. couverte.] (Zo[\"o]l.) One of the special feathers covering the bases of the quills of the wings and tail of a bird. See Illust. of . Covert \\Cov\"ert\\ (k?v\"?rt), a. [OF. covert, F. couvert, p. p. of couvrir. See , v. t.]" {
-      cross-reference type="related term" target="Bird"
-      cross-reference type="related term" target="Cover"
+    
+    sense definition="One of the special feathers covering the bases of the quills of the wings and tail of a bird. See Illust. of Bird." {
     }
-
-    sense definition="Sheltered; not open or exposed; retired; protected; as, a covert nook. -- Wordsworth. Of either side the green, to plant a covert alley. --Bacon" {
-    }
-
-    sense definition="Under cover, authority or protection; as, a feme covert, a married woman who is considered as being under the protection and control of her husband" {
-      label type="domain" value="Law"
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Covered over; private; hid; secret; disguised. How covert matters may be best disclosed. --Shak. Whether of open war or covert guile. --Milton" {
-    }
-
-  }
-
-  phrase key="Covert way" {
-    definition "See , under . Syn: Hidden; secret; private; covered; disguised; insidious; concealed. See"
-  }
-
 }

@@ -1,24 +1,49 @@
 dictionary-entry headword="Throttle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Throt\"tle" region="General American"
-
-  etymology "Dim. of throat. See {Throat}."
-
+  
+  etymology "[Dim. of throat. See Throat.]"
+  pronunciation respelling="Throt′tle" language="en" script="Latn"
+  pronunciation respelling="Throt′tle" language="en" script="Latn"
+  pronunciation respelling="Throt′tle" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The windpipe, or trachea; the weasand. --Sir W. Scott" {
+    
+    sense definition="The windpipe, or trachea; the weasand." {
     }
-
-    sense definition="The throttle valve" {
+    
+    sense definition="The throttle valve." {
+      
+      label type="domain" value="Steam Engine"
+      
       label type="domain" value="Steam Engine"
     }
-
   }
-
-  phrase key="Throttle lever" {
-    definition "the hand lever by which a throttle valve is moved, especially in a locomotive"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To compress the throat of; to choke; to strangle." {
+      
+      example sentence="Grant him this, and the Parliament hath no more freedom than if it sat in his noose, which, when he pleases to draw together with one twitch of his negative, shall throttle a whole nation, to the wish of Caligula, in one neck." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To utter with breaks and interruption, in the manner of a person half suffocated." {
+      
+      example sentence="Throttle their practiced accent in their fears." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To shut off, or reduce flow of, as steam to an engine." {
+    }
   }
-
-  phrase key="Throttle valve" {
-    definition "To compress the throat of; to choke; to strangle. Grant him this, and the Parliament hath no more freedom than if it sat in his noose, which, when he pleases to draw together with one twitch of his negative, shall throttle a whole nation, to the wish of Caligula, in one neck. --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have the throat obstructed so as to be in danger of suffocation; to choke; to suffocate." {
+    }
+    
+    sense definition="To breathe hard, as when nearly suffocated." {
+    }
   }
-
 }

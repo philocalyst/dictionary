@@ -1,19 +1,35 @@
 dictionary-entry headword="Echelon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ech\"e*lon" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="An arrangement of a body of troops when its divisions are drawn up in parallel lines each to the right or the left of the one in advance of it, like the steps of a ladder in position for climbing. Also used adjectively; as, echelon distance. --Upton" {
-      label type="domain" value="Military"
+  
+  etymology "[F., fr. échelle ladder, fr. L. scala.]"
+  pronunciation respelling="(ĕsh′e-lŏn)" language="en" script="Latn"
+  pronunciation respelling="Ech′e-lon " language="en" script="Latn"
+  pronunciation respelling="Ech′e-lon" language="en" script="Latn"
+  pronunciation respelling="Ech′e-lon" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An arrangement of a body of troops when its divisions are drawn up in parallel lines each to the right or the left of the one in advance of it, like the steps of a ladder in position for climbing. Also used adjectively; as, echelon distance." {
     }
-
-    sense definition="An arrangement of a fleet in a wedge or V formation. --Encyc. Dict" {
-      label type="domain" value="Naval"
+    
+    sense definition="An arrangement of a fleet in a wedge or V form." {
+      
+      label type="domain" value="Optics"
     }
-
   }
-
-  phrase key="Echelon lens" {
-    definition "a large lens constructed in several parts or layers, extending in a succession of annular rings beyond the central lens; -- used in lighthouses. Echelon \\Ech\"e*lon\\, v. t. To place in echelon; to station divisions of troops in echelon. Echelon \\Ech\"e*lon\\, v. i. To take position in echelon. Change direction to the left, echelon by battalion from the right. --Upton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To place in echelon; to station divisions of troops in echelon." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take position in echelon." {
+      
+      example sentence="Change direction to the left, echelon by battalion from the right." {
+        citation source="Upton (Tactics)."
+      }
+    }
+  }
 }

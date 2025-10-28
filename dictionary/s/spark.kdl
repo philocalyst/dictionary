@@ -1,30 +1,60 @@
 dictionary-entry headword="Spark" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Icel. sparkr lively, sprightly."
-
-  part-of-speech pos="adjective" {
-    sense definition="A brisk, showy, gay man. The finest sparks and cleanest beaux. --Prior" {
+  
+  etymology "[OE. sparke, AS. spearca; akin to D. spark, sperk; cf. Icel. spraka to crackle, Lith. spragëti, Gr. � a bursting with a noise, Skr. sph�rj to crackle, to thunder. Cf. Speak.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small particle of fire or ignited substance which is emitted by a body in combustion." {
+      
+      example sentence="Man is born unto trouble, as the sparks fly upward." {
+        citation source="Job v. 7."
+      }
     }
-
-    sense definition="A lover; a gallant; a beau. Spark \\Spark\\, v. i. To sparkle. [Obs.] --Spenser. Spark \\Spark\\, v. i. To play the spark, beau, or lover. A sure sign that his master was courting, or, as it is termed, sparking, within. --W. Irwing. Spark \\Spark\\, n. [OE. sparke, AS. spearca; akin to D. spark, sperk; cf. Icel. spraka to crackle, Lith. sprag[\"e]ti, Gr. ? a bursting with a noise, Skr. sph?rj to crackle, to thunder. Cf. .]" {
-      cross-reference type="related term" target="Speak"
+    
+    sense definition="A small, shining body, or transient light; a sparkle." {
     }
-
-    sense definition="A small particle of fire or ignited substance which is emitted by a body in combustion. Man is born unto trouble, as the sparks fly upward. --Job v. 7" {
+    
+    sense definition="That which, like a spark, may be kindled into a flame, or into action; a feeble germ; an elementary principle." {
+      
+      example sentence="We have here and there a little clear light, some sparks of bright knowledge." {
+        citation source="Locke."
+      }
+      
+      example sentence="Bright gem instinct with music, vocal spark." {
+        citation source="Wordsworth."
+      }
     }
-
-    sense definition="A small, shining body, or transient light; a sparkle" {
-    }
-
-    sense definition="That which, like a spark, may be kindled into a flame, or into action; a feeble germ; an elementary principle. --Shak. --Macaulay. --Pope. We have here and there a little clear light, some sparks of bright knowledge. --Locke. Bright gem instinct with music, vocal spark. --Wordsworth" {
-      example "If any spark of life be yet remaining."
-      example "Small intellectual spark."
-      example "Vital spark of heavenly flame."
-    }
-
   }
-
-  phrase key="Spark arrester" {
-    definition "a contrivance to prevent the escape of sparks while it allows the passage of gas, -- chiefly used in the smokestack of a wood-burning locomotive. Called also"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A brisk, showy, gay man." {
+      
+      example sentence="The finest sparks and cleanest beaux." {
+        citation source="Prior."
+      }
+    }
+    
+    sense definition="A lover; a gallant; a beau." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sparkle." {
+    }
+    
+    sense definition="To produce, or give off, sparks, as a dynamo at the commutator when revolving under the collecting brushes." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To play the spark, beau, or lover." {
+      
+      example sentence="A sure sign that his master was courting, or, as it is termed, sparking, within." {
+        citation source="W. Irwing."
+      }
+    }
+  }
 }

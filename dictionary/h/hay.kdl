@@ -1,44 +1,42 @@
 dictionary-entry headword="Hay" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Hay , v. i. To cut and cure grass for hay. Hay \\Hay\\, n. [AS. hege: cf. F. haie, of German origin. See" {
+  
+  etymology "[AS. hege: cf. F. haie, of German origin. See Haw a hedge, Hedge.]"
+  pronunciation respelling="(hā)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A hedge." {
     }
-
+    
+    sense definition="A net set around the haunt of an animal, especially of a rabbit." {
+    }
   }
-
-  phrase key="Haw" {
-    definition "A hedge"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lay snares for rabbits." {
+    }
   }
-
-  phrase key="To dance the hay" {
-    definition "to dance in a ring. --Shak. Hay \\Hay\\, v. i. To lay snares for rabbits. --Huloet. Hay \\Hay\\, n. , Icel. hey, ha, Goth. hawi grass, fr. the root of E. hew. See . ] Grass cut and cured for fodder. Make hay while the sun shines. --Camden. Hay may be dried too much as well as too little. --C. L. Flint"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Grass cut and cured for fodder." {
+      
+      example sentence="Make hay while the sun shines." {
+        citation source="Camden."
+      }
+      
+      example sentence="Hay may be dried too much as well as too little." {
+        citation source="C. L. Flint."
+      }
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Hay cap" {
-    definition "a canvas covering for a haycock"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To cut and cure grass for hay." {
+    }
   }
-
-  phrase key="Hay fever" {
-    definition "nasal catarrh accompanied with fever, and sometimes with paroxysms of dyspna, to which some persons are subject in the spring and summer seasons. It has been attributed to the effluvium from hay, and to the pollen of certain plants. It is also called"
-  }
-
-  phrase key="hay cold" {
-    definition "and"
-  }
-
-  phrase key="Hay knife" {
-    definition "a sharp instrument used in cutting hay out of a stack or mow"
-  }
-
-  phrase key="Hay press" {
-    definition "a press for baling loose hay"
-  }
-
-  phrase key="Hay tea" {
-    definition "the juice of hay extracted by boiling, used as food for cattle, etc"
-  }
-
-  phrase key="Hay tedder" {
-    definition "a machine for spreading and turning newmown hay. See"
-  }
-
 }

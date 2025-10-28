@@ -1,34 +1,49 @@
 dictionary-entry headword="Access" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*cess\"" region="General American"
-
-  etymology "F. acc[`e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A coming to, or near approach; admittance; admission; accessibility; as, to gain access to a prince. I did repel his letters, and denied His access to me. --Shak" {
-    }
-
-    sense definition="The means, place, or way by which a thing may be approached; passage way; as, the access is by a neck of land. --Milton" {
-      example "All access was thronged."
-    }
-
-    sense definition="A paroxysm; a fit of passion; an outburst; as, an access of fury. [A Gallicism]" {
-    }
-
-  }
-
+  
+  etymology "[F. accès, L. accessus, fr. accedere. See Accede.]"
+  pronunciation respelling="(#; 277)" language="en" script="Latn"
+  pronunciation respelling="Ac-cess′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Admission to sexual intercourse. During coverture, access of the husband shall be presumed, unless the contrary be shown. --Blackstone" {
+    
+    sense definition="A coming to, or near approach; admittance; admission; accessibility; as, to gain access to a prince." {
+      
+      example sentence="""
+I did repel his letters, and denied
+ His access to me.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="An onset, attack, or fit of disease. The first access looked like an apoplexy. --Burnet" {
+    
+    sense definition="The means, place, or way by which a thing may be approached; passage way; as, the access is by a neck of land." {
     }
-
+    
+    sense definition="Admission to sexual intercourse." {
+      
+      example sentence="During coverture, access of the husband shall be presumed, unless the contrary be shown." {
+        citation source="Blackstone."
+      }
+    }
+    
+    sense definition="Increase by something added; addition; as, an access of territory. [In this sense accession is more generally used.]" {
+      
+      example sentence="""
+I, from the influence of thy looks, receive
+ Access in every virtue.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="An onset, attack, or fit of disease." {
+      
+      example sentence="The first access looked like an apoplexy." {
+        citation source="Burnet."
+      }
+    }
+    
+    sense definition="A paroxysm; a fit of passion; an outburst; as, an access of fury." {
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Increase by something added; addition; as, an access of territory. [In this sense accession is more generally used.] I, from the influence of thy looks, receive Access in every virtue. --Milton" {
-    }
-
-  }
-
 }

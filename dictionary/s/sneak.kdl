@@ -1,20 +1,38 @@
 dictionary-entry headword="Sneak" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="A mean, sneaking fellow. A set of simpletons and superstitious sneaks. --Glanvill" {
+  
+  etymology "[OE. sniken, AS. snīcan to creep; akin to Dan. snige sig; cf. Icel. snīkja to hanker after.]"
+  pronunciation respelling="(snēk)" language="en" script="Latn"
+  pronunciation respelling="(snēkt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To creep or steal (away or about) privately; to come or go meanly, as a person afraid or ashamed to be seen; as, to sneak away from company." {
+      
+      example sentence="You skulked behind the fence, and sneaked away." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="A ball bowled so as to roll along the ground; -- called also . [Cant] --R. A. Proctor. Sneak \\Sneak\\ (sn[=e]k), v. i. [imp. & p. p. (sn[=e]kt); p. pr. & vb. n. .] [OE. sniken, AS. sn[=i]can to creep; akin to Dan. snige sig; cf. Icel. sn[=i]kja to hanker after.]" {
-      label type="domain" value="Cricket"
-      cross-reference type="related term" target="grub"
-      cross-reference type="related term" target="Sneaked"
-      cross-reference type="related term" target="Sneaking"
+    
+    sense definition="To act in a stealthy and cowardly manner; to behave with meanness and servility; to crouch." {
     }
-
-    sense definition="To creep or steal (away or about) privately; to come or go meanly, as a person afraid or ashamed to be seen; as, to sneak away from company" {
-    }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To hide, esp. in a mean or cowardly manner." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mean, sneaking fellow." {
+      
+      example sentence="A set of simpletons and superstitious sneaks." {
+        citation source="Glanvill."
+      }
+    }
+    
+    sense definition="A ball bowled so as to roll along the ground; – called also grub." {
+    }
+  }
 }

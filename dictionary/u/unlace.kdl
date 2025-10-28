@@ -1,22 +1,24 @@
 dictionary-entry headword="Unlace" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un*lace\"" region="General American"
-
-  etymology "1st un- + lace."
-
-  part-of-speech pos="adjective" {
-    sense definition="To loose by undoing a lacing; as, to unlace a shoe" {
+  
+  etymology "[1st un- + lace.]"
+  pronunciation respelling="Un-lace′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To loose by undoing a lacing; as, to unlace a shoe." {
     }
-
-    sense definition="To loose, and take off, as a bonnet from a sail, or to cast off, as any lacing in any part of the rigging of a vessel. --Totten" {
-      label type="domain" value="Nautical"
+    
+    sense definition="To loose the dress of; to undress; hence, to expose; to disgrace." {
+      
+      example sentence="""
+What’s the matter,
+ That you unlace your reputation thus?
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To loose, and take off, as a bonnet from a sail, or to cast off, as any lacing in any part of the rigging of a vessel." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To loose the dress of; to undress; hence, to expose; to disgrace. What's the matter, That you unlace your reputation thus? --Shak" {
-    }
-
-  }
-
 }

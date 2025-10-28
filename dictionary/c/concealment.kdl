@@ -1,25 +1,45 @@
 dictionary-entry headword="Concealment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*ceal\"ment" region="General American"
-
-  etymology "OF. concelement."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of concealing; the state of being concealed. But let concealment, like a worm i' the bud, Feed on her damask cheek. --Shak. Some dear cause Will in concealment wrap me up awhile. --Shak" {
-    }
-
-    sense definition="A place of hiding; a secret place; a retreat frem observation. The cleft tree Offers its kind concealment to a few. --Thomson" {
-    }
-
-    sense definition="A secret; out of the way knowledge. [Obs.] Well read in strange concealments. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OF. concelement.]"
+  pronunciation respelling="Con-ceal′ment" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Suppression of such facts and circumstances as in justice ought to be made known. --Wharton" {
-      label type="domain" value="Law"
+    
+    sense definition="The act of concealing; the state of being concealed." {
+      
+      example sentence="""
+But let concealment, like a worm i’ the bud,
+ Feed on her damask cheek.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Some dear cause
+ Will in concealment wrap me up awhile.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A place of hiding; a secret place; a retreat from observation." {
+      
+      example sentence="""
+The cleft tree
+ Offers its kind concealment to a few.
+""" {
+        citation source="Thomson."
+      }
+    }
+    
+    sense definition="A secret; out of the way knowledge." {
+      
+      example sentence="Well read in strange concealments." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Suppression of such facts and circumstances as in justice ought to be made known." {
+    }
   }
-
 }

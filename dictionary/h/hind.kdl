@@ -1,18 +1,36 @@
 dictionary-entry headword="Hind" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Hind , a. [Compar. ; superl. , or" {
-      cross-reference type="related term" target="Hinder"
-      cross-reference type="related term" target="Hindmost"
+  
+  etymology "[AS. hind; akin to D. hinde, OHG. hinta, G. hinde, hindin, Icel., Sw., & Dan. hind, and perh. to Goth. hinþan to seize (in comp.), E. hunt, or cf. Gr. κεμάσ a young deer.]"
+  pronunciation respelling="(hīnd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The female of the red deer, of which the male is the stag." {
     }
-
+    
+    sense definition="A spotted food fish of the genus Epinephelus, as Epinephelus apua of Bermuda, and Epinephelus Drummond-hayi of Florida; – called also coney, John Paw, spotted hind." {
+    }
   }
-
-  phrase key="Hindermost" {
-    definition "] [OE. hind, adv., back, AS. hindan behind. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A domestic; a servant." {
+    }
+    
+    sense definition="A peasant; a rustic; a farm servant." {
+      
+      example sentence="""
+The hind, that homeward driving the slow steer
+ Tells how man’s daily work goes forward here.
+""" {
+        citation source="Trench."
+      }
+    }
   }
-
-  phrase key="Hinder" {
-    definition "(Zo[\"o]l.) The female of the red deer, of which the male is the stag"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="In the rear; – opposed to front; of or pertaining to the part or end which follows or is behind, in opposition to the part which leads or is before; as, the hind legs or hind feet of a quadruped; the hind man in a procession." {
+    }
   }
-
 }

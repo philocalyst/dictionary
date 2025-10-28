@@ -1,16 +1,53 @@
 dictionary-entry headword="Success" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Suc*cess\"" region="General American"
-
-  etymology "L. successus: cf. F. succ[`e"
-
+  
+  etymology "[L. successus: cf. F. succès. See Succeed.]"
+  pronunciation respelling="Suc-cess′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Success , n. s. See" {
+    
+    sense definition="Act of succeeding; succession." {
+      
+      example sentence="""
+Then all the sons of these five brethren reigned
+ By due success.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="That which comes after; hence, consequence, issue, or result, of an endeavor or undertaking, whether good or bad; the outcome of effort." {
+      
+      example sentence="Men . . . that are like to do that, that is committed to them, and to report back again faithfully the success." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+Perplexed and troubled at his bad success
+ The tempter stood.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The favorable or prosperous termination of anything attempted; the attainment of a proposed object; prosperous issue." {
+      
+      example sentence="Dream of success and happy victory!" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Or teach with more success her son
+ The vices of the time to shun.
+""" {
+        citation source="Waller."
+      }
+      
+      example sentence="Military successes, above all others, elevate the minds of a people." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="That which meets with, or one who accomplishes, favorable results, as a play or a player." {
+    }
   }
-
-  phrase key="Succeed" {
-    definition "Act of succeeding; succession. Then all the sons of these five brethren reigned By due success. --Spenser"
-  }
-
 }

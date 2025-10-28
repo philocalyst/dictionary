@@ -1,16 +1,36 @@
 dictionary-entry headword="Embattle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Em*bat\"tle" region="General American"
-
-  etymology "imp. & p. p. {Embattled}; p. pr. & vb. n. {Embattling}."
-
-  part-of-speech pos="verb" {
-    sense definition="Embattle , v. t. [OF. embataillier; pref. em- (L. in) + F. bataille battle. See , and cf. .] To arrange in order of battle; to array for battle; also, to prepare or arm for battle; to equip as for battle. One in bright arms embattled full strong. --Spenser. Here once the embattled farmers stood And fired the shot heard round the world. --Emerson. Embattle \\Em*bat\"tle\\, v. i. To be arrayed for battle. [Obs.] Embattle \\Em*bat\"tle\\, v. t. [See .] To furnish with battlements. --Wordsworth" {
-      example "Embattled house."
-      cross-reference type="related term" target="Battle"
-      cross-reference type="related term" target="Battlement"
-      cross-reference type="related term" target="Battlement"
+  
+  etymology "[OF. embataillier; pref. em- (L. in) + F. bataille battle. See Battle, and cf. Battlement.]"
+  pronunciation respelling="Em-bat′tle" language="en" script="Latn"
+  pronunciation respelling="Em-bat′tle" language="en" script="Latn"
+  pronunciation respelling="Em-bat′tle" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To arrange in order of battle; to array for battle; also, to prepare or arm for battle; to equip as for battle." {
+      
+      example sentence="One in bright arms embattled full strong." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Here once the embattled farmers stood
+ And fired the shot heard round the world.
+""" {
+        citation source="Emerson."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be arrayed for battle." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To furnish with battlements." {
+    }
+  }
 }

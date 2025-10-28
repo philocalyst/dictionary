@@ -1,59 +1,160 @@
 dictionary-entry headword="Watch" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="The act of watching; forbearance of sleep; vigil; wakeful, vigilant, or constantly observant attention; close observation; guard; preservative or preventive vigilance; formerly, a watching or guarding by night. Shepherds keeping watch by night. --Milton. All the long night their mournful watch they keep. --Addison. Note: Watch was formerly distinguished from ward, the former signifying a watching or guarding by night, and the latter a watching, guarding, or protecting by day Hence, they were not unfrequently used together, especially in the phrase to keep watch and ward, to denote continuous and uninterrupted vigilance or protection, or both watching and guarding. This distinction is now rarely recognized, watch being used to signify a watching or guarding both by night and by day, and ward, which is now rarely used, having simply the meaning of guard, or protection, without reference to time. Still, when she slept, he kept both watch and ward. --Spenser. Ward, guard, or custodia, is chiefly applied to the daytime, in order to apprehend rioters, and robbers on the highway . . . Watch, is properly applicable to the night only, . . . and it begins when ward ends, and ends when that begins. --Blackstone" {
+  
+  etymology "[OE. wacche, AS. wæcce, fr. wacian to wake; akin to D. wacht, waak, G. wacht, wache. √134. See Wake, intransitive verb ]"
+  pronunciation respelling="(wŏch)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="The act of watching; forbearance of sleep; vigil; wakeful, vigilant, or constantly observant attention; close observation; guard; preservative or preventive vigilance; formerly, a watching or guarding by night." {
+      
+      example sentence="Shepherds keeping watch by night." {
+        citation source="Milton."
+      }
+      
+      example sentence="All the long night their mournful watch they keep." {
+        citation source="Addison."
+      }
+      
+      example sentence="Still, when she slept, he kept both watch and ward." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Ward, guard, or custodia, is chiefly applied to the daytime, in order to apprehend rioters, and robbers on the highway . . . Watch, is properly applicable to the night only, . . . and it begins when ward ends, and ends when that begins." {
+        citation source="Blackstone."
+      }
     }
-
-    sense definition="One who watches, or those who watch; a watchman, or a body of watchmen; a sentry; a guard. Pilate said unto them, Ye have a watch; go your way, make it as sure as ye can. --Matt. xxvii" {
+    
+    sense definition="One who watches, or those who watch; a watchman, or a body of watchmen; a sentry; a guard." {
+      
+      example sentence="Pilate said unto them, Ye have a watch; go your way, make it as sure as ye can." {
+        citation source="Matt. xxvii. 65."
+      }
     }
-
-    sense definition="3. The post or office of a watchman; also, the place where a watchman is posted, or where a guard is kept. He upbraids Iago, that he made him Brave me upon the watch. --Shak" {
+    
+    sense definition="The post or office of a watchman; also, the place where a watchman is posted, or where a guard is kept." {
+      
+      example sentence="""
+He upbraids Iago, that he made him
+ Brave me upon the watch.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The period of the night during which a person does duty as a sentinel, or guard; the time from the placing of a sentinel till his relief; hence, a division of the night. I did stand my watch upon the hill. --Shak. Might we but hear . . . Or whistle from the lodge, or village cock Count the night watches to his feathery dames. --Milton" {
+    
+    sense definition="The period of the night during which a person does duty as a sentinel, or guard; the time from the placing of a sentinel till his relief; hence, a division of the night." {
+      
+      example sentence="I did stand my watch upon the hill." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Might we but hear . . . 
+ Or whistle from the lodge, or village cock
+ Count the night watches to his feathery dames.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A small timepiece, or chronometer, to be carried about the person, the machinery of which is moved by a spring. Watch \\Watch\\, v. i. [Cf. AS. w[oe]ccan, wacian. [root]134. See" {
+    
+    sense definition="A small timepiece, or chronometer, to be carried about the person, the machinery of which is moved by a spring." {
     }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Alarm (*l[aum]rm\"), n. [F. alarme, It. all' arme to arms ! fr. L. arma, pl., arms. See , and cf" {
-      cross-reference type="related term" target="Arms"
+    
+    sense definition="An allotted portion of time, usually four hour for standing watch, or being on deck ready for duty. Cf. Dogwatch." {
     }
-
+    
+    sense definition="That part, usually one half, of the officers and crew, who together attend to the working of a vessel for an allotted time, usually four hours. The watches are designated as the port watch, and the starboard watch." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Watch" {
-    definition "To be awake; to be or continue without sleep; to wake; to keep vigil. I have two nights watched with you. --Shak. Couldest thou not watch one hour ? --Mark xiv"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To be awake; to be or continue without sleep; to wake; to keep vigil." {
+      
+      example sentence="I have two nights watched with you." {
+        citation source="Shak."
+      }
+      
+      example sentence="Couldest thou not watch one hour ?" {
+        citation source="Mark xiv. 37."
+      }
+    }
+    
+    sense definition="To be attentive or vigilant; to give heed; to be on the lookout; to keep guard; to act as sentinel." {
+      
+      example sentence="Take ye heed, watch and pray." {
+        citation source="Mark xiii. 33."
+      }
+      
+      example sentence="""
+The Son gave signal high
+ To the bright minister that watched.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To be expectant; to look with expectation; to wait; to seek opportunity." {
+      
+      example sentence="My soul waiteth for the Lord more than they that watch for the morning." {
+        citation source="Ps. cxxx. 6."
+      }
+    }
+    
+    sense definition="To remain awake with any one as nurse or attendant; to attend on the sick during the night; as, to watch with a man in a fever." {
+    }
+    
+    sense definition="To serve the purpose of a watchman by floating properly in its place; – said of a buoy." {
+    }
   }
-
-  phrase key="To watch over" {
-    definition "to be cautiously observant of; to inspect, superintend, and guard. Watch \\Watch\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give heed to; to observe the actions or motions of, for any purpose; to keep in view; not to lose from sight and observation; as, to watch the progress of a bill in the legislature." {
+      
+      example sentence="Saul also sent messengers unto David's house to watch him, and to slay him." {
+        citation source="1 Sam. xix. 11"
+      }
+      
+      example sentence="I must cool a little, and watch my opportunity." {
+        citation source="Landor."
+      }
+      
+      example sentence="In lazy mood I watched the little circles die." {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="To tend; to guard; to have in keeping." {
+      
+      example sentence="""
+And flaming ministers, to watch and tend
+ Their earthy charge.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Paris watched the flocks in the groves of Ida." {
+        citation source="Broome."
+      }
+    }
   }
-
-  phrase key="Watching" {
-    definition "To give heed to; to observe the actions or motions of, for any purpose; to keep in view; not to lose from sight and observation; as, to watch the progress of a bill in the legislature. Saul also sent messengers unto David's house to watch him, and to slay him. --1 Sam. xix. 11 I must cool a little, and watch my opportunity. --Landor. In lazy mood I watched the little circles die. --Longfellow"
-  }
-
-  phrase key="Alarum" {
-    definition "A summons to arms, as on the approach of an enemy. Arming to answer in a night alarm. --Shak"
-  }
-
-  phrase key="Alarm bell" {
-    definition "a bell that gives notice on danger"
-  }
-
-  phrase key="Alarm clock" {
-    definition "or , a clock or watch which can be so set as to ring or strike loudly at a prearranged hour, to wake from sleep, or excite attention"
-  }
-
-  phrase key="Alarm gauge" {
-    definition "a contrivance attached to a steam boiler for showing when the pressure of steam is too high, or the water in the boiler too low"
-  }
-
-  phrase key="Alarm post" {
-    definition "a place to which troops are to repair in case of an alarm. Syn: Fright; affright; terror; trepidation; apprehension; consternation; dismay; agitation; disquiet; disquietude. Usage: , , , . These words express different degrees of fear at the approach of danger. Fright is fear suddenly excited, producing confusion of the senses, and hence it is unreflecting. Alarm is the hurried agitation of feeling which springs from a sense of immediate and extreme exposure. Terror is agitating and excessive fear, which usually benumbs the faculties. Consternation is overwhelming fear, and carries a notion of powerlessness and amazement. Alarm agitates the feelings; terror disorders the understanding and affects the will; fright seizes on and confuses the sense; consternation takes possession of the soul, and subdues its faculties. See"
-  }
-
 }

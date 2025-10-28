@@ -1,32 +1,33 @@
 dictionary-entry headword="Bergamot" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ber\"ga*mot" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A tree of the Orange family (), having a roundish or pear-shaped fruit, from the rind of which an essential oil of delicious odor is extracted, much prized as a perfume. Also, the fruit. (b) A variety of mint ()" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Citrus bergamia"
-      cross-reference type="related term" target="Mentha aquatica, var. glabrata"
-    }
-
-    sense definition="A variety of pear. --Johnson" {
-    }
-
-    sense definition="A variety of snuff perfumed with bergamot. The better hand . . . gives the nose its bergamot. --Cowper" {
-    }
-
-    sense definition="A coarse tapestry, manufactured from flock of cotton or hemp, mixed with ox's or goat's hair; -- said to have been invented at Bergamo, Italy. Encyc. Brit" {
-    }
-
-  }
-
+  
+  etymology "[F. bergamote, fr. It. bergamotta; prob. a corruption of Turk. beg armūdi a lord’s pear.]"
+  pronunciation respelling="(bẽr′gȧ-mŏt)" language="en" script="Latn"
+  pronunciation respelling="Ber′ga-mot " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The essence or perfume made from the fruit" {
+    
+    sense definition="A tree of the Orange family (Citrus bergamia), having a roundish or pear-shaped fruit, from the rind of which an essential oil of delicious odor is extracted, much prized as a perfume. Also, the fruit." {
     }
-
+    
+    sense definition="A variety of mint (Mentha aquatica, var. glabrata)." {
+    }
+    
+    sense definition="The essence or perfume made from the fruit." {
+    }
+    
+    sense definition="A variety of pear." {
+    }
+    
+    sense definition="A variety of snuff perfumed with bergamot." {
+      
+      example sentence="The better hand . . . gives the nose its bergamot." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="A coarse tapestry, manufactured from flock of cotton or hemp, mixed with ox's or goat's hair; – said to have been invented at Bergamo, Italy. Encyc. Brit." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Wild bergamot" {
-    definition "an American herb of the Mint family ()"
-  }
-
 }

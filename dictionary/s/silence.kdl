@@ -1,44 +1,77 @@
 dictionary-entry headword="Silence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Si\"lence" region="General American"
-
-  etymology "F., fr. L. silentium. See {Silent}."
-
-  part-of-speech pos="interjection" {
-    sense definition="The state of being silent; entire absence of sound or noise; absolute stillness. I saw and heared; for such a numerous host Fled not in silence through the frighted deep. --Milton" {
-    }
-
-    sense definition="Absence of mention; oblivion. And what most merits fame, in silence hid. --Milton. Silence \\Si\"lence\\, interj. Be silent; -- used elliptically for let there be silence, or keep silence. --Shak. Silence \\Si\"lence\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="Silenced"
-      cross-reference type="related term" target="Silencing"
-    }
-
-  }
-
+  
+  etymology "[F., fr. L. silentium. See Silent.]"
+  pronunciation respelling="Si′lence" language="en" script="Latn"
+  pronunciation respelling="Si′lence" language="en" script="Latn"
+  pronunciation respelling="Si′lence" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Forbearance from, or absence of, speech; taciturnity; muteness" {
+    
+    sense definition="The state of being silent; entire absence of sound or noise; absolute stillness." {
+      
+      example sentence="""
+I saw and heared; for such a numerous host
+ Fled not in silence through the frighted deep.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="The cessation of rage, agitation, or tumilt; calmness; quiest; as, the elements were reduced to silence" {
+    
+    sense definition="Forbearance from, or absence of, speech; taciturnity; muteness." {
     }
-
-    sense definition="To compel to silence; to cause to be still; to still; to hush. Silence that dreadful bell; it frights the isle. --Shak" {
+    
+    sense definition="Secrecy; as, these things were transacted in silence." {
+      
+      example sentence="The administration itself keeps a profound silence." {
+        citation source="D. Webster."
+      }
     }
-
-    sense definition="To put to rest; to quiet. This would silence all further opposition. --Clarendon. These would have silenced their scruples. --Rogers" {
+    
+    sense definition="The cessation of rage, agitation, or tumult; calmness; quiet; as, the elements were reduced to silence." {
     }
-
+    
+    sense definition="Absence of mention; oblivion." {
+      
+      example sentence="And what most merits fame, in silence hid." {
+        citation source="Milton."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Secrecy; as, these things were transacted in silence. The administration itself keeps a profound silence. --D. Webster" {
+  
+  part-of-speech pos="interjection" {
+    
+    sense definition="Be silent; – used elliptically for let there be silence, or keep silence." {
     }
-
-    sense definition="To restrain from the exercise of any function, privilege of instruction, or the like, especially from the act of preaching; as, to silence a minister of the gospel. The Rev. Thomas Hooker of Chelmsford, in Essex, was silenced for nonconformity. --B. Trumbull" {
-    }
-
-    sense definition="To cause to cease firing, as by a vigorous cannonade; as, to silence the batteries of an enemy" {
-    }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To compel to silence; to cause to be still; to still; to hush." {
+      
+      example sentence="Silence that dreadful bell; it frights the isle." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To put to rest; to quiet." {
+      
+      example sentence="This would silence all further opposition." {
+        citation source="Clarendon."
+      }
+      
+      example sentence="These would have silenced their scruples." {
+        citation source="Rogers."
+      }
+    }
+    
+    sense definition="To restrain from the exercise of any function, privilege of instruction, or the like, especially from the act of preaching; as, to silence a minister of the gospel." {
+      
+      example sentence="The Rev. Thomas Hooker of Chelmsford, in Essex, was silenced for nonconformity." {
+        citation source="B. Trumbull."
+      }
+    }
+    
+    sense definition="To cause to cease firing, as by a vigorous cannonade; as, to silence the batteries of an enemy." {
+    }
+  }
 }

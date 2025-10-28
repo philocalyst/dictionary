@@ -1,14 +1,46 @@
 dictionary-entry headword="Crude" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Crude (krd), a. [Compar. (-[~e]r); superl" {
-      cross-reference type="related term" target="Cruder"
+  
+  etymology "[L. crudus raw; akin to cruor blood (which flows from a wound). See Raw, and cf. Cruel.]"
+  pronunciation respelling="(krṳd)" language="en" script="Latn"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="In its natural state; not cooked or prepared by fire or heat; undressed; not altered, refined, or prepared for use by any artificial process; raw; as, crude flesh." {
+      
+      example sentence="Molding to its will each successive deposit of the crude materials." {
+        citation source="I. Taylor."
+      }
     }
-
+    
+    sense definition="Unripe; not mature or perfect; immature." {
+      
+      example sentence="I come to pluck your berries harsh and crude." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Not reduced to order or form; unfinished; not arranged or prepared; ill-considered; immature." {
+      
+      example sentence="Crude, undigested masses of suggestion, furnishing rather raw materials for composition." {
+        citation source="De Quincey."
+      }
+      
+      example sentence="""
+The originals of Nature in their crude
+ Conception.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Undigested; unconcocted; not brought into a form to give nourishment." {
+    }
+    
+    sense definition="Having, or displaying, superficial and undigested knowledge; without culture or profundity; as, a crude reasoner." {
+    }
+    
+    sense definition="Harsh and offensive, as a color; tawdry or in bad taste, as a combination of colors, or any design or work of art." {
+    }
   }
-
-  phrase key="Crudest" {
-    definition "In its natural state; not cooked or prepared by fire or heat; undressed; not altered, refined, or prepared for use by any artificial process; raw; as, crude flesh. --Boyle. Molding to its will each successive deposit of the crude materials. --I. Taylor"
-    example "Common crude salt."
-  }
-
 }

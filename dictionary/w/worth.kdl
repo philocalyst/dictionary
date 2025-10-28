@@ -1,25 +1,92 @@
 dictionary-entry headword="Worth" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. worthen, wur[thorn"
-
+  
+  etymology "[OE. worthen, wurþen, to become, AS. weorðan; akin to OS. werðan, D. worden, G. werden, OHG. werdan, Icel. verða, Sw. varda, Goth. waírpan, L. vertere to turn, Skr. vṛt, v. i., to turn, to roll, to become. √143. Cf. Verse, -ward, Weird.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be; to become; to betide; – now used only in the phrases, woe worth the day, woe worth the man, etc., in which the verb is in the imperative, and the nouns day, man, etc., are in the dative. Woe be to the day, woe be to the man, etc., are equivalent phrases." {
+      
+      example sentence="I counsel . . . to let the cat worthe." {
+        citation source="Piers Plowman."
+      }
+      
+      example sentence="He worth upon [got upon] his steed gray." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="That quality of a thing which renders it valuable or useful; sum of valuable qualities which render anything useful and sought; value; hence, often, value as expressed in a standard, as money; equivalent in exchange; price. What 's worth in anything But so much money as 't will bring? --Hudibras" {
+    
+    sense definition="Valuable; of worthy; estimable; also, worth while." {
+      
+      example sentence="It was not worth to make it wise." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="Value in respect of moral or personal qualities; excellence; virtue; eminence; desert; merit; usefulness; as, a man or magistrate of great worth. To be of worth, and worthy estimation. --Shak. As none but she, who in that court did dwell, Could know such worth, or worth describe so well. --Waller. To think how modest worth neglected lies. --Shenstone. Syn: Desert; merit; excellence; price; rate. Worth \\Worth\\, a. [OE. worth, wur[thorn], AS. weor[eth], wurE; akin to OFries. werth, OS. wer[eth], D. waard, OHG. werd, G. wert, werth, Icel. ver[eth]r, Sw. v[\"a]rd, Dan. v[ae]rd, Goth. wa['i]rps, and perhaps to E. wary. Cf" {
-      cross-reference type="related term" target="Stalwart"
+    
+    sense definition="Equal in value to; furnishing an equivalent for; proper to be exchanged for." {
+      
+      example sentence="A ring he hath of mine worth forty ducats." {
+        citation source="Shak."
+      }
+      
+      example sentence="All our doings without charity are nothing worth." {
+        citation source="Bk. of Com. Prayer."
+      }
+      
+      example sentence="If your arguments produce no conviction, they are worth nothing to me." {
+        citation source="Beattie."
+      }
     }
-
-    sense definition="Present value or worth \\worth\\ (of money payable at a future date). The principal which, drawing interest at a given rate, will amount to the given sum at the date on which this is to be paid; thus, interest being at 6%, the present value of $106 due one year hence is $100" {
+    
+    sense definition="Deserving of; – in a good or bad sense, but chiefly in a good sense." {
+      
+      example sentence="To reign is worth ambition, though in hell." {
+        citation source="Milton."
+      }
+      
+      example sentence="This is life indeed, life worth preserving." {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="Having possessions equal to; having wealth or estate to the value of." {
+      
+      example sentence="At Geneva are merchants reckoned worth twenty hundred crowns." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Ware" {
-    definition "Valuable; of worthy; estimable; also, worth while. It was not worth to make it wise. --Chaucer"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That quality of a thing which renders it valuable or useful; sum of valuable qualities which render anything useful and sought; value; hence, often, value as expressed in a standard, as money; equivalent in exchange; price." {
+      
+      example sentence="""
+What ’s worth in anything
+ But so much money as 't will bring?
+""" {
+        citation source="Hudibras."
+      }
+    }
+    
+    sense definition="Value in respect of moral or personal qualities; excellence; virtue; eminence; desert; merit; usefulness; as, a man or magistrate of great worth." {
+      
+      example sentence="To be of worth, and worthy estimation." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+As none but she, who in that court did dwell,
+ Could know such worth, or worth describe so well.
+""" {
+        citation source="Waller."
+      }
+      
+      example sentence="To think how modest worth neglected lies." {
+        citation source="Shenstone."
+      }
+    }
   }
-
-  phrase key="Worth while" {
-    definition "or . See under , n"
-  }
-
 }

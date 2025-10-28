@@ -1,26 +1,24 @@
 dictionary-entry headword="Flexion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Flex\"ion" region="General American"
-
-  etymology "L. flexio: cf. F. flexion."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of flexing or bending; a turning" {
-    }
-
-    sense definition="A bending; a part bent; a fold. --Bacon" {
-    }
-
-    sense definition="The bending of a limb or joint; that motion of a joint which gives the distal member a continually decreasing angle with the axis of the proximal part; -- distinguished from extension" {
-      label type="domain" value="Physiol"
-    }
-
-  }
-
+  
+  etymology "[L. flexio: cf. F. flexion.]"
+  pronunciation respelling="Flex′ion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Syntactical change of form of words, as by declension or conjugation; inflection. Express the syntactical relations by flexion. --Sir W. Hamilton" {
-      label type="domain" value="Gram"
+    
+    sense definition="The act of flexing or bending; a turning." {
     }
-
+    
+    sense definition="A bending; a part bent; a fold." {
+    }
+    
+    sense definition="Syntactical change of form of words, as by declension or conjugation; inflection." {
+      
+      example sentence="Express the syntactical relations by flexion." {
+        citation source="Sir W. Hamilton."
+      }
+    }
+    
+    sense definition="The bending of a limb or joint; that motion of a joint which gives the distal member a continually decreasing angle with the axis of the proximal part; – distinguished from extension." {
+    }
   }
-
 }

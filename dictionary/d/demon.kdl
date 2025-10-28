@@ -1,20 +1,25 @@
 dictionary-entry headword="Demon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De\"mon" region="General American"
-
-  etymology "F. d['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A spirit, or immaterial being, holding a middle place between men and deities in pagan mythology. The demon kind is of an intermediate nature between the divine and the human. --Sydenham" {
-      label type="domain" value="Gr. Antiq"
+  
+  etymology "[F. démon, L. daemon a spirit, an evil spirit, fr. Gr. δαίμων a divinity; of uncertain origin.]"
+  pronunciation respelling="De′mon" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A spirit, or immaterial being, holding a middle place between men and deities in pagan mythology." {
+      
+      example sentence="The demon kind is of an intermediate nature between the divine and the human." {
+        citation source="Sydenham."
+      }
     }
-
-    sense definition="One's genius; a tutelary spirit or internal voice; as, the demon of Socrates. [Often written .]" {
-      cross-reference type="related term" target="d[ae]mon"
+    
+    sense definition="One’s genius; a tutelary spirit or internal voice; as, the demon of Socrates." {
     }
-
-    sense definition="An evil spirit; a devil. That same demon that hath gulled thee thus. --Shak" {
+    
+    sense definition="An evil spirit; a devil." {
+      
+      example sentence="That same demon that hath gulled thee thus." {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

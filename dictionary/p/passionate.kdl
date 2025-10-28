@@ -1,31 +1,38 @@
 dictionary-entry headword="Passionate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pas\"sion*ate" region="General American"
-
-  etymology "LL. passionatus: cf. F. passionn['e"
-
+  
+  etymology "[LL. passionatus: cf. F. passionné.]"
+  pronunciation respelling="Pas′sion-ate" language="en" script="Latn"
+  pronunciation respelling="Pas′sion-ate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Capable or susceptible of passion, or of different passions; easily moved, excited or agitated; specifically, easily moved to anger; irascible; quick-tempered; as, a passionate nature. Homer's Achilles is haughty and passionate. --Prior" {
+    
+    sense definition="Capable or susceptible of passion, or of different passions; easily moved, excited or agitated; specifically, easily moved to anger; irascible; quick-tempered; as, a passionate nature." {
+      
+      example sentence="Homer’s Achilles is haughty and passionate." {
+        citation source="Prior."
+      }
     }
-
-    sense definition="Characterized by passion; expressing passion; ardent in feeling or desire; vehement; warm; as, a passionate friendship. --Shak" {
-      example "The passionate Pilgrim."
+    
+    sense definition="Characterized by passion; expressing passion; ardent in feeling or desire; vehement; warm; as, a passionate friendship." {
     }
-
+    
+    sense definition="Suffering; sorrowful." {
+    }
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Suffering; sorrowful. [Obs.] --Shak. Passionate \\Pas\"sion*ate\\, v. i" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To affect with passion; to impassion." {
+      
+      example sentence="""
+Great pleasure, mixed with pitiful regard,
+ The godly king and queen did passionate.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="To express feelingly or sorrowfully." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To affect with passion; to impassion. [Obs.] Great pleasure, mixed with pitiful regard, The godly kind and queen did passionate. --Spenser" {
-    }
-
-    sense definition="To express feelingly or sorrowfully. [Obs.] --Shak" {
-    }
-
-  }
-
 }

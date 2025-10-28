@@ -1,18 +1,57 @@
 dictionary-entry headword="Troop" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. troupe, OF. trope, trupe, LL. troppus; of uncertain origin; cf. Icel. þorp a hamlet, village, G. dorf a village, dial. G. dorf a meeting. Norw. torp a little farm, a crowd, E. thorp. Cf. Troupe.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Troop , n. See , above. Troop \\Troop\\, v. t" {
-      cross-reference type="related term" target="Boy scout"
+    
+    sense definition="A collection of people; a company; a number; a multitude." {
+      
+      example sentence="""
+That which should accompany old age –
+ As honor, love, obedience, troops of friends –
+ I must not look to have.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Soldiers, collectively; an army; – now generally used in the plural." {
+      
+      example sentence="Farewell the plumed troop, and the big wars." {
+        citation source="Shak."
+      }
+      
+      example sentence="His troops moved to victory with the precision of machines." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="Specifically, a small body of cavalry, light horse, or dragoons, consisting usually of about sixty men, commanded by a captain; the unit of formation of cavalry, corresponding to the company in infantry. Formerly, also, a company of horse artillery; a battery." {
+    }
+    
+    sense definition="A company of stageplayers; a troupe." {
+    }
+    
+    sense definition="A particular roll of the drum; a quick march." {
+    }
+    
+    sense definition="See Boy scout, above." {
+    }
   }
-
-  phrase key="To troop the" {
-    definition "in the British army, to perform a ceremony consisting essentially in carrying the colors, accompained by the band and escort, slowly before the troops drawn up in single file and usually in a hollow square, as in London on the sovereign's birthday. Trooper \\Troop\"er\\, n. A mounted policeman. Note: The of Queensland are a regiment of aboriginal police, employed chiefly for dispersing wild aborigines who encroach on sheep runs. Troop \\Troop\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move in numbers; to come or gather in crowds or troops." {
+    }
+    
+    sense definition="To march on; to go forward in haste." {
+      
+      example sentence="""
+Nor do I, as an enemy to peace,
+ Troop in the throngs of military men.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Trooping" {
-    definition "To move in numbers; to come or gather in crowds or troops. --Milton"
-    example "Armies . . . troop to their standard."
-  }
-
 }

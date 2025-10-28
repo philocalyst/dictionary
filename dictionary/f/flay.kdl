@@ -1,13 +1,19 @@
 dictionary-entry headword="Flay" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Flay , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Flayed"
+  
+  etymology "[OE. flean, flan, AS. fleán; akin to D. vlaen, Icel. flā, Sw. flå, Dan. flaae, cf. Lith. pleszti to tear, plyszti, v.i., to burst, tear; perh. akin to E. flag a flat stone, flaw.]"
+  pronunciation respelling="(flā)" language="en" script="Latn"
+  pronunciation respelling="(flād)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To skin; to strip off the skin or surface of; as, to flay an ox; to flay the green earth." {
+      
+      example sentence="""
+With her nails
+ She ’ll flay thy wolfish visage.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Flaying" {
-    definition "] n; akin to D. vlaen, Icel. fl[=a], Sw. fl[*a], Dan. flaae, cf. Lith. ples? to tear, plyszti, v.i., to burst tear; perh. akin to E. flag to flat stone, flaw.] To skin; to strip off the skin or surface of; as, to flay an ox; to flay the green earth. With her nails She 'll flay thy wolfish visage. --Shak"
-  }
-
 }

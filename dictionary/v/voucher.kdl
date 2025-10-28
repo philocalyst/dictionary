@@ -1,20 +1,26 @@
 dictionary-entry headword="Voucher" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vouch\"er" region="General American"
-
+  pronunciation respelling="Vouch′er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One who vouches, or gives witness or full attestation, to anything. Will his vouchers vouch him no more? --Shak. The great writers of that age stand up together as vouchers for one another's reputation. --Spectator" {
+    
+    sense definition="One who vouches, or gives witness or full attestation, to anything." {
+      
+      example sentence="Will his vouchers vouch him no more?" {
+        citation source="Shak."
+      }
+      
+      example sentence="The great writers of that age stand up together as vouchers for one another’s reputation." {
+        citation source="Spectator."
+      }
     }
-
+    
+    sense definition="A book, paper, or document which serves to vouch the truth of accounts, or to confirm and establish facts of any kind; also, any acquittance or receipt showing the payment of a debt; as, the merchant's books are his vouchers for the correctness of his accounts; notes, bonds, receipts, and other writings, are used as vouchers in proving facts." {
+    }
+    
+    sense definition="The act of calling in a person to make good his warranty of title in the old form of action for the recovery of lands." {
+    }
+    
+    sense definition="The tenant in a writ of right; one who calls in another to establish his warranty of title. In common recoveries, there may be a single voucher or double vouchers." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A book, paper, or document which serves to vouch the truth of accounts, or to confirm and establish facts of any kind; also, any acquittance or receipt showing the payment of a debt; as, the merchant's books are his vouchers for the correctness of his accounts; notes, bonds, receipts, and other writings, are used as vouchers in proving facts" {
-    }
-
-    sense definition="The act of calling in a person to make good his warranty of title in the old form of action for the recovery of lands. (b) The tenant in a writ of right; one who calls in another to establish his warranty of title. In common recoveries, there may be a single voucher or double vouchers. --Blackstone" {
-      label type="domain" value="Law"
-    }
-
-  }
-
 }

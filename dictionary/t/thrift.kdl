@@ -1,37 +1,30 @@
 dictionary-entry headword="Thrift" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Icel. [thorn"
-
-  part-of-speech pos="adjective" {
-    sense definition="A thriving state; good husbandry; economical management in regard to property; frugality. The rest, . . . willing to fall to thrift, prove very good husbands. --Spenser" {
-    }
-
-    sense definition="Vigorous growth, as of a plant" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Success and advance in the acquisition of property; increase of worldly goods; gain; prosperity. --Chaucer. I have a mind presages me such thrift. --Shak" {
-      example "Your thrift is gone full clean."
-    }
-
-  }
-
+  
+  etymology "[Icel. þrift. See Thrive.]"
+  pronunciation respelling="(thrĭft)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One of several species of flowering plants of the genera and" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Statice"
-      cross-reference type="related term" target="Armeria"
+    
+    sense definition="A thriving state; good husbandry; economical management in regard to property; frugality." {
+      
+      example sentence="The rest, . . . willing to fall to thrift, prove very good husbands." {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="Success and advance in the acquisition of property; increase of worldly goods; gain; prosperity." {
+      
+      example sentence="I have a mind presages me such thrift." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Vigorous growth, as of a plant." {
+    }
+    
+    sense definition="One of several species of flowering plants of the genera Statice and Armeria." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Common thrift" {
-    definition "-- also called"
-  }
-
-  phrase key="sea pink" {
-    definition "Syn: Frugality; economy; prosperity; gain; profit"
-  }
-
 }

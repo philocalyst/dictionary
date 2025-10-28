@@ -1,12 +1,30 @@
 dictionary-entry headword="Gules" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. goules, F. gueules, the same word as gueule throat, OF. gole, goule, L. gula. So named from the red color of the throat. See {Gullet}, and cf. {Gula}."
-
+  
+  etymology "[OE. goules, F. gueules, the same word as gueule throat, OF. gole, goule, L. gula. So named from the red color of the throat. See Gullet, and cf. Gula.]"
+  pronunciation respelling="(gūlz)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Gules , n. The tincture red, indicated in seals and engraved figures of escutcheons by parallel vertical lines. Hence, used poetically for a red color or that which is red. His sev'n-fold targe a field of gules did stain In which two swords he bore; his word, --P. Fletcher. Follow thy drum; With man's blood paint the ground; gules, gules. --Shak. Let's march to rest and set in gules, like suns. --Beau. & Fl" {
-      label type="domain" value="Heraldry"
-      example "Divide and reign."
+    
+    sense definition="The tincture red, indicated in seals and engraved figures of escutcheons by parallel vertical lines. Hence, used poetically for a red color or that which is red." {
+      
+      example sentence="""
+His sev’n-fold targe a field of gules did stain
+ In which two swords he bore; his word,
+ “Divide and reign.”
+""" {
+        citation source="P. Fletcher."
+      }
+      
+      example sentence="""
+Follow thy drum;
+ With man's blood paint the ground; gules, gules.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Let's march to rest and set in gules, like suns." {
+        citation source="Beau. & Fl."
+      }
     }
-
   }
-
 }

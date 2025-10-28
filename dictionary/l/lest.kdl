@@ -1,15 +1,47 @@
 dictionary-entry headword="Lest" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See List to choose."
-
-  part-of-speech pos="noun" {
-    sense definition="Lest , n. Lust; desire; pleasure. [Obs.] --Chaucer. Lest \\Lest\\, a. Last; least. [Obs.] --Chaucer. Lest \\Lest\\, conj. [OE. leste, fr. AS. [eth][=y] l[=ae]s [eth][=e] the less that, where [eth][=y] is the instrumental case of the definite article, and [eth][=e] is an indeclinable relative particle, that, who, which. See" {
-      cross-reference type="related term" target="The"
+  
+  etymology "[See List to choose.]"
+  pronunciation respelling="(lĕst)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To listen." {
     }
-
   }
-
-  phrase key="Less" {
-    definition "For fear that; that . . . not; in order that . . . not. Love not sleep, lest thou come to poverty. --Prov. xx. 13. Wherefore let him that thinketh he standeth take heed lest he fall. --1 Cor. x"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Lust; desire; pleasure." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Last; least." {
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="For fear that; that . . . not; in order that . . . not." {
+      
+      example sentence="Love not sleep, lest thou come to poverty." {
+        citation source="Prov. xx. 13."
+      }
+      
+      example sentence="Wherefore let him that thinketh he standeth take heed lest he fall." {
+        citation source="1 Cor. x. 12."
+      }
+    }
+    
+    sense definition="That (without the negative particle); – after certain expressions denoting fear or apprehension." {
+      
+      example sentence="""
+I feared
+ Lest I might anger thee.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

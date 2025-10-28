@@ -1,29 +1,42 @@
 dictionary-entry headword="Remote" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*mote\"" region="General American"
-
-  etymology "Compar. {Remoter} (-?r); superl. {Remotest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Removed to a distance; not near; far away; distant; -- said in respect to time or to place; as, remote ages; remote lands. Places remote enough are in Bohemia. --Shak. Remote from men, with God he passed his days. --Parnell" {
+  
+  etymology "[L. remotus, p. p. of removere to remove. See Remove.]"
+  pronunciation respelling="(r?-m?t′)" language="en" script="Latn"
+  pronunciation respelling="(-?r)" language="en" script="Latn"
+  pronunciation respelling="Re-mote′ " language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Removed to a distance; not near; far away; distant; – said in respect to time or to place; as, remote ages; remote lands." {
+      
+      example sentence="Places remote enough are in Bohemia." {
+        citation source="Shak."
+      }
+      
+      example sentence="Remote from men, with God he passed his days." {
+        citation source="Parnell."
+      }
     }
-
-    sense definition="Hence, removed; not agreeing, according, or being related; -- in various figurative uses. Specifically: Not agreeing; alien; foreign. --Locke. (b) Not nearly related; not close; as, a remote connection or consanguinity. (c) Separate; abstracted. --Locke. (d) Not proximate or acting directly; primary; distant. --Granville. (e) Not obvious or sriking; as, a remote resemblance" {
-      example "All these propositions, how remote soever from reason."
-      example "Wherever the mind places itself by any thought, either amongst, or remote from, all bodies."
-      example "From the effect to the remotest cause."
+    
+    sense definition="Hence, removed; not agreeing, according, or being related; – in various figurative uses." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Separated by intervals greater than usual. --" {
-      label type="domain" value="Botany"
+    
+    sense definition="Not agreeing; alien; foreign." {
     }
-
+    
+    sense definition="Not nearly related; not close; as, a remote connection or consanguinity." {
+    }
+    
+    sense definition="Separate; abstracted." {
+    }
+    
+    sense definition="Not proximate or acting directly; primary; distant." {
+    }
+    
+    sense definition="Not obvious or sriking; as, a remote resemblance." {
+    }
+    
+    sense definition="Separated by intervals greater than usual." {
+    }
   }
-
-  phrase key="Re*mote\"ly" {
-    definition "adv. -- , n"
-  }
-
 }

@@ -1,22 +1,28 @@
 dictionary-entry headword="Lurid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lu\"rid" region="General American"
-
-  etymology "L. luridus."
-
-  part-of-speech pos="noun" {
-    sense definition="Pale yellow; ghastly pale; wan; gloomy; dismal. Fierce o'er their beauty blazed the lurid flame. --Thomson. Wrapped in drifts of lurid smoke On the misty river tide. --Tennyson" {
-    }
-
-  }
-
+  
+  etymology "[L. luridus.]"
+  pronunciation respelling="Lu′rid" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Having a brown color tonged with red, as of flame seen through smoke" {
-      label type="domain" value="Botany"
+    
+    sense definition="Pale yellow; ghastly pale; wan; gloomy; dismal." {
+      
+      example sentence="Fierce o’er their beauty blazed the lurid flame." {
+        citation source="Thomson."
+      }
+      
+      example sentence="""
+Wrapped in drifts of lurid smoke
+ On the misty river tide.
+""" {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="(Zo[\"o]l.) Of a color tinged with purple, yellow, and gray" {
+    
+    sense definition="Having a brown color tinged with red, as of flame seen through smoke." {
     }
-
+    
+    sense definition="Of a color tinged with purple, yellow, and gray." {
+    }
   }
-
 }

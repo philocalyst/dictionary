@@ -1,19 +1,29 @@
 dictionary-entry headword="Advertisement" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad*ver\"tise*ment" region="General American"
-
+  
+  etymology "[F. avertisement, formerly also spelled advertissement, a warning, giving notice, fr. avertir.]"
+  pronunciation respelling="(ăd-vẽr′tĭz-ment or ădˊvẽr-tīz′ment; 277)" language="en" script="Latn"
+  pronunciation respelling="Ad-ver′tise-ment " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of informing or notifying; notification. [Archaic] An advertisement of danger. --Bp. Burnet" {
+    
+    sense definition="The act of informing or notifying; notification." {
+      
+      example sentence="An advertisement of danger." {
+        citation source="Bp. Burnet."
+      }
     }
-
-    sense definition="Admonition; advice; warning. [Obs.] Therefore give me no counsel: My griefs cry louder than advertisement. --Shak" {
+    
+    sense definition="Admonition; advice; warning." {
+      
+      example sentence="""
+Therefore give me no counsel:
+ My griefs cry louder than advertisement.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A public notice, especially a paid notice in some public print; anything that advertises; as, a newspaper containing many advertisements." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A public notice, especially a paid notice in some public print; anything that advertises; as, a newspaper containing many advertisements" {
-    }
-
-  }
-
 }

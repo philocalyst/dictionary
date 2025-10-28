@@ -1,18 +1,23 @@
 dictionary-entry headword="Colloid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Col\"loid" region="General American"
-
+  
+  etymology "[Gr. κόλλα glue + -oid. Cf. Collodion.]"
+  pronunciation respelling="Col′loid" language="en" script="Latn"
+  pronunciation respelling="Col′loid" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Colloid , a. [Gr. ko`lla glue + -oid. Cf" {
+    
+    sense definition="Resembling glue or jelly; characterized by a jellylike appearance; gelatinous; as, colloid tumors." {
     }
-
   }
-
-  phrase key="Collodion" {
-    definition "A substance (as albumin, gum, gelatin, etc.) which is of a gelatinous rather than a crystalline nature, and which diffuses itself through animal membranes or vegetable parchment more slowly than crystalloids do; -- opposed to crystalloid"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A substance (as albumin, gum, gelatin, etc.) which is of a gelatinous rather than a crystalline nature, and which diffuses itself through animal membranes or vegetable parchment more slowly than crystalloids do; – opposed to crystalloid." {
+    }
+    
+    sense definition="A gelatinous substance found in colloid degeneration and colloid cancer." {
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Styptic colloid" {
-    definition "a preparation of astringent and antiseptic substances with some colloid material, as collodion, for ready use"
-  }
-
 }

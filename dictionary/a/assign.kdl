@@ -1,36 +1,62 @@
-dictionary-entry headword="ASsign" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="AS*sign\"" region="General American"
-
-  etymology "See {Assignee}."
-
+dictionary-entry headword="Assign" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. assignen, asignen, F. assigner, fr. L. assignare; ad + signare to mark, mark out, designate, signum mark, sign. See Sign.]"
+  pronunciation respelling="As-sign′" language="en" script="Latn"
+  pronunciation respelling="As-sign′" language="en" script="Latn"
+  pronunciation respelling="As-sign′" language="en" script="Latn"
+  pronunciation respelling="As-sign′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To appoint; to allot; to apportion; to make over." {
+      
+      example sentence="In the order I assign to them." {
+        citation source="Loudon."
+      }
+      
+      example sentence="The man who could feel thus was worthy of a better station than that in which his lot had been assigned." {
+        citation source="Southey."
+      }
+      
+      example sentence="He assigned to his men their several posts." {
+        citation source="Prescott."
+      }
+    }
+    
+    sense definition="To fix, specify, select, or designate; to point out authoritatively or exactly; as, to assign a limit; to assign counsel for a prisoner; to assign a day for trial." {
+      
+      example sentence="All as the dwarf the way to her assigned." {
+        citation source="Spenser."
+      }
+      
+      example sentence="It is not easy to assign a period more eventful." {
+        citation source="De Quincey."
+      }
+    }
+    
+    sense definition="To transfer, or make over to another, esp. to transfer to, and vest in, certain persons, called assignees, for the benefit of creditors." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To transfer or pass over property to another, whether for the benefit of the assignee or of the assignor's creditors, or in furtherance of some trust." {
+    }
+  }
+  
   part-of-speech pos="verb" {
-    sense definition="ASsign , v. i. To transfer or pass over property to another, whether for the benefit of the assignee or of the assignor's creditors, or in furtherance of some trust" {
-      label type="domain" value="Law"
+    
+    sense definition="A thing pertaining or belonging to something else; an appurtenance." {
+      
+      example sentence="Six French rapiers and poniards, with their assigns, as girdles, hangers, and so." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To appoint; to allot; to apportion; to make over. In the order I assign to them. --Loudon. The man who could feel thus was worthy of a better station than that in which his lot had been assigned. --Southey. He assigned to his men their several posts. --Prescott" {
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To fix, specify, select, or designate; to point out authoritatively or exactly; as, to assign a limit; to assign counsel for a prisoner; to assign a day for trial. All as the dwarf the way to her assigned. --Spenser. It is not easy to assign a period more eventful. --De Quincey" {
-    }
-
-  }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To transfer, or make over to another, esp. to transfer to, and vest in, certain persons, called assignees, for the benefit of creditors" {
-      label type="domain" value="Law"
+    
+    sense definition="A person to whom property or an interest is transferred; as, a deed to a man and his heirs and assigns." {
     }
-
   }
-
-  phrase key="To assign dower" {
-    definition "to set out by metes and bounds the widow's share or portion in an estate. --Kent. Assign \\As*sign\"\\, n. A thing pertaining or belonging to something else; an appurtenance. [Obs.] Six French rapiers and poniards, with their assigns, as girdles, hangers, and so. --Shak"
-  }
-
 }

@@ -1,11 +1,23 @@
 dictionary-entry headword="Drouth" language="en" script="Latn" is-multiword-expression=false {
-  etymology "thirst"
-
+  
   part-of-speech pos="noun" {
-    sense definition="Drouth , n. Same as . --Sandys. Another ill accident is drouth at the spindling of corn. --Bacon. One whose drouth , Yet scarce allayed, still eyes the current stream. --Milton. In the dust and drouth of London life. --Tennyson" {
-      cross-reference type="related term" target="Drought"
+    
+    sense definition="Same as Drought." {
+      
+      example sentence="Another ill accident is drouth at the spindling of corn." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+One whose drouth [thirst],
+ Yet scarce allayed, still eyes the current stream.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="In the dust and drouth of London life." {
+        citation source="Tennyson."
+      }
     }
-
   }
-
 }

@@ -1,20 +1,28 @@
 dictionary-entry headword="Unconscionable" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un*con\"scion*a*ble" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Not conscionable; not conforming to reason; unreasonable; exceeding the limits of any reasonable claim or expectation; inordinate; as, an unconscionable person or demand; unconscionable size. Which use of reason, most reasonless and unconscionable, is the utmost that any tyrant ever pretended. --Milton. His giantship is gone somewhat crestfallen, Stalking with less unconscionable strides. --Milton" {
-    }
-
-  }
-
+  pronunciation respelling="(ŭn-kŏn′shŭn-ȧ-b’l)" language="en" script="Latn"
+  pronunciation respelling="Un-con′scion-a-ble " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Not guided by, or conformed to, conscience. Ungenerous as well as unconscionable practices. --South. -- , n. -- , adv" {
-      cross-reference type="related term" target="Un*con\"scion*a*ble*ness"
-      cross-reference type="related term" target="Un*con\"scion*a*bly"
+    
+    sense definition="Not conscionable; exceeding the limits of any reasonable claim or expectation; not conforming to reason; unreasonable; inordinate; extravagant; as, an unconscionable person or demand; unconscionable size." {
+      
+      example sentence="Which use of reason, most reasonless and unconscionable, is the utmost that any tyrant ever pretended." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+His giantship is gone somewhat crestfallen,
+ Stalking with less unconscionable strides.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Not guided by, or conformed to, conscience; that cannot be done in good conscience; as, unconscionable profits." {
+      
+      example sentence="Ungenerous as well as unconscionable practices." {
+        citation source="South."
+      }
+    }
   }
-
 }

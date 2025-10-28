@@ -1,38 +1,71 @@
 dictionary-entry headword="Adventure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad*ven\"ture" region="General American"
-
-  etymology "imp. & p. p. {Adventured}; p. pr. & vb. n. {Adventuring}."
-
+  
+  etymology "[OE. aventure, aunter, anter, F. aventure, fr. LL. adventura, fr. L. advenire, adventum, to arrive, which in the Romance languages took the sense of “to happen, befall.” See Advene.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Ad-ven′ture " language="en" script="Latn"
+  pronunciation respelling="Ad-ven′ture" language="en" script="Latn"
+  pronunciation respelling="Ad-ven′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To risk, or hazard; jeopard; to venture. He would not adventure himself into the theater. --Acts xix" {
+    
+    sense definition="That which happens without design; chance; hazard; hap; hence, chance of danger or loss." {
+      
+      example sentence="Nay, a far less good to man it will be found, if she must, at all adventures, be fastened upon him individually." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="2. To venture upon; to run the risk of; to dare. Yet they adventured to go back. --Bunyan, Discriminations might be adventured. --J. Taylor. Adventure \\Ad*ven\"ture\\ (?; 135), n. [OE. aventure, aunter, anter, F. aventure, fr. LL. adventura, fr. L. advenire, adventum, to arrive, which in the Romance languages took the sense of See Advene.]" {
-      example "to happen, befall."
+    
+    sense definition="Risk; danger; peril." {
+      
+      example sentence="He was in great adventure of his life." {
+        citation source="Berners."
+      }
     }
-
-    sense definition="Risk; danger; peril. [Obs.] He was in great adventure of his life. --Berners" {
+    
+    sense definition="The encountering of risks; hazardous and striking enterprise; a bold undertaking, in which hazards are to be encountered, and the issue is staked upon unforeseen events; a daring feat." {
+      
+      example sentence="He loved excitement and adventure." {
+        citation source="Macaulay."
+      }
     }
-
+    
+    sense definition="A remarkable occurrence; a striking event; a stirring incident; as, the adventures of one’s life." {
+    }
+    
+    sense definition="A mercantile or speculative enterprise of hazard; a venture; a shipment by a merchant on his own account." {
+      
+      label type="domain" value="Com."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which happens without design; chance; hazard; hap; hence, chance of danger or loss. Nay, a far less good to man it will be found, if she must, at all adventures, be fastened upon him individually. --Milton" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To risk, or hazard; jeopard; to venture." {
+      
+      example sentence="He would not adventure himself into the theater." {
+        citation source="Acts xix. 31."
+      }
     }
-
-    sense definition="The encountering of risks; hazardous and striking enterprise; a bold undertaking, in which hazards are to be encountered, and the issue is staked upon unforeseen events; a daring feat. He loved excitement and adventure. --Macaulay" {
+    
+    sense definition="To venture upon; to run the risk of; to dare." {
+      
+      example sentence="Yet they adventured to go back." {
+        citation source="Bunyan,"
+      }
+      
+      example sentence="Discriminations might be adventured." {
+        citation source="J. Taylor."
+      }
     }
-
-    sense definition="A remarkable occurrence; a striking event; a stirring incident; as, the adventures of one's life. --Bacon" {
-    }
-
-    sense definition="A mercantile or speculative enterprise of hazard; a venture; a shipment by a merchant on his own account" {
-    }
-
   }
-
-  phrase key="A bill of adventure" {
-    definition "a writing setting forth that the goods shipped are at the owner's risk. Syn: Undertaking; enterprise; venture; event"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To try the chance; to take the risk." {
+      
+      example sentence="I would adventure for such merchandise." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

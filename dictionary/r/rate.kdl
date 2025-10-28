@@ -1,54 +1,108 @@
 dictionary-entry headword="Rate" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OF., fr. L. rata (sc. pars), fr. ratus reckoned, fixed by calculation, p. p. of reri to reckon, to calculate. Cf. {Reason}."
-
+  
+  etymology "[Perh. fr. E. rate, v. t., to value at a certain rate, to estimate, but more prob. fr. Sw. rata to find fault, to blame, to despise, to hold cheap; cf. Icel. hrat refuse, hrati rubbish.]"
+  pronunciation respelling="(rāt)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To chide with vehemence; to scold; to censure violently; to berate." {
+      
+      example sentence="Go, rate thy minions, proud, insulting boy!" {
+        citation source="Shak."
+      }
+      
+      example sentence="Conscience is a check to beginners in sin, reclaiming them from it, and rating them for it." {
+        citation source="Barrow."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Established portion or measure; fixed allowance. The one right feeble through the evil rate, Of food which in her duress she had found. --Spenser" {
+    
+    sense definition="Established portion or measure; fixed allowance." {
+      
+      example sentence="""
+The one right feeble through the evil rate
+ Of food which in her duress she had found.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Order; arrangement. [Obs.] Thus sat they all around in seemly rate. --Spenser" {
+    
+    sense definition="That which is established as a measure or criterion; degree; standard; rank; proportion; ratio; as, a slow rate of movement; rate of interest is the ratio of the interest to the principal, per annum." {
+      
+      example sentence="Heretofore the rate and standard of wit was different from what it is nowadays." {
+        citation source="South."
+      }
+      
+      example sentence="In this did his holiness and godliness appear above the rate and pitch of other men’s, in that he was so . . . merciful." {
+        citation source="Calamy."
+      }
+      
+      example sentence="Many of the horse could not march at that rate, nor come up soon enough." {
+        citation source="Clarendon."
+      }
     }
-
-    sense definition="Ratification; approval. [R.] --Chapman" {
+    
+    sense definition="Valuation; price fixed with relation to a standard; cost; charge; as, high or low rates of transportation." {
+      
+      example sentence="They come at dear rates from Japan." {
+        citation source="Locke."
+      }
     }
-
+    
+    sense definition="A tax or sum assessed by authority on property for public use, according to its income or value; esp., in England, a local tax; as, parish rates; town rates." {
+    }
+    
+    sense definition="Order; arrangement." {
+      
+      example sentence="Thus sat they all around in seemly rate." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Ratification; approval." {
+    }
+    
+    sense definition="The gain or loss of a timepiece in a unit of time; as, daily rate; hourly rate; etc." {
+    }
+    
+    sense definition="The order or class to which a war vessel belongs, determined according to its size, armament, etc.; as, first rate, second rate, etc." {
+    }
+    
+    sense definition="The class of a merchant vessel for marine insurance, determined by its relative safety as a risk, as A1, A2, etc." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which is established as a measure or criterion; degree; standard; rank; proportion; ratio; as, a slow rate of movement; rate of interest is the ratio of the interest to the principal, per annum. Heretofore the rate and standard of wit was different from what it is nowadays. --South. In this did his holiness and godliness appear above the rate and pitch of other men's, in that he was so . . . merciful. --Calamy. Many of the horse could not march at that rate, nor come up soon enough. --Clarendon" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set a certain estimate on; to value at a certain price or degree." {
+      
+      example sentence="To rate a man by the nature of his companions is a rule frequent indeed, but not infallible." {
+        citation source="South."
+      }
+      
+      example sentence="You seem not high enough your joys to rate." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Variation; prise fixed with relation to a standard; cost; charge; as, high or low rates of transportation. They come at dear rates from Japan. --Locke" {
+    
+    sense definition="To assess for the payment of a rate or tax." {
     }
-
-    sense definition="A tax or sum assessed by authority on property for public use, according to its income or value; esp., in England, a local tax; as, parish rates; town rates" {
+    
+    sense definition="To settle the relative scale, rank, position, amount, value, or quality of; as, to rate a ship; to rate a seaman; to rate a pension." {
     }
-
-    sense definition="The gain or loss of a timepiece in a unit of time; as, daily rate; hourly rate; etc" {
-      label type="domain" value="Horol"
+    
+    sense definition="To ratify." {
     }
-
-    sense definition="The order or class to which a war vessel belongs, determined according to its size, armament, etc.; as, first rate, second rate, etc. (b) The class of a merchant vessel for marine insurance, determined by its relative safety as a risk, as A1, A2, etc. Rate \\Rate\\, v. t. & i. [Perh. fr. E. rate, v. t., to value at a certain rate, to estimate, but more prob. fr. Sw. rata to find fault, to blame, to despise, to hold cheap; cf. Icel. hrat refuse, hrati rubbish.] To chide with vehemence; to scold; to censure violently. --Spencer. Go, rate thy minions, proud, insulting boy! --Shak. Conscience is a check to beginners in sin, reclaiming them from it, and rating them for it. --Barrow. Rate \\Rate\\, v. i" {
-      label type="domain" value="Nautical"
-    }
-
-    sense definition="To be set or considered in a class; to have rank; as, the ship rates as a ship of the line" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To make an estimate. Rate \\Rate\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Rated"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be set or considered in a class; to have rank; as, the ship rates as a ship of the line." {
     }
-
+    
+    sense definition="To make an estimate." {
+    }
   }
-
-  phrase key="Rating" {
-    definition "To set a certain estimate on; to value at a certain price or degree. To rate a man by the nature of his companions is a rule frequent indeed, but not infallible. --South. You seem not high enough your joys to rate. --Dryden"
-  }
-
-  phrase key="To rate a chronometer" {
-    definition "to ascertain the exact rate of its gain or loss as compared with true time, so as to make an allowance or computation depended thereon. Syn: To value; appraise; estimate; reckon"
-  }
-
 }

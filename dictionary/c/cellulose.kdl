@@ -1,19 +1,21 @@
 dictionary-entry headword="Cellulose" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cel\"lu*lose`" region="General American"
-
+  pronunciation respelling="(sĕl′ū̍-lōsˊ)" language="en" script="Latn"
+  pronunciation respelling="Cel′lu-loseˊ " language="en" script="Latn"
+  pronunciation respelling="Cel′lu-loseˊ" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Cellulose (sl\"[-u]*l[=o]s`), a. Consisting of, or containing, cells. Cellulose \\Cel\"lu*lose`\\, n. The substance which constitutes the essential part of the solid framework of plants, of ordinary wood, linen, paper, etc. It is also found to a slight extent in certain animals, as the tunicates. It is a carbohydrate, , isomeric with starch, and is convertible into starches and sugars by the action of heat and acids. When pure, it is a white amorphous mass. See , , . Unsized, well bleached linen paper is merely pure cellulose. --Goodale" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="(C6H10O5)n"
-      cross-reference type="related term" target="Starch"
-      cross-reference type="related term" target="Granulose"
-      cross-reference type="related term" target="Lignin"
+    
+    sense definition="Consisting of, or containing, cells." {
     }
-
   }
-
-  phrase key="Starch cellulose" {
-    definition "the delicate framework which remains when the soluble part (granulose) of starch is removed by saliva or pepsin. --Goodale"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The substance which constitutes the essential part of the solid framework of plants, of ordinary wood, cotton, linen, paper, etc. It is also found to a slight extent in certain animals, as the tunicates. It is a carbohydrate, (C6H10O5)n, isomeric with starch, and is convertible into starches and sugars by the action of heat and acids. When pure, it is a white amorphous mass. See Starch, Granulose, Lignin." {
+      
+      example sentence="Unsized, well bleached linen paper is merely pure cellulose." {
+        citation source="Goodale."
+      }
+    }
   }
-
 }

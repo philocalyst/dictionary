@@ -1,13 +1,38 @@
 dictionary-entry headword="Nuptial" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Nup\"tial" region="General American"
-
-  etymology "L. nuptialis, fr. nuptiae marriage, wedding, fr. nubere, nuptum, prop., to cover, to veil, hence, to marry, as the head of the bride was covered with a veil; cf. Gr. ? bride, nymph: cf. F. nuptial."
-
+  
+  etymology "[L. nuptialis, fr. nuptiae marriage, wedding, fr. nubere, nuptum, prop., to cover, to veil, hence, to marry, as the head of the bride was covered with a veil; cf. Gr. � bride, nymph: cf. F. nuptial.]"
+  pronunciation respelling="(nŭp′shal)" language="en" script="Latn"
+  pronunciation respelling="(nŭp′shalz)" language="en" script="Latn"
+  pronunciation respelling="Nup′tial " language="en" script="Latn"
+  pronunciation respelling="Nup′tial" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Nuptial , a. Of or pertaining to marriage; done or used at a wedding; as, nuptial rites and ceremonies. Then, all in heat, They light the nuptial torch. --Milton. Nuptial \\Nup\"tial\\, n.; pl. . Marriage; wedding; nuptial ceremony; -- now only in the plural. Celebration of that nuptial, which We two have sworn shall come. --Shak. Preparations . . . for the approaching nuptials. --Prescott" {
-      cross-reference type="related term" target="Nuptials"
+    
+    sense definition="Of or pertaining to marriage; done or used at a wedding; as, nuptial rites and ceremonies." {
+      
+      example sentence="""
+Then, all in heat,
+ They light the nuptial torch.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Marriage; wedding; nuptial ceremony; – now only in the plural." {
+      
+      example sentence="""
+Celebration of that nuptial, which
+ We two have sworn shall come.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Preparations . . . for the approaching nuptials." {
+        citation source="Prescott."
+      }
+    }
+  }
 }

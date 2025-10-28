@@ -1,46 +1,99 @@
 dictionary-entry headword="Desert" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*sert\"" region="General American"
-
-  etymology "OF. deserte, desserte, merit, recompense, fr. deservir, desservir, to merit. See {Deserve}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A deserted or forsaken region; a barren tract incapable of supporting population, as the vast sand plains of Asia and Africa are destitute and vegetation. A dreary desert and a gloomy waste. --Pope" {
-    }
-
-    sense definition="A tract, which may be capable of sustaining a population, but has been left unoccupied and uncultivated; a wilderness; a solitary place. He will make her wilderness like Eden, and her desert like the garden of the Lord. --Is. li. 3. Note: Also figuratively. Before her extended Dreary and vast and silent, the desert of life. --Longfellow. Desert \\De*sert\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [Cf. L. desertus, p. p. of deserere to desert, F. d['e]serter. See 2d .]" {
-      cross-reference type="related term" target="Deserted"
-      cross-reference type="related term" target="Deserting"
-      cross-reference type="related term" target="Desert"
-    }
-
-  }
-
+  
+  etymology "[OF. deserte, desserte, merit, recompense, fr. deservir, desservir, to merit. See Deserve.]"
+  pronunciation respelling="(dē̍-zẽrt′)" language="en" script="Latn"
+  pronunciation respelling="(dĕz′ẽrt)" language="en" script="Latn"
+  pronunciation respelling="(dē̍-zẽrt′)" language="en" script="Latn"
+  pronunciation respelling="De-sert′ " language="en" script="Latn"
+  pronunciation respelling="Des′ert " language="en" script="Latn"
+  pronunciation respelling="Des′ert" language="en" script="Latn"
+  pronunciation respelling="De-sert′ " language="en" script="Latn"
+  pronunciation respelling="De-sert′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To leave (especially something which one should stay by and support); to leave in the lurch; to abandon; to forsake; -- implying blame, except sometimes when used of localities; as, to desert a friend, a principle, a cause, one's country. --Prescott" {
-      example "The deserted fortress."
+    
+    sense definition="That which is deserved; the reward or the punishment justly due; claim to recompense, usually in a good sense; right to reward; merit." {
+      
+      example sentence="According to their deserts will I judge them." {
+        citation source="Ezek. vii. 27."
+      }
+      
+      example sentence="""
+Andronicus, surnamed Pius
+ For many good and great deserts to Rome.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="His reputation falls far below his desert." {
+        citation source="A. Hamilton."
+      }
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To abandon (the service) without leave; to forsake in violation of duty; to abscond from; as, to desert the army; to desert one's colors. Desert \\De*sert\"\\, v. i. To abandon a service without leave; to quit military service without permission, before the expiration of one's term; to abscond. The soldiers . . . deserted in numbers. --Bancroft. Syn: To abandon; forsake; leave; relinquish; renounce; quit; depart from; abdicate. See . Desert \\Des\"ert\\, a. [Cf. L. desertus, p. p. of deserere, and F. d['e]sert. See 2d .] Of or pertaining to a desert; forsaken; without life or cultivation; unproductive; waste; barren; wild; desolate; solitary; as, they landed on a desert island. He . . . went aside privately into a desert place. --Luke ix. 10. Full many a flower is born to blush unseen, And waste its sweetness on the desert air. --Gray" {
-      label type="domain" value="Military"
-      cross-reference type="related term" target="Abandon"
-      cross-reference type="related term" target="Desert"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A deserted or forsaken region; a barren tract incapable of supporting population, as the vast sand plains of Asia and Africa which are destitute of moisture and vegetation." {
+      
+      example sentence="A dreary desert and a gloomy waste." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="A tract, which may be capable of sustaining a population, but has been left unoccupied and uncultivated; a wilderness; a solitary place." {
+      
+      example sentence="He will make her wilderness like Eden, and her desert like the garden of the Lord." {
+        citation source="Is. li. 3."
+      }
+      
+      example sentence="""
+Before her extended
+ Dreary and vast and silent, the desert of life.
+""" {
+        citation source="Longfellow."
+      }
+    }
   }
-
-  phrase key="Desert flora" {
-    definition "the assemblage of plants growing naturally in a desert, or in a dry and apparently unproductive place"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to a desert; forsaken; without life or cultivation; unproductive; waste; barren; wild; desolate; solitary; as, they landed on a desert island." {
+      
+      example sentence="He . . . went aside privately into a desert place." {
+        citation source="Luke ix. 10."
+      }
+      
+      example sentence="""
+Full many a flower is born to blush unseen,
+ And waste its sweetness on the desert air.
+""" {
+        citation source="Gray."
+      }
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Desert hare" {
-    definition "a small hare (, var. Arizon[ae]) inhabiting the deserts of the Western United States"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To leave (especially something which one should stay by and support); to leave in the lurch; to abandon; to forsake; – implying blame, except sometimes when used of localities; as, to desert a friend, a principle, a cause, one’s country." {
+    }
+    
+    sense definition="To abandon (the service) without leave; to forsake in violation of duty; to abscond from; as, to desert the army; to desert one's colors." {
+    }
   }
-
-  phrase key="Desert mouse" {
-    definition "an American mouse (), living in the Western deserts"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To abandon a service without leave; to quit military service without permission, before the expiration of one's term; to abscond." {
+      
+      example sentence="The soldiers . . . deserted in numbers." {
+        citation source="Bancroft."
+      }
+    }
   }
-
 }

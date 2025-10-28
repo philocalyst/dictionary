@@ -1,42 +1,77 @@
 dictionary-entry headword="Siege" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. sege, OF. siege, F. si[`e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A seat; especially, a royal seat; a throne. [Obs.] --Shak. A stately siege of sovereign majesty, And thereon sat a woman gorgeous gay. --Spenser. In our great hall there stood a vacant chair . . . And Merlin called it --Tennyson" {
-      example "Upon the very siege of justice."
-      example "The siege perilous."
-    }
-
-    sense definition="The sitting of an army around or before a fortified place for the purpose of compelling the garrison to surrender; the surrounding or investing of a place by an army, and approaching it by passages and advanced works, which cover the besiegers from the enemy's fire. See the Note under" {
-    }
-
-  }
-
+  
+  etymology "[OE. sege, OF. siege, F. siège a seat, a siege; cf. It. seggia, seggio, zedio, a seat, asseggio, assedio, a siege, F. assiéger to besiege, It. & LL. assediare, L. obsidium a siege, besieging; all ultimately fr. L. sedere to sit. See Sit, and cf. See, noun]"
+  
   part-of-speech pos="noun" {
-    sense definition="Hence, place or situation; seat. [Obs.] Ah! traitorous eyes, come out of your shameless siege forever. --Painter (Palace of Pleasure)" {
+    
+    sense definition="A seat; especially, a royal seat; a throne." {
+      
+      example sentence="""
+A stately siege of sovereign majesty,
+ And thereon sat a woman gorgeous gay.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+In our great hall there stood a vacant chair . . . 
+ And Merlin called it “The siege perilous.”
+""" {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="Passage of excrements; stool; fecal matter. [Obs.] The siege of this mooncalf. --Shak" {
+    
+    sense definition="Hence, place or situation; seat." {
+      
+      example sentence="Ah! traitorous eyes, come out of your shameless siege forever." {
+        citation source="Painter (Palace of Pleasure)."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Rank; grade; station; estimation. [Obs.] I fetch my life and being From men of royal siege. --Shak" {
+    
+    sense definition="Rank; grade; station; estimation." {
+      
+      example sentence="""
+I fetch my life and being
+ From men of royal siege.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Passage of excrements; stool; fecal matter." {
+      
+      example sentence="The siege of this mooncalf." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The sitting of an army around or before a fortified place for the purpose of compelling the garrison to surrender; the surrounding or investing of a place by an army, and approaching it by passages and advanced works, which cover the besiegers from the enemy’s fire. See the Note under Blockade." {
+    }
+    
+    sense definition="Hence, a continued attempt to gain possession." {
+      
+      example sentence="Love stood the siege, and would not yield his breast." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="The floor of a glass-furnace." {
+    }
+    
+    sense definition="A workman's bench." {
+    }
   }
-
-  phrase key="Blockade" {
-    definition "Hence, a continued attempt to gain possession. Love stood the siege, and would not yield his breast. --Dryden"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To besiege; to beset." {
+      
+      example sentence="""
+Through all the dangers that can siege
+ The life of man.
+""" {
+        citation source="Buron."
+      }
+    }
   }
-
-  phrase key="Siege gun" {
-    definition "a heavy gun for siege operations"
-  }
-
-  phrase key="Siege train" {
-    definition "artillery adapted for attacking fortified places. Siege \\Siege\\, v. t. To besiege; to beset. Through all the dangers that can siege The life of man. --Buron"
-  }
-
 }

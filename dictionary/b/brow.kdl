@@ -1,16 +1,59 @@
 dictionary-entry headword="Brow" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Brow , v. t. To bound to limit; to be at, or form, the edge of. Tending my flocks hard by i' the hilly crofts That brow this bottom glade. --Milton. Brow \\Brow\\, n. [OE. browe, bruwe, AS. br?; akin to AS. br?w, bre['a]w, eyelid, OFries. br[=e], D. braauw, Icel. br[=a], br?n, OHG. pr[=a]wa, G. braue, OSlav. br?v?, Russ. brove, Ir. brai, Ir. & Gael. abhra, Armor. abrant, Gr. ?, Skr. bhr?. Cf" {
+  
+  etymology "[OE. browe, bruwe, AS. brū; akin to AS. brǣw, breáw, eyelid, OFries. brē, D. braauw, Icel. brā, brūn, OHG. prāwa, G. braue, OSlav. brŭvĭ, Russ. brove, Ir. brai, Ir. & Gael. abhra, Armor. abrant, Gr. ὀφρύς, Skr. bhrū. Cf. Bray a bank, Bridge.]"
+  pronunciation respelling="(brou)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The prominent ridge over the eye, with the hair that covers it, forming an arch above the orbit." {
+      
+      example sentence="""
+And his arched brow, pulled o’er his eyes,
+ With solemn proof proclaims him wise.
+""" {
+        citation source="Churchill."
+      }
     }
-
+    
+    sense definition="The hair that covers the brow (ridge over the eyes); the eyebrow." {
+      
+      example sentence="'T is not your inky brows, your brack silk hair." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The forehead; as, a feverish brow." {
+      
+      example sentence="Beads of sweat have stood upon thy brow." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The general air of the countenance." {
+      
+      example sentence="To whom thus Satan with contemptuous brow." {
+        citation source="Milton."
+      }
+      
+      example sentence="He told them with a masterly brow." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The edge or projecting upper part of a steep place; as, the brow of a precipice; the brow of a hill." {
+    }
   }
-
-  phrase key="Bray" {
-    definition "The prominent ridge over the eye, with the hair that covers it, forming an arch above the orbit. And his arched brow, pulled o'er his eyes, With solemn proof proclaims him wise. --Churchill"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To bound to limit; to be at, or form, the edge of." {
+      
+      example sentence="""
+Tending my flocks hard by i' the hilly crofts
+ That brow this bottom glade.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="To bend the brow" {
-    definition "to frown; to scowl"
-  }
-
 }

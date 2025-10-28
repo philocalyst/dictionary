@@ -1,25 +1,56 @@
 dictionary-entry headword="Device" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*vice\"" region="General American"
-
-  etymology "OE. devis, devise, will, intention, opinion, invention, fr. F. devis architect's plan and estimates (in OF., division, plan, wish), devise device (in sense 3), in OF. also, division, wish, last will, fr. deviser. See {Devise}, v. t., and cf. {Devise}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="That which is devised, or formed by design; a contrivance; an invention; a project; a scheme; often, a scheme to deceive; a stratagem; an artifice. His device in against Babylon, to destroy it. --Jer. li. 11. Their recent device of demanding benevolences. --Hallam. He disappointeth the devices of the crafty. --Job v" {
+  
+  etymology "[OE. devis, devise, will, intention, opinion, invention, fr. F. devis architect’s plan and estimates (in OF., division, plan, wish), devise device (in sense 3), in OF. also, division, wish, last will, fr. deviser. See Devise, transitive verb, and cf. Devise, noun]"
+  pronunciation respelling="De-vice′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="That which is devised, or formed by design; a contrivance; an invention; a project; a scheme; often, a scheme to deceive; a stratagem; an artifice." {
+      
+      example sentence="His device in against Babylon, to destroy it." {
+        citation source="Jer. li. 11."
+      }
+      
+      example sentence="Their recent device of demanding benevolences." {
+        citation source="Hallam."
+      }
+      
+      example sentence="He disappointeth the devices of the crafty." {
+        citation source="Job v. 12."
+      }
     }
-
-    sense definition="An emblematic design, generally consisting of one or more figures with a motto, used apart from heraldic bearings to denote the historical situation, the ambition, or the desire of the person adopting it. See" {
+    
+    sense definition="Power of devising; invention; contrivance." {
+      
+      example sentence="I must have instruments of my own device." {
+        citation source="Landor."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="2. Power of devising; invention; contrivance. I must have instruments of my own device. --Landor" {
+    
+    sense definition="An emblematic design, generally consisting of one or more figures with a motto, used apart from heraldic bearings to denote the historical situation, the ambition, or the desire of the person adopting it. See Cognizance." {
     }
-
+    
+    sense definition="Improperly, an heraldic bearing." {
+      
+      example sentence="Knights-errant used to distinguish themselves by devices on their shields." {
+        citation source="Addison."
+      }
+      
+      example sentence="""
+A banner with this strange device -
+ Excelsior.
+""" {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="Anything fancifully conceived." {
+    }
+    
+    sense definition="A spectacle or show." {
+    }
+    
+    sense definition="Opinion; decision." {
+    }
   }
-
-  phrase key="Cognizance" {
-    definition "Anything fancifully conceived. --Shak"
-  }
-
 }

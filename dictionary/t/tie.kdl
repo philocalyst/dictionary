@@ -1,47 +1,75 @@
 dictionary-entry headword="Tie" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Tied}(Obs. {Tight}); p. pr. & vb. n. {Tying}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To fasten with a band or cord and knot; to bind. --1 Sam. vi. 7. My son, keep thy father's commandment, and forsake not the law of thy mother: bind them continually upon thine heart, and tie them about thy neck. --Prov. vi. 20,21" {
-      example "Tie the kine to the cart."
+  
+  etymology "[AS. tēge, t�ge, tīge. √64. See Tie, transitive verb]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A knot; a fastening." {
     }
-
-    sense definition="To form, as a knot, by interlacing or complicating a cord; also, to interlace, or form a knot in; as, to tie a cord to a tree; to knit; to knot. --Bp. Burnet" {
-      example "We do not tie this knot with an intention to puzzle the argument."
+    
+    sense definition="A bond; an obligation, moral or legal; as, the sacred ties of friendship or of duty; the ties of allegiance." {
+      
+      example sentence="No distance breaks the tie of blood." {
+        citation source="Young."
+      }
     }
-
-    sense definition="To unite, as notes, by a cross line, or by a curved line, or slur, drawn over or under them" {
-      label type="domain" value="Music"
+    
+    sense definition="A knot of hair, as at the back of a wig." {
     }
-
-    sense definition="To make an equal score with, in a contest; to be even with" {
+    
+    sense definition="An equality in numbers, as of votes, scores, etc., which prevents either party from being victorious; equality in any contest, as a race." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To unite firmly; to fasten; to hold. In bond of virtuous love together tied. --Fairfax" {
+    
+    sense definition="A beam or rod for holding two parts together; in railways, one of the transverse timbers which support the track and keep it in place." {
     }
-
-    sense definition="To hold or constrain by authority or moral influence, as by knotted cords; to oblige; to constrain; to restrain; to confine. Not tied to rules of policy, you find Revenge less sweet than a forgiving mind. --Dryden" {
+    
+    sense definition="A line, usually straight, drawn across the stems of notes, or a curved line written over or under the notes, signifying that they are to be slurred, or closely united in the performance, or that two notes of the same pitch are to be sounded as one; a bind; a ligature." {
     }
-
+    
+    sense definition="Low shoes fastened with lacings." {
+    }
   }
-
-  phrase key="To ride and tie" {
-    definition "See under"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To fasten with a band or cord and knot; to bind." {
+      
+      example sentence="My son, keep thy father’s commandment, and forsake not the law of thy mother: bind them continually upon thine heart, and tie them about thy neck." {
+        citation source="Prov. vi. 20,21."
+      }
+    }
+    
+    sense definition="To form, as a knot, by interlacing or complicating a cord; also, to interlace, or form a knot in; as, to tie a cord to a tree; to knit; to knot." {
+    }
+    
+    sense definition="To unite firmly; to fasten; to hold." {
+      
+      example sentence="In bond of virtuous love together tied." {
+        citation source="Fairfax."
+      }
+    }
+    
+    sense definition="To hold or constrain by authority or moral influence, as by knotted cords; to oblige; to constrain; to restrain; to confine." {
+      
+      example sentence="""
+Not tied to rules of policy, you find
+ Revenge less sweet than a forgiving mind.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To unite, as notes, by a cross line, or by a curved line, or slur, drawn over or under them." {
+    }
+    
+    sense definition="To make an equal score with, in a contest; to be even with." {
+    }
   }
-
-  phrase key="To tie down" {
-    definition "To fasten so as to prevent from rising. (b) To restrain; to confine; to hinder from action"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a tie; to make an equal score." {
+    }
   }
-
-  phrase key="To tie up" {
-    definition "A knot; a fastening"
-  }
-
-  phrase key="Bale tie" {
-    definition "a fastening for the ends of a hoop for a bale. Tie \\Tie\\, v. i. To make a tie; to make an equal score"
-  }
-
 }

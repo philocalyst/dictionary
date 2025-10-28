@@ -1,17 +1,49 @@
 dictionary-entry headword="Task" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Task , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tasked"
+  
+  etymology "[OE. taske, OF. tasque, F. tâche, for tasche, LL. tasca, taxa, fr. L. taxare to rate, appraise, estimate. See Tax, noun & verb]"
+  pronunciation respelling="(tȧsk)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Labor or study imposed by another, often in a definite quantity or amount." {
+      
+      example sentence="Ma task of servile toil." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Each morning sees some task begin,
+ Each evening sees it close.
+""" {
+        citation source="Longfellow."
+      }
     }
-
+    
+    sense definition="Business; employment; undertaking; labor." {
+      
+      example sentence="His mental powers were equal to greater tasks." {
+        citation source="Atterbury."
+      }
+    }
   }
-
-  phrase key="Tasking" {
-    definition "To impose a task upon; to assign a definite amount of business, labor, or duty to. There task thy maids, and exercise the loom. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To impose a task upon; to assign a definite amount of business, labor, or duty to." {
+      
+      example sentence="There task thy maids, and exercise the loom." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To oppress with severe or excessive burdens; to tax." {
+    }
+    
+    sense definition="To charge; to tax, as with a fault." {
+      
+      example sentence="Too impudent to task me with those errors." {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  phrase key="To take to task" {
-    definition "See under . Syn: Work; labor; employment; business; toil; drudgery; study; lesson; stint"
-  }
-
 }

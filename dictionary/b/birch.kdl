@@ -1,28 +1,40 @@
 dictionary-entry headword="Birch" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A tree of several species, constituting the genus" {
+  
+  etymology "[OE. birche, birk, AS. birce, beorc; akin to Icel. björk, Sw. björk, Dan. birk, D. berk, OHG. piricha, MHG. birche, birke, G. birke, Russ. bereza, Pol. brzoza, Serv. breza, Skr. bhūrja. √254. Cf. 1st Birk.]"
+  pronunciation respelling="(bẽrch)" language="en" script="Latn"
+  pronunciation respelling="(-ĕz)" language="en" script="Latn"
+  pronunciation respelling="(bẽrcht)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tree of several species, constituting the genus Betula; as, the white or common birch (Betula alba) (also called silver birch and lady birch); the dwarf birch (Betula glandulosa); the paper or canoe birch (Betula papyracea); the yellow birch (Betula lutea); the black or cherry birch (Betula lenta)." {
     }
-
+    
+    sense definition="The wood or timber of the birch." {
+    }
+    
+    sense definition="A birch twig or birch twigs, used for flogging." {
+      
+      example sentence="The threatening twigs of birch." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A birch-bark canoe." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Betula" {
-    definition "The wood or timber of the birch"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to the birch; birchen." {
+    }
   }
-
-  phrase key="Birch of Jamaica" {
-    definition "a species () of turpentine tree"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To whip with a birch rod or twig; to flog." {
+    }
   }
-
-  phrase key="Birch partridge" {
-    definition "See"
-  }
-
-  phrase key="Birch wine" {
-    definition "wine made of the spring sap of the birch"
-  }
-
-  phrase key="Oil of birch" {
-    definition "An oil obtained from the bark of the common European birch (), and used in the preparation of genuine (and sometimes of the imitation) Russia leather, to which it gives its peculiar odor. (b) An oil prepared from the black birch (), said to be identical with the oil of wintergreen, for which it is largely sold. Birch \\Birch\\, a. Of or pertaining to the birch; birchen. Birch \\Birch\\, v. t. rcht); p. pr. & vb. n. .] To whip with a birch rod or twig; to flog"
-  }
-
 }

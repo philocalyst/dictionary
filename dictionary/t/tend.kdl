@@ -1,24 +1,93 @@
 dictionary-entry headword="Tend" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Tender} to offer."
-
-  part-of-speech pos="verb" {
-    sense definition="Tend , v. t. To make a tender of; to offer or tender. [Obs.] Tend \\Tend\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="O. Eng. Law"
-      cross-reference type="related term" target="Tended"
+  
+  etymology "[See Tender to offer.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make a tender of; to offer or tender." {
     }
-
   }
-
-  phrase key="Tending" {
-    definition "To accompany as an assistant or protector; to care for the wants of; to look after; to watch; to guard; as, shepherds tend their flocks. --Shak. And flaming ministers to watch and tend Their earthly charge. --Milton. There 's not a sparrow or a wren, There 's not a blade of autumn grain, Which the four seasons do not tend And tides of life and increase lend. --Emerson"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To accompany as an assistant or protector; to care for the wants of; to look after; to watch; to guard; as, shepherds tend their flocks." {
+      
+      example sentence="""
+And flaming ministers to watch and tend
+ Their earthly charge.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+There ’s not a sparrow or a wren,
+ There 's not a blade of autumn grain,
+ Which the four seasons do not tend
+ And tides of life and increase lend.
+""" {
+        citation source="Emerson."
+      }
+    }
+    
+    sense definition="To be attentive to; to note carefully; to attend to." {
+      
+      example sentence="""
+Being to descend
+ A ladder much in height, I did not tend
+ My way well down.
+""" {
+        citation source="Chapman."
+      }
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="To tend a vessel" {
-    definition "To wait, as attendants or servants; to serve; to attend; -- with on or upon. Was he not companion with the riotous knights That tend upon my father? --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To wait, as attendants or servants; to serve; to attend; – with on or upon." {
+      
+      example sentence="""
+Was he not companion with the riotous knights
+ That tend upon my father?
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To await; to expect." {
+    }
   }
-
-  phrase key="Tender" {
-    definition "To move in a certain direction; -- usually with to or towards. Two gentlemen tending towards that sight. --Sir H. Wotton. Thus will this latter, as the former world, Still tend from bad to worse. --Milton. The clouds above me to the white Alps tend. --Byron"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To move in a certain direction; – usually with to or towards." {
+      
+      example sentence="Two gentlemen tending towards that sight." {
+        citation source="Sir H. Wotton."
+      }
+      
+      example sentence="""
+Thus will this latter, as the former world,
+ Still tend from bad to worse.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The clouds above me to the white Alps tend." {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="To be directed, as to any end, object, or purpose; to aim; to have or give a leaning; to exert activity or influence; to serve as a means; to contribute; as, our petitions, if granted, might tend to our destruction." {
+      
+      example sentence="The thoughts of the diligent tend only to plenteousness; but of every one that is hasty only to want." {
+        citation source="Prov. xxi. 5."
+      }
+      
+      example sentence="The laws of our religion tend to the universal happiness of mankind." {
+        citation source="Tillotson."
+      }
+    }
   }
-
 }

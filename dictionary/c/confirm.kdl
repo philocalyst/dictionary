@@ -1,35 +1,54 @@
 dictionary-entry headword="Confirm" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*firm\"" region="General American"
-
-  etymology "imp. & p. p. {Confrmed}; p. pr. & vb. n. {Confirming}."
-
-  part-of-speech pos="noun" {
-    sense definition="To make firm or firmer; to add strength to; to establish; as, health is confirmed by exercise. Confirm the crown to me and to mine heirs. --Shak. And confirmed the same unto Jacob for a law. --Ps. cv. 10" {
+  
+  etymology "[OE. confermen, confirmen, OF. confermer, F. confirmer, fr. L. confirmare; con- + firmare to make firm, fr. firmus firm. See Firm.]"
+  pronunciation respelling="Con-firm′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make firm or firmer; to add strength to; to establish; as, health is confirmed by exercise." {
+      
+      example sentence="Confirm the crown to me and to mine heirs." {
+        citation source="Shak."
+      }
+      
+      example sentence="And confirmed the same unto Jacob for a law." {
+        citation source="Ps. cv. 10."
+      }
     }
-
-    sense definition="To administer the rite of confirmation to. See" {
-      label type="domain" value="Eccl"
+    
+    sense definition="To strengthen in judgment or purpose." {
+      
+      example sentence="""
+Confirmed, then, I resolve
+ Adam shall share with me in bliss or woe.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To give new assurance of the truth of; to render certain; to verify; to corroborate; as, to confirm a rumor." {
+      
+      example sentence="Your eyes shall witness and confirm my tale." {
+        citation source="Pope."
+      }
+      
+      example sentence="These likelihoods confirm her flight." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To render valid by formal assent; to complete by a necessary sanction; to ratify; as, to confirm the appointment of an official; the Senate confirms a treaty." {
+      
+      example sentence="That treaty so prejudicial ought to have been remitted rather than confimed." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To administer the rite of confirmation to. See Confirmation, 3." {
+      
+      example sentence="Those which are thus confirmed are thereby supposed to be fit for admission to the sacrament." {
+        citation source="Hammond."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To strengthen in judgment or purpose. Confirmed, then, I resolve Adam shall share with me in bliss or woe. --Milton" {
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To give new assurance of the truth of; to render certain; to verify; to corroborate; as, to confirm a rumor. Your eyes shall witness and confirm my tale. --Pope. These likelihoods confirm her flight. --Shak" {
-    }
-
-    sense definition="To render valid by formal assent; to complete by a necessary sanction; to ratify; as, to confirm the appoinment of an official; the Senate confirms a treaty. That treaty so prejudicial ought to have been remitted rather than confimed. --Swift" {
-    }
-
-  }
-
-  phrase key="Confirmation" {
-    definition "3. Those which are thus confirmed are thereby supposed to be fit for admission to the sacrament. --Hammond. Syn: To strengthen; corroborate; substantiate; establish; fix; ratify; settle; verify; assure"
-  }
-
 }

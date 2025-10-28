@@ -1,69 +1,71 @@
 dictionary-entry headword="Fairy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fair\"y" region="General American"
-
+  
+  etymology "[OE. fairie, faierie, enchantment, fairy folk, fairy, OF. faerie enchantment, F. féer, fr. LL. Fata one of the goddesses of fate. See Fate, and cf. Fay a fairy.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Fair′y" language="en" script="Latn"
+  pronunciation respelling="Fair′y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to fairies" {
+    
+    sense definition="Enchantment; illusion." {
+      
+      example sentence="""
+The God of her has made an end,
+ And fro this worlde’s fairy
+ Hath taken her into company.
+""" {
+        citation source="Gower."
+      }
     }
-
-    sense definition="Given by fairies; as, fairy money. --Dryden" {
+    
+    sense definition="The country of the fays; land of illusions." {
+      
+      example sentence="He [Arthur] is a king y-crowned in Fairy." {
+        citation source="Lydgate."
+      }
     }
-
+    
+    sense definition="An imaginary supernatural being or spirit, supposed to assume a human form (usually diminutive), either male or female, and to meddle for good or evil in the affairs of mankind; a fay. See Elf, and Demon." {
+      
+      example sentence="The fourth kind of spirit [is] called the Fairy." {
+        citation source="K. James."
+      }
+      
+      example sentence="""
+And now about the caldron sing,
+ Like elves and fairies in a ring.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="An enchantress." {
+      
+      example sentence="""
+No goblin or swart fairy of the mine
+ Hath hurtful power over true virginity.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Fairy bird" {
-    definition "the Euoropean little tern (); -- called also , and"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to fairies." {
+    }
+    
+    sense definition="Given by fairies; as, fairy money." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Paleon."
+    }
   }
-
-  phrase key="Fairy bluebird" {
-    definition "See under"
-  }
-
-  phrase key="Fairy martin" {
-    definition "a European swallow () that builds flask-shaped nests of mud on overhanging cliffs"
-  }
-
-  phrase key="Fairy" {
-    definition "the circles formed in grassy lawns by certain fungi (as ), formerly supposed to be caused by fairies in their midnight dances"
-  }
-
-  phrase key="Fairy shrimp" {
-    definition "a European fresh-water phyllopod crustacean (); -- so called from its delicate colors, transparency, and graceful motions. The name is sometimes applied to similar American species"
-  }
-
-  phrase key="Fairy stone" {
-    definition "Of or pertaining to fairies"
-  }
-
-  phrase key="Fairy bird" {
-    definition "the Euoropean little tern (); -- called also , and"
-  }
-
-  phrase key="Fairy bluebird" {
-    definition "See under"
-  }
-
-  phrase key="Fairy martin" {
-    definition "a European swallow () that builds flask-shaped nests of mud on overhanging cliffs"
-  }
-
-  phrase key="Fairy" {
-    definition "the circles formed in grassy lawns by certain fungi (as ), formerly supposed to be caused by fairies in their midnight dances"
-  }
-
-  phrase key="Fairy shrimp" {
-    definition "a European fresh-water phyllopod crustacean (); -- so called from its delicate colors, transparency, and graceful motions. The name is sometimes applied to similar American species"
-  }
-
-  phrase key="Fairy stone" {
-    definition "an echinite. Fairy \\Fair\"y\\, n.; pl. . er, fr. LL. Fata one of the goddesses of fate. See"
-  }
-
-  phrase key="Fate" {
-    definition "Enchantment; illusion. [Obs.] --Chaucer. The God of her has made an end, And fro this worlde's fairy Hath taken her into company. --Gower"
-  }
-
-  phrase key="Fairy of the mine" {
-    definition "an imaginary being supposed to inhabit mines, etc. German folklore tells of two species; one fierce and malevolent, the other gentle, See . No goblin or swart fairy of the mine Hath hurtful power over true virginity. --Milton"
-  }
-
 }

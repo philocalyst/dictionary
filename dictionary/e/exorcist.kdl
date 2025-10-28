@@ -1,16 +1,26 @@
 dictionary-entry headword="Exorcist" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"or*cist" region="General American"
-
+  
+  etymology "[L. exorcista, Gr. ἐξορκιστής: cf. F. exorciste.]"
+  pronunciation respelling="(-sĭst)" language="en" script="Latn"
+  pronunciation respelling="Ex′or-cist " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One who expels evil spirits by conjuration or exorcism. Certain of the vagabond Jews, exorcists. --Acts xix" {
+    
+    sense definition="One who expels evil spirits by conjuration or exorcism." {
+      
+      example sentence="Certain of the vagabond Jews, exorcists." {
+        citation source="Acts xix. 13."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="2. A conjurer who can raise spirits. [R.] Thou, like an exorcist, hast conjured up My mortified spirit. --Shak" {
+    
+    sense definition="A conjurer who can raise spirits." {
+      
+      example sentence="""
+Thou, like an exorcist, hast conjured up
+ My mortified spirit.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

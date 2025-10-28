@@ -1,17 +1,30 @@
 dictionary-entry headword="Responsory" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*spon\"so*ry" region="General American"
-
-  etymology "LL. responsorium."
-
+  
+  etymology "[LL. responsorium.]"
+  pronunciation respelling="(r?-sp?n′s?-r?)" language="en" script="Latn"
+  pronunciation respelling="(-r�z)" language="en" script="Latn"
+  pronunciation respelling="Re-spon′so-ry " language="en" script="Latn"
+  pronunciation respelling="Re-spon′so-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="The answer of the people to the priest in alternate speaking, in church service. (b) A versicle sung in answer to the priest, or as a refrain. Which, if should repeat again, would turn my answers into responsories, and beget another liturgy. --Milton" {
-      label type="domain" value="Eccl"
+    
+    sense definition="Containing or making answer; answering." {
     }
-
-    sense definition="An antiphonary; a response book" {
-      label type="domain" value="Eccl"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The answer of the people to the priest in alternate speaking, in church service." {
+    }
+    
+    sense definition="A versicle sung in answer to the priest, or as a refrain." {
+      
+      example sentence="Which, if should repeat again, would turn my answers into responsories, and beget another liturgy." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="An antiphonary; a response book." {
+    }
+  }
 }

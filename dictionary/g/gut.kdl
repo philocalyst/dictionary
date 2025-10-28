@@ -1,28 +1,35 @@
 dictionary-entry headword="Gut" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. gut, got, AS. gut, prob. orig., a channel, and akin to ge['o"
-
-  part-of-speech pos="adjective" {
-    sense definition="A narrow passage of water; as, the Gut of Canso" {
+  
+  etymology "[OE. gut, got, AS. gut, prob. orig., a channel, and akin to geótan to pour. See FOUND to cast.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A narrow passage of water; as, the Gut of Canso." {
     }
-
-    sense definition="An intenstine; a bowel; the whole alimentary canal; the enteron; (pl.) bowels; entrails" {
+    
+    sense definition="An intenstine; a bowel; the whole alimentary canal; the enteron; (pl.) bowels; entrails." {
     }
-
-    sense definition="One of the prepared entrails of an animal, esp. of a sheep, used for various purposes. See" {
-      cross-reference type="related term" target="Catgut"
+    
+    sense definition="One of the prepared entrails of an animal, esp. of a sheep, used for various purposes. See Catgut." {
     }
-
-    sense definition="The sac of silk taken from a silkworm (when ready to spin its cocoon), for the purpose of drawing it out into a thread. This, when dry, is exceedingly strong, and is used as the snood of a fish line" {
+    
+    sense definition="The sac of silk taken from a silkworm (when ready to spin its cocoon), for the purpose of drawing it out into a thread. This, when dry, is exceedingly strong, and is used as the snood of a fish line." {
     }
-
   }
-
-  phrase key="Blind gut" {
-    definition "See , n. (b) . Gut \\Gut\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take out the bowels from; to eviscerate." {
+    }
+    
+    sense definition="To plunder of contents; to destroy or remove the interior or contents of; as, a mob gutted the house." {
+      
+      example sentence="""
+Tom Brown, of facetious memory, having gutted a proper
+ name of its vowels, used it as freely as he pleased.
+""" {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Gutting" {
-    definition "To take out the bowels from; to eviscerate"
-  }
-
 }

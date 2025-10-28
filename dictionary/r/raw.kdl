@@ -1,32 +1,75 @@
 dictionary-entry headword="Raw" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar {Rawer}; superl. {Rawest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Not altered from its natural state; not prepared by the action of heat; as, raw sienna; specifically, not cooked; not changed by heat to a state suitable for eating; not done; as, raw meat" {
+  
+  etymology "[AS. hreáw; akin to D. raauw, LG. rau, G. roh, OHG. rō, Icel. hrār, Dan. raa, Sw. rå, L. crudus, Gr. κρέασ flesh, Skr. kravis raw flesh. √18. Cf. Crude, Cruel.]"
+  pronunciation respelling="(ra̤)" language="en" script="Latn"
+  pronunciation respelling="(ra̤′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Not altered from its natural state; not prepared by the action of heat; as, raw sienna;" {
     }
-
-    sense definition="Hence: Unprepared for use or enjoyment; immature; unripe; unseasoned; inexperienced; unpracticed; untried; as, raw soldiers; a raw recruit. Approved himself to the raw judgment of the multitude. --De Quincey" {
+    
+    sense definition="not cooked; not changed by heat to a state suitable for eating; not done; as, raw meat." {
     }
-
-    sense definition="Not worked in due form; in the natural state; untouched by art; unwrought. Specifically: Not distilled; as, raw water. [Obs.] --Bacon. (b) Not spun or twisted; as, raw silk or cotton. (c) Not mixed or diluted; as, raw spirits. (d) Not tried; not melted and strained; as, raw tallow. (e) Not tanned; as, raw hides. (f) Not trimmed, covered, or folded under; as, the raw edge of a piece of metal or of cloth" {
+    
+    sense definition="Hence: Unprepared for use or enjoyment; immature; unripe; unseasoned; inexperienced; unpracticed; untried; as, raw soldiers; a raw recruit." {
+      
+      example sentence="Approved himself to the raw judgment of the multitude." {
+        citation source="De Quincey."
+      }
     }
-
-    sense definition="Not covered; bare. Specifically: Bald. [Obs.] --Spencer (b) Deprived of skin; galled; as, a raw sore. (c) Sore, as if by being galled. And all his sinews waxen weak and raw Through long imprisonment. --Spenser" {
-      example "With scull all raw."
+    
+    sense definition="Not worked in due form; in the natural state; untouched by art; unwrought." {
     }
-
-    sense definition="Disagreeably damp or cold; chilly; as, a raw wind. --Shak" {
-      example "A raw and gusty day."
+    
+    sense definition="Not distilled; as, raw water." {
     }
-
+    
+    sense definition="Not spun or twisted; as, raw silk or cotton." {
+    }
+    
+    sense definition="Not mixed or diluted; as, raw spirits." {
+    }
+    
+    sense definition="Not tried; not melted and strained; as, raw tallow." {
+    }
+    
+    sense definition="Not tanned; as, raw hides." {
+    }
+    
+    sense definition="Not trimmed, covered, or folded under; as, the raw edge of a piece of metal or of cloth." {
+    }
+    
+    sense definition="Not covered; bare." {
+    }
+    
+    sense definition="Bald." {
+    }
+    
+    sense definition="Deprived of skin; galled; as, a raw sore." {
+    }
+    
+    sense definition="Sore, as if by being galled." {
+      
+      example sentence="""
+And all his sinews waxen weak and raw
+ Through long imprisonment.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Disagreeably damp or cold; chilly; bleak; as, a raw wind." {
+    }
   }
-
-  phrase key="Raw material" {
-    definition "material that has not been subjected to a (specified) process of manufacture; as, ore is the raw material used in smelting; leather is the raw material of the shoe industry"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A raw, sore, or galled place; a sensitive spot; as, to touch one on the raw." {
+      
+      example sentence="Like savage hackney coachmen, they know where there is a raw." {
+        citation source="De Quincey."
+      }
+    }
   }
-
-  phrase key="Raw pig" {
-    definition "cast iron as it comes from the smelting furnace. Raw \\Raw\\, n. A raw, sore, or galled place; a sensitive spot; as, to touch one on the raw. Like savage hackney coachmen, they know where there is a raw. --De Quincey"
-  }
-
 }

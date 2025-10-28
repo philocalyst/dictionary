@@ -1,24 +1,17 @@
 dictionary-entry headword="Patchouly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pa*tchou\"li" region="General American"
-
-  etymology "CF. F. patchouli; prob. of East Indian origin."
-
-  part-of-speech pos="adjective" {
-    sense definition="A mintlike plant () of the East Indies, yielding an essential oil from which a highly valued perfume is made" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Pogostemon Patchouli"
-    }
-
-  }
-
+  
+  etymology "[CF. F. patchouli; prob. of East Indian origin.]"
+  pronunciation respelling="Pa-tchou′li" language="en" script="Latn"
+  pronunciation respelling="Pa-tchou′ly " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The perfume made from this plant" {
+    
+    sense definition="A small shrubby mintlike plant (Pogostemon cablin syn. Pogostemon Patchouli) of the East Indies, yielding an essential oil from which a highly valued perfume is made." {
     }
-
+    
+    sense definition="The heavy perfume made from the patchouli plant." {
+      
+      label type="domain" value="Chem."
+    }
   }
-
-  phrase key="Patchouly camphor" {
-    definition "a substance homologous with and resembling borneol, found in patchouly oil"
-  }
-
 }

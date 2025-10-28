@@ -1,24 +1,20 @@
 dictionary-entry headword="Exclude" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*clude\"" region="General American"
-
-  etymology "imp. & p. p. {Excluded}; p. pr. & vb. n. {Excluding}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To shut out; to hinder from entrance or admission; to debar from participation or enjoyment; to deprive of; to except; -- the opposite to admit; as, to exclude a crowd from a room or house; to exclude the light; to exclude one nation from the ports of another; to exclude a taxpayer from the privilege of voting. And none but such, from mercy I exclude. --Milton" {
+  
+  etymology "[L. excludere, exclusum; ex out + claudere to shut. See Close.]"
+  pronunciation respelling="Ex-clude′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shut out; to hinder from entrance or admission; to debar from participation or enjoyment; to deprive of; to except; – the opposite to admit; as, to exclude a crowd from a room or house; to exclude the light; to exclude one nation from the ports of another; to exclude a taxpayer from the privilege of voting." {
+      
+      example sentence="And none but such, from mercy I exclude." {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To thrust out or eject; to expel; as, to exclude young animals from the womb or from eggs" {
+    
+    sense definition="To thrust out or eject; to expel; as, to exclude young animals from the womb or from eggs." {
+      
+      label type="domain" value="logic"
     }
-
   }
-
-  phrase key="Excluded middle" {
-    definition "(logic) The name given to the third of the so-called, namely, to that one which is expressed by the formula: no third state or condition being involved or allowed. See , under"
-    example "three logical axioms,"
-    example "Everything is either A or Not-A."
-  }
-
 }

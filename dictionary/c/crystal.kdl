@@ -1,41 +1,50 @@
 dictionary-entry headword="Crystal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Crys\"tal" region="General American"
-
-  etymology "OE. cristal, F. cristal, L. crystallum crystal, ice, fr. Gr. ????, fr. ???? icy cold, frost; cf. AS. crystalla, fr. L. crystallum; prob. akin to E. crust. See {Crust}, {Raw}."
-
-  part-of-speech pos="adjective" {
-    sense definition="(Chem. & Min.) The regular form which a substance tends to assume in solidifying, through the inherent power of cohesive attraction. It is bounded by plane surfaces, symmetrically arranged, and each species of crystal has fixed axial ratios. See" {
-      cross-reference type="related term" target="Crystallization"
-    }
-
-  }
-
+  
+  etymology "[OE. cristal, F. cristal, L. crystallum crystal, ice, fr. Gr. κρύσταλλος, fr. κρύοσ icy cold, frost; cf. AS. crystalla, fr. L. crystallum; prob. akin to E. crust. See Crust, Raw.]"
+  pronunciation respelling="(krĭs′tal)" language="en" script="Latn"
+  pronunciation respelling="Crys′tal " language="en" script="Latn"
+  pronunciation respelling="Crys′tal" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The material of quartz, in crystallization transparent or nearly so, and either colorless or slightly tinged with gray, or the like; -- called also . Ornamental vessels are made of it. Cf" {
-      cross-reference type="related term" target="rock crystal"
-      cross-reference type="related term" target="Smoky quartz"
+    
+    sense definition="The regular form which a substance tends to assume in solidifying, through the inherent power of cohesive attraction. It is bounded by plane surfaces, symmetrically arranged, and each species of crystal has fixed axial ratios. See Crystallization." {
     }
-
+    
+    sense definition="The material of quartz, in crystallization transparent or nearly so, and either colorless or slightly tinged with gray, or the like; – called also rock crystal. Ornamental vessels are made of it. Cf. Smoky quartz, Pebble; also Brazilian pebble, under Brazilian." {
+    }
+    
+    sense definition="A species of glass, more perfect in its composition and manufacture than common glass, and often cut into ornamental forms. See Flint glass." {
+    }
+    
+    sense definition="The glass over the dial of a watch case." {
+    }
+    
+    sense definition="Anything resembling crystal, as clear water, etc." {
+      
+      example sentence="The blue crystal of the seas." {
+        citation source="Byron."
+      }
+    }
   }
-
-  phrase key="Pebble" {
-    definition "A species of glass, more perfect in its composition and manufacture than common glass, and often cut into ornamental forms. See"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Consisting of, or like, crystal; clear; transparent; lucid; pellucid; crystalline." {
+      
+      example sentence="Through crystal walls each little mote will peep." {
+        citation source="Shak."
+      }
+      
+      example sentence="By crystal streams that murmur through the meads." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+The crystal pellets at the touch congeal,
+ And from the ground rebounds the ratting hail.
+""" {
+        citation source="H. Brooks."
+      }
+    }
   }
-
-  phrase key="Blood crystal" {
-    definition "See under"
-  }
-
-  phrase key="Compound crystal" {
-    definition "See under"
-  }
-
-  phrase key="Iceland crystal" {
-    definition "a transparent variety of calcite, or crystallized calcium carbonate, brought from Iceland, and used in certain optical instruments, as the polariscope"
-  }
-
-  phrase key="Rock crystal" {
-    definition "or , any transparent crystal of quartz, particularly of limpid or colorless quartz. Crystal \\Crys\"tal\\, a. Consisting of, or like, crystal; clear; transparent; lucid; pellucid; crystalline. Through crystal walls each little mote will peep. --Shak. By crystal streams that murmur through the meads. --Dryden. The crystal pellets at the touch congeal, And from the ground rebounds the ratting hail. --H. Brooks"
-  }
-
 }

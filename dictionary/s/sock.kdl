@@ -1,27 +1,36 @@
 dictionary-entry headword="Sock" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Socialism" region="General American"
-
+  
+  etymology "[F. soc, LL. soccus, perhaps of Celtic origin.]"
+  pronunciation respelling="(sŏk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Socialism , n" {
+    
+    sense definition="A plowshare." {
     }
-
-    sense definition="Soc (sk), n. [AS. s[=o]c the power of holding court, sway, domain, properly, the right of investigating or seeking; akin to E. sake, seek. , , and cf" {
-      cross-reference type="related term" target="Sake"
-      cross-reference type="related term" target="Seek"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The shoe worn by actors of comedy in ancient Greece and Rome, – used as a symbol of comedy, or of the comic drama, as distinguished from tragedy, which is symbolized by the buskin." {
+      
+      example sentence="""
+Great Fletcher never treads in buskin here,
+ Nor greater Jonson dares in socks appear.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="A knit or woven covering for the foot and lower leg; a stocking with a short leg." {
+    }
+    
+    sense definition="A warm inner sole for a shoe." {
+    }
   }
-
-  phrase key="Socialism of the chair" {
-    definition "The shoe worn by actors of comedy in ancient Greece and Rome, -- used as a symbol of comedy, or of the comic drama, as distinguished from tragedy, which is symbolized by the . Great Fletcher never treads in buskin here, Nor greater Jonson dares in socks appear. --Dryden"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To hurl, drive, or strike violently; – often with it as an object." {
+    }
   }
-
-  phrase key="Sac" {
-    definition "The lord's power or privilege of holding a court in a district, as in manor or lordship; jurisdiction of causes, and the limits of that jurisdiction. (b) Liberty or privilege of tenants excused from customary burdens"
-  }
-
-  phrase key="Soc and sac" {
-    definition "the full right of administering justice in a manor or lordship"
-  }
-
 }

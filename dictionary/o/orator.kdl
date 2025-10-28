@@ -1,14 +1,31 @@
 dictionary-entry headword="Orator" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Or\"a*tor" region="General American"
-
+  
+  etymology "[L., fr. orare to speak, utter. See Oration.]"
+  pronunciation respelling="Or′a-tor" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Orator , n. [L., fr. orare to speak, utter. See" {
+    
+    sense definition="A public speaker; one who delivers an oration; especially, one distinguished for his skill and power as a public speaker; one who is eloquent." {
+      
+      example sentence="I am no orator, as Brutus is." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Some orator renowned
+ In Athens or free Rome.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="In equity proceedings, one who prays for relief; a petitioner." {
+    }
+    
+    sense definition="A plaintiff, or complainant, in a bill in chancery." {
+    }
+    
+    sense definition="An officer who is the voice of the university upon all public occasions, who writes, reads, and records all letters of a public nature, presents, with an appropriate address, those persons on whom honorary degrees are to be conferred, and performs other like duties; – called also public orator." {
+    }
   }
-
-  phrase key="Oration" {
-    definition "A public speaker; one who delivers an oration; especially, one distinguished for his skill and power as a public speaker; one who is eloquent. I am no orator, as Brutus is. --Shak. Some orator renowned In Athens or free Rome. --Milton"
-  }
-
 }

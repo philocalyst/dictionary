@@ -1,18 +1,37 @@
 dictionary-entry headword="Diapason" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di`a*pa\"son" region="General American"
-
+  
+  etymology "[L., fr. Gr. διαπασῶν (i. e., ἡ διά πασῶν χορδῶν συμφονία the concord of the first and last notes, the octave); διά through + πασῶν, gen. pl. of πᾶσ all: cf. F. diapason. Cf. Panacea.]"
+  pronunciation respelling="Diˊa-pa′son" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Diapason , n. [L., fr. Gr. ? (i. e., ? ? ? the concord of the first and last notes, the octave); dia` through + ?, gen. pl. of ? all: cf. F. diapason. Cf" {
+    
+    sense definition="The octave, or interval which includes all the tones of the diatonic scale. Compare disdiapason." {
     }
-
+    
+    sense definition="Concord, as of notes an octave apart; harmony." {
+      
+      example sentence="""
+The fair music that all creatures made . . . 
+ In perfect diapason.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The entire compass of tones; the entire compass of tones of a voice or an instrument." {
+      
+      example sentence="""
+Through all the compass of the notes it ran,
+ The diapason closing full in man.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A standard of pitch; a tuning fork; as, the French normal diapason." {
+    }
+    
+    sense definition="One of certain stops in the organ, so called because they extend through the scale of the instrument. They are of several kinds, as open diapason, stopped diapason, double diapason, and the like." {
+    }
   }
-
-  phrase key="Panacea" {
-    definition "The octave, or interval which includes all the tones of the diatonic scale"
-  }
-
-  phrase key="double diapason" {
-    definition "and the like"
-  }
-
 }

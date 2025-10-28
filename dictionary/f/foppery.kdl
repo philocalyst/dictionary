@@ -1,18 +1,22 @@
 dictionary-entry headword="Foppery" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fop\"per*y" region="General American"
-
-  etymology "From {Fop}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The behavior, dress, or other indication of a fop; coxcombry; affectation of show; showy folly" {
-    }
-
-  }
-
+  
+  etymology "[From Fop.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Fop′per-y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Folly; foolery. Let not the sound of shallow foppery enter My sober house. --Shak" {
+    
+    sense definition="The behavior, dress, or other indication of a fop; coxcombry; affectation of show; showy folly." {
     }
-
+    
+    sense definition="Folly; foolery." {
+      
+      example sentence="""
+Let not the sound of shallow foppery enter
+ My sober house.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

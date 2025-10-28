@@ -1,15 +1,19 @@
 dictionary-entry headword="Pyrite" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pyr\"ite" region="General American"
-
+  
+  etymology "[Cf. F. pyrite. See Pyrites.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Pyr′ite" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pyrite , n.; pl. . [Cf. F. pyrite. See" {
-      cross-reference type="related term" target="Pyrites"
+    
+    sense definition="A common mineral of a pale brass-yellow color and brilliant metallic luster, crystallizing in the isometric system; iron pyrites; iron disulphide." {
+      
+      example sentence="""
+Hence sable coal his massy couch extends,
+ And stars of gold the sparkling pyrite blends.
+""" {
+        citation source="E. Darwin."
+      }
     }
-
   }
-
-  phrase key="Pyrites" {
-    definition "] A common mineral of a pale brass-yellow color and brilliant metallic luster, crystallizing in the isometric system; iron pyrites; iron disulphide. Hence sable coal his massy couch extends, And stars of gold the sparkling pyrite blends. --E. Darwin"
-  }
-
 }

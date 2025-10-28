@@ -1,33 +1,38 @@
 dictionary-entry headword="Maid" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Shortened from maiden. ?. See {Maiden}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An unmarried woman; usually, a young unmarried woman; esp., a girl; a virgin; a maiden. Would I had died a maid, And never seen thee, never borne thee son. --Shak. Can a maid forget her ornaments, or a bride her attire? Yet my people have forgotten me. --Jer. ii" {
+  
+  etymology "[Shortened from maiden. �. See Maiden.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An unmarried woman; usually, a young unmarried woman; esp., a girl; a virgin; a maiden." {
+      
+      example sentence="""
+Would I had died a maid,
+ And never seen thee, never borne thee son.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Can a maid forget her ornaments, or a bride her attire? Yet my people have forgotten me." {
+        citation source="Jer. ii. 32."
+      }
     }
-
-    sense definition="2. A man who has not had sexual intercourse. [Obs.] Christ was a maid and shapen as a man. --Chaucer" {
+    
+    sense definition="A man who has not had sexual intercourse." {
+      
+      example sentence="Christ was a maid and shapen as a man." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="A female servant. Spinning amongst her maids. --Shak. Note: Maid is used either adjectively or in composition, signifying female, as in maid child, maidservant" {
+    
+    sense definition="A female servant." {
+      
+      example sentence="Spinning amongst her maids." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="(Zo[\"o]l.) The female of a ray or skate, esp. of the gray skate (), and of the thornback (). [Prov. Eng.]" {
-      cross-reference type="related term" target="Raia batis"
-      cross-reference type="related term" target="R. clavata"
+    
+    sense definition="The female of a ray or skate, esp. of the gray skate (Raia batis), and of the thornback (Raia clavata)." {
     }
-
   }
-
-  phrase key="Fair maid" {
-    definition "See under , a"
-  }
-
-  phrase key="Maid of honor" {
-    definition "a female attendant of a queen or royal princess; -- usually of noble family, and having to perform only nominal or honorary duties"
-  }
-
-  phrase key="Old maid" {
-    definition "See under"
-  }
-
 }

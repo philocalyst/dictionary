@@ -1,16 +1,42 @@
 dictionary-entry headword="Hint" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Hint , v. i. To make an indirect reference, suggestion, or allusion; to allude vaguely to something. We whisper, and hint, and chuckle. --Tennyson" {
+  
+  etymology "[OE. henten, hinten, to seize, to catch, AS. hentan to pursue, take, seize; or Icel. ymta to mutter, ymtr a muttering, Dan. ymte to whisper. √36. Cf. Hent.]"
+  pronunciation respelling="(hĭnt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring to mind by a slight mention or remote allusion; to suggest in an indirect manner; as, to hint a suspicion." {
+      
+      example sentence="Just hint a fault and hesitate dislike." {
+        citation source="Pope."
+      }
     }
-
   }
-
-  phrase key="To hint at" {
-    definition "to allude to lightly, indirectly, or cautiously. Syn: To allude; refer; glance; touch. Hint \\Hint\\, n. A remote allusion; slight mention; intimation; insinuation; a suggestion or reminder, without a full declaration or explanation; also, an occasion or motive. Our hint of woe Is common. --Shak. The hint malevolent, the look oblique. --Hannah More. Syn: Suggestion; allusion. See . Hint \\Hint\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make an indirect reference, suggestion, or allusion; to allude vaguely to something." {
+      
+      example sentence="We whisper, and hint, and chuckle." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Hinting" {
-    definition "] 36. Cf. .] To bring to mind by a slight mention or remote allusion; to suggest in an indirect manner; as, to hint a suspicion. Just hint a fault and hesitate dislike. --Pope. Syn: To suggest; intimate; insinuate; imply"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A remote allusion; slight mention; intimation; insinuation; a suggestion or reminder, without a full declaration or explanation; also, an occasion or motive." {
+      
+      example sentence="""
+Our hint of woe
+ Is common.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The hint malevolent, the look oblique." {
+        citation source="Hannah More."
+      }
+    }
   }
-
 }

@@ -1,14 +1,38 @@
 dictionary-entry headword="Blab" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Cf. OE. blaberen, or Dan. blabbre, G. plappern, Gael. blabaran a stammerer; prob. of imitative origin. Cf. also Blubber, verb]"
+  pronunciation respelling="(blăb)" language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="Blab , v. t. [imp. & p. p. (?); p. pr. & vb. n" {
-      cross-reference type="related term" target="Blabbed"
+    
+    sense definition="To utter or tell unnecessarily, or in a thoughtless manner; to publish (secrets or trifles) without reserve or discretion; – sometimes used with out." {
+      
+      example sentence="""
+And yonder a vile physician blabbing
+ The case of his patient.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Blabbing" {
-    definition "] To utter or tell unnecessarily, or in a thoughtless manner; to publish (secrets or trifles) without reserve or discretion. --Udall. And yonder a vile physician blabbing The case of his patient. --Tennyson. Blab \\Blab\\, v. i. To talk thoughtlessly or without discretion; to tattle; to tell tales. She must burst or blab. --Dryden. Blab \\Blab\\, n. [OE. blabbe.] One who blabs; a babbler; a telltale. --Milton. For who will open himself to a blab or a babbler. --Bacon"
-    example "Avoided as a blab."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To talk thoughtlessly or without discretion; to tattle; to tell tales." {
+      
+      example sentence="She must burst or blab." {
+        citation source="Dryden."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who blabs; a babbler; a telltale." {
+      
+      example sentence="For who will open himself to a blab or a babbler." {
+        citation source="Bacon."
+      }
+    }
+  }
 }

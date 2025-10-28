@@ -1,24 +1,30 @@
 dictionary-entry headword="Saturnian" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sa*tur\"ni*an" region="General American"
-
-  etymology "L. Saturnius."
-
+  
+  etymology "[L. Saturnius.]"
+  pronunciation respelling="Sa-tur′ni-an" language="en" script="Latn"
+  pronunciation respelling="Sa-tur′ni-an" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to Saturn, whose age or reign, from the mildness and wisdom of his government, is called the golden age." {
+    }
+    
+    sense definition="Hence: Resembling the golden age; distinguished for peacefulness, happiness, contentment." {
+      
+      example sentence="Augustus, born to bring Saturnian times." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Of or pertaining to the planet Saturn; as, the Saturnian year." {
+      
+      label type="domain" value="Pros."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to Saturn, whose age or reign, from the mildness and wisdom of his government, is called the golden age" {
-      label type="domain" value="Roman Myth"
+    
+    sense definition="Any one of numerous species of large handsome moths belonging to Saturnia and allied genera. The luna moth, polyphemus, and promethea, are examples. They belong to the Silkworn family, and some are raised for their silk. See Polyphemus." {
     }
-
-    sense definition="Hence: Resembling the golden age; distinguished for peacefulness, happiness, contentment. Augustus, born to bring Saturnian times. --Pope" {
-    }
-
-    sense definition="Of or pertaining to the planet Saturn; as, the Saturnian year" {
-      label type="domain" value="Astron"
-    }
-
   }
-
-  phrase key="Saturnian verse" {
-    definition "a meter employed by early Roman satirists, consisting of three iambics and an extra syllable followed by three trochees, as in the line: -- Th qu[=e]en | w[a^]s [imac]n | th[e^] k[imac]tch | [e^]n || [=e]at[i^]ng | br[=e]ad [a^]nd | h[=o]n[e^]y. Saturnian \\Sa*tur\"ni*an\\, n. (Zo[\"o]l.) Any one of numerous species of large handsome moths belonging to and allied genera. The luna moth, polyphemus, and promethea, are examples. They belong to the Silkworn family, and some are raised for their silk. See"
-  }
-
 }

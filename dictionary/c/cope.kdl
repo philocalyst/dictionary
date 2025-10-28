@@ -1,50 +1,98 @@
 dictionary-entry headword="Cope" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[A doublet of cape. See Cape, Cap.]"
+  pronunciation respelling="(kōp)" language="en" script="Latn"
+  pronunciation respelling="(kōpt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To exchange or barter. [Obs.] --Spenser" {
+    
+    sense definition="A covering for the head." {
     }
-
-    sense definition="An ancient tribute due to the lord of the soil, out of the lead mines in Derbyshire, England" {
+    
+    sense definition="Anything regarded as extended over the head, as the arch or concave of the sky, the roof of a house, the arch over a door." {
     }
-
-    sense definition="To bargain for; to buy. [Obs.]" {
+    
+    sense definition="An ecclesiastical vestment or cloak, semicircular in form, reaching from the shoulders nearly to the feet, and open in front except at the top, where it is united by a band or clasp. It is worn in processions and on some other occasions." {
+      
+      example sentence="A hundred and sixty priests all in their copes." {
+        citation source="Bp. Burnet."
+      }
     }
-
-    sense definition="To make return for; to requite; to repay. [Obs.] three thousand ducats due unto the Jew, We freely cope your courteous pains withal. --Shak" {
+    
+    sense definition="An ancient tribute due to the lord of the soil, out of the lead mines in Derbyshire, England." {
     }
-
+    
+    sense definition="The top part of a flask or mold; the outer part of a loam mold." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To encounter; to meet; to have to do with. Horatio, thou art e'en as just a man As e'er my conversation coped withal. --Shak" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form a cope or arch; to bend or arch; to bow." {
+      
+      example sentence="Some bending down and coping toward the earth." {
+        citation source="Holland."
+      }
     }
-
-    sense definition="To enter into or maintain a hostile contest; to struggle; to combat; especially, to strive or contend on equal terms or with success; to match; to equal; -- usually followed by with. Host coped with host, dire was the din of war. --Philips. Their generals have not been able to cope with the troops of Athens. --Addison. Cope \\Cope\\ (k[=o]p), n. [A doublet of cape. See , .]" {
-      cross-reference type="related term" target="Cape"
-      cross-reference type="related term" target="Cap"
-    }
-
-    sense definition="A covering for the head. [Obs.] --Johnson" {
-    }
-
-    sense definition="Anything regarded as extended over the head, as the arch or concave of the sky, the roof of a house, the arch over a door. --Milton" {
-      example "The starry cope of heaven."
-    }
-
-    sense definition="An ecclesiastical vestment or cloak, semicircular in form, reaching from the shoulders nearly to the feet, and open in front except at the top, where it is united by a band or clasp. It is worn in processions and on some other occasions. --Piers plowman. A hundred and sixty priests all in their copes. --Bp. Burnet" {
-    }
-
-    sense definition="The top part of a flask or mold; the outer part of a loam mold. --Knight. De Colange. Cope \\Cope\\, v. t" {
-      label type="domain" value="Founding"
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To match one's self against; to meet; to encounter. I love to cope him in these sullen fits. --Shak. They say he yesterday coped Hector in the battle, and struck him down. --Shak" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pare the beak or talons of (a hawk)." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To exchange or barter." {
+    }
+    
+    sense definition="To encounter; to meet; to have to do with." {
+      
+      example sentence="""
+Horatio, thou art e’en as just a man
+ As e'er my conversation coped withal.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To enter into or maintain a hostile contest; to struggle; to combat; especially, to strive or contend on equal terms or with success; to match; to equal; – usually followed by with." {
+      
+      example sentence="Host coped with host, dire was the din of war." {
+        citation source="Philips."
+      }
+      
+      example sentence="Their generals have not been able to cope with the troops of Athens." {
+        citation source="Addison."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To bargain for; to buy." {
+    }
+    
+    sense definition="To make return for; to requite; to repay." {
+      
+      example sentence="""
+three thousand ducats due unto the Jew,
+ We freely cope your courteous pains withal.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To match one's self against; to meet; to encounter." {
+      
+      example sentence="I love to cope him in these sullen fits." {
+        citation source="Shak."
+      }
+      
+      example sentence="They say he yesterday coped Hector in the battle, and struck him down." {
+        citation source="Shak."
+      }
+    }
+  }
 }

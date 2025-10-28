@@ -1,28 +1,30 @@
 dictionary-entry headword="Vantage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Van\"tage" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="superior or more favorable situation or opportunity; gain; profit; advantage. [R.] O happy vantage of a kneeling knee! --Shak" {
-    }
-
-  }
-
+  
+  etymology "[Aphetic form of OE. avantage, fr. F. avantage. See Advantage.]"
+  pronunciation respelling="(vȧn′tā̍j; 48)" language="en" script="Latn"
+  pronunciation respelling="Van′tage " language="en" script="Latn"
+  pronunciation respelling="Van′tage" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The first point after deuce. Note: When the server wins this point, it is called vantage in; when the receiver, or striker out, wins, it is called vantage out" {
-      label type="domain" value="Lawn Tennis"
+    
+    sense definition="Superior or more favorable situation or opportunity; gain; profit; advantage." {
+      
+      example sentence="O happy vantage of a kneeling knee!" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The first point scored after deuce; advantage{5}." {
+      
+      example sentence="It is these things that give him his actual standing, and it is from this vantage ground that he looks around him." {
+        citation source="I. Taylor."
+      }
+    }
   }
-
-  phrase key="To have at vantage" {
-    definition "to have the advantage of; to be in a more favorable condition than. --Bacon"
-    example "He had them at vantage, being tired and harassed with a long march."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To profit; to aid." {
+    }
   }
-
-  phrase key="Vantage ground" {
-    definition "superiority of state or place; the place or condition which gives one an advantage over another. ``The vantage ground of truth. --Bacon. It is these things that give him his actual standing, and it is from this vantage ground that he looks around him. --I. Taylor"
-  }
-
 }

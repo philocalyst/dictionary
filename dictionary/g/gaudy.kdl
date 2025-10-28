@@ -1,19 +1,40 @@
 dictionary-entry headword="Gaudy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gaud\"y" region="General American"
-
-  etymology "Compar. {Gaudier}; superl. {Gauidiest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Ostentatiously fine; showy; gay, but tawdry or meretricious. Costly thy habit as thy purse can buy, But not expressed in fancy; rich, not gaudy. --Shak" {
+  
+  etymology "[See Gaud, noun]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Gaud′y" language="en" script="Latn"
+  pronunciation respelling="Gaud′y" language="en" script="Latn"
+  pronunciation respelling="Gaud′y" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Ostentatiously fine; showy; gay, but tawdry or meretricious." {
+      
+      example sentence="""
+Costly thy habit as thy purse can buy,
+ But not expressed in fancy; rich, not gaudy.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Gay; merry; festal. --Tennyson. Let's have one other gaudy night. --Shak. Gaudy \\Gaud\"y\\, n.; pl. [See , n.] One of the large beads in the rosary at which the paternoster is recited. [Obs.] --Gower. Gaudy \\Gaud\"y\\, n. A feast or festival; -- called also and . [Oxford Univ.] --Conybeare" {
-      cross-reference type="related term" target="Gaudies"
-      cross-reference type="related term" target="Gaud"
-      cross-reference type="related term" target="gaud-day"
-      cross-reference type="related term" target="gaudy day"
+    
+    sense definition="Gay; merry; festal." {
+      
+      example sentence="Let’s have one other gaudy night." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One of the large beads in the rosary at which the paternoster is recited." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A feast or festival; – called also gaud-day and gaudy day." {
+    }
+  }
 }

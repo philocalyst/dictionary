@@ -1,15 +1,47 @@
 dictionary-entry headword="Foin" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[F. fouine a marten.]"
+  pronunciation respelling="(foin)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) The beech marten (). See" {
-      cross-reference type="related term" target="Mustela foina"
+    
+    sense definition="The beech marten (Mustela foina). See Marten." {
     }
-
+    
+    sense definition="A kind of fur, black at the top on a whitish ground, taken from the ferret or weasel of the same name." {
+      
+      example sentence="He came to the stake in a fair black gown furred and faced with foins." {
+        citation source="Fuller."
+      }
+    }
   }
-
-  phrase key="Marten" {
-    definition "A kind of fur, black at the top on a whitish ground, taken from the ferret or weasel of the same name. He came to the stake in a fair black gown furred and faced with foins. --Fuller. Foin \\Foin\\, v. i. [OE. foinen, foignen; of uncertain origin; cf. dial. F. fouiner to push for eels with a spear, fr. F. fouine an eelspear, perh. fr. L. fodere to dig, thrust.] To thrust with a sword or spear; to lunge. [Obs.] He stroke, he soused, he foynd, he hewed, he lashed. --Spenser. They lash, they foin, they pass, they strive to bore Their corselets, and the thinnest parts explore. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To thrust with a sword or spear; to lunge." {
+      
+      example sentence="He stroke, he soused, he foynd, he hewed, he lashed." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+They lash, they foin, they pass, they strive to bore
+ Their corselets, and the thinnest parts explore.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To prick; to st?ng." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pass in fencing; a lunge." {
+    }
+  }
 }

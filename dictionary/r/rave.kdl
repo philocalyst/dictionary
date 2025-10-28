@@ -1,19 +1,50 @@
 dictionary-entry headword="Rave" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Prov. E. raves, or rathes, a frame laid on a wagon, for carrying hay, etc."
-
+  
+  etymology "[Prov. E. raves, or rathes, a frame laid on a wagon, for carrying hay, etc.]"
+  pronunciation respelling="(rāv)" language="en" script="Latn"
+  pronunciation respelling="(rāv)" language="en" script="Latn"
+  pronunciation respelling="(rāvd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Rave , n. One of the upper side pieces of the frame of a wagon body or a sleigh. Rave \\Rave\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Raved"
+    
+    sense definition="One of the upper side pieces of the frame of a wagon body or a sleigh." {
     }
-
   }
-
-  phrase key="Raving" {
-    definition "] ver to rave, to be delirious, to dream; perhaps fr. L. rabere to rave, rage, be mad or furious. Cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To wander in mind or intellect; to be delirious; to talk or act irrationally; to be wild, furious, or raging, as a madman." {
+      
+      example sentence="In our madness evermore we rave." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Have I not cause to rave and beat my breast?" {
+        citation source="Addison."
+      }
+      
+      example sentence="The mingled torrent of redcoats and tartans went raving down the valley to the gorge of Killiecrankie." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="To rush wildly or furiously." {
+    }
+    
+    sense definition="To talk with unreasonable enthusiasm or excessive passion or excitement; – followed by about, of, or on; as, he raved about her beauty." {
+      
+      example sentence="""
+The hallowed scene
+ Which others rave of, though they know it not.
+""" {
+        citation source="Byron."
+      }
+    }
   }
-
-  phrase key="Rage" {
-    definition "To wander in mind or intellect; to be delirious; to talk or act irrationally; to be wild, furious, or raging, as a madman. In our madness evermore we rave. --Chaucer. Have I not cause to rave and beat my breast? --Addison. The mingled torrent of redcoats and tartans went raving down the valley to the gorge of Kiliecrankie. --Macaulay"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter in madness or frenzy; to say wildly; as, to rave nonsense." {
+    }
   }
-
 }

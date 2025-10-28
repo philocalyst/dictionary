@@ -1,14 +1,27 @@
 dictionary-entry headword="Cullis" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cul\"lis" region="General American"
-
-  etymology "OF. cole[\"i"
-
+  
+  etymology "[OF. coleïs, F. coulis, fr. OF. & F. couler to strain, to flow, fr. L. colare to filter, strain; cf. LL. coladicium. Cf. Colander.]"
+  pronunciation respelling="(k�l′l�s)" language="en" script="Latn"
+  pronunciation respelling="(-�z)" language="en" script="Latn"
+  pronunciation respelling="Cul′lis " language="en" script="Latn"
+  pronunciation respelling="Cul′lis" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Cullis (k?l\"l?s), n. s, F. coulis, fr. OF. & F. couler to strain, to flow, fr. L. colare to filter, strain; cf. LL. coladicium. Cf. .] A strong broth of meat, strained and made clear for invalids; also, a savory jelly. [Obs.] When I am exellent at caudles And cullises . . . you shall be welcome to me. --Beau. & Fl. Cullis \\Cul\"lis\\, n.; pl. (-?z). [F. coulisse groove, fr. the same source as E. cullis broth.] A gutter in a roof; a channel or groove" {
-      cross-reference type="related term" target="Colander"
-      cross-reference type="related term" target="Cullises"
+    
+    sense definition="A strong broth of meat, strained and made clear for invalids; also, a savory jelly." {
+      
+      example sentence="""
+When I am exellent at caudles
+ And cullises . . . you shall be welcome to me.
+""" {
+        citation source="Beau. & Fl."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A gutter in a roof; a channel or groove." {
+    }
+  }
 }

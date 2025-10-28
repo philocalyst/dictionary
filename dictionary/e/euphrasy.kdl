@@ -1,14 +1,19 @@
-dictionary-entry headword="Euphrasy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Eu\"phra*sy" region="General American"
-
-  etymology "NL. euphrasia, fr. Gr. ? delight, fr. ? to delight; ? well + ? heart, mind: cf. LL. eufrasia, F. eufrasie."
-
+dictionary-entry headword="euphrasy" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[NL. euphrasia, fr. Gr. εὐφρασία delight, fr. εὐφραίνειν to delight; εὖ well + φρήν heart, mind: cf. LL. eufrasia, F. eufraise.]"
+  pronunciation respelling="(ū′frȧ-sy̆)" language="en" script="Latn"
+  pronunciation respelling="eu′phra-sy " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Euphrasy , n. The plant eyesight (), formerly regarded as beneficial in disorders of the eyes. Then purged with euphrasy and rue The visual nerve, for he had much to see. --Milton" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="euphrasia officionalis"
+    
+    sense definition="The plant eyebright (Euphrasia officionalis), formerly regarded as beneficial in disorders of the eyes." {
+      
+      example sentence="""
+Then purged with euphrasy and rue
+ The visual nerve, for he had much to see.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
 }

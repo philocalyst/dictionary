@@ -1,15 +1,27 @@
 dictionary-entry headword="Shapely" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Shape\"ly" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Shapely , a. [Compar. ; superl" {
-      cross-reference type="related term" target="Shapelier"
+  pronunciation respelling="Shape′ly" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Well-formed; having a regular shape; comely; symmetrical." {
+      
+      example sentence="""
+Waste sandy valleys, once perplexed with thorn,
+ The spiry fir and shapely box adorn.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="Where the shapely column stood." {
+        citation source="Couper."
+      }
     }
-
+    
+    sense definition="Fit; suitable." {
+      
+      example sentence="Shaply for to be an alderman." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Shapeliest" {
-    definition "Well-formed; having a regular shape; comely; symmetrical. --T. Warton. Waste sandy valleys, once perplexed with thorn, The spiry fir and shapely box adorn. --Pope. Where the shapely column stood. --Couper"
-  }
-
 }

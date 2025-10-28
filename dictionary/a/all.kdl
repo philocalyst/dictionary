@@ -1,60 +1,79 @@
 dictionary-entry headword="All" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. al, pl. alle, AS. eal, pl. ealle, Northumbrian alle, akin to D. & OHG. al, Ger. all, Icel. allr. Dan. al, Sw. all, Goth. alls; and perh. to Ir. and Gael. uile, W. oll."
-
-  part-of-speech pos="noun" {
-    sense definition="The whole quantity, extent, duration, amount, quality, or degree of; the whole; the whole number of; any whatever; every; as, all the wheat; all the land; all the year; all the strength; all happiness; all abundance; loss of all power; beyond all doubt; you will see us all (or all of us). Prove all things: hold fast that which is good. --1 Thess. v. 21" {
-    }
-
-  }
-
+  
+  etymology "[OE. al, pl. alle, AS. eal, pl. ealle, Northumbrian alle, akin to D. & OHG. al, Ger. all, Icel. allr. Dan. al, Sw. all, Goth. alls; and perh. to Ir. and Gael. uile, W. oll.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="Any. [Obs.] --Shak. Note: When the definite article or a possessive or a demonstrative pronoun, is joined to the noun that all qualifies, all precedes the article or the pronoun; as, all the cattle; all my labor; all his wealth; all our families; all your citizens; all their property; all other joys. Note: This word, not only in popular language, but in the Scriptures, often signifies, indefinitely, a large portion or number, or a great part. Thus, all the cattle in Egypt died, all Judea and all the region round about Jordan, all men held John as a prophet, are not to be understood in a literal sense, but as including a large part, or very great numbers" {
-      example "Without all remedy."
+    
+    sense definition="The whole quantity, extent, duration, amount, quality, or degree of; the whole; the whole number of; any whatever; every; as, all the wheat; all the land; all the year; all the strength; all happiness; all abundance; loss of all power; beyond all doubt; you will see us all (or all of us)." {
+      
+      example sentence="Prove all things: hold fast that which is good." {
+        citation source="1 Thess. v. 21."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Only; alone; nothing but. I was born to speak all mirth and no matter. --Shak" {
+    
+    sense definition="Any." {
     }
-
+    
+    sense definition="Only; alone; nothing but." {
+      
+      example sentence="I was born to speak all mirth and no matter." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="All the whole" {
-    definition "Wholly; completely; altogether; entirely; quite; very; as, all bedewed; my friend is all for amusement. --Byron. All \\All\\, conj. [Orig. all, adv., wholly: used with though or if, which being dropped before the subjunctive left all as if in the sense although.] Although; albeit. [Obs.] All they were wondrous loth. --Spenser. All \\All\\, n. The whole number, quantity, or amount; the entire thing; everything included or concerned; the aggregate; the whole; totality; everything or every person; as, our all is at stake. Death, as the Psalmist saith, is certain to all. --Shak. All that thou seest is mine. --Gen. xxxi"
-    example "And cheeks all pale."
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Wholly; completely; altogether; entirely; quite; very; as, all bedewed; my friend is all for amusement." {
+    }
+    
+    sense definition="Even; just. (Often a mere intensive adjunct.)" {
+      
+      example sentence="All as his straying flock he fed." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+A damsel lay deploring
+ All on a rock reclined.
+""" {
+        citation source="Gay."
+      }
+    }
   }
-
-  phrase key="After all" {
-    definition "after considering everything to the contrary; nevertheless"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The whole number, quantity, or amount; the entire thing; everything included or concerned; the aggregate; the whole; totality; everything or every person; as, our all is at stake." {
+      
+      example sentence="Death, as the Psalmist saith, is certain to all." {
+        citation source="Shak."
+      }
+      
+      example sentence="All that thou seest is mine." {
+        citation source="Gen. xxxi. 43."
+      }
+      
+      example sentence="""
+Thou shalt be all in all, and I in thee,
+ Forever.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Trust me not at all, or all in all." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="All in all" {
-    definition "a phrase which signifies all things to a person, or everything desired; (also adverbially) wholly; altogether. Thou shalt be all in all, and I in thee, Forever. --Milton. Trust me not at all, or all in all. --Tennyson"
+  
+  part-of-speech pos="conjunction" {
+    
+    sense definition="Although; albeit." {
+      
+      example sentence="All they were wondrous loth." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="All in the wind" {
-    definition "a phrase denoting that the sails are parallel with the course of the wind, so as to shake"
-  }
-
-  phrase key="All told" {
-    definition "all counted; in all"
-  }
-
-  phrase key="And all" {
-    definition "and the rest; and everything connected. --Shak"
-    example "Bring our crown and all."
-  }
-
-  phrase key="At all" {
-    definition "In every respect; wholly; thoroughly. --Chaucer. (b) A phrase much used by way of enforcement or emphasis, usually in negative or interrogative sentences, and signifying in any way or respect; in the least degree or to the least extent; in the least; under any circumstances; as, he has no ambition at all; has he any property at all? --Shak. --1 Sam. xx. 6"
-    example "She is a shrew at al(l)."
-    example "Nothing at all."
-    example "If thy father at all miss me."
-  }
-
-  phrase key="Over all" {
-    definition "everywhere. --Chaucer. Note: All is much used in composition to enlarge the meaning, or add force to a word. In some instances, it is completely incorporated into words, and its final consonant is dropped, as in almighty, already, always: but, in most instances, it is an adverb prefixed to adjectives or participles, but usually with a hyphen, as, all-bountiful, all-glorious, allimportant, all-surrounding, etc. In others it is an adjective; as, allpower, all-giver. Anciently many words, as, alabout, alaground, etc., were compounded with all, which are now written separately"
-  }
-
 }

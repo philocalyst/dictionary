@@ -1,15 +1,36 @@
 dictionary-entry headword="Prosper" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pros\"per" region="General American"
-
-  etymology "imp. & p. p. {Prospered}; p. pr. & vb. n. {Prospering}."
-
-  part-of-speech pos="noun" {
-    sense definition="To be successful; to succeed; to be fortunate or prosperous; to thrive; to make gain. They, in their earthly Canaan placed, Long time shall dwell and prosper. --Milton" {
+  
+  etymology "[F. prospérer v. i., or L. prosperare, v. i., or L. prosperare, v. t., fr. prosper or prosperus. See Prosperous.]"
+  pronunciation respelling="Pros′per" language="en" script="Latn"
+  pronunciation respelling="Pros′per" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To favor; to render successful." {
+      
+      example sentence="All things concur toprosper our design." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To grow; to increase. [Obs.] Black cherry trees prosper even to considerable timber. --Evelyn" {
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be successful; to succeed; to be fortunate or prosperous; to thrive; to make gain." {
+      
+      example sentence="""
+They, in their earthly Canaan placed,
+ Long time shall dwell and prosper.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To grow; to increase." {
+      
+      example sentence="Black cherry trees prosper even to considerable timber." {
+        citation source="Evelyn."
+      }
+    }
+  }
 }

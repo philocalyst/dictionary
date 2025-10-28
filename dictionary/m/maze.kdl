@@ -1,13 +1,40 @@
 dictionary-entry headword="Maze" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Maze , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Mazed"
+  
+  etymology "[OE. mase; cf. OE. masen to confuse, puzzle, Norweg. masast to fall into a slumber, masa to be continually busy, prate, chatter, Icel. masa to chatter, dial. Sw. masa to bask, be slow, work slowly and lazily, mas slow, lazy.]"
+  pronunciation respelling="(māz)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wild fancy; a confused notion." {
     }
-
+    
+    sense definition="Confusion of thought; perplexity; uncertainty; state of bewilderment." {
+    }
+    
+    sense definition="A confusing and baffling network, as of paths or passages; an intricacy; a labyrinth." {
+      
+      example sentence="Or down the tempting maze of Shawford brook." {
+        citation source="Wordaworth."
+      }
+      
+      example sentence="""
+The ways of Heaven are dark and intricate,
+ Puzzled with mazes, and perplexed with error.
+""" {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Mazing" {
-    definition "A wild fancy; a confused notion. [Obs.] --Chaucer"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To perplex greatly; to bewilder; to astonish and confuse; to amaze." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be bewildered." {
+    }
+  }
 }

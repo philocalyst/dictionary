@@ -1,35 +1,35 @@
 dictionary-entry headword="Inner" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"ner" region="General American"
-
-  etymology "AS. innera, a compar. fr. inne within, fr. in in. See {In}."
-
-  part-of-speech pos="noun" {
-    sense definition="Further in; interior; internal; not outward; as, an spirit or its phenomena. This attracts the soul, Governs the inner man,the nobler part. --Milton" {
+  
+  etymology "[AS. innera, a compar. fr. inne within, fr. in in. See In.]"
+  pronunciation respelling="(ĭn′nẽr)" language="en" script="Latn"
+  pronunciation respelling="In′ner " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Further in; interior; internal; not outward; as, an inner chamber." {
     }
-
-    sense definition="Not obvious or easily discovered; obscure" {
+    
+    sense definition="Of or pertaining to the spirit or its phenomena." {
+      
+      example sentence="""
+This attracts the soul,
+ Governs the inner man, the nobler part.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Not obvious or easily discovered; obscure." {
+      
+      label type="domain" value="Scot."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Arch."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Carp."
+    }
   }
-
-  phrase key="Inner house" {
-    definition "the first and second divisions of the court of Session at Edinburgh; also,the place of their sittings"
-  }
-
-  phrase key="Inner jib" {
-    definition "a fore-and-aft sail set on a stay running from the fore-topmast head to the jib boom"
-  }
-
-  phrase key="Inner plate" {
-    definition "the wall plate which lies nearest to the center of the roof,in a double-plated roof"
-  }
-
-  phrase key="Inner post" {
-    definition "a piece brought on at the fore side of the main post, to support the transoms"
-  }
-
-  phrase key="Inner square" {
-    definition "the angle formed by the inner edges of a carpenter's square"
-  }
-
 }

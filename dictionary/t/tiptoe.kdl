@@ -1,21 +1,45 @@
 dictionary-entry headword="Tiptoe" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tip\"toe`" region="General American"
-
-  etymology "tiptoes"
-
-  part-of-speech pos="verb" {
-    sense definition="Tiptoe , v. i. To step or walk on tiptoe. Tiptoe \\Tip\"toe`\\, n.; pl. . The end, or tip, of the toe. He must . . . stand on his typtoon . --Chaucer. Upon his tiptoes stalketh stately by. --Spenser" {
-      cross-reference type="related term" target="Tiptoes"
+  pronunciation respelling="Tip′toeˊ" language="en" script="Latn"
+  pronunciation respelling="Tip′toeˊ" language="en" script="Latn"
+  pronunciation respelling="Tip′toeˊ" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The end, or tip, of the toe." {
+      
+      example sentence="He must . . . stand on his typtoon [tiptoes]." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Upon his tiptoes stalketh stately by." {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="To be" {
-    definition "Being on tiptoe, or as on tiptoe; hence, raised as high as possible; lifted up; exalted; also, alert. Night's candles are burnt out, and jocund day Stands tiptoe on the misty mountain tops. --Shak. Above the tiptoe pinnacle of glory. --Byron"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Being on tiptoe, or as on tiptoe; hence, raised as high as possible; lifted up; exalted; also, alert." {
+      
+      example sentence="""
+Night’s candles are burnt out, and jocund day
+ Stands tiptoe on the misty mountain tops.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Above the tiptoe pinnacle of glory." {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="Noiseless; stealthy." {
+    }
   }
-
-  phrase key="Tiptoe mirth" {
-    definition "the highest degree of mirth. --Sir W. Scott"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To step or walk on tiptoe." {
+    }
   }
-
 }

@@ -1,25 +1,31 @@
-dictionary-entry headword="Handful" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hand\"ful" region="General American"
-
-  etymology "AS. handfull."
-
+dictionary-entry headword="handful" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. handfull.]"
+  pronunciation respelling="(hănd′fụl)" language="en" script="Latn"
+  pronunciation respelling="(hănd′fụlz)" language="en" script="Latn"
+  pronunciation respelling="hand′ful " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="As much as the hand will grasp or contain. --Addison" {
+    
+    sense definition="As much as the hand will grasp or contain." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A hand's breadth; four inches. [Obs.] Knap the tongs together about a handful from the bottom. --Bacon" {
+    
+    sense definition="A hand’s breadth; four inches." {
+      
+      example sentence="Knap the tongs together about a handful from the bottom." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="A small quantity. This handful of men were tied to very hard duty. --Fuller" {
+    
+    sense definition="A small quantity or number." {
+      
+      example sentence="This handful of men were tied to very hard duty." {
+        citation source="Fuller."
+      }
+      
+      example sentence="They had their handful to defend themselves from firing." {
+        citation source="Sir. W. Raleigh."
+      }
     }
-
   }
-
-  phrase key="To have one's handful" {
-    definition "to have one's hands full; to have all one can do. They had their handful to defend themselves from firing. --Sir. W. Raleigh"
-  }
-
 }

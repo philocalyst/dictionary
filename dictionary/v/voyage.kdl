@@ -1,19 +1,68 @@
 dictionary-entry headword="Voyage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Voy\"age" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Voyage , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Voyaged"
+  
+  etymology "[OE. veage, viage, OF. veage, viage, veiage, voiage, F. voyage, LL. viaticum, fr. L. viaticum traveling money, provision for a journey, from viaticus belonging to a road or journey, fr. via way, akin to E. way. See Way, noun, and cf. Convey, Deviate, Devious, Envoy, Trivial, Viaduct, Viaticum.]"
+  pronunciation respelling="(?; 48)" language="en" script="Latn"
+  pronunciation respelling="Voy′age " language="en" script="Latn"
+  pronunciation respelling="Voy′age" language="en" script="Latn"
+  pronunciation respelling="Voy′age" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Formerly, a passage either by sea or land; a journey, in general; but not chiefly limited to a passing by sea or water from one place, port, or country, to another; especially, a passing or journey by water to a distant place or country." {
+      
+      example sentence="I love a sea voyage and a blustering tempest." {
+        citation source="J. Fletcher."
+      }
+      
+      example sentence="""
+So steers the prudent crane
+ Her annual voyage, borne on winds.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+All the voyage of their life
+ Is bound in shallows and in miseries.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The act or practice of traveling." {
+      
+      example sentence="Nations have interknowledge of one another by voyage into foreign parts, or strangers that come to them." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="Course; way." {
+    }
   }
-
-  phrase key="Voyaging" {
-    definition "] To take a voyage; especially, to sail or pass by water. A mind forever Voyaging through strange seas of thought alone. --Wordsworth. Voyage \\Voy\"age\\, v. t. To travel; to pass over; to traverse. With what pain [I] voyaged the unreal, vast, unbounded deep. --Milton. Voyage \\Voy\"age\\ (?; 48), n. [OE. veage, viage, OF. veage, viage, veiage, voiage, F. voyage, LL. viaticum, fr. L. viaticum traveling money, provision for a journey, from viaticus belonging to a road or journey, fr. via way, akin to E. way. See , n., and cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take a voyage; especially, to sail or pass by water." {
+      
+      example sentence="""
+A mind forever
+ Voyaging through strange seas of thought alone.
+""" {
+        citation source="Wordsworth."
+      }
+    }
   }
-
-  phrase key="Devious" {
-    definition "Formerly, a passage either by sea or land; a journey, in general; but not chiefly limited to a passing by sea or water from one place, port, or country, to another; especially, a passing or journey by water to a distant place or country. I love a sea voyage and a blustering tempest. --J. Fletcher. So steers the prudent crane Her annual voyage, borne on winds. --Milton. All the voyage of their life Is bound in shallows and in miseries. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To travel; to pass over; to traverse." {
+      
+      example sentence="""
+With what pain
+ [I] voyaged the unreal, vast, unbounded deep.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

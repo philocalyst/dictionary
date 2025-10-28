@@ -1,32 +1,54 @@
 dictionary-entry headword="Yet" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. yet, ȝet, ȝit, AS. git, gyt, giet, gieta; akin to OFries. ieta, eta, ita, MHG. iezuo, ieze, now, G. jetzo, jetzt.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Syn: See . Yet \\Yet\\, n. Any one of several species of large marine gastropods belonging to the genus , or ; a boat shell. Yet \\Yet\\, adv. [OE. yet, [yogh]et, [yogh]it, AS. git, gyt, giet, gieta; akin to OFries. ieta, eta, ita, MHG. iezuo, ieze, now, G. jetzo, jetzt.]" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="However"
-      cross-reference type="related term" target="Yetus"
-      cross-reference type="related term" target="Cymba"
+    
+    sense definition="Any one of several species of large marine gastropods belonging to the genus Yetus, or Cymba; a boat shell." {
     }
-
-    sense definition="Up to the present time; thus far; hitherto; until now; -- and with the negative, not yet, not up to the present time; not as soon as now; as, Is it time to go? Not yet. See , under , conj. Ne never yet no villainy ne said. --Chaucer" {
-      cross-reference type="related term" target="As yet"
-    }
-
-    sense definition="Before some future time; before the end; eventually; in time. ``He 'll be hanged yet.'' --Shak" {
-    }
-
-    sense definition="Even; -- used emphatically. Men may not too rashly believe the confessions of witches, nor yet the evidence against them. --Bacon" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="In addition; further; besides; over and above; still. --Dryden. This furnishes us with yet one more reason why our savior, lays such a particular stress acts of mercy. --Atterbury. The rapine is made yet blacker by the pretense of piety and justice. --L'Estrange" {
-      example "A little longer; yet a little longer."
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In addition; further; besides; over and above; still." {
+      
+      example sentence="This furnishes us with yet one more reason why our savior, lays such a particular stress acts of mercy." {
+        citation source="Atterbury."
+      }
+      
+      example sentence="The rapine is made yet blacker by the pretense of piety and justice." {
+        citation source="L’Estrange."
+      }
     }
-
-    sense definition="At the same time; by continuance from a former state; still. Facts they had heard while they were yet heathens. --Addison" {
+    
+    sense definition="At the same time; by continuance from a former state; still." {
+      
+      example sentence="Facts they had heard while they were yet heathens." {
+        citation source="Addison."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="conjunction" {
+    
+    sense definition="Before some future time; before the end; eventually; in time." {
+    }
+    
+    sense definition="Even; – used emphatically." {
+      
+      example sentence="Men may not too rashly believe the confessions of witches, nor yet the evidence against them." {
+        citation source="Bacon."
+      }
+    }
+  }
+  
+  part-of-speech pos="conjunction" {
+    
+    sense definition="Nevertheless; notwithstanding; however." {
+      
+      example sentence="Yet I say unto you, That even Solomon in all his glory was not arrayed like one of these." {
+        citation source="Matt. vi. 29."
+      }
+    }
+  }
 }

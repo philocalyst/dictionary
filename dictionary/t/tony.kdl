@@ -1,13 +1,19 @@
 dictionary-entry headword="Tony" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="To\"ny" region="General American"
-
-  etymology "Abbrev. from Anthony."
-
+  
+  etymology "[Abbrev. from Anthony.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="To′ny" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Tony , n.; pl. . A simpleton. --L'Estrange. A pattern and companion fit For all the keeping tonies of the pit. --Dryden" {
-      cross-reference type="related term" target="Tonies"
+    
+    sense definition="A simpleton." {
+      
+      example sentence="""
+A pattern and companion fit
+ For all the keeping tonies of the pit.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
 }

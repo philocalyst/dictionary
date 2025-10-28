@@ -1,28 +1,62 @@
 dictionary-entry headword="Nod" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. nodden; cf. OHG. kn?t?n, genuot?n, to shake, and E. nudge."
-
-  part-of-speech pos="adjective" {
-    sense definition="To bend or incline the upper part, with a quick motion; as, nodding plumes" {
+  
+  etymology "[OE. nodden; cf. OHG. knōtōn, genuotōn, to shake, and E. nudge.]"
+  pronunciation respelling="(nŏd)" language="en" script="Latn"
+  pronunciation respelling="(nŏd)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bend or incline the upper part, with a quick motion; as, nodding plumes." {
     }
-
-    sense definition="To incline the head with a quick motion; to make a slight bow; to make a motion of assent, of salutation, or of drowsiness, with the head; as, to nod at one" {
+    
+    sense definition="To incline the head with a quick motion; to make a slight bow; to make a motion of assent, of salutation, or of drowsiness, with the head; as, to nod at one." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To be drowsy or dull; to be careless. Nor is it Homer nods, but we that dream. --Pope. Nod \\Nod\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Nodded"
+    
+    sense definition="To be careless or inattentive; to make a mistake from lack of attention." {
+      
+      example sentence="Nor is it Homer nods, but we that dream." {
+        citation source="Pope."
+      }
     }
-
   }
-
-  phrase key="Nodding" {
-    definition "To incline or bend, as the head or top; to make a motion of assent, of salutation, or of drowsiness with; as, to nod the head"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To incline or bend, as the head or top; to make a motion of assent, of salutation, or of drowsiness with; as, to nod the head." {
+    }
+    
+    sense definition="To signify by a nod; as, to nod approbation." {
+    }
+    
+    sense definition="To cause to bend." {
+      
+      example sentence="By every wind that nods the mountain pine." {
+        citation source="Keats."
+      }
+    }
   }
-
-  phrase key="The land of Nod" {
-    definition "sleep"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A dropping or bending forward of the upper part or top of anything." {
+      
+      example sentence="""
+Like a drunken sailor on a mast,
+ Ready with every nod to tumble down.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A quick or slight downward or forward motion of the head, in assent, in familiar salutation, in drowsiness, or in giving a signal, or a command; as, a nod of approval." {
+      
+      example sentence="A look or a nod only ought to correct them [the children] when they do amiss." {
+        citation source="Locke."
+      }
+      
+      example sentence="Nations obey my word and wait my nod." {
+        citation source="Prior."
+      }
+    }
   }
-
 }

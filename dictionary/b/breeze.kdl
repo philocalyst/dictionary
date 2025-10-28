@@ -1,24 +1,34 @@
 dictionary-entry headword="Breeze" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Breeze , v. i. To blow gently. --J. Barlow" {
+  
+  etymology "[F. brise; akin to It. brezza breeze, Sp. briza, brisa, a breeze from northeast, Pg. briza northeast wind; of uncertain origin; cf. F. bise, Pr. bisa, OHG. bisa, north wind, Arm. biz northeast wind.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A light, gentle wind; a fresh, soft-blowing wind." {
+      
+      example sentence="Into a gradual calm the breezes sink." {
+        citation source="Wordsworth."
+      }
     }
-
+    
+    sense definition="An excited or ruffed state of feeling; a flurry of excitement; a disturbance; a quarrel; as, the discovery produced a breeze." {
+    }
   }
-
-  phrase key="To breeze up" {
-    definition "A light, gentle wind; a fresh, soft-blowing wind. Into a gradual calm the breezes sink. --Wordsworth"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Refuse left in the process of making coke or burning charcoal." {
+    }
+    
+    sense definition="Refuse coal, coal ashes, and cinders, used in the burning of bricks." {
+    }
   }
-
-  phrase key="Land breeze" {
-    definition "a wind blowing from the land, generally at night"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To blow gently." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Sea breeze" {
-    definition "a breeze or wind blowing, generally in the daytime, from the sea. Breeze \\Breeze\\, n. [F. braise cinders, live coals. See"
-  }
-
-  phrase key="Brasier" {
-    definition "Refuse left in the process of making coke or burning charcoal"
-  }
-
 }

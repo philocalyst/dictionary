@@ -1,14 +1,29 @@
 dictionary-entry headword="Compatriot" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*pa\"tri*ot" region="General American"
-
-  etymology "Britain"
-
-  part-of-speech pos="adjective" {
-    sense definition="Compatriot , a. Of the same country; having a common sentiment of patriotism. She rears to freedom an undaunted race, Compatriot, zealous, hospitable, kind. --Thomson. Compatriot \\Com*pa\"tri*ot\\, n. [F. compatriote, LL. compatriotus; com- + patriota a native. See , and cf. .] One of the same country, and having like interests and feeling. The distrust with which they felt themselves to be regarded by their compatriots in America. --Palfrey" {
-      cross-reference type="related term" target="Patriot"
-      cross-reference type="related term" target="Copatriot"
+  
+  etymology "[F. compatriote, LL. compatriotus; com- + patriota a native. See Patriot, and cf. Copatriot.]"
+  pronunciation respelling="Com-pa′tri-ot" language="en" script="Latn"
+  pronunciation respelling="Com-pa′tri-ot" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One of the same country, and having like interests and feeling." {
+      
+      example sentence="The distrust with which they felt themselves to be regarded by their compatriots in America." {
+        citation source="Palfrey."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of the same country; having a common sentiment of patriotism." {
+      
+      example sentence="""
+She [Britain] rears to freedom an undaunted race,
+ Compatriot, zealous, hospitable, kind.
+""" {
+        citation source="Thomson."
+      }
+    }
+  }
 }

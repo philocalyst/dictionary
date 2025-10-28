@@ -1,16 +1,23 @@
 dictionary-entry headword="Incontinency" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*con\"ti*nence" region="General American"
-
-  etymology "L. incontinentia: cf. F. incontinence."
-
+  
+  etymology "[L. incontinentia: cf. F. incontinence.]"
+  pronunciation respelling="In-con′ti-nence" language="en" script="Latn"
+  pronunciation respelling="In-con′ti-nen-cy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Incapacity to hold; hence, incapacity to hold back or restrain; the quality or state of being incontinent; want of continence; failure to restrain the passions or appetites; indulgence of lust; lewdness. That Satan tempt you not for your incontinency. --1 Cor. vii. 5. From the rash hand of bold incontinence. --Milton" {
+    
+    sense definition="Incapacity to hold; hence, incapacity to hold back or restrain; the quality or state of being incontinent; lack of continence; failure to restrain the passions or appetites; indulgence of lust; lewdness." {
+      
+      example sentence="That Satan tempt you not for your incontinency." {
+        citation source="1 Cor. vii. 5."
+      }
+      
+      example sentence="From the rash hand of bold incontinence." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="The inability of any of the animal organs to restrain the natural evacuations, so that the discharges are involuntary; as, incontinence of urine" {
-      label type="domain" value="Medicine"
+    
+    sense definition="The inability of any of the animal organs to restrain the natural evacuations, especially urination, or defecation, so that the discharges are involuntary; as, incontinence of urine." {
     }
-
   }
-
 }

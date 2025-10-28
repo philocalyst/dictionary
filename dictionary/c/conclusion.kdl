@@ -1,27 +1,64 @@
 dictionary-entry headword="Conclusion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*clu\"sion" region="General American"
-
+  
+  etymology "[F., fr. L. conclusio. See Conclude.]"
+  pronunciation respelling="Con-clu′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Conclusion , n. [F., fr. L. conclusio. See" {
+    
+    sense definition="The last part of anything; close; termination; end." {
+      
+      example sentence="A fluorish of trumpets announced the conclusion of the contest." {
+        citation source="Prescott."
+      }
     }
-
+    
+    sense definition="Final decision; determination; result." {
+      
+      example sentence="And the conclusion is, she shall be thine." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Any inference or result of reasoning." {
+    }
+    
+    sense definition="The inferred proposition of a syllogism; the necessary consequence of the conditions asserted in two related propositions called premises. See Syllogism." {
+      
+      example sentence="He granted him both the major and minor, but denied him the conclusion." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Drawing of inferences." {
+      
+      example sentence="""
+Your wife Octavia, with her modest eyes
+ And still conclusion.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="An experiment, or something from which a conclusion may be drawn." {
+      
+      example sentence="We practice likewise all conclusions of grafting and inoculating." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="The end or close of a pleading, e.g., the formal ending of an indictment, “against the peace,” etc." {
+    }
+    
+    sense definition="An estoppel or bar by which a person is held to a particular position." {
+      
+      example sentence="""
+Like the famous ape,
+ To try conclusions, in the basket creep.
+""" {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Conclude" {
-    definition "The last part of anything; close; termination; end. A fluorish of trumpets announced the conclusion of the contest. --Prescott"
-  }
-
-  phrase key="Conclusion to the country" {
-    definition "the conclusion of a pleading by which a party i.e., appeals to the verdict of a jury. --Mozley & W"
-    example "puts himself upon the country,"
-  }
-
-  phrase key="In conclusion" {
-    definition "Finally. (b) In short"
-  }
-
-  phrase key="To try conclusions" {
-    definition "to make a trial or an experiment. Like the famous ape, To try conclusions, in the basket creep. --Shak. Syn: Inference; deduction; result; consequence; end; decision. See"
-  }
-
 }

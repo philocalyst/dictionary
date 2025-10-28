@@ -1,30 +1,61 @@
 dictionary-entry headword="Reign" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Royal authority; supreme power; sovereignty; rule; dominion. He who like a father held his reign. --Pope. Saturn's sons received the threefold reign Of heaven, of ocean, and deep hell beneath. --Prior" {
-    }
-
-    sense definition="The time during which a king, queen, or emperor possesses the supreme authority; as, it happened in the reign of Elizabeth. Reign \\Reign\\ (r?n), v. i. [imp. & p. p. (r?nd); p. pr. & vb. n. .] [OE. regnen, reinen, OF. regner, F. r['e]gner, fr. L. regnare, fr. regnum. See , n.]" {
-      cross-reference type="related term" target="Reigned"
-      cross-reference type="related term" target="Reigning"
-      cross-reference type="related term" target="Reign"
-    }
-
-    sense definition="To possess or exercise sovereign power or authority; to exercise government, as a king or emperor;; to hold supreme power; to rule. --Chaucer. We will not have this man to reign over us. --Luke xix. 14. Shall Banquo's issue ever Reign in this kingdom? --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OE. regne, OF. reigne, regne, F. règne, fr. L. regnum, fr. rex, regis, a king, fr. regere to guide, rule. See Regal, Regimen.]"
+  pronunciation respelling="(rān)" language="en" script="Latn"
+  pronunciation respelling="(r?n)" language="en" script="Latn"
+  pronunciation respelling="(r?nd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The territory or sphere which is reigned over; kingdom; empire; realm; dominion. [Obs.] --Spenser. [God] him bereft the regne that he had. --Chaucer" {
+    
+    sense definition="Royal authority; supreme power; sovereignty; rule; dominion." {
+      
+      example sentence="He who like a father held his reign." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Saturn’s sons received the threefold reign
+ Of heaven, of ocean, and deep hell beneath.
+""" {
+        citation source="Prior."
+      }
     }
-
-    sense definition="Hence, to be predominant; to prevail. --Bacon" {
-      example "Pestilent diseases which commonly reign in summer."
+    
+    sense definition="The territory or sphere which is reigned over; kingdom; empire; realm; dominion." {
+      
+      example sentence="[God] him bereft the regne that he had." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="To have superior or uncontrolled dominion; to rule. Let not sin therefore reign in your mortal body. --Rom. vi. 12. Syn: To rule; govern; direct; control; prevail" {
+    
+    sense definition="The time during which a king, queen, or emperor possesses the supreme authority; as, it happened in the reign of Elizabeth." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To possess or exercise sovereign power or authority; to exercise government, as a king or emperor;; to hold supreme power; to rule." {
+      
+      example sentence="We will not have this man to reign over us." {
+        citation source="Luke xix. 14."
+      }
+      
+      example sentence="""
+Shall Banquo's issue ever
+ Reign in this kingdom?
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Hence, to be predominant; to prevail." {
+    }
+    
+    sense definition="To have superior or uncontrolled dominion; to rule." {
+      
+      example sentence="Let not sin therefore reign in your mortal body." {
+        citation source="Rom. vi. 12."
+      }
+    }
+  }
 }

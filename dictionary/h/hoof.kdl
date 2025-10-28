@@ -1,27 +1,36 @@
 dictionary-entry headword="Hoof" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. hof, AS. hōf; akin to D. hoef, G. huf, OHG. huof, Icel. hōfr, Sw. hof, Dan. hov; cf. Russ. kopuito, Skr. çapha. √225.]"
+  pronunciation respelling="(hoo͞f)" language="en" script="Latn"
+  pronunciation respelling="(hoo͞fs)" language="en" script="Latn"
+  pronunciation respelling="(hoo͞vz)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Hoof , n" {
+    
+    sense definition="The horny substance or case that covers or terminates the feet of certain animals, as horses, oxen, etc." {
+      
+      example sentence="On burnished hooves his war horse trode." {
+        citation source="Tennyson."
+      }
     }
-
-  }
-
-  part-of-speech pos="pronoun" {
-    sense definition="Cloven , p. p. & a. from , v. t" {
-      cross-reference type="related term" target="Cleave"
+    
+    sense definition="A hoofed animal; a beast." {
+      
+      example sentence="Our cattle also shall go with us; there shall not a hoof be left behind." {
+        citation source="Ex. x. 26."
+      }
     }
-
+    
+    sense definition="See Ungula." {
+    }
   }
-
-  phrase key="On the hoof" {
-    definition "The horny substance or case that covers or terminates the feet of certain animals, as horses, oxen, etc. On burnished hooves his war horse trode. --Tennyson"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To walk as cattle." {
+    }
+    
+    sense definition="To be on a tramp; to foot." {
+    }
   }
-
-  phrase key="To hoof it" {
-    definition "to foot it"
-  }
-
-  phrase key="To show the cloven foot" {
-    definition "or , to reveal a devilish character, or betray an evil purpose, notwithstanding disguises, -- Satan being represented dramatically and symbolically as having cloven hoofs"
-  }
-
 }

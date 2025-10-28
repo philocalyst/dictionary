@@ -1,20 +1,48 @@
 dictionary-entry headword="Reap" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. AS. r[=i"
-
-  part-of-speech pos="noun" {
-    sense definition="Reap \\Reap\\, n. p harvest. See , v.] A bundle of grain; a handful of grain laid down by the reaper as it is cut. [Obs. or Prov. Eng.] --Wright. Reap \\Reap\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Reap"
-      cross-reference type="related term" target="Raped"
+  
+  etymology "[OE. repen, AS. rīpan to seize, reap; cf. D. rapen to glean, reap, G. raufen to pluck, Goth. raupjan, or E. ripe.]"
+  pronunciation respelling="(rēp)" language="en" script="Latn"
+  pronunciation respelling="(rēpt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cut with a sickle, scythe, or reaping machine, as grain; to gather, as a harvest, by cutting." {
+      
+      example sentence="When ye reap the harvest of your land, thou shalt not wholly reap the corners of thy field." {
+        citation source="Lev. xix. 9."
+      }
     }
-
+    
+    sense definition="To gather; to obtain; to receive as a reward or harvest, or as the fruit of labor or of works; – in a good or a bad sense; as, to reap a benefit from exertions." {
+      
+      example sentence="""
+Why do I humble thus myself, and, suing
+ For peace, reap nothing but repulse and hate?
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To clear of a crop by reaping; as, to reap a field." {
+    }
+    
+    sense definition="To deprive of the beard; to shave." {
+    }
   }
-
-  phrase key="Reaping" {
-    definition "To cut with a sickle, scythe, or reaping machine, as grain; to gather, as a harvest, by cutting. When ye reap the harvest of your land, thou shalt not wholly reap the corners of thy field. --Lev.???"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To perform the act or operation of reaping; to gather a harvest." {
+      
+      example sentence="They that sow in tears shall reap in joy." {
+        citation source="Ps. cxxvi. 5."
+      }
+    }
   }
-
-  phrase key="Reaping hook" {
-    definition "an instrument having a hook-shaped blade, used in reaping; a sickle; -- in a specific sense, distinguished from a sickle by a blade keen instead of serrated"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A bundle of grain; a handful of grain laid down by the reaper as it is cut." {
+    }
   }
-
 }

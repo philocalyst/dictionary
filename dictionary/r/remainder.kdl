@@ -1,24 +1,36 @@
 dictionary-entry headword="Remainder" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*main\"der" region="General American"
-
-  etymology "OF. remaindre, inf. See {Remain}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Anything that remains, or is left, after the separation and removal of a part; residue; remnant. --Dryden. If these decoctions be repeated till the water comes off clear, the remainder yields no salt. --Arbuthnot" {
-      example "The last remainders of unhappy Troy."
-    }
-
-    sense definition="An estate in expectancy, generally in land, which becomes an estate in possession upon the determination of a particular prior estate, created at the same time, and by the same instrument; for example, if land be conveyed to A for life, and on his death to B, A's life interest is a particuar estate, and B's interest is a remainder, or estate in remainder. Syn: Balance; rest; residue; remnant; leavings" {
-      label type="domain" value="Law"
-    }
-
-  }
-
+  
+  etymology "[OF. remaindre, inf. See Remain.]"
+  pronunciation respelling="(r?-m?n′d?r)" language="en" script="Latn"
+  pronunciation respelling="Re-main′der " language="en" script="Latn"
+  pronunciation respelling="Re-main′der" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The quantity or sum that is left after subtraction, or after any deduction" {
-      label type="domain" value="Math"
+    
+    sense definition="Anything that remains, or is left, after the separation and removal of a part; residue; remnant." {
+      
+      example sentence="If these decoctions be repeated till the water comes off clear, the remainder yields no salt." {
+        citation source="Arbuthnot."
+      }
     }
-
+    
+    sense definition="The quantity or sum that is left after subtraction, or after any deduction." {
+    }
+    
+    sense definition="An estate in expectancy, generally in land, which becomes an estate in possession upon the determination of a particular prior estate, created at the same time, and by the same instrument; for example, if land be conveyed to A for life, and on his death to B, A’s life interest is a particuar estate, and B's interest is a remainder, or estate in remainder." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Remaining; left; left over; refuse." {
+      
+      example sentence="""
+Which is as dry as the remainder biscuit
+ After a voyage.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

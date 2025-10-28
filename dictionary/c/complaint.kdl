@@ -1,31 +1,37 @@
 dictionary-entry headword="Complaint" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*plaint\"" region="General American"
-
-  etymology "F. complainte. See {Complain}."
-
-  part-of-speech pos="interjection" {
-    sense definition="Expression of grief, regret, pain, censure, or resentment; lamentation; murmuring; accusation; fault-finding. I poured out my complaint before him. --Ps. cxlii" {
-    }
-
-  }
-
+  
+  etymology "[F. complainte. See Complain.]"
+  pronunciation respelling="(kŏm-plānt′)" language="en" script="Latn"
+  pronunciation respelling="Com-plaint′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Grievous complaints of you. --Shak" {
+    
+    sense definition="Expression of grief, regret, pain, censure, or resentment; lamentation; murmuring; accusation; fault-finding." {
+      
+      example sentence="I poured out my complaint before him." {
+        citation source="Ps. cxlii. 2."
+      }
+      
+      example sentence="Grievous complaints of you." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Cause or subject of complaint or murmuring. The poverty of the clergy in England hath been the complaint of all who wish well to the church. --Swift" {
+    
+    sense definition="Cause or subject of complaint or murmuring." {
+      
+      example sentence="The poverty of the clergy in England hath been the complaint of all who wish well to the church." {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="An ailment or disease of the body." {
+      
+      example sentence="One in a complaint of his bowels." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="A formal allegation or charge against a party made or presented to the appropriate court or officer, as for a wrong done or a crime committed (in the latter case, generally under oath); an information; accusation; the initial bill in proceedings in equity." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="An ailment or disease of the body. One in a complaint of his bowels. --Arbuthnot" {
-    }
-
-    sense definition="A formal allegation or charge against a party made or presented to the appropriate court or officer, as for a wrong done or a crime committed (in the latter case, generally under oath); an information; accusation; the initial bill in proceedings in equity. Syn: Lamentation; murmuring; sorrow; grief; disease; illness; disorder; malady; ailment" {
-      label type="domain" value="Law"
-    }
-
-  }
-
 }

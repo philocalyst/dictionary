@@ -1,25 +1,55 @@
 dictionary-entry headword="Creature" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Crea\"ture" region="General American"
-
-  etymology "F. cr?ature, L. creatura. See {Create}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Anything created; anything not self-existent; especially, any being created with life; an animal; a man. He asked water, a creature so common and needful that it was against the law of nature to deny him. --Fuller. God's first creature was light. --Bacon. On earth, join, all ye creatures, to extol Him first, him last, him midst, and without end. --Milton. And most attractive is the fair result Of thought, the creature of a polished mind. --Cowper" {
+  
+  etymology "[F. créature, L. creatura. See Create.]"
+  pronunciation respelling="(krē′tūr; 135)" language="en" script="Latn"
+  pronunciation respelling="Crea′ture " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Anything created; anything not self-existent; especially, any being created with life; an animal; a man." {
+      
+      example sentence="He asked water, a creature so common and needful that it was against the law of nature to deny him." {
+        citation source="Fuller."
+      }
+      
+      example sentence="God’s first creature was light." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+On earth, join, all ye creatures, to extol
+ Him first, him last, him midst, and without end.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+And most attractive is the fair result
+ Of thought, the creature of a polished mind.
+""" {
+        citation source="Cowper."
+      }
     }
-
-    sense definition="A human being, in pity, contempt, or endearment; as, a poor creature; a pretty creature. The world hath not a sweeter creature. --Shak" {
+    
+    sense definition="A human being, in pity, contempt, or endearment; as, a poor creature; a pretty creature." {
+      
+      example sentence="The world hath not a sweeter creature." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A person who owes his rise and fortune to another; a servile dependent; an instrument; a tool. A creature of the queen's, Lady Anne Bullen. --Shak. Both Charles himself and his creature, Laud. --Macaulay" {
+    
+    sense definition="A person who owes his rise and fortune to another; a servile dependent; an instrument; a tool." {
+      
+      example sentence="A creature of the queen's, Lady Anne Bullen." {
+        citation source="Shak."
+      }
+      
+      example sentence="Both Charles himself and his creature, Laud." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="A general term among farmers for horses, oxen, etc" {
+    
+    sense definition="A general term among farmers for horses, oxen, etc." {
     }
-
   }
-
-  phrase key="Creature comforts" {
-    definition "those which minister to the comfort of the body"
-  }
-
 }

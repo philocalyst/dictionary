@@ -1,15 +1,22 @@
 dictionary-entry headword="Contributory" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*trib\"u*to*ry" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Contributory , n.; pl. . One who contributes, or is liable to be called upon to contribute, as toward the discharge of a common indebtedness. --Abbott. Contributory \\Con*trib\"u*to*ry\\, a. Contributing to the same stock or purpose; promoting the same end; bringing assistance to some joint design, or increase to some common stock; contributive. --Milton. Bonfires of contributory wood. --Chapman" {
-      cross-reference type="related term" target="Contributories"
+  pronunciation respelling="Con-trib′u-to-ry" language="en" script="Latn"
+  pronunciation respelling="Con-trib′u-to-ry" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Contributing to the same stock or purpose; promoting the same end; bringing assistance to some joint design, or increase to some common stock; contributive." {
+      
+      example sentence="Bonfires of contributory wood." {
+        citation source="Chapman."
+      }
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Contributory negligence" {
-    definition "negligence by an injured party, which combines with the negligence of the injurer in producing the injury, and which bars recovery when it is the proximate cause of the injury. --Wharton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who contributes, or is liable to be called upon to contribute, as toward the discharge of a common indebtedness." {
+    }
   }
-
 }

@@ -1,36 +1,59 @@
 dictionary-entry headword="Revert" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*vert\"" region="General American"
-
+  
+  etymology "[L. revertere, reversum; pref. re- re- + vertere to turn: cf. OF. revertir. See Verse, and cf. Reverse.]"
+  pronunciation respelling="Re-vert′" language="en" script="Latn"
+  pronunciation respelling="Re-vert′" language="en" script="Latn"
+  pronunciation respelling="Re-vert′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To turn back, or to the contrary; to reverse." {
+      
+      example sentence="Till happy chance revert the cruel scence." {
+        citation source="Prior."
+      }
+      
+      example sentence="""
+The tumbling stream . . . 
+ Reverted, plays in undulating flow.
+""" {
+        citation source="Thomson."
+      }
+    }
+    
+    sense definition="To throw back; to reflect; to reverberate." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To return; to come back." {
+      
+      example sentence="""
+So that my arrows
+ Would have reverted to my bow again.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To return to the proprietor after the termination of a particular estate granted by him." {
+    }
+    
+    sense definition="To return, wholly or in part, towards some preexistent form; to take on the traits or characters of an ancestral type." {
+    }
+    
+    sense definition="To change back, as from a soluble to an insoluble state or the reverse; thus, phosphoric acid in certain fertilizers reverts." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To return; to come back. So that my arrows Would have reverted to my bow again. --Shak" {
+    
+    sense definition="One who, or that which, reverts." {
+      
+      example sentence="An active promoter in making the East Saxons converts, or rather reverts, to the faith." {
+        citation source="Fuller."
+      }
     }
-
-    sense definition="To return, wholly or in part, towards some prexistent form; to take on the traits or characters of an ancestral type" {
-      label type="domain" value="Biol"
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To return to the proprietor after the termination of a particular estate granted by him" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="To change back, as from a soluble to an insoluble state or the reverse; thus, phosphoric acid in certain fertilizers reverts. Revert \\Re*vert\"\\, n. One who, or that which, reverts. An active promoter in making the East Saxons converts, or rather reverts, to the faith. --Fuller. Revert \\Re*vert\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. revertere, reversum; pref. re- re- + vertere to turn: cf. OF. revertir. See , and cf" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="Reverted"
-      cross-reference type="related term" target="Reverting"
-      cross-reference type="related term" target="Verse"
-    }
-
-  }
-
-  phrase key="Reverse" {
-    definition "To turn back, or to the contrary; to reverse. Till happy chance revert the cruel scence. --Prior. The tumbling stream . . . Reverted, plays in undulating flow. --Thomson"
-  }
-
-  phrase key="To revert a series" {
-    definition "to treat a series, as y = a + bx + cx^ + etc., where one variable y is expressed in powers of a second variable x, so as to find therefrom the second variable x, expressed in a series arranged in powers of y"
-  }
-
 }

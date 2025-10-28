@@ -1,30 +1,97 @@
 dictionary-entry headword="Think" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs. or Colloq."
-
+  
+  etymology "[OE. thinken, properly, to seem, from AS. þyncean (cf. Methinks), but confounded with OE. thenken to think, fr. AS. þencean (imp. þōhte); akin to D. denken, dunken, OS. thenkian, thunkian, G. denken, dünken, Icel. þekkja to perceive, to know, þykkja to seem, Goth. þagkjan, þaggkjan, to think, þygkjan to think, to seem, OL. tongere to know. Cf. Thank, Thought.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To seem or appear; – used chiefly in the expressions methinketh or methinks, and methought." {
+    }
+    
+    sense definition="To employ any of the intellectual powers except that of simple perception through the senses; to exercise the higher intellectual faculties." {
+      
+      example sentence="""
+For that I am
+ I know, because I think.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To call anything to mind; to remember; as, I would have sent the books, but I did not think of it." {
+      
+      example sentence="Well thought upon; I have it here." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To reflect upon any subject; to muse; to meditate; to ponder; to consider; to deliberate." {
+      
+      example sentence="And when he thought thereon, he wept." {
+        citation source="Mark xiv. 72."
+      }
+      
+      example sentence="He thought within himself, saying, What shall I do, because I have no room where to bestow my fruits?" {
+        citation source="Luke xii. 17."
+      }
+    }
+    
+    sense definition="To form an opinion by reasoning; to judge; to conclude; to believe; as, I think it will rain to-morrow." {
+      
+      example sentence="Let them marry to whom they think best." {
+        citation source="Num. xxxvi. 6."
+      }
+    }
+    
+    sense definition="To purpose; to intend; to design; to mean." {
+      
+      example sentence="I thought to promote thee unto great honor." {
+        citation source="Num. xxiv. 11."
+      }
+      
+      example sentence="Thou thought’st to help me." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To presume; to venture." {
+      
+      example sentence="Think not to say within yourselves, We have Abraham to our father." {
+        citation source="Matt. iii. 9."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To conceive; to imagine." {
+      
+      example sentence="Charity . . . thinketh no evil." {
+        citation source="1 Cor. xiii. 4,5."
+      }
+    }
+    
+    sense definition="To plan or design; to plot; to compass." {
+      
+      example sentence="""
+So little womanhood
+ And natural goodness, as to think the death
+ Of her own son.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="To believe; to consider; to esteem." {
+      
+      example sentence="Nor think superfluous other's aid." {
+        citation source="Milton."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To conceive; to imagine. Charity . . . thinketh no evil. --1 Cor. xiii. 4,5" {
+    
+    sense definition="Act of thinking; a thought." {
     }
-
-    sense definition="To plan or design; to plot; to compass. [Obs.] So little womanhood And natural goodness, as to think the death Of her own son. --Beau. & Fl" {
-    }
-
-    sense definition="To believe; to consider; to esteem. Nor think superfluous other's aid. --Milton" {
-    }
-
   }
-
-  phrase key="To think much" {
-    definition "to esteem a great matter; to grudge. --Milton"
-    example "[He] thought not much to clothe his enemies."
-  }
-
-  phrase key="To think scorn" {
-    definition "To disdain. --Esther iii. 6. (b) To feel indignation. [Obs.] Think \\Think\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-    example "He thought scorn to lay hands on Mordecai alone."
-  }
-
-  phrase key="Thinking" {
-    definition "To seem or appear; -- used chiefly in the expressions methinketh or methinks, and methought"
-  }
-
 }

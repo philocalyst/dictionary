@@ -1,15 +1,29 @@
 dictionary-entry headword="Proselyte" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pros\"e*lyte" region="General American"
-
-  etymology "OE. proselite, OF. proselite, F. proselytus, Gr. ?, adj., that has come, n., a new comer, especially, one who has come over from heathenism to the Jewish religion; ? toward, to + (prob.) the root of ? to come."
-
-  part-of-speech pos="verb" {
-    sense definition="Fresh confidence the speculatist takes From every harebrained proselyte he makes. --Cowper. Syn: See . Proselyte \\Pros\"e*lyte\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To convert to some religion, opinion, or system; to bring over" {
-      cross-reference type="related term" target="Convert"
-      cross-reference type="related term" target="Proselyted"
-      cross-reference type="related term" target="Proselyting"
+  
+  etymology "[OE. proselite, OF. proselite, F. proselytus, Gr. �, adj., that has come, n., a new comer, especially, one who has come over from heathenism to the Jewish religion; � toward, to + (prob.) the root of � to come.]"
+  pronunciation respelling="Pros′e-lyte" language="en" script="Latn"
+  pronunciation respelling="Pros′e-lyte" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A new convert especially a convert to some religion or religious sect, or to some particular opinion, system, or party; thus, a Gentile converted to Judaism, or a pagan converted to Christianity, is a proselyte." {
+      
+      example sentence="Ye [Scribes and Pharisees] compass sea and land to make one proselyte." {
+        citation source="Matt. xxiii. 15."
+      }
+      
+      example sentence="""
+Fresh confidence the speculatist takes
+ From every harebrained proselyte he makes.
+""" {
+        citation source="Cowper."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To convert to some religion, opinion, or system; to bring over." {
+    }
+  }
 }

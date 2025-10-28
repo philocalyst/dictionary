@@ -1,35 +1,48 @@
 dictionary-entry headword="Damage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dam\"age" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Damage , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Damages"
+  
+  etymology "[OF. damage, domage, F. dommage, fr. assumed LL. damnaticum, from L. damnum damage. See Damn.]"
+  pronunciation respelling="(dăm′ā̍j; 48)" language="en" script="Latn"
+  pronunciation respelling="(dăm′ā̍jd)" language="en" script="Latn"
+  pronunciation respelling="(dăm′ā̍-jĭng)" language="en" script="Latn"
+  pronunciation respelling="(dăm′ā̍j)" language="en" script="Latn"
+  pronunciation respelling="Dam′age " language="en" script="Latn"
+  pronunciation respelling="Dam′age" language="en" script="Latn"
+  pronunciation respelling="Dam′age " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Injury or harm to person, property, or reputation; an inflicted loss of value; detriment; hurt; mischief." {
+      
+      example sentence="He that sendeth a message by the hand of a fool cutteth off the feet and drinketh damage." {
+        citation source="Prov. xxvi. 6."
+      }
+      
+      example sentence="Great errors and absurdities many commit for want of a friend to tell them of them, to the great damage both of their fame and fortune." {
+        citation source="Bacon."
+      }
     }
-
+    
+    sense definition="The estimated reparation in money for detriment or injury sustained; a compensation, recompense, or satisfaction to one party, for a wrong or injury actually done to him by another." {
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Damaging" {
-    definition "Injury or harm to person, property, or reputation; an inflicted loss of value; detriment; hurt; mischief. He that sendeth a message by the hand of a fool cutteth off the feet and drinketh damage. --Prov. xxvi. 6. Great errors and absurdities many commit for want of a friend to tell them of them, to the great damage both of their fame and fortune. --Bacon"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To occasion damage to the soundness, goodness, or value of; to hurt; to injure; to impair." {
+      
+      example sentence="He . . . came up to the English admiral and gave him a broadside, with which he killed many of his men and damaged the ship." {
+        citation source="Clarendon."
+      }
+    }
   }
-
-  phrase key="Consequential damage" {
-    definition "See under"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To receive damage or harm; to be injured or impaired in soundness or value; as, some colors in cloth damage in sunlight." {
+    }
   }
-
-  phrase key="Exemplary damages" {
-    definition "damages imposed by way of example to others"
-  }
-
-  phrase key="Nominal damages" {
-    definition "those given for a violation of a right where no actual loss has accrued"
-  }
-
-  phrase key="Vindictive damages" {
-    definition "those given specially for the punishment of the wrongdoer. Syn: Mischief; injury; harm; hurt; detriment; evil; ill. See"
-  }
-
-  phrase key="Mischief" {
-    definition "Damage \\Dam\"age\\, v. i. To receive damage or harm; to be injured or impaired in soudness or value; as. some colors in ?oth damage in sunlight"
-  }
-
 }

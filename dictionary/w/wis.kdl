@@ -1,16 +1,23 @@
 dictionary-entry headword="Wis" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Aphetic form of iwis, ywis; or fr. Icel. viss certain. See {Ywis}."
-
+  
+  etymology "[Aphetic form of iwis, ywis; or fr. Icel. viss certain. See Ywis.]"
+  
   part-of-speech pos="adverb" {
-    sense definition="Wis , adv. Certainly; really; indeed. [Obs.] --Chaucer. Wis \\Wis\\, v. t. [Due to mistaking OE. iwis certain, AS. gewiss, for I wis. See .] To think; to suppose; to imagine; -- used chiefly in the first person sing. present tense, I wis. See the Note under" {
-      example "As wis God helpe me."
-      cross-reference type="related term" target="Ywis"
+    
+    sense definition="Certainly; really; indeed." {
     }
-
   }
-
-  phrase key="Ywis" {
-    definition "``Howe'er you wis.'' --R. Browning. Nor do I know how long it is (For I have lain entranced, I wis). --Coleridge"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To think; to suppose; to imagine; – used chiefly in the first person sing. present tense, I wis. See the Note under Ywis." {
+      
+      example sentence="""
+Nor do I know how long it is
+ (For I have lain entranced, I wis).
+""" {
+        citation source="Coleridge."
+      }
+    }
   }
-
 }

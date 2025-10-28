@@ -1,15 +1,31 @@
 dictionary-entry headword="Storied" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sto\"ry" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Story , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Storied"
+  
+  etymology "[From Story.]"
+  pronunciation respelling="Sto′ried" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Told in a story." {
     }
-
+    
+    sense definition="Having a history; interesting from the stories which pertain to it; venerable from the associations of the past." {
+      
+      example sentence="""
+Some greedy minion, or imperious wife,
+ The trophied arches, storied halls, invade.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Can storied urn, or animated bust,
+ Back to its mansion call the fleeting breath?
+""" {
+        citation source="Gray."
+      }
+    }
+    
+    sense definition="Having (such or so many) stories; – chiefly in composition; as, a two-storied house." {
+    }
   }
-
-  phrase key="Storying" {
-    definition "Told in a story"
-  }
-
 }

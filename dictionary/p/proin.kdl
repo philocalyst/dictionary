@@ -1,10 +1,24 @@
 dictionary-entry headword="Proin" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Prune} to trim."
-
-  part-of-speech pos="verb" {
-    sense definition="Proin (proin), v. t. To lop; to trim; to prune; to adorn. [Obs.] --Chaucer. The sprigs that did about it grow He proined from the leafy arms. --Chapman. Proin \\Proin\\, v. i. To employed in pruning. [Obs.]" {
+  
+  etymology "[See Prune to trim.]"
+  pronunciation respelling="(proin)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To lop; to trim; to prune; to adorn." {
+      
+      example sentence="""
+The sprigs that did about it grow
+ He proined from the leafy arms.
+""" {
+        citation source="Chapman."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To employed in pruning." {
+    }
+  }
 }

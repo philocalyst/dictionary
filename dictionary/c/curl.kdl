@@ -1,51 +1,111 @@
 dictionary-entry headword="Curl" language="en" script="Latn" is-multiword-expression=false {
-  etymology "hair"
-
-  part-of-speech pos="adjective" {
-    sense definition="To contract or bend into curls or ringlets, as hair; to grow in curls or spirals, as a vine; to be crinkled or contorted; to have a curly appearance; as, leaves lie curled on the ground. Thou seest it will not curl by nature. --Shak" {
-    }
-
-    sense definition="To move in curves, spirals, or undulations; to contract in curving outlines; to bend in a curved form; to make a curl or curls. --Dryden. Then round her slender waist he curled. --Dryden. Curling smokes from village tops are seen. --Pope. Gayly curl the waves before each dashing prow. --Byron. He smiled a king of sickly smile, and curled up on the floor. --Bret Harte" {
-      example "Cirling billows."
-    }
-
-    sense definition="To twist or make onto coils, as a serpent's body. Of his tortuous train, Curled many a wanton wreath in sight of Eve. --Milton" {
-    }
-
-    sense definition="To shape (the brim) into a curve. Curl \\Curl\\ (k[^u]rl), n. [Akin to D. krul, Dan. kr[\"o]lle. See" {
-      label type="domain" value="Hat Making"
-    }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To play at the game called curling. [Scot.] Curl \\Curl\\ (k[^u]rl), v. t. [imp. & p. p. (k[^u]rld); p. pr. & vb. n. .] [Akin to D. krullen, Dan. kr[\"o]lle, dial. Sw. krulla to curl, crisp; possibly akin to E. crook. Cf. , n., .]" {
-      cross-reference type="related term" target="Curled"
-      cross-reference type="related term" target="Curling"
-      cross-reference type="related term" target="Curl"
-      cross-reference type="related term" target="Cruller"
-    }
-
-  }
-
+  
+  etymology "[Akin to D. krullen, Dan. krölle, dial. Sw. krulla to curl, crisp; possibly akin to E. crook. Cf. Curl, noun, Cruller.]"
+  pronunciation respelling="(kûrl)" language="en" script="Latn"
+  pronunciation respelling="(kûrld)" language="en" script="Latn"
+  pronunciation respelling="(kûrl)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To twist or form into ringlets; to crisp, as the hair. But curl their locks with bodkins and with braid. --Cascoigne" {
+    
+    sense definition="To twist or form into ringlets; to crisp, as the hair." {
+      
+      example sentence="But curl their locks with bodkins and with braid." {
+        citation source="Cascoigne."
+      }
     }
-
-    sense definition="To deck with, or as with, curls; to ornament. Thicker than the snaky locks That curledMeg[ae]ra. --Milton. Curling with metaphors a plain intention. --Herbert" {
+    
+    sense definition="To twist or make onto coils, as a serpent’s body." {
+      
+      example sentence="""
+Of his tortuous train,
+ Curled many a wanton wreath in sight of Eve.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To raise in waves or undulations; to ripple. Seas would be pools without the brushing air To curl the waves. --Dryden" {
+    
+    sense definition="To deck with, or as with, curls; to ornament." {
+      
+      example sentence="""
+Thicker than the snaky locks
+ That curledMegæra.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Curling with metaphors a plain intention." {
+        citation source="Herbert."
+      }
     }
-
+    
+    sense definition="To raise in waves or undulations; to ripple." {
+      
+      example sentence="""
+Seas would be pools without the brushing air
+ To curl the waves.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To shape (the brim) into a curve." {
+    }
   }
-
-  phrase key="Curl" {
-    definition "A ringlet, especially of hair; anything of a spiral or winding form. Under a coronet, his flowing hair In curls on either cheek played. --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To contract or bend into curls or ringlets, as hair; to grow in curls or spirals, as a vine; to be crinkled or contorted; to have a curly appearance; as, leaves lie curled on the ground." {
+      
+      example sentence="Thou seest it [hair] will not curl by nature." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To move in curves, spirals, or undulations; to contract in curving outlines; to bend in a curved form; to make a curl or curls." {
+      
+      example sentence="Then round her slender waist he curled." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Curling smokes from village tops are seen." {
+        citation source="Pope."
+      }
+      
+      example sentence="Gayly curl the waves before each dashing prow." {
+        citation source="Byron."
+      }
+      
+      example sentence="He smiled a king of sickly smile, and curled up on the floor." {
+        citation source="Bret Harte."
+      }
+    }
+    
+    sense definition="To play at the game called curling." {
+    }
   }
-
-  phrase key="Blue curls" {
-    definition "See under"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A ringlet, especially of hair; anything of a spiral or winding form." {
+      
+      example sentence="""
+Under a coronet, his flowing hair
+ In curls on either cheek played.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="An undulating or waving line or streak in any substance, as wood, glass, etc.; flexure; sinuosity." {
+      
+      example sentence="If the glass of the prisms . . . be without those numberless waves or curls which usually arise from the sand holes." {
+        citation source="Sir I. Newton."
+      }
+    }
+    
+    sense definition="A disease in potatoes, in which the leaves, at their first appearance, seem curled and shrunken." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
 }

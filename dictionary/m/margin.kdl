@@ -1,27 +1,37 @@
 dictionary-entry headword="Margin" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mar\"gin" region="General American"
-
-  etymology "imp. & p. p. {Margined}; p. pr. & vb. n. {Marginging}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To furnish with a margin" {
+  
+  etymology "[OE. margine, margent, L. margo, ginis. Cf. March a border, Marge.]"
+  pronunciation respelling="Mar′gin" language="en" script="Latn"
+  pronunciation respelling="Mar′gin" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A border; edge; brink; verge; as, the margin of a river or lake." {
     }
-
-    sense definition="To enter in the margin of a page. Margin \\Mar\"gin\\, n. [OE. margine, margent, L. margo, ginis. Cf" {
+    
+    sense definition="Specifically: The part of a page at the edge left uncovered in writing or printing." {
     }
-
+    
+    sense definition="The difference between the cost and the selling price of an article." {
+    }
+    
+    sense definition="Something allowed, or reserved, for that which can not be foreseen or known with certainty." {
+    }
+    
+    sense definition="Collateral security deposited with a broker to secure him from loss on contracts entered into by him on behalf of his principal, as in the speculative buying and selling of stocks, wheat, etc. It is usually less than the full value of the security purchased, in which case it may be qualified by the portion of the full value required to be deposited; as, to buy stocks on 50% margin." {
+      
+      label type="domain" value="Masonry"
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="March" {
-    definition "A border; edge; brink; verge; as, the margin of a river or lake"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish with a margin." {
+    }
+    
+    sense definition="To enter in the margin of a page." {
+    }
   }
-
-  phrase key="Margin draft" {
-    definition "a smooth cut margin on the face of hammer-dressed ashlar, adjacent to the joints"
-  }
-
-  phrase key="Margin of a course" {
-    definition "that part of a course, as of slates or shingles, which is not covered by the course immediately above it. See 2d . Syn: Border; brink; verge; brim; rim"
-  }
-
 }

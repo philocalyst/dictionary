@@ -1,10 +1,24 @@
 dictionary-entry headword="Spry" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Sprier} or {Spryer}; superl. {Spriest} or {Spryest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Spry , a. [Cf. dial. Sw. sprygg lively, skittish, and E. sprag.] Having great power of leaping or running; nimble; active. [U.S. & Local Eng.] She is as spry as a cricket. --S. Judd . If I'm not so large as you, You are not so small as I, And not half so spry. --Emerson" {
+  
+  etymology "[Cf. dial. Sw. sprygg lively, skittish, and E. sprag.]"
+  pronunciation respelling="(sprī)" language="en" script="Latn"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having great power of leaping or running; nimble; active." {
+      
+      example sentence="She is as spry as a cricket." {
+        citation source="S. Judd (Margaret)."
+      }
+      
+      example sentence="""
+If I’m not so large as you,
+ You are not so small as I,
+ And not half so spry.
+""" {
+        citation source="Emerson."
+      }
     }
-
   }
-
 }

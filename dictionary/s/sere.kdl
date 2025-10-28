@@ -1,15 +1,37 @@
 dictionary-entry headword="Sere" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sear" region="General American"
-
+  
+  etymology "[OE. seer, AS. seár (assumed) fr. seárian to wither; akin to D. zoor dry, LG. soor, OHG. sorēn to wither, Gr. αὕειν to parch, to dry, Skr. çush (for sush) to dry, to wither, Zend hush to dry. √152. Cf. Austere, Sorrel, adjective]"
+  pronunciation respelling="(sēr)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Sear , Sere \\Sere\\ (sr), a. [OE. seer, AS. se['a]r (assumed) fr. se['a]rian to wither; akin to D. zoor dry, LG. soor, OHG. sor[=e]n to to wither, Gr. a\"y`ein to parch, to dry, Skr. [,c]ush (for sush) to dry, to wither, Zend hush to dry. [root]152. Cf" {
-      cross-reference type="related term" target="Austere"
+    
+    sense definition="Dry; withered; no longer green; – applied to leaves." {
+      
+      example sentence="""
+I have lived long enough; my way of life
+ Is fall’n into the sear, the yellow leaf.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Sorrel" {
-    definition "a.] Dry; withered; no longer green; -- applied to leaves. --Milton. I have lived long enough; my way of life Is fall'n into the sear, the yellow leaf. --Shak. Sere \\Sere\\, a. Dry; withered. Same as . But with its sound it shook the sails That were so thin and sere. --Coleridge. Sere \\Sere\\, n. Claw; talon. [Obs.] --Chapman"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Dry; withered. Same as Sear." {
+      
+      example sentence="""
+But with its sound it shook the sails
+ That were so thin and sere.
+""" {
+        citation source="Coleridge."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Claw; talon." {
+    }
+  }
 }

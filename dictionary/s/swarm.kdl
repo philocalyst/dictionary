@@ -1,20 +1,65 @@
 dictionary-entry headword="Swarm" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. {Swerve}."
-
-  part-of-speech pos="verb" {
-    sense definition="Swarm , v. t. To crowd or throng. --Fanshawe. Swarm \\Swarm\\, v. i. To climb a tree, pole, or the like, by embracing it with the arms and legs alternately. See . [Colloq.] At the top was placed a piece of money, as a prize for those who could swarm up and seize it. --W. Coxe. Swarm \\Swarm\\, n. [OE. swarm, AS. swearm; akin to D. zwerm, G. schwarm, OHG. swaram, Icel. svarmr a tumult, Sw. sv[\"a]rm a swarm, Dan. sv[ae]rm, and G. schwirren to whiz, to buzz, Skr. svar to sound, and perhaps to E. swear. [root]177. Cf" {
-      cross-reference type="related term" target="Shin"
+  
+  etymology "[Cf. Swerve.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To climb a tree, pole, or the like, by embracing it with the arms and legs alternately. See Shin." {
+      
+      example sentence="At the top was placed a piece of money, as a prize for those who could swarm up and seize it." {
+        citation source="W. Coxe."
+      }
     }
-
   }
-
-  phrase key="Swerve" {
-    definition "A large number or mass of small animals or insects, especially when in motion. --Milton"
-    example "A deadly swarm of hornets."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A large number or mass of small animals or insects, especially when in motion." {
+    }
+    
+    sense definition="Especially, a great number of honeybees which emigrate from a hive at once, and seek new lodgings under the direction of a queen; a like body of bees settled permanently in a hive." {
+    }
+    
+    sense definition="Hence, any great number or multitude, as of people in motion, or sometimes of inanimate objects; as, a swarm of meteorites." {
+      
+      example sentence="Those prodigious swarms that had settled themselves in every part of it [Italy]." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Swarming" {
-    definition "To collect, and depart from a hive by flight in a body; -- said of bees; as, bees swarm in warm, clear days in summer"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To collect, and depart from a hive by flight in a body; – said of bees; as, bees swarm in warm, clear days in summer." {
+    }
+    
+    sense definition="To appear or collect in a crowd; to throng together; to congregate in a multitude." {
+    }
+    
+    sense definition="To be crowded; to be thronged with a multitude of beings in motion." {
+      
+      example sentence="Every place swarms with soldiers." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To abound; to be filled (with)." {
+    }
+    
+    sense definition="To breed multitudes." {
+      
+      example sentence="""
+Not so thick swarmed once the soil
+ Bedropped with blood of Gorgon.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To crowd or throng." {
+    }
+  }
 }

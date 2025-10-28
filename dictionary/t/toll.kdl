@@ -1,79 +1,102 @@
 dictionary-entry headword="Toll" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L. tollere. See {Tolerate}."
-
+  
+  etymology "[L. tollere. See Tolerate.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To take away; to vacate; to annul." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To draw; to entice; to allure. See Tole." {
+    }
+    
+    sense definition="To cause to sound, as a bell, with strokes slowly and uniformly repeated; as, to toll the funeral bell." {
+    }
+    
+    sense definition="To strike, or to indicate by striking, as the hour; to ring a toll for; as, to toll a departed friend." {
+      
+      example sentence="Slow tolls the village clock the drowsy hour." {
+        citation source="Beattie."
+      }
+    }
+    
+    sense definition="To call, summon, or notify, by tolling or ringing." {
+      
+      example sentence="""
+When hollow murmurs of their evening bells
+ Dismiss the sleepy swains, and toll them to their cells.
+""" {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To sound or ring, as a bell, with strokes uniformly repeated at intervals, as at funerals, or in calling assemblies, or to announce the death of a person." {
+      
+      example sentence="The country cocks do crow, the clocks do toll." {
+        citation source="Shak."
+      }
+      
+      example sentence="Now sink in sorrows with a tolling bell." {
+        citation source="Pope."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To draw; to entice; to allure. See" {
-      cross-reference type="related term" target="Tole"
+    
+    sense definition="The sound of a bell produced by strokes slowly and uniformly repeated." {
     }
-
-    sense definition="To call, summon, or notify, by tolling or ringing. When hollow murmurs of their evening bells Dismiss the sleepy swains, and toll them to their cells. --Dryden. Toll \\Toll\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tolled"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tax paid for some liberty or privilege, particularly for the privilege of passing over a bridge or on a highway, or for that of vending goods in a fair, market, or the like." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="[Probably the same word as toll to draw, and at first meaning, to ring in order to draw people to church.] To cause to sound, as a bell, with strokes slowly and uniformly repeated; as, to toll the funeral bell. --Hood" {
-      example "The sexton tolled the bell."
+    
+    sense definition="A liberty to buy and sell within the bounds of a manor." {
     }
-
-    sense definition="To strike, or to indicate by striking, as the hour; to ring a toll for; as, to toll a departed friend. --Shak. Slow tolls the village clock the drowsy hour. --Beattie" {
+    
+    sense definition="A portion of grain taken by a miller as a compensation for grinding." {
+      
+      label type="domain" value="O. Eng. Law"
+      
+      label type="domain" value="Eng. Law"
+      
+      label type="domain" value="Eng. Law"
+      
+      label type="domain" value="Eng. Law"
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Tole (tl), v. t. [imp. & p. p. ; p. pr. & vb. n. .] [OE. tollen to draw, to entice; of uncertain origin. Cf. to ring a bell.] To draw, or cause to follow, by displaying something pleasing or desirable; to allure by some bait. [Written also .] Whatever you observe him to be more frighted at then he should, tole him on to by insensible degrees, till at last he masters the difficulty" {
-      cross-reference type="related term" target="Toled"
-      cross-reference type="related term" target="Toling"
-      cross-reference type="related term" target="Toll"
-      cross-reference type="related term" target="toll"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pay toll or tallage." {
     }
-
+    
+    sense definition="To take toll; to raise a tax." {
+      
+      example sentence="Well could he [the miller] steal corn and toll thrice." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+No Italian priest
+ Shall tithe or toll in our dominions.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Tolling" {
-    definition "To pay toll or tallage. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To collect, as a toll." {
+    }
   }
-
-  phrase key="Toll and team" {
-    definition "the privilege of having a market, and jurisdiction of villeins. --Burrill"
-  }
-
-  phrase key="Toll bar" {
-    definition "a bar or beam used on a canal for stopping boats at the tollhouse, or on a road for stopping passengers"
-  }
-
-  phrase key="Toll bridge" {
-    definition "a bridge where toll is paid for passing over it"
-  }
-
-  phrase key="Toll corn" {
-    definition "corn taken as pay for grinding at a mill"
-  }
-
-  phrase key="Toll dish" {
-    definition "a dish for measuring toll in mills"
-  }
-
-  phrase key="Toll gatherer" {
-    definition "a man who takes, or gathers, toll"
-  }
-
-  phrase key="Toll hop" {
-    definition "a toll dish. --Crabb"
-  }
-
-  phrase key="Toll thorough" {
-    definition "toll taken by a town for beasts driven through it, or over a bridge or ferry maintained at its cost. --Brande & C"
-  }
-
-  phrase key="Toll traverse" {
-    definition "toll taken by an individual for beasts driven across his ground; toll paid by a person for passing over the private ground, bridge, ferry, or the like, of another"
-  }
-
-  phrase key="Toll turn" {
-    definition "a toll paid at the return of beasts from market, though they were not sold. --Burrill. Syn: Tax; custom; duty; impost. Toll \\Toll\\, v. t. To collect, as a toll. --Shak"
-  }
-
 }

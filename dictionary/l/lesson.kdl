@@ -1,26 +1,47 @@
 dictionary-entry headword="Lesson" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Les\"son" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Anything read or recited to a teacher by a pupil or learner; something, as a portion of a book, assigned to a pupil to be studied or learned at one time" {
+  
+  etymology "[OE. lessoun, F. leçon lesson, reading, fr. L. lectio a reading, fr. legere to read, collect. See Legend, and cf. Lection.]"
+  pronunciation respelling="(lĕs′s’n)" language="en" script="Latn"
+  pronunciation respelling="(-s’nd)" language="en" script="Latn"
+  pronunciation respelling="Les′son " language="en" script="Latn"
+  pronunciation respelling="Les′son" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Anything read or recited to a teacher by a pupil or learner; something, as a portion of a book, assigned to a pupil to be studied or learned at one time." {
     }
-
-    sense definition="That which is learned or taught by an express effort; instruction derived from precept, experience, observation, or deduction; a precept; a doctrine; as, to take or give a lesson in drawing. --Milton. Emprinteth well this lesson in your mind. --Chaucer" {
-      example "A smooth and pleasing lesson."
+    
+    sense definition="That which is learned or taught by an express effort; instruction derived from precept, experience, observation, or deduction; a precept; a doctrine; as, to take or give a lesson in drawing." {
+      
+      example sentence="Emprinteth well this lesson in your mind." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="A portion of Scripture read in divine service for instruction; as, here endeth the first lesson" {
+    
+    sense definition="A portion of Scripture read in divine service for instruction; as, here endeth the first lesson." {
     }
-
-    sense definition="A severe lecture; reproof; rebuke; warning. She would give her a lesson for walking so late. --Sir. P. Sidney" {
+    
+    sense definition="A severe lecture; reproof; rebuke; warning." {
+      
+      example sentence="She would give her a lesson for walking so late." {
+        citation source="Sir. P. Sidney."
+      }
     }
-
-    sense definition="An exercise; a composition serving an educational purpose; a study. Lesson \\Les\"son\\, v. t. [imp. & p. p. (-s'nd); p. pr. & vb. n. .] To teach; to instruct. --Shak. To rest the weary, and to soothe the sad, Doth lesson happier men, and shame at least the bad. --Byron" {
-      label type="domain" value="Music"
-      cross-reference type="related term" target="Lessoned"
-      cross-reference type="related term" target="Lessoning"
+    
+    sense definition="An exercise; a composition serving an educational purpose; a study." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To teach; to instruct." {
+      
+      example sentence="""
+To rest the weary, and to soothe the sad,
+ Doth lesson happier men, and shame at least the bad.
+""" {
+        citation source="Byron."
+      }
+    }
+  }
 }

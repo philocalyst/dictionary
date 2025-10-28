@@ -1,12 +1,19 @@
 dictionary-entry headword="Requital" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*quit\"al" region="General American"
-
-  etymology "From {Requite}."
-
+  
+  etymology "[From Requite.]"
+  pronunciation respelling="(-al)" language="en" script="Latn"
+  pronunciation respelling="Re-quit′al " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Requital (-al), n. The act of requiting; also, that which requites; return, good or bad, for anything done; in a good sense, compensation; recompense; as, the requital of services; in a bad sense, retaliation, or punishment; as, the requital of evil deeds. No merit their aversion can remove, Nor ill requital can efface their love. --Waller" {
+    
+    sense definition="The act of requiting; also, that which requites; return, good or bad, for anything done; in a good sense, compensation; recompense; as, the requital of services; in a bad sense, retaliation, or punishment; as, the requital of evil deeds." {
+      
+      example sentence="""
+No merit their aversion can remove,
+ Nor ill requital can efface their love.
+""" {
+        citation source="Waller."
+      }
     }
-
   }
-
 }

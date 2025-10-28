@@ -1,43 +1,41 @@
 dictionary-entry headword="Corporal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cor\"po*ral" region="General American"
-
-  part-of-speech pos="pronoun" {
-    sense definition="Corporal (kr\"p[-o]*ral), n. [Corrupted fr. F. caporal, It. caporale, fr. capo head, chief, L. caput. See" {
+  
+  etymology "[Corrupted fr. F. caporal, It. caporale, fr. capo head, chief, L. caput. See Chief, and cf. Caporal.]"
+  pronunciation respelling="(kôr′pō̍-ral)" language="en" script="Latn"
+  pronunciation respelling="Cor′po-ral " language="en" script="Latn"
+  pronunciation respelling="Cor′po-ral" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A noncommissioned officer, next below a sergeant. In the United States army he is the lowest noncommissioned officer in a company of infantry. He places and relieves sentinels." {
+      
+      label type="domain" value="Naut."
     }
-
   }
-
-  phrase key="Chief" {
-    definition "and cf. .] A noncommissioned officer, next below a sergeant. In the United States army he is the lowest noncommissioned officer in a company of infantry. He places and relieves sentinels"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Belonging or relating to the body; bodily." {
+      
+      example sentence="Pillories and other corporal infections." {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="law"
+    }
+    
+    sense definition="Having a body or substance; not spiritual; material. In this sense now usually written corporeal." {
+      
+      example sentence="A corporal heaven . . . .where the stare are." {
+        citation source="Latimer."
+      }
+      
+      example sentence="""
+What seemed corporal melted
+ As breath into the wind.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Corporal's guard" {
-    definition "a detachment such as would be in charge of a corporal for guard duty, etc.; hence, derisively, a very small number of persons"
-  }
-
-  phrase key="Lance corporal" {
-    definition "an assistant corporal on private's pay. --Farrow"
-  }
-
-  phrase key="Ship's corporal" {
-    definition "a petty officer who assists the master at arms in his various duties. Corporal \\Cor\"po*ral\\ (kr\"p[-o]*ral), Corporale \\Cor`po*ra\"le\\ (-r?\"l?), n. [LL. corporale: cf. F. corporal. See"
-  }
-
-  phrase key="Corporal" {
-    definition "a.] A fine linen cloth, on which the sacred elements are consecrated in the eucharist, or with which they are covered; a communion cloth"
-  }
-
-  phrase key="Corporal oath" {
-    definition "a solemn oath; -- so called from the fact that it was the ancient usage for the party taking it to touch the corporal, or cloth that covered the consecrated elements. Corporal \\Cor\"po*ral\\, a. [L. corporalis, fr. corpus body. See"
-  }
-
-  phrase key="Corpse" {
-    definition "Belonging or relating to the body; bodily. --Shak. Pillories and other corporal infections. --Milton"
-    example "Past corporal toil."
-  }
-
-  phrase key="Corporal punishment" {
-    definition "Having a body or substance; not spiritual; material. In this sense now usually written corporeal. --Milton. A corporal heaven . . . .where the stare are. --Latimer. What seemed corporal melted As breath into the wind. --Shak. Syn: , , . Usage: Bodily is opposed to mental; as, bodily affections. Corporeal refers to the whole physical structure or nature, of the body; as, corporeal substance or frame. Corporal, as now used, refers more to punishment or some infliction; as, corporal punishment. To speak of corporeal punishment is an error. Bodily austerities; the corporeal mold"
-  }
-
 }

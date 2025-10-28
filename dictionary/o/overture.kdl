@@ -1,27 +1,34 @@
 dictionary-entry headword="Overture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="O\"ver*ture" region="General American"
-
-  etymology "OF. overture, F. ouverture, fr. OF. ovrir, F. ouvrir. See {Overt}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An opening or aperture; a recess; a recess; a chamber. [Obs.] --Spenser. ``The cave's inmost overture.'' --Chapman" {
+  
+  etymology "[OF. overture, F. ouverture, fr. OF. ovrir, F. ouvrir. See Overt.]"
+  pronunciation respelling="O′ver-ture" language="en" script="Latn"
+  pronunciation respelling="O′ver-ture" language="en" script="Latn"
+  
+  part-of-speech pos="unknown" {
+    
+    sense definition="An opening or aperture; a recess; a chamber." {
     }
-
-    sense definition="A proposal; an offer; a proposition formally submitted for consideration, acceptance, or rejection. --Barrow" {
-      example "The great overture of the gospel."
+    
+    sense definition="Disclosure; discovery; revelation." {
+      
+      example sentence="""
+It was he
+ That made the overture of thy treasons to us.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A composition, for a full orchestra, designed as an introduction to an oratorio, opera, or ballet, or as an independent piece; -- called in the latter case a . Overture \\O\"ver*ture\\, v. t. To make an overture to; as, to overture a religious body on some subject" {
-      label type="domain" value="Music"
-      cross-reference type="related term" target="concert overture"
+    
+    sense definition="A proposal; an offer; a proposition formally submitted for consideration, acceptance, or rejection." {
     }
-
+    
+    sense definition="A composition, for a full orchestra, designed as an introduction to an oratorio, opera, or ballet, or as an independent piece; – called in the latter case a concert overture." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Disclosure; discovery; revelation. [Obs.] It was he That made the overture of thy treasons to us. --Shak" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make an overture to; as, to overture a religious body on some subject." {
     }
-
   }
-
 }

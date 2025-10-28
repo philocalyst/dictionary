@@ -1,15 +1,45 @@
 dictionary-entry headword="Frolic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Frol\"ic" region="General American"
-
+  
+  etymology "[D. vroolijk; akin to G. frölich, fr. froh, OHG. frō, Dan. fro, OS. frāh, cf. Icel. frār swift; all perh. akin to Skr. pru to spring up.]"
+  pronunciation respelling="(frŏl′ĭk)" language="en" script="Latn"
+  pronunciation respelling="Frol′ic " language="en" script="Latn"
+  pronunciation respelling="Frol′ic" language="en" script="Latn"
+  pronunciation respelling="Frol′ic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A wild prank; a flight of levity, or of gayety and mirth. He would be at his frolic once again. --Roscommon" {
+    
+    sense definition="Full of levity; dancing, playing, or frisking about; full of pranks; frolicsome; gay; merry." {
+      
+      example sentence="The frolic wind that breathes the spring." {
+        citation source="Milton."
+      }
+      
+      example sentence="The gay, the frolic, and the loud." {
+        citation source="Waller."
+      }
     }
-
-    sense definition="A scene of gayety and mirth, as in lively play, or in dancing; a merrymaking. Frolic \\Frol\"ic\\, v. i. [imp. & p. p. ; p. pr. & vb. n. .] To play wild pranks; to play tricks of levity, mirth, and gayety; to indulge in frolicsome play; to sport. Hither, come hither, and frolic and play. --Tennyson" {
-      cross-reference type="related term" target="Frolicked"
-      cross-reference type="related term" target="Frolicking"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wild prank; a flight of levity, or of gayety and mirth." {
+      
+      example sentence="He would be at his frolic once again." {
+        citation source="Roscommon."
+      }
+    }
+    
+    sense definition="A scene of gayety and mirth, as in lively play, or in dancing; a merrymaking." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To play wild pranks; to play tricks of levity, mirth, and gayety; to indulge in frolicsome play; to sport." {
+      
+      example sentence="Hither, come hither, and frolic and play." {
+        citation source="Tennyson."
+      }
+    }
+  }
 }

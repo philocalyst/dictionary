@@ -1,67 +1,89 @@
 dictionary-entry headword="Cold" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="The relative absence of heat or warmth" {
-    }
-
-  }
-
+  
+  etymology "[OE. cold, cald, AS. cald, ceald; akin to OS. kald, D. koud, G. kalt, Icel. kaldr, Dan. kold, Sw. kall, Goth. kalds, L. gelu frost, gelare to freeze. Orig. p. p. of AS. calan to be cold, Icel. kala to freeze. Cf. Cool, adjective, Chill, noun]"
+  pronunciation respelling="(kōld)" language="en" script="Latn"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="The sensation produced by the escape of heat; chilliness or chillness. When she saw her lord prepared to part, A deadly cold ran shivering to her heart. --Dryden" {
+    
+    sense definition="Deprived of heat, or having a low temperature; not warm or hot; gelid; frigid." {
     }
-
-    sense definition="A morbid state of the animal system produced by exposure to cold or dampness; a catarrh" {
-      label type="domain" value="Medicine"
+    
+    sense definition="Lacking the sensation of warmth; suffering from the absence of heat; chilly; shivering; as, to be cold." {
     }
-
+    
+    sense definition="Not pungent or acrid." {
+    }
+    
+    sense definition="Wanting in ardor, intensity, warmth, zeal, or passion; spiritless; unconcerned; reserved." {
+      
+      example sentence="A cold and unconcerned spectator." {
+        citation source="T. Burnet."
+      }
+      
+      example sentence="No cold relation is a zealous citizen." {
+        citation source="Burke."
+      }
+    }
+    
+    sense definition="Unwelcome; disagreeable; unsatisfactory." {
+    }
+    
+    sense definition="Wanting in power to excite; dull; uninteresting." {
+      
+      example sentence="What a deal of cold business doth a man misspend the better part of life in!" {
+        citation source="B. Jonson."
+      }
+      
+      example sentence="The jest grows cold . . . when in comes on in a second scene." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Affecting the sense of smell (as of hunting dogs) but feebly; having lost its odor; as, a cold scent." {
+    }
+    
+    sense definition="Not sensitive; not acute." {
+      
+      example sentence="""
+Smell this business with a sense as cold
+ As is a dead man’s nose.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Distant; – said, in the game of hunting for some object, of a seeker remote from the thing concealed." {
+    }
+    
+    sense definition="Having a bluish effect. Cf. Warm, 8." {
+    }
   }
-
-  phrase key="Cold sore" {
-    definition "a vesicular eruption appearing about the mouth as the result of a cold, or in the course of any disease attended with fever. Cold \\Cold\\ (kld), a. [Compar. (-[~e]r); superl"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The relative absence of heat or warmth." {
+    }
+    
+    sense definition="The sensation produced by the escape of heat; chilliness or chillness." {
+      
+      example sentence="""
+When she saw her lord prepared to part,
+ A deadly cold ran shivering to her heart.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A morbid state of the animal system produced by exposure to cold or dampness; a catarrh." {
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Coldest" {
-    definition "] [OE. cold, cald, AS. cald, ceald; akin to OS. kald, D. koud, G. kalt, Icel. kaldr, Dan. kold, Sw. kall, Goth. kalds, L. gelu frost, gelare to freeze. Orig. p. p. of AS. calan to be cold, Icel. kala to freeze. Cf. , a"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become cold." {
+    }
   }
-
-  phrase key="Chill" {
-    definition "Deprived of heat, or having a low temperature; not warm or hot; gelid; frigid. --Milton"
-    example "The snowy top of cold Olympis."
-  }
-
-  phrase key="Cold abscess" {
-    definition "See under"
-  }
-
-  phrase key="Cold blast" {
-    definition "See under , n., 2"
-  }
-
-  phrase key="Cold blood" {
-    definition "See under , n., 8"
-  }
-
-  phrase key="Cold chill" {
-    definition "an ague fit. --Wright"
-  }
-
-  phrase key="Cold chisel" {
-    definition "a chisel of peculiar strength and hardness, for cutting cold metal. --Weale"
-  }
-
-  phrase key="Cold cream" {
-    definition "See under"
-  }
-
-  phrase key="Cold slaw" {
-    definition "See"
-  }
-
-  phrase key="In cold blood" {
-    definition "without excitement or passion; deliberately. He was slain in cold blood after the fight was over. --Sir W. Scott"
-  }
-
-  phrase key="To give one the cold shoulder" {
-    definition "to treat one with neglect. Syn: Gelid; bleak; frigid; chill; indifferent; unconcerned; passionless; reserved; unfeeling; stoical. Cold \\Cold\\, v. i. To become cold. --Chaucer"
-  }
-
 }

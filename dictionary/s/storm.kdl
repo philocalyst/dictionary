@@ -1,48 +1,91 @@
 dictionary-entry headword="Storm" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. storm; akin to D. storm, G. sturm, Icel. stormr; and perhaps to Gr. � assault, onset, Skr. s� to flow, to hasten, or perhaps to L. sternere to strew, prostrate (cf. Stratum). √166.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Storm , n" {
+    
+    sense definition="A violent disturbance of the atmosphere, attended by wind, rain, snow, hail, or thunder and lightning; hence, often, a heavy fall of rain, snow, or hail, whether accompanied with wind or not." {
+      
+      example sentence="""
+We hear this fearful tempest sing,
+ Yet seek no shelter to avoid the storm.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A violent agitation of human society; a civil, political, or domestic commotion; sedition, insurrection, or war; violent outbreak; clamor; tumult." {
+      
+      example sentence="I will stir up in England some black storm." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Her sister
+ Began to scold and raise up such a storm.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A heavy shower or fall, any adverse outburst of tumultuous force; violence." {
+      
+      example sentence="A brave man struggling in the storms of fate." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A violent assault on a fortified place; a furious attempt of troops to enter and take a fortified place by scaling the walls, forcing the gates, or the like." {
+      
+      example sentence="""
+Storms beat, and rolls the main;
+ O! beat those storms, and roll the seas, in vain.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+What at first was called a gust, the same
+ Hath now a storm’s, anon a tempest's name.
+""" {
+        citation source="Donne."
+      }
+      
+      label type="domain" value="Meteor."
+      
+      label type="domain" value="Meteor."
+      
+      label type="domain" value="Meteorol."
+      
+      label type="domain" value="Arch."
+      
+      label type="domain" value="Meteorol."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Anticyclonic storm" {
-    definition "a storm characterized by a central area of high atmospheric pressure, and having a system of winds blowing spirally outward in a direction contrary to that cyclonic storms. It is attended by low temperature, dry air, infrequent precipitation, and often by clear sky. Called also"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To assault; to attack, and attempt to take, by scaling walls, forcing gates, breaches, or the like; as, to storm a fortified town." {
+    }
   }
-
-  phrase key="anticyclone" {
-    definition "When attended by high winds, snow, and freezing temperatures such storms have various local names, as , , , , etc"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To raise a tempest." {
+    }
+    
+    sense definition="To blow with violence; also, to rain, hail, snow, or the like, usually in a violent manner, or with high wind; – used impersonally; as, it storms." {
+    }
+    
+    sense definition="To rage; to be in a violent passion; to fume." {
+      
+      example sentence="The master storms, the lady scolds." {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="Cyclonic storm" {
-    definition "A cyclone, or low-area storm. See"
-  }
-
-  phrase key="Cyclone" {
-    definition "To raise a tempest. --Spenser"
-  }
-
-  phrase key="Storming" {
-    definition "] To assault; to attack, and attempt to take, by scaling walls, forcing gates, breaches, or the like; as, to storm a fortified town. Storm \\Storm\\, n. [AS. storm; akin to D. storm, G. sturm, Icel. stormr; and perhaps to Gr. ? assault, onset, Skr. s? to flow, to hasten, or perhaps to L. sternere to strew, prostrate (cf"
-  }
-
-  phrase key="Stratum" {
-    definition "A violent disturbance of the atmosphere, attended by wind, rain, snow, hail, or thunder and lightning; hence, often, a heavy fall of rain, snow, or hail, whether accompanied with wind or not. We hear this fearful tempest sing, Yet seek no shelter to avoid the storm. --Shak"
-  }
-
-  phrase key="Magnetic storm" {
-    definition "See under"
-  }
-
-  phrase key="Storm-and-stress period" {
-    definition "a designation given to the literary agitation and revolutionary development in Germany under the lead of Goethe and Schiller in the latter part of the 18th century"
-  }
-
-  phrase key="Storm center" {
-    definition "the center of the area covered by a storm, especially by a storm of large extent"
-  }
-
-  phrase key="Storm door" {
-    definition "an extra outside door to prevent the entrance of wind, cold, rain, etc.; -- usually removed in summer"
-  }
-
 }

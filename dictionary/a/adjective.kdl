@@ -1,26 +1,39 @@
 dictionary-entry headword="Adjective" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad\"jec*tive" region="General American"
-
-  etymology "imp. & p. p. {Adjectived}; p. pr. & vb. n. {Adjectiving}."
-
-  part-of-speech pos="verb" {
-    sense definition="Adjective , v. t. To make an adjective of; to form or change into an adjective. [R.] Language has as much occasion to adjective the distinct signification of the verb, and to adjective also the mood, as it has to adjective time. It has . . . adjectived all three. --Tooke. Adjective \\Ad\"jec*tive\\ ([a^]d\"j[e^]k*t[i^]v), a. [See" {
+  
+  etymology "[See Adjective, noun]"
+  pronunciation respelling="(ăd′jĕk-tĭv)" language="en" script="Latn"
+  pronunciation respelling="Ad′jec-tive " language="en" script="Latn"
+  pronunciation respelling="Ad′jec-tive" language="en" script="Latn"
+  pronunciation respelling="Ad′jec-tive" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Added to a substantive as an attribute; of the nature of an adjunct; as, an adjective word or sentence." {
     }
-
+    
+    sense definition="Not standing by itself; dependent." {
+    }
+    
+    sense definition="Relating to procedure." {
+    }
   }
-
-  phrase key="Adjective" {
-    definition "Added to a substantive as an attribute; of the nature of an adjunct; as, an adjective word or sentence"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A word used with a noun, or substantive, to express a quality of the thing named, or something attributed to it, or to limit or define it, or to specify or describe a thing, as distinct from something else. Thus, in phrase, “a wise ruler,” wise is the adjective, expressing a property of ruler." {
+    }
+    
+    sense definition="A dependent; an accessory." {
+    }
   }
-
-  phrase key="Adjective color" {
-    definition "Relating to procedure. --Macaulay. Adjective \\Ad\"jec*tive\\, n. [L. adjectivum (sc. nomen), neut. of adjectivus that is added, fr. adjicere: cf. F. adjectif. See"
-    example "The whole English law, substantive and adjective."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make an adjective of; to form or change into an adjective." {
+      
+      example sentence="Language has as much occasion to adjective the distinct signification of the verb, and to adjective also the mood, as it has to adjective time. It has . . . adjectived all three." {
+        citation source="Tooke."
+      }
+    }
   }
-
-  phrase key="Adject" {
-    definition "A word used with a noun, or substantive, to express a quality of the thing named, or something attributed to it, or to limit or define it, or to specify or describe a thing, as distinct from something else. Thus, in phrase, wise is the adjective, expressing a property of ruler"
-    example "a wise ruler,"
-  }
-
 }

@@ -1,16 +1,23 @@
 dictionary-entry headword="Stoke" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. stoken, fr. D. stoken, fr. stok a stick (cf. OF. estoquier to thrust, stab; of Teutonic origin, and akin to D. stok). See {Stock}."
-
-  part-of-speech pos="noun" {
-    sense definition="To stick; to thrust; to stab. [Obs.] Nor short sword for to stoke, with point biting. --Chaucer" {
+  
+  etymology "[OE. stoken, fr. D. stoken, fr. stok a stick (cf. OF. estoquier to thrust, stab; of Teutonic origin, and akin to D. stok). See Stock.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To stick; to thrust; to stab." {
+      
+      example sentence="Nor short sword for to stoke, with point biting." {
+        citation source="Chaucer."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To poke or stir up, as a fire; hence, to tend, as the fire of a furnace, boiler, etc. Stoke \\Stoke\\, v. i. To poke or stir up a fire; hence, to tend the fires of furnaces, steamers, etc" {
+    
+    sense definition="To poke or stir up, as a fire; hence, to tend, as the fire of a furnace, boiler, etc." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To poke or stir up a fire; hence, to tend the fires of furnaces, steamers, etc." {
+    }
+  }
 }

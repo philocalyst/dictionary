@@ -1,29 +1,38 @@
 dictionary-entry headword="Augment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Aug*ment\"" region="General American"
-
-  etymology "imp. & p. p. {Augmented}; p. pr. & vb. n. {Augmenting}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To enlarge or increase in size, amount, or degree; to swell; to make bigger; as, to augment an army by re[\"e]forcements; rain augments a stream; impatience augments an evil. But their spite still serves His glory to augment. --Milton" {
+  
+  etymology "[L. augmentare, fr. augmentum an increase, fr. augere to increase; perh. akin to Gr. �, �, E. wax, v., and eke, v.: cf. F. augmenter.]"
+  pronunciation respelling="Aug-ment′" language="en" script="Latn"
+  pronunciation respelling="Aug-ment′" language="en" script="Latn"
+  pronunciation respelling="Aug′ment" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To enlarge or increase in size, amount, or degree; to swell; to make bigger; as, to augment an army by reëforcements; rain augments a stream; impatience augments an evil." {
+      
+      example sentence="""
+But their spite still serves
+ His glory to augment.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A vowel prefixed, or a lengthening of the initial vowel, to mark past time, as in Greek and Sanskrit verbs. Note: In Greek, the syllabic augment is a prefixed ?, forming an intial syllable; the temporal augment is an increase of the quantity (time) of an initial vowel, as by changing ? to ?" {
-      label type="domain" value="Gram"
+    
+    sense definition="To add an augment to." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To add an augment to. Augment \\Aug*ment\"\\, v. i. To increase; to grow larger, stronger, or more intense; as, a stream augments by rain. Augment \\Aug\"ment\\, n. [L. augmentum: cf. F. augment.]" {
-      label type="domain" value="Gram"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To increase; to grow larger, stronger, or more intense; as, a stream augments by rain." {
     }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Enlargement by addition; increase" {
+    
+    sense definition="Enlargement by addition; increase." {
     }
-
+    
+    sense definition="A vowel prefixed, or a lengthening of the initial vowel, to mark past time, as in Greek and Sanskrit verbs." {
+    }
   }
-
 }

@@ -1,15 +1,39 @@
 dictionary-entry headword="Conspiracy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*spir\"a*cy" region="General American"
-
+  
+  etymology "[See Conspiration.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Con-spir′a-cy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Conspiracy , n.; pl. . [See" {
-      cross-reference type="related term" target="Conspiracies"
+    
+    sense definition="A combination of people for an evil purpose; an agreement, between two or more persons, to commit a crime in concert, as treason; a plot." {
+      
+      example sentence="""
+When shapen was all his conspiracy
+ From point to point.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="They made a conspiracy against [Amaziah]." {
+        citation source="2 Kings xiv. 19."
+      }
+      
+      example sentence="I had forgot that foul conspiracy"
+      
+      example sentence="Of the beast Caliban and his confederates." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A concurrence or general tendency, as of circumstances, to one event, as if by agreement." {
+      
+      example sentence="A conspiracy in all heavenly and earthly things." {
+        citation source="Sir P. Sidney."
+      }
+    }
+    
+    sense definition="An agreement, manifesting itself in words or deeds, by which two or more persons confederate to do an unlawful act, or to use unlawful to do an act which is lawful; confederacy." {
+    }
   }
-
-  phrase key="Conspiration" {
-    definition "A combination of men for an evil purpose; an agreement, between two or more persons, to commit a crime in concert, as treason; a plot. When shapen was all his conspiracy From point to point. --Chaucer. They made a conspiracy against . --2 Kings xiv. 19. I had forgot that foul conspiracy Of the beast Caliban and his confederates. --Shak"
-  }
-
 }

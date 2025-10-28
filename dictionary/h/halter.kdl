@@ -1,14 +1,41 @@
 dictionary-entry headword="Halter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hal\"ter" region="General American"
-
-  etymology "imp. & p. p. {Haltered}; p. pr. & vb. n. {Haltering}."
-
-  part-of-speech pos="verb" {
-    sense definition="Halter , v. t. To tie by the neck with a rope, strap, or halter; to put a halter on; to subject to a hangman's halter. --Shak. Halter \\Halt\"er\\, n. One who halts or limps; a cripple. Halter \\Hal\"ter\\, n. [OE. halter, helter, helfter, AS. h[ae]lftre; akin to G. halfter, D. halfter, halster, and also to E. helve. See .] A strong strap or cord. Especially: A rope or strap, with or without a headstall, for leading or tying a horse. (b) A rope for hanging malefactors; a noose. --Shak. No man e'er felt the halter draw With good opinion of the law. --Trumbull" {
-      example "A haltered neck."
-      cross-reference type="related term" target="Helve"
+  
+  etymology "[OE. halter, helter, helfter, AS. hælftre; akin to G. halfter, D. halfter, halster, and also to E. helve. See Helve.]"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  pronunciation respelling="(ha̤l′tẽr)" language="en" script="Latn"
+  pronunciation respelling="(-tẽrd)" language="en" script="Latn"
+  pronunciation respelling="Halt′er " language="en" script="Latn"
+  pronunciation respelling="Hal′ter " language="en" script="Latn"
+  pronunciation respelling="Hal′ter" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who halts or limps; a cripple." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A strong strap or cord." {
+    }
+    
+    sense definition="A rope or strap, with or without a headstall, for leading or tying a horse." {
+    }
+    
+    sense definition="A rope for hanging malefactors; a noose." {
+      
+      example sentence="""
+No man e’er felt the halter draw
+ With good opinion of the law.
+""" {
+        citation source="Trumbull."
+      }
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To tie by the neck with a rope, strap, or halter; to put a halter on; to subject to a hangman's halter." {
+    }
+  }
 }

@@ -1,21 +1,25 @@
 dictionary-entry headword="Ravishment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rav\"ish*ment" region="General American"
-
-  etymology "F. ravissement. See {Ravish}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of carrying away by force or against consent; abduction; as, the ravishment of children from their parents, or a ward from his guardian, or of a wife from her husband. --Blackstone" {
-    }
-
-    sense definition="The act of ravishing a woman; rape" {
-    }
-
-  }
-
+  
+  etymology "[F. ravissement. See Ravish.]"
+  pronunciation respelling="(-ment)" language="en" script="Latn"
+  pronunciation respelling="Rav′ish-ment " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The state of being ravished; rapture; transport of delight; ecstasy. --Spencer. In whose sight all things joy, with ravishment Attracted by thy beauty still to gaze. --Milton" {
+    
+    sense definition="The act of carrying away by force or against consent; abduction; as, the ravishment of children from their parents, of a ward from his guardian, or of a wife from her husband." {
     }
-
+    
+    sense definition="The state of being ravished; rapture; transport of delight; ecstasy." {
+      
+      example sentence="""
+In whose sight all things joy, with ravishment
+ Attracted by thy beauty still to gaze.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The act of ravishing a woman; rape." {
+    }
   }
-
 }

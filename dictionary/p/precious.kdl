@@ -1,23 +1,33 @@
 dictionary-entry headword="Precious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pre\"cious" region="General American"
-
+  
+  etymology "[OF. precious, precius, precios, F. précieux, L. pretiosus, fr. pretium price, worth, value. See Price.]"
+  pronunciation respelling="Pre′cious" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Precious , a. Particular; fastidious; overnice; overrefined. Cf" {
+    
+    sense definition="Of great price; costly; as, a precious stone." {
     }
-
+    
+    sense definition="Of great value or worth; very valuable; highly esteemed; dear; beloved; as, precious recollections." {
+      
+      example sentence="She is more precious than rules." {
+        citation source="Prov. iii. 15."
+      }
+      
+      example sentence="Many things which are most precious are neglected only because the value of them lieth hid." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="Particular; fastidious; overnice; overrefined. Cf. Précieuse, Preciosity." {
+      
+      example sentence="Lest that precious folk be with me wroth." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Elaborate embroidery of precious language." {
+        citation source="Saintsbury."
+      }
+    }
   }
-
-  phrase key="Pr['e]cieuse" {
-    definition "Of great price; costly; as, a precious stone. --Milton"
-    example "The precious bane."
-  }
-
-  phrase key="Precious metals" {
-    definition "the uncommon and highly valuable metals, esp. gold and silver"
-  }
-
-  phrase key="Precious stones" {
-    definition "gems; jewels"
-  }
-
 }

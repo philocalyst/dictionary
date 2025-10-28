@@ -1,32 +1,33 @@
 dictionary-entry headword="Optical" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Op\"tic" region="General American"
-
+  
+  etymology "[F. optique, Gr. ὀπτικός; akin to ὄψισ sight, ὄπωπα I have seen, ὄψομαι I shall see, and to ὄσσε the two eyes, ὄψ face, L. oculus eye. See Ocular, Eye, and cf. Canopy, Ophthalmia.]"
+  pronunciation respelling="(ŏp′tĭk)" language="en" script="Latn"
+  pronunciation respelling="(ŏp′tĭ-kal)" language="en" script="Latn"
+  pronunciation respelling="Op′tic " language="en" script="Latn"
+  pronunciation respelling="Op′tic-al " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Optic , Optical \\Op\"tic*al\\, a. [F. optique, Gr. ?; akin to ? sight, ? I have seen, ? I shall see, and to ? the two eyes, ? face, L. oculus eye. See , , and cf" {
-      cross-reference type="related term" target="Ocular"
-      cross-reference type="related term" target="Eye"
+    
+    sense definition="Of, pertaining to, or using vision or sight; as, optical illusions." {
+      
+      example sentence="""
+The moon, whose orb
+ Through optic glass the Tuscan artist views.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Of or pertaining to the eye; ocular; as, the optic nerves (the first pair of cranial nerves) which are distributed to the retina; the optic (or optical) axis of the eye. See Illust. of Brain, and Eye." {
+    }
+    
+    sense definition="Relating to the science of optics or to devices designed to assist vision; as, optical works; optical equipment." {
+      
+      label type="domain" value="Opt."
+      
+      label type="domain" value="Opt."
+      
+      label type="domain" value="Opt."
+    }
   }
-
-  phrase key="Canopy" {
-    definition "Of or pertaining to vision or sight. The moon, whose orb Through optic glass the Tuscan artist views. --Milton"
-  }
-
-  phrase key="Optic angle" {
-    definition "the angle included between the optic axes of the two eyes when directed to the same point; -- sometimes called"
-  }
-
-  phrase key="Optic axis" {
-    definition "A line drawn through the center of the eye perpendicular to its anterior and posterior surfaces. In a normal eye it is in the direction of the optic axis that objects are most distinctly seen. (b) The line in a doubly refracting crystal, in the direction of which no double refraction occurs. A uniaxial crystal has one such line, a biaxial crystal has two"
-  }
-
-  phrase key="Optical circle" {
-    definition "a graduated circle used for the measurement of angles in optical experiments"
-  }
-
-  phrase key="Optical square" {
-    definition "a surveyor's instrument with reflectors for laying off right angles"
-  }
-
 }

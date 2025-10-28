@@ -1,25 +1,22 @@
 dictionary-entry headword="Industry" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"dus*try" region="General American"
-
-  etymology "L. industria, cf. industrius diligent; of uncertain origin: cf. F. industrie."
-
+  
+  etymology "[L. industria, cf. industrius diligent; of uncertain origin: cf. F. industrie.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="In′dus-try" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Habitual diligence in any employment or pursuit, either bodily or mental; steady attention to business; assiduity; -- opposed to and ; as, industry pays debts, while idleness or despair will increase them. We are more industrious than our forefathers, because in the present times the funds destined for the maintenance of industry are much greater in proportion to those which are likely to be employed in the maintenance of idleness, than they were two or three centuries ago. --A. Smith" {
-      cross-reference type="related term" target="sloth"
-      cross-reference type="related term" target="idleness"
+    
+    sense definition="Habitual diligence in any employment or pursuit, either bodily or mental; steady attention to business; assiduity; – opposed to sloth and idleness; as, industry pays debts, while idleness or despair will increase them." {
+      
+      example sentence="We are more industrious than our forefathers, because in the present times the funds destined for the maintenance of industry are much greater in proportion to those which are likely to be employed in the maintenance of idleness, than they were two or three centuries ago." {
+        citation source="A. Smith."
+      }
     }
-
+    
+    sense definition="Any department or branch of art, occupation, or business; especially, one which employs much labor and capital and is a distinct branch of trade; as, the sugar industry; the iron industry; the cotton industry." {
+    }
+    
+    sense definition="Human exertion of any kind employed for the creation of value, and regarded by some as a species of capital or wealth; labor." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Any department or branch of art, occupation, or business; especially, one which employs much labor and capital and is a distinct branch of trade; as, the sugar industry; the iron industry; the cotton industry" {
-    }
-
-    sense definition="Human exertion of any kind employed for the creation of value, and regarded by some as a species of capital or wealth; labor. Syn: Diligence; assiduity; perseverance; activity; laboriousness; attention. See" {
-      label type="domain" value="Polit. Econ"
-      cross-reference type="related term" target="Diligence"
-    }
-
-  }
-
 }

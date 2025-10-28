@@ -1,31 +1,33 @@
 dictionary-entry headword="Ladder" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lad\"der" region="General American"
-
-  etymology "OE. laddre, AS. hl?der, hl?dder; akin to OFries. hladder, OHG. leitara, G. leiter, and from the root of E. lean, v. (?). See {Lean}, v. i., and cf. {Climax}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A frame usually portable, of wood, metal, or rope, for ascent and descent, consisting of two side pieces to which are fastened cross strips or rounds forming steps. Some the engines play, And some, more bold, mount ladders to the fire. --Dryden" {
+  
+  etymology "[OE. laddre, AS. hlǣder, hlǣdder; akin to OFries. hladder, OHG. leitara, G. leiter, and from the root of E. lean, v. √40. See Lean, intransitive verb, and cf. Climax.]"
+  pronunciation respelling="(lăd′dẽr)" language="en" script="Latn"
+  pronunciation respelling="Lad′der " language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A frame usually portable, of wood, metal, or rope, for ascent and descent, consisting of two side pieces to which are fastened cross strips or rounds forming steps." {
+      
+      example sentence="""
+Some the engines play,
+ And some, more bold, mount ladders to the fire.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="That which resembles a ladder in form or use; hence, that by means of which one attains to eminence. Lowliness is young ambition's ladder. --Shak" {
+    
+    sense definition="That which resembles a ladder in form or use;" {
     }
-
+    
+    sense definition="that by means of which one attains to eminence; as, to climb the corporate ladder." {
+      
+      example sentence="Lowliness is young ambition’s ladder." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Fish ladder" {
-    definition "See under"
-  }
-
-  phrase key="Ladder beetle" {
-    definition "an American leaf beetle (). The elytra are silvery white, striped and spotted with green; the under wings are rose-colored. It feeds upon the linden tree"
-  }
-
-  phrase key="Ladder handle" {
-    definition "an iron rail at the side of a vertical fixed ladder, to grasp with the hand in climbing"
-  }
-
-  phrase key="Ladder shell" {
-    definition "a spiral marine shell of the genus Scalaria. See"
-  }
-
 }

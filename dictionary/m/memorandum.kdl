@@ -1,19 +1,23 @@
 dictionary-entry headword="Memorandum" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mem`o*ran\"dum" region="General American"
-
+  
+  etymology "[L., something to be remembered, neut. of memorandus, fut. pass. p. of memorare. See Memorable.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Memˊo-ran′dum" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Memorandum , n.; pl. E. , L" {
-      cross-reference type="related term" target="Memorandums"
+    
+    sense definition="A record of something which it is desired to remember; a note to help the memory." {
+      
+      example sentence="I . . . entered a memorandum in my pocketbook." {
+        citation source="Guardian."
+      }
+      
+      example sentence="I wish you would, as opportunity offers, make memorandums of the regulations of the academies." {
+        citation source="Sir J. Reynolds."
+      }
     }
-
+    
+    sense definition="A brief or informal note in writing of some transaction, or an outline of an intended instrument; an instrument drawn up in a brief and compendious form." {
+    }
   }
-
-  phrase key="Memoranda" {
-    definition "A record of something which it is desired to remember; a note to help the memory. I . . . entered a memorandum in my pocketbook. --Guardian. I wish you would, as opportunity offers, make memorandums of the regulations of the academies. --Sir J. Reynolds"
-  }
-
-  phrase key="Memorandum check" {
-    definition "a check given as an acknowledgment of indebtedness, but with the understanding that it will not be presented at bank unless the maker fails to take it up on the day the debt becomes due. It usually has Mem. written on its face"
-  }
-
 }

@@ -1,19 +1,23 @@
 dictionary-entry headword="Frith" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. firth, Icel. fj[\"o"
-
+  
+  etymology "[OE. firth, Icel. fjörðr; akin to Sw. fjärd, Dan. fiord, E. ford. √78. See Ford, noun, and cf. Firth, Fiord, Fret a frith, Port a harbor.]"
+  pronunciation respelling="(frĭth)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A narrow arm of the sea; an estuary; the opening of a river into the sea; as, the Frith of Forth. Also called firth." {
+    }
+    
+    sense definition="A kind of weir for catching fish." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A narrow arm of the sea; an estuary; the opening of a river into the sea; as, the Frith of Forth" {
-      label type="domain" value="Geog"
+    
+    sense definition="A forest; a woody place." {
     }
-
-    sense definition="A kind of weir for catching fish. [Eng.] --Carew. Frith \\Frith\\, n. [OE. frith peace, protection, land inclosed for hunting, park, forest, AS. fri? peace; akin to freno? peace, protection, asylum, G. friede peace, Icel. fri?r, and from the root of E. free, friend. See , a., and cf" {
-      cross-reference type="related term" target="Free"
+    
+    sense definition="A small field taken out of a common, by inclosing it; an inclosure." {
     }
-
   }
-
-  phrase key="Affray" {
-    definition "A forest; a woody place. --Drayton"
-  }
-
 }

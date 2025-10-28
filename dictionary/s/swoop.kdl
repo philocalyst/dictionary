@@ -1,17 +1,40 @@
 dictionary-entry headword="Swoop" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Swoop , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Swooped"
+  
+  etymology "[OE. swopen, usually, to sweep, As. swāpan to sweep, to rush; akin to G. schweifen to rove, to ramble, to curve, OHG. sweifan to whirl, Icel. sveipa to sweep; also to AS. swīfan to move quickly. Cf. Sweep, Swift, adjective & noun, Swipe, Swivel.]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To fall on at once and seize; to catch while on the wing; as, a hawk swoops a chicken." {
     }
-
+    
+    sense definition="To seize; to catch up; to take with a sweep." {
+      
+      example sentence="And now at last you came to swoop it all." {
+        citation source="Dryden."
+      }
+      
+      example sentence="The grazing ox which swoops it [the medicinal herb] in with the common grass." {
+        citation source="Glanvill."
+      }
+    }
   }
-
-  phrase key="Swooping" {
-    definition "] pan to sweep, to rush; akin to G. schweifen to rove, to ramble, to curve, OHG. sweifan to whirl, Icel. sveipa to sweep; also to AS. sw[=i]fan to move quickly. Cf. , , a. & n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To descend with closed wings from a height upon prey, as a hawk; to stoop." {
+    }
+    
+    sense definition="To pass with pomp; to sweep." {
+    }
   }
-
-  phrase key="Swipe" {
-    definition "To fall on at once and seize; to catch while on the wing; as, a hawk swoops a chicken"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A falling on and seizing, as the prey of a rapacious bird; the act of swooping." {
+      
+      example sentence="The eagle fell, . . . and carried away a whole litter of cubs at a swoop." {
+        citation source="L’Estrange."
+      }
+    }
   }
-
 }

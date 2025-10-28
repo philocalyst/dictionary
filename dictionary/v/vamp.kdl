@@ -1,14 +1,28 @@
 dictionary-entry headword="Vamp" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Vamp , v. i. To advance; to travel. Vamp \\Vamp\\, n. [OE. vampe, vaumpe, vauntpe, F. avantpied the forefoot, vamp; anat before, fore + pied foot, L. pes. See" {
+  
+  etymology "[OE. vampe, vaumpe, vauntpe, F. avantpied the forefoot, vamp; avant before, fore + pied foot, L. pes. See Advance, Van of an army, and Foot.]"
+  pronunciation respelling="(vămp)" language="en" script="Latn"
+  pronunciation respelling="(?; 215)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To advance; to travel." {
     }
-
   }
-
-  phrase key="Advance" {
-    definition "The part of a boot or shoe above the sole and welt, and in front of the ankle seam; an upper"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The part of a boot or shoe above the sole and welt, and in front of the ankle seam; an upper." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To provide, as a shoe, with new upper leather; hence, to to piece, as any old thing, with a new part; to repair; to patch; – often followed by up." {
+      
+      example sentence="I had never much hopes of your vamped play." {
+        citation source="Swift."
+      }
+    }
+  }
 }

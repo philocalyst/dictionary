@@ -1,26 +1,44 @@
 dictionary-entry headword="Contradiction" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con`tra*dic\"tion" region="General American"
-
-  etymology "L. contradictio answer, objection: cf. F. contradiction."
-
-  part-of-speech pos="adjective" {
-    sense definition="An assertion of the contrary to what has been said or affirmed; denial of the truth of a statement or assertion; contrary declaration; gainsaying. His fair demands Shall be accomplished without contradiction. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[L. contradictio answer, objection: cf. F. contradiction.]"
+  pronunciation respelling="Conˊtra-dic′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Direct opposition or repugnancy; inconsistency; incongruity or contrariety; one who, or that which, is inconsistent. can be make deathless death? That were to make Strange contradiction. --Milton. We state our experience and then we come to a manly resolution of acting in contradiction to it. --Burke. Both parts of a contradiction can not possibly be true. --Hobbes. Of contradictions infinite the slave. --Wordsworth" {
+    
+    sense definition="An assertion of the contrary to what has been said or affirmed; denial of the truth of a statement or assertion; contrary declaration; gainsaying." {
+      
+      example sentence="""
+His fair demands
+ Shall be accomplished without contradiction.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Direct opposition or repugnancy; inconsistency; incongruity or contrariety; one who, or that which, is inconsistent." {
+      
+      example sentence="""
+can he make deathless death? That were to make
+ Strange contradiction.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="We state our experience and then we come to a manly resolution of acting in contradiction to it." {
+        citation source="Burke."
+      }
+      
+      example sentence="Both parts of a contradiction can not possibly be true." {
+        citation source="Hobbes."
+      }
+      
+      example sentence="Of contradictions infinite the slave." {
+        citation source="Wordsworth."
+      }
+      
+      label type="domain" value="Logic"
+      
+      usage-note "It develops itself in three specific forms which have been called the “Three Logical Axioms.” First, “A is A.” Second, “A is not Not-A” Third, “Everything is either A or Not-A.”"
+    }
   }
-
-  phrase key="Principle of contradiction" {
-    definition "the axiom or law of thought that a thing cannot be and not be at the same time, or a thing must either be or not be, or the same attribute can not at the same time be affirmed and and denied of the same subject. Note: It develops itself in three specific forms which have been called the First, Second, Third"
-    example "Three Logical Axioms."
-    example "A is A."
-    example "A is not Not-A"
-    example "Everything is either A or Not-A."
-  }
-
 }

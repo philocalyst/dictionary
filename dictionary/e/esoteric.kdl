@@ -1,11 +1,29 @@
 dictionary-entry headword="Esoteric" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Es`o*ter\"ic" region="General American"
-
+  
+  etymology "[Gr. ἐσωτερικός, fr. ἐσώτεροσ inner, interior, comp. fr. ἔσω in, within, fr. ἐς, εἰς, into, fr. ἐν in. See In.]"
+  pronunciation respelling="(ĕsˊō̍-tĕ′ĭk)" language="en" script="Latn"
+  pronunciation respelling="Esˊo-ter′ic " language="en" script="Latn"
+  pronunciation respelling="Esˊo-ter′ic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Esoteric , a. Marked by secrecy or privacy; private; select; confidential; as, an esoteric purpose; an esoteric meeting. Esoteric \\Es`o*ter\"ic\\, n. An esoteric doctrine or treatise; esoteric philosophy; esoterics. (b) One who believes, or is an initiate, in esoteric doctrines or rites. Esoteric \\Es`o*ter\"ic\\ (s`[-o]*t[e^]\"[i^]k), a. [Gr. 'eswteriko`s, fr. 'esw`teros inner, interior, comp. fr. 'e`sw in, within, fr. 'es, e'is, into, fr. 'en in. See .] Designed for, and understood by, the specially initiated alone; not communicated, or not intelligible, to the general body of followers; private; interior; acroamatic; -- said of the private and more recondite instructions and doctrines of philosophers. Opposed to exoteric. Enough if every age produce two or three critics of this esoteric class, with here and there a reader to understand them. --De Quincey" {
-      label type="domain" value="Philos"
+    
+    sense definition="Designed for, and understood by, the specially initiated alone; not communicated, or not intelligible, to the general body of followers; private; interior; acroamatic; – said of discussions of technical topics and of the private and more recondite instructions and doctrines of philosophers. Opposed to exoteric." {
+      
+      example sentence="Enough if every age produce two or three critics of this esoteric class, with here and there a reader to understand them." {
+        citation source="De Quincey."
+      }
     }
-
+    
+    sense definition="Marked by secrecy or privacy; private; select; confidential; as, an esoteric purpose; an esoteric meeting." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An esoteric doctrine or treatise; esoteric philosophy; esoterics." {
+    }
+    
+    sense definition="One who believes, or is an initiate, in esoteric doctrines or rites." {
+    }
+  }
 }

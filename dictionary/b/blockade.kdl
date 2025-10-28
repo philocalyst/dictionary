@@ -1,23 +1,32 @@
 dictionary-entry headword="Blockade" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Block*ade\"" region="General American"
-
-  etymology "Cf. It. bloccata. See {Block}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="The shutting up of a place by troops or ships, with the purpose of preventing ingress or egress, or the reception of supplies; as, the blockade of the ports of an enemy. Note: Blockade is now usually applied to an investment with ships or vessels, while siege is used of an investment by land forces. To constitute a blockade, the investing power must be able to apply its force to every point of practicable access, so as to render it dangerous to attempt to enter; and there is no blockade of that port where its force can not be brought to bear. --Kent" {
+  
+  etymology "[Cf. It. bloccata. See Block, transitive verb ]"
+  pronunciation respelling="Block-ade′" language="en" script="Latn"
+  pronunciation respelling="Block-ade′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The shutting up of a place by troops or ships, with the purpose of preventing ingress or egress, or the reception of supplies; as, the blockade of the ports of an enemy." {
     }
-
+    
+    sense definition="An obstruction to passage." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="An obstruction to passage" {
+    
+    sense definition="Hence, to shut in so as to prevent egress." {
+      
+      example sentence="Till storm and driving ice blockade him there." {
+        citation source="Wordsworth."
+      }
     }
-
+    
+    sense definition="To obstruct entrance to or egress from." {
+      
+      example sentence="Huge bales of British cloth blockade the door." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="To raise a blockade" {
-    definition "To shut up, as a town or fortress, by investing it with troops or vessels or war for the purpose of preventing ingress or egress, or the introduction of supplies. See note under , n. --Gilpin"
-    example "Blockaded the place by sea."
-  }
-
 }

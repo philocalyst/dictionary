@@ -1,28 +1,50 @@
 dictionary-entry headword="Persuasion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Per*sua\"sion" region="General American"
-
-  etymology "L. persuasio; Cf. F. persuasion."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of persuading; the act of influencing the mind by arguments or reasons offered, or by anything that moves the mind or passions, or inclines the will to a determination. For thou hast all the arts of fine persuasion. --Otway" {
-    }
-
-    sense definition="A creed or belief; a sect or party adhering to a certain creed or system of opinions; as, of the same persuasion; all persuasions are agreed. Of whatever state or persuasion, religious or political. --Jefferson" {
-    }
-
-    sense definition="That which persuades; a persuasive. [R.] Syn: See" {
-      cross-reference type="related term" target="Conviction"
-    }
-
-  }
-
+  
+  etymology "[L. persuasio; Cf. F. persuasion.]"
+  pronunciation respelling="Per-sua′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The state of being persuaded or convinced; settled opinion or conviction, which has been induced. If the general persuasion of all men does so account it. --Hooker. My firm persuasion is, at least sometimes, That Heaven will weigh man's virtues and his crimes With nice attention. --Cowper" {
+    
+    sense definition="The act of persuading; the act of influencing the mind by arguments or reasons offered, or by anything that moves the mind or passions, or inclines the will to a determination." {
+      
+      example sentence="For thou hast all the arts of fine persuasion." {
+        citation source="Otway."
+      }
     }
-
-    sense definition="The power or quality of persuading; persuasiveness. Is 't possible that my deserts to you Can lack persuasion? --Shak" {
+    
+    sense definition="The state of being persuaded or convinced; settled opinion or conviction, which has been induced." {
+      
+      example sentence="If the general persuasion of all men does so account it." {
+        citation source="Hooker."
+      }
+      
+      example sentence="""
+My firm persuasion is, at least sometimes,
+ That Heaven will weigh man’s virtues and his crimes
+ With nice attention.
+""" {
+        citation source="Cowper."
+      }
     }
-
+    
+    sense definition="A creed or belief; a sect or party adhering to a certain creed or system of opinions; as, of the same persuasion; all persuasions are agreed." {
+      
+      example sentence="Of whatever state or persuasion, religious or political." {
+        citation source="Jefferson."
+      }
+    }
+    
+    sense definition="The power or quality of persuading; persuasiveness." {
+      
+      example sentence="""
+Is 't possible that my deserts to you
+ Can lack persuasion?
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="That which persuades; a persuasive." {
+    }
   }
-
 }

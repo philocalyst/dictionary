@@ -1,43 +1,78 @@
 dictionary-entry headword="Succeed" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Suc*ceed\"" region="General American"
-
-  etymology "imp. & p. p. {Succeeded}; p. pr. & vb. n. {Succeeding}."
-
-  part-of-speech pos="noun" {
-    sense definition="To follow in order; to come next after; hence, to take the place of; as, the king's eldest son succeeds his father on the throne; autumn succeeds summer. As he saw him nigh succeed. --Spenser" {
+  
+  etymology "[L. succedere, successum; sub under + cedere to go, to go along, approach, follow, succeed: cf. F. succéder. See Cede, and cf. Success.]"
+  pronunciation respelling="Suc-ceed′" language="en" script="Latn"
+  pronunciation respelling="Suc-ceed′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To follow in order; to come next after; hence, to take the place of; as, the king’s eldest son succeeds his father on the throne; autumn succeeds summer." {
+      
+      example sentence="As he saw him nigh succeed." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="To fall heir to; to inherit. [Obs. & R.] --Shak" {
+    
+    sense definition="To fall heir to; to inherit." {
     }
-
-    sense definition="To come after; to be subsequent or consequent to; to follow; to pursue. Destructive effects . . . succeeded the curse. --Sir T. Browne" {
+    
+    sense definition="To come after; to be subsequent or consequent to; to follow; to pursue." {
+      
+      example sentence="Destructive effects . . . succeeded the curse." {
+        citation source="Sir T. Browne."
+      }
     }
-
-    sense definition="To come in the place of another person, thing, or event; to come next in the usual, natural, or prescribed course of things; to follow; hence, to come next in the possession of anything; -- often with to. If the father left only daughters, they equally succeeded to him in copartnership. --Sir M. Hale. Enjoy till I return Short pleasures; for long woes are to succeed! --Milton" {
+    
+    sense definition="To support; to prosper; to promote." {
+      
+      example sentence="Succeed my wish and second my design." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Specifically: To ascend the throne after the removal the death of the occupant. No woman shall succeed in Salique land. --Shak" {
-    }
-
-    sense definition="To descend, as an estate or an heirloom, in the same family; to devolve. --Shak" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To support; to prosper; to promote. [R.] Succeed my wish and second my design. --Dryden. Succeed \\Suc*ceed\"\\, v. i" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To come in the place of another person, thing, or event; to come next in the usual, natural, or prescribed course of things; to follow; hence, to come next in the possession of anything; – often with to." {
+      
+      example sentence="If the father left only daughters, they equally succeeded to him in copartnership." {
+        citation source="Sir M. Hale."
+      }
+      
+      example sentence="""
+Enjoy till I return
+ Short pleasures; for long woes are to succeed!
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To ascend the throne after the removal the death of the occupant." {
+      
+      example sentence="No woman shall succeed in Salique land." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To descend, as an estate or an heirloom, in the same family; to devolve." {
+    }
+    
+    sense definition="To obtain the object desired; to accomplish what is attempted or intended; to have a prosperous issue or termination; to be successful; as, he succeeded in his plans; his plans succeeded." {
+      
+      example sentence="It is almost impossible for poets to succeed without ambition." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Spenser endeavored it in Shepherd's Kalendar; but neither will it succeed in English." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To go under cover." {
+      
+      example sentence="Will you to the cooler cave succeed!" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To obtain the object desired; to accomplish what is attempted or intended; to have a prosperous issue or termination; to be successful; as, he succeeded in his plans; his plans succeeded. It is almost impossible for poets to succeed without ambition. --Dryden. Spenser endeavored it in Shepherd's Kalendar; but neither will it succeed in English. --Dryden" {
-    }
-
-    sense definition="To go under cover. [A latinism. Obs.] Will you to the cooler cave succeed! --Dryden. Syn: To follow; pursue. See" {
-      cross-reference type="related term" target="Follow"
-    }
-
-  }
-
 }

@@ -1,32 +1,22 @@
 dictionary-entry headword="Pica" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pi\"ca" region="General American"
-
-  etymology "L. pica a pie, magpie; in sense 3 prob. named from some resemblance to the colors of the magpie. Cf. {Pie} magpie."
-
+  
+  etymology "[L. pica a pie, magpie; in sense 3 prob. named from some resemblance to the colors of the magpie. Cf. Pie magpie.]"
+  pronunciation respelling="Pi′ca" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) The genus that includes the magpies" {
+    
+    sense definition="The genus that includes the magpies." {
     }
-
+    
+    sense definition="A vitiated appetite that craves what is unfit for food, such as clay, chalk, ashes, coal, etc.; chthonophagia." {
+    }
+    
+    sense definition="A service-book. See Pie." {
+    }
+    
+    sense definition="A size of type next larger than small pica, and smaller than English." {
+      
+      label type="domain" value="Print."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A vitiated appetite that craves what is unfit for food, as chalk, ashes, coal, etc.; chthonophagia" {
-      label type="domain" value="Medicine"
-    }
-
-    sense definition="A service-book. See . [Obs.]" {
-      label type="domain" value="R. C. Ch"
-      cross-reference type="related term" target="Pie"
-    }
-
-    sense definition="A size of type next larger than small pica, and smaller than English. Note: This line is printed in pica Note: Pica is twice the size of nonpareil, and is used as a standard of measurement in casting leads, cutting rules, etc., and also as a standard by which to designate several larger kinds of type, as double pica, two-line pica, four-line pica, and the like" {
-      label type="domain" value="Print"
-    }
-
-  }
-
-  phrase key="Small pica" {
-    definition "a size of type next larger than long primer, and smaller than pica. Note: This line is printed in small pica"
-  }
-
 }

@@ -1,15 +1,23 @@
-dictionary-entry headword="Evasive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*va\"sive" region="General American"
-
-  etymology "Cf. F. ['e"
-
+dictionary-entry headword="evasive" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Cf. F. évasif. See Evade.]"
+  pronunciation respelling="(ē̍-vā′sĭv)" language="en" script="Latn"
+  pronunciation respelling="e-va′sive " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Evasive , a. vasif. See .] Tending to evade, or marked by evasion; elusive; shuffling; avoiding by artifice. Thus he, though conscious of the ethereal guest, Answered evasive of the sly request. --Pope. Stammered out a few evasive phrases. --Macaulay. -- , adv. -- , n" {
-      cross-reference type="related term" target="Evade"
-      cross-reference type="related term" target="E*va\"sive*ly"
-      cross-reference type="related term" target="E*va\"sive*ness"
+    
+    sense definition="Tending to evade, or marked by evasion; elusive; shuffling; avoiding by artifice." {
+      
+      example sentence="""
+Thus he, though conscious of the ethereal guest,
+ Answered evasive of the sly request.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="Stammered out a few evasive phrases." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
 }

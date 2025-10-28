@@ -1,31 +1,24 @@
 dictionary-entry headword="Camphor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cam\"phor" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A tough, white, aromatic resin, or gum, obtained from different species of the family, esp. from" {
-      cross-reference type="related term" target="Laurus"
+  
+  etymology "[OE. camfere, F. camphre (cf. It. canfora, Sp. camfora, alcanfor, LL. canfora, camphora, NGr. καφουρά), fr. Ar. kāfūr, prob. fr. Skr. karpūra.]"
+  pronunciation respelling="(kăm′fẽr)" language="en" script="Latn"
+  pronunciation respelling="Cam′phor " language="en" script="Latn"
+  pronunciation respelling="Cam′phor" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tough, white, aromatic resin, or gum, obtained from different species of the Laurus family, esp. from Cinnamomum camphara (the Laurus camphora of Linnæus.). Camphor, C10H16O, is volatile and fragrant, and is used in medicine as a diaphoretic, a stimulant, or sedative." {
     }
-
+    
+    sense definition="originally, a gum resembling ordinary camphor, obtained from a tree (Dryobalanops aromatica formerly Dryobalanops camphora) growing in Sumatra and Borneo; now applied to its main constituent, a terpene alcohol obtainable as a white solid C10H18O, called also Borneo camphor, Malay camphor, Malayan camphor, camphor of Borneo, Sumatra camphor, bornyl alcohol, camphol, and borneol. The isomer from Dryobalanops is dextrorotatory; the levoratatory form is obtainable from other species of plants, and the racemic mixture may be obtained by reduction of camphor. It is used in perfumery, and for manufacture of its esters. See Borneol." {
+      
+      label type="domain" value="Chem."
+    }
   }
-
-  phrase key="Cinnamomum camphara" {
-    definition "A gum resembling ordinary camphor, obtained from a tree () growing in Sumatra and Borneo; -- called also , , or"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To impregnate or wash with camphor; to camphorate." {
+    }
   }
-
-  phrase key="borneol" {
-    definition "See . Note: The name camphor is also applied to a number of bodies of similar appearance and properties, as , obtained from the red or pencil cedar (), and , or"
-  }
-
-  phrase key="menthol" {
-    definition "obtained from the oil of peppermint"
-  }
-
-  phrase key="Camphor oil" {
-    definition "name variously given to certain oil-like products, obtained especially from the camphor tree"
-  }
-
-  phrase key="Camphor tree" {
-    definition "a large evergreen tree () with lax, smooth branches and shining triple-nerved lanceolate leaves, probably native in China, but now cultivated in most warm countries. Camphor is collected by a process of steaming the chips of the wood and subliming the product"
-  }
-
 }

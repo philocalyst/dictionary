@@ -1,23 +1,35 @@
 dictionary-entry headword="Gild" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Gilded} or {Gilt} (?); p. pr. & vb. n. {Gilding}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To overlay with a thin covering of gold; to cover with a golden color; to cause to look like gold. --Pope. No more the rising sun shall gild the morn. --Pope" {
-      example "Gilded chariots."
+  
+  etymology "[AS. gyldan, from gold gold. √234. See Gold.]"
+  pronunciation respelling="(gĭld)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To overlay with a thin covering of gold; to cover with a golden color; to cause to look like gold." {
+      
+      example sentence="No more the rising sun shall gild the morn." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="To give a fair but deceptive outward appearance to; to embellish; as, to gild a lie. --Shak" {
+    
+    sense definition="To make attractive; to adorn; to brighten." {
+      
+      example sentence="""
+Let oft good humor, mild and gay,
+ Gild the calm evening of your day.
+""" {
+        citation source="Trumbull."
+      }
     }
-
+    
+    sense definition="To give a fair but deceptive outward appearance to; to embellish; as, to gild a lie." {
+    }
+    
+    sense definition="To make red with drinking." {
+      
+      example sentence="This grand liquior that hath gilded them." {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To make attractive; to adorn; to brighten. Let oft good humor, mild and gay, Gild the calm evening of your day. --Trumbull" {
-    }
-
-    sense definition="To make red with drinking. [Obs.] This grand liquior that hath gilded them. --Shak" {
-    }
-
-  }
-
 }

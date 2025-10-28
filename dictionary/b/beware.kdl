@@ -1,20 +1,38 @@
 dictionary-entry headword="Beware" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Be*ware\"" region="General American"
-
-  etymology "Be, imperative of verb to be + ware. See {Ware}, {Wary}."
-
-  part-of-speech pos="noun" {
-    sense definition="To be on one's guard; to be cautious; to take care; -- commonly followed by of or lest before the thing that is to be avoided. Beware of all, but most beware of man ! --Pope. Beware the awful avalanche. --Longfellow" {
+  
+  etymology "[Be, imperative of verb to be + ware. See Ware, Wary.]"
+  pronunciation respelling="(bē̍-wâr′)" language="en" script="Latn"
+  pronunciation respelling="Be-ware′" language="en" script="Latn"
+  pronunciation respelling="Be-ware′ " language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be on one’s guard; to be cautious; to take care; – commonly followed by of or lest before the thing that is to be avoided." {
+      
+      example sentence="Beware of all, but most beware of man !" {
+        citation source="Pope."
+      }
+      
+      example sentence="Beware the awful avalanche." {
+        citation source="Longfellow."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To have a special regard; to heed. [Obs.] Behold, I send an Angel before thee. . . . Beware of him, and obey his voice. --Ex. xxiii. 20, 21. Note: This word is a compound from be and the Old English ware, now wary, which is an adjective. --Wyclif, Matt. vii. 15. It is used commonly in the imperative and infinitive modes, and with such auxiliaries (shall, should, must, etc.) as go with the infinitive. Beware \\Be*ware\"\\ (b[-e]*w[^a]r\"), v. t. To avoid; to take care of; to have a care for. [Obs.] --Shak. To wish them beware the son. --Milton" {
-      example "Be ye war of false prophetis."
-      example "Priest, beware your beard."
+    
+    sense definition="To have a special regard; to heed." {
+      
+      example sentence="Behold, I send an Angel before thee. . . . Beware of him, and obey his voice." {
+        citation source="Ex. xxiii. 20, 21."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To avoid; to take care of; to have a care for." {
+      
+      example sentence="To wish them beware the son." {
+        citation source="Milton."
+      }
+    }
+  }
 }

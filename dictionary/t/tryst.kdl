@@ -1,17 +1,35 @@
 dictionary-entry headword="Tryst" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. trist, tryst, a variant of trust; cf. Icel. treysta to make trusty, fr. traust confidence, security. See {Trust}, n."
-
+  
+  etymology "[OE. trist, tryst, a variant of trust; cf. Icel. treysta to make trusty, fr. traust confidence, security. See Trust, noun]"
+  
   part-of-speech pos="noun" {
-    sense definition="Trust. [Obs.]" {
+    
+    sense definition="Trust." {
     }
-
-    sense definition="An appointment to meet; also, an appointed place or time of meeting; as, to keep tryst; to break tryst. [Scot. or Poetic]" {
+    
+    sense definition="An appointment to meet; also, an appointed place or time of meeting; as, to keep tryst; to break tryst." {
+      
+      example sentence="""
+The tenderest-hearted maid
+ That ever bided tryst at village stile.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="To bide tryst" {
-    definition "To trust. [Obs.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To trust." {
+    }
+    
+    sense definition="To agree with to meet at a certain place; to make an appointment with." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To mutually agree to meet at a certain place." {
+    }
+  }
 }

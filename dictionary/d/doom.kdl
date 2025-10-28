@@ -1,24 +1,77 @@
 dictionary-entry headword="Doom" language="en" script="Latn" is-multiword-expression=false {
-  etymology "As. d?m; akin to OS. d?m, OHG. tuom, Dan. & Sw. dom, Icel. d?mr, Goth. d?ms, Gr. ? law; fr. the root of E. do, v. t. ?. See {Do}, v. t., and cf. {Deem}, {-dom}."
-
-  part-of-speech pos="noun" {
-    sense definition="Judgment; judicial sentence; penal decree; condemnation. The first dooms of London provide especially the recovery of cattle belonging to the citizens. --J. R. Green. Now against himself he sounds this doom. --Shak" {
+  
+  etymology "[As. dōm; akin to OS. dōm, OHG. tuom, Dan. & Sw. dom, Icel. dōmr, Goth. dōms, Gr. θέμισ law; fr. the root of E. do, v. t. √65. See Do, transitive verb, and cf. Deem, -dom.]"
+  pronunciation respelling="(doo͞m)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Judgment; judicial sentence; penal decree; condemnation." {
+      
+      example sentence="The first dooms of London provide especially the recovery of cattle belonging to the citizens." {
+        citation source="J. R. Green."
+      }
+      
+      example sentence="Now against himself he sounds this doom." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="That to which one is doomed or sentenced; destiny or fate, esp. unhappy destiny; penalty. Ere Hector meets his doom. --Pope. And homely household task shall be her doom. --Dryden" {
+    
+    sense definition="That to which one is doomed or sentenced; destiny or fate, esp. unhappy destiny; penalty." {
+      
+      example sentence="Ere Hector meets his doom." {
+        citation source="Pope."
+      }
+      
+      example sentence="And homely household task shall be her doom." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Ruin; death. This is the day of doom for Bassianus. --Shak" {
+    
+    sense definition="Ruin; death." {
+      
+      example sentence="This is the day of doom for Bassianus." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Discriminating opinion or judgment; discrimination; discernment; decision. [Obs.] And there he learned of things and haps to come, To give foreknowledge true, and certain doom. --Fairfax. Syn: Sentence; condemnation; decree; fate; destiny; lot; ruin; destruction. Doom \\Doom\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Doomed"
+    
+    sense definition="Discriminating opinion or judgment; discrimination; discernment; decision." {
+      
+      example sentence="""
+And there he learned of things and haps to come,
+ To give foreknowledge true, and certain doom.
+""" {
+        citation source="Fairfax."
+      }
     }
-
   }
-
-  phrase key="Dooming" {
-    definition "To judge; to estimate or determine as a judge. --Milton"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To judge; to estimate or determine as a judge." {
+    }
+    
+    sense definition="To pronounce sentence or judgment on; to condemn; to consign by a decree or sentence; to sentence; as, a criminal doomed to chains or death." {
+      
+      example sentence="Absolves the just, and dooms the guilty souls." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To ordain as penalty; hence, to mulct or fine." {
+      
+      example sentence="Have I tongue to doom my brother’s death?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To assess a tax upon, by estimate or at discretion." {
+    }
+    
+    sense definition="To destine; to fix irrevocably the destiny or fate of; to appoint, as by decree or by fate." {
+      
+      example sentence="A man of genius . . . doomed to struggle with difficulties." {
+        citation source="Macaulay."
+      }
+    }
   }
-
 }

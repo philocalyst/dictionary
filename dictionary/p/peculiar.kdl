@@ -1,26 +1,63 @@
 dictionary-entry headword="Peculiar" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pe*cul\"iar" region="General American"
-
+  
+  etymology "[L. peculiaris, fr. peculium private property, akin to pecunia money: cf. OF. peculier. See Pecuniary.]"
+  pronunciation respelling="Pe-cul′iar" language="en" script="Latn"
+  pronunciation respelling="Pe-cul′iar" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="That which is peculiar; a sole or exclusive property; a prerogative; a characteristic. Revenge is . . . the peculiar of Heaven. --South" {
+    
+    sense definition="One’s own; belonging solely or especially to an individual; not possessed by others; of private, personal, or characteristic possession and use; not owned in common or in participation." {
+      
+      example sentence="And purify unto himself a peculiar people." {
+        citation source="Titus ii. 14."
+      }
+      
+      example sentence="Hymns . . . that Christianity hath peculiar unto itself." {
+        citation source="Hooker."
+      }
     }
-
-    sense definition="A particular parish or church which is exempt from the jurisdiction of the ordinary" {
-      label type="domain" value="Eng. Canon Law"
+    
+    sense definition="Particular; individual; special; appropriate." {
+      
+      example sentence="While each peculiar power forgoes his wonted seat." {
+        citation source="Milton."
+      }
+      
+      example sentence="My fate is Juno's most peculiar care." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Unusual; singular; rare; strange; as, the sky had a peculiar appearance." {
+      
+      example sentence="""
+Beauty, which, either walking or asleep,
+ Shot forth peculiar graces.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+For naught so vile that on the earth doth live,
+ But to the earth some special good doth give.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Court of Peculiars" {
-    definition "a branch of the Court of Arches having cognizance of the affairs of peculiars. --Blackstone"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is peculiar; a sole or exclusive property; a prerogative; a characteristic." {
+      
+      example sentence="Revenge is . . . the peculiar of Heaven." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="A particular parish or church which is exempt from the jurisdiction of the ordinary." {
+      
+      label type="domain" value="Eng. Law"
+    }
   }
-
-  phrase key="Dean of peculiars" {
-    definition "See under , 1. Peculiar \\Pe*cul\"iar\\, a. [L. peculiaris, fr. peculium private property, akin to pecunia money: cf. OF. peculier. See"
-  }
-
-  phrase key="Pecuniary" {
-    definition "One's own; belonging solely or especially to an individual; not possessed by others; of private, personal, or characteristic possession and use; not owned in common or in participation. And purify unto himself a peculiar people. --Titus ii. 14. Hymns . . . that Christianity hath peculiar unto itself. --Hooker"
-  }
-
 }

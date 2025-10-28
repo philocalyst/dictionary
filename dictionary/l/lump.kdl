@@ -1,25 +1,41 @@
 dictionary-entry headword="Lump" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Lump , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Lumped"
+  
+  etymology "[Cf. OD. lompe piece, mass. Cf. Lunch.]"
+  pronunciation respelling="(lŭmp)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small mass of matter of irregular shape; an irregular or shapeless mass; as, a lump of coal; a lump of iron ore." {
     }
-
+    
+    sense definition="A mass or aggregation of things." {
+    }
+    
+    sense definition="A projection beneath the breech end of a gun barrel." {
+      
+      example sentence="They may buy them in the lump." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Lumping" {
-    definition "To throw into a mass; to unite in a body or sum without distinction of particulars. The expenses ought to be lumped together. --Ayliffe"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To throw into a mass; to unite in a body or sum without distinction of particulars." {
+      
+      example sentence="The expenses ought to be lumped together." {
+        citation source="Ayliffe."
+      }
+    }
+    
+    sense definition="To take in the gross; to speak of collectively." {
+      
+      example sentence="Not forgetting all others, . . . whom for brevity, but out of no resentment to you, I lump all together." {
+        citation source="Sterne."
+      }
+    }
+    
+    sense definition="To get along with as one can, although displeased; as, if he doesn’t like it, he can lump it." {
+    }
   }
-
-  phrase key="In a lump" {
-    definition "the whole together; in gross. They may buy them in the lump. --Addison"
-  }
-
-  phrase key="Lump coal" {
-    definition "coal in large lumps; -- the largest size brought from the mine"
-  }
-
-  phrase key="Lump sum" {
-    definition "a gross sum without a specification of items; as, to award a lump sum in satisfaction of all claims and damages"
-  }
-
 }

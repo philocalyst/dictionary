@@ -1,17 +1,25 @@
 dictionary-entry headword="Hollo" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hol*lo\"" region="General American"
-
-  etymology "See {Halloo}, and cf. {Holla}."
-
-  part-of-speech pos="interjection" {
-    sense definition="Hollo , interj. & n. Ho there; stop; attend; hence, a loud cry or a call to attract attention; a halloo. And every day, for food or play, Came to the mariner's hollo. --Coleridge. Hollo \\Hol\"lo\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Holloed"
+  
+  etymology "[See Halloo, and cf. Holla.]"
+  pronunciation respelling="Hol-lo′" language="en" script="Latn"
+  pronunciation respelling="Hol′lo" language="en" script="Latn"
+  
+  part-of-speech pos="interjection or noun" {
+    
+    sense definition="Ho there; stop; attend; hence, a loud cry or a call to attract attention; a halloo." {
+      
+      example sentence="""
+And every day, for food or play,
+ Came to the mariner’s hollo.
+""" {
+        citation source="Coleridge."
+      }
     }
-
   }
-
-  phrase key="Holloing" {
-    definition "] To call out or exclaim; to halloo. This form is now mostly replaced by"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To call out or exclaim; to halloo." {
+    }
   }
-
 }

@@ -1,24 +1,46 @@
 dictionary-entry headword="Employ" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Em*ploy\"" region="General American"
-
-  etymology "Cf. F. emploi."
-
-  part-of-speech pos="noun" {
-    sense definition="Employ , n. That which engages or occupies a person; fixed or regular service or business; employment. The whole employ of body and of mind. --Pope" {
+  
+  etymology "[F. employer, fr. L. implicare to fold into, infold, involve, implicate, engage; in + plicare to fold. See Ply, and cf. Imply, Implicate.]"
+  pronunciation respelling="Em-ploy′" language="en" script="Latn"
+  pronunciation respelling="Em-ploy′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To inclose; to infold." {
     }
-
+    
+    sense definition="To use; to have in service; to cause to be engaged in doing something; – often followed by in, about, on, or upon, and sometimes by to; as: (a) To make use of, as an instrument, a means, a material, etc., for a specific purpose; to apply; as, to employ the pen in writing, bricks in building, words and phrases in speaking; to employ the mind; to employ one’s energies." {
+      
+      example sentence="This is a day in which the thoughts . . . ought to be employed on serious subjects." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To occupy; as, to employ time in study." {
+    }
+    
+    sense definition="To have or keep at work; to give employment or occupation to; to intrust with some duty or behest; as, to employ a hundred workmen; to employ an envoy." {
+      
+      example sentence="Jonathan . . . and Jahaziah . . . were employed about this matter." {
+        citation source="Ezra x. 15."
+      }
+      
+      example sentence="""
+Thy vineyard must employ the sturdy steer
+ To turn the glebe.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="In one's employ" {
-    definition "in one's service. Employ \\Em*ploy\"\\, v. t. [F. employer, fr. L. implicare to fold into, infold, involve, implicate, engage; in + plicare to fold. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which engages or occupies a person; fixed or regular service or business; employment." {
+      
+      example sentence="The whole employ of body and of mind." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Ply" {
-    definition "To inclose; to infold. --Chaucer"
-  }
-
-  phrase key="To employ one's self" {
-    definition "to apply or devote one's time and attention; to busy one's self. Syn: To use; busy; apply; exercise; occupy; engross; engage. See"
-  }
-
 }

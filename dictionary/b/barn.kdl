@@ -1,19 +1,31 @@
 dictionary-entry headword="Barn" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. bern, AS. berern, bern; bere barley + ern, [ae"
-
+  
+  etymology "[OE. bern, AS. berern, bern; bere barley + ern, ærn, a close place. √92. See Barley.]"
+  pronunciation respelling="(bärn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Barn , n. rn, a close place. ?92. See .] A covered building used chiefly for storing grain, hay, and other productions of a farm. In the United States a part of the barn is often used for stables" {
-      cross-reference type="related term" target="Barley"
+    
+    sense definition="A covered building used chiefly for storing grain, hay, and other productions of a farm. In the United States a part of the barn is often used for stables." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Barn owl" {
-    definition "an owl of Europe and America (, or ), which frequents barns and other buildings"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To lay up in a barn." {
+      
+      example sentence="Men . . . often barn up the chaff, and burn up the grain." {
+        citation source="Fuller."
+      }
+    }
   }
-
-  phrase key="Barn swallow" {
-    definition "the common American swallow (), which attaches its nest of mud to the beams and rafters of barns. Barn \\Barn\\, v. t. To lay up in a barn. [Obs.] --Shak. Men . . . often barn up the chaff, and burn up the grain. --Fuller. Barn \\Barn\\, n. A child. [Obs.] See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A child. See Bairn." {
+    }
   }
-
 }

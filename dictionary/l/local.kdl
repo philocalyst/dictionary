@@ -1,40 +1,43 @@
 dictionary-entry headword="Local" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lo\"cal" region="General American"
-
-  etymology "L. localis, fr. locus place: cf. F. local. See {Lieu}, {Locus}."
-
+  
+  etymology "[L. localis, fr. locus place: cf. F. local. See Lieu, Locus.]"
+  pronunciation respelling="(lō′kal)" language="en" script="Latn"
+  pronunciation respelling="Lo′cal " language="en" script="Latn"
+  pronunciation respelling="Lo′cal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Local , a. Of or pertaining to a particular place, or to a definite region or portion of space; restricted to one place or region; as, a local custom. Gives to airy nothing A local habitation and a name. --Shak" {
+    
+    sense definition="Of or pertaining to a particular place, or to a definite region or portion of space; restricted to one place or region; as, a local custom." {
+      
+      example sentence="""
+Gives to airy nothing
+ A local habitation and a name.
+""" {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Med."
+      
+      label type="domain" value="Magnetism"
+      
+      label type="domain" value="Teleg."
+      
+      label type="domain" value="Teleg."
+      
+      label type="domain" value="Paint."
+      
+      label type="domain" value="Literature"
     }
-
   }
-
-  phrase key="Local actions" {
-    definition "actions such as must be brought in a particular county, where the cause arises; -- distinguished from transitory actions"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A train which receives and deposits passengers or freight along the line of the road; a train for the accommodation of a certain district." {
+    }
+    
+    sense definition="In newspaper cant, an item of news relating to the place where the paper is published." {
+    }
   }
-
-  phrase key="Local affection" {
-    definition "a disease or ailment confined to a particular part or organ, and not directly affecting the system"
-  }
-
-  phrase key="Local attraction" {
-    definition "an attraction near a compass, causing its needle to deviate from its proper direction, especially on shipboard"
-  }
-
-  phrase key="Local battery" {
-    definition "the battery which actuates the recording instruments of a telegraphic station, as distinguished from the battery furnishing a current for the line"
-  }
-
-  phrase key="Local circuit" {
-    definition "the circuit of the local battery"
-  }
-
-  phrase key="Local color" {
-    definition "The color which belongs to an object, and is not caused by accidental influences, as of reflection, shadow, etc. (b) Peculiarities of the place and its inhabitants where the scene of an action or story is laid"
-  }
-
-  phrase key="Local option" {
-    definition "A train which receives and deposits passengers or freight along the line of the road; a train for the accommodation of a certain district"
-  }
-
 }

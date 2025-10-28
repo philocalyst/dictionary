@@ -1,19 +1,42 @@
 dictionary-entry headword="Product" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Prod\"uct" region="General American"
-
+  
+  etymology "[L. productus, p. pr. of producere. See Produce.]"
+  pronunciation respelling="Prod′uct" language="en" script="Latn"
+  pronunciation respelling="Pro-duct′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Product , n. [L. productus, p. pr. of producere. See" {
+    
+    sense definition="Anything that is produced, whether as the result of generation, growth, labor, or thought, or by the operation of involuntary causes; as, the products of the season, or of the farm; the products of manufactures; the products of the brain." {
+      
+      example sentence="""
+There are the product
+ Of those ill-mated marriages.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="These institutions are the products of enthusiasm." {
+        citation source="Burke."
+      }
     }
-
+    
+    sense definition="The number or sum obtained by adding one number or quantity to itself as many times as there are units in another number; the number resulting from the multiplication of two or more numbers; as, the product of the multiplication of 7 by 5 is 35. In general, the result of any kind of multiplication. See the Note under Multiplication." {
+    }
   }
-
-  phrase key="Produce" {
-    definition "Anything that is produced, whether as the result of generation, growth, labor, or thought, or by the operation of involuntary causes; as, the products of the season, or of the farm; the products of manufactures; the products of the brain. There are the product Of those ill-mated marriages. --Milton. These institutions are the products of enthusiasm. --Burke"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To produce; to bring forward." {
+    }
+    
+    sense definition="To lengthen out; to extend." {
+      
+      example sentence="He that doth much . . . products his mortality." {
+        citation source="Hackett."
+      }
+    }
+    
+    sense definition="To produce; to make." {
+    }
   }
-
-  phrase key="Multiplication" {
-    definition "To produce; to bring forward. --Foxe"
-    example "Producted to . . . examination."
-  }
-
 }

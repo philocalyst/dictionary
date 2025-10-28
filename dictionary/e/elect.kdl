@@ -1,21 +1,52 @@
 dictionary-entry headword="Elect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*lect\"" region="General American"
-
+  
+  etymology "[L. electus, p. p. of eligere to elect; e out + legere to choose. See Legend, and cf. Elite, Eclectic.]"
+  pronunciation respelling="E-lect′" language="en" script="Latn"
+  pronunciation respelling="E-lect′" language="en" script="Latn"
+  pronunciation respelling="E-lect′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Elect , a. [L. electus, p. p. of eligere to elect; e out + legere to choose. See , and cf" {
-      cross-reference type="related term" target="Legend"
-      cross-reference type="related term" target="Elite"
+    
+    sense definition="Chosen; taken by preference from among two or more." {
     }
-
+    
+    sense definition="Chosen as the object of mercy or divine favor; set apart to eternal life." {
+    }
+    
+    sense definition="Chosen to an office, but not yet actually inducted into it; as, bishop elect; governor or mayor elect." {
+    }
   }
-
-  phrase key="Eclectic" {
-    definition "Chosen; taken by preference from among two or more. --Spenser"
-    example "Colors quaint elect."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One chosen or set apart." {
+      
+      example sentence="Behold my servant, whom I uphold; mine elect, in whom my soul delighteth." {
+        citation source="Is. xlii. 1."
+      }
+    }
+    
+    sense definition="Those who are chosen for salvation." {
+      
+      example sentence="Shall not God avenge his won elect?" {
+        citation source="Luke xviii. 7."
+      }
+    }
   }
-
-  phrase key="Electing" {
-    definition "To pick out; to select; to choose. The deputy elected by the Lord. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pick out; to select; to choose." {
+      
+      example sentence="The deputy elected by the Lord." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To select or take for an office; to select by vote; as, to elect a representative, a president, or a governor." {
+    }
+    
+    sense definition="To designate, choose, or select, as an object of mercy or favor." {
+    }
   }
-
 }

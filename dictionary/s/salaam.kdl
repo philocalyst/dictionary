@@ -1,15 +1,25 @@
 dictionary-entry headword="Salaam" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sa*laam\"" region="General American"
-
+  pronunciation respelling="(sȧ-läm′)" language="en" script="Latn"
+  pronunciation respelling="Sa-laam′ " language="en" script="Latn"
+  pronunciation respelling="Sa-laam′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Salaam (s*l[aum]m\"), n. Same as . Finally, Josiah might have made his salaam to the exciseman just as he was folding up that letter. --Prof. Wilson. Salaam \\Sa*laam\"\\, v. i. To make or perform a salam. I have salaamed and kowtowed to him. --H. James" {
-      cross-reference type="related term" target="Salam"
+    
+    sense definition="Same as Salam." {
+      
+      example sentence="Finally, Josiah might have made his salaam to the exciseman just as he was folding up that letter." {
+        citation source="Prof. Wilson."
+      }
     }
-
-    sense definition="Salam (s*l[aum]m\"), n. [Ar. sal[=a]m peace, safety.] A salutation or compliment of ceremony in the east by word or act; an obeisance, performed by bowing very low and placing the right palm on the forehead. [Written also .]" {
-      cross-reference type="related term" target="salaam"
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make or perform a salam." {
+      
+      example sentence="I have salaamed and kowtowed to him." {
+        citation source="H. James."
+      }
+    }
+  }
 }

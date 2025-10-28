@@ -1,20 +1,31 @@
 dictionary-entry headword="Contaminate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*tam\"i*nate" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Contaminate (kn*t[a^]m\"[i^]*n[=a]t), v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Contaminated"
+  
+  etymology "[L. contaminatus, p. p. of contaminare to bring into contact, to contaminate, fr. contamen contagion, for contagmen; con- + root of tangere to touch. See Contact.]"
+  pronunciation respelling="(kŏn-tăm′ĭ-nāt)" language="en" script="Latn"
+  pronunciation respelling="(-nā̍t)" language="en" script="Latn"
+  pronunciation respelling="Con-tam′i-nate " language="en" script="Latn"
+  pronunciation respelling="Con-tam′i-nate " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To soil, stain, or corrupt by contact; to tarnish; to sully; to taint; to pollute; to defile." {
+      
+      example sentence="""
+Shall we now
+ Contaminate our figures with base bribes?
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="I would neither have simplicity imposed upon, nor virtue contaminated." {
+        citation source="Goldsmith."
+      }
     }
-
   }
-
-  phrase key="Contaminating" {
-    definition "] [L. contaminatus, p. p. of contaminare to bring into contact, to contaminate, fr. contamen contagion, for contagmen; con- + root of tangere to touch. See"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Contaminated; defiled; polluted; tainted." {
+    }
   }
-
-  phrase key="Contact" {
-    definition "] To soil, stain, or corrupt by contact; to tarnish; to sully; to taint; to pollute; to defile. Shall we now Contaminate our figures with base bribes? --Shak. I would neither have simplicity imposed upon, nor virtue contaminated. --Goldsmith. Syn: To pollute; defile; sully; taint; tarnish; soil; stain; corrupt. Contaminate \\Con*tam\"i*nate\\ (-nt), a. Contaminated; defiled; polluted; tainted. --Daniel"
-    example "Contaminate drink."
-  }
-
 }

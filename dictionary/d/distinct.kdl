@@ -1,18 +1,56 @@
 dictionary-entry headword="Distinct" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*tinct\"" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[L. distinctus, p. p. of distinguere: cf. F. distinct. See Distinguish.]"
+  pronunciation respelling="Dis-tinct′" language="en" script="Latn"
+  pronunciation respelling="Dis-tinct′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Distinguished; having the difference marked; separated by a visible sign; marked out; specified. [Obs.] Wherever thus created -- for no place Is yet distinct by name. --Milton" {
+    
+    sense definition="Distinguished; having the difference marked; separated by a visible sign; marked out; specified." {
+      
+      example sentence="""
+Wherever thus created – for no place
+ Is yet distinct by name.
+""" {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Marked; variegated. [Obs.] The which [place] was dight With divers flowers distinct with rare delight. --Spenser" {
+    
+    sense definition="Marked; variegated." {
+      
+      example sentence="""
+The which [place] was dight
+ With divers flowers distinct with rare delight.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="Separate in place; not conjunct; not united by growth or otherwise; – with from." {
+      
+      example sentence="The intention was that the two armies which marched out together should afterward be distinct." {
+        citation source="Clarendon."
+      }
+    }
+    
+    sense definition="Not identical; different; individual." {
+      
+      example sentence="To offend, and judge, are distinct offices." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="So separated as not to be confounded with any other thing; not liable to be misunderstood; not confused; well-defined; clear; as, we have a distinct or indistinct view of a prospect." {
+      
+      example sentence="Relation more particular and distinct." {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To distinguish." {
+    }
+  }
 }

@@ -1,11 +1,28 @@
 dictionary-entry headword="Sib" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. sibb alliance, gesib a relative. [root"
-
+  
+  etymology "[AS. sibb alliance, gesib a relative. √289. See Gossip.]"
+  pronunciation respelling="(sĭb)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Sib , n. 289. See .] A blood relation. [Obs.] --Nash. Sib \\Sib\\, a. Related by blood; akin. [Obs. or Prov. Eng. & Scot.] --Sir W. Scott. Your kindred is but . . . little sib to you. --Chaucer. [He] is no fairy birn, ne sib at all To elfs, but sprung of seed terrestrial. --Spenser" {
-      cross-reference type="related term" target="Gossip"
+    
+    sense definition="A blood relation." {
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Related by blood; akin." {
+      
+      example sentence="Your kindred is but . . . little sib to you." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+[He] is no fairy birn, ne sib at all
+ To elfs, but sprung of seed terrestrial.
+""" {
+        citation source="Spenser."
+      }
+    }
+  }
 }

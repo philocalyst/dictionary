@@ -1,26 +1,34 @@
 dictionary-entry headword="Benediction" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ben`e*dic\"tion" region="General American"
-
-  etymology "L. benedictio: cf. F. b['e"
-
+  
+  etymology "[L. benedictio: cf. F. bénédiction. See Benison.]"
+  pronunciation respelling="Benˊe-dic′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of blessing" {
+    
+    sense definition="The act of blessing." {
     }
-
+    
+    sense definition="A blessing; an expression of blessing, prayer, or kind wishes in favor of any person or thing; a solemn or affectionate invocation of happiness." {
+      
+      example sentence="""
+So saying, he arose; whom Adam thus
+ Followed with benediction.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Homeward serenely she walked with God’s benediction upon her." {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="The short prayer which closes public worship; as, to give the benediction." {
+    }
+    
+    sense definition="The form of instituting an abbot, answering to the consecration of a bishop." {
+    }
+    
+    sense definition="A solemn rite by which bells, banners, candles, etc., are blessed with holy water, and formally dedicated to God." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A blessing; an expression of blessing, prayer, or kind wishes in favor of any person or thing; a solemn or affectionate invocation of happiness. So saying, he arose; whom Adam thus Followed with benediction. --Milton. Homeward serenely she walked with God's benediction upon her. --Longfellow. Specifically: The short prayer which closes public worship; as, to give the benediction" {
-    }
-
-    sense definition="The form of instituting an abbot, answering to the consecration of a bishop. --Ayliffe" {
-      label type="domain" value="Eccl"
-    }
-
-    sense definition="A solemn rite by which bells, banners, candles, etc., are blessed with holy water, and formally dedicated to God" {
-      label type="domain" value="R. C. Ch"
-    }
-
-  }
-
 }

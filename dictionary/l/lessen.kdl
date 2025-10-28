@@ -1,13 +1,32 @@
 dictionary-entry headword="Lessen" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Less\"en" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Lessen (ls\"'n), v. t. [imp. & p. p. (-'nd); p. pr. & vb. n. .] [From , a.] To make less; to reduce; to make smaller, or fewer; to diminish; to lower; to degrade; as, to lessen a kingdom, or a population; to lessen speed, rank, fortune. Charity . . . shall lessen his punishment. --Calamy. St. Paul chose to magnify his office when ill men conspired to lessen it. --Atterbury. Syn: To diminish; reduce; abate; decrease; lower; impair; weaken; degrade. Lessen \\Less\"en\\, v. i. To become less; to shrink; to contract; to decrease; to be diminished; as, the apparent magnitude of objects lessens as we recede from them; his care, or his wealth, lessened. The objection lessens much, and comes to no more than this: there was one witness of no good reputation. --Atterbury" {
-      cross-reference type="related term" target="Lessened"
-      cross-reference type="related term" target="Lessening"
-      cross-reference type="related term" target="Less"
+  
+  etymology "[From Less, adjective]"
+  pronunciation respelling="(lĕs′’n)" language="en" script="Latn"
+  pronunciation respelling="(-’nd)" language="en" script="Latn"
+  pronunciation respelling="Less′en " language="en" script="Latn"
+  pronunciation respelling="Less′en" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To make less; to reduce; to make smaller, or fewer; to diminish; to lower; to degrade; as, to lessen a kingdom, or a population; to lessen speed, rank, fortune." {
+      
+      example sentence="Charity . . . shall lessen his punishment." {
+        citation source="Calamy."
+      }
+      
+      example sentence="St. Paul chose to magnify his office when ill men conspired to lessen it." {
+        citation source="Atterbury."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become less; to shrink; to contract; to decrease; to be diminished; as, the apparent magnitude of objects lessens as we recede from them; his care, or his wealth, lessened." {
+      
+      example sentence="The objection lessens much, and comes to no more than this: there was one witness of no good reputation." {
+        citation source="Atterbury."
+      }
+    }
+  }
 }

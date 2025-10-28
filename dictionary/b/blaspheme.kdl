@@ -1,14 +1,50 @@
 dictionary-entry headword="Blaspheme" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Blas*pheme\"" region="General American"
-
+  
+  etymology "[OE. blasfemēn, L. blasphemare, fr. Gr. βλασφημεῖν: cf. F. blasphémer. See Blame, verb]"
+  pronunciation respelling="(blăs-fēm′)" language="en" script="Latn"
+  pronunciation respelling="(-fēmf′)" language="en" script="Latn"
+  pronunciation respelling="Blas-pheme′ " language="en" script="Latn"
+  pronunciation respelling="Blas-pheme′" language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="Blaspheme (bls*f[=e]m\"), v. t. [imp. & p. p" {
+    
+    sense definition="To speak of, or address, with impious irreverence; to revile impiously (anything sacred); as, to blaspheme the Holy Spirit." {
+      
+      example sentence="""
+So Dagon shall be magnified, and God,
+ Besides whom is no god, compared with idols,
+ Disglorified, blasphemed, and had in scorn.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="How long, O Lord, holy and true, dost thou not judge and avenge thyself on all those who thus continually blaspheme thy great and all-glorious name?" {
+        citation source="Dr. W. Beveridge."
+      }
     }
-
+    
+    sense definition="Figuratively, of persons and things not religiously sacred, but held in high honor: To calumniate; to revile; to abuse." {
+      
+      example sentence="You do blaspheme the good in mocking me." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Those who from our labors heap their board,
+ Blaspheme their feeder and forget their lord.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Blasphemed" {
-    definition "To speak of, or address, with impious irreverence; to revile impiously (anything sacred); as, to blaspheme the Holy Spirit. So Dagon shall be magnified, and God, Besides whom is no god, compared with idols, Disglorified, blasphemed, and had in scorn. --Milton. How long, O Lord, holy and true, dost thou not judge and avenge thyself on all those who thus continually blaspheme thy great and all-glorious name? --Dr. W. Beveridge"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To utter blasphemy." {
+      
+      example sentence="He that shall blaspheme against the Holy Ghost hath never forgiveness." {
+        citation source="Mark iii. 29."
+      }
+    }
   }
-
 }

@@ -1,18 +1,32 @@
 dictionary-entry headword="Efflux" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ef\"flux" region="General American"
-
-  etymology "See {Effluent}, {Flux}."
-
+  
+  etymology "[See Effluent, Flux.]"
+  pronunciation respelling="Ef′flux" language="en" script="Latn"
+  pronunciation respelling="Ef-flux′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act or process of flowing out, or issuing forth; effusion; outflow; as, the efflux of matter from an ulcer; the efflux of men's piety. It is then that the devout affections . . . are incessantly in efflux. --I. Taylor" {
+    
+    sense definition="The act or process of flowing out, or issuing forth; effusion; outflow; as, the efflux of matter from an ulcer; the efflux of men’s piety." {
+      
+      example sentence="It is then that the devout affections . . . are incessantly in efflux." {
+        citation source="I. Taylor."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="That which flows out; emanation; effluence. Prime cheerer, light! . . . Efflux divine. --Thomson. Efflux \\Ef*flux\"\\, v. i. To run out; to flow forth; to pass away. [Obs.] --Boyle" {
+    
+    sense definition="That which flows out; emanation; effluence." {
+      
+      example sentence="""
+Prime cheerer, light! . . . 
+ Efflux divine.
+""" {
+        citation source="Thomson."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To run out; to flow forth; to pass away." {
+    }
+  }
 }

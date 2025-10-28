@@ -1,25 +1,64 @@
 dictionary-entry headword="Wassail" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Was\"sail" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Wassail , a. Of or pertaining to wassail, or to a wassail; convivial; as, a wassail bowl. --Shak" {
-      example "Awassail candle, my lord, all tallow."
+  
+  etymology "[AS. wes hāl (or an equivalent form in another dialect) be in health, which was the form of drinking a health. The form wes is imperative. See Was, and Whole.]"
+  pronunciation respelling="Was′sail" language="en" script="Latn"
+  pronunciation respelling="Was′sail" language="en" script="Latn"
+  pronunciation respelling="Was′sail" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An ancient expression of good wishes on a festive occasion, especially in drinking to some one." {
+      
+      example sentence="Geoffrey of Monmouth relates, on the authority of Walter Calenius, that this lady [Rowena], the daughter of Hengist, knelt down on the approach of the king, and, presenting him with a cup of wine, exclaimed, Lord king waes heil, that is, literally, Health be to you." {
+        citation source="N. Drake."
+      }
     }
-
+    
+    sense definition="An occasion on which such good wishes are expressed in drinking; a drinking bout; a carouse." {
+      
+      example sentence="""
+The king doth wake to-night and takes his rouse,
+ Keeps wassail.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The victors abandoned themselves to feasting and wassail." {
+        citation source="Prescott."
+      }
+    }
+    
+    sense definition="The liquor used for a wassail; esp., a beverage formerly much used in England at Christmas and other festivals, made of ale (or wine) flavored with spices, sugar, toast, roasted apples, etc.; – called also lamb’s wool." {
+      
+      example sentence="""
+A jolly wassail bowl,
+ A wassail of good ale.
+""" {
+        citation source="Old Song."
+      }
+    }
+    
+    sense definition="A festive or drinking song or glee." {
+      
+      example sentence="Have you done your wassail! 'T is a handsome, drowsy ditty, I'll assure you." {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  phrase key="Wassail bowl" {
-    definition "a bowl in which wassail was mixed, and placed upon the table. --J. Fletcher. --W. Irving"
-    example "Spiced wassail bowl."
-    example "When the cloth was removed, the butler brought in a huge silver vessel . . . Its appearance was hailed with acclamation, being the wassail bowl so renowned in Christmas festivity."
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to wassail, or to a wassail; convivial; as, a wassail bowl." {
+    }
   }
-
-  phrase key="Wassail cup" {
-    definition "a cup from which wassail was drunk. Wassail \\Was\"sail\\, n. l (or an equivalent form in another dialect) be in health, which was the form of drinking a health. The form wes is imperative. See , and"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To hold a wassail; to carouse." {
+      
+      example sentence="Spending all the day, and good part of the night, in dancing, caroling, and wassailing." {
+        citation source="Sir P. Sidney."
+      }
+    }
   }
-
-  phrase key="Whole" {
-    definition "An ancient expression of good wishes on a festive occasion, especially in drinking to some one. Geoffrey of Monmouth relates, on the authority of Walter Calenius, that this lady , the daughter of Hengist, knelt down on the approach of the king, and, presenting him with a cup of wine, exclaimed, Lord king w[ae]s heil, that is, literally, Health be to you. --N. Drake"
-  }
-
 }

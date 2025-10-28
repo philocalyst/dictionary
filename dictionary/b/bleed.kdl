@@ -1,21 +1,49 @@
 dictionary-entry headword="Bleed" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Bleed , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Bled"
+  
+  etymology "[OE. bleden, AS. blēdan, fr. blēd blood; akin to Sw. blöda, Dan. blöde, D. bloeden, G. bluten. See Blood.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To emit blood; to lose blood; to run with blood, by whatever means; as, the arm bleeds; the wound bled freely; to bleed at the nose." {
     }
-
+    
+    sense definition="To withdraw blood from the body; to let blood; as, Dr. A. bleeds in fevers." {
+    }
+    
+    sense definition="To lose or shed one’s blood, as in case of a violent death or severe wounds; to die by violence." {
+      
+      example sentence="The lamb thy riot dooms to bleed to-day." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To issue forth, or drop, as blood from an incision." {
+      
+      example sentence="For me the balm shall bleed." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To lose sap, gum, or juice; as, a tree or a vine bleeds when tapped or wounded." {
+    }
+    
+    sense definition="To pay or lose money; to have money drawn or extorted; as, to bleed freely for a cause." {
+    }
   }
-
-  phrase key="Bleeding" {
-    definition "] da, Dan. bl[\"o]de, D. bloeden, G. bluten. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To let blood from; to take or draw blood from, as by opening a vein." {
+    }
+    
+    sense definition="To lose, as blood; to emit or let drop, as sap." {
+      
+      example sentence="A decaying pine of stately size, bleeding amber." {
+        citation source="H. Miller."
+      }
+    }
+    
+    sense definition="To draw money from (one); to induce to pay; as, they bled him freely for this fund." {
+    }
   }
-
-  phrase key="Blood" {
-    definition "To emit blood; to lose blood; to run with blood, by whatever means; as, the arm bleeds; the wound bled freely; to bleed at the nose"
-  }
-
-  phrase key="To make the heart bleed" {
-    definition "To let blood from; to take or draw blood from, as by opening a vein"
-  }
-
 }

@@ -1,34 +1,58 @@
 dictionary-entry headword="Serene" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Se*rene\"" region="General American"
-
-  etymology "Poetic."
-
-  part-of-speech pos="noun" {
-    sense definition="Serenity; clearness; calmness. --Southey. To their master is denied To share their sweet serene. --Young" {
-      example "The serene of heaven."
-    }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="[F. serein evening dew or damp. See .] Evening air; night chill. [Obs.] --B. Jonson. Serene \\Se*rene\"\\, v. t. [L. serenare.] To make serene. Heaven and earth, as if contending, vie To raise his being, and serene his soul. --Thomson. Serene \\Se*rene\"\\, a. [L. serenus to grow dry, Gr. ??? hot, scorching.]" {
-      example "Some serene blast me."
-      cross-reference type="related term" target="Serein"
-    }
-
-  }
-
+  
+  etymology "[L. serenus to grow dry, Gr. ��� hot, scorching.]"
+  pronunciation respelling="Se-rene′" language="en" script="Latn"
+  pronunciation respelling="Se-rene′" language="en" script="Latn"
+  pronunciation respelling="Se-rene′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Bright; clear; unabscured; as, a serene sky. The moon serene in glory mounts the sky. --Pope. Full many a gem of purest ray serene The dark unfathomed caves of ocean bear. --Gray" {
+    
+    sense definition="Bright; clear; unabscured; as, a serene sky." {
+      
+      example sentence="The moon serene in glory mounts the sky." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Full many a gem of purest ray serene
+ The dark unfathomed caves of ocean bear.
+""" {
+        citation source="Gray."
+      }
     }
-
-    sense definition="Calm; placid; undisturbed; unruffled; as, a serene aspect; a serene soul. --Milton. Note: In several countries of Europe, Serene is given as a tittle to princes and the members of their families; as, His Serene Highness" {
+    
+    sense definition="Calm; placid; undisturbed; unruffled; as, a serene aspect; a serene soul." {
+      
+      label type="domain" value="Med."
     }
-
   }
-
-  phrase key="Drop serene" {
-    definition "See . --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Serenity; clearness; calmness." {
+      
+      example sentence="""
+To their master is denied
+ To share their sweet serene.
+""" {
+        citation source="Young."
+      }
+    }
+    
+    sense definition="Evening air; night chill." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make serene." {
+      
+      example sentence="""
+Heaven and earth, as if contending, vie
+ To raise his being, and serene his soul.
+""" {
+        citation source="Thomson."
+      }
+    }
+  }
 }

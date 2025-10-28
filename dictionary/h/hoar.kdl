@@ -1,17 +1,40 @@
 dictionary-entry headword="Hoar" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. hor, har, AS. h[=a"
-
-  part-of-speech pos="noun" {
-    sense definition="White, or grayish white; as, hoar frost; hoar cliffs. --Spenser" {
-      example "Hoar waters."
+  
+  etymology "[OE. hor, har, AS. hār; akin to Icel. hārr, and to OHG. hēr illustrious, magnificent; cf. Icel. Heið brightness of the sky, Goth. hais torch, Skr. kētus light, torch. Cf. Hoary.]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="White, or grayish white; as, hoar frost; hoar cliffs." {
     }
-
-    sense definition="Gray or white with age; hoary. Whose beard with age is hoar. --Coleridge. Old trees with trunks all hoar. --Byron" {
+    
+    sense definition="Gray or white with age; hoary." {
+      
+      example sentence="Whose beard with age is hoar." {
+        citation source="Coleridge."
+      }
+      
+      example sentence="Old trees with trunks all hoar." {
+        citation source="Byron."
+      }
     }
-
-    sense definition="Musty; moldy; stale. [Obs.] --Shak. Hoar \\Hoar\\, n. Hoariness; antiquity. [R.] Covered with the awful hoar of innumerable ages. --Burke. Hoar \\Hoar\\, v. t. [AS. h[=a]rian to grow gray.] To become moldy or musty. [Obs.] --Shak" {
+    
+    sense definition="Musty; moldy; stale." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Hoariness; antiquity." {
+      
+      example sentence="Covered with the awful hoar of innumerable ages." {
+        citation source="Burke."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To become moldy or musty." {
+    }
+  }
 }

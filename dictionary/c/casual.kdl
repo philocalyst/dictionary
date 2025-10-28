@@ -1,19 +1,29 @@
 dictionary-entry headword="Casual" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cas\"u*al" region="General American"
-
-  etymology "OE. casuel, F. casuel, fr. L. casualis, fr. casus fall, accident, fr. cadere to fall. See {Case}."
-
-  part-of-speech pos="noun" {
-    sense definition="Happening or coming to pass without design, and without being foreseen or expected; accidental; fortuitous; coming by chance. Casual breaks, in the general system. --W. Irving" {
-    }
-
-  }
-
+  
+  etymology "[OE. casuel, F. casuel, fr. L. casualis, fr. casus fall, accident, fr. cadere to fall. See Case.]"
+  pronunciation respelling="Cas′u-al" language="en" script="Latn"
+  pronunciation respelling="Cas′u-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Coming without regularity; occasional; incidental; as, casual expenses. A constant habit, rather than a casual gesture. --Hawthorne. Syn: Accidental; fortutious; incidental; occasional; contingent; unforeseen. See . Casual \\Cas\"u*al\\, n. One who receives relief for a night in a parish to which he does not belong; a vagrant" {
-      cross-reference type="related term" target="Accidental"
+    
+    sense definition="Happening or coming to pass without design, and without being foreseen or expected; accidental; fortuitous; coming by chance." {
+      
+      example sentence="Casual breaks, in the general system." {
+        citation source="W. Irving."
+      }
     }
-
+    
+    sense definition="Coming without regularity; occasional; incidental; as, casual expenses." {
+      
+      example sentence="A constant habit, rather than a casual gesture." {
+        citation source="Hawthorne."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who receives relief for a night in a parish to which he does not belong; a vagrant." {
+    }
+  }
 }

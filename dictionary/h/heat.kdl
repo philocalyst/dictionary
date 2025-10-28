@@ -1,62 +1,115 @@
 dictionary-entry headword="Heat" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. hete, h[ae"
-
+  
+  etymology "[OE. hete, hæte, AS. hǣtu, hǣto, fr. hāt hot; akin to OHG. heizi heat, Dan. hede, Sw. hetta. See Hot.]"
+  pronunciation respelling="(hēt)" language="en" script="Latn"
+  pronunciation respelling="(hēt)" language="en" script="Latn"
+  pronunciation respelling="(hĕt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Heat , n. te, AS. h?tu, h?to, fr. h[=a]t hot; akin to OHG. heizi heat, Dan. hede, Sw. hetta. See" {
+    
+    sense definition="A force in nature which is recognized in various effects, but especially in the phenomena of fusion and evaporation, and which, as manifested in fire, the sun’s rays, mechanical action, chemical combination, etc., becomes directly known to us through the sense of feeling. In its nature heat is a mode of motion, being in general a form of molecular disturbance or vibration. It was formerly supposed to be a subtile, imponderable fluid, to which was given the name caloric." {
     }
-
+    
+    sense definition="The sensation caused by the force or influence of heat when excessive, or above that which is normal to the human body; the bodily feeling experienced on exposure to fire, the sun's rays, etc.; the reverse of cold." {
+    }
+    
+    sense definition="High temperature, as distinguished from low temperature, or cold; as, the heat of summer and the cold of winter; heat of the skin or body in fever, etc." {
+      
+      example sentence="""
+Else how had the world . . . 
+ Avoided pinching cold and scorching heat!
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Indication of high temperature; appearance, condition, or color of a body, as indicating its temperature; redness; high color; flush; degree of temperature to which something is heated, as indicated by appearance, condition, or otherwise." {
+      
+      example sentence="It has raised . . . heats in their faces." {
+        citation source="Addison."
+      }
+      
+      example sentence="The heats smiths take of their iron are a blood-red heat, a white-flame heat, and a sparkling or welding heat." {
+        citation source="Moxon."
+      }
+    }
+    
+    sense definition="A single complete operation of heating, as at a forge or in a furnace; as, to make a horseshoe in a certain number of heats." {
+    }
+    
+    sense definition="A violent action unintermitted; a single effort; a single course in a race that consists of two or more courses; as, he won two heats out of three." {
+      
+      example sentence="Many causes . . . for refreshment betwixt the heats." {
+        citation source="Dryden."
+      }
+      
+      example sentence="[He] struck off at one heat the matchless tale of “Tam o' Shanter.”" {
+        citation source="J. C. Shairp."
+      }
+    }
+    
+    sense definition="Utmost violence; rage; vehemence; as, the heat of battle or party." {
+    }
+    
+    sense definition="Agitation of mind; inflammation or excitement; exasperation." {
+    }
+    
+    sense definition="Animation, as in discourse; ardor; fervency; as, in the heat of argument." {
+      
+      example sentence="With all the strength and heat of eloquence." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Sexual excitement in animals; readiness for sexual activity; estrus or rut." {
+    }
+    
+    sense definition="Fermentation." {
+      
+      label type="domain" value="Chem."
+      
+      label type="domain" value="Physiol."
+      
+      label type="domain" value="Mech."
+    }
   }
-
-  phrase key="Hot" {
-    definition "A force in nature which is recognized in various effects, but especially in the phenomena of fusion and evaporation, and which, as manifested in fire, the sun's rays, mechanical action, chemical combination, etc., becomes directly known to us through the sense of feeling. In its nature heat is a mode if motion, being in general a form of molecular disturbance or vibration. It was formerly supposed to be a subtile, imponderable fluid, to which was given the name caloric. Note: As affecting the human body, heat produces different sensations, which are called by different names, as heat or sensible heat, warmth, cold, etc., according to its degree or amount relatively to the normal temperature of the body"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make hot; to communicate heat to, or cause to grow warm; as, to heat an oven or furnace, an iron, or the like." {
+      
+      example sentence="Heat me these irons hot." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To excite or make hot by action or emotion; to make feverish." {
+      
+      example sentence="Pray, walk softly; do not heat your blood." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To excite ardor in; to rouse to action; to excite to excess; to inflame, as the passions." {
+      
+      example sentence="A noble emulation heats your breast." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Animal heat" {
-    definition "etc. See under , , etc"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To grow warm or hot by the action of fire or friction, etc., or the communication of heat; as, the iron or the water heats slowly." {
+    }
+    
+    sense definition="To grow warm or hot by fermentation, or the development of heat by chemical action; as, green hay heats in a mow, and manure in the dunghill." {
+    }
   }
-
-  phrase key="Atomic heat" {
-    definition "the product obtained by multiplying the atomic weight of any element by its specific heat. The atomic heat of all solid elements is nearly a constant, the mean value being 6.4"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="Heated; as, the iron though heat red-hot." {
+    }
   }
-
-  phrase key="Dynamical theory of heat" {
-    definition "that theory of heat which assumes it to be, not a peculiar kind of matter, but a peculiar motion of the ultimate particles of matter"
-  }
-
-  phrase key="Heat engine" {
-    definition "any apparatus by which a heated substance, as a heated fluid, is made to perform work by giving motion to mechanism, as a hot-air engine, or a steam engine"
-  }
-
-  phrase key="Heat producers" {
-    definition "See under"
-  }
-
-  phrase key="Heat rays" {
-    definition "a term formerly applied to the rays near the red end of the spectrum, whether within or beyond the visible spectrum"
-  }
-
-  phrase key="Heat weight" {
-    definition "the product of any quantity of heat by the mechanical equivalent of heat divided by the absolute temperature; -- called also , and"
-  }
-
-  phrase key="Mechanical equivalent of heat" {
-    definition "See under"
-  }
-
-  phrase key="Specific heat of a substance" {
-    definition "(at any temperature), the number of units of heat required to raise the temperature of a unit mass of the substance at that temperature one degree"
-  }
-
-  phrase key="Unit of heat" {
-    definition "the quantity of heat required to raise, by one degree, the temperature of a unit mass of water, initially at a certain standard temperature. The temperature usually employed is that of 0 Centigrade, or 32[deg] Fahrenheit. Heat \\Heat\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Heating" {
-    definition "] t hot. See"
-  }
-
-  phrase key="Hot" {
-    definition "To make hot; to communicate heat to, or cause to grow warm; as, to heat an oven or furnace, an iron, or the like. Heat me these irons hot. --Shak"
-  }
-
 }

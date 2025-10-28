@@ -1,16 +1,65 @@
 dictionary-entry headword="Straight" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs. or R."
-
-  part-of-speech pos="adjective" {
-    sense definition="Straight , a. A variant of , a. Egypt is a long country, but it is straight, that is to say, narrow. --Sir J. Mandeville. Straight \\Straight\\, a. [Compar. ; superl" {
-      cross-reference type="related term" target="Strait"
-      cross-reference type="related term" target="Straighter"
+  
+  etymology "[OE. strei�t, properly p. p. of strecchen to stretch, AS. streht, p. p. of streccan to stretch, to extend. See Stretch.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Right, in a mathematical sense; passing from one point to another by the nearest course; direct; not deviating or crooked; as, a straight line or course; a straight piece of timber." {
+      
+      example sentence="And the crooked shall be made straight." {
+        citation source="Isa. xl. 4."
+      }
+      
+      example sentence="There are many several sorts of crooked lines, but there is only one which is straight." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Approximately straight; not much curved; as, straight ribs are such as pass from the base of a leaf to the apex, with a small curve." {
+    }
+    
+    sense definition="Composed of cards which constitute a regular sequence, as the ace, king, queen, jack, and ten-spot; as, a straight hand; a straight flush." {
+    }
+    
+    sense definition="Conforming to justice and rectitude; not deviating from truth or fairness; upright; as, straight dealing." {
+    }
+    
+    sense definition="Unmixed; undiluted; as, to take liquor straight." {
+    }
+    
+    sense definition="Making no exceptions or deviations in one’s support of the organization and candidates of a political party; as, a straight Republican; a straight Democrat; also, containing the names of all the regularly nominated candidates of a party and no others; as, a straight ballot." {
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Straightest" {
-    definition "Right, in a mathematical sense; passing from one point to another by the nearest course; direct; not deviating or crooked; as, a straight line or course; a straight piece of timber. And the crooked shall be made straight. --Isa. xl"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a straight manner; directly; rightly; forthwith; immediately; as, the arrow went straight to the mark." {
+      
+      example sentence="""
+I know thy generous temper well;
+ Fling but the appearance of dishonor on it,
+ It straight takes fire, and mounts into a blaze.
+""" {
+        citation source="Addison."
+      }
+      
+      example sentence="Everything was going on straight." {
+        citation source="W. Black."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A hand of five cards in consecutive order as to value; a sequence. When they are of one suit, it is calles straight flush." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To straighten." {
+    }
+  }
 }

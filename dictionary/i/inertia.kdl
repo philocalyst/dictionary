@@ -1,18 +1,23 @@
 dictionary-entry headword="Inertia" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*er\"ti*a" region="General American"
-
+  
+  etymology "[L., idleness, fr. iners idle. See Inert.]"
+  pronunciation respelling="In-er′ti-a" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Inertia , n. [L., idleness, fr. iners idle. See" {
+    
+    sense definition="That property of matter by which it tends when at rest to remain so, and when in motion to continue in motion, and in the same straight line or direction, unless acted on by some external force; – sometimes called vis inertiæ. The inertia of a body is proportional to its mass." {
     }
-
+    
+    sense definition="Inertness; indisposition to motion, exertion, or action; lack of energy; sluggishness." {
+      
+      example sentence="Men . . . have immense irresolution and inertia." {
+        citation source="Carlyle."
+      }
+    }
+    
+    sense definition="Lack of activity; sluggishness; – said especially of the uterus, when, in labor, its contractions have nearly or wholly ceased." {
+      
+      label type="domain" value="Mech."
+    }
   }
-
-  phrase key="Inert" {
-    definition "That property of matter by which it tends when at rest to remain so, and when in motion to continue in motion, and in the same straight line or direction, unless acted on by some external force; -- sometimes called"
-  }
-
-  phrase key="Center of inertia" {
-    definition "See under"
-  }
-
 }

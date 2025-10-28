@@ -1,19 +1,27 @@
 dictionary-entry headword="Hypochondriac" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hy`po*chon\"dri*ac" region="General American"
-
-  etymology "Gr. ? affocated in the hypochondrium: cf. F. hypocondriaque, formerly spelt hypochondriaque."
-
+  
+  etymology "[Gr. � affocated in the hypochondrium: cf. F. hypocondriaque, formerly spelt hypochondriaque.]"
+  pronunciation respelling="Hyˊpo-chon′dri-ac" language="en" script="Latn"
+  pronunciation respelling="Hyˊpo-chon′dri-ac" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to hypochondria, or the hypochondriac regions." {
+    }
+    
+    sense definition="Affected, characterized, or produced, by hypochondriasis." {
+      
+      label type="domain" value="Anat."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to hypochondria, or the hypochondriac regions" {
+    
+    sense definition="A person affected with hypochondria." {
+      
+      example sentence="He had become an incurable hypochondriac." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="Affected, characterized, or produced, by hypochondriasis" {
-    }
-
   }
-
-  phrase key="Hypochondriac region" {
-    definition "a region on either side of the abdomen beneath the cartilages of the false ribs, beside the epigastric, and above the lumbar, region"
-  }
-
 }

@@ -1,23 +1,24 @@
 dictionary-entry headword="Inoffensive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"of*fen\"sive" region="General American"
-
-  etymology "Pref. in- not + offensiue: cf. F. inoffensif."
-
-  part-of-speech pos="noun" {
-    sense definition="Giving no offense, or provocation; causing no uneasiness, annoyance, or disturbance; as, an inoffensive man, answer, appearance" {
-    }
-
-    sense definition="Harmless; doing no injury or mischief. --Dryden" {
-    }
-
-  }
-
+  
+  etymology "[Pref. in- not + offensiue: cf. F. inoffensif.]"
+  pronunciation respelling="In′of-fen′sive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Not obstructing; presenting no interruption bindrance. [R.] --Milton. So have Iseen a river gintly glide In a smooth course, and inoffensive tide. --Addison. -- , adv. -- , n" {
-      cross-reference type="related term" target="In\"of*fen\"sive*ly"
-      cross-reference type="related term" target="In\"of*fen\"sive*ness"
+    
+    sense definition="Giving no offense, or provocation; causing no uneasiness, annoyance, or disturbance; as, an inoffensive man, answer, appearance." {
     }
-
+    
+    sense definition="Harmless; doing no injury or mischief." {
+    }
+    
+    sense definition="Not obstructing; presenting no interruption or hindrance." {
+      
+      example sentence="""
+So have I seen a river gently glide
+ In a smooth course, and inoffensive tide.
+""" {
+        citation source="Addison."
+      }
+    }
   }
-
 }

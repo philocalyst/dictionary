@@ -1,15 +1,38 @@
 dictionary-entry headword="Litigious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Li*ti\"gious" region="General American"
-
+  
+  etymology "[L. litigiosus, fr. litigium dispute, quarrel, fr. litigare: cf. F. litigieux. See Litigation.]"
+  pronunciation respelling="Li-ti′gious" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Litigious , a. [L. litigiosus, fr. litigium dispute, quarrel, fr. litigare: cf. F. litigieux. See" {
+    
+    sense definition="Inclined to initiate lawsuits; given to the practice of contending in law; fond of litigation." {
+      
+      example sentence="""
+Soldiers find wars, and lawyers find out still
+ Litigious men, who quarrels move.
+""" {
+        citation source="Donne."
+      }
     }
-
+    
+    sense definition="Quarrelsome; contentious; argumentative." {
+    }
+    
+    sense definition="Subject to contention; disputable; controvertible; debatable; doubtful; precarious." {
+      
+      example sentence="""
+No fences, parted fields, nor marks, nor bounds,
+ Distinguished acres of litigious grounds.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Of or pertaining to legal disputes." {
+      
+      example sentence="Nor brothers cite to the litigious bar." {
+        citation source="Young."
+      }
+    }
   }
-
-  phrase key="Litigation" {
-    definition "Inclined to judicial contest; given to the practice of contending in law; guarrelsome; contentious; fond of litigation. --Macaulay. Soldiers find wars, and lawyers find out still Litigious men, who guarrels move. --Donne"
-    example "A pettifogging attorney or a litigious client."
-  }
-
 }

@@ -1,47 +1,51 @@
 dictionary-entry headword="Canary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ca*na\"ry" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[F. Canarie, L. Canaria insula one of the Canary islands, said to be so called from its large dogs, fr. canis dog.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Ca-na′ry" language="en" script="Latn"
+  pronunciation respelling="Ca-na′ry" language="en" script="Latn"
+  pronunciation respelling="Ca-na′ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Wine made in the Canary Islands; sack. --Shak" {
-      example "A cup of canary."
+    
+    sense definition="Of or pertaining to the Canary Islands; as, canary wine; canary birds." {
     }
-
-    sense definition="A canary bird" {
+    
+    sense definition="Of a pale yellowish color; as, Canary stone." {
+      
+      label type="domain" value="Min."
     }
-
-    sense definition="A pale yellow color, like that of a canary bird" {
-    }
-
-    sense definition="A quick and lively dance. Make you dance canary With sprightly fire and motion. --Shak. Canary \\Ca*na\"ry\\, v. i. To perform the canary dance; to move nimbly; to caper. [Obs.] But to jig of a tune at the tongue's end, canary to it with your feet. --Shak. Canary \\Ca*na\"ry\\, a. [F. Canarie, L. Canaria insula one of the Canary islands, said to be so called from its large dogs, fr. canis dog.]" {
-    }
-
-    sense definition="Of a pale yellowish color; as, Canary stone" {
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the Canary Islands; as, canary wine; canary birds" {
+    
+    sense definition="Wine made in the Canary Islands; sack." {
     }
-
+    
+    sense definition="A canary bird." {
+    }
+    
+    sense definition="A pale yellow color, like that of a canary bird." {
+    }
+    
+    sense definition="A quick and lively dance." {
+      
+      example sentence="""
+Make you dance canary
+ With sprightly fire and motion.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Canary grass" {
-    definition "a grass of the genus (), producing the seed used as food for canary birds"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To perform the canary dance; to move nimbly; to caper." {
+      
+      example sentence="But to jig of a tune at the tongue’s end, canary to it with your feet." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Canary stone" {
-    definition "a yellow species of carnelian, named from its resemblance in color to the plumage of the canary bird"
-  }
-
-  phrase key="Canary wood" {
-    definition "the beautiful wood of the trees and , natives of Madeira and the Canary Islands"
-  }
-
-  phrase key="Canary vine" {
-    definition "See , under"
-  }
-
 }

@@ -1,37 +1,62 @@
 dictionary-entry headword="Braid" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A plait, band, or narrow fabric formed by intertwining or weaving together different strands. A braid of hair composed of two different colors twined together. --Scott" {
+  
+  etymology "[OE. braiden, breiden, to pull, reach, braid, AS. bregdan to move to and fro, to weave; akin. to Icel. bregða, D. breiden to knit, OS. bregdan to weave, OHG. brettan to brandish. Cf. Broid.]"
+  pronunciation respelling="(brād)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To weave, interlace, or entwine together, as three or more strands or threads; to form into a braid; to plait." {
+      
+      example sentence="Braid your locks with rosy twine." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A narrow fabric, as of wool, silk, or linen, used for binding, trimming, or ornamenting dresses, etc. Braid \\Braid\\ (brd), v. t. [imp. &. p. p. ; p. pr. & vb. n. .] [OE. braiden, breiden, to pull, reach, braid, AS. bregdan to move to and fro, to weave; akin. to Icel. breg[eth]a, D. breiden to knit, OS. bregdan to weave, OHG. brettan to brandish. Cf. .]" {
-      cross-reference type="related term" target="Braided"
-      cross-reference type="related term" target="Braiding"
-      cross-reference type="related term" target="Broid"
+    
+    sense definition="To mingle, or to bring to a uniformly soft consistence, by beating, rubbing, or straining, as in some culinary operations." {
     }
-
-    sense definition="To weave, interlace, or entwine together, as three or more strands or threads; to form into a braid; to plait. Braid your locks with rosy twine. --Milton" {
+    
+    sense definition="To reproach. [Obs.] See Upbraid." {
     }
-
-    sense definition="To mingle, or to bring to a uniformly soft consistence, by beating, rubbing, or straining, as in some culinary operations" {
-    }
-
-    sense definition="A quick motion; a start. [Obs.] --Sackville" {
-    }
-
-    sense definition="A fancy; freak; caprice. [Obs.] --R. Hyrde. Braid \\Braid\\, a. [AS. br[ae]d, bred, deceit; akin to Icel. brag[eth] trick, AS. bredan, bregdan, to braid, knit, (hence) to knit a net, to draw into a net, i. e., to deceive. See" {
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To reproach. [Obs.] See . --Shak. Braid \\Braid\\, n. [Cf.Icel. breg?a to move quickly.]" {
-      cross-reference type="related term" target="Upbraid"
+    
+    sense definition="A plait, band, or narrow fabric formed by intertwining or weaving together different strands." {
+      
+      example sentence="A braid of hair composed of two different colors twined together." {
+        citation source="Scott."
+      }
     }
-
+    
+    sense definition="A narrow fabric, as of wool, silk, or linen, used for binding, trimming, or ornamenting dresses, etc." {
+    }
   }
-
-  phrase key="Braid" {
-    definition "v. t.] Deceitful. Since Frenchmen are so braid, Marry that will, I live and die a maid. --Shak. Braid \\Braid\\ v. i. To start; to awake. [Obs.] --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A quick motion; a start." {
+    }
+    
+    sense definition="A fancy; freak; caprice." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To start; to awake." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Deceitful." {
+      
+      example sentence="""
+Since Frenchmen are so braid,
+ Marry that will, I live and die a maid.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

@@ -1,25 +1,51 @@
 dictionary-entry headword="Price" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Price , n. [OE. pris, OF. pris, F. prix, L. pretium; cf. Gr. ? I sell ? to buy, Skr. pa? to buy, OI. renim I sell. Cf" {
+  
+  etymology "[OE. pris, OF. pris, F. prix, L. pretium; cf. Gr. � I sell � to buy, Skr. pa� to buy, OI. renim I sell. Cf. Appreciate, Depreciate, Interpret, Praise, noun or verb, Precious, Prize.]"
+  
+  part-of-speech pos="noun or verb" {
+    
+    sense definition="The sum or amount of money at which a thing is valued, or the value which a seller sets on his goods in market; that for which something is bought or sold, or offered for sale; equivalent in money or other means of exchange; current value or rate paid or demanded in market or in barter; cost." {
+      
+      example sentence="We can afford no more at such a price." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Value; estimation; excellence; worth." {
+      
+      example sentence="Her price is far above rubies." {
+        citation source="Prov. xxxi. 10."
+      }
+      
+      example sentence="New treasures still, of countless price." {
+        citation source="Keble."
+      }
+    }
+    
+    sense definition="Reward; recompense; as, the price of industry." {
+      
+      example sentence="""
+’T is the price of toil,
+ The knave deserves it when he tills the soil.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Appreciate" {
-    definition "n. & v"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pay the price of." {
+      
+      example sentence="With thine own blood to price his blood." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To set a price on; to value. See Prize." {
+    }
+    
+    sense definition="To ask the price of; as, to price eggs." {
+    }
   }
-
-  phrase key="Precious" {
-    definition "The sum or amount of money at which a thing is valued, or the value which a seller sets on his goods in market; that for which something is bought or sold, or offered for sale; equivalent in money or other means of exchange; current value or rate paid or demanded in market or in barter; cost. --Isa. lv. 1. We can afford no more at such a price. --Shak"
-    example "Buy wine and milk without money and without price."
-  }
-
-  phrase key="Price current" {
-    definition "or , a statement or list of the prevailing prices of merchandise, stocks, specie, bills of exchange, etc., published statedly or occasionally. Price \\Price\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Pricing" {
-    definition "To pay the price of. With thine own blood to price his blood. --Spenser"
-  }
-
 }

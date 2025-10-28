@@ -1,14 +1,20 @@
 dictionary-entry headword="Weald" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. See {Wold}."
-
+  
+  etymology "[AS. See Wold.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Weald , n. A wood or forest; a wooded land or region; also, an open country; -- often used in place names. Fled all night long by glimmering waste and weald, And heard the spirits of the waste and weald Moan as she fled. --Tennyson" {
+    
+    sense definition="A wood or forest; a wooded land or region; also, an open country; – often used in place names." {
+      
+      example sentence="""
+Fled all night long by glimmering waste and weald,
+ And heard the spirits of the waste and weald
+ Moan as she fled.
+""" {
+        citation source="Tennyson."
+      }
+      
+      label type="domain" value="Geol."
     }
-
   }
-
-  phrase key="Weald clay" {
-    definition "the uppermost member of the Wealden strata. See"
-  }
-
 }

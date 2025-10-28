@@ -1,24 +1,33 @@
 dictionary-entry headword="Whim" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. Icel. hwima to wander with the eyes, vim giddiness, Norw. kvima to whisk or flutter about, to trifle, Dan. vimse to skip, whisk, jump from one thing to another, dial. Sw. hvimsa to be unsteady, dizzy, W. chwimio to move briskly."
-
-  part-of-speech pos="adjective" {
-    sense definition="A sudden turn or start of the mind; a temporary eccentricity; a freak; a fancy; a capricious notion; a humor; a caprice. Let every man enjoy his whim. --Churchill" {
+  
+  etymology "[Cf. Whimbrel.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The European widgeon." {
     }
-
-    sense definition="A large capstan or vertical drum turned by horse power or steam power, for raising ore or water, etc., from mines, or for other purposes; -- called also , and" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sudden turn or start of the mind; a temporary eccentricity; a freak; a fancy; a capricious notion; a humor; a caprice." {
+      
+      example sentence="Let every man enjoy his whim." {
+        citation source="Churchill."
+      }
+    }
+    
+    sense definition="A large capstan or vertical drum turned by horse power or steam power, for raising ore or water, etc., from mines, or for other purposes; – called also whim gin, and whimsey." {
+      
       label type="domain" value="Mining"
-      cross-reference type="related term" target="whim gin"
-      cross-reference type="related term" target="whimsey"
+      
+      label type="domain" value="Mining"
     }
-
   }
-
-  phrase key="Whim gin" {
-    definition "a whim. See , 2"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be subject to, or indulge in, whims; to be whimsical, giddy, or freakish." {
+    }
   }
-
-  phrase key="Whim shaft" {
-    definition "a shaft through which ore, water, etc., is raised from a mine by means of a whim. Syn: Freak; caprice; whimsey; fancy. Usage: , , . Freak denotes an impulsive, inconsiderate change of mind, as by a child or a lunatic. Whim is a mental eccentricity due to peculiar processes or habits of thought. Caprice is closely allied in meaning to freak, but implies more definitely a quality of willfulness or wantonness. Whim \\Whim\\, v. i. To be subject to, or indulge in, whims; to be whimsical, giddy, or freakish. --Congreve. Whim \\Whim\\, n. [Cf. .] (Zo[\"o]l.) The European widgeon. [Prov. Eng.]"
-  }
-
 }

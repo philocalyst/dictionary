@@ -1,36 +1,38 @@
 dictionary-entry headword="Operation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Op`er*a\"tion" region="General American"
-
-  etymology "L. operatio: cf. F. op['e"
-
+  
+  etymology "[L. operatio: cf. F. opération.]"
+  pronunciation respelling="Opˊer-a′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act or process of operating; agency; the exertion of power, physical, mechanical, or moral. The pain and sickness caused by manna are the effects of its operation on the stomach. --Locke. Speculative painting, without the assistance of manual operation, can never attain to perfection. --Dryden" {
+    
+    sense definition="The act or process of operating; agency; the exertion of power, physical, mechanical, or moral." {
+      
+      example sentence="The pain and sickness caused by manna are the effects of its operation on the stomach." {
+        citation source="Locke."
+      }
+      
+      example sentence="Speculative painting, without the assistance of manual operation, can never attain to perfection." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="The method of working; mode of action" {
+    
+    sense definition="The method of working; mode of action." {
     }
-
-    sense definition="Effect produced; influence. [Obs.] The bards . . . had great operation on the vulgar. --Fuller" {
+    
+    sense definition="That which is operated or accomplished; an effect brought about in accordance with a definite plan; as, military or naval operations." {
     }
-
-    sense definition="Something to be done; some transformation to be made upon quantities, the transformation being indicated either by rules or symbols" {
-      label type="domain" value="Math"
+    
+    sense definition="Effect produced; influence." {
+      
+      example sentence="The bards . . . had great operation on the vulgar." {
+        citation source="Fuller."
+      }
     }
-
+    
+    sense definition="Something to be done; some transformation to be made upon quantities or mathematical objects, the transformation being indicated either by rules or symbols." {
+    }
+    
+    sense definition="Any methodical action of the hand, or of the hand with instruments, on the human body, to produce a curative or remedial effect, as in amputation, etc." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which is operated or accomplished; an effect brought about in accordance with a definite plan; as, military or naval operations" {
-    }
-
-    sense definition="Any methodical action of the hand, or of the hand with instruments, on the human body, to produce a curative or remedial effect, as in amputation, etc" {
-      label type="domain" value="Surgery"
-    }
-
-  }
-
-  phrase key="Calculus of operations" {
-    definition "See under"
-  }
-
 }

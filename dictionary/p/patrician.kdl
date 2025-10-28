@@ -1,30 +1,35 @@
 dictionary-entry headword="Patrician" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pa*tri\"cian" region="General American"
-
-  etymology "L. patricius: cf. F. patricien."
-
+  
+  etymology "[L. patricius, fr. patres fathers or senators, pl. of pater: cf. F. patricien. See Paternal.]"
+  pronunciation respelling="Pa-tri′cian" language="en" script="Latn"
+  pronunciation respelling="Pa-tri′cian" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Originally, a member of any of the families constituting the populus Romanus, or body of Roman citizens, before the development of the plebeian order; later, one who, by right of birth or by special privilege conferred, belonged to the nobility" {
-      label type="domain" value="Rom. Antiq"
+    
+    sense definition="Of or pertaining to the Roman patres (fathers) or senators, or patricians." {
     }
-
-    sense definition="A person of high birth; a nobleman" {
+    
+    sense definition="Of, pertaining to, or appropriate to, a person of high birth; noble; not plebeian." {
+      
+      example sentence="Born in the patrician file of society." {
+        citation source="Sir W. Scott."
+      }
+      
+      example sentence="His horse’s hoofs wet with patrician blood." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="One familiar with the works of the Christian Fathers; one versed in patristic lore. [R.] --Colridge. Patrician \\Pa*tri\"cian\\, a. [L. patricius, fr. patres fathers or senators, pl. of pater: cf. F. patricien. See .]" {
-      cross-reference type="related term" target="Paternal"
-    }
-
-    sense definition="Of, pertaining to, or appropriate to, a person of high birth; noble; not plebeian. Born in the patrician file of society. --Sir W. Scott. His horse's hoofs wet with patrician blood. --Addison" {
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the Roman patres (fathers) or senators, or patricians" {
-      label type="domain" value="Rom. Antiq"
+    
+    sense definition="Originally, a member of any of the families constituting the populus Romanus, or body of Roman citizens, before the development of the plebeian order; later, one who, by right of birth or by special privilege conferred, belonged to the nobility." {
     }
-
+    
+    sense definition="A person of high birth; a nobleman." {
+    }
+    
+    sense definition="One familiar with the works of the Christian Fathers; one versed in patristic lore." {
+    }
   }
-
 }

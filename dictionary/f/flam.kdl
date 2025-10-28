@@ -1,16 +1,25 @@
 dictionary-entry headword="Flam" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Cf. AS. fleám, flǣm, flight. √84 . Cf. Flimflam.]"
+  pronunciation respelling="(flăm)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Flam (flm), n. [Cf. AS. , , flight. [root] 84 . Cf. .] A freak or whim; also, a falsehood; a lie; an illusory pretext; deception; delusion. [Obs.] A perpetual abuse and flam upon posterity. --South. Flam \\Flam\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="fle['a]m"
-      cross-reference type="related term" target="fl[=ae]m"
-      cross-reference type="related term" target="Flimflam"
-      cross-reference type="related term" target="Flammed"
+    
+    sense definition="A freak or whim; also, a falsehood; a lie; an illusory pretext; deception; delusion." {
+      
+      example sentence="A perpetual abuse and flam upon posterity." {
+        citation source="South."
+      }
     }
-
   }
-
-  phrase key="Flamming" {
-    definition "] To deceive with a falsehood. God is not to be flammed off with lies. --South"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To deceive with a falsehood." {
+      
+      example sentence="God is not to be flammed off with lies." {
+        citation source="South."
+      }
+    }
   }
-
 }

@@ -1,45 +1,72 @@
 dictionary-entry headword="Boil" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Boiled} (boild); p. pr. & vb. n. {Boiling}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To be agitated, or tumultuously moved, as a liquid by the generation and rising of bubbles of steam (or vapor), or of currents produced by heating it to the boiling point; to be in a state of ebullition; as, the water boils" {
+  
+  etymology "[OE. boilen, OF. boilir, builir, F. bouillir, fr. L. bullire to be in a bubbling motion, from bulla bubble; akin to Gr. �, Lith. bumbuls. Cf. Bull an edict, Budge, verb, and Ebullition.]"
+  pronunciation respelling="(boil)" language="en" script="Latn"
+  pronunciation respelling="(boild)" language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="To be agitated, or tumultuously moved, as a liquid by the generation and rising of bubbles of steam (or vapor), or of currents produced by heating it to the boiling point; to be in a state of ebullition; as, the water boils." {
     }
-
-    sense definition="To be agitated like boiling water, by any other cause than heat; to bubble; to effervesce; as, the boiling waves. He maketh the deep to boil like a pot. --Job xii" {
+    
+    sense definition="To be agitated like boiling water, by any other cause than heat; to bubble; to effervesce; as, the boiling waves." {
+      
+      example sentence="He maketh the deep to boil like a pot." {
+        citation source="Job xii. 31."
+      }
     }
-
-    sense definition="3. To pass from a liquid to an a[\"e]riform state or vapor when heated; as, the water boils away" {
+    
+    sense definition="To pass from a liquid to an aëriform state or vapor when heated; as, the water boils away." {
     }
-
+    
+    sense definition="To be moved or excited with passion; to be hot or fervid; as, his blood boils with anger." {
+      
+      example sentence="Then boiled my breast with flame and burning wrath." {
+        citation source="Surrey."
+      }
+    }
+    
+    sense definition="To be in boiling water, as in cooking; as, the potatoes are boiling." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To heat to the boiling point, or so as to cause ebullition; as, to boil water." {
+    }
+    
+    sense definition="To form, or separate, by boiling or evaporation; as, to boil sugar or salt." {
+    }
+    
+    sense definition="To subject to the action of heat in a boiling liquid so as to produce some specific effect, as cooking, cleansing, etc.; as, to boil meat; to boil clothes." {
+      
+      example sentence="""
+The stomach cook is for the hall,
+ And boileth meate for them all.
+""" {
+        citation source="Gower."
+      }
+    }
+    
+    sense definition="To steep or soak in warm water." {
+      
+      example sentence="To try whether seeds be old or new, the sense can not inform; but if you boil them in water, the new seeds will sprout sooner." {
+        citation source="Bacon."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To be moved or excited with passion; to be hot or fervid; as, his blood boils with anger. Then boiled my breast with flame and burning wrath. --Surrey" {
+    
+    sense definition="Act or state of boiling." {
     }
-
-    sense definition="To be in boiling water, as in cooking; as, the potatoes are boiling" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A hard, painful, inflamed tumor, which, on suppuration, discharges pus, mixed with blood, and discloses a small fibrous mass of dead tissue, called the core." {
+      
+      label type="domain" value="Med."
     }
-
   }
-
-  phrase key="To boil away" {
-    definition "to vaporize; to evaporate or be evaporated by the action of heat"
-  }
-
-  phrase key="To boil over" {
-    definition "to run over the top of a vessel, as liquid when thrown into violent agitation by heat or other cause of effervescence; to be excited with ardor or passion so as to lose self-control. Boil \\Boil\\, n. Act or state of boiling. Boil \\Boil\\, n. [Influenced by boil, v. See , .] A hard, painful, inflamed tumor, which, on suppuration, discharges pus, mixed with blood, and discloses a small fibrous mass of dead tissue, called the core"
-  }
-
-  phrase key="A blind boil" {
-    definition "one that suppurates imperfectly, or fails to come to a head"
-  }
-
-  phrase key="Delhi boil" {
-    definition "To heat to the boiling point, or so as to cause ebullition; as, to boil water"
-  }
-
-  phrase key="To boil down" {
-    definition "to reduce in bulk by boiling; as, to boil down sap or sirup"
-  }
-
 }

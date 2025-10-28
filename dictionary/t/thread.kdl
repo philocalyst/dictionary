@@ -1,41 +1,54 @@
 dictionary-entry headword="Thread" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Thread , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Threaded"
+  
+  etymology "[OE. threed, þred, AS. þrǣd; akin to D. draad, G. draht wire, thread, OHG. drāt, Icel. þrāðr a thread, Sw. tråd, Dan. traad, and AS. þrāwan to twist. See Throw, and cf. Third.]"
+  pronunciation respelling="(thrĕd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A very small twist of flax, wool, cotton, silk, or other fibrous substance, drawn out to considerable length; a compound cord consisting of two or more single yarns doubled, or joined together, and twisted; also, one fiber of a cord composed of multiple fibers." {
     }
-
+    
+    sense definition="A filament of any substance, as of glass, gold or silver; a filamentous part of an object, such as a flower; a component fiber of any or of any fibrous substance, as of bark." {
+    }
   }
-
-  phrase key="Threading" {
-    definition "To pass a thread through the eye of; as, to thread a needle"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something continued in a long course or tenor; a recurrent theme or related sequence of events in a larger story; as the thread of a story, or of life, or of a discourse." {
+    }
+    
+    sense definition="Fig.: Composition; quality; fineness." {
+      
+      example sentence="""
+A neat courtier,
+ Of a most elegant thread.
+""" {
+        citation source="B. Jonson."
+      }
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Third" {
-    definition "A very small twist of flax, wool, cotton, silk, or other fibrous substance, drawn out to considerable length; a compound cord consisting of two or more single yarns doubled, or joined together, and twisted"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pass a thread through the eye of; as, to thread a needle." {
+    }
+    
+    sense definition="To pass or pierce through as a narrow way; also, to effect or make, as one’s way, through or between obstacles; to thrid." {
+      
+      example sentence="Heavy trading ships . . . threading the Bosphorus." {
+        citation source="Mitford."
+      }
+      
+      example sentence="They would not thread the gates." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To form a thread, or spiral rib, on or in; as, to thread a screw or nut." {
+    }
   }
-
-  phrase key="Air thread" {
-    definition "the fine white filaments which are seen floating in the air in summer, the production of spiders; gossamer"
-  }
-
-  phrase key="Thread and thrum" {
-    definition "the good and bad together. --Shak"
-  }
-
-  phrase key="Thread cell" {
-    definition "a lasso cell. See under"
-  }
-
-  phrase key="Thread herring" {
-    definition "the gizzard shad. See under"
-  }
-
-  phrase key="Thread lace" {
-    definition "lace made of linen thread"
-  }
-
-  phrase key="Thread needle" {
-    definition "a game in which children stand in a row, joining hands, and in which the outer one, still holding his neighbor, runs between the others; -- called also"
-  }
-
 }

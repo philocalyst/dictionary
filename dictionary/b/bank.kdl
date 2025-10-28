@@ -1,50 +1,132 @@
 dictionary-entry headword="Bank" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A mound, pile, or ridge of earth, raised above the surrounding level; hence, anything shaped like a mound or ridge of earth; as, a bank of clouds; a bank of snow. They cast up a bank against the city. --2 Sam. xx" {
+  
+  etymology "[OF. banc, LL. bancus. See Bank, noun]"
+  pronunciation respelling="(băṉk)" language="en" script="Latn"
+  pronunciation respelling="Ban′cus" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bench; a high seat, or seat of distinction or judgment; a tribunal or court." {
     }
-
-    sense definition="2. A steep acclivity, as the slope of a hill, or the side of a ravine" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mound, pile, or ridge of earth, raised above the surrounding level; hence, anything shaped like a mound or ridge of earth; as, a bank of clouds; a bank of snow." {
+      
+      example sentence="They cast up a bank against the city." {
+        citation source="2 Sam. xx. 15."
+      }
     }
-
-    sense definition="The margin of a watercourse; the rising ground bordering a lake, river, or sea, or forming the edge of a cutting, or other hollow. Tiber trembled underneath her banks. --Shak" {
+    
+    sense definition="A steep acclivity, as the slope of a hill, or the side of a ravine." {
     }
-
-    sense definition="An elevation, or rising ground, under the sea; a shoal, shelf, or shallow; as, the banks of Newfoundland" {
+    
+    sense definition="The margin of a watercourse; the rising ground bordering a lake, river, or sea, or forming the edge of a cutting, or other hollow." {
+      
+      example sentence="Tiber trembled underneath her banks." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The face of the coal at which miners are working. (b) A deposit of ore or coal, worked by excavations above water level. (c) The ground at the top of a shaft; as, ores are brought to bank" {
-      label type="domain" value="Mining"
+    
+    sense definition="An elevation, or rising ground, under the sea; a shoal, shelf, or shallow; as, the banks of Newfoundland." {
     }
-
+    
+    sense definition="The face of the coal at which miners are working." {
+    }
+    
+    sense definition="A deposit of ore or coal, worked by excavations above water level." {
+    }
+    
+    sense definition="The ground at the top of a shaft; as, ores are brought to bank." {
+    }
+    
+    sense definition="The lateral inclination of an aëroplane as it rounds a curve; as, a bank of 45° is easy; a bank of 90° is dangerous." {
+    }
+    
+    sense definition="A group or series of objects arranged near together; as, a bank of electric lamps, etc." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Bank beaver" {
-    definition "the otter. [Local, U.S.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To raise a mound or dike about; to inclose, defend, or fortify with a bank; to embank." {
+    }
+    
+    sense definition="To heap or pile up; as, to bank sand." {
+    }
+    
+    sense definition="To pass by the banks of." {
+    }
   }
-
-  phrase key="Bank swallow" {
-    definition "a small American and European swallow () that nests in a hole which it excavates in a bank. Banc \\Banc\\, Bancus \\Ban\"cus\\, Bank \\Bank\\, n. A bench; a high seat, or seat of distinction or judgment; a tribunal or court"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bench, as for rowers in a galley; also, a tier of oars." {
+      
+      example sentence="""
+Placed on their banks, the lusty Trojan sweep
+ Neptune’s smooth face, and cleave the yielding deep.
+""" {
+        citation source="Waller."
+      }
+    }
+    
+    sense definition="The bench or seat upon which the judges sit." {
+    }
+    
+    sense definition="The regular term of a court of law, or the full court sitting to hear arguments upon questions of law, as distinguished from a sitting at Nisi Prius, or a court held for jury trials. See Banc." {
+    }
+    
+    sense definition="A sort of table used by printers." {
+    }
+    
+    sense definition="A bench, or row of keys belonging to a keyboard, as in an organ." {
+    }
   }
-
-  phrase key="In banc" {
-    definition "To keep a bank; to carry on the business of a banker. Bank \\Bank\\, n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An establishment for the custody, loan, exchange, or issue, of money, and for facilitating the transmission of funds by drafts or bills of exchange; an institution incorporated for performing one or more of such functions, or the stockholders (or their representatives, the directors), acting in their corporate capacity." {
+    }
+    
+    sense definition="The building or office used for banking purposes." {
+    }
+    
+    sense definition="A fund to be used in transacting business, especially a joint stock or capital." {
+      
+      example sentence="Let it be no bank or common stock, but every man be master of his own money." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="The sum of money or the checks which the dealer or banker has as a fund, from which to draw his stakes and pay his losses." {
+    }
+    
+    sense definition="In certain games, as dominoes, a fund of pieces from which the players are allowed to draw; in Monopoly, the fund of money used to pay bonuses due to the players, or to which they pay fines." {
+    }
   }
-
-  phrase key="Bank credit" {
-    definition "a credit by which a person who has given the required security to a bank has liberty to draw to a certain extent agreed upon"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To deposit in a bank." {
+    }
   }
-
-  phrase key="Bank of deposit" {
-    definition "a bank which receives money for safe keeping"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To keep a bank; to carry on the business of a banker." {
+    }
+    
+    sense definition="To deposit money in a bank; to have an account with a banker." {
+    }
   }
-
-  phrase key="Bank of issue" {
-    definition "To raise a mound or dike about; to inclose, defend, or fortify with a bank; to embank. --Holland"
-    example "Banked well with earth."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To tilt sidewise in rounding a curve; – said of a flying machine, an aërocurve, or the like." {
+    }
   }
-
-  phrase key="To bank a fire" {
-    definition "A bench, as for rowers in a galley; also, a tier of oars. Placed on their banks, the lusty Trojan sweep Neptune's smooth face, and cleave the yielding deep. --Waller"
-  }
-
 }

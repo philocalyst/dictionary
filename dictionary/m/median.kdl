@@ -1,26 +1,30 @@
 dictionary-entry headword="Median" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Me\"di*an" region="General American"
-
+  
+  etymology "[L. medianus, fr. medius middle. See Medial.]"
+  pronunciation respelling="(mē′dĭ-an)" language="en" script="Latn"
+  pronunciation respelling="Me′di-an " language="en" script="Latn"
+  pronunciation respelling="Me′di-an" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Median , a. [L. medianus, fr. medius middle. See" {
+    
+    sense definition="Being in the middle; running through the middle; as, a median groove." {
     }
-
+    
+    sense definition="Situated in the middle; lying in a plane dividing a bilateral animal into right and left halves; – said of unpaired organs and parts; as, median coverts." {
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Geom."
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Geom."
+    }
   }
-
-  phrase key="Medial" {
-    definition "Being in the middle; running through the middle; as, a median groove"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A median line or point." {
+    }
   }
-
-  phrase key="Median line" {
-    definition "Any line in the mesial plane; specif., either of the lines in which the mesial plane meets the surface of the body. (b) The line drawn from an angle of a triangle to the middle of the opposite side; any line having the nature of a diameter"
-  }
-
-  phrase key="Median plane" {
-    definition "the mesial plane"
-  }
-
-  phrase key="Median point" {
-    definition "the point where the three median lines of a triangle mutually intersect. Median \\Me\"di*an\\, n. A median line or point"
-  }
-
 }

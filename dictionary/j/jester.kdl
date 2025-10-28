@@ -1,15 +1,29 @@
 dictionary-entry headword="Jester" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Jest\"er" region="General American"
-
-  etymology "Cf. {Gestour}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A buffoon; a merry-andrew; a court fool. This . . . was Yorick's skull, the king's jester. --Shak. Dressed in the motley garb that jesters wear. --Longfellow" {
+  
+  etymology "[Cf. Gestour.]"
+  pronunciation respelling="Jest′er" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A buffoon; a merry-andrew; a court fool." {
+      
+      example sentence="This . . . was Yorick’s skull, the king's jester." {
+        citation source="Shak."
+      }
+      
+      example sentence="Dressed in the motley garb that jesters wear." {
+        citation source="Longfellow."
+      }
     }
-
-    sense definition="A person addicted to jesting, or to indulgence in light and amusing talk. He ambled up and down With shallow jesters. --Shak" {
+    
+    sense definition="A person addicted to jesting, or to indulgence in light and amusing talk." {
+      
+      example sentence="""
+He ambled up and down
+ With shallow jesters.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

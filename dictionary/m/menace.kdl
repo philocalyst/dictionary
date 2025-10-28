@@ -1,20 +1,54 @@
 dictionary-entry headword="Menace" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Men\"ace" region="General American"
-
+  
+  etymology "[F., fr. L. minaciae threats, menaces, fr. minax, -acis, projecting, threatening, minae projecting points or pinnacles, threats. Cf. Amenable, Demean, Imminent, Minatory.]"
+  pronunciation respelling="(mĕn′ā̍s; 48)" language="en" script="Latn"
+  pronunciation respelling="(mĕn′ā̍s; 48)" language="en" script="Latn"
+  pronunciation respelling="(āst)" language="en" script="Latn"
+  pronunciation respelling="Men′ace " language="en" script="Latn"
+  pronunciation respelling="Men′ace " language="en" script="Latn"
+  pronunciation respelling="Men′ace" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Menace , n. [F., fr. L. minaciae threats, menaces, fr. minax, -acis, projecting, threatening, minae projecting points or pinnacles, threats. Cf" {
-      cross-reference type="related term" target="Amenable"
-      cross-reference type="related term" target="Demean"
+    
+    sense definition="The show of an intention to inflict evil; a threat or threatening; indication of a probable evil or catastrophe to come." {
+      
+      example sentence="His (the pope’s) commands, his rebukes, his menaces." {
+        citation source="Milman."
+      }
+      
+      example sentence="The dark menace of the distant war." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Imminent" {
-    definition "] The show of an intention to inflict evil; a threat or threatening; indication of a probable evil or catastrophe to come. His (the pope's) commands, his rebukes, his menaces. --Milman. The dark menace of the distant war. --Dryden. Menace \\Men\"ace\\, v. t. st); p. pr. & vb. n. .] [OF. menacier, F. menacer. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To express or show an intention to inflict, or to hold out a prospect of inflicting, evil or injury upon; to threaten; – usually followed by with before the harm threatened; as, to menace a country with war." {
+      
+      example sentence="My master . . . did menace me with death." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To threaten, as an evil to be inflicted." {
+      
+      example sentence="""
+By oath he menaced
+ Revenge upon the cardinal.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Menace" {
-    definition "To express or show an intention to inflict, or to hold out a prospect of inflicting, evil or injury upon; to threaten; -- usually followed by with before the harm threatened; as, to menace a country with war. My master . . . did menace me with death. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To act in threatening manner; to wear a threatening aspect." {
+      
+      example sentence="Who ever knew the heavens menace so?" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

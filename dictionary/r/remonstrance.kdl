@@ -1,19 +1,29 @@
 dictionary-entry headword="Remonstrance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*mon\"strance" region="General American"
-
-  etymology "Cf. OF. remonstrance, F. remonstrance. See {Remonstrate}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of remonstrating; as: A pointing out; manifestation; proof; demonstration. [Obs.] You may marvel why I . . . would not rather Make rash remonstrance of my hidden power Than let him be so lost. --Shak. (b) Earnest presentation of reason in opposition to something; protest; expostulation" {
-    }
-
-  }
-
+  
+  etymology "[Cf. OF. remonstrance, F. remonstrance. See Remonstrate.]"
+  pronunciation respelling="(-m?n′strans)" language="en" script="Latn"
+  pronunciation respelling="Re-mon′strance " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(R.C.Ch.) Same as" {
-      cross-reference type="related term" target="Monstrance"
+    
+    sense definition="The act of remonstrating" {
     }
-
+    
+    sense definition="A pointing out; manifestation; proof; demonstration." {
+      
+      example sentence="""
+You may marvel why I . . . would not rather
+ Make rash remonstrance of my hidden power
+ Than let him be so lost.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Earnest presentation of reason in opposition to something; protest; expostulation." {
+    }
+    
+    sense definition="Same as Monstrance." {
+    }
   }
-
 }

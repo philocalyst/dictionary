@@ -1,22 +1,25 @@
 dictionary-entry headword="Preacher" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Preach\"er" region="General American"
-
-  etymology "Cf. OF. preeschierre, prescheur, F. pr[^e"
-
-  part-of-speech pos="adjective" {
-    sense definition="One who preaches; one who discourses publicly on religious subjects. How shall they hear without a preacher? --Rom. x" {
-    }
-
-  }
-
+  
+  etymology "[Cf. OF. preeschierre, prescheur, F. prêcheur, L. praedicator.]"
+  pronunciation respelling="(prēch′ẽr)" language="en" script="Latn"
+  pronunciation respelling="Preach′er " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="2. One who inculcates anything with earnestness. No preacher is listened to but Time. --Swift" {
+    
+    sense definition="One who preaches; one who discourses publicly on religious subjects." {
+      
+      example sentence="How shall they hear without a preacher?" {
+        citation source="Rom. x. 14."
+      }
     }
-
+    
+    sense definition="One who inculcates anything with earnestness." {
+      
+      example sentence="No preacher is listened to but Time." {
+        citation source="Swift."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Preacher bird" {
-    definition "a toucan"
-  }
-
 }

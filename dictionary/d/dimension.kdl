@@ -1,28 +1,29 @@
 dictionary-entry headword="Dimension" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di*men\"sion" region="General American"
-
-  etymology "L. dimensio, fr. dimensus, p. p. of dimetiri to measure out; di- = dis- + metiri to measure: cf. F. dimension. See {Measure}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Measure in a single line, as length, breadth, height, thickness, or circumference; extension; measurement; -- usually, in the plural, measure in length and breadth, or in length, breadth, and thickness; extent; size; as, the dimensions of a room, or of a ship; the dimensions of a farm, of a kingdom. Gentlemen of more than ordinary dimensions. --W. Irving" {
+  
+  etymology "[L. dimensio, fr. dimensus, p. p. of dimetiri to measure out; di- = dis- + metiri to measure: cf. F. dimension. See Measure.]"
+  pronunciation respelling="Di-men′sion" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Measure in a single line, as length, breadth, height, thickness, or circumference; extension; measurement; – usually, in the plural, measure in length and breadth, or in length, breadth, and thickness; extent; size; as, the dimensions of a room, or of a ship; the dimensions of a farm, of a kingdom." {
+      
+      example sentence="Gentlemen of more than ordinary dimensions." {
+        citation source="W. Irving."
+      }
     }
-
+    
+    sense definition="Extent; reach; scope; importance; as, a project of large dimensions." {
+    }
+    
+    sense definition="The degree of manifoldness of a quantity; as, time is quantity having one dimension; volume has three dimensions, relative to extension." {
+    }
+    
+    sense definition="A literal factor, as numbered in characterizing a term. The term dimensions forms with the cardinal numbers a phrase equivalent to degree with the ordinal; thus, a2b2c is a term of five dimensions, or of the fifth degree." {
+    }
+    
+    sense definition="The manifoldness with which the fundamental units of time, length, and mass are involved in determining the units of other physical quantities." {
+      
+      label type="domain" value="Carp."
+    }
   }
-
-  phrase key="Space of dimension" {
-    definition "extension that has length but no breadth or thickness; a straight or curved line"
-  }
-
-  phrase key="Space of two dimensions" {
-    definition "extension which has length and breadth, but no thickness; a plane or curved surface"
-  }
-
-  phrase key="Space of three dimensions" {
-    definition "extension which has length, breadth, and thickness; a solid"
-  }
-
-  phrase key="Space of four dimensions" {
-    definition "Extent; reach; scope; importance; as, a project of large dimensions"
-  }
-
 }

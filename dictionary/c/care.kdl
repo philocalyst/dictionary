@@ -1,33 +1,65 @@
 dictionary-entry headword="Care" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A burdensome sense of responsibility; trouble caused by onerous duties; anxiety; concern; solicitude. Care keeps his watch in every old man's eye, And where care lodges, sleep will never lie. --Shak" {
-    }
-
-    sense definition="Him thy care must be to find. --Milton. Perplexed with a thousand cares. --Shak" {
-    }
-
-    sense definition="Attention or heed; caution; regard; heedfulness; watchfulness; as, take care; have a care. I thank thee for thy care and honest pains. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[AS. caru, cearu; akin to OS. kara sorrow, Goth. kara, OHG chara, lament, and perh. to Gr. γῆρυσ voice. Not akin to cure. Cf. Chary.]"
+  pronunciation respelling="(kâr)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Charge, oversight, or management, implying responsibility for safety and prosperity. The care of all the churches. --2 Cor. xi" {
+    
+    sense definition="A burdensome sense of responsibility; trouble caused by onerous duties; anxiety; concern; solicitude." {
+      
+      example sentence="""
+Care keeps his watch in every old man’s eye,
+ And where care lodges, sleep will never lie.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The object of watchful attention or anxiety. Right sorrowfully mourning her bereaved cares. --Spenser. Syn: Anxiety; solicitude; concern; caution; regard; management; direction; oversight. --" {
-      cross-reference type="related term" target="Care"
-      cross-reference type="related term" target="Anxiety"
+    
+    sense definition="Charge, oversight, or management, implying responsibility for safety and prosperity." {
+      
+      example sentence="The care of all the churches." {
+        citation source="2 Cor. xi. 28."
+      }
+      
+      example sentence="Him thy care must be to find." {
+        citation source="Milton."
+      }
+      
+      example sentence="Perplexed with a thousand cares." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Attention or heed; caution; regard; heedfulness; watchfulness; as, take care; have a care." {
+      
+      example sentence="I thank thee for thy care and honest pains." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The object of watchful attention or anxiety." {
+      
+      example sentence="Right sorrowfully mourning her bereaved cares." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Solicitude" {
-    definition "These words express mental pain in different degress. Care belongs primarily to the intellect, and becomes painful from overburdened thought. Anxiety denotes a state of distressing uneasiness fron the dread of evil. Solicitude expresses the same feeling in a diminished degree. Concern is opposed to indifference, and implies exercise of anxious thought more or less intense. We are careful about the means, solicitous and anxious about the end; we are solicitous to obtain a good, anxious to avoid an evil. Care \\Care\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To be anxious or solicitous; to be concerned; to have regard or interest; – sometimes followed by an objective of measure." {
+      
+      example sentence="I would not care a pin, if the other three were in." {
+        citation source="Shak."
+      }
+      
+      example sentence="Master, carest thou not that we perish?" {
+        citation source="Mark. iv. 38."
+      }
+      
+      example sentence="He cared not for the affection of the house." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="To care for" {
-    definition "To have under watchful attention; to take care of. (b) To have regard or affection for; to like or love. He cared not for the affection of the house. --Tennyson"
-  }
-
 }

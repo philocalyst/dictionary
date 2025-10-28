@@ -1,19 +1,22 @@
 dictionary-entry headword="Missing" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Miss" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Miss , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Missed"
+  
+  etymology "[From Miss, intransitive verb]"
+  pronunciation respelling="Miss′ing" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Absent from the place where it was expected to be found; lost; lacking; wanting; not present when called or looked for." {
+      
+      example sentence="Neither was there aught missing unto them." {
+        citation source="1 Sam. xxv. 7."
+      }
+      
+      example sentence="""
+For a time caught up to God, as once
+ Moses was in the mount, and missing long.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Missing" {
-    definition "To fail of hitting, reaching, getting, finding, seeing, hearing, etc.; as, to miss the mark one shoots at; to miss the train by being late; to miss opportunites of getting knowledge; to miss the point or meaning of something said. When a man misses his great end, happiness, he will acknowledge he judged not right. --Locke"
-  }
-
-  phrase key="To miss stays" {
-    definition "See under . Missing \\Miss\"ing\\, a. Absent from the place where it was expected to be found; lost; wanting; not present when called or looked for. Neither was there aught missing unto them. --1 Sam. xxv. 7. For a time caught up to God, as once Moses was in the mount, and missing long. --Milton"
-  }
-
 }

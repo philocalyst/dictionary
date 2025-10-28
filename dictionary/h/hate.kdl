@@ -1,13 +1,35 @@
 dictionary-entry headword="Hate" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Hate , v. t. [imp. & p. p. ; p. pr. & pr. & vb. n" {
-      cross-reference type="related term" target="Hated"
+  
+  etymology "[OE. haten, hatien, AS. hatian; akin to OS. hatan, hatōn to be hostile to, D. haten to hate, OHG. hazzēn, hazzōn, G. hassen, Icel. & Sw. hata, Dan. hade, Goth. hatan, hatjan. √36. Cf. Hate, noun, Heinous.]"
+  pronunciation respelling="(hāt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To have a great aversion to, with a strong desire that evil should befall the person toward whom the feeling is directed; to dislike intensely; to detest; as, to hate one’s enemies; to hate hypocrisy." {
+      
+      example sentence="Whosoever hateth his brother is a murderer." {
+        citation source="1 John iii. 15."
+      }
     }
-
+    
+    sense definition="To be very unwilling; followed by an infinitive, or a substantive clause with that; as, to hate to get into debt; to hate that anything should be wasted." {
+      
+      example sentence="I hate that he should linger here." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To love less, relatively." {
+    }
   }
-
-  phrase key="Hating" {
-    definition "To have a great aversion to, with a strong desire that evil should befall the person toward whom the feeling is directed; to dislike intensely; to detest; as, to hate one's enemies; to hate hypocrisy. Whosoever hateth his brother is a murderer. --1 John iii. 15"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Strong aversion coupled with desire that evil should befall the person toward whom the feeling is directed; as exercised toward things, intense dislike; hatred; detestation; – opposed to love." {
+      
+      example sentence="For in a wink the false love turns to hate." {
+        citation source="Tennyson."
+      }
+    }
   }
-
 }

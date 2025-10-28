@@ -1,25 +1,38 @@
 dictionary-entry headword="Acclaim" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*claim\"" region="General American"
-
-  etymology "L. acclamare; ad + clamare to cry out. See {Claim}, {Clamor}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To applaud. --Thomson" {
-      example "A glad acclaiming train."
+  
+  etymology "[L. acclamare; ad + clamare to cry out. See Claim, Clamor.]"
+  pronunciation respelling="Ac-claim′" language="en" script="Latn"
+  pronunciation respelling="Ac-claim′" language="en" script="Latn"
+  pronunciation respelling="Ac-claim′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To applaud." {
     }
-
+    
+    sense definition="To declare by acclamations." {
+      
+      example sentence="""
+While the shouting crowd
+ Acclaims thee king of traitors.
+""" {
+        citation source="Smollett."
+      }
+    }
+    
+    sense definition="To shout; as, to acclaim my joy." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To shout applause." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To declare by acclamations. While the shouting crowd Acclaims thee king of traitors. --Smollett" {
+    
+    sense definition="Acclamation." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To shout; as, to acclaim my joy. Acclaim \\Ac*claim\"\\, v. i. To shout applause. Acclaim \\Ac*claim\"\\, n. Acclamation. [Poetic] --Milton" {
-    }
-
-  }
-
 }

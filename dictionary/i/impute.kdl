@@ -1,26 +1,44 @@
 dictionary-entry headword="Impute" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*pute\"" region="General American"
-
-  etymology "imp. & p. p. {Imputed}; p. pr. & vb. n. {Imputing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To charge; to ascribe; to attribute; to set to the account of; to charge to one as the author, responsible originator, or possessor; -- generally in a bad sense. Nor you, ye proud, impute to these the fault, If memory o'er their tomb no trophies raise. --Gray. One vice of a darker shade was imputed to him -- envy. --Macaulay" {
+  
+  etymology "[F. imputer, L. imputare to bring into the reckoning, charge, impute; pref. im- in + putare to reckon, think. See Putative.]"
+  pronunciation respelling="Im-pute′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To charge; to ascribe; to attribute; to set to the account of; to charge to one as the author, responsible originator, or possessor; – generally in a bad sense." {
+      
+      example sentence="""
+Nor you, ye proud, impute to these the fault,
+ If memory o’er their tomb no trophies raise.
+""" {
+        citation source="Gray."
+      }
+      
+      example sentence="One vice of a darker shade was imputed to him – envy." {
+        citation source="Macaulay."
+      }
     }
-
+    
+    sense definition="To adjudge as one's own (the sin or righteousness) of another; as, the righteousness of Christ is imputed to us." {
+      
+      example sentence="It was imputed to him for righteousness." {
+        citation source="Rom. iv. 22."
+      }
+      
+      example sentence="""
+They merit
+ Imputed shall absolve them who renounce
+ Their own, both righteous and unrighteous deeds.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To take account of; to consider; to regard." {
+      
+      example sentence="If we impute this last humiliation as the cause of his death." {
+        citation source="Gibbon."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To adjudge as one's own (the sin or righteousness) of another; as, the righteousness of Christ is imputed to us. It was imputed to him for righteousness. --Rom. iv" {
-      label type="domain" value="Theol"
-    }
-
-    sense definition="They merit Imputed shall absolve them who renounce Their own, both righteous and unrighteous deeds. --Milton" {
-    }
-
-    sense definition="To take account of; to consider; to regard. [R.] If we impute this last humiliation as the cause of his death. --Gibbon. Syn: To ascribe; attribute; charge; reckon; consider; imply; insinuate; refer. See" {
-      cross-reference type="related term" target="Ascribe"
-    }
-
-  }
-
 }

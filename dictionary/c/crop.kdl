@@ -1,34 +1,79 @@
 dictionary-entry headword="Crop" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Cropped} (kr?pt); p. pr. & vb. n. {Cropping}."
-
-  part-of-speech pos="interjection" {
-    sense definition="To cut off the tops or tips of; to bite or pull off; to browse; to pluck; to mow; to reap. I will crop off from the top of his young twigs a tender one. --Ezek. xvii" {
-    }
-
-  }
-
+  
+  etymology "[OE. crop, croppe, craw, top of a plant, harvest, AS. crop, cropp, craw, top, bunch, ear of corn; akin to D. krop craw, G. kropf, Icel. kroppr hump or bunch on the body, body; but cf. also W. cropa, croppa, crop or craw of a bird, Ir. & Gael. sgroban. Cf. Croup, Crupper, Croup.]"
+  pronunciation respelling="(krŏp)" language="en" script="Latn"
+  pronunciation respelling="(krŏpt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="2. Fig.: To cut off, as if in harvest. Death . . . .crops the growing boys. --Creech" {
+    
+    sense definition="The pouchlike enlargement of the gullet of birds, serving as a receptacle for food; the craw." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To cause to bear a crop; as, to crop a field. Crop \\Crop\\, v. i. To yield harvest" {
+    
+    sense definition="The top, end, or highest part of anything, especially of a plant or tree." {
     }
-
+    
+    sense definition="That which is cropped, cut, or gathered from a single field, or of a single kind of grain or fruit, or in a single season; especially, the product of what is planted in the earth; fruit; harvest." {
+      
+      example sentence="""
+Lab’ring the soil, and reaping plenteous crop,
+ Corn, wine, and oil.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Grain or other product of the field while standing." {
+    }
+    
+    sense definition="Anything cut off or gathered." {
+      
+      example sentence="""
+Guiltless of steel, and from the razor free,
+ It falls a plenteous crop reserved for thee.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Hair cut close or short, or the act or style of so cutting; as, a convict's crop." {
+    }
+    
+    sense definition="A projecting ornament in carved stone. Specifically, a finial." {
+    }
+    
+    sense definition="Tin ore prepared for smelting." {
+    }
+    
+    sense definition="Outcrop of a vein or seam at the surface." {
+    }
+    
+    sense definition="A riding whip with a loop instead of a lash." {
+    }
   }
-
-  phrase key="To crop out" {
-    definition "To appear above the surface, as a seam or vein, or inclined bed, as of coal. (b) To come to light; to be manifest; to appear; as, the peculiarities of an author crop out"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cut off the tops or tips of; to bite or pull off; to browse; to pluck; to mow; to reap." {
+      
+      example sentence="I will crop off from the top of his young twigs a tender one." {
+        citation source="Ezek. xvii. 22."
+      }
+    }
+    
+    sense definition="Fig.: To cut off, as if in harvest." {
+      
+      example sentence="Death . . . .crops the growing boys."
+    }
+    
+    sense definition="To cause to bear a crop; as, to crop a field." {
+    }
   }
-
-  phrase key="To crop up" {
-    definition "The pouchlike enlargement of the gullet of birds, serving as a receptacle for food; the craw"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To yield harvest." {
+      
+      label type="domain" value="Geol."
+    }
   }
-
-  phrase key="Neck and crop" {
-    definition "altogether; roughly and at once"
-  }
-
 }

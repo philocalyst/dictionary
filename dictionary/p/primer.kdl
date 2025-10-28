@@ -1,21 +1,46 @@
 dictionary-entry headword="Primer" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Prim\"er" region="General American"
-
-  etymology "OF. primer, primier, premier, F. premier. See {Premier}."
-
+  
+  etymology "[OF. primer, primier, premier, F. premier. See Premier.]"
+  pronunciation respelling="Prim′er" language="en" script="Latn"
+  pronunciation respelling="Prim′er" language="en" script="Latn"
+  pronunciation respelling="Prim′er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Primer , n. One who, or that which, primes; specifically, an instrument or device for priming; esp., a cap, tube, or water containing percussion powder or other compound for igniting a charge of gunpowder. Primer \\Prim\"er\\, a. First; original; primary. [Obs.] --Drayton" {
-      example "The primer English kings."
+    
+    sense definition="One who, or that which, primes" {
     }
-
+    
+    sense definition="an instrument or device for priming; esp., a cap, tube, or water containing percussion powder or other compound for igniting a charge of gunpowder." {
+    }
   }
-
-  phrase key="Primer fine" {
-    definition "a fine due to the king on the writ or commencement of a suit by fine. --Blackstone"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="First; original; primary." {
+      
+      label type="domain" value="O. Eng. Law"
+      
+      label type="domain" value="Feudal Law"
+    }
   }
-
-  phrase key="Primer seizin" {
-    definition "Originally, a small prayer book for church service, containing the little office of the Virgin Mary; also, a work of elementary religious instruction. The primer, or office of the Blessed Virgin. --Bp. Stillingfleet"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Originally, a small prayer book for church service, containing the little office of the Virgin Mary; also, a work of elementary religious instruction." {
+      
+      example sentence="The primer, or office of the Blessed Virgin." {
+        citation source="Bp. Stillingfleet."
+      }
+    }
+    
+    sense definition="A small elementary book for teaching children to read; a reading or spelling book for a beginner." {
+      
+      example sentence="As he sat in the school at his prymer." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="A kind of type, of which there are two species; one, called long primer, intermediate in size between bourgeois and small pica [see Long primer]; the other, called great primer, larger than pica." {
+    }
   }
-
 }

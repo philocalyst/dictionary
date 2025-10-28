@@ -1,33 +1,119 @@
 dictionary-entry headword="Feel" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Feeling; perception. To intercept and have a more kindly feel of its genial warmth. --Hazlitt" {
+  
+  etymology "[AS. fēlan; akin to OS. gifōlian to perceive, D. voelen to feel, OHG. fuolen, G. fühlen, Icel. fālma to grope, and prob. to AS. folm palm of the hand, L. palma. Cf. Fumble, Palm.]"
+  pronunciation respelling="(fēl)" language="en" script="Latn"
+  pronunciation respelling="(fĕlt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To perceive by the touch; to take cognizance of by means of the nerves of sensation distributed all over the body, especially by those of the skin; to have sensation excited by contact of (a thing) with the body or limbs." {
+      
+      example sentence="""
+Who feel
+ Those rods of scorpions and those whips of steel.
+""" {
+        citation source="Creecn."
+      }
     }
-
-    sense definition="A sensation communicated by touching; impression made upon one who touches or handles; as, this leather has a greasy feel. The difference between these two tumors will be distinguished by the feel. --S. Sharp. Feel \\Feel\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Felt"
+    
+    sense definition="To touch; to handle; to examine by touching; as, feel this piece of silk; hence, to make trial of; to test; often with out." {
+      
+      example sentence="Come near, . . . that I may feel thee, my son." {
+        citation source="Gen. xxvii. 21."
+      }
+      
+      example sentence="He hath this to feel my affection to your honor." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To perceive by the mind; to have a sense of; to experience; to be affected by; to be sensible of, or sensitive to; as, to feel pleasure; to feel pain." {
+      
+      example sentence="Teach me to feel another’s woe." {
+        citation source="Pope."
+      }
+      
+      example sentence="Whoso keepeth the commandment shall feel no evil thing." {
+        citation source="Eccl. viii. 5."
+      }
+      
+      example sentence="He best can paint them who shall feel them most." {
+        citation source="Pope."
+      }
+      
+      example sentence="Mankind have felt their strength and made it felt." {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="To take internal cognizance of; to be conscious of; to have an inward persuasion of." {
+      
+      example sentence="For then, and not till then, he felt himself." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To perceive; to observe." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Feeling" {
-    definition "] hlen, Icel. f[=a]lma to grope, and prob. to AS. folm paim of the hand, L. palma. Cf"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have perception by the touch, or by contact of anything with the nerves of sensation, especially those upon the surface of the body." {
+    }
+    
+    sense definition="To have the sensibilities moved or affected." {
+      
+      example sentence="[She] feels with the dignity of a Roman matron" {
+        citation source="Burke."
+      }
+      
+      example sentence="And mine as man, who feel for all mankind." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To be conscious of an inward impression, state of mind, persuasion, physical condition, etc.; to perceive one's self to be; – followed by an adjective describing the state, etc.; as, to feel assured, grieved, persuaded." {
+      
+      example sentence="I then did feel full sick." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To know with feeling; to be conscious; hence, to know certainly or without misgiving." {
+      
+      example sentence="""
+Garlands . . . which I feel
+ I am not worthy yet to wear.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To appear to the touch; to give a perception; to produce an impression by the nerves of sensation; – followed by an adjective describing the kind of sensation." {
+      
+      example sentence="Blind men say black feels rough, and white feels smooth." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Fumble" {
-    definition "To perceive by the touch; to take cognizance of by means of the nerves of sensation distributed all over the body, especially by those of the skin; to have sensation excited by contact of (a thing) with the body or limbs. Who feel Those rods of scorpions and those whips of steel. --Creecn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Feeling; perception." {
+      
+      example sentence="To intercept and have a more kindly feel of its genial warmth." {
+        citation source="Hazlitt."
+      }
+    }
+    
+    sense definition="A sensation communicated by touching; impression made upon one who touches or handles; as, this leather has a greasy feel." {
+      
+      example sentence="The difference between these two tumors will be distinguished by the feel." {
+        citation source="S. Sharp."
+      }
+    }
   }
-
-  phrase key="To feel the helm" {
-    definition "To have perception by the touch, or by contact of anything with the nerves of sensation, especially those upon the surface of the body"
-  }
-
-  phrase key="To feel after" {
-    definition "to search for; to seek to find; to seek as a person groping in the dark. --Acts xvii. 27"
-    example "If haply they might feel after him, and find him."
-  }
-
-  phrase key="To feel of" {
-    definition "to examine by touching"
-  }
-
 }

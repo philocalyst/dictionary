@@ -1,20 +1,27 @@
 dictionary-entry headword="Privateer" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pri`va*teer\"" region="General American"
-
-  etymology "imp. & p. p. {Privateered}; p. pr. & vb. n. {Privateering}."
-
+  
+  etymology "[From Private.]"
+  pronunciation respelling="(prīˊvȧ-tēr′)" language="en" script="Latn"
+  pronunciation respelling="(prīˊvȧ-tērd′)" language="en" script="Latn"
+  pronunciation respelling="Priˊva-teer′ " language="en" script="Latn"
+  pronunciation respelling="Priˊva-teer′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An armed private vessel which bears the commission of the sovereign power to cruise against the enemy. See , under" {
-      cross-reference type="related term" target="Letters of marque"
-      cross-reference type="related term" target="Marque"
+    
+    sense definition="An armed private vessel which bears the commission of the sovereign power to cruise against the enemy. See Letters of marque, under Marque." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The commander of a privateer. Kidd soon threw off the character of a privateer and became a pirate. --Macaulay" {
+    
+    sense definition="The commander of a privateer." {
+      
+      example sentence="Kidd soon threw off the character of a privateer and became a pirate." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cruise in a privateer." {
+    }
+  }
 }

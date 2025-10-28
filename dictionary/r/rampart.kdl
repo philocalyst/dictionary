@@ -1,16 +1,31 @@
 dictionary-entry headword="Rampart" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ram\"part" region="General American"
-
-  etymology "imp. & p. p. {Ramparted}; p. pr. & vb. n. {Ramparting}."
-
-  part-of-speech pos="verb" {
-    sense definition="Rampart , v. t. To surround or protect with, or as with, a rampart or ramparts. Those grassy hills, those glittering dells, Proudly ramparted with rocks. --Coleridge" {
+  
+  etymology "[F. rempart, OF. rempar, fr. remparer to fortify, se remparer to fence or intrench one’s self; pref. re- re- + pref. en- (L. in) + parer to defend, parry, prepare, L. parare to prepare. See Pare.]"
+  pronunciation respelling="(răm′pärt)" language="en" script="Latn"
+  pronunciation respelling="Ram′part " language="en" script="Latn"
+  pronunciation respelling="Ram′part" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which fortifies and defends from assault; that which secures safety; a defense or bulwark." {
     }
-
+    
+    sense definition="A broad embankment of earth round a place, upon which the parapet is raised. It forms the substratum of every permanent fortification." {
+    }
   }
-
-  phrase key="Rampart gun" {
-    definition "That which fortifies and defends from assault; that which secures safety; a defense or bulwark"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To surround or protect with, or as with, a rampart or ramparts." {
+      
+      example sentence="""
+Those grassy hills, those glittering dells,
+ Proudly ramparted with rocks.
+""" {
+        citation source="Coleridge."
+      }
+      
+      label type="domain" value="Fort."
+    }
   }
-
 }

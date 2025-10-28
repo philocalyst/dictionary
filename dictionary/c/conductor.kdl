@@ -1,37 +1,33 @@
 dictionary-entry headword="Conductor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*duct\"or" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="One who, or that which, conducts; a leader; a commander; a guide; a manager; a director. Zeal, the blind conductor of the will. --Dryden" {
-    }
-
-    sense definition="One in charge of a public conveyance, as of a railroad train or a street car. [U. S.]" {
-    }
-
-    sense definition="A substance or body capable of being a medium for the transmission of certain forces, esp. heat or electricity; specifically, a lightning rod" {
-      label type="domain" value="Physics"
-    }
-
-    sense definition="A grooved sound or staff used for directing instruments, as lithontriptic forceps, etc.; a director" {
-      label type="domain" value="Surgery"
-    }
-
-  }
-
+  
+  etymology "[LL., a carrier, transporter, L., a lessee.]"
+  pronunciation respelling="(kŏn-dŭk′tẽr)" language="en" script="Latn"
+  pronunciation respelling="Con-duct′or " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The leader or director of an orchestra or chorus" {
-      label type="domain" value="Music"
+    
+    sense definition="One who, or that which, conducts; a leader; a commander; a guide; a manager; a director." {
+      
+      example sentence="Zeal, the blind conductor of the will." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Same as" {
-      label type="domain" value="Arch"
-      cross-reference type="related term" target="Leader"
+    
+    sense definition="One in charge of a public conveyance, as of a railroad train or a street car." {
     }
-
+    
+    sense definition="The leader or director of an orchestra or chorus." {
+    }
+    
+    sense definition="A substance or body capable of being a medium for the transmission of certain forces, esp. heat or electricity; specifically, a lightning rod." {
+    }
+    
+    sense definition="A grooved sound or staff used for directing instruments, as lithontriptic forceps, etc.; a director." {
+    }
+    
+    sense definition="Same as Leader." {
+      
+      label type="domain" value="Elec."
+    }
   }
-
-  phrase key="Prime conductor" {
-    definition "the largest conductor of an electrical machine, serving to collect, accumulate, or retain the electricity"
-  }
-
 }

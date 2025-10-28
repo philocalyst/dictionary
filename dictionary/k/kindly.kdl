@@ -1,27 +1,67 @@
 dictionary-entry headword="Kindly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Kind\"ly" region="General American"
-
-  etymology "Compar. {Kindlier}; superl. {Kindliest}."
-
+  
+  etymology "[AS. cyndelic. See Kind, noun ]"
+  pronunciation respelling="(kīnd′ly̆)" language="en" script="Latn"
+  pronunciation respelling="(kīnd′lĭ-ẽr)" language="en" script="Latn"
+  pronunciation respelling="Kind′ly " language="en" script="Latn"
+  pronunciation respelling="Kind′ly" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="According to the kind or nature; natural. [R.] The kindly fruits of the earth. --Book of Com. Prayer. An herd of bulls whom kindly rage doth sting. --Spenser. Whatsoever as the Son of God he may do, it is kindly for Him as the Son of Man to save the sons of men. --L. Andrews" {
+    
+    sense definition="According to the kind or nature; natural." {
+      
+      example sentence="The kindly fruits of the earth." {
+        citation source="Book of Com. Prayer."
+      }
+      
+      example sentence="An herd of bulls whom kindly rage doth sting." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Whatsoever as the Son of God he may do, it is kindly for
+ Him as the Son of Man to save the sons of men.
+""" {
+        citation source="L. Andrews."
+      }
     }
-
-    sense definition="Humane; congenial; sympathetic; hence, disposed to do good to; benevolent; gracious; kind; helpful; as, kindly affections, words, acts, etc. The shade by which my life was crossed, . . . Has made me kindly with my kind. --Tennyson" {
+    
+    sense definition="Humane; congenial; sympathetic; hence, disposed to do good to; benevolent; gracious; kind; helpful; as, kindly affections, words, acts, etc." {
+      
+      example sentence="""
+The shade by which my life was crossed, . . . 
+ Has made me kindly with my kind.
+""" {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="Naturally; fitly. [Obs.] --Chaucer. Examine how kindly the Hebrew manners of speech mix and incorporate with the English language --Addison" {
+    
+    sense definition="Favorable; mild; gentle; auspicious; beneficent." {
+      
+      example sentence="In soft silence shed the kindly shower." {
+        citation source="Pope."
+      }
+      
+      example sentence="Should e’er a kindlier time ensue." {
+        citation source="Wordsworth."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Favorable; mild; gentle; auspicious; beneficent. In soft silence shed the kindly shower. --Pope. Should e'er a kindlier time ensue. --Wordsworth. Note: ``Nothing ethical was connoted in kindly once: it was simply the adjective of kind. But it is God's ordinance that kind should be kindly, in our modern sense of the word as well; and thus the word has attained this meaning.'' --Trench. Kindly \\Kind\"ly\\, adv" {
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Naturally; fitly." {
+      
+      example sentence="Examine how kindly the Hebrew manners of speech mix and incorporate with the English language" {
+        citation source="Addison."
+      }
     }
-
-    sense definition="In a kind manner; congenially; with good will; with a disposition to make others happy, or to oblige. Be kindly affectioned one to another, with brotherly love. --Rom. xii. 10" {
+    
+    sense definition="In a kind manner; congenially; with good will; with a disposition to make others happy, or to oblige." {
+      
+      example sentence="Be kindly affectioned one to another, with brotherly love." {
+        citation source="Rom. xii. 10."
+      }
     }
-
   }
-
 }

@@ -1,31 +1,45 @@
 dictionary-entry headword="Congress" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con\"gress" region="General American"
-
+  
+  etymology "[L. congressus, fr. congredi, p. p. -gressus, to go or come together; con- + grati to go or step, gradus step: cf. F. congr�s. See Grade.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Con′gress" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Congress , n.; pl. . [L. congressus, fr. congredi, p. p. -gressus, to go or come together; con- + grati to go or step, gradus step: cf. F. congr?s. See" {
-      cross-reference type="related term" target="Congresses"
+    
+    sense definition="A meeting of individuals, whether friendly or hostile; an encounter." {
+      
+      example sentence="""
+Here Pallas urges on, and Lausus there;
+ Their congress in the field great Jove withstands.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="A sudden encounter; a collision; a shock; – said of things." {
+      
+      example sentence="From these laws may be deduced the rules of the congresses and reflections of two bodies." {
+        citation source="Cheyne."
+      }
+    }
+    
+    sense definition="The coming together of a male and female in sexual commerce; the act of coition." {
+    }
+    
+    sense definition="A gathering or assembly; a conference." {
+    }
+    
+    sense definition="A formal assembly, as of princes, deputies, representatives, envoys, or commissioners; esp., a meeting of the representatives of several governments or societies to consider and determine matters of common interest." {
+      
+      example sentence="The European powers strove to . . . accommodate their differences at the congress of Vienna." {
+        citation source="Alison."
+      }
+    }
+    
+    sense definition="The collective body of senators and representatives of the people of a nation, esp. of a republic, constituting the chief legislative body of the nation." {
+    }
+    
+    sense definition="The lower house of the Spanish Cortes, the members of which are elected for three years." {
+    }
   }
-
-  phrase key="Grade" {
-    definition "A meeting of individuals, whether friendly or hostile; an encounter. Here Pallas urges on, and Lausus there; Their congress in the field great Jove withstands. --Dryden"
-  }
-
-  phrase key="The Continental Congress" {
-    definition "an assembly of deputies from the thirteen British colonies in America, appointed to deliberate in respect to their common interests. They first met in 1774, and from time thereafter until near the close of the Revolution"
-  }
-
-  phrase key="The Federal Congress" {
-    definition "the assembly of representatives of the original States of the American Union, who met under the Articles of Confederation from 1781 till 1789"
-  }
-
-  phrase key="Congress boot" {
-    definition "or , a high shoe or half-boot, coming above the ankle, and having the sides made in part of some elastic material which stretches to allow the boot to be drawn on and off"
-  }
-
-  phrase key="Congress water" {
-    definition "a saline mineral water from the Congress spring at Saratoga, in the State of New York. Syn: Assembly; meeting; convention; convocation; council; diet; conclave; parliament; legislature"
-  }
-
 }

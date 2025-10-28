@@ -1,16 +1,30 @@
 dictionary-entry headword="Correlative" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cor*rel\"a*tive" region="General American"
-
-  etymology "Cf. F. corr['e"
-
+  
+  etymology "[Cf. F. corrélatif.]"
+  pronunciation respelling="(k?r-r?l′?-t?v)" language="en" script="Latn"
+  pronunciation respelling="Cor-rel′a-tive " language="en" script="Latn"
+  pronunciation respelling="Cor-rel′a-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="One who, or that which, stands in a reciprocal relation, or is correlated, to some other person or thing. --Locke. Spiritual things and spiritual men are correlatives. --Spelman" {
+    
+    sense definition="Having or indicating a reciprocal relation." {
+      
+      example sentence="Father and son, prince and subject, stranger and citizen, are correlative terms." {
+        citation source="Hume."
+      }
     }
-
-    sense definition="The antecedent of a pronoun" {
-      label type="domain" value="Gram"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who, or that which, stands in a reciprocal relation, or is correlated, to some other person or thing." {
+      
+      example sentence="Spiritual things and spiritual men are correlatives." {
+        citation source="Spelman."
+      }
+    }
+    
+    sense definition="The antecedent of a pronoun." {
+    }
+  }
 }

@@ -1,15 +1,21 @@
 dictionary-entry headword="Antiphony" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="An*tiph\"o*ny" region="General American"
-
+  
+  etymology "[See Antiphon.]"
+  pronunciation respelling="An-tiph′o-ny" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Antiphony , n.; pl. . [See" {
-      cross-reference type="related term" target="Antiphonies"
+    
+    sense definition="A musical response; also, antiphonal chanting or signing." {
     }
-
+    
+    sense definition="An anthem or psalm sung alternately by a choir or congregation divided into two parts. Also figuratively." {
+      
+      example sentence="""
+O! never more for me shall winds intone,
+ With all your tops, a vast antiphony.
+""" {
+        citation source="R. Browning."
+      }
+    }
   }
-
-  phrase key="Antiphon" {
-    definition "A musical response; also, antiphonal chanting or signing"
-  }
-
 }

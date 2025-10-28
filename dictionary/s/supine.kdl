@@ -1,23 +1,37 @@
 dictionary-entry headword="Supine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Su*pine\"" region="General American"
-
-  etymology "L. supinus, akin to sub under, super above. Cf. {Sub-}, {Super-}."
-
+  
+  etymology "[L. supinus, akin to sub under, super above. Cf. Sub-, Super-.]"
+  pronunciation respelling="(sū̍-pīn′)" language="en" script="Latn"
+  pronunciation respelling="(sū′pīn)" language="en" script="Latn"
+  pronunciation respelling="Su-pine′ " language="en" script="Latn"
+  pronunciation respelling="Su′pine " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Lying on the back, or with the face upward; – opposed to prone." {
+    }
+    
+    sense definition="Leaning backward, or inclining with exposure to the sun; sloping; inclined." {
+      
+      example sentence="""
+If the vine
+ On rising ground be placed, or hills supine.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Negligent; heedless; indolent; listless." {
+      
+      example sentence="He became pusillanimous and supine, and openly exposed to any temptation." {
+        citation source="Woodward."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Lying on the back, or with the face upward; -- opposed to prone" {
+    
+    sense definition="A verbal noun; or (according to C.F.Becker), a case of the infinitive mood ending in -um and -u, that in -um being sometimes called the former supine, and that in -u the latter supine." {
     }
-
-    sense definition="Leaning backward, or inclining with exposure to the sun; sloping; inclined. If the vine On rising ground be placed, or hills supine. --Dryden" {
-    }
-
-    sense definition="Negligent; heedless; indolent; listless. He became pusillanimous and supine, and openly exposed to any temptation. --Woodward. Syn: Negligent; heedless; indolent; thoughtless; inattentive; listless; careless; drowsy. -- , adv. --" {
-      cross-reference type="related term" target="Su*pine\"ly"
-    }
-
   }
-
-  phrase key="Su*pine\"ness" {
-    definition "n. Supine \\Su\"pine\\, n. A verbal noun; or (according to C.F.Becker), a case of the infinitive mood ending in -um and -u, that in -um being sometimes called the former supine, and that in -u the latter supine"
-  }
-
 }

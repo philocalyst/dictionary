@@ -1,19 +1,46 @@
 dictionary-entry headword="Hell" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. hell; akin to D. hel, OHG. hella, G. h[\"o"
-
-  part-of-speech pos="noun" {
-    sense definition="Hell , n. lle, Icel. hal, Sw. helfvete, Dan. helvede, Goth. halja, and to AS. helan to conceal. ???. Cf. , v. t" {
-      cross-reference type="related term" target="Hele"
+  
+  etymology "[AS. hell; akin to D. hel, OHG. hella, G. hölle, Icel. hal, Sw. helfvete, Dan. helvede, Goth. halja, and to AS. helan to conceal. ���. Cf. Hele, transitive verb, Conceal, Cell, Helmet, Hole, Occult.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The place of the dead, or of souls after death; the grave; – called in Hebrew sheol, and by the Greeks hades." {
+      
+      example sentence="He descended into hell." {
+        citation source="Book of Common Prayer."
+      }
+      
+      example sentence="Thou wilt not leave my soul in hell." {
+        citation source="Ps. xvi. 10."
+      }
     }
-
+    
+    sense definition="The place or state of punishment for the wicked after death; the abode of evil spirits. Hence, any mental torment; anguish." {
+      
+      example sentence="""
+It is a knell
+ That summons thee to heaven or to hell.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A place where outcast persons or things are gathered" {
+    }
+    
+    sense definition="A dungeon or prison; also, in certain running games, a place to which those who are caught are carried for detention." {
+    }
+    
+    sense definition="A gambling house." {
+    }
+    
+    sense definition="A place into which a tailor throws his shreds, or a printer his broken type." {
+    }
   }
-
-  phrase key="Conceal" {
-    definition "The place of the dead, or of souls after death; the grave; -- called in Hebrew sheol, and by the Greeks hades. He descended into hell. --Book of Common Prayer. Thou wilt not leave my soul in hell. --Ps. xvi. 10"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To overwhelm." {
+    }
   }
-
-  phrase key="Gates of hell" {
-    definition "See , n., 4. Hell \\Hell\\, v. t. To overwhelm. --Spenser"
-  }
-
 }

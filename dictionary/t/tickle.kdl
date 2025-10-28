@@ -1,15 +1,72 @@
 dictionary-entry headword="Tickle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tic\"kle" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Tickle , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tickled"
+  
+  etymology "[Perhaps freq. of tick to beat; pat; but cf. also AS. citelian to tickle, D. kittelen, G. kitzlen, OHG. chizzilōn, chuzzilōn, Icel. kitla. Cf. Kittle, transitive verb]"
+  pronunciation respelling="Tic′kle" language="en" script="Latn"
+  pronunciation respelling="Tic′kle" language="en" script="Latn"
+  pronunciation respelling="Tic′kle" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To touch lightly, so as to produce a peculiar thrilling sensation, which commonly causes laughter, and a kind of spasm which become dangerous if too long protracted." {
+      
+      example sentence="If you tickle us, do we not laugh?" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To please; to gratify; to make joyous." {
+      
+      example sentence="Pleased with a rattle, tickled with a straw." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Such a nature
+ Tickled with good success, disdains the shadow
+ Which he treads on at noon.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Tickling" {
-    definition "To touch lightly, so as to produce a peculiar thrilling sensation, which commonly causes laughter, and a kind of spasm which become dengerous if too long protracted. If you tickle us, do we not laugh? --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To feel titillation." {
+      
+      example sentence="""
+He with secret joy therefore
+ Did tickle inwardly in every vein.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To excite the sensation of titillation." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Ticklish; easily tickled." {
+    }
+    
+    sense definition="Liable to change; uncertain; inconstant." {
+      
+      example sentence="The world is now full tickle, sikerly." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="So tickle is the state of earthy things." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Wavering, or liable to waver and fall at the slightest touch; unstable; easily overthrown." {
+      
+      example sentence="Thy head stands so tickle on thy shoulders, that a milkmaid, if she be in love, may sigh it off." {
+        citation source="Shak."
+      }
+    }
+  }
 }

@@ -1,18 +1,36 @@
 dictionary-entry headword="Emprise" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Em*prise\"" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[OF. emprise, fr. emprendre to undertake; pref. em- (L. in) + F. prendre to take, L. prehendere, prendere; prae before + a verb akin to E. get. See Get, and cf. Enterprise, Impresa.]"
+  pronunciation respelling="Em-prise′" language="en" script="Latn"
+  pronunciation respelling="Em-prise′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An enterprise; endeavor; adventure. --Chaucer. In brave pursuit of chivalrous emprise. --Spenser. The deeds of love and high emprise. --Longfellow" {
+    
+    sense definition="An enterprise; endeavor; adventure." {
+      
+      example sentence="In brave pursuit of chivalrous emprise." {
+        citation source="Spenser."
+      }
+      
+      example sentence="The deeds of love and high emprise." {
+        citation source="Longfellow."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="The qualifies which prompt one to undertake difficult and dangerous exploits. I love thy courage yet and bolt emprise; But here thy sword can do thee little stead. --Milton" {
+    
+    sense definition="The qualifies which prompt one to undertake difficult and dangerous exploits." {
+      
+      example sentence="""
+I love thy courage yet and bolt emprise;
+ But here thy sword can do thee little stead.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To undertake." {
+    }
+  }
 }

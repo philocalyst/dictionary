@@ -1,40 +1,59 @@
 dictionary-entry headword="Wag" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Colloq."
-
-  part-of-speech pos="noun" {
-    sense definition="To move one way and the other; to be shaken to and fro; to vibrate. The resty sieve wagged ne'er the more. --Dryden" {
+  
+  etymology "[OE. waggen; probably of Scand. origin; cf. Sw. vagga to rock a cradle, vagga cradle, Icel. vagga, Dan. vugge; akin to AS. wagian to move, wag, wegan to bear, carry, G. & D. bewegen to move, and E. weigh. √136. See Weigh.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move one way and the other with quick turns; to shake to and fro; to move vibratingly; to cause to vibrate, as a part of the body; as, to wag the head." {
+      
+      example sentence="No discerner durst wag his tongue in censure." {
+        citation source="Shak."
+      }
+      
+      example sentence="Every one that passeth thereby shall be astonished, and wag his head." {
+        citation source="Jer. xviii. 16."
+      }
     }
-
-    sense definition="To be in action or motion; to move; to get along; to progress; to stir. quoth he, --Shak" {
-      example "Thus we may see,"
-      example "how the world wags."
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To move one way and the other; to be shaken to and fro; to vibrate." {
+      
+      example sentence="The resty sieve wagged ne’er the more." {
+        citation source="Dryden."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To go; to depart; to pack oft. [R.] I will provoke him to 't, or let him wag. --Shak. Wag \\Wag\\, n. [From , v.]" {
-      cross-reference type="related term" target="Wag"
+    
+    sense definition="To be in action or motion; to move; to get along; to progress; to stir." {
+      
+      example sentence="“Thus we may see,” quoth he, “how the world wags.”" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of wagging; a shake; as, a wag of the head. [Colloq.]" {
+    
+    sense definition="To go; to depart; to pack oft." {
+      
+      example sentence="I will provoke him to 't, or let him wag." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="[Perhaps shortened from wag-halter a rogue.] A man full of sport and humor; a ludicrous fellow; a humorist; a wit; a joker. We wink at wags when they offend. --Dryden. A counselor never pleaded without a piece of pack thread in his hand, which he used to twist about a finger all the while he was speaking; the wags used to call it the thread of his discourse. --Addison. Wag \\Wag\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wagged"
+  }
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="The act of wagging; a shake; as, a wag of the head." {
     }
-
+    
+    sense definition="A man full of sport and humor; a ludicrous fellow; a humorist; a wit; a joker." {
+      
+      example sentence="We wink at wags when they offend." {
+        citation source="Dryden."
+      }
+      
+      example sentence="A counselor never pleaded without a piece of pack thread in his hand, which he used to twist about a finger all the while he was speaking; the wags used to call it the thread of his discourse." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Wagging" {
-    definition "] 136. See"
-  }
-
-  phrase key="Weigh" {
-    definition "Note: Wag expresses specifically the motion of the head and body used in buffoonery, mirth, derision, sport, and mockery"
-  }
-
 }

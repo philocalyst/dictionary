@@ -1,20 +1,89 @@
 dictionary-entry headword="Incorporate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*cor\"po*rate" region="General American"
-
-  etymology "L. incorporatus. See {In-} not, and {Corporate}."
-
+  
+  etymology "[L. incorporatus. See In- not, and Corporate.]"
+  pronunciation respelling="In-cor′po-rate" language="en" script="Latn"
+  pronunciation respelling="In-cor′po-rate" language="en" script="Latn"
+  pronunciation respelling="In-cor′po-rate" language="en" script="Latn"
+  pronunciation respelling="In-cor′po-rate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Not consisting of matter; not having a material body; incorporeal; spiritual. Moses forbore to speak of angles, and things invisible, and incorporate. --Sir W. Raleigh" {
+    
+    sense definition="Not consisting of matter; not having a material body; incorporeal; spiritual." {
+      
+      example sentence="Moses forbore to speak of angles, and things invisible, and incorporate." {
+        citation source="Sir W. Raleigh."
+      }
     }
-
-    sense definition="Not incorporated; not existing as a corporation; as, an incorporate banking association. Incorporate \\In*cor\"po*rate\\, a. [L. incorporatus, p. p. of incorporare to incorporate; pref. in- in + corporare to make into a body. See .] Corporate; incorporated; made one body, or united in one body; associated; mixed together; combined; embodied. As if our hands, our sides, voices, and minds Had been incorporate. --Shak. A fifteenth part of silver incorporate with gold. --Bacon. Incorporate \\In*cor\"po*rate\\, v. i. To unite in one body so as to make a part of it; to be mixed or blended; -- usually followed by with. Painters' colors and ashes do better incorporate will oil. --Bacon. He never suffers wrong so long to grow, And to incorporate with right so far As it might come to seem the same in show. --Daniel. Incorporate \\In*cor\"po*rate\\, v. t. [imp. & p. p" {
-      cross-reference type="related term" target="Corporate"
+    
+    sense definition="Not incorporated; not existing as a corporation; as, an incorporate banking association." {
     }
-
   }
-
-  phrase key="Incorporated" {
-    definition "To form into a body; to combine, as different ingredients. into one consistent mass. By your leaves, you shall not stay alone, Till holy church incorporate two in one. --Shak"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Corporate; incorporated; made one body, or united in one body; associated; mixed together; combined; embodied." {
+      
+      example sentence="""
+As if our hands, our sides, voices, and minds
+ Had been incorporate.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="A fifteenth part of silver incorporate with gold." {
+        citation source="Bacon."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form into a body; to combine, as different ingredients, into one consistent mass." {
+      
+      example sentence="""
+By your leaves, you shall not stay alone,
+ Till holy church incorporate two in one.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To unite with a material body; to give a material form to; to embody." {
+      
+      example sentence="The idolaters, who worshiped their images as gods, supposed some spirit to be incorporated therein." {
+        citation source="Bp. Stillingfleet."
+      }
+    }
+    
+    sense definition="To unite with, or introduce into, a mass already formed; as, to incorporate copper with silver; – used with with and into." {
+    }
+    
+    sense definition="To unite intimately; to blend; to assimilate; to combine into a structure or organization, whether material or mental; as, to incorporate provinces into the realm; to incorporate another’s ideas into one's work." {
+      
+      example sentence="The Romans did not subdue a country to put the inhabitants to fire and sword, but to incorporate them into their own community." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To form into a legal body, or body politic; to constitute into a corporation recognized by law, with special functions, rights, duties and liabilities; as, to incorporate a bank, a railroad company, a city or town, etc." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To unite in one body so as to make a part of it; to be mixed or blended; – usually followed by with." {
+      
+      example sentence="Painters' colors and ashes do better incorporate will oil." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+He never suffers wrong so long to grow,
+ And to incorporate with right so far
+ As it might come to seem the same in show.
+""" {
+        citation source="Daniel."
+      }
+    }
+  }
 }

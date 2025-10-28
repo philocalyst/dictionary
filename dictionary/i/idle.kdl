@@ -1,42 +1,61 @@
 dictionary-entry headword="Idle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="I\"dle" region="General American"
-
-  etymology "Compar. {Idler}; superl. {Idlest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Of no account; useless; vain; trifling; unprofitable; thoughtless; silly; barren. --Shak. Every idle word that men shall speak, they shall give account thereof in the day of judgment. --Matt. xii. 36. Down their idle weapons dropped. --Milton. This idle story became important. --Macaulay" {
-      example "Deserts idle."
+  
+  etymology "[OE. idel, AS. īdel vain, empty, useless; akin to OS. īdal, D. ijdel, OHG. ītal vain, empty, mere, G. eitel, Dan. & Sw. idel mere, pure, and prob. to Gr. � clear, pure, � to burn. Cf. Ether.]"
+  pronunciation respelling="I′dle" language="en" script="Latn"
+  pronunciation respelling="I′dle" language="en" script="Latn"
+  pronunciation respelling="I′dle" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Of no account; useless; vain; trifling; unprofitable; thoughtless; silly; barren." {
+      
+      example sentence="Every idle word that men shall speak, they shall give account thereof in the day of judgment." {
+        citation source="Matt. xii. 36."
+      }
+      
+      example sentence="Down their idle weapons dropped." {
+        citation source="Milton."
+      }
+      
+      example sentence="This idle story became important." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="Not called into active service; not turned to appropriate use; unemployed; as, idle hours. The idle spear and shield were high uphing. --Milton" {
+    
+    sense definition="Not called into active service; not turned to appropriate use; unemployed; as, idle hours." {
+      
+      example sentence="The idle spear and shield were high uphing." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Not employed; unoccupied with business; inactive; doing nothing; as, idle workmen. Why stand ye here all the day idle? --Matt. xx. 6" {
+    
+    sense definition="Not employed; unoccupied with business; inactive; doing nothing; as, idle workmen." {
+      
+      example sentence="Why stand ye here all the day idle?" {
+        citation source="Matt. xx. 6."
+      }
     }
-
-    sense definition="Given rest and ease; averse to labor or employment; lazy; slothful; as, an idle fellow" {
+    
+    sense definition="Given rest and ease; averse to labor or employment; lazy; slothful; as, an idle fellow." {
     }
-
-    sense definition="Light-headed; foolish. [Obs.] --Ford" {
+    
+    sense definition="Light-headed; foolish." {
+      
+      label type="domain" value="Mach."
+      
+      label type="domain" value="Mach."
     }
-
   }
-
-  phrase key="Idle pulley" {
-    definition "a pulley that rests upon a belt to tighten it; a pulley that only guides a belt and is not used to transmit power"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lose or spend time in inaction, or without being employed in business." {
+    }
   }
-
-  phrase key="Idle wheel" {
-    definition "a gear wheel placed between two others, to transfer motion from one to the other without changing the direction of revolution"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To spend in idleness; to waste; to consume; – often followed by away; as, to idle away an hour a day." {
+    }
   }
-
-  phrase key="In idle" {
-    definition "in vain. --Chaucer. Syn: Unoccupied; unemployed; vacant; inactive; indolent; sluggish; slothful; useless; ineffectual; futile; frivolous; vain; trifling; unprofitable; unimportant. Usage: , , . A propensity to inaction is expressed by each of these words; they differ in the cause and degree of this characteristic. Indolent denotes an habitual love to ease, a settled dislike of movement or effort; idle is opposed to , and denotes a dislike of continuous exertion. Lazy is a stronger and more contemptuous term than indolent. Idle \\I\"dle\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-    example "God saith, thou shalt not take the name of thy Lord God in idle."
-  }
-
-  phrase key="Idling" {
-    definition "] To lose or spend time in inaction, or without being employed in business. --Shak. Idle \\I\"dle\\, v. t. To spend in idleness; to waste; to consume; -- often followed by away; as, to idle away an hour a day"
-  }
-
 }

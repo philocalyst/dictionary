@@ -1,25 +1,73 @@
 dictionary-entry headword="Kern" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Ir. ceatharnach.Cf. {Cateran}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A light-armed foot soldier of the ancient militia of Ireland and Scotland; -- distinguished from gallowglass, and often used as a term of contempt. --Macaulay. Now for our Irish wars; We must supplant those rough, rug-headed kerns. --Shak" {
-    }
-
-    sense definition="An idler; a vagabond. --Wharton. Kern \\Kern\\, n. A part of the face of a type which projects beyond the body, or shank. Kern \\Kern\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="O. Eng. Law"
-      cross-reference type="related term" target="Kerned"
-    }
-
-  }
-
+  
+  etymology "[Ir. ceatharnach.Cf. Cateran. ]"
+  pronunciation respelling="(kẽrn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Any kind of boor or low-lived person. [Obs.] --Blount" {
+    
+    sense definition="A light-armed foot soldier of the ancient militia of Ireland and Scotland; – distinguished from gallowglass, and often used as a term of contempt." {
+      
+      example sentence="""
+Now for our Irish wars;
+ We must supplant those rough, rug-headed kerns.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Any kind of boor or low-lived person." {
+    }
+    
+    sense definition="An idler; a vagabond." {
+    }
   }
-
-  phrase key="Kerning" {
-    definition "To harden, as corn in ripening. [Obs.] --Carew"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A part of the face of a type which projects beyond the body, or shank, such as in certain italic letters." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form with a kern. See 2d Kern." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A churn." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A hand mill. See Quern." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To harden, as corn in ripening." {
+    }
+    
+    sense definition="To take the form of kernels; to granulate." {
+      
+      example sentence="It is observed that rain makes the salt kern." {
+        citation source="Dampier."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Kernel; corn; grain." {
+    }
+    
+    sense definition="The last handful or sheaf reaped at the harvest." {
+    }
+    
+    sense definition="The harvest-home." {
+    }
+  }
 }

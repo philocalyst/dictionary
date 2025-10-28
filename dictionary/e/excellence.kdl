@@ -1,21 +1,35 @@
 dictionary-entry headword="Excellence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"cel*lence" region="General American"
-
-  etymology "F. excellence, L. excellentia."
-
+  
+  etymology "[F. excellence, L. excellentia.]"
+  pronunciation respelling="Ex′cel-lence" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The quality of being excellent; state of possessing good qualities in an eminent degree; exalted merit; superiority in virtue. Consider first that great Or bright infers not excellence. --Milton" {
+    
+    sense definition="The quality of being excellent; state of possessing good qualities in an eminent degree; exalted merit; superiority in virtue." {
+      
+      example sentence="""
+Consider first that great
+ Or bright infers not excellence.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="An excellent or valuable quality; that by which any one excels or is eminent; a virtue." {
+      
+      example sentence="With every excellence refined." {
+        citation source="Beattie."
+      }
+    }
+    
+    sense definition="A title of honor or respect; – more common in the form excellency." {
+      
+      example sentence="""
+I do greet your excellence
+ With letters of commission from the king.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="An excellent or valuable quality; that by which any one excels or is eminent; a virtue. With every excellence refined. --Beattie" {
-    }
-
-    sense definition="A title of honor or respect; -- more common in the form excellency. I do greet your excellence With letters of commission from the king. --Shak. Syn: Superiority; pre[\"e]minence; perfection; worth; goodness; purity; greatness" {
-    }
-
-  }
-
 }

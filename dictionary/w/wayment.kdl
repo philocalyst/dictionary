@@ -1,16 +1,29 @@
 dictionary-entry headword="Wayment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Way\"ment" region="General American"
-
-  etymology "imp. & p. p. {Waymented}; p. pr. & vb. n. {Waymenting}."
-
-  part-of-speech pos="verb" {
-    sense definition="Wayment , v. i. [OE. waymenten, OF. waimenter, gaimenter, guaimenter, from wai, guai, woe! (of Teutonic origin; see ) and L. lamentari to lament. See .] To lament; to grieve; to wail. [Written also .] [Obs.] Thilke science . . . maketh a man to waymenten. --Chaucer. For what boots it to weep and wayment, When ill is chanced? --Spenser. Wayment \\Way\"ment\\, n. Grief; lamentation; mourning. [Written also .] [Obs.] --Spenser" {
-      cross-reference type="related term" target="Woe"
-      cross-reference type="related term" target="Lament"
-      cross-reference type="related term" target="waiment"
-      cross-reference type="related term" target="waiment"
+  
+  etymology "[OE. waymenten, OF. waimenter, gaimenter, guaimenter, from wai, guai, woe! (of Teutonic origin; see Woe) and L. lamentari to lament. See Lament.]"
+  pronunciation respelling="Way′ment" language="en" script="Latn"
+  pronunciation respelling="Way′ment" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lament; to grieve; to wail." {
+      
+      example sentence="Thilke science . . . maketh a man to waymenten." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+For what boots it to weep and wayment,
+ When ill is chanced?
+""" {
+        citation source="Spenser."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Grief; lamentation; mourning." {
+    }
+  }
 }

@@ -1,13 +1,36 @@
 dictionary-entry headword="Scold" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Scold , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Scolded"
+  
+  etymology "[Akin to D. schelden, G. schelten, OHG. sceltan, Dan. skielde.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To find fault or rail with rude clamor; to brawl; to utter harsh, rude, boisterous rebuke; to chide sharply or coarsely; – often with at; as, to scold at a servant." {
+      
+      example sentence="""
+Pardon me, lords, ’t is the first time ever
+ I was forced to scold.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Scolding" {
-    definition "One who scolds, or makes a practice of scolding; esp., a rude, clamorous woman; a shrew. She is an irksome, brawling scold. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To chide with rudeness and clamor; to rate; also, to rebuke or reprove with severity." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who scolds, or makes a practice of scolding; esp., a rude, clamorous woman; a shrew." {
+      
+      example sentence="She is an irksome, brawling scold." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A scolding; a brawl." {
+    }
+  }
 }

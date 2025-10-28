@@ -1,15 +1,40 @@
 dictionary-entry headword="Brook" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. brok, broke, brook, AS. br[=o"
-
-  part-of-speech pos="verb" {
-    sense definition="Empires itself, as doth an inland brook Into the main of waters. --Shak. Brook \\Brook\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Brooked"
+  
+  etymology "[OE. brok, broke, brook, AS. brōc; akin to D. broek, LG. brōk, marshy ground, OHG. pruoh, G. bruch marsh; prob. fr. the root of E. break, so as that it signifies water breaking through the earth, a spring or brook, as well as a marsh. See Break, transitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A natural stream of water smaller than a river or creek." {
+      
+      example sentence="The Lord thy God bringeth thee into a good land, a land of brooks of water." {
+        citation source="Deut. viii. 7."
+      }
+      
+      example sentence="""
+Empires itself, as doth an inland brook
+ Into the main of waters.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Brooking" {
-    definition "To use; to enjoy. [Obs.] --Chaucer"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To use; to enjoy." {
+    }
+    
+    sense definition="To bear; to endure; to put up with; to tolerate; as, young men can not brook restraint." {
+      
+      example sentence="""
+Shall we, who could not brook one lord,
+ Crouch to the wicked ten?
+""" {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="To deserve; to earn." {
+    }
   }
-
 }

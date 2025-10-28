@@ -1,12 +1,31 @@
 dictionary-entry headword="Safe-conduct" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Safe\"-con\"duct" region="General American"
-
-  etymology "Safe + conduct: cf. F. sauf-conduit."
-
+  
+  etymology "[Safe + conduct: cf. F. sauf-conduit.]"
+  pronunciation respelling="Safe′-con′duct" language="en" script="Latn"
+  pronunciation respelling="Safeˊ-con-duct′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Safe-conduct , n. That which gives a safe passage; either a convoy or guard to protect a person in an enemy's country or a foreign country, or (b) a writing, pass, or warrant of security, given to a person to enable him to travel with safety. --Shak. Safe-conduct \\Safe`-con*duct\"\\, v. t. To conduct safely; to give safe-conduct to. [Poetic] He him by all the bonds of love besought To safe-conduct his love. --Spenser" {
+    
+    sense definition="That which gives a safe passage" {
     }
-
+    
+    sense definition="a convoy or guard to protect a person in an enemy’s country or a foreign country" {
+    }
+    
+    sense definition="a writing, pass, or warrant of security, given to a person to enable him to travel with safety." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To conduct safely; to give safe-conduct to." {
+      
+      example sentence="""
+He him by all the bonds of love besought
+ To safe-conduct his love.
+""" {
+        citation source="Spenser."
+      }
+    }
+  }
 }

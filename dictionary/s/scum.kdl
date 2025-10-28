@@ -1,19 +1,49 @@
 dictionary-entry headword="Scum" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Of Scand. origin; cf. Dan. & Sw. skum, Icel. sk?m, LG. schum, D. schuim, OHG. sc?m, G. schaum; probably from a root meaning, to cover. [root"
-
+  
+  etymology "[Of Scand. origin; cf. Dan. & Sw. skum, Icel. skūm, LG. schum, D. schuim, OHG. scūm, G. schaum; probably from a root meaning, to cover. √158. Cf. Hide skin, Meerschaum, Skim, verb, Sky.]"
+  pronunciation respelling="(skŭm)" language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="Scum , v. i. To form a scum; to become covered with scum. Also used figuratively. Life, and the interest of life, have stagnated and scummed over. --A. K. H. Boyd. Scum \\Scum\\, n. 158. Cf. skin" {
-      cross-reference type="related term" target="Hide"
+    
+    sense definition="The extraneous matter or impurities which rise to the surface of liquids in boiling or fermentation, or which form on the surface by other means; also, the scoria of metals in a molten state; dross." {
+      
+      example sentence="Some to remove the scum as it did rise." {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="refuse; recrement; anything vile or worthless." {
+      
+      example sentence="The great and innocent are insulted by the scum and refuse of the people." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Meerschaum" {
-    definition "The extraneous matter or impurities which rise to the surface of liquids in boiling or fermentation, or which form on the surface by other means; also, the scoria of metals in a molten state; dross. Some to remove the scum it did rise. --Spenser"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take the scum from; to clear off the impure matter from the surface of; to skim." {
+      
+      example sentence="You that scum the molten lead." {
+        citation source="Dryden & Lee."
+      }
+    }
+    
+    sense definition="To sweep or range over the surface of." {
+      
+      example sentence="Wandering up and down without certain seat, they lived by scumming those seas and shores as pirates." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Scumming" {
-    definition "To take the scum from; to clear off the impure matter from the surface of; to skim. You that scum the molten lead. --Dryden & Lee"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form a scum; to become covered with scum. Also used figuratively." {
+      
+      example sentence="Life, and the interest of life, have stagnated and scummed over." {
+        citation source="A. K. H. Boyd."
+      }
+    }
   }
-
 }

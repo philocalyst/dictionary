@@ -1,28 +1,39 @@
 dictionary-entry headword="Caution" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cau\"tion" region="General American"
-
-  etymology "imp. & p. p. {Cautioned}; p. pr. & vb. n. {Cautioning}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A careful attention to the probable effects of an act, in order that failure or harm may be avoided; prudence in regard to danger; provident care; wariness" {
-    }
-
-  }
-
+  
+  etymology "[F. caution a security, L. cautio, fr. cavere (For scavere) to be on one’s guard, to take care (orig.) to be on the watch, see; akin to E. show.]"
+  pronunciation respelling="Cau′tion" language="en" script="Latn"
+  pronunciation respelling="Cau′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Security; guaranty; bail. [R.] The Parliament would yet give his majesty sufficient caution that the war should be prosecuted. --Clarendon" {
+    
+    sense definition="A careful attention to the probable effects of an act, in order that failure or harm may be avoided; prudence in regard to danger; provident care; wariness." {
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Precept or warning against evil of any kind; exhortation to wariness; advice; injunction. In way of caution I must tell you. --Shak" {
+    
+    sense definition="Security; guaranty; bail." {
+      
+      example sentence="The Parliament would yet give his majesty sufficient caution that the war should be prosecuted." {
+        citation source="Clarendon."
+      }
     }
-
+    
+    sense definition="Precept or warning against evil of any kind; exhortation to wariness; advice; injunction." {
+      
+      example sentence="In way of caution I must tell you." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A pledge, bond, or other security for the performance of an obligation either in or out of judicial proceedings; the promise or contract of one not for himself but another; security." {
+    }
   }
-
-  phrase key="Caution money" {
-    definition "money deposited by way of security or guaranty, as by a student at an English university. Syn: Care; forethought; forecast; heed; prudence; watchfulness; vigilance; circumspection; anxiety; providence; counsel; advice; warning; admonition"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give notice of danger to; to warn; to exhort [one] to take heed." {
+      
+      example sentence="You cautioned me against their charms." {
+        citation source="Swift."
+      }
+    }
   }
-
 }

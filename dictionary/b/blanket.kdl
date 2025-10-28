@@ -1,33 +1,45 @@
 dictionary-entry headword="Blanket" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Blan\"ket" region="General American"
-
-  etymology "imp. & p. p. {Blanketed}; p. pr. & vb. n. {Blanketing}."
-
+  
+  etymology "[F. blanchet, OF. also blanket, a woolen waistcoat or shirt, the blanket of a printing press; prop. white woolen stuff, dim. of blanc white; blanquette a kind of white pear, fr. blanc white. See Blank, adjective]"
+  pronunciation respelling="Blan′ket" language="en" script="Latn"
+  pronunciation respelling="Blan′ket" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To cover with a blanket. I'll . . . blanket my loins. --Shak" {
+    
+    sense definition="A heavy, loosely woven fabric, usually of wool, and having a nap, used in bed clothing; also, a similar fabric used as a robe; or any fabric used as a cover for a horse." {
     }
-
-    sense definition="To toss in a blanket by way of punishment. We'll have our men blanket 'em i' the hall. --B. Jonson" {
+    
+    sense definition="A piece of rubber, felt, or woolen cloth, used in the tympan to make it soft and elastic." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To take the wind out of the sails of (another vessel) by sailing to windward of her" {
+    
+    sense definition="A streak or layer of blubber in whales." {
+      
+      example sentence="""
+Nor heaven peep through the blanket of the dark
+ To cry, “Hold, hold!”
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Blanket cattle" {
-    definition "A heavy, loosely woven fabric, usually of wool, and having a nap, used in bed clothing; also, a similar fabric used as a robe; or any fabric used as a cover for a horse"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cover with a blanket." {
+      
+      example sentence="I’ll . . . blanket my loins." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To toss in a blanket by way of punishment." {
+      
+      example sentence="We'll have our men blanket 'em i' the hall." {
+        citation source="B. Jonson."
+      }
+    }
+    
+    sense definition="To take the wind out of the sails of (another vessel) by sailing to windward of her." {
+    }
   }
-
-  phrase key="Blanket sheet" {
-    definition "a newspaper of folio size"
-  }
-
-  phrase key="A wet blanket" {
-    definition "anything which damps, chills, dispirits, or discour?ges"
-  }
-
 }

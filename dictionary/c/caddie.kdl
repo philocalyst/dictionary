@@ -1,21 +1,32 @@
 dictionary-entry headword="Caddie" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cad\"die" region="General American"
-
+  
+  etymology "[See Cadet.]"
+  pronunciation respelling="Cad′die" language="en" script="Latn"
+  pronunciation respelling="Cad′ie" language="en" script="Latn"
+  pronunciation respelling="Cad′die" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Caddie , n. [Written also , , , and" {
-      cross-reference type="related term" target="caddy"
-      cross-reference type="related term" target="cadie"
-      cross-reference type="related term" target="cady"
+    
+    sense definition="A cadet." {
     }
-
+    
+    sense definition="A lad; young fellow." {
+    }
+    
+    sense definition="One who does errands or other odd jobs." {
+    }
+    
+    sense definition="An attendant who carries a golf player’s clubs, tees his ball, etc." {
+    }
   }
-
-  phrase key="cawdy" {
-    definition "A cadet. [Obs. Scot.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A Scotch errand boy, porter, or messenger." {
+      
+      example sentence="Every Scotchman, from the peer to the cadie." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="cady" {
-    definition "] Every Scotchman, from the peer to the cadie. --Macaulay"
-  }
-
 }

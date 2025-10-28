@@ -1,11 +1,38 @@
 dictionary-entry headword="Spright" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Sprite}."
-
-  part-of-speech pos="verb" {
-    sense definition="Spirit; mind; soul; state of mind; mood. [Obs.] Spright \\Spright\\, v. t. To haunt, as a spright. [Obs.] --Shak" {
-      example "The high heroic spright."
+  
+  etymology "[See Sprite.]"
+  pronunciation respelling="(sprīt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Spirit; mind; soul; state of mind; mood." {
+      
+      example sentence="Wondrous great grief groweth in my spright." {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="A supernatural being; a spirit; a shade; an apparition; a ghost." {
+      
+      example sentence="""
+Forth he called, out of deep darkness dread,
+ Legions of sprights.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="To thee, O Father, Son, and Sacred Spright." {
+        citation source="Fairfax."
+      }
+    }
+    
+    sense definition="A kind of short arrow." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To haunt, as a spright." {
+    }
+  }
 }

@@ -1,14 +1,64 @@
 dictionary-entry headword="Bombast" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bom\"bast" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Bombast , a. High-sounding; inflated; big without meaning; magniloquent; bombastic. evades them with a bombast circumstance, Horribly stuffed with epithets of war. --Shak. Nor a tall metaphor in bombast way. --Cowley. Bombast \\Bom\"bast\\ (b[o^]m\"b[.a]st or b[u^]m\"b[.a]st; 277), n. [OF. bombace cotton, LL. bombax cotton, bombasium a doublet of cotton; hence, padding, wadding, fustian. See" {
+  
+  etymology "[OF. bombace cotton, LL. bombax cotton, bombasium a doublet of cotton; hence, padding, wadding, fustian. See Bombazine.]"
+  pronunciation respelling="(bŏm′bȧst or bŭm′bȧst; 277)" language="en" script="Latn"
+  pronunciation respelling="(bŏm-bȧst′ or bŭm-bȧst′)" language="en" script="Latn"
+  pronunciation respelling="Bom′bast " language="en" script="Latn"
+  pronunciation respelling="Bom′bast" language="en" script="Latn"
+  pronunciation respelling="Bom-bast′ " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Originally, cotton, or cotton wool." {
+      
+      example sentence="A candle with a wick of bombast." {
+        citation source="Lupton."
+      }
     }
-
+    
+    sense definition="Cotton, or any soft, fibrous material, used as stuffing for garments; stuffing; padding." {
+      
+      example sentence="How now, my sweet creature of bombast!" {
+        citation source="Shak."
+      }
+      
+      example sentence="Doublets, stuffed with four, five, or six pounds of bombast at least." {
+        citation source="Stubbes."
+      }
+    }
+    
+    sense definition="Fig.: High-sounding words; an inflated style; language above the dignity of the occasion; fustian." {
+      
+      example sentence="Yet noisy bombast carefully avoid." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Bombazine" {
-    definition "Originally, cotton, or cotton wool. A candle with a wick of bombast. --Lupton"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="High-sounding; inflated; big without meaning; magniloquent; bombastic." {
+      
+      example sentence="""
+[He] evades them with a bombast circumstance,
+ Horribly stuffed with epithets of war.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Nor a tall metaphor in bombast way." {
+        citation source="Cowley."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To swell or fill out; to pad; to inflate." {
+      
+      example sentence="Not bombasted with words vain ticklish ears to feed." {
+        citation source="Drayton."
+      }
+    }
+  }
 }

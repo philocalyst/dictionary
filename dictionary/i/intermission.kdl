@@ -1,26 +1,24 @@
 dictionary-entry headword="Intermission" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In`ter*mis\"sion" region="General American"
-
-  etymology "L. intermissio: cf. F. intermission. See {Intermit}."
-
+  
+  etymology "[L. intermissio: cf. F. intermission. See Intermit.]"
+  pronunciation respelling="Inˊter-mis′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act or the state of intermitting; the state of being neglected or disused; disuse; discontinuance. --B. Jonson" {
+    
+    sense definition="The act or the state of intermitting; the state of being neglected or disused; disuse; discontinuance." {
     }
-
-    sense definition="Intervention; interposition. [Obs.] --Heylin. Syn: Cessation; interruption; interval; pause; stop; rest; suspension. See" {
-      cross-reference type="related term" target="Cessation"
+    
+    sense definition="Cessation for a time; an intervening period of time; an interval; a temporary pause; as, to labor without intermission; an intermission of ten minutes." {
+      
+      example sentence="Rest or intermission none I find." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="The temporary cessation or subsidence of a fever; the space of time between the paroxysms of a disease. Intermission is an entire cessation, as distinguished from remission, or abatement of fever." {
+    }
+    
+    sense definition="Intervention; interposition." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Cessation for a time; an intervening period of time; an interval; a temporary pause; as, to labor without intermission; an intermission of ten minutes. Rest or intermission none I find. --Milton" {
-    }
-
-    sense definition="The temporary cessation or subsidence of a fever; the space of time between the paroxysms of a disease. Intermission is an entire cessation, as distinguished from remission, or abatement of fever" {
-      label type="domain" value="Medicine"
-    }
-
-  }
-
 }

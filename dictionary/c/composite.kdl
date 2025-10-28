@@ -1,27 +1,34 @@
 dictionary-entry headword="Composite" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*pos\"ite" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Composite (?; 277), a. [L. compositus made up of parts, p. p. of componere. See , v. t., and cf" {
-      cross-reference type="related term" target="Compound"
+  
+  etymology "[L. compositus made up of parts, p. p. of componere. See Compound, transitive verb, and cf. Compost.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Com-pos′ite " language="en" script="Latn"
+  pronunciation respelling="Com-pos′ite " language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Made up of distinct parts or elements; compounded; as, a composite language." {
+      
+      example sentence="Happiness, like air and water . . . is composite." {
+        citation source="Landor."
+      }
     }
-
+    
+    sense definition="Belonging to a certain order which is composed of the Ionic order grafted upon the Corinthian. It is called also the Roman or the Italic order, and is one of the five orders recognized by the Italian writers of the sixteenth century. See Capital." {
+    }
+    
+    sense definition="Belonging to the order Compositæ; bearing involucrate heads of many small florets, as the daisy, thistle, and dandelion." {
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Compost" {
-    definition "Made up of distinct parts or elements; compounded; as, a composite language. Happiness, like air and water . . . is composite. --Landor"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is made up of parts or compounded of several elements; composition; combination; compound." {
+    }
   }
-
-  phrase key="Composite" {
-    definition "one made by a combination, or blending, of several distinct photographs. --F. Galton"
-  }
-
-  phrase key="Composite sailing" {
-    definition "a combination of parallel and great circle sailing"
-  }
-
-  phrase key="Composite ship" {
-    definition "one with a wooden casing and iron frame. Composite \\Com*pos\"ite\\ (?; 277), n. That which is made up of parts or compounded of several elements; composition; combination; compound"
-  }
-
 }

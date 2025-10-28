@@ -1,18 +1,70 @@
 dictionary-entry headword="Initiate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*i\"ti*ate" region="General American"
-
+  
+  etymology "[L. initiatus, p. p. of initiare to begin, fr. initium beginning. See Initial.]"
+  pronunciation respelling="In-i′ti-ate" language="en" script="Latn"
+  pronunciation respelling="In-i′ti-ate" language="en" script="Latn"
+  pronunciation respelling="In-i′ti-ate" language="en" script="Latn"
+  pronunciation respelling="In-i′ti-ate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To introduce by a first act; to make a beginning with; to set afoot; to originate; to commence; to begin or enter upon." {
+      
+      example sentence="How are changes of this sort to be initiated?" {
+        citation source="I. Taylor."
+      }
+    }
+    
+    sense definition="To acquaint with the beginnings; to instruct in the rudiments or principles; to introduce." {
+      
+      example sentence="Providence would only initiate mankind into the useful knowledge of her treasures, leaving the rest to employ our industry." {
+        citation source="Dr. H. More."
+      }
+      
+      example sentence="To initiate his pupil into any part of learning, an ordinary skill in the governor is enough." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="To introduce into a society or organization; to confer membership on; especially, to admit to a secret order with mysterious rites or ceremonies." {
+      
+      example sentence="The Athenians believed that he who was initiated and instructed in the mysteries would obtain celestial honor after death." {
+        citation source="Bp. Warburton."
+      }
+      
+      example sentence="He was initiated into half a dozen clubs before he was one and twenty." {
+        citation source="Spectator."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To do the first act; to perform the first rite; to take the initiative." {
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Unpracticed; untried; new." {
+    }
+    
+    sense definition="Begun; commenced; introduced to, or instructed in, the rudiments; newly admitted." {
+      
+      example sentence="""
+To rise in science as in bliss,
+ Initiate in the secrets of the skies.
+""" {
+        citation source="Young."
+      }
+      
+      label type="domain" value="Law"
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Unpracticed; untried; new. [Obs.] --Shak" {
-      example "The initiate fear that wants hard use."
+    
+    sense definition="One who is, or is to be, initiated." {
     }
-
-    sense definition="Begun; commenced; introduced to, or instructed in, the rudiments; newly admitted. To rise in science as in bliss, Initiate in the secrets of the skies. --Young" {
-    }
-
   }
-
-  phrase key="Initiate tenant by courtesy" {
-    definition "To introduce by a first act; to make a beginning with; to set afoot; to originate; to commence; to begin or enter upon. How are changes of this sort to be initiated? --I. Taylor"
-  }
-
 }

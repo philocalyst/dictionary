@@ -1,26 +1,28 @@
 dictionary-entry headword="Spoliation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Spo`li*a\"tion" region="General American"
-
-  etymology "L. spoliatio; cf. F. spoliation. See {Spoil}, v. t."
-
-  part-of-speech pos="noun" {
-    sense definition="The act of plundering; robbery; deprivation; despoliation. Legal spoliation, which will impoverish one part of the community in order to corrupt the remainder. --Sir G. C. Lewis" {
+  
+  etymology "[L. spoliatio: cf. F. spoliation. See Spoil, transitive verb]"
+  pronunciation respelling="(spō′lĭ-ā′shŭn)" language="en" script="Latn"
+  pronunciation respelling="Spoˊli-a′tion " language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of plundering; robbery; deprivation; despoliation." {
+      
+      example sentence="Legal spoliation, which will impoverish one part of the community in order to corrupt the remainder." {
+        citation source="Sir G. C. Lewis."
+      }
     }
-
-    sense definition="Robbery or plunder in war; especially, the authorized act or practice of plundering neutrals at sea" {
+    
+    sense definition="Robbery or plunder in war; especially, the authorized act or practice of plundering neutrals at sea." {
     }
-
+    
+    sense definition="The act of an incumbent in taking the fruits of his benefice without right, but under a pretended title." {
+    }
+    
+    sense definition="A process for possession of a church in a spiritual court." {
+    }
+    
+    sense definition="Injury done to a document." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of an incumbent in taking the fruits of his benefice without right, but under a pretended title. --Blackstone. (b) A process for possession of a church in a spiritual court" {
-      label type="domain" value="Eccl. Law"
-    }
-
-    sense definition="Injury done to a document" {
-      label type="domain" value="Law"
-    }
-
-  }
-
 }

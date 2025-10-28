@@ -1,36 +1,44 @@
 dictionary-entry headword="Popular" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pop\"u*lar" region="General American"
-
-  etymology "L. popularis, fr. populus people: cf. F. populaire. See {People}."
-
+  
+  etymology "[L. popularis, fr. populus people: cf. F. populaire. See People.]"
+  pronunciation respelling="Pop′u-lar" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to the common people, or to the whole body of the people, as distinguished from a select portion; as, the popular voice; popular elections. --Bacon. --Milton. The men commonly held in popular estimation are greatest at a distance. --J. H. Newman" {
-      example "Popular states."
-      example "So the popular vote inclines."
+    
+    sense definition="Of or pertaining to the common people, or to the whole body of the people, as distinguished from a select portion; as, the popular voice; popular elections." {
+      
+      example sentence="The men commonly held in popular estimation are greatest at a distance." {
+        citation source="J. H. Newman."
+      }
     }
-
-    sense definition="Beloved or approved by the people; pleasing to people in general, or to many people; as, a popular preacher; a popular law; a popular administration" {
+    
+    sense definition="Suitable to common people; easy to be comprehended; not abstruse; familiar; plain." {
+      
+      example sentence="Homilies are plain popular instructions." {
+        citation source="Hooker."
+      }
     }
-
-    sense definition="Prevailing among the people; epidemic; as, a popular disease. [Obs.] --Johnson" {
+    
+    sense definition="Adapted to the means of the common people; possessed or obtainable by the many; hence, cheap; common; ordinary; inferior; as, popular prices; popular amusements." {
+      
+      example sentence="The smallest figs, called popular figs, . . . are, of all others, the basest and of least account." {
+        citation source="Holland."
+      }
     }
-
+    
+    sense definition="Beloved or approved by the people; pleasing to people in general, or to many people; as, a popular preacher; a popular law; a popular administration." {
+    }
+    
+    sense definition="Devoted to the common people; studious of the favor of the populace." {
+      
+      example sentence="Such popular humanity is treason." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Prevailing among the people; epidemic; as, a popular disease." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Suitable to common people; easy to be comprehended; not abstruse; familiar; plain. Homilies are plain popular instructions. --Hooker" {
-    }
-
-    sense definition="Adapted to the means of the common people; possessed or obtainable by the many; hence, cheap; common; ordinary; inferior; as, popular prices; popular amusements. The smallest figs, called popular figs, . . . are, of all others, the basest and of least account. --Holland" {
-    }
-
-    sense definition="Devoted to the common people; studious of the favor of the populace. [R.] Such popular humanity is treason. --Addison" {
-    }
-
-  }
-
-  phrase key="Popular action" {
-    definition "an action in which any person may sue for penalty imposed by statute. --Blackstone"
-  }
-
 }

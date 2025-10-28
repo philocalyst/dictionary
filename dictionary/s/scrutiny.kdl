@@ -1,27 +1,38 @@
 dictionary-entry headword="Scrutiny" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Scru\"ti*ny" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[L. scrutinium, fr. scrutari to search carefully, originally, to search even to the rags, fr. scruta trash, trumpery; perhaps akin to E. shred: cf. AS. scrudnian to make scrutiny.]"
+  pronunciation respelling="Scru′ti-ny" language="en" script="Latn"
+  pronunciation respelling="Scru′ti-ny" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Close examination; minute inspection; critical observation. They that have designed exactness and deep scrutiny have taken some one part of nature. --Sir M. Hale. Thenceforth I thought thee worth my nearer view And narrower scrutiny. --Milton" {
+    
+    sense definition="Close examination; minute inspection; critical observation." {
+      
+      example sentence="They that have designed exactness and deep scrutiny have taken some one part of nature." {
+        citation source="Sir M. Hale."
+      }
+      
+      example sentence="""
+Thenceforth I thought thee worth my nearer view
+ And narrower scrutiny.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="An examination of catechumens, in the last week of Lent, who were to receive baptism on Easter Day" {
-      label type="domain" value="Anc. Church"
+    
+    sense definition="An examination of catechumens, in the last week of Lent, who were to receive baptism on Easter Day." {
     }
-
+    
+    sense definition="A ticket, or little paper billet, on which a vote is written." {
+    }
+    
+    sense definition="An examination by a committee of the votes given at an election, for the purpose of correcting the poll." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A ticket, or little paper billet, on which a vote is written" {
-      label type="domain" value="Canon Law"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To scrutinize." {
     }
-
-    sense definition="An examination by a committee of the votes given at an election, for the purpose of correcting the poll. --Brande & C" {
-      label type="domain" value="Parliamentary Practice"
-    }
-
   }
-
 }

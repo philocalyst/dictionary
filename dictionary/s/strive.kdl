@@ -1,20 +1,56 @@
 dictionary-entry headword="Strive" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="An effort; a striving. --Chapman" {
+  
+  etymology "[OF. estriver; of Teutonic origin, and akin to G. streben, D. streven, Dan. straebe, Sw. sträfva. Cf. Strife.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To make efforts; to use exertions; to endeavor with earnestness; to labor hard." {
+      
+      example sentence="""
+Was for this his ambition strove
+ To equal Caesar first, and after, Jove?
+""" {
+        citation source="Cowley."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Strife; contention. [Obs.] --Wyclif (luke xxi. 9). Strive \\Strive\\, v. i. [imp. ; p. p. (Rarely" {
-      cross-reference type="related term" target="Strove"
-      cross-reference type="related term" target="Striven"
+    
+    sense definition="To struggle in opposition; to be in contention or dispute; to contend; to contest; – followed by against or with before the person or thing opposed; as, strive against temptation; strive for the truth." {
+      
+      example sentence="My Spirit shall not always strive with man." {
+        citation source="Gen. vi. 3."
+      }
+      
+      example sentence="Why dost thou strive against him?" {
+        citation source="Job xxxiii. 13."
+      }
+      
+      example sentence="""
+Now private pity strove with public hate,
+ Reason with rage, and eloquence with fate.
+""" {
+        citation source="Denham."
+      }
     }
-
+    
+    sense definition="To vie; to compete; to be a rival." {
+      
+      example sentence="""
+[Not] that sweet grove
+ Of Daphne, by Orontes and the inspired
+ Castalian spring, might with this paradise
+ Of Eden strive.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Strove" {
-    definition "To make efforts; to use exertions; to endeavor with earnestness; to labor hard. Was for this his ambition strove To equal C[ae]sar first, and after, Jove? --Cowley"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An effort; a striving." {
+    }
+    
+    sense definition="Strife; contention." {
+    }
   }
-
 }

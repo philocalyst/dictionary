@@ -1,15 +1,32 @@
 dictionary-entry headword="Valor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Val\"or" region="General American"
-
+  
+  etymology "[OE. valour, OF. valor, valur, valour, F. valeur, LL. valor, fr. L. valere to be strong, or worth. See Valiant.]"
+  pronunciation respelling="Val′or" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Valor , n. [OE. valour, OF. valor, valur, valour, F. valeur, LL. valor, fr. L. valere to be strong, or worth. See" {
+    
+    sense definition="Value; worth." {
     }
-
+    
+    sense definition="Strength of mind in regard to danger; that quality which enables a man to encounter danger with firmness; personal bravery; courage; prowess; intrepidity." {
+      
+      example sentence="For contemplation he and valor formed." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+When valor preys on reason,
+ It eats the sword it fights with.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Fear to do base, unworthy things is valor." {
+        citation source="B. Jonson."
+      }
+    }
+    
+    sense definition="A brave man; a man of valor." {
+    }
   }
-
-  phrase key="Valiant" {
-    definition "Value; worth. [Obs.] --Sir T. More"
-    example "The valor of a penny."
-  }
-
 }

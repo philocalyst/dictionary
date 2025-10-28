@@ -1,15 +1,48 @@
 dictionary-entry headword="Displeasure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*pleas\"ure" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="The feeling of one who is displeased; irritation or uneasiness of the mind, occasioned by anything that counteracts desire or command, or which opposes justice or a sense of propriety; disapprobation; dislike; dissatisfaction; disfavor; indignation. O Lord, rebuke me not in thine anger, neither chasten me in thy hot displeasure. --Ps. vi. 1. Undoubtedly he will relent, and turn From his displeasure. --Milton" {
+  
+  etymology "[Pref. dis- + pleasure: cf. OF. desplaisir, F. déplaisir. Cf. Displease.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Dis-pleas′ure " language="en" script="Latn"
+  pronunciation respelling="Dis-pleas′ure " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The feeling of one who is displeased; irritation or uneasiness of the mind, occasioned by anything that counteracts desire or command, or which opposes justice or a sense of propriety; disapprobation; dislike; dissatisfaction; disfavor; indignation." {
+      
+      example sentence="O Lord, rebuke me not in thine anger, neither chasten me in thy hot displeasure." {
+        citation source="Ps. vi. 1."
+      }
+      
+      example sentence="""
+Undoubtedly he will relent, and turn
+ From his displeasure.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="That which displeases; cause of irritation or annoyance; offense; injury. Hast thou delight to see a wretched man Do outrage and displeasure to himself? --Shak" {
+    
+    sense definition="That which displeases; cause of irritation or annoyance; offense; injury." {
+      
+      example sentence="""
+Hast thou delight to see a wretched man
+ Do outrage and displeasure to himself?
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="State of disgrace or disfavor; disfavor." {
+      
+      example sentence="He went into Poland, being in displeasure with the pope for overmuch familiarity." {
+        citation source="Peacham."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To displease." {
+    }
+  }
 }

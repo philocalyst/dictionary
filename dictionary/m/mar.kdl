@@ -1,26 +1,41 @@
 dictionary-entry headword="Mar" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Prov. Eng."
-
-  part-of-speech pos="adjective" {
-    sense definition="To make defective; to do injury to, esp. by cutting off or defacing a part; to impair; to disfigure; to deface. I pray you mar no more trees with wiring love songs in their barks. --Shak. But mirth is marred, and the good cheer is lost. --Dryden. Ire, envy, and despair Which marred all his borrowed visage. --Milton" {
-    }
-
-  }
-
+  
+  etymology "[OE. marren, merren, AS. merran, myrran (in comp.), to obstruct, impede, dissipate; akin to OS. merrian, OHG. marrjan, merran; cf. D. marren, meeren, to moor a ship, Icel. merja to bruise, crush, and Goth. marzjan to offend. Cf. Moor, verb]"
+  pronunciation respelling="(märd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To spoil; to ruin. --Shak" {
-      example "It makes us, or it mars us."
-      example "Striving to mend, to mar the subject."
+    
+    sense definition="A small lake. See Mere." {
     }
-
-    sense definition="Maa , n. (Zo[\"o]l.) The common European gull (); -- called also" {
-      cross-reference type="related term" target="Larus canus"
+  }
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="To make defective; to do injury to, esp. by cutting off or defacing a part; to impair; to disfigure; to deface." {
+      
+      example sentence="I pray you mar no more trees with wiring love songs in their barks." {
+        citation source="Shak."
+      }
+      
+      example sentence="But mirth is marred, and the good cheer is lost." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Ire, envy, and despair
+ Which marred all his borrowed visage.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To spoil; to ruin." {
+    }
   }
-
-  phrase key="mar" {
-    definition "See , a gull. Mew \\Mew\\, n. we, OHG. m?h, Icel. m[=a]r.] (Zo[\"o]l.) A gull, esp. the common British species (); called also , , , , and"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mark or blemish made by bruising, scratching, or the like; a disfigurement." {
+    }
   }
-
 }

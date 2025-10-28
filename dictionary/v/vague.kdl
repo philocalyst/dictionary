@@ -1,24 +1,56 @@
 dictionary-entry headword="Vague" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. F. vague."
-
+  
+  etymology "[F. vague, or L. vagus. See Vague, intransitive verb]"
+  pronunciation respelling="(vāg)" language="en" script="Latn"
+  pronunciation respelling="(vāg′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Wandering; vagrant; vagabond." {
+      
+      example sentence="She danced along with vague, regardless eyes." {
+        citation source="Keats."
+      }
+    }
+    
+    sense definition="Unsettled; unfixed; undetermined; indefinite; ambiguous; as, a vague idea; a vague proposition." {
+      
+      example sentence="This faith is neither a mere fantasy of future glory, nor a vague ebullition of feeling." {
+        citation source="I. Taylor."
+      }
+      
+      example sentence="The poet turned away, and gave himself up to a sort of vague revery, which he called thought." {
+        citation source="Hawthorne."
+      }
+    }
+    
+    sense definition="Proceeding from no known authority; unauthenticated; uncertain; flying; as, a vague report." {
+      
+      example sentence="Some legend strange and vague." {
+        citation source="Longfellow."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Wandering; vagrant; vagabond. [Archaic] --Hayward. She danced along with vague, regardless eyes. --Keats" {
-      example "To set upon the vague villains."
+    
+    sense definition="An indefinite expanse." {
+      
+      example sentence="The gray vague of unsympathizing sea." {
+        citation source="Lowell."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Unsettled; unfixed; undetermined; indefinite; ambiguous; as, a vague idea; a vague proposition. This faith is neither a mere fantasy of future glory, nor a vague ebullition of feeling. --I. Taylor. The poet turned away, and gave himself up to a sort of vague revery, which he called thought. --Hawthorne" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To wander; to roam; to stray." {
     }
-
-    sense definition="Proceeding from no known authority; unauthenticated; uncertain; flying; as, a vague report. Some legend strange and vague. --Longfellow" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wandering; a vagary." {
     }
-
   }
-
-  phrase key="Vague year" {
-    definition "See , under . Syn: Unsettled; indefinite; unfixed; ill-defined; ambiguous; hazy; loose; lax; uncertain"
-  }
-
 }

@@ -1,25 +1,62 @@
 dictionary-entry headword="Verse" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Verse , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Versed"
+  
+  etymology "[OE. vers, AS. fers, L. versus a line in writing, and, in poetry, a verse, from vertere, versum, to turn, to turn round; akin to E. worth to become: cf. F. vers. See Worth to become, and cf. Advertise, Averse, Controversy, Convert, Divers, Invert, Obverse, Prose, Suzerain, Vortex.]"
+  pronunciation respelling="(vẽrs)" language="en" script="Latn"
+  pronunciation respelling="(vẽrst)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Metrical arrangement and language; that which is composed in metrical form; versification; poetry." {
+      
+      example sentence="""
+Such prompt eloquence
+ Flowed from their lips in prose or numerous verse.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Virtue was taught in verse." {
+        citation source="Prior."
+      }
+      
+      example sentence="Verse embalms virtue." {
+        citation source="Donne."
+      }
     }
-
+    
+    sense definition="A short division of any composition." {
+    }
+    
+    sense definition="A stanza; a stave; as, a hymn of four verses." {
+    }
+    
+    sense definition="One of the short divisions of the chapters in the Old and New Testaments." {
+    }
+    
+    sense definition="A portion of an anthem to be performed by a single voice to each part." {
+    }
+    
+    sense definition="A piece of poetry." {
+    }
   }
-
-  phrase key="Versing" {
-    definition "] To tell in verse, or poetry. Playing on pipes of corn and versing love. --Shak. Verse \\Verse\\, v. i. To make verses; to versify. [Obs.] It is not rhyming and versing that maketh a poet. --Sir P. Sidney. Verse \\Verse\\, n. [OE. vers, AS. fers, L. versus a line in writing, and, in poetry, a verse, from vertere, versum, to turn, to turn round; akin to E. worth to become: cf. F. vers. See to become, and cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To tell in verse, or poetry." {
+      
+      example sentence="Playing on pipes of corn and versing love." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Prose" {
-    definition "A line consisting of a certain number of metrical feet (see , n., 9) disposed according to metrical rules. Note: Verses are of various kinds, as hexameter, pentameter, tetrameter, etc., according to the number of feet in each. A verse of twelve syllables is called an Alexandrine. Two or more verses form a stanza or strophe"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make verses; to versify." {
+      
+      example sentence="It is not rhyming and versing that maketh a poet." {
+        citation source="Sir P. Sidney."
+      }
+    }
   }
-
-  phrase key="Blank verse" {
-    definition "poetry in which the lines do not end in rhymes"
-  }
-
-  phrase key="Heroic verse" {
-    definition "See under"
-  }
-
 }

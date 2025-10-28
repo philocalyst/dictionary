@@ -1,67 +1,110 @@
 dictionary-entry headword="Chance" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="interjection" {
-    sense definition="To take the chances of; to venture upon; -- usually with it as object. Come what will, I will chance it. --W. D. Howells" {
-    }
-
-    sense definition="The Knave of Diamonds tries his wily arts, And wins (O shameful chance!) the Queen of Hearts. --Pope. I spake of most disastrous chance. --Shak" {
-    }
-
-  }
-
-  part-of-speech pos="adverb" {
-    sense definition="To befall; to happen to. --W. Lambarde. Chance \\Chance\\, adv. By chance; perchance. --Gray. Chance \\Chance\\, a. Happening by chance; casual. Chance \\Chance\\ (ch[.a]ns), n. [F. chance, OF. cheance, fr. LL. cadentia a allusion to the falling of the dice), fr. L. cadere to fall; akin to Skr. [,c]ad to fall, L. cedere to yield, E. cede. Cf. .]" {
-      cross-reference type="related term" target="Cadence"
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A supposed material or psychical agent or mode of activity other than a force, law, or purpose; fortune; fate; -- in this sense often personified. It is strictly and philosophically true in nature and reason that there is no such thing as chance or accident; it being evident that these words do not signify anything really existing, anything that is truly an agent or the cause of any event; but they signify merely men's ignorance of the real and immediate cause. --Samuel Clark. Any society into which chance might throw him. --Macaulay. That power Which erring men call Chance. --Milton" {
-    }
-
-    sense definition="The operation or activity of such agent. By chance a priest came down that way. --Luke x. 31" {
-    }
-
-    sense definition="A possibility; a likelihood; an opportunity; -- with reference to a doubtful result; as, a chance to escape; a chance for life; the chances are all against him. So weary with disasters, tugged with fortune. That I would get my life on any chance, To mend it, or be rid on 't --Shak" {
-    }
-
-    sense definition="Probability. Note: The mathematical expression, of a chance is the ratio of frequency with which an event happens in the long run. If an event may happen in a ways and may fail in b ways, and each of these a + b ways is equally likely, the chance, or probability, that the event will happen is measured by the fraction a/a + b, and the chance, or probability, that it will fail is measured by b/a + b" {
-      label type="domain" value="Math"
-    }
-
-  }
-
+  
+  etymology "[F. chance, OF. cheance, fr. LL. cadentia a allusion to the falling of the dice), fr. L. cadere to fall; akin to Skr. çad to fall, L. cedere to yield, E. cede. Cf. Cadence.]"
+  pronunciation respelling="(chȧns)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The supposed effect of such an agent; something that befalls, as the result of unknown or unconsidered forces; the issue of uncertain conditions; an event not calculated upon; an unexpected occurrence; a happening; accident; fortuity; casualty. It was a chance that happened to us. --1 Sam. vi" {
+    
+    sense definition="A supposed material or psychical agent or mode of activity other than a force, law, or purpose; fortune; fate; – in this sense often personified." {
+      
+      example sentence="It is strictly and philosophically true in nature and reason that there is no such thing as chance or accident; it being evident that these words do not signify anything really existing, anything that is truly an agent or the cause of any event; but they signify merely men’s ignorance of the real and immediate cause." {
+        citation source="Samuel Clark."
+      }
+      
+      example sentence="Any society into which chance might throw him." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="""
+That power
+ Which erring men call Chance.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="The operation or activity of such agent." {
+      
+      example sentence="By chance a priest came down that way." {
+        citation source="Luke x. 31."
+      }
+    }
+    
+    sense definition="The supposed effect of such an agent; something that befalls, as the result of unknown or unconsidered forces; the issue of uncertain conditions; an event not calculated upon; an unexpected occurrence; a happening; accident; fortuity; casualty." {
+      
+      example sentence="It was a chance that happened to us." {
+        citation source="1 Sam. vi. 9."
+      }
+      
+      example sentence="""
+The Knave of Diamonds tries his wily arts,
+ And wins (O shameful chance!) the Queen of Hearts.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="I spake of most disastrous chance." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A possibility; a likelihood; an opportunity; – with reference to a doubtful result; as, a chance to escape; a chance for life; the chances are all against him." {
+      
+      example sentence="""
+So weary with disasters, tugged with fortune.
+ That I would get my life on any chance,
+ To mend it, or be rid on 't
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Probability." {
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Chance comer" {
-    definition "one who comes unexpectedly"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To happen, come, or arrive, without design or expectation." {
+      
+      example sentence="If a bird's nest chance to be before thee." {
+        citation source="Deut. xxii. 6."
+      }
+      
+      example sentence="I chanced on this letter." {
+        citation source="Shak."
+      }
+      
+      example sentence="How chance, thou art returned so soon?" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="The last chance" {
-    definition "the sole remaining ground of hope"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To take the chances of; to venture upon; – usually with it as object." {
+      
+      example sentence="Come what will, I will chance it." {
+        citation source="W. D. Howells."
+      }
+    }
+    
+    sense definition="To befall; to happen to." {
+    }
   }
-
-  phrase key="The main chance" {
-    definition "the chief opportunity; that upon which reliance is had, esp. self-interest"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Happening by chance; casual." {
+    }
   }
-
-  phrase key="Theory of chances" {
-    definition "that branch of mathematics which treats of the probability of the occurrence of particular events, as the fall of dice in given positions"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="By chance; perchance." {
+    }
   }
-
-  phrase key="To mind one's chances" {
-    definition "to take advantage of every circumstance; to seize every opportunity. Chance \\Chance\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Chancing" {
-    definition "] To happen, come, or arrive, without design or expectation. --Robynson (More's Utopia). If a bird's nest chance to be before thee. --Deut. xxii. 6. I chanced on this letter. --Shak. Note: Often used impersonally; as, how chances it? How chance, thou art returned so soon? --Shak"
-    example "Things that chance daily."
-  }
-
 }

@@ -1,22 +1,28 @@
 dictionary-entry headword="Bruit" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. bruit, brut, noise, bruit, F. bruit, fr. LL. brugitus; cf. L. rugire to roar; perh. influenced by the source of E. bray to make a harsh noise, Armor. brud bruit."
-
+  
+  etymology "[OE. bruit, brut, noise, bruit, F. bruit, fr. LL. brugitus; cf. L. rugire to roar; perh. influenced by the source of E. bray to make a harsh noise, Armor. brud bruit.]"
+  pronunciation respelling="[French pron. �.]" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Report; rumor; fame. The bruit thereof will bring you many friends. --Shak" {
+    
+    sense definition="Report; rumor; fame." {
+      
+      example sentence="The bruit thereof will bring you many friends." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="[French pron. ?.] An abnormal sound of several kinds, heard on auscultation. Bruit \\Bruit\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Bruited"
+    
+    sense definition="An abnormal sound of several kinds, heard on auscultation." {
     }
-
   }
-
-  phrase key="Bruiting" {
-    definition "] To report; to noise abroad. I find thou art no less than fame hath bruited. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To report; to noise abroad." {
+      
+      example sentence="I find thou art no less than fame hath bruited." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

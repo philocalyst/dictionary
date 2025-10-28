@@ -1,14 +1,21 @@
 dictionary-entry headword="Vandal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Van\"dal" region="General American"
-
+  
+  etymology "[L. Vandalus, Vandalius; of Teutonic origin, and probably originally signifying, a wanderer. Cf. Wander.]"
+  pronunciation respelling="Van′dal" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Vandal , n. [L. Vandalus, Vandalius; of Teutonic origin, and probably originally signifying, a wanderer. Cf" {
+    
+    sense definition="One of a Teutonic race, formerly dwelling on the south shore of the Baltic, the most barbarous and fierce of the northern nations that plundered Rome in the 5th century, notorious for destroying the monuments of art and literature." {
     }
-
+    
+    sense definition="Hence, one who willfully destroys or defaces any work of art or literature, or anything valluable." {
+      
+      example sentence="""
+The Vandals of our isle,
+ Sworn foes to sense and law.
+""" {
+        citation source="Cowper."
+      }
+    }
   }
-
-  phrase key="Wander" {
-    definition "One of a Teutonic race, formerly dwelling on the south shore of the Baltic, the most barbarous and fierce of the northern nations that plundered Rome in the 5th century, notorious for destroying the monuments of art and literature"
-  }
-
 }

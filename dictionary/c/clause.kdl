@@ -1,16 +1,23 @@
 dictionary-entry headword="Clause" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. clause, LL. clausa, equiv. to L. clausula clause, prop., close of ? rhetorical period, close, fr. claudere to shut, to end. See {Close}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A separate portion of a written paper, paragraph, or sentence; an article, stipulation, or proviso, in a legal document. The usual attestation clause to a will. --Bouvier" {
+  
+  etymology "[F. clause, LL. clausa, equiv. to L. clausula clause, prop., close of � rhetorical period, close, fr. claudere to shut, to end. See Close.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A separate portion of a written paper, paragraph, or sentence; an article, stipulation, or proviso, in a legal document." {
+      
+      example sentence="The usual attestation clause to a will." {
+        citation source="Bouvier."
+      }
     }
-
-    sense definition="A subordinate portion or a subdivision of a sentence containing a subject and its predicate. Clause \\Clause\\, n. [Obs.] See , under" {
-      label type="domain" value="Gram"
-      cross-reference type="related term" target="Letters clause or close"
-      cross-reference type="related term" target="Letter"
+    
+    sense definition="A subordinate portion or a subdivision of a sentence containing a subject and its predicate." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="See Letters clause or Letters close, under Letter." {
+    }
+  }
 }

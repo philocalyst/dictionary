@@ -1,72 +1,117 @@
 dictionary-entry headword="Act" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. actus, fr. agere to drive, do: cf. F. acte. See Agent.]"
+  pronunciation respelling="(ăkt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To exert power; to produce an effect; as, the stomach acts upon food" {
+    
+    sense definition="That which is done or doing; the exercise of power, or the effect, of which power exerted is the cause; a performance; a deed." {
+      
+      example sentence="""
+That best portion of a good man’s life,
+ His little, nameless, unremembered acts
+ Of kindness and of love.
+""" {
+        citation source="Wordsworth."
+      }
     }
-
-    sense definition="To behave or conduct, as in morals, private duties, or public offices; to bear or deport one's self; as, we know not why he has acted so" {
+    
+    sense definition="The result of public deliberation; the decision or determination of a legislative body, council, court of justice, etc.; a decree, edit, law, judgment, resolve, award; as, an act of Parliament, or of Congress." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To perform actions; to fulfill functions; to put forth energy; to move, as opposed to remaining at rest; to carry into effect a determination of the will. He hangs between, in doubt to act or rest. --Pope" {
+    
+    sense definition="A formal solemn writing, expressing that something has been done." {
     }
-
-    sense definition="To perform on the stage; to represent a character. To show the world how Garrick did not act. --Cowper" {
+    
+    sense definition="A performance of part of a play; one of the principal divisions of a play or dramatic work in which a certain definite part of the action is completed." {
     }
-
+    
+    sense definition="A thesis maintained in public, in some English universities, by a candidate for a degree, or to show the proficiency of a student." {
+    }
+    
+    sense definition="A state of reality or real existence as opposed to a possibility or possible existence." {
+      
+      example sentence="The seeds of plants are not at first in act, but in possibility, what they afterward grow to be." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="Process of doing; action. In act, in the very doing; on the point of (doing)." {
+      
+      example sentence="This woman was taken . . . in the very act." {
+        citation source="John viii. 4."
+      }
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Ch. Hist."
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="To act as" {
-    definition "or , to do the work of; to serve as"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move to action; to actuate; to animate." {
+      
+      example sentence="Self-love, the spring of motion, acts the soul." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To perform; to execute; to do." {
+      
+      example sentence="That we act our temporal affairs with a desire no greater than our necessity." {
+        citation source="Jer. Taylor."
+      }
+      
+      example sentence="Industry doth beget by producing good habits, and facility of acting things expedient for us to do." {
+        citation source="Barrow."
+      }
+      
+      example sentence="""
+Uplifted hands that at convenient times
+ Could act extortion and the worst of crimes.
+""" {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="To perform, as an actor; to represent dramatically on the stage." {
+    }
+    
+    sense definition="To assume the office or character of; to play; to personate; as, to act the hero." {
+    }
+    
+    sense definition="To feign or counterfeit; to simulate." {
+      
+      example sentence="With acted fear the villain thus pursued." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="To act on" {
-    definition "to regulate one's conduct according to"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To exert power; to produce an effect; as, the stomach acts upon food." {
+    }
+    
+    sense definition="To perform actions; to fulfill functions; to put forth energy; to move, as opposed to remaining at rest; to carry into effect a determination of the will." {
+      
+      example sentence="He hangs between, in doubt to act or rest." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To behave or conduct, as in morals, private duties, or public offices; to bear or deport one's self; as, we know not why he has acted so." {
+    }
+    
+    sense definition="To perform on the stage; to represent a character." {
+      
+      example sentence="To show the world how Garrick did not act." {
+        citation source="Cowper."
+      }
+    }
   }
-
-  phrase key="To act up to" {
-    definition "That which is done or doing; the exercise of power, or the effect, of which power exerted is the cause; a performance; a deed. That best portion of a good man's life, His little, nameless, unremembered acts Of kindness and of love. --Wordsworth. Hence, in specific uses: The result of public deliberation; the decision or determination of a legislative body, council, court of justice, etc.; a decree, edit, law, judgment, resolve, award; as, an act of Parliament, or of Congress. (b) A formal solemn writing, expressing that something has been done. --Abbott. (c) A performance of part of a play; one of the principal divisions of a play or dramatic work in which a certain definite part of the action is completed. (d) A thesis maintained in public, in some English universities, by a candidate for a degree, or to show the proficiency of a student"
-  }
-
-  phrase key="Act of attainder" {
-    definition "See"
-  }
-
-  phrase key="Act of bankruptcy" {
-    definition "an act of a debtor which renders him liable to be adjudged a bankrupt"
-  }
-
-  phrase key="Act of faith" {
-    definition "See"
-  }
-
-  phrase key="Act of God" {
-    definition "an inevitable accident; such extraordinary interruption of the usual course of events as is not to be looked for in advance, and against which ordinary prudence could not guard"
-  }
-
-  phrase key="Act of grace" {
-    definition "an expression often used to designate an act declaring pardon or amnesty to numerous offenders, as at the beginning of a new reign"
-  }
-
-  phrase key="Act of indemnity" {
-    definition "a statute passed for the protection of those who have committed some illegal act subjecting them to penalties. --Abbott"
-  }
-
-  phrase key="Act in pais" {
-    definition "a thing done out of court (anciently, in the country), and not a matter of record. Syn: See . Act \\Act\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Acting" {
-    definition "To move to action; to actuate; to animate. [Obs.] Self-love, the spring of motion, acts the soul. --Pope"
-  }
-
-  phrase key="To act a part" {
-    definition "to sustain the part of one of the characters in a play; hence, to simulate; to dissemble"
-  }
-
-  phrase key="To act the part of" {
-    definition "to take the character of; to fulfill the duties of"
-  }
-
 }

@@ -1,15 +1,36 @@
-dictionary-entry headword="Vernal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ver\"nal" region="General American"
-
-  etymology "L. vernalis, fr. vernus vernal, ver spring; akin to Gr. ?, Skr. vasanta, Icel. v[=a"
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the spring; appearing in the spring; as, vernal bloom" {
+dictionary-entry headword="vernal" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. vernalis, fr. vernus vernal, ver spring; akin to Gr. ἔαρ, Skr. vasanta, Icel. vār, and E. Easter, east.]"
+  pronunciation respelling="(vẽr′nal)" language="en" script="Latn"
+  pronunciation respelling="ver′nal " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to the spring; appearing in the spring; as, vernal bloom." {
+      
+      example sentence="And purple all the ground with vernal flowers." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Fig.: Belonging to youth, the spring of life. When after the long vernal day of life. --Thomson. And seems it hard thy vernal years Few vernal joys can show? --Keble" {
+    
+    sense definition="Fig.: Belonging to youth, the spring of life." {
+      
+      example sentence="When after the long vernal day of life." {
+        citation source="Thomson."
+      }
+      
+      example sentence="""
+And seems it hard thy vernal years
+ Few vernal joys can show?
+""" {
+        citation source="Keble."
+      }
+      
+      label type="domain" value="Astron."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Astron."
     }
-
   }
-
 }

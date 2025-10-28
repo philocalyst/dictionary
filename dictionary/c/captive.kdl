@@ -1,29 +1,53 @@
 dictionary-entry headword="Captive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cap\"tive" region="General American"
-
-  etymology "L. captivus, fr. capere to take: cf. F. captif. See {Caitiff}."
-
+  
+  etymology "[L. captivus, fr. capere to take: cf. F. captif. See Caitiff.]"
+  pronunciation respelling="Cap′tive" language="en" script="Latn"
+  pronunciation respelling="Cap′tive" language="en" script="Latn"
+  pronunciation respelling="Cap′tive" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A prisoner taken by force or stratagem, esp., by an enemy, in war; one kept in bondage or in the power of another." {
+      
+      example sentence="Then, when I am thy captive, talk of chains." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="One charmed or subdued by beauty, excellence, or affection; one who is captivated." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A prisoner taken by force or stratagem, esp., by an enemy, in war; one kept in bondage or in the power of another. Then, when I am thy captive, talk of chains. --Milton" {
+    
+    sense definition="Made prisoner, especially in war; held in bondage or in confinement." {
+      
+      example sentence="A poor, miserable, captive thrall." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="One charmed or subdued by beaty, excellence, or affection; one who is captivated. Captive \\Cap\"tive\\, a" {
+    
+    sense definition="Subdued by love; charmed; captivated." {
+      
+      example sentence="""
+Even in so short a space, my wonan’s heart
+ Grossly grew captive to his honey words.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Made prisoner, especially in war; held in bondage or in confinement. A poor, miserable, captive thrall. --Milton" {
+    
+    sense definition="Of or pertaining to bondage or confinement; serving to confine; as, captive chains; captive hours." {
     }
-
-    sense definition="Subdued by love; charmed; captivated. Even in so short a space, my wonan's heart Grossly grew captive to his honey words. --Shak" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Of or pertaining to bondage or confinement; serving to confine; as, captive chains; captive hours. Captive \\Cap\"tive\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To take prisoner; to capture. Their inhabitans slaughtered and captived. --Burke" {
-      cross-reference type="related term" target="Captived"
-      cross-reference type="related term" target="Captiving"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take prisoner; to capture." {
+      
+      example sentence="Their inhabitans slaughtered and captived." {
+        citation source="Burke."
+      }
     }
-
   }
-
 }

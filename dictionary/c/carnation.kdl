@@ -1,25 +1,25 @@
 dictionary-entry headword="Carnation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Car*na\"tion" region="General American"
-
-  etymology "F. carnation the flesh tints in a painting, It carnagione, fr. L. carnatio fleshiness, fr. caro, carnis, flesh. See {Carnal}."
-
+  
+  etymology "[F. carnation the flesh tints in a painting, It carnagione, fr. L. carnatio fleshiness, fr. caro, carnis, flesh. See Carnal.]"
+  pronunciation respelling="Car-na′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The natural color of flesh; rosy pink. Her complexion of the delicate carnation. --Ld. Lytton" {
+    
+    sense definition="The natural color of flesh; rosy pink." {
+      
+      example sentence="Her complexion of the delicate carnation." {
+        citation source="Ld. Lytton."
+      }
     }
-
+    
+    sense definition="Those parts of a picture in which the human body or any part of it is represented in full color; the flesh tints." {
+      
+      example sentence="The flesh tints in painting are termed carnations." {
+        citation source="Fairholt."
+      }
+    }
+    
+    sense definition="A species of Dianthus (Dianthus Caryophyllus) or pink, having very beautiful flowers of various colors, esp. white and usually a rich, spicy scent." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="pl. Those parts of a picture in which the human body or any part of it is represented in full color; the flesh tints. The flesh tints in painting are termed carnations. --Fairholt" {
-      label type="domain" value="Paint"
-    }
-
-    sense definition="A species of () or pink, having very beautiful flowers of various colors, esp. white and usually a rich, spicy scent" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Dianthus"
-      cross-reference type="related term" target="D. Caryophyllus"
-    }
-
-  }
-
 }

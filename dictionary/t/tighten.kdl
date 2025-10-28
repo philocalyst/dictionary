@@ -1,16 +1,18 @@
 dictionary-entry headword="Tighten" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tight\"en" region="General American"
-
-  etymology "imp. & p. p. {Tightened}; p. pr. & vb. n. {Tightening}."
-
-  part-of-speech pos="verb" {
-    sense definition="Tighten , v. t. To draw tighter; to straiten; to make more close in any manner. Just where I please, with tightened rein I'll urge thee round the dusty plain. --Fawkes" {
+  pronunciation respelling="Tight′en" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To draw tighter; to straiten; to make more close in any manner." {
+      
+      example sentence="""
+Just where I please, with tightened rein
+ I’ll urge thee round the dusty plain.
+""" {
+        citation source="Fawkes."
+      }
+      
+      label type="domain" value="Mach."
     }
-
   }
-
-  phrase key="Tightening pulley" {
-    definition "a pulley which rests, or is forced, against a driving belt to tighten it"
-  }
-
 }

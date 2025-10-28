@@ -1,20 +1,68 @@
 dictionary-entry headword="Demur" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*mur\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Demur , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Demurred"
+  
+  etymology "[OF. demurer, demorer, demourer, to linger, stay, F. demeurer, fr. L. demorari; de- + morari to delay, tarry, stay, mora delay; prob. originally, time for thinking, reflection, and akin to memor mindful. See Memory.]"
+  pronunciation respelling="(dē̍-mûr′)" language="en" script="Latn"
+  pronunciation respelling="(dē̍-mûrd′)" language="en" script="Latn"
+  pronunciation respelling="De-mur′ " language="en" script="Latn"
+  pronunciation respelling="De-mur′" language="en" script="Latn"
+  pronunciation respelling="De-mur′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To linger; to stay; to tarry." {
+      
+      example sentence="Yet durst not demur nor abide upon the camp." {
+        citation source="Nicols."
+      }
     }
-
+    
+    sense definition="To delay; to pause; to suspend proceedings or judgment in view of a doubt or difficulty; to hesitate; to put off the determination or conclusion of an affair." {
+      
+      example sentence="Upon this rub, the English embassadors thought fit to demur." {
+        citation source="Hayward."
+      }
+    }
+    
+    sense definition="To scruple or object; to take exception, especially on the basis of scruple or modesty; as, I demur to that statement; they wanted to make him president, but he demurred." {
+    }
+    
+    sense definition="To interpose a demurrer. See Demurrer, 2." {
+    }
   }
-
-  phrase key="Demurring" {
-    definition "To linger; to stay; to tarry. [Obs.] Yet durst not demur nor abide upon the camp. --Nicols"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To suspend judgment concerning; to doubt of or hesitate about." {
+      
+      example sentence="""
+The latter I demur, for in their looks
+ Much reason, and in their actions, oft appears.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To cause delay to; to put off." {
+      
+      example sentence="""
+He demands a fee,
+ And then demurs me with a vain delay.
+""" {
+        citation source="Quarles."
+      }
+    }
   }
-
-  phrase key="Demur" {
-    definition "v. i.] Stop; pause; hesitation as to proceeding; suspense of decision or action; scruple. All my demurs but double his attacks; At last he whispers, --Pope"
-    example "Do; and we go snacks."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Stop; pause; hesitation as to proceeding; suspense of decision or action; scruple." {
+      
+      example sentence="""
+All my demurs but double his attacks;
+ At last he whispers, “Do; and we go snacks.”
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
 }

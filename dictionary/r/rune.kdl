@@ -1,18 +1,21 @@
 dictionary-entry headword="Rune" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A letter, or character, belonging to the written language of the ancient Norsemen, or Scandinavians; in a wider sense, applied to the letters of the ancient nations of Northern Europe in general. Note: The Norsemen had a peculiar alphabet, consisting of sixteen letters, or characters, called runes, the origin of which is lost in the remotest antiquity. The signification of the word rune (mystery) seems to allude to the fact that originally only a few were acquainted with the use of these marks, and that they were mostly applied to secret tricks, witchcrafts and enchantments. But the runes were also used in communication by writing" {
-    }
-
-  }
-
+  
+  etymology "[AS. rūn a rune, a secret, a mystery; akin to Icel. rūn, OHG. & Goth. rūna a secret, secret colloquy, G. & Dan. rune rune, and probably to Gr. ἐρευνᾶν to search for. Cf. Roun to whisper.]"
+  pronunciation respelling="(rṳn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="pl. Old Norse poetry expressed in runes. Runes were upon his tongue, As on the warrior's sword. --Longfellow" {
+    
+    sense definition="A letter, or character, belonging to the written language of the ancient Norsemen, or Scandinavians; in a wider sense, applied to the letters of the ancient nations of Northern Europe in general." {
     }
-
+    
+    sense definition="Old Norse poetry expressed in runes." {
+      
+      example sentence="""
+Runes were upon his tongue,
+ As on the warrior’s sword.
+""" {
+        citation source="Longfellow."
+      }
+    }
   }
-
-  phrase key="Rune stone" {
-    definition "a stone bearing a runic inscription"
-  }
-
 }

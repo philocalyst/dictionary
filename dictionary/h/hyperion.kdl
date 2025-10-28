@@ -1,13 +1,18 @@
 dictionary-entry headword="Hyperion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hy*pe\"ri*on" region="General American"
-
-  etymology "L., fr. Gr. ?."
-
+  
+  etymology "[L., fr. Gr. �.]"
+  pronunciation respelling="Hy-pe′ri-on" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Hyperion , n. The god of the sun; in the later mythology identified with Apollo, and distinguished for his beauty. So excellent a king; that was, to this, Hyperion to a satyr. --Shak" {
-      label type="domain" value="Class Myth"
+    
+    sense definition="The god of the sun; in the later mythology identified with Apollo, and distinguished for his beauty." {
+      
+      example sentence="""
+So excellent a king; that was, to this,
+ Hyperion to a satyr.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

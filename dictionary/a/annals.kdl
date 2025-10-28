@@ -1,29 +1,28 @@
 dictionary-entry headword="Annals" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="An\"nals" region="General American"
-
-  etymology "L. annalis (sc. liber), and more frequently in the pl. annales (sc. libri), chronicles, fr. annus year. Cf. {Annual}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A relation of events in chronological order, each event being recorded under the year in which it happened. --Macaulay. --Rogers" {
-      example "Annals the revolution."
-      example "The annals of our religion."
+  
+  etymology "[L. annalis (sc. liber), and more frequently in the pl. annales (sc. libri), chronicles, fr. annus year. Cf. Annual.]"
+  pronunciation respelling="An′nals" language="en" script="Latn"
+  
+  part-of-speech pos="plural noun" {
+    
+    sense definition="A relation of events in chronological order, each event being recorded under the year in which it happened." {
     }
-
-    sense definition="sing. The record of a single event or item. --Young" {
-      example "In deathless annal."
+    
+    sense definition="Historical records; chronicles; history." {
+      
+      example sentence="The short and simple annals of the poor." {
+        citation source="Gray."
+      }
+      
+      example sentence="It was one of the most critical periods in our annals." {
+        citation source="Burke."
+      }
     }
-
-    sense definition="A periodic publication, containing records of discoveries, transactions of societies, etc.; as Syn: History. See" {
-      example "Annals of Science."
-      cross-reference type="related term" target="History"
+    
+    sense definition="The record of a single event or item." {
     }
-
+    
+    sense definition="A periodic publication, containing records of discoveries, transactions of societies, etc.; as “Annals of Science.”" {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Historical records; chronicles; history. The short and simple annals of the poor. --Gray. It was one of the most critical periods in our annals. --Burke" {
-    }
-
-  }
-
 }

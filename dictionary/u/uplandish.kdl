@@ -1,12 +1,19 @@
 dictionary-entry headword="Uplandish" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Up*land\"ish" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Rude; rustic; unpolished; uncivilized. [Obs.] His presence made the rudest peasant melt, That in the wild, uplandish country dwelt. --Marlowe" {
+  pronunciation respelling="Up-land′ish" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to uplands; dwelling on high lands." {
     }
-
+    
+    sense definition="Rude; rustic; unpolished; uncivilized." {
+      
+      example sentence="""
+His presence made the rudest peasant melt,
+ That in the wild, uplandish country dwelt.
+""" {
+        citation source="Marlowe."
+      }
+    }
   }
-
 }

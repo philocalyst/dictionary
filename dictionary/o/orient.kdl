@@ -1,49 +1,63 @@
 dictionary-entry headword="Orient" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="O\"ri*ent" region="General American"
-
-  etymology "F., fr. L. oriens, -entis, p. pr. of oriri to rise. See {Origin}."
-
-  part-of-speech pos="noun" {
-    sense definition="Same as , 2" {
-      cross-reference type="related term" target="Orientate"
-    }
-
-    sense definition="Rising, as the sun. Moon, that now meet'st the orient sun. --Milton" {
-    }
-
-    sense definition="Eastern; oriental. --Hakluyt" {
-      example "The orient part."
-    }
-
-    sense definition="Bright; lustrous; superior; pure; perfect; pellucid; -- used of gems and also figuratively, because the most perfect jewels are found in the East. --Jer. Taylor. --Wordsworth. --Milton. Orient \\O\"ri*ent\\, n" {
-      example "Pearls round and orient."
-      example "Orient gems."
-      example "Orient liquor in a crystal glass."
-    }
-
-    sense definition="The part of the horizon where the sun first appears in the morning; the east. [Morn] came furrowing all the orient into gold. --Tennyson" {
-    }
-
-    sense definition="The countries of Asia or the East. --Chaucer. Best built city throughout the Orient. --Sir T. Herbert" {
-    }
-
-    sense definition="To define the position of, in relation to the orient or east; hence, to ascertain the bearings of" {
-    }
-
-    sense definition="Fig.: To correct or set right by recurring to first principles; to arrange in order; to orientate" {
-    }
-
-  }
-
+  
+  etymology "[F., fr. L. oriens, -entis, p. pr. of oriri to rise. See Origin.]"
+  pronunciation respelling="(ō′rĭ-ent)" language="en" script="Latn"
+  pronunciation respelling="(ō′rĭ-ĕnt)" language="en" script="Latn"
+  pronunciation respelling="O′ri-ent " language="en" script="Latn"
+  pronunciation respelling="O′ri-ent" language="en" script="Latn"
+  pronunciation respelling="O′ri-ent " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To place (a map or chart) so that its east side, north side, etc., lie toward the corresponding parts of the horizon; specif. , to rotate (a map attached to a plane table) until the line of direction between any two of its points is parallel to the corresponding direction in nature. Orient \\O\"ri*ent\\, a" {
-      label type="domain" value="Surv"
+    
+    sense definition="Rising, as the sun." {
+      
+      example sentence="Moon, that now meet’st the orient sun." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A pearl of great luster. [R.] --Carlyle. Orient \\O\"ri*ent\\, v. t. [F. orienter. Cf. .]" {
-      cross-reference type="related term" target="Orientate"
+    
+    sense definition="Eastern; oriental." {
     }
-
+    
+    sense definition="Bright; lustrous; superior; pure; perfect; pellucid; – used of gems and also figuratively, because the most perfect jewels are found in the East." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The part of the horizon where the sun first appears in the morning; the east." {
+      
+      example sentence="[Morn] came furrowing all the orient into gold." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="The countries of Asia or the East." {
+      
+      example sentence="Best built city throughout the Orient." {
+        citation source="Sir T. Herbert."
+      }
+    }
+    
+    sense definition="A pearl of great luster." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To define the position of, in relation to the orient or east; hence, to ascertain the bearings of." {
+    }
+    
+    sense definition="Fig.: To correct or set right by recurring to first principles; to arrange in order; to orientate." {
+    }
+    
+    sense definition="Same as Orientate, 2." {
+    }
+    
+    sense definition="To place (a map or chart) so that its east side, north side, etc., lie toward the corresponding parts of the horizon;" {
+    }
+    
+    sense definition="to rotate (a map attached to a plane table) until the line of direction between any two of its points is parallel to the corresponding direction in nature." {
+    }
+  }
 }

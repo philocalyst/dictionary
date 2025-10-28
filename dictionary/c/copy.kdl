@@ -1,53 +1,87 @@
 dictionary-entry headword="Copy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cop\"y" region="General American"
-
+  
+  etymology "[F. copie, fr. L. copia abundance, number, LL. also, a transcript; co- + the root of opes riches. See Opulent, and cf. Copious.]"
+  pronunciation respelling="(kŏp′y̆)" language="en" script="Latn"
+  pronunciation respelling="(-ĭz)" language="en" script="Latn"
+  pronunciation respelling="Cop′y " language="en" script="Latn"
+  pronunciation respelling="Cop′y" language="en" script="Latn"
+  pronunciation respelling="Cop′y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An abundance or plenty of anything. [Obs.] She was blessed with no more copy of wit, but to serve his humor thus. --B. Jonson" {
+    
+    sense definition="An abundance or plenty of anything." {
+      
+      example sentence="She was blessed with no more copy of wit, but to serve his humor thus." {
+        citation source="B. Jonson."
+      }
     }
-
-    sense definition="(print.) Manuscript or printed matter to be set up in type; as, the printers are calling for more copy" {
+    
+    sense definition="An imitation, transcript, or reproduction of an original work; as, a copy of a letter, an engraving, a painting, or a statue." {
+      
+      example sentence="I have not the vanity to think my copy equal to the original." {
+        citation source="Denham."
+      }
     }
-
-    sense definition="Copyhold; tenure; lease. [Obs.] --Shak" {
+    
+    sense definition="An individual book, or a single set of books containing the works of an author; as, a copy of the Bible; a copy of the works of Addison." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="An imitation, transcript, or reproduction of an original work; as, a copy of a letter, an engraving, a painting, or a statue. I have not the vanity to think my copy equal to the original. --Denham" {
+    
+    sense definition="That which is to be imitated, transcribed, or reproduced; a pattern, model, or example; as, his virtues are an excellent copy for imitation." {
+      
+      example sentence="Let him first learn to write, after a copy, all the letters." {
+        citation source="Holder."
+      }
     }
-
-    sense definition="An individual book, or a single set of books containing the works of an author; as, a copy of the Bible; a copy of the works of Addison" {
+    
+    sense definition="Manuscript or printed matter to be set up in type; as, the printers are calling for more copy." {
     }
-
-    sense definition="That which is to be imitated, transcribed, or reproduced; a pattern, model, or example; as, his virtues are an excellent copy for imitation. Let him first learn to write, after a copy, all the letters. --Holder" {
+    
+    sense definition="A writing paper of a particular size. Same as Bastard. See under Paper." {
     }
-
-    sense definition="A writing paper of a particular size. Same as . See under" {
-      cross-reference type="related term" target="Bastard"
-      cross-reference type="related term" target="Paper"
+    
+    sense definition="Copyhold; tenure; lease." {
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Copy book" {
-    definition "a book in which copies are written or printed for learners to imitate"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To make a copy or copies of; to write; print, engrave, or paint after an original; to duplicate; to reproduce; to transcribe; as, to copy a manuscript, inscription, design, painting, etc.; – often with out, sometimes with off." {
+      
+      example sentence="""
+I like the work well; ere it be demanded
+ (As like enough it will), I’d have it copied.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Let this be copied out,
+ And keep it safe for our remembrance.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To imitate; to attempt to resemble, as in manners or course of life." {
+      
+      example sentence="We copy instinctively the voices of our companions, their accents, and their modes of pronunciation." {
+        citation source="Stewart."
+      }
+    }
   }
-
-  phrase key="Examined copies" {
-    definition "those which have been compared with the originals"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a copy or copies; to imitate." {
+    }
+    
+    sense definition="To yield a duplicate or transcript; as, the letter did not copy well." {
+      
+      example sentence="Some . . . never fail, when they copy, to follow the bad as well as the good things." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Exemplified copies" {
-    definition "those which are attested under seal of a court"
-  }
-
-  phrase key="Certified or Office" {
-    definition "those which are made or attested by officers having charge of the originals, and authorized to give copies officially. --Abbot. Syn: Imitation; transcript; duplicate; counterfeit. Copy \\Cop\"y\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Copying" {
-    definition "To make a copy or copies of; to write; print, engrave, or paint after an original; to duplicate; to reproduce; to transcribe; as, to copy a manuscript, inscription, design, painting, etc.; -- often with out, sometimes with off. I like the work well; ere it be demanded (As like enough it will), I'd have it copied. --Shak. Let this be copied out, And keep it safe for our remembrance. --Shak"
-  }
-
 }

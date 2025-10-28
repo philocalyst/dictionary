@@ -1,21 +1,48 @@
 dictionary-entry headword="Member" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mem\"ber" region="General American"
-
-  etymology "OE. membre, F. membre, fr. L. membrum; cf. Goth. mimz flesh, Skr. mamsa."
-
-  part-of-speech pos="adjective" {
-    sense definition="A part of an animal capable of performing a distinct office; an organ; a limb. We have many members in one body, and all members have not the same office. --Rom. xii. 4" {
-      label type="domain" value="Anat"
+  
+  etymology "[See Remember.]"
+  pronunciation respelling="Mem′ber" language="en" script="Latn"
+  pronunciation respelling="Mem′ber" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To remember; to cause to remember; to mention." {
     }
-
-    sense definition="Hence, a part of a whole; an independent constituent of a body; as: A part of a discourse or of a period or sentence; a clause; a part of a verse. (b) Either of the two parts of an algebraic equation, connected by the sign of equality. (c) Any essential part, as a post, tie rod, strut, etc., of a framed structure, as a bridge truss. (d) Any part of a building, whether constructional, as a pier, column, lintel, or the like, or decorative, as a molding, or group of moldings. (e) One of the persons composing a society, community, or the like; an individual forming part of an association; as, a member of the society of Friends" {
-      label type="domain" value="Math"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A part of an animal capable of performing a distinct office; an organ; a limb." {
+      
+      example sentence="We have many members in one body, and all members have not the same office." {
+        citation source="Rom. xii. 4."
+      }
     }
-
+    
+    sense definition="A part of a whole; an independent constituent of a body" {
+    }
+    
+    sense definition="A part of a discourse or of a period or sentence; a clause; a part of a verse." {
+    }
+    
+    sense definition="Either of the two parts of an algebraic equation, connected by the sign of equality." {
+    }
+    
+    sense definition="Any essential part, as a post, tie rod, strut, etc., of a framed structure, as a bridge truss." {
+    }
+    
+    sense definition="Any part of a building, whether constructional, as a pier, column, lintel, or the like, or decorative, as a molding, or group of moldings." {
+    }
+    
+    sense definition="One of the persons composing a society, community, or the like; an individual forming part of an association; as, a member of the society of Friends." {
+    }
+    
+    sense definition="one of the elements which, taken together, comprise a set." {
+    }
+    
+    sense definition="one of the individual objects which comprise a group or class." {
+      
+      label type="domain" value="Engin."
+    }
   }
-
-  phrase key="Compression member" {
-    definition "a member, as a rod, brace, etc., which is subjected to compression or tension, respectively. Member \\Mem\"ber\\, v. t. To remember; to cause to remember; to mention. [Obs.]"
-  }
-
 }

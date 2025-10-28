@@ -1,15 +1,19 @@
 dictionary-entry headword="Knotgrass" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Knot\"grass`" region="General American"
-
+  pronunciation respelling="Knot′grassˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Knotgrass , n. a common weed with jointed stems ; knotweed. (b) The dog grass. See under . Note: An infusion of was once supposed to have the effect of stopping the growth of an animal, and hence it was called, as by Shakespeare, We want a boy extremely for this function, Kept under for a year with milk and knotgrass. --Beau. & Fl" {
-      label type="domain" value="Botany"
-      example "hindering knotgrass."
-      cross-reference type="related term" target="(Polygonum aviculare)"
-      cross-reference type="related term" target="Dog"
-      cross-reference type="related term" target="Polygonum aviculare"
+    
+    sense definition="a common weed with jointed stems (Polygonum aviculare); knotweed." {
     }
-
+    
+    sense definition="The dog grass. See under Dog." {
+      
+      example sentence="""
+We want a boy extremely for this function,
+ Kept under for a year with milk and knotgrass.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
 }

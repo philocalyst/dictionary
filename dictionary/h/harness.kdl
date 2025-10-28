@@ -1,33 +1,55 @@
 dictionary-entry headword="Harness" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Har\"ness" region="General American"
-
-  etymology "imp. & p. p. {Harnessed}; p. pr. & vb. n. {Harnessing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To dress in armor; to equip with armor for war, as a horseman; to array. Harnessed in rugged steel. --Rowe. A gay dagger, Harnessed well and sharp as point of spear. --Chaucer" {
-    }
-
-    sense definition="To make ready for draught; to equip with harness, as a horse. Also used figuratively. Harnessed to some regular profession. --J. C. Shairp" {
-    }
-
-  }
-
+  
+  etymology "[OE. harneis, harnes, OF. harneis, F. harnais, harnois; of Celtic origin; cf. Armor. harnez old iron, armor, W. haiarn iron, Armor. houarn, Ir. iarann, Gael. iarunn. Cf. Iron.]"
+  pronunciation respelling="(-nĕs)" language="en" script="Latn"
+  pronunciation respelling="(-nĕst)" language="en" script="Latn"
+  pronunciation respelling="Har′ness " language="en" script="Latn"
+  pronunciation respelling="Har′ness" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fig.: To equip or furnish for defense. --Dr. H. More" {
+    
+    sense definition="Originally, the complete dress, especially in a military sense, of a man or a horse; hence, in general, armor." {
+      
+      example sentence="At least we’ll die with harness on our back." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The equipment of a draught or carriage horse, for drawing a wagon, coach, chaise, etc.; gear; tackling." {
+    }
+    
+    sense definition="The part of a loom comprising the heddles, with their means of support and motion, by which the threads of the warp are alternately raised and depressed for the passage of the shuttle." {
+    }
   }
-
-  phrase key="Harnessed antelope" {
-    definition "See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To dress in armor; to equip with armor for war, as a horseman; to array." {
+      
+      example sentence="Harnessed in rugged steel." {
+        citation source="Rowe."
+      }
+      
+      example sentence="""
+A gay dagger,
+ Harnessed well and sharp as point of spear.
+""" {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="Fig.: To equip or furnish for defense." {
+    }
+    
+    sense definition="To make ready for draught; to equip with harness, as a horse. Also used figuratively." {
+      
+      example sentence="Harnessed to some regular profession." {
+        citation source="J. C. Shairp."
+      }
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Harnessed moth" {
-    definition "Originally, the complete dress, especially in a military sense, of a man or a horse; hence, in general, armor. At least we 'll die witch harness on our back. --Shak"
-  }
-
-  phrase key="To die in harness" {
-    definition "to die with armor on; hence, colloquially, to die while actively engaged in work or duty"
-  }
-
 }

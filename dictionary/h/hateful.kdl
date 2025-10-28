@@ -1,17 +1,24 @@
 dictionary-entry headword="Hateful" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hate\"ful" region="General American"
-
-  etymology "Archaic or R."
-
-  part-of-speech pos="noun" {
-    sense definition="Manifesting hate or hatred; malignant; malevolent. And worse than death, to view with hateful eyes His rival's conquest. --Dryden" {
+  pronunciation respelling="(-fụl)" language="en" script="Latn"
+  pronunciation respelling="Hate′ful " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Manifesting hate or hatred; malignant; malevolent." {
+      
+      example sentence="""
+And worse than death, to view with hateful eyes
+ His rival’s conquest.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Exciting or deserving great dislike, aversion, or disgust; odious. Unhappy, wretched, hateful day! --Shak. Syn: Odious; detestable; abominable; execrable; loathsome; abhorrent; repugnant; malevolent. -- , adv. -- , n" {
-      cross-reference type="related term" target="Hate\"ful*ly"
-      cross-reference type="related term" target="Hate\"ful*ness"
+    
+    sense definition="Exciting or deserving great dislike, aversion, or disgust; odious." {
+      
+      example sentence="Unhappy, wretched, hateful day!" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

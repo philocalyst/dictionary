@@ -1,19 +1,33 @@
 dictionary-entry headword="Intent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*tent\"" region="General American"
-
+  
+  etymology "[L. intentus, p. p. of intendere. See Intend, and cf. Intense.]"
+  pronunciation respelling="In-tent′" language="en" script="Latn"
+  pronunciation respelling="In-tent′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Intent , a. [L. intentus, p. p. of intendere. See" {
+    
+    sense definition="Closely directed; strictly attentive; bent; – said of the mind, thoughts, etc.; as, a mind intent on self-improvement." {
     }
-
+    
+    sense definition="Having the mind closely directed to or bent on an object; sedulous; eager in pursuit of an object; – formerly with to, but now with on; as, intent on business or pleasure." {
+      
+      example sentence="Be intent and solicitous to take up the meaning of the speaker." {
+        citation source="I. Watts."
+      }
+    }
   }
-
-  phrase key="Intend" {
-    definition "Closely directed; strictly attentive; bent; -- said of the mind, thoughts, etc.; as, a mind intent on self-improvement"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of turning the mind toward an object; hence, a design; a purpose; intention; meaning; drift; aim." {
+      
+      example sentence="Be thy intents wicked or charitable." {
+        citation source="Shak."
+      }
+      
+      example sentence="The principal intent of Scripture is to deliver the laws of duties supernatural." {
+        citation source="Hooker."
+      }
+    }
   }
-
-  phrase key="To all intents" {
-    definition "in all applications or senses; practically; really; virtually; essentially. --L'Estrange. Syn: Design; purpose; intention; meaning; purport; view; drift; object; end; aim; plan"
-    example "He was miserable to all intents and purpose."
-  }
-
 }

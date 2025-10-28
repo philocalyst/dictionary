@@ -1,18 +1,20 @@
 dictionary-entry headword="Eldest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Eld\"est" region="General American"
-
+  
+  etymology "[AS. yldest, superl. of eald old. See Elder, adjective]"
+  pronunciation respelling="Eld′est" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Eldest , a. [AS. yldest, superl. of eald old. See" {
+    
+    sense definition="Oldest; longest in duration." {
     }
-
+    
+    sense definition="Born or living first, or before the others, as a son, daughter, brother, etc.; first in origin. See Elder." {
+      
+      example sentence="Their eldest historians are of suspected credit." {
+        citation source="Bp. Stillingfleet."
+      }
+      
+      label type="domain" value="Card Playing"
+    }
   }
-
-  phrase key="Elder" {
-    definition "Oldest; longest in duration. --Shak"
-  }
-
-  phrase key="Eldest hand" {
-    definition "the player on the dealer's left hand. --R. A. Proctor"
-  }
-
 }

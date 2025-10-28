@@ -1,17 +1,36 @@
 dictionary-entry headword="Politician" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pol`i*ti\"cian" region="General American"
-
-  etymology "Cf. F. politicien."
-
-  part-of-speech pos="adjective" {
-    sense definition="One versed or experienced in the science of government; one devoted to politics; a statesman. While empiric politicians use deceit. --Dryden" {
+  
+  etymology "[Cf. F. politicien.]"
+  pronunciation respelling="Polˊi-ti′cian" language="en" script="Latn"
+  pronunciation respelling="Polˊi-ti′cian" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One versed or experienced in the science of government; one devoted to politics; a statesman." {
+      
+      example sentence="While empiric politicians use deceit." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="One primarily devoted to his own advancement in public office, or to the success of a political party; -- used in a depreciatory sense; one addicted or attached to politics as managed by parties (see , 2); a schemer; an intriguer; as, a mere politician. Like a scurvy politician, seem To see the things thou dost not. --Shak. The politician . . . ready to do anything that he apprehends for his advantage. --South. Politician \\Pol`i*ti\"cian\\, a. Cunning; using artifice; politic; artful. --Milton" {
-      example "Ill-meaning politician lords."
-      cross-reference type="related term" target="Politics"
+    
+    sense definition="One primarily devoted to his own advancement in public office, or to the success of a political party; – used in a depreciatory sense; one addicted or attached to politics as managed by parties (see Politics, 2); a schemer; an intriguer; as, a mere politician." {
+      
+      example sentence="""
+Like a scurvy politician, seem
+ To see the things thou dost not.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The politician . . . ready to do anything that he apprehends for his advantage." {
+        citation source="South."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Cunning; using artifice; politic; artful." {
+    }
+  }
 }

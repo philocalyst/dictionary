@@ -1,20 +1,34 @@
 dictionary-entry headword="Atom" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="At\"om" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="An ultimate indivisible particle of matter. (b) An ultimate particle of matter not necessarily indivisible; a molecule. (c) A constituent particle of matter, or a molecule supposed to be made up of subordinate particles. Note: These three definitions correspond to different views of the nature of the ultimate particles of matter. In the case of the last two, the particles are more correctly called molecules. --Dana" {
-      label type="domain" value="Physics"
+  
+  etymology "[L. atomus, Gr. �, uncut, indivisible; ἀ priv. + �, verbal adj. of � to cut: cf. F. atome. See Tome.]"
+  pronunciation respelling="At′om" language="en" script="Latn"
+  pronunciation respelling="At′om" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An ultimate indivisible particle of matter." {
     }
-
-    sense definition="The smallest particle of matter that can enter into combination; one of the elementary constituents of a molecule" {
-      label type="domain" value="Chemistry"
+    
+    sense definition="An ultimate particle of matter not necessarily indivisible; a molecule." {
     }
-
-    sense definition="Anything extremely small; a particle; a whit. There was not an atom of water. --Sir J. Ross" {
+    
+    sense definition="A constituent particle of matter, or a molecule supposed to be made up of subordinate particles." {
     }
-
+    
+    sense definition="The smallest particle of matter that can enter into combination; one of the elementary constituents of a molecule." {
+    }
+    
+    sense definition="Anything extremely small; a particle; a whit." {
+      
+      example sentence="There was not an atom of water." {
+        citation source="Sir J. Ross."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To reduce to atoms." {
+    }
+  }
 }

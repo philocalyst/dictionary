@@ -1,18 +1,48 @@
 dictionary-entry headword="Scribble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Scrib\"ble" region="General American"
-
-  etymology "Cf. {Scrabble}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To write hastily or carelessly, without regard to correctness or elegance; as, to scribble a letter" {
+  
+  etymology "[Cf. Scrabble.]"
+  pronunciation respelling="(-b’ld)" language="en" script="Latn"
+  pronunciation respelling="(-blĭng)" language="en" script="Latn"
+  pronunciation respelling="Scrib′ble" language="en" script="Latn"
+  pronunciation respelling="Scrib′ble" language="en" script="Latn"
+  pronunciation respelling="Scrib′ble" language="en" script="Latn"
+  pronunciation respelling="Scrib′ble" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To card coarsely; to run through the scribbling machine." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To fill or cover with careless or worthless writing. Scribble \\Scrib\"ble\\, v. i. To write without care, elegance, or value; to scrawl. If M[ae]vius scribble in Apollo's spite. --Pope. Scribble \\Scrib\"ble\\, n. Hasty or careless writing; a writing of little value; a scrawl; as, a hasty scribble. --Boyle. Neither did I but vacant seasons spend In this my scribble. --Bunyan" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To write hastily or carelessly, without regard to correctness or elegance; as, to scribble a letter." {
     }
-
+    
+    sense definition="To fill or cover with careless or worthless writing." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To write without care, elegance, or value; to scrawl." {
+      
+      example sentence="If Maevius scribble in Apollo’s spite." {
+        citation source="Pope."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Hasty or careless writing; a writing of little value; a scrawl; as, a hasty scribble." {
+      
+      example sentence="""
+Neither did I but vacant seasons spend
+ In this my scribble.
+""" {
+        citation source="Bunyan."
+      }
+    }
+  }
 }

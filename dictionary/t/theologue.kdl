@@ -1,19 +1,22 @@
 dictionary-entry headword="Theologue" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="The\"o*logue" region="General American"
-
-  etymology "Cf. L. theologus, Gr. ?, and E. philologue."
-
-  part-of-speech pos="adjective" {
-    sense definition="A theologian. --Dryden. Ye gentle theologues of calmer kind. --Young. He [Jerome] was the theologue -- and the word is designation enough. --I. Taylor" {
+  
+  etymology "[Cf. L. theologus, Gr. �, and E. philologue.]"
+  pronunciation respelling="The′o-logue" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A theologian." {
+      
+      example sentence="Ye gentle theologues of calmer kind." {
+        citation source="Young."
+      }
+      
+      example sentence="He [Jerome] was the theologue – and the word is designation enough." {
+        citation source="I. Taylor."
+      }
     }
-
-    sense definition="A student in a theological seminary. [Written also" {
+    
+    sense definition="A student in a theological seminary." {
     }
-
   }
-
-  phrase key="theolog" {
-    definition "]"
-  }
-
 }

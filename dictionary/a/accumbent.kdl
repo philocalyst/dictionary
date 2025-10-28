@@ -1,17 +1,28 @@
 dictionary-entry headword="Accumbent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*cum\"bent" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Leaning or reclining, as the ancients did at their meals. The Roman . . . accumbent posture in eating. --Arbuthnot" {
-    }
-
-  }
-
+  pronunciation respelling="(-bent)" language="en" script="Latn"
+  pronunciation respelling="Ac-cum′bent " language="en" script="Latn"
+  pronunciation respelling="Ac-cum′bent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Lying against anything, as one part of a leaf against another leaf. --Gray. Accumbent cotyledons have their edges placed against the caulicle. --Eaton. Accumbent \\Ac*cum\"bent\\, n. One who reclines at table" {
-      label type="domain" value="Botany"
+    
+    sense definition="Leaning or reclining, as the ancients did at their meals." {
+      
+      example sentence="The Roman . . . accumbent posture in eating." {
+        citation source="Arbuthnot."
+      }
     }
-
+    
+    sense definition="Lying against anything, as one part of a leaf against another leaf." {
+      
+      example sentence="Accumbent cotyledons have their edges placed against the caulicle." {
+        citation source="Eaton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who reclines at table." {
+    }
+  }
 }

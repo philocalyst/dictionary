@@ -1,28 +1,65 @@
 dictionary-entry headword="Influence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"flu*ence" region="General American"
-
-  etymology "imp. & p. p. {Influenced}; p. pr. & vb. n. {Influencing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A flowing in or upon; influx. [Obs.] God hath his influence into the very essence of all things. --Hooker" {
-    }
-
-    sense definition="Hence, in general, the bringing about of an effect, phusical or moral, by a gradual process; controlling power quietly exerted; agency, force, or tendency of any kind which the sun exerts on animal and vegetable life; the influence of education on the mind; the influence, according to astrologers,of the stars over affairs. Astrologers call the evil influences of the stars,evil aspects. --Bacon. Cantsthou bind the sweet influences of Pleiades, or loose the bands of Orion ? --Job xxxviii" {
-    }
-
-    sense definition="Power or authority arising from elevated station, excelence of character or intellect, wealth, etc.; reputation; acknowledged ascendency; as, he is a man of influence in the community. Such influence hath your excellency. --Sir P. Sidney" {
-    }
-
-  }
-
+  
+  etymology "[F. influence, fr. L. influens, -entis, p. pr. See Influent, and cf. Influenza.]"
+  pronunciation respelling="(ĭn′flū̍-ens)" language="en" script="Latn"
+  pronunciation respelling="(ĭn′flū̍-enst)" language="en" script="Latn"
+  pronunciation respelling="(ĭn′flū̍-en-sĭng)" language="en" script="Latn"
+  pronunciation respelling="In′flu-ence " language="en" script="Latn"
+  pronunciation respelling="In′flu-ence" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="She said : ?Ah,dearest lord ! what evil star On you hath frown'd,and poured, his influence bad ?'' --Spenser" {
+    
+    sense definition="A flowing in or upon; influx." {
+      
+      example sentence="God hath his influence into the very essence of all things." {
+        citation source="Hooker."
+      }
     }
-
-    sense definition="Induction. Syn: Control; persuasion; ascendency; sway; power; authority; supremacy; mastery; management; restraint; character; reputation; prestige" {
-      label type="domain" value="Elec"
+    
+    sense definition="Hence, in general, the bringing about of an effect, physical or moral, by a gradual process; controlling power quietly exerted; agency, force, or tendency of any kind which affects, modifies, or sways; as, the influence which the sun exerts on animal and vegetable life; the influence of education on the mind; the influence, according to astrologers, of the stars over affairs." {
+      
+      example sentence="Astrologers call the evil influences of the stars, evil aspects." {
+        citation source="Bacon."
+      }
+      
+      example sentence="Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion?" {
+        citation source="Job xxxviii. 31."
+      }
+      
+      example sentence="""
+She said : “Ah, dearest lord! what evil star
+ On you hath frown’d, and poured, his influence bad?”
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="Power or authority arising from elevated station, excelence of character or intellect, wealth, etc.; reputation; acknowledged ascendency; as, he is a man of influence in the community." {
+      
+      example sentence="Such influence hath your excellency." {
+        citation source="Sir P. Sidney."
+      }
+    }
+    
+    sense definition="Induction." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To control or move by power, physical or moral; to affect by gentle action; to exert an influence upon; to modify, bias, or sway; to affect; to move; to persuade; to induce." {
+      
+      example sentence="These experiments succeed after the same manner in vacuo as in the open air, and therefore are not influenced by the weight or pressure of the atmosphere." {
+        citation source="Sir I. Newton."
+      }
+      
+      example sentence="This standing revelation . . . is sufficient to influence their faith and practice, if they attend." {
+        citation source="Attebury."
+      }
+      
+      example sentence="The principle which influenced their obedience has lost its efficacy." {
+        citation source="Rogers."
+      }
+    }
+  }
 }

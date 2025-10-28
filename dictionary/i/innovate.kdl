@@ -1,16 +1,32 @@
 dictionary-entry headword="Innovate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"no*vate" region="General American"
-
-  etymology "imp. & p. p. {Innovated}; p. pr. & vb. n. {Innovating}."
-
-  part-of-speech pos="verb" {
-    sense definition="Innovate , v. t. [L. innovatus,p. p. of innovare to revew; pref. in- in + novare to make new,fr. novus new. See" {
+  
+  etymology "[L. innovatus, p. p. of innovare to revew; pref. in- in + novare to make new, fr. novus new. See New.]"
+  pronunciation respelling="In′no-vate" language="en" script="Latn"
+  pronunciation respelling="In′no-vate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring in as new; to introduce as a novelty; as, to innovate a word or an act." {
     }
-
+    
+    sense definition="To change or alter by introducing something new; to remodel; to revolutionize." {
+      
+      example sentence="""
+From his attempts upon the civil power, he proceeds
+ to innovate God’s worship.
+""" {
+        citation source="South."
+      }
+    }
   }
-
-  phrase key="New" {
-    definition "To bring in as new; to introduce as a novelty; as, to innovate a word or an act"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To introduce novelties or changes; – sometimes with in or on." {
+      
+      example sentence="Every man, therefore, is not fit to innovate." {
+        citation source="Dryden."
+      }
+    }
   }
-
 }

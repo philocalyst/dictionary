@@ -1,19 +1,33 @@
 dictionary-entry headword="Recreant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rec\"re*ant" region="General American"
-
-  etymology "OF., cowardly, fr. recroire, recreire, to forsake, leave, tire, discourage, regard as conquered, LL. recredere se to declare one's self conquered in combat; hence, those are called recrediti or recreanti who are considered infamous; L. pref. re- again, back + credere to believe, to be of opinion; hence, originally, to disavow one's opinion. See {Creed}."
-
+  
+  etymology "[OF., cowardly, fr. recroire, recreire, to forsake, leave, tire, discourage, regard as conquered, LL. recredere se to declare one’s self conquered in combat; hence, those are called recrediti or recreanti who are considered infamous; L. pref. re- again, back + credere to believe, to be of opinion; hence, originally, to disavow one's opinion. See Creed.]"
+  pronunciation respelling="(-ant)" language="en" script="Latn"
+  pronunciation respelling="Rec′re-ant " language="en" script="Latn"
+  pronunciation respelling="Rec′re-ant" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Crying for mercy, as a combatant in the trial by battle; yielding; cowardly; mean-spirited; craven. --Spenser" {
-      example "This recreant knight."
+    
+    sense definition="Crying for mercy, as a combatant in the trial by battle; yielding; cowardly; mean-spirited; craven." {
     }
-
+    
+    sense definition="Apostate; false; unfaithful." {
+      
+      example sentence="""
+Who, for so many benefits received,
+ Turned recreant to God, ingrate and false.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Apostate; false; unfaithful. Who, for so many benefits received, Turned recreant to God, ingrate and false. --Milton. Recreant \\Rec\"re*ant\\, n. One who yields in combat, and begs for mercy; a mean-spirited, cowardly wretch. --Blackstone. You are all recreants and dastards! --Shak" {
+    
+    sense definition="One who yields in combat, and begs for mercy; a mean-spirited, cowardly wretch." {
+      
+      example sentence="You are all recreants and dastards!" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

@@ -1,28 +1,46 @@
 dictionary-entry headword="Fugitive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fu\"gi*tive" region="General American"
-
+  
+  etymology "[OE. fugitif, F. fugitif, fr. L. fugitivus, fr. fugere to flee. See Bow to bend, and cf. Feverfew.]"
+  pronunciation respelling="Fu′gi-tive" language="en" script="Latn"
+  pronunciation respelling="Fu′gi-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="One who flees from pursuit, danger, restraint, service, duty, etc.; a deserter; as, a fugitive from justice" {
+    
+    sense definition="Fleeing from pursuit, danger, restraint, etc., escaping, from service, duty etc.; as, a fugitive solder; a fugitive slave; a fugitive debtor." {
+      
+      example sentence="The fugitive Parthians follow." {
+        citation source="Shak."
+      }
+      
+      example sentence="Can a fugitive daughter enjoy herself while her parents are in tear?" {
+        citation source="Richardson"
+      }
+      
+      example sentence="A libellous pamphlet of a fugitive physician." {
+        citation source="Sir H. Wotton."
+      }
     }
-
+    
+    sense definition="Not fixed; not durable; liable to disappear or fall away; volatile; uncertain; evanescent; liable to fade; – applied to material and immaterial things; as, fugitive colors; a fugitive idea." {
+      
+      example sentence="The me more tender and fugitive parts, the leaves . . . of vegatables." {
+        citation source="Woodward."
+      }
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Something hard to be caught or detained. Or Catch that airy fugitive called wit. --Harte" {
+    
+    sense definition="One who flees from pursuit, danger, restraint, service, duty, etc.; a deserter; as, a fugitive from justice." {
     }
-
+    
+    sense definition="Something hard to be caught or detained." {
+      
+      example sentence="Or Catch that airy fugitive called wit." {
+        citation source="Harte."
+      }
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Fugitive from justice" {
-    definition "one who, having committed a crime in one jurisdiction, flees or escapes into another to avoid punishment. Fugitive \\Fu\"gi*tive\\, a. [OE. fugitif, F. fugitif, fr. L. fugitivus, fr. fugere to flee. See to bend, and cf"
-  }
-
-  phrase key="Feverfew" {
-    definition "Fleeing from pursuit, danger, restraint, etc., escaping, from service, duty etc.; as, a fugitive solder; a fugitive slave; a fugitive debtor. The fugitive Parthians follow. --Shak. Can a fugitive daughter enjoy herself while her parents are in tear? --Richardson A libellous pamphlet of a fugitive physician. --Sir H. Wotton"
-  }
-
-  phrase key="Fugitive compositions" {
-    definition "Such as are short and occasional, and so published that they quickly escape notice. Syn: Fleeting; unstable; wandering; uncertain; volatile; fugacious; fleeing; evanescent"
-  }
-
 }

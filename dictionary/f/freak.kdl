@@ -1,13 +1,26 @@
 dictionary-entry headword="Freak" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Freak (frk), v. t. [imp. & p. p. (fr[=e]kt); p. pr. & vb. n. .] [Akin to OE. frakin, freken, freckle, Icel. freknur, pl., Sw. fr[\"a]kne, Dan. fregne, Gr. perkno`s dark-colored, Skr. p[.r][,c]ni variegated. Cf. , .] To variegate; to checker; to streak. [R.] Freaked with many a mingled hue. --Thomson. Freak \\Freak\\, n. [Prob. from OE. frek bold, AS. frec bold, greedly; akin to OHG. freh greedly, G. frech insolent, Icel. frekr greedy, Goth. fa['i]hufriks avaricious.] A sudden causeless change or turn of the mind; a whim of fancy; a capricious prank; a vagary or caprice. She is restless and peevish, and sometimes in a freak will instantly change her habitation. --Spectator. Syn: Whim; caprice; folly; sport. See" {
-      cross-reference type="related term" target="Freaked"
-      cross-reference type="related term" target="Freaking"
-      cross-reference type="related term" target="Freckle"
-      cross-reference type="related term" target="Freck"
-      cross-reference type="related term" target="Whim"
+  
+  etymology "[Akin to OE. frakin, freken, freckle, Icel. freknur, pl., Sw. fräkne, Dan. fregne, Gr. περκνόσ dark-colored, Skr. pṛçni variegated. Cf. Freckle, Freck.]"
+  pronunciation respelling="(frēk)" language="en" script="Latn"
+  pronunciation respelling="(frēkt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To variegate; to checker; to streak." {
+      
+      example sentence="Freaked with many a mingled hue." {
+        citation source="Thomson."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sudden causeless change or turn of the mind; a whim of fancy; a capricious prank; a vagary or caprice." {
+      
+      example sentence="She is restless and peevish, and sometimes in a freak will instantly change her habitation." {
+        citation source="Spectator."
+      }
+    }
+  }
 }

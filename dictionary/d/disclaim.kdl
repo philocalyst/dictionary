@@ -1,14 +1,37 @@
 dictionary-entry headword="Disclaim" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*claim\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Disclaim , v. t. To disavow or renounce all part, claim, or share. --Blackstone" {
+  pronunciation respelling="Dis-claim′" language="en" script="Latn"
+  pronunciation respelling="Dis-claim′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To renounce all claim to deny; ownership of, or responsibility for; to disown; to disavow; to reject." {
+      
+      example sentence="""
+He calls the gods to witness their offense;
+ Disclaims the war, asserts his innocence.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="He disclaims the authority of Jesus." {
+        citation source="Farmer."
+      }
     }
-
+    
+    sense definition="To deny, as a claim; to refuse." {
+      
+      example sentence="The payment was irregularly made, if not disclaimed." {
+        citation source="Milman."
+      }
+    }
+    
+    sense definition="To relinquish or deny having a claim; to disavow another’s claim; to decline accepting, as an estate, interest, or office." {
+    }
   }
-
-  phrase key="Disclaim in" {
-    definition "To renounce all claim to deny; ownership of, or responsibility for; to disown; to disavow; to reject. He calls the gods to witness their offense; Disclaims the war, asserts his innocence. --Dryden. He disclaims the authority of Jesus. --Farmer"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To disavow or renounce all part, claim, or share." {
+    }
   }
-
 }

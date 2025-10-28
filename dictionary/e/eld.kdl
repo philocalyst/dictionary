@@ -1,13 +1,48 @@
 dictionary-entry headword="Eld" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Age; esp., old age. [Obs. or Archaic] As sooth is said, eelde hath great avantage. --Chaucer. Great Nature, ever young, yet full of eld. --Spenser" {
+  
+  etymology "[AS. eald.]"
+  pronunciation respelling="(ĕld)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Old." {
     }
-
-    sense definition="Old times; former days; antiquity. [Poetic] Astrologers and men of eld. --Longfellow" {
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Age; esp., old age." {
+      
+      example sentence="As sooth is said, eelde hath great avantage." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Great Nature, ever young, yet full of eld." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Old times; former days; antiquity." {
+      
+      example sentence="Astrologers and men of eld." {
+        citation source="Longfellow."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To age; to grow old." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make old or ancient." {
+      
+      example sentence="Time, that eldeth all things." {
+        citation source="Rom. of R."
+      }
+    }
+  }
 }

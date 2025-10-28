@@ -1,28 +1,57 @@
 dictionary-entry headword="Assimilate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="As*sim\"i*late" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="To become similar or like something else" {
+  
+  etymology "[L. assimilatus, p. p. of assimilare; ad + similare to make like, similis like. See Similar, Assemble, Assimilate.]"
+  pronunciation respelling="As-sim′i-late" language="en" script="Latn"
+  pronunciation respelling="As-sim′i-late" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring to a likeness or to conformity; to cause a resemblance between." {
+      
+      example sentence="To assimilate our law to the law of Scotland." {
+        citation source="John Bright."
+      }
+      
+      example sentence="""
+Fast falls a fleecy; the downy flakes
+ Assimilate all objects.
+""" {
+        citation source="Cowper."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To change and appropriate nourishment so as to make it a part of the substance of the assimilating body. Aliment easily assimilated or turned into blood. --Arbuthnot" {
+    
+    sense definition="To liken; to compare." {
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To be converted into the substance of the assimilating body; to become incorporated; as, some kinds of food assimilate more readily than others. I am a foreign material, and cannot assimilate with the church of England. --J. H. Newman. Assimilate \\As*sim\"i*late\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. assimilatus, p. p. of assimilare; ad + similare to make like, similis like. See" {
-      cross-reference type="related term" target="Assimilated"
-      cross-reference type="related term" target="Assimilating"
+    
+    sense definition="To appropriate and transform or incorporate into the substance of the assimilating body; to absorb or appropriate, as nourishment; as, food is assimilated and converted into organic tissue." {
+      
+      example sentence="Hence also animals and vegetables may assimilate their nourishment." {
+        citation source="Sir I. Newton."
+      }
+      
+      example sentence="His mind had no power to assimilate the lessons." {
+        citation source="Merivale."
+      }
     }
-
   }
-
-  phrase key="Similar" {
-    definition "To bring to a likeness or to conformity; to cause a resemblance between. --Sir M. Hale. To assimilate our law to the law of Scotland. --John Bright. Fast falls a fleecy; the downy flakes Assimilate all objects. --Cowper"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become similar or like something else." {
+    }
+    
+    sense definition="To change and appropriate nourishment so as to make it a part of the substance of the assimilating body." {
+      
+      example sentence="Aliment easily assimilated or turned into blood." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="To be converted into the substance of the assimilating body; to become incorporated; as, some kinds of food assimilate more readily than others." {
+      
+      example sentence="I am a foreign material, and cannot assimilate with the church of England." {
+        citation source="J. H. Newman."
+      }
+    }
   }
-
 }

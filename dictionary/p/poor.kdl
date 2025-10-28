@@ -1,39 +1,71 @@
 dictionary-entry headword="Poor" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Poorer} (?; 254); superl. {Poorest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Poor , a. [OE. poure or povre, OF. povre, F. pauvre, L. pauper; the first syllable of which is probably akin to paucus few (see" {
+  
+  etymology "[OE. poure or povre, OF. povre, F. pauvre, L. pauper; the first syllable of which is probably akin to paucus few (see Paucity, Few), and the second to parare to prepare, procure. See Few, and cf. Parade, Pauper, Poverty.]"
+  pronunciation respelling="(?; 254)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Destitute of property; wanting in material riches or goods; needy; indigent." {
     }
-
+    
+    sense definition="So completely destitute of property as to be entitled to maintenance from the public." {
+    }
+    
+    sense definition="Destitute of such qualities as are desirable, or might naturally be expected" {
+    }
+    
+    sense definition="Wanting in fat, plumpness, or fleshiness; lean; emaciated; meager; as, a poor horse, ox, dog, etc." {
+    }
+    
+    sense definition="Wanting in strength or vigor; feeble; dejected; as, poor health; poor spirits." {
+    }
+    
+    sense definition="Of little value or worth; not good; inferior; shabby; mean; as, poor clothes; poor lodgings." {
+    }
+    
+    sense definition="Destitute of fertility; exhausted; barren; sterile; – said of land; as, poor soil." {
+    }
+    
+    sense definition="Destitute of beauty, fitness, or merit; as, a poor discourse; a poor picture." {
+    }
+    
+    sense definition="Without prosperous conditions or good results; unfavorable; unfortunate; unconformable; as, a poor business; the sick man had a poor night." {
+    }
+    
+    sense definition="Inadequate; insufficient; insignificant; as, a poor excuse." {
+      
+      example sentence="That I have wronged no man will be a poor plea or apology at the last day." {
+        citation source="Calamy."
+      }
+    }
+    
+    sense definition="Worthy of pity or sympathy; – used also sometimes as a term of endearment, or as an expression of modesty, and sometimes as a word of contempt." {
+      
+      example sentence="""
+And for mine own poor part,
+ Look you, I’ll go pray.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Poor, little, pretty, fluttering thing." {
+        citation source="Prior."
+      }
+    }
+    
+    sense definition="Free from self-assertion; not proud or arrogant; meek." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Paucity" {
-    definition "Destitute of property; wanting in material riches or goods; needy; indigent. Note: It is often synonymous with indigent and with necessitous denoting extreme want. It is also applied to persons who are not entirely destitute of property, but who are not rich; as, a poor man or woman; poor people"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small European codfish (Gadus minutus); – called also power cod." {
+    }
   }
-
-  phrase key="Poor law" {
-    definition "a law providing for, or regulating, the relief or support of the poor"
-  }
-
-  phrase key="Poor man's treacle" {
-    definition "garlic; -- so called because it was thought to be an antidote to animal poison. --Dr. Prior"
-  }
-
-  phrase key="Poor man's weatherglass" {
-    definition "the red-flowered pimpernel (), which opens its blossoms only in fair weather"
-  }
-
-  phrase key="Poor rate" {
-    definition "an assessment or tax, as in an English parish, for the relief or support of the poor"
-  }
-
-  phrase key="Poor soldier" {
-    definition "the friar bird"
-  }
-
-  phrase key="The poor" {
-    definition "those who are destitute of property; the indigent; the needy. In a legal sense, those who depend on charity or maintenance by the public. --Franklin. Poor \\Poor\\, n. A small European codfish (); -- called also"
-    example "I have observed the more public provisions are made for the poor, the less they provide for themselves."
-  }
-
 }

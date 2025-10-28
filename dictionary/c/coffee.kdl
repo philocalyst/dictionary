@@ -1,32 +1,26 @@
 dictionary-entry headword="Coffee" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cof\"fee" region="General American"
-
-  etymology "Turk. qahveh, Ar. qahuah wine, coffee, a decoction of berries. Cf. {Caf['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="The or (pyrenes) obtained from the drupes of a small evergreen tree of the genus , growing in Abyssinia, Arabia, Persia, and other warm regions of Asia and Africa, and also in tropical America" {
-      example "berries"
-      cross-reference type="related term" target="Coffea"
-    }
-
-  }
-
+  
+  etymology "[Turk. qahveh, Ar. qahuah wine, coffee, a decoction of berries. Cf. Café.]"
+  pronunciation respelling="(ka̤′fē̍; kŏf′fē̍; 115)" language="en" script="Latn"
+  pronunciation respelling="Cof′fee " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The coffee tree. Note: There are several species of the coffee tree, as" {
+    
+    sense definition="The “beans” or “berries” (pyrenes) obtained from the drupes of a small evergreen tree of the genus Coffea, growing in Abyssinia, Arabia, Persia, and other warm regions of Asia and Africa, and also in tropical America." {
     }
-
+    
+    sense definition="The coffee tree." {
+    }
+    
+    sense definition="The beverage made by decoction of the roasted and ground berry of the coffee tree." {
+      
+      example sentence="They have in Turkey a drink called coffee. . . . This drink comforteth the brain and heart, and helpeth digestion." {
+        citation source="Bacon."
+      }
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Coffea Arabica" {
-    definition "The beverage made from the roasted and ground berry. They have in Turkey a drink called coffee. . . . This drink comforteth the brain and heart, and helpeth digestion. --Bacon. Note: The use of coffee is said to have been introduced into England about 1650, when coffeehouses were opened in Oxford and London"
-  }
-
-  phrase key="Coffee bug" {
-    definition "a species of scale insect (), often very injurious to the coffee tree"
-  }
-
-  phrase key="Coffee rat" {
-    definition "See"
-  }
-
 }

@@ -1,17 +1,31 @@
 dictionary-entry headword="Adjudge" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad*judge\"" region="General American"
-
-  etymology "imp. & p. p. {Adjudged}; p. pr. & vb. n. {Adjudging}."
-
-  part-of-speech pos="verb" {
-    sense definition="Adjudge , v. t. [OE. ajugen, OF. ajugier, fr. L. adjudicare; ad + judicare to judge. See , and cf" {
-      cross-reference type="related term" target="Judge"
+  
+  etymology "[OE. ajugen, OF. ajugier, fr. L. adjudicare; ad + judicare to judge. See Judge, and cf. Adjudicate.]"
+  pronunciation respelling="Ad-judge′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To award judicially in the case of a controverted question; as, the prize was adjudged to the victor." {
     }
-
+    
+    sense definition="To determine in the exercise of judicial power; to decide or award judicially; to adjudicate; as, the case was adjudged in the November term." {
+    }
+    
+    sense definition="To sentence; to condemn." {
+      
+      example sentence="""
+Without reprieve, adjudged to death
+ For want of well pronouncing Shibboleth.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To regard or hold; to judge; to deem." {
+      
+      example sentence="He adjudged him unworthy of his friendship." {
+        citation source="Knolles."
+      }
+    }
   }
-
-  phrase key="Adjudicate" {
-    definition "To award judicially in the case of a controverted question; as, the prize was adjudged to the victor"
-  }
-
 }

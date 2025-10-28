@@ -1,25 +1,34 @@
 dictionary-entry headword="Robe" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Robe , n. [F., fr. LL. rauba a gown, dress, garment; originally, booty, plunder. See , v. t., and cf" {
-      cross-reference type="related term" target="Rob"
+  
+  etymology "[F., fr. LL. rauba a gown, dress, garment; originally, booty, plunder. See Rob, transitive verb, and cf. Rubbish.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="An outer garment; a dress of a rich, flowing, and elegant style or make; hence, a dress of state, rank, office, or the like." {
+      
+      example sentence="""
+Through tattered clothes small vices do appear;
+ Robes and furred gowns hide all.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A skin of an animal, especially, a skin of the bison, dressed with the fur on, and used as a wrap." {
+    }
   }
-
-  phrase key="Rubbish" {
-    definition "An outer garment; a dress of a rich, flowing, and elegant style or make; hence, a dress of state, rank, office, or the like. Through tattered clothes small vices do appear; Robes and furred gowns hide all. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To invest with a robe or robes; to dress; to array; as, fields robed with green." {
+      
+      example sentence="The sage Chaldeans robed in white appeared." {
+        citation source="Pope."
+      }
+      
+      example sentence="Such was his power over the expression of his countenance, that he could in an instant shake off the sternness of winter, and robe it in the brightest smiles of spring." {
+        citation source="Wirt."
+      }
+    }
   }
-
-  phrase key="Master of the robes" {
-    definition "an officer of the English royal household (when the sovereign is a king) whose duty is supposed to consist in caring for the royal robes"
-  }
-
-  phrase key="Mistress of the robes" {
-    definition "a lady who enjoys the highest rank of the ladies in the service of the English sovereign (when a queen), and is supposed to have the care her robes. Robe \\Robe\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Robing" {
-    definition "] To invest with a robe or robes; to dress; to array; as, fields robed with green. The sage Chaldeans robed in white appeared. --Pope. Such was his power over the expression of his countenance, that he could in an instant shake off the sternness of winter, and robe it in the brightest smiles of spring. --Wirt"
-  }
-
 }

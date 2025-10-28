@@ -1,17 +1,39 @@
 dictionary-entry headword="Gasp" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Gasp , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Gasped"
+  
+  etymology "[OE. gaspen, gaispen, to yawn, gasp, Icel. geispa to yawn; akin to Sw. gäspa, Dan. gispe to gasp.]"
+  pronunciation respelling="(gȧsp)" language="en" script="Latn"
+  pronunciation respelling="(gȧspt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To open the mouth wide in catching the breath, or in laborious respiration; to labor for breath; to respire convulsively; to pant violently." {
+      
+      example sentence="She gasps and struggles hard for life." {
+        citation source="Lloyd."
+      }
     }
-
+    
+    sense definition="To pant with eagerness; to show vehement desire." {
+      
+      example sentence="Quenching the gasping furrows’ thirst with rain." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Gasping" {
-    definition "To open the mouth wide in catching the breath, or in laborious respiration; to labor for breath; to respire convulsively; to pant violently. She gasps and struggles hard for life. --Lloyd"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To emit or utter with gasps; – with forth, out, away, etc." {
+      
+      example sentence="And with short sobs he gasps away his breath." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="At the last gasp" {
-    definition "at the point of death. --Addison"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of opening the mouth convulsively to catch the breath; a labored respiration; a painful catching of the breath." {
+    }
   }
-
 }

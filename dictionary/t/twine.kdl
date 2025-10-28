@@ -1,34 +1,72 @@
 dictionary-entry headword="Twine" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[AS. twīn, properly, a twisted or double thread; akin to D. twijn, Icel. tvinni; from twi-. See Twice, and cf. Twin.]"
+  pronunciation respelling="(twīn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To mutually twist together; to become mutually involved" {
+    
+    sense definition="A twist; a convolution." {
+      
+      example sentence="Typhon huge, ending in snaky twine." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To wind; to bend; to make turns; to meander. As rivers, though they bend and twine, Still to the sea their course incline. --Swift" {
+    
+    sense definition="A strong thread composed of two or three smaller threads or strands twisted together, and used for various purposes, as for binding small parcels, making nets, and the like; a small cord or string." {
     }
-
-    sense definition="To turn round; to revolve. --Chapman" {
+    
+    sense definition="The act of twining or winding round." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To ascend in spiral lines about a support; to climb spirally; as, many plants twine. Twine \\Twine\\, n. [AS. twin, properly, a twisted or double thread; akin to D. twijn, Icel. twinni; from twi-. See" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To twist together; to form by twisting or winding of threads; to wreathe; as, fine twined linen." {
     }
-
+    
+    sense definition="To wind, as one thread around another, or as any flexible substance around another body." {
+      
+      example sentence="""
+Let me twine
+ Mine arms about that body.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To wind about; to embrace; to entwine." {
+      
+      example sentence="Let wreaths of triumph now my temples twine." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To change the direction of." {
+    }
+    
+    sense definition="To mingle; to mix." {
+    }
   }
-
-  phrase key="Twice" {
-    definition "A twist; a convolution. Typhon huge, ending in snaky twine. --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To mutually twist together; to become mutually involved." {
+    }
+    
+    sense definition="To wind; to bend; to make turns; to meander." {
+      
+      example sentence="""
+As rivers, though they bend and twine,
+ Still to the sea their course incline.
+""" {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To turn round; to revolve." {
+    }
+    
+    sense definition="To ascend in spiral lines about a support; to climb spirally; as, many plants twine." {
+    }
   }
-
-  phrase key="Twine reeler" {
-    definition "a kind of machine for twisting twine; a kind of mule, or spinning machine. Twine \\Twine\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Twining" {
-    definition "To twist together; to form by twisting or winding of threads; to wreathe; as, fine twined linen"
-  }
-
 }

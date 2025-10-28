@@ -1,23 +1,46 @@
 dictionary-entry headword="South" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. south, suþ, AS. sūð for sunð; akin to D. zuid, OHG. sund, G. süd, süden, Icel. suðr, sunnr, Dan. syd, sönden, Sw. syd, söder, sunnan; all probably akin to E. sun, meaning, the side towards the sun. √297. See Sun.]"
+  pronunciation respelling="(?; by sailors sou)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Toward the south; southward" {
+    
+    sense definition="That one of the four cardinal points directly opposite to the north; the region or direction to the right or direction to the right of a person who faces the east." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="From the south; as, the wind blows south. --Bacon. South \\South\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Southed"
+    
+    sense definition="A country, region, or place situated farther to the south than another; the southern section of a country." {
     }
-
+    
+    sense definition="Specifically: That part of the United States which is south of Mason and Dixon’s line. See under Line." {
+    }
+    
+    sense definition="The wind from the south." {
+    }
   }
-
-  phrase key="Southing" {
-    definition "To turn or move toward the south; to veer toward the south"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Lying toward the south; situated at the south, or in a southern direction from the point of observation or reckoning; proceeding toward the south, or coming from the south; blowing from the south; southern; as, the south pole." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="South-Sea tea" {
-    definition "See"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Toward the south; southward." {
+    }
+    
+    sense definition="From the south; as, the wind blows south." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To turn or move toward the south; to veer toward the south." {
+    }
+    
+    sense definition="To come to the meridian; to cross the north and south line; – said chiefly of the moon; as, the moon souths at nine." {
+    }
+  }
 }

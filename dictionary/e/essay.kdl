@@ -1,24 +1,37 @@
 dictionary-entry headword="Essay" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Es*say\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Essay , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Essayed"
+  
+  etymology "[F. essai, fr. L. exagium a weighing, weight, balance; ex out + agere to drive, do; cf. examen, exagmen, a means of weighing, a weighing, the tongue of a balance, exigere to drive out, examine, weigh, Gr. ἐξάγιον a weight, ἐξαγιάζειν to examine, ἐξάγειν to drive out, export. See Agent, and cf. Exact, Examine, Assay.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Es′say" language="en" script="Latn"
+  pronunciation respelling="Es-say′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An effort made, or exertion of body or mind, for the performance of anything; a trial; attempt; as, to make an essay to benefit a friend." {
     }
-
+    
+    sense definition="A composition treating of any particular subject; – usually shorter and less methodical than a formal, finished treatise; as, an essay on the life and writings of Homer; an essay on fossils, or on commerce." {
+    }
   }
-
-  phrase key="Essaying" {
-    definition "To exert one's power or faculties upon; to make an effort to perform; to attempt; to endeavor; to make experiment or trial of; to try. What marvel if I thus essay to sing? --Byron. Essaying nothing she can not perform. --Emerson. A danger lest the young enthusiast . . . should essay the impossible. --J. C. Shairp"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To exert one’s power or faculties upon; to make an effort to perform; to attempt; to endeavor; to make experiment or trial of; to try." {
+      
+      example sentence="What marvel if I thus essay to sing?" {
+        citation source="Byron."
+      }
+      
+      example sentence="Essaying nothing she can not perform." {
+        citation source="Emerson."
+      }
+      
+      example sentence="A danger lest the young enthusiast . . . should essay the impossible." {
+        citation source="J. C. Shairp."
+      }
+    }
+    
+    sense definition="To test the value and purity of (metals); to assay. See Assay." {
+    }
   }
-
-  phrase key="Assay" {
-    definition "--Locke. Essay \\Es\"say\\, n.; pl. . [F. essai, fr. L. exagium a weighing, weight, balance; ex out + agere to drive, do; cf. examen, exagmen, a means of weighing, a weighing, the tongue of a balance, exigere to drive out, examine, weigh, Gr. 'exa`gion a weight, 'exagia`zein to examine, 'exa`gein to drive out, export. See , and cf"
-  }
-
-  phrase key="Assay" {
-    definition "An effort made, or exertion of body or mind, for the performance of anything; a trial; attempt; as, to make an essay to benefit a friend. --M. Arnold"
-    example "The essay at organization."
-  }
-
 }

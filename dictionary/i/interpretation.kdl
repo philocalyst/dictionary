@@ -1,29 +1,31 @@
 dictionary-entry headword="Interpretation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*ter`pre*ta\"tion" region="General American"
-
-  etymology "L. interpretatio: cf. F. interpr['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of interpreting; explanation of what is obscure; translation; version; construction; as, the interpretation of a foreign language, of a dream, or of an enigma. Look how we can, or sad or merrily, Interpretation will misquote our looks. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[L. interpretatio: cf. F. interprétation.]"
+  pronunciation respelling="(ĭn-tẽrˊprē̍-tā′shŭn)" language="en" script="Latn"
+  pronunciation respelling="In-terˊpre-ta′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The sense given by an interpreter; exposition or explanation given; meaning; as, commentators give various interpretations of the same passage of Scripture" {
+    
+    sense definition="The act of interpreting; explanation of what is obscure; translation; version; construction; as, the interpretation of a foreign language, of a dream, or of an enigma." {
+      
+      example sentence="""
+Look how we can, or sad or merrily,
+ Interpretation will misquote our looks.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The power or explaining. [R.] --Bacon" {
+    
+    sense definition="The sense given by an interpreter; exposition or explanation given; meaning; as, commentators give various interpretations of the same passage of Scripture." {
     }
-
-    sense definition="An artist's way of expressing his thought or embodying his conception of nature" {
-      label type="domain" value="Fine Arts"
+    
+    sense definition="The power or explaining." {
     }
-
-    sense definition="The act or process of applying general principles or formul[ae] to the explanation of the results obtained in special cases. Syn: Explanation; solution; translation; version; sense; exposition; rendering; definition" {
-      label type="domain" value="Math"
+    
+    sense definition="An artist’s way of expressing his thought or embodying his conception of nature." {
     }
-
+    
+    sense definition="The act or process of applying general principles or formulæ to the explanation of the results obtained in special cases." {
+    }
   }
-
 }

@@ -1,26 +1,32 @@
 dictionary-entry headword="Humanize" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hu\"man*ize" region="General American"
-
-  etymology "imp. & p. p. {Humanized}; p. pr. & vb. n. {Humanizing}."
-
-  part-of-speech pos="noun" {
-    sense definition="To render human or humane; to soften; to make gentle by overcoming cruel dispositions and rude habits; to refine or civilize. Was it the business of magic to humanize our natures with compassion? --Addison" {
+  
+  etymology "[Cf. F. humaniser.]"
+  pronunciation respelling="Hu′man-ize" language="en" script="Latn"
+  pronunciation respelling="Hu′man-ize" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To render human or humane; to soften; to make gentle by overcoming cruel dispositions and rude habits; to refine or civilize." {
+      
+      example sentence="Was it the business of magic to humanize our natures with compassion?" {
+        citation source="Addison."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To give a human character or expression to. --Caird" {
-      example "Humanized divinities."
+    
+    sense definition="To give a human character or expression to." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To convert into something human or belonging to man; as, to humanize vaccine lymph. Humanize \\Hu\"man*ize\\, v. i. To become or be made more humane; to become civilized; to be ameliorated. By the original law of nations, war and extirpation were the punishment of injury. Humanizing by degrees, it admitted slavery instead of death; a further step was the exchange of prisoners instead of slavery. --Franklin" {
-      label type="domain" value="Medicine"
+    
+    sense definition="To convert into something human or belonging to man; as, to humanize vaccine lymph." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become or be made more humane; to become civilized; to be ameliorated." {
+      
+      example sentence="By the original law of nations, war and extirpation were the punishment of injury. Humanizing by degrees, it admitted slavery instead of death; a further step was the exchange of prisoners instead of slavery." {
+        citation source="Franklin."
+      }
+    }
+  }
 }

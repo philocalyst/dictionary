@@ -1,21 +1,39 @@
 dictionary-entry headword="Award" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*ward\"" region="General American"
-
-  etymology "Cf. OF. award, awart, esgart. See {Award}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="A judgment, sentence, or final decision. Specifically: The decision of arbitrators in a case submitted. --Cowper. An award had been given against. --Gilpin" {
-      example "Impatient for the award."
+  
+  etymology "[OF. eswarder to look at, consider, decide, judge; es (L. ex) + warder, garder, to observe, take heed, keep, fr. OHG. wartēn to watch, guard. See Ward.]"
+  pronunciation respelling="A-ward′" language="en" script="Latn"
+  pronunciation respelling="A-ward′" language="en" script="Latn"
+  pronunciation respelling="A-ward′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give by sentence or judicial determination; to assign or apportion, after careful regard to the nature of the case; to adjudge; as, the arbitrators awarded damages to the complainant." {
+      
+      example sentence="""
+To review
+ The wrongful sentence, and award a new.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="The paper containing the decision of arbitrators; that which is warded. --Bouvier. Award \\A*ward\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Awarded"
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To determine; to make an award." {
     }
-
   }
-
-  phrase key="Awarding" {
-    definition "] n to watch, guard. See .] To give by sentence or judicial determination; to assign or apportion, after careful regard to the nature of the case; to adjudge; as, the arbitrators awarded damages to the complainant. To review The wrongful sentence, and award a new. --Dryden"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A judgment, sentence, or final decision. Specifically: The decision of arbitrators in a case submitted." {
+      
+      example sentence="An award had been given against." {
+        citation source="Gilpin."
+      }
+    }
+    
+    sense definition="The paper containing the decision of arbitrators; that which is warded." {
+    }
   }
-
 }

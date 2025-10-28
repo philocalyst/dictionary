@@ -1,38 +1,36 @@
 dictionary-entry headword="Elliptical" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="El*lip\"tic" region="General American"
-
-  etymology "Gr. ?: cf. F. elliptique. See {Ellipsis}."
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to an ellipse; having the form of an ellipse; oblong, with rounded ends. The planets move in elliptic orbits. --Cheyne" {
-    }
-
-  }
-
+  
+  etymology "[Gr. �: cf. F. elliptique. See Ellipsis.]"
+  pronunciation respelling="El-lip′tic" language="en" script="Latn"
+  pronunciation respelling="El-lip′tic-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Having a part omitted; as, an elliptical phrase" {
+    
+    sense definition="Of or pertaining to an ellipse; having the form of an ellipse; oblong, with rounded ends." {
+      
+      example sentence="The planets move in elliptic orbits." {
+        citation source="Cheyne."
+      }
+      
+      example sentence="""
+The billiard sharp who any one catches,
+ His doom’s extremely hard –
+ He's made to dwell
+ In a dungeon cell
+ On a spot that's always barred.
+ And there he plays extravagant matches
+ In fitless finger-stalls
+ On a cloth untrue
+ With a twisted cue
+ And elliptical billiard balls!
+"""
     }
-
+    
+    sense definition="Having a part omitted; as, an elliptical phrase." {
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Elliptic chuck" {
-    definition "See under"
-  }
-
-  phrase key="Elliptic compasses" {
-    definition "an instrument arranged for drawing ellipses"
-  }
-
-  phrase key="Elliptic function" {
-    definition "See"
-  }
-
-  phrase key="Elliptic integral" {
-    definition "See"
-  }
-
-  phrase key="Elliptic polarization" {
-    definition "See under"
-  }
-
 }

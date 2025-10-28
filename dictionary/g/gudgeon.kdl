@@ -1,35 +1,42 @@
 dictionary-entry headword="Gudgeon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gud\"geon" region="General American"
-
-  etymology "OE. gojon, F. goujon, from L. gobio, or gob, Gr. ? Cf. {1st Goby}."
-
-  part-of-speech pos="adjective" {
-    sense definition="(Zo[\"o]l.) A small European freshwater fish (), allied to the carp. It is easily caught and often used for food and for bait. In America the killifishes or minnows are often called" {
-      cross-reference type="related term" target="Gobio fluviatilis"
-      cross-reference type="related term" target="gudgeons."
-    }
-
-    sense definition="A person easily duped or cheated. --Swift" {
-    }
-
-    sense definition="The pin of iron fastened in the end of a wooden shaft or axle, on which it turns; formerly, any journal, or pivot, or bearing, as the pintle and eye of a hinge, but esp. the end journal of a horizontal" {
-      label type="domain" value="Mach"
-    }
-
-    sense definition="A metal eye or socket attached to the sternpost to receive the pintle of the rudder" {
-      label type="domain" value="Nautical"
-    }
-
-  }
-
+  
+  etymology "[OE. gojon, F. goujon, from L. gobio, or gobius, Gr. κωβιόσ Cf. 1st Goby. ]"
+  pronunciation respelling="(gŭj′ŭn)" language="en" script="Latn"
+  pronunciation respelling="Gud′geon " language="en" script="Latn"
+  pronunciation respelling="Gud′geon" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="What may be got without skill or merit. Fish not, with this melancholy bait, For this fool gudgeon, this opinion. --Shak" {
+    
+    sense definition="A small European freshwater fish (Gobio fluviatilis), allied to the carp. It is easily caught and often used for food and for bait. In America the killifishes or minnows are often called gudgeons." {
     }
-
+    
+    sense definition="What may be got without skill or merit." {
+      
+      example sentence="""
+Fish not, with this melancholy bait,
+ For this fool gudgeon, this opinion.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A person easily duped or cheated." {
+    }
+    
+    sense definition="The pin of iron fastened in the end of a wooden shaft or axle, on which it turns; formerly, any journal, or pivot, or bearing, as the pintle and eye of a hinge, but esp. the end journal of a horizontal." {
+    }
+    
+    sense definition="A metal eye or socket attached to the sternpost to receive the pintle of the rudder." {
+    }
   }
-
-  phrase key="Ball gudgeon" {
-    definition "See under . Gudgeon \\Gud\"geon\\, v. t. To deprive fraudulently; to cheat; to dupe; to impose upon. To be gudgeoned of the opportunities which had been given you. --Sir IV. Scott"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To deprive fraudulently; to cheat; to dupe; to impose upon." {
+      
+      example sentence="To be gudgeoned of the opportunities which had been given you." {
+        citation source="Sir IV. Scott."
+      }
+    }
   }
-
 }

@@ -1,72 +1,157 @@
 dictionary-entry headword="Spare" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="The act of sparing; moderation; restraint. Killing for sacrifice, without any spare. --Holland" {
-    }
-
-    sense definition="Parsimony; frugal use. [Obs.] --Bacon. Poured out their plenty without spite or spare. --Spenser" {
-    }
-
-    sense definition="That which has not been used or expended" {
-    }
-
-    sense definition="To refrain from inflicting harm; to use mercy or forbearance. He will not spare in the day of vengeance. --Prov. vi. 34" {
-    }
-
-    sense definition="Sparing; frugal; parsimonious; chary. He was spare, but discreet of speech. --Carew" {
-    }
-
-    sense definition="Lean; wanting flesh; meager; thin; gaunt. O, give me the spare men, and spare me the great ones. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[AS. sparian, fr. spaer spare, sparing, saving; akin to D. & G. sparen, OHG. spar�n, Icel. & Sw. spara, Dan. spare See Spare, adjective]"
+  
   part-of-speech pos="adjective" {
-    sense definition="An opening in a petticoat or gown; a placket. [Obs.]" {
+    
+    sense definition="To use frugally or stintingly, as that which is scarce or valuable; to retain or keep unused; to save." {
+      
+      example sentence="[Thou] thy Father’s dreadful thunder didst not spare." {
+        citation source="Milton."
+      }
+      
+      example sentence="He that hath knowledge, spareth his words." {
+        citation source="Prov. xvii. 27."
+      }
     }
-
-    sense definition="The right of bowling again at a full set of pins, after having knocked all the pins down in less than three bowls. If all the pins are knocked down in one bowl it is a double spare; in two bowls, a single spare. Spare \\Spare\\, v. i" {
-      label type="domain" value="Tenpins"
+    
+    sense definition="To keep to one's self; to forbear to impart or give." {
+      
+      example sentence="Be pleased your plitics to spare." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Spare my sight the pain
+ Of seeing what a world of tears it costs you.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To desist; to stop; to refrain. [Obs.] --Chaucer. Spare \\Spare\\, a. [Compar. ; superl. ; -- not used in all the senses of the word.] [AS. sp[ae]r sparing. Cf. , v. t. ]" {
-      cross-reference type="related term" target="Sparer"
-      cross-reference type="related term" target="Sparest"
-      cross-reference type="related term" target="Spare"
+    
+    sense definition="To preserve from danger or punishment; to forbear to punish, injure, or harm; to show mercy to." {
+      
+      example sentence="Spare us, good Lord." {
+        citation source="Book of Common Prayer."
+      }
+      
+      example sentence="""
+Dim sadness did not spare
+ That time celestial visages.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Man alone can whom he conquers spare." {
+        citation source="Waller."
+      }
     }
-
-    sense definition="Scanty; not abundant or plentiful; as, a spare diet" {
+    
+    sense definition="To save or gain, as by frugality; to reserve, as from some occupation, use, or duty." {
+      
+      example sentence="All the time he could spare from the necessary cares of his weighty charge, he bestowed on . . . serving of God." {
+        citation source="Knolles."
+      }
     }
-
-    sense definition="Held in reserve, to be used in an emergency; as, a spare anchor; a spare bed or room" {
+    
+    sense definition="To deprive one's self of, as by being frugal; to do without; to dispense with; to give up; to part with." {
+      
+      example sentence="""
+Where angry Jove did never spare
+ One breath of kind and temperate air.
+""" {
+        citation source="Roscommon."
+      }
+      
+      example sentence="I could have better spared a better man." {
+        citation source="Shak."
+      }
+      
+      example sentence="Her thought that a lady should her spare." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To be frugal; not to be profuse; to live frugally; to be parsimonious. I, who at some times spend, at others spare, Divided between carelessness and care. --Pope" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be frugal; not to be profuse; to live frugally; to be parsimonious." {
+      
+      example sentence="""
+I, who at some times spend, at others spare,
+ Divided between carelessness and care.
+""" {
+        citation source="Pope."
+      }
     }
-
-    sense definition="Being over and above what is necessary, or what must be used or reserved; not wanted, or not used; superfluous; as, I have no spare time. If that no spare clothes he had to give. --Spenser" {
+    
+    sense definition="To refrain from inflicting harm; to use mercy or forbearance." {
+      
+      example sentence="He will not spare in the day of vengeance." {
+        citation source="Prov. vi. 34."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Slow. [Obs. or prov. Eng.] --Grose. Spare \\Spare\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Spared"
+    
+    sense definition="To desist; to stop; to refrain." {
     }
-
   }
-
-  phrase key="Sparing" {
-    definition "To use frugally or stintingly, as that which is scarce or valuable; to retain or keep unused; to save. --Chaucer. [Thou] thy Father's dreadful thunder didst not spare. --Milton. He that hath knowledge, spareth his words. --Prov. xvii. 27"
-    example "No cost would he spare."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Scanty; not abundant or plentiful; as, a spare diet." {
+    }
+    
+    sense definition="Sparing; frugal; parsimonious; chary." {
+      
+      example sentence="He was spare, but discreet of speech." {
+        citation source="Carew."
+      }
+    }
+    
+    sense definition="Being over and above what is necessary, or what must be used or reserved; not wanted, or not used; superfluous; as, I have no spare time." {
+      
+      example sentence="If that no spare clothes he had to give." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Held in reserve, to be used in an emergency; as, a spare anchor; a spare bed or room." {
+    }
+    
+    sense definition="Lean; wanting flesh; meager; thin; gaunt." {
+      
+      example sentence="O, give me the spare men, and spare me the great ones." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Slow." {
+    }
   }
-
-  phrase key="To spare one's self" {
-    definition "To act with reserve. Her thought that a lady should her spare. --Chaucer. (b) To save one's self labor, punishment, or blame"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of sparing; moderation; restraint." {
+      
+      example sentence="Killing for sacrifice, without any spare." {
+        citation source="Holland."
+      }
+    }
+    
+    sense definition="Parsimony; frugal use." {
+      
+      example sentence="Poured out their plenty without spite or spare." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="An opening in a petticoat or gown; a placket." {
+    }
+    
+    sense definition="That which has not been used or expended." {
+    }
+    
+    sense definition="The right of bowling again at a full set of pins, after having knocked all the pins down in less than three bowls. If all the pins are knocked down in one bowl it is a double spare; in two bowls, a single spare. For the meaning in modern bowling, see sense 6." {
+    }
   }
-
 }

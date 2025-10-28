@@ -1,34 +1,53 @@
 dictionary-entry headword="Relation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*la\"tion" region="General American"
-
-  etymology "F. relation, L. relatio. See {Relate}."
-
+  
+  etymology "[F. relation, L. relatio. See Relate.]"
+  pronunciation respelling="(r?-l?′sh?n)" language="en" script="Latn"
+  pronunciation respelling="Re-la′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of relating or telling; also, that which is related; recital; account; narration; narrative; as, the relation of historical events. ??????oet's relation doth well figure them. --Bacon" {
+    
+    sense definition="The act of relating or telling; also, that which is related; recital; account; narration; narrative; as, the relation of historical events." {
+      
+      example sentence="poet’s relation doth well figure them." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Connection by consanguinity or affinity; kinship; relationship; as, the relation of parents and children. Relations dear, and all the charities Of father, son, and brother, first were known. --Milton" {
+    
+    sense definition="The state of being related or of referring; what is apprehended as appertaining to a being or quality, by considering it in its bearing upon something else; relative quality or condition; the being such and such with regard or respect to some other thing; connection; as, the relation of experience to knowledge; the relation of master to servant." {
+      
+      example sentence="Any sort of connection which is perceived or imagined between two or more things, or any comparison which is made by the mind, is a relation." {
+        citation source="I. Taylor."
+      }
     }
-
+    
+    sense definition="Reference; respect; regard." {
+      
+      example sentence="I have been importuned to make some observations on this art in relation to its agreement with poetry." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Connection by consanguinity or affinity; kinship; relationship; as, the relation of parents and children." {
+      
+      example sentence="""
+Relations dear, and all the charities
+ Of father, son, and brother, first were known.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A person connected by cosanguinity or affinity; a relative; a kinsman or kinswoman." {
+      
+      example sentence="For me . . . my relation does not care a rush." {
+        citation source="Ld. Lytton."
+      }
+    }
+    
+    sense definition="The carrying back, and giving effect or operation to, an act or proceeding frrom some previous date or time, by a sort of fiction, as if it had happened or begun at that time. In such case the act is said to take effect by relation." {
+    }
+    
+    sense definition="The act of a relator at whose instance a suit is begun." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The state of being related or of referring; what is apprehended as appertaining to a being or quality, by considering it in its bearing upon something else; relative quality or condition; the being such and such with regard or respect to some other thing; connection; as, the relation of experience to knowledge; the relation of master to servant. Any sort of connection which is perceived or imagined between two or more things, or any comparison which is made by the mind, is a relation. --I. Taylor" {
-    }
-
-    sense definition="A person connected by cosanguinity or affinity; a relative; a kinsman or kinswoman. For me . . . my relation does not care a rush. --Ld. Lytton" {
-    }
-
-    sense definition="The carrying back, and giving effect or operation to, an act or proceeding frrom some previous date or time, by a sort of fiction, as if it had happened or begun at that time. In such case the act is said to take effect by relation. (b) The act of a relator at whose instance a suit is begun. --Wharton. Burrill. Syn: Recital; rehearsal; narration; account; narrative; tale; detail; description; kindred; kinship; consanguinity; affinity; kinsman; kinswoman" {
-      label type="domain" value="Law"
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Reference; respect; regard. I have been importuned to make some observations on this art in relation to its agreement with poetry. --Dryden" {
-    }
-
-  }
-
 }

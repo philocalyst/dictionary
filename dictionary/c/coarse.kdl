@@ -1,14 +1,26 @@
 dictionary-entry headword="Coarse" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Coarser}; superl. {Coarsest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Large in bulk, or composed of large parts or particles; of inferior quality or appearance; not fine in material or close in texture; gross; thick; rough; -- opposed to" {
+  
+  etymology "[As this word was anciently written course, or cours, it may be an abbreviation of of course, in the common manner of proceeding, common, and hence, homely, made for common domestic use, plain, rude, rough, gross, e. g., “Though the threads be course.” Gascoigne. See Course.]"
+  pronunciation respelling="(kōrs)" language="en" script="Latn"
+  pronunciation respelling="(kōrs′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Large in bulk, or composed of large parts or particles; of inferior quality or appearance; not fine in material or close in texture; gross; thick; rough; – opposed to fine; as, coarse sand; coarse thread; coarse cloth; coarse bread." {
     }
-
+    
+    sense definition="Not refined; rough; rude; unpolished; gross; indelicate; as, coarse manners; coarse language." {
+      
+      example sentence="""
+I feel
+ Of what coarse metal ye are molded.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="To copy, in my coarse English, his beautiful expressions." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="fine" {
-    definition "Not refined; rough; rude; unpolished; gross; indelicate; as, coarse manners; coarse language. I feel Of what coarse metal ye are molded. --Shak. To copy, in my coarse English, his beautiful expressions. --Dryden. Syn: Large; thick; rough; gross; blunt; uncouth; unpolished; inelegant; indelicate; vulgar"
-  }
-
 }

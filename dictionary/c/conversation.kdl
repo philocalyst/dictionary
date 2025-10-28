@@ -1,33 +1,39 @@
 dictionary-entry headword="Conversation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con`ver*sa\"tion" region="General American"
-
-  etymology "OE. conversacio (in senses 1 & 2), OF. conversacion, F. conversation, fr. L. conversatio frequent abode in a place, intercourse, LL. also, manner of life."
-
-  part-of-speech pos="interjection" {
-    sense definition="General course of conduct; behavior. [Archaic] Let your conversation be as it becometh the gospel. --Philip. i" {
-    }
-
-    sense definition="2. Familiar intercourse; intimate fellowship or association; close acquaintance. --Dryden. I set down, out of long experience in business and much conversation in books, what I thought pertinent to this business. --Bacon" {
-      example "Conversation with the best company."
-    }
-
-  }
-
+  
+  etymology "[OE. conversacio (in senses 1 & 2), OF. conversacion, F. conversation, fr. L. conversatio frequent abode in a place, intercourse, LL. also, manner of life.]"
+  pronunciation respelling="Conˊver-sa′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Commerce; intercourse; traffic. [Obs.] All traffic and mutual conversation. --Hakluyt" {
+    
+    sense definition="General course of conduct; behavior." {
+      
+      example sentence="Let your conversation be as it becometh the gospel." {
+        citation source="Philip. i. 27."
+      }
     }
-
-    sense definition="Colloquial discourse; oral interchange of sentiments and observations; informal dialogue. The influence exercised by his [Johnson's] conversation was altogether without a parallel. --Macaulay" {
+    
+    sense definition="Familiar intercourse; intimate fellowship or association; close acquaintance." {
+      
+      example sentence="I set down, out of long experience in business and much conversation in books, what I thought pertinent to this business." {
+        citation source="Bacon."
+      }
     }
-
+    
+    sense definition="Commerce; intercourse; traffic." {
+      
+      example sentence="All traffic and mutual conversation." {
+        citation source="Hakluyt."
+      }
+    }
+    
+    sense definition="Colloquial discourse; oral interchange of sentiments and observations; informal dialogue." {
+      
+      example sentence="The influence exercised by his [Johnson’s] conversation was altogether without a parallel." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="Sexual intercourse; as, criminal conversation." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Sexual intercourse; as, criminal conversation. Syn: Intercourse; communion; commerce; familiarity; discourse; dialogue; colloquy; talk; chat. Usage: , . There is a looser sense of these words, in which they are synonymous; there is a stricter sense, in which they differ. Talk is usually broken, familiar, and versatile. Conversation is more continuous and sustained, and turns ordinarily upon topics or higher interest. Children talk to their parents or to their companions; men converse together in mixed assemblies. Dr. Johnson once remarked, of an evening spent in society, that there had been a great deal of talk, but no conversation" {
-      cross-reference type="related term" target="Conversation"
-      cross-reference type="related term" target="Talk"
-    }
-
-  }
-
 }

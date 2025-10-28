@@ -1,21 +1,34 @@
 dictionary-entry headword="Sprout" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Sprout , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Sprouted"
+  
+  etymology "[OE. sprouten, spruten; akin to OFries. sprūta, AS. spreótan, D. spruiten, G. spriessen, Sw. spruta to squirt, to spout. Cf. Sprit, transitive or intransitive verb, Sprit a spar, Spout, transitive verb, Spurt.]"
+  pronunciation respelling="(sprout)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To shoot, as the seed of a plant; to germinate; to push out new shoots; hence, to grow like shoots of plants." {
     }
-
+    
+    sense definition="To shoot into ramifications." {
+    }
   }
-
-  phrase key="Sprouting" {
-    definition "] tan, D. spruiten, G. spriessen, Sw. spruta to squirt, to spout. Cf. , v. t. & i., a spar"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to sprout; as, the rain will sprout the seed." {
+    }
+    
+    sense definition="To deprive of sprouts; as, to sprout potatoes." {
+    }
   }
-
-  phrase key="Spout" {
-    definition "To shoot, as the seed of a plant; to germinate; to push out new shoots; hence, to grow like shoots of plants"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="The shoot of a plant; a shoot from the seed, from the stump, or from the root or tuber, of a plant or tree; more rarely, a shoot from the stem of a plant, or the end of a branch." {
+    }
+    
+    sense definition="Young coleworts; Brussels sprouts." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Brussels sprouts" {
-    definition "See under"
-  }
-
 }

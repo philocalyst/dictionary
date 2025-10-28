@@ -1,29 +1,61 @@
 dictionary-entry headword="Pounce" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Archaic"
-
-  part-of-speech pos="adjective" {
-    sense definition="To strike or seize with the talons; to pierce, as with the talons. Stooped from his highest pitch to pounce a wren. --Cowper. Now pounce him lightly, And as he roars and rages, let's go deeper. --J. Fletcher" {
+  
+  etymology "[F. ponce pumice, pounce, fr. L. pumex, -icis, pumice. See Pumice.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A fine powder, as of sandarac, or cuttlefish bone, – formerly used to prevent ink from spreading on manuscript." {
     }
-
-    sense definition="A fine powder, as of sandarac, or cuttlefish bone, -- formerly used to prevent ink from spreading on manuscript. Pounce \\Pounce\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pounded"
+    
+    sense definition="Charcoal dust, or some other colored powder for making patterns through perforated designs, – used by embroiderers, lace makers, etc." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To punch; to perforate; to stamp holes in, or dots on, by way of ornament. [Obs.] --Sir T. Elyot. Pounce \\Pounce\\, v. i. To fall suddenly and seize with the claws; -- with on or upon; as, a hawk pounces upon a chicken. Also used figuratively. Derision is never so agonizing as when it pounces on the wanderings of misguided sensibility. --Jeffrey. Pounce \\Pounce\\, n. [F. ponce pumice, pounce, fr. L. pumex, -icis, pumice. See .]" {
-      cross-reference type="related term" target="Pumice"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To sprinkle or rub with pounce; as, to pounce paper, or a pattern." {
     }
-
   }
-
-  phrase key="Pouncing" {
-    definition "] To sprinkle or rub with pounce; as, to pounce paper, or a pattern. Pounce \\Pounce\\, n. [Prob. through French, from an assumed LL. punctiare to prick, L. pungere, punctum. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The claw or talon of a bird of prey." {
+    }
+    
+    sense definition="A punch or stamp." {
+    }
+    
+    sense definition="Cloth worked in eyelet holes." {
+    }
   }
-
-  phrase key="Punch" {
-    definition "The claw or talon of a bird of prey. --Spenser. Burke"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To strike or seize with the talons; to pierce, as with the talons." {
+      
+      example sentence="Stooped from his highest pitch to pounce a wren." {
+        citation source="Cowper."
+      }
+      
+      example sentence="""
+Now pounce him lightly,
+ And as he roars and rages, let’s go deeper.
+""" {
+        citation source="J. Fletcher."
+      }
+    }
+    
+    sense definition="To punch; to perforate; to stamp holes in, or dots on, by way of ornament." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fall suddenly and seize with the claws; – with on or upon; as, a hawk pounces upon a chicken. Also used figuratively." {
+      
+      example sentence="Derision is never so agonizing as when it pounces on the wanderings of misguided sensibility." {
+        citation source="Jeffrey."
+      }
+    }
+  }
 }

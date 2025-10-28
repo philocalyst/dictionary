@@ -1,20 +1,46 @@
 dictionary-entry headword="Impotent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im\"po*tent" region="General American"
-
+  
+  etymology "[F. impotent, L. impotens, -entis; pref. im- not + potens potent, powerful. See Potent.]"
+  pronunciation respelling="Im′po-tent" language="en" script="Latn"
+  pronunciation respelling="Im′po-tent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Not potent; wanting power, strength. or vigor. whether physical, intellectual, or moral; deficient in capacity; destitute of force; weak; feeble; infirm. There sat a certain man at Lystra, impotent inhis feet. --Acts xiv. 8. O most lame and impotent conclusion! --Shak. Not slow to hear, Nor impotent to save. --Addison" {
+    
+    sense definition="Not potent; wanting power, strength. or vigor. whether physical, intellectual, or moral; deficient in capacity; destitute of force; weak; feeble; infirm." {
+      
+      example sentence="There sat a certain man at Lystra, impotent inhis feet." {
+        citation source="Acts xiv. 8."
+      }
+      
+      example sentence="O most lame and impotent conclusion!" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Not slow to hear,
+ Nor impotent to save.
+""" {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="Wanting the power of self-restraint; incontrolled; ungovernable; violent." {
+      
+      example sentence="Impotent of tongue, her silence broke." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Wanting the power of procreation; unable to copulate; also, sometimes, sterile; barren;" {
+    }
+    
+    sense definition="unable to achieve or sustain a penile erection." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Wanting the power of self-restraint; incontrolled; ungovernable; violent. Impotent of tongue, her silence broke. --Dryden" {
+    
+    sense definition="One who is impotent." {
     }
-
-    sense definition="Wanting the power of procreation; unable to copulate; also, sometimes, sterile; barren" {
-      label type="domain" value="Medicine"
-    }
-
   }
-
 }

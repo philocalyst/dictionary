@@ -1,14 +1,25 @@
 dictionary-entry headword="Silvan" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sil\"van" region="General American"
-
-  etymology "L. silva, less correctly sylva, a wood or grove, perh. akin to Gr. \"y`lh; cf. L. Silvanus Silvanus the god of woods: cf. F. sylvain silvan. Cf. {Savage}."
-
+  
+  etymology "[L. silva, less correctly sylva, a wood or grove, perh. akin to Gr. ὕλη; cf. L. Silvanus Silvanus the god of woods: cf. F. sylvain silvan. Cf. Savage.]"
+  pronunciation respelling="Sil′van" language="en" script="Latn"
+  pronunciation respelling="Sil′van" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Silvan , a. Of or pertaining to woods; composed of woods or groves; woody. [Written also .] Betwixt two rows of rocks, a silvan scene Appears above, and groves forever green. --Dryden. Silvan \\Sil\"van\\, n. See . [Obs.]" {
-      cross-reference type="related term" target="sylvan"
-      cross-reference type="related term" target="Sylvanium"
+    
+    sense definition="Of or pertaining to woods; composed of woods or groves; woody." {
+      
+      example sentence="""
+Betwixt two rows of rocks, a silvan scene
+ Appears above, and groves forever green.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="See Sylvanium." {
+    }
+  }
 }

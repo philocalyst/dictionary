@@ -1,34 +1,63 @@
 dictionary-entry headword="Stable" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sta\"ble" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="Stable , a. So placed as to resist forces tending to cause motion; of such structure as to resist distortion or molecular or chemical disturbance; -- said of any body or substance. Stable \\Sta\"ble\\, v. t. To fix; to establish. --Chaucer. Stable \\Sta\"ble\\, n. [OF. estable, F. ['e]table, from L. stabulum, fr. stare to stand. See , v. i.] A house, shed, or building, for beasts to lodge and feed in; esp., a building or apartment with stalls, for horses; as, a horse stable; a cow stable. --Milton" {
-      label type="domain" value="Physics"
-      cross-reference type="related term" target="Stand"
+  
+  etymology "[OF. estable, F. stable, fr. L. stabilis, fr. stare to stand. See Stand, intransitive verb and cf. Establish.]"
+  pronunciation respelling="(stā′b’l)" language="en" script="Latn"
+  pronunciation respelling="(-b’ld)" language="en" script="Latn"
+  pronunciation respelling="(-blĭng)" language="en" script="Latn"
+  pronunciation respelling="Sta′ble " language="en" script="Latn"
+  pronunciation respelling="Sta′ble" language="en" script="Latn"
+  pronunciation respelling="Sta′ble" language="en" script="Latn"
+  pronunciation respelling="Sta′ble" language="en" script="Latn"
+  pronunciation respelling="Sta′ble" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Firmly established; not easily moved, shaken, or overthrown; fixed; as, a stable government." {
+      
+      example sentence="In this region of chance, . . . where nothing is stable." {
+        citation source="Rogers."
+      }
     }
-
+    
+    sense definition="Steady in purpose; constant; firm in resolution; not easily diverted from a purpose; not fickle or wavering; as, a man of stable character." {
+      
+      example sentence="And to her husband ever meek and stable." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="Durable; not subject to overthrow or change; firm; as, a stable foundation; a stable position." {
+    }
+    
+    sense definition="So placed as to resist forces tending to cause motion; of such structure as to resist distortion or molecular or chemical disturbance; – said of any body or substance." {
+      
+      label type="domain" value="Mech."
+    }
   }
-
-  phrase key="Stable fly" {
-    definition "Firmly established; not easily moved, shaken, or overthrown; fixed; as, a stable government. In this region of chance, . . . where nothing is stable. --Rogers"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To fix; to establish." {
+    }
   }
-
-  phrase key="Stable equibrium" {
-    definition "the kind of equilibrium of a body so placed that if disturbed it returns to its former position, as in the case when the center of gravity is below the point or axis of support; -- opposed to"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A house, shed, or building, for beasts to lodge and feed in; esp., a building or apartment with stalls, for horses; as, a horse stable; a cow stable." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="unstable equilibrium" {
-    definition "in which the body if disturbed does not tend to return to its former position, but to move farther away from it, as in the case of a body supported at a point below the center of gravity. Cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put or keep in a stable." {
+    }
   }
-
-  phrase key="Neutral equilibrium" {
-    definition "under . Syn: Fixed; steady; constant; abiding; strong; durable; firm. Stable \\Sta\"ble\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To dwell or lodge in a stable; to dwell in an inclosed place; to kennel." {
+    }
   }
-
-  phrase key="Stabling" {
-    definition "] To put or keep in a stable. Stable \\Sta\"ble\\, v. i. To dwell or lodge in a stable; to dwell in an inclosed place; to kennel. --Milton"
-  }
-
 }

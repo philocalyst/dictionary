@@ -1,15 +1,24 @@
 dictionary-entry headword="Heartburning" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Heart\"burn`ing" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Same as" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Heartburn"
+  pronunciation respelling="(-bûrnˊĭng)" language="en" script="Latn"
+  pronunciation respelling="Heart′burnˊing " language="en" script="Latn"
+  pronunciation respelling="Heart′burnˊing" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Causing discontent." {
     }
-
-    sense definition="Discontent; secret enmity. --Swift. The transaction did not fail to leave heartburnings. --Palfrey" {
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Same as Heartburn." {
+    }
+    
+    sense definition="Discontent; secret enmity." {
+      
+      example sentence="The transaction did not fail to leave heartburnings." {
+        citation source="Palfrey."
+      }
+    }
+  }
 }

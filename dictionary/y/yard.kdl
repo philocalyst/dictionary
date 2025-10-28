@@ -1,36 +1,65 @@
 dictionary-entry headword="Yard" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. yerd, AS. gierd, gyrd, a rod, stick, a measure, a yard; akin to OFries. ierde, OS. gerda, D. garde, G. gerte, OHG. gartia, gerta, gart, Icel. gaddr a goad, sting, Goth. gazds, and probably to L. hasta a spear. Cf. Gad, noun, Gird, noun, Gride, intransitive verb, Hastate.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Yard , n. [OE. yerd, AS. gierd, gyrd, a rod, stick, a measure, a yard; akin to OFries. ierde, OS. gerda, D. garde, G. gerte, OHG. gartia, gerta, gart, Icel. gaddr a goad, sting, Goth. gazds, and probably to L. hasta a spear. Cf" {
+    
+    sense definition="A rod; a stick; a staff." {
+      
+      example sentence="If men smote it with a yerde." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="A branch; a twig." {
+      
+      example sentence="""
+The bitter frosts with the sleet and rain
+ Destroyed hath the green in every yerd.
+""" {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="A long piece of timber, as a rafter, etc." {
+    }
+    
+    sense definition="A measure of length, equaling three feet, or thirty-six inches, being the standard of English and American measure." {
+    }
+    
+    sense definition="The penis." {
+    }
+    
+    sense definition="A long piece of timber, nearly cylindrical, tapering toward the ends, and designed to support and extend a square sail. A yard is usually hung by the center to the mast. See Illust. of Ship." {
+    }
+    
+    sense definition="A place where moose or deer herd together in winter for pasture, protection, etc." {
+      
+      label type="domain" value="Astron."
+    }
   }
-
-  phrase key="Gad" {
-    definition "A rod; a stick; a staff. --P. Plowman. If men smote it with a yerde. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An inclosure; usually, a small inclosed place in front of, or around, a house or barn; as, a courtyard; a cowyard; a barnyard." {
+      
+      example sentence="""
+A yard . . . inclosed all about with sticks
+ In which she had a cock, hight chanticleer.
+""" {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="An inclosure within which any work or business is carried on; as, a dockyard; a shipyard." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Golden Yard" {
-    definition "or , a popular name of the three stars in the belt of Orion"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To confine (cattle) to the yard; to shut up, or keep, in a yard; as, to yard cows." {
+    }
   }
-
-  phrase key="Under yard" {
-    definition "An inclosure; usually, a small inclosed place in front of, or around, a house or barn; as, a courtyard; a cowyard; a barnyard. A yard . . . inclosed all about with sticks In which she had a cock, hight chanticleer. --Chaucer"
-  }
-
-  phrase key="Liberty of the yard" {
-    definition "a liberty, granted to persons imprisoned for debt, of walking in the yard, or within any other limits prescribed by law, on their giving bond not to go beyond those limits"
-  }
-
-  phrase key="Prison yard" {
-    definition "an inclosure about a prison, or attached to it"
-  }
-
-  phrase key="Yard grass" {
-    definition "a low-growing grass () having digitate spikes. It is common in dooryards, and like places, especially in the Southern United States. Called also"
-  }
-
-  phrase key="Yard of land" {
-    definition "See . Yard \\Yard\\, n. A place where moose or deer herd together in winter for pasture, protection, etc"
-  }
-
 }

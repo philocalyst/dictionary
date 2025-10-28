@@ -1,20 +1,43 @@
 dictionary-entry headword="Fact" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. factum, fr. facere to make or do. Cf. Feat, Affair, Benefit, Defect, Fashion, and -fy.]"
+  pronunciation respelling="(făkt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fact , n. [L. factum, fr. facere to make or do. Cf" {
+    
+    sense definition="A doing, making, or preparing." {
+      
+      example sentence="""
+A project for the fact and vending
+ Of a new kind of fucus, paint for ladies.
+""" {
+        citation source="B. Jonson."
+      }
     }
-
+    
+    sense definition="An effect produced or achieved; anything done or that comes to pass; an act; an event; a circumstance." {
+      
+      example sentence="What might instigate him to this devilish fact, I am not able to conjecture." {
+        citation source="Evelyn."
+      }
+      
+      example sentence="He who most excels in fact of arms." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Reality; actuality; truth; as, he, in fact, excelled all the rest; the fact is, he was beaten." {
+    }
+    
+    sense definition="The assertion or statement of a thing done or existing; sometimes, even when false, improperly put, by a transfer of meaning, for the thing done, or supposed to be done; a thing supposed or asserted to be done; as, history abounds with false facts." {
+      
+      example sentence="I do not grant the fact." {
+        citation source="De Foe."
+      }
+      
+      example sentence="This reasoning is founded upon a fact which is not true." {
+        citation source="Roger Long."
+      }
+    }
   }
-
-  phrase key="Feat" {
-    definition "A doing, making, or preparing. A project for the fact and vending Of a new kind of fucus, paint for ladies. --B. Jonson"
-  }
-
-  phrase key="Accessary before" {
-    definition "or , . See under"
-  }
-
-  phrase key="Matter of fact" {
-    definition "an actual occurrence; a verity; used adjectively: of or pertaining to facts; prosaic; unimaginative; as, a matter-of-fact narration. Syn: Act; deed; performance; event; incident; occurrence; circumstance"
-  }
-
 }

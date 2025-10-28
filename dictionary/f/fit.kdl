@@ -1,46 +1,162 @@
 dictionary-entry headword="Fit" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs. or Colloq."
-
+  
+  etymology "[AS. fitt a song.]"
+  pronunciation respelling="(fĭt)" language="en" script="Latn"
+  pronunciation respelling="(fĭt′tẽr)" language="en" script="Latn"
+  pronunciation respelling="(fĭt′tĕst)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Adapted to an end, object, or design; suitable by nature or by art; suited by character, qualitties, circumstances, education, etc.; qualified; competent; worthy. That which ordinary men are fit for, I am qualified in. --Shak. Fit audience find, though few. --Milton" {
+    
+    sense definition="In Old English, a song; a strain; a canto or portion of a ballad; a passus." {
+      
+      example sentence="To play some pleasant fit." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Prepared; ready. [Obs.] So fit to shoot, she singled forth among her foes who first her quarry's strength should feel. --Fairfax" {
+  }
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Adapted to an end, object, or design; suitable by nature or by art; suited by character, qualities, circumstances, education, etc.; qualified; competent; worthy." {
+      
+      example sentence="That which ordinary men are fit for, I am qualified in." {
+        citation source="Shak."
+      }
+      
+      example sentence="Fit audience find, though few." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To be proper or becoming. Nor fits it to prolong the feast. --Pope" {
+    
+    sense definition="Prepared; ready." {
+      
+      example sentence="""
+So fit to shoot, she singled forth among
+ her foes who first her quarry’s strength should feel.
+""" {
+        citation source="Fairfax."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Conformed to a standart of duty, properiety, or taste; convenient; meet; becoming; proper. Is it fit to say a king, Thou art wicked? --Job xxxiv. 18. Syn: Suitable; proper; appropriate; meet; becoming; expedient; congruous; correspondent; apposite; apt; adapted; prepared; qualified; competent; adequate. Fit \\Fit\\, v. i" {
+    
+    sense definition="Conformed to a standard of duty, propriety, or taste; convenient; meet; becoming; proper." {
+      
+      example sentence="Is it fit to say a king, Thou art wicked?" {
+        citation source="Job xxxiv. 18."
+      }
     }
-
-    sense definition="To be adjusted to a particular shape or size; to suit; to be adapted; as, his coat fits very well. Fit \\Fit\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Fitted"
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make fit or suitable; to adapt to the purpose intended; to qualify; to put into a condition of readiness or preparation." {
+      
+      example sentence="The time is fitted for the duty." {
+        citation source="Burke."
+      }
+      
+      example sentence="The very situation for which he was peculiarly fitted by nature." {
+        citation source="Macaulay."
+      }
     }
-
+    
+    sense definition="To bring to a required form and size; to shape aright; to adapt to a model; to adjust; – said especially of the work of a carpenter, machinist, tailor, etc." {
+      
+      example sentence="The carpenter . . . marketh it out with a line; he fitteth it with planes." {
+        citation source="Is. xliv. 13."
+      }
+    }
+    
+    sense definition="To supply with something that is suitable or fit, or that is shaped and adjusted to the use required." {
+      
+      example sentence="No milliner can so fit his customers with gloves." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To be suitable to; to answer the requirements of; to be correctly shaped and adjusted to; as, if the coat fits you, put it on." {
+      
+      example sentence="That's a bountiful answer that fits all questions." {
+        citation source="Shak."
+      }
+      
+      example sentence="That time best fits the work." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Fitting" {
-    definition "To make fit or suitable; to adapt to the purpose intended; to qualify; to put into a condition of readiness or preparation. The time is fitted for the duty. --Burke. The very situation for which he was peculiarly fitted by nature. --Macaulay"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be proper or becoming." {
+      
+      example sentence="Nor fits it to prolong the feast." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To be adjusted to a particular shape or size; to suit; to be adapted; as, his coat fits very well." {
+    }
   }
-
-  phrase key="To fit out" {
-    definition "to supply with necessaries or means; to furnish; to equip; as, to fit out a privateer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The quality of being fit; adjustment; adaptedness; as of dress to the person of the wearer." {
+    }
+    
+    sense definition="The coincidence of parts that come in contact." {
+    }
+    
+    sense definition="The part of an object upon which anything fits tightly." {
+      
+      label type="domain" value="Shipbuilding"
+    }
   }
-
-  phrase key="To fit up" {
-    definition "The quality of being fit; adjustment; adaptedness; as of dress to the person of the wearer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A stroke or blow." {
+      
+      example sentence="""
+Curse on that cross, quoth then the Sarazin,
+ That keeps thy body from the bitter fit.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A sudden and violent attack of a disorder; a stroke of disease, as of epilepsy or apoplexy, which produces convulsions or unconsciousness; a convulsion; a paroxysm; hence, a period of exacerbation of a disease; in general, an attack of disease; as, a fit of sickness." {
+      
+      example sentence="""
+And when the fit was on him, I did mark
+ How he did shake.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A mood of any kind which masters or possesses one for a time; a temporary, absorbing affection; a paroxysm; as, a fit of melancholy, of passion, or of laughter." {
+      
+      example sentence="All fits of pleasure we balanced by an equal degree of pain." {
+        citation source="Swift."
+      }
+      
+      example sentence="The English, however, were on this subject prone to fits of jealously." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="A passing humor; a caprice; a sudden and unusual effort, activity, or motion, followed by relaxation or inaction; an impulsive and irregular action." {
+      
+      example sentence="The fits of the season." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A darting point; a sudden emission." {
+      
+      example sentence="A tongue of light, a fit of flame." {
+        citation source="Coleridge."
+      }
+    }
   }
-
-  phrase key="Fit rod" {
-    definition "A stroke or blow. [Obs. or R.] Curse on that cross, quoth then the Sarazin, That keeps thy body from the bitter fit. --Spenser"
-  }
-
-  phrase key="By fits" {
-    definition "by intervals of action and re?pose; impulsively and irregularly; intermittently"
-  }
-
 }

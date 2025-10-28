@@ -1,37 +1,56 @@
 dictionary-entry headword="Distill" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*till\"" region="General American"
-
-  etymology "imp. & p. p. {Distilled}; p. pr. & vb. n. {Distilling}."
-
-  part-of-speech pos="noun" {
-    sense definition="To drop; to fall in drops; to trickle. Soft showers distilled, and suns grew warm in vain. --Pope" {
+  
+  etymology "[F. distiller, from L. destillare, destillatum; de + stillare to drop, stilla a drop, prob. fr. stiria frozen drop, icicle; prob. akin to stare, E. stand. Cf. Still, noun or verb, Instill.]"
+  pronunciation respelling="Dis-till′" language="en" script="Latn"
+  pronunciation respelling="Dis-till′" language="en" script="Latn"
+  
+  part-of-speech pos="noun or verb" {
+    
+    sense definition="To drop; to fall in drops; to trickle." {
+      
+      example sentence="Soft showers distilled, and suns grew warm in vain." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="To let fall or send down in drops. Or o'er the glebe distill the kindly rain. --Pope. The dew which on the tender grass The evening had distilled. --Drayton" {
+    
+    sense definition="To flow gently, or in a small stream." {
+      
+      example sentence="The Euphrates distilleth out of the mountains of Armenia." {
+        citation source="Sir W. Raleigh."
+      }
     }
-
-    sense definition="To obtain by distillation; to extract by distillation, as spirits, essential oil, etc.; to rectify; as, to distill brandy from wine; to distill alcoholic spirits from grain; to distill essential oils from flowers, etc.; to distill fresh water from sea water. --Tennyson" {
-      example "Distilling odors on me."
+    
+    sense definition="To practice the art of distillation." {
     }
-
-    sense definition="To subject to distillation; as, to distill molasses in making rum; to distill barley, rye, corn, etc" {
-    }
-
-    sense definition="To dissolve or melt. [R.] Swords by the lightning's subtle force distilled. --Addison" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To flow gently, or in a small stream. The Euphrates distilleth out of the mountains of Armenia. --Sir W. Raleigh" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To let fall or send down in drops." {
+      
+      example sentence="Or o’er the glebe distill the kindly rain." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+The dew which on the tender grass
+ The evening had distilled.
+""" {
+        citation source="Drayton."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To practice the art of distillation. --Shak. Distill \\Dis*till\"\\, v. t" {
+    
+    sense definition="To obtain by distillation; to subject to a process of evaporation and subsequent condensation; to extract by distillation, as spirits, essential oil, etc.; to rectify; as, to distill brandy from wine; to distill alcoholic spirits from grain; to distill essential oils from flowers, etc.; to distill fresh water from sea water." {
     }
-
+    
+    sense definition="To subject to distillation; as, to distill molasses in making rum; to distill barley, rye, corn, etc." {
+    }
+    
+    sense definition="To dissolve or melt." {
+      
+      example sentence="Swords by the lightning's subtle force distilled." {
+        citation source="Addison."
+      }
+    }
   }
-
 }

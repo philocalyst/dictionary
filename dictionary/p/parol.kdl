@@ -1,24 +1,25 @@
 dictionary-entry headword="Parol" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pa*rol\"" region="General American"
-
-  etymology "See {Parole}, the same word."
-
-  part-of-speech pos="adjective" {
-    sense definition="A word; an oral utterance. [Obs.]" {
+  
+  etymology "[See Parole, the same word.]"
+  pronunciation respelling="Pa-rol′" language="en" script="Latn"
+  pronunciation respelling="Pa-rol′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A word; an oral utterance." {
     }
-
-    sense definition="Oral declaration; word of mouth; also, a writing not under seal. --Blackstone. Parol \\Pa*rol\"\\, a. Given or done by word of mouth; oral; also, given by a writing not under seal; as, parol evidence" {
+    
+    sense definition="Oral declaration; word of mouth; also, a writing not under seal." {
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Given or done by word of mouth; oral; also, given by a writing not under seal; as, parol evidence." {
+      
+      label type="domain" value="Law"
+      
       label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Parol arrest" {
-    definition "an arrest in pursuance of a verbal order from a magistrate"
-  }
-
-  phrase key="Parol contract" {
-    definition "any contract not of record or under seal, whether oral or written; a simple contract. --Chitty. Story"
-  }
-
 }

@@ -1,13 +1,72 @@
 dictionary-entry headword="Bode" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Bode , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Boded"
+  
+  etymology "[OE. bodien, AS. bodian to announce, tell from bod command; akin to Icel. boða to announce, Sw. båda to announce, portend. √89. See Bid.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To indicate by signs, as future events; to be the omen of; to portend to presage; to foreshow." {
+      
+      example sentence="A raven that bodes nothing but mischief." {
+        citation source="Goldsmith."
+      }
+      
+      example sentence="Good onset bodes good end." {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="Boding" {
-    definition "An omen; a foreshadowing. [Obs.] The owl eke, that of death the bode bringeth. --Chaucer"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To foreshow something; to augur." {
+      
+      example sentence="""
+Whatever now
+ The omen proved, it boded well to you.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An omen; a foreshadowing." {
+      
+      example sentence="The owl eke, that of death the bode bringeth." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="A bid; an offer." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A messenger; a herald." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A stop; a halting; delay." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="Abode." {
+      
+      example sentence="There that night they bode." {
+        citation source="Tennyson."
+      }
+    }
+  }
+  
+  part-of-speech pos="past participle" {
+    
+    sense definition="Bid or bidden." {
+    }
+  }
 }

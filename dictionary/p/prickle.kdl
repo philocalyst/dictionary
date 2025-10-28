@@ -1,18 +1,31 @@
 dictionary-entry headword="Prickle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pric\"kle" region="General American"
-
-  etymology "AS. pricele, pricle; akin to LG. prickel, D. prikkel. See {Prick}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="A little prick; a small, sharp point; a fine, sharp process or projection, as from the skin of an animal, the bark of a plant, etc.; a spine. --Bacon" {
+  
+  etymology "[AS. pricele, pricle; akin to LG. prickel, D. prikkel. See Prick, noun]"
+  pronunciation respelling="Pric′kle" language="en" script="Latn"
+  pronunciation respelling="Pric′kle" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A little prick; a small, sharp point; a fine, sharp process or projection, as from the skin of an animal, the bark of a plant, etc.; a spine." {
     }
-
-    sense definition="A kind of willow basket; -- a term still used in some branches of trade. --B. Jonson" {
+    
+    sense definition="A kind of willow basket; – a term still used in some branches of trade." {
     }
-
-    sense definition="A sieve of filberts, -- about fifty pounds. [Eng.]" {
+    
+    sense definition="A sieve of filberts, – about fifty pounds." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To prick slightly, as with prickles, or fine, sharp points." {
+      
+      example sentence="""
+Felt a horror over me creep,
+ Prickle skin, and catch my breath.
+""" {
+        citation source="Tennyson."
+      }
+    }
+  }
 }

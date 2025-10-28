@@ -1,19 +1,52 @@
 dictionary-entry headword="Importune" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im`por*tune\"" region="General American"
-
-  etymology "imp. & p. p. {Importuned}; p. pr. & vb. n. {Importuning}."
-
+  
+  etymology "[F. importun, L. importunus; pref. im- not + a derivative from the root of portus harbor, importunus therefore orig. meaning, hard of access. See Port harbor, and cf. Importunate.]"
+  pronunciation respelling="(ĭmˊpŏr-tūn′)" language="en" script="Latn"
+  pronunciation respelling="(ĭmˊpŏr-tūnd′)" language="en" script="Latn"
+  pronunciation respelling="Imˊpor-tune′ " language="en" script="Latn"
+  pronunciation respelling="Imˊpor-tune′" language="en" script="Latn"
+  pronunciation respelling="Imˊpor-tune′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To request or solicit, with urgency; to press with frequent, unreasonable, or troublesome application or pertinacity; hence, to tease; to irritate; to worry. Their ministers and residents here have perpetually importuned the court with unreasonable demands. --Swift" {
+    
+    sense definition="Inopportune; unseasonable." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To import; to signify. [Obs.] --Spenser. Importune \\Im`por*tune\"\\, v. i. To require; to demand. [Obs.] We shall write to you, As time and our concernings shall importune. --Shak" {
-      example "It importunes death."
+    
+    sense definition="Troublesome; vexatious; persistent; urgent; hence, vexatious on account of untimely urgency or pertinacious solicitation." {
+      
+      example sentence="And their importune fates all satisfied." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Of all other affections it [envy] is the most importune and continual." {
+        citation source="Bacon."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To request or solicit, with urgency; to press with frequent, unreasonable, or troublesome application or pertinacity; hence, to tease; to irritate; to worry." {
+      
+      example sentence="Their ministers and residents here have perpetually importuned the court with unreasonable demands." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To import; to signify." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To require; to demand." {
+      
+      example sentence="""
+We shall write to you,
+ As time and our concernings shall importune.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

@@ -1,17 +1,30 @@
 dictionary-entry headword="Leisure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lei\"sure" region="General American"
-
+  
+  etymology "[OE. leisere, leiser, OF. leisir, F. loisir, orig., permission, fr. L. licere to be permitted. See License.]"
+  pronunciation respelling="(lē′zhū̍r; 135)" language="en" script="Latn"
+  pronunciation respelling="Lei′sure " language="en" script="Latn"
+  pronunciation respelling="Lei′sure" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Freedom from occupation or business; vacant time; time free from employment. The desire of leisure is much more natural than of business and care. --Sir W. Temple" {
+    
+    sense definition="Freedom from occupation or business; vacant time; time free from employment." {
+      
+      example sentence="The desire of leisure is much more natural than of business and care." {
+        citation source="Sir W. Temple."
+      }
     }
-
-    sense definition="Time at one's command, free from engagement; convenient opportunity; hence, convenience; ease. He sighed, and had no leisure more to say. --Dryden" {
+    
+    sense definition="Time at one’s command, free from engagement; convenient opportunity; hence, convenience; ease." {
+      
+      example sentence="He sighed, and had no leisure more to say." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="At leisure" {
-    definition "Free from occupation; not busy. (b) In a leisurely manner; at a convenient time"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Unemployed; as, leisure hours." {
+    }
   }
-
 }

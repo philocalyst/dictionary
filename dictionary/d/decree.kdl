@@ -1,34 +1,56 @@
 dictionary-entry headword="Decree" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*cree\"" region="General American"
-
-  etymology "imp. & p. p. {Decreed}; p. pr. & vb. n. {Decreeing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To determine judicially by authority, or by decree; to constitute by edict; to appoint by decree or law; to determine; to order; to ordain; as, a court decrees a restoration of property. Thou shalt also decree a thing, and it shall be established unto thee. --Job xxii" {
-    }
-
-    sense definition="An order from one having authority, deciding what is to be done by a subordinate; also, a determination by one having power, deciding what is to be done or to take place; edict, law; authoritative ru?? decision. --Sh???. There went out a decree from C[ae]sar Augustus that all the world should be taxed. --Luke ii. 1. Poor hand, why quiverest thou at this decree? --Shak" {
-      example "The decrees of Venice."
-    }
-
-    sense definition="A decision, order, or sentence, given in a cause by a court of equity or admiralty. (b) A determination or judgment of an umpire on a case submitted to him. --Brande" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="An edict or law made by a council for regulating any business within their jurisdiction; as, the decrees of ecclesiastical councils. Syn: Law; regulation; edict; ordinance. See . Decree \\De*cree\"\\, v. i. To make decrees; -- used absolutely. Father eternal! thine is to decree; Mine, both in heaven and earth to do thy will. --Milton" {
-      label type="domain" value="Eccl"
-      cross-reference type="related term" target="Law"
-    }
-
-  }
-
+  
+  etymology "[OE. decre, F. décret, fr. L. decretum, neut. decretus, p. p. of decernere to decide; de- + cernere to decide. See Certain, and cf. Decreet, Decretal.]"
+  pronunciation respelling="De-cree′" language="en" script="Latn"
+  pronunciation respelling="De-cree′" language="en" script="Latn"
+  pronunciation respelling="De-cree′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="2. To ordain by fate. Decree \\De*cree\"\\, n. [OE. decre, F. d['e]cret, fr. L. decretum, neut. decretus, p. p. of decernere to decide; de- + cernere to decide. See , and cf. , .]" {
-      cross-reference type="related term" target="Certain"
-      cross-reference type="related term" target="Decreet"
-      cross-reference type="related term" target="Decretal"
+    
+    sense definition="An order from one having authority, deciding what is to be done by a subordinate; also, a determination by one having power, deciding what is to be done or to take place; edict, law; authoritative rule, decision." {
+      
+      example sentence="There went out a decree from Cæsar Augustus that all the world should be taxed." {
+        citation source="Luke ii. 1."
+      }
+      
+      example sentence="Poor hand, why quiverest thou at this decree?" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A decision, order, or sentence, given in a cause by a court of equity or admiralty." {
+    }
+    
+    sense definition="A determination or judgment of an umpire on a case submitted to him." {
+    }
+    
+    sense definition="An edict or law made by a council for regulating any business within their jurisdiction; as, the decrees of ecclesiastical councils." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To determine judicially by authority, or by decree; to constitute by edict; to appoint by decree or law; to determine; to order; to ordain; as, a court decrees a restoration of property." {
+      
+      example sentence="Thou shalt also decree a thing, and it shall be established unto thee." {
+        citation source="Job xxii. 28."
+      }
+    }
+    
+    sense definition="To ordain by fate." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make decrees; – used absolutely." {
+      
+      example sentence="""
+Father eternal! thine is to decree;
+ Mine, both in heaven and earth to do thy will.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

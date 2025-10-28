@@ -1,21 +1,27 @@
-dictionary-entry headword="Vivid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Viv\"id" region="General American"
-
+dictionary-entry headword="vivid" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. vividus, from vivere to life; akin to vivus living. See Quick, adjective, and cf. Revive, Viand, Victuals, Vital.]"
+  pronunciation respelling="(vĭv′ĭd)" language="en" script="Latn"
+  pronunciation respelling="viv′id " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Vivid , a. [L. vividus, from vivere to life; akin to vivus living. See , a., and cf" {
-      cross-reference type="related term" target="Quick"
-      cross-reference type="related term" target="Revive"
-      cross-reference type="related term" target="Viand"
+    
+    sense definition="True to the life; exhibiting the appearance of life or freshness; animated; spirited; bright; strong; intense; as, vivid colors." {
+      
+      example sentence="In dazzling streaks the vivid lightnings play." {
+        citation source="Cowper."
+      }
+      
+      example sentence="Arts which present, with all the vivid charms of painting, the human face and human form divine." {
+        citation source="Bp. Hobart."
+      }
     }
-
+    
+    sense definition="Forming brilliant images, or painting in lively colors; lively; sprightly; as, a vivid imagination." {
+      
+      example sentence="Body is a fit workhouse for sprightly, vivid faculties to exercise . . . themselves in." {
+        citation source="South."
+      }
+    }
   }
-
-  phrase key="Victuals" {
-    definition "True to the life; exhibiting the appearance of life or freshness; animated; spirited; bright; strong; intense; as, vivid colors. In dazzling streaks the vivid lightnings play. --Cowper. Arts which present, with all the vivid charms of painting, the human face and human form divine. --Bp. Hobart"
-  }
-
-  phrase key="Viv\"id*ness" {
-    definition "n"
-  }
-
 }

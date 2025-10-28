@@ -1,22 +1,36 @@
 dictionary-entry headword="Invent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*vent\"" region="General American"
-
-  etymology "imp. & p. p. {Invented}; p. pr. & vb. n. {Inventing}."
-
-  part-of-speech pos="noun" {
-    sense definition="To come or light upon; to meet; to find. [Obs.] And vowed never to return again, Till him alive or dead she did invent. --Spenser" {
+  
+  etymology "[L. inventus, p. p. of invenire to come upon, to find, invent; pref. in- in + venire to come, akin to E. come: cf. F. inventer. See Come.]"
+  pronunciation respelling="In-vent′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To come or light upon; to meet; to find." {
+      
+      example sentence="""
+And vowed never to return again,
+ Till him alive or dead she did invent.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="To discover, as by study or inquiry; to find out; to devise; to contrive or produce for the first time; -- applied commonly to the discovery of some serviceable mode, instrument, or machine. Thus first Necessity invented stools. --Cowper" {
+    
+    sense definition="To discover, as by study or inquiry; to find out; to devise; to contrive or produce for the first time; – applied commonly to the discovery of some serviceable mode, instrument, or machine." {
+      
+      example sentence="Thus first Necessity invented stools." {
+        citation source="Cowper."
+      }
     }
-
+    
+    sense definition="To frame by the imagination; to fabricate mentally; to forge; – in a good or a bad sense; as, to invent the machinery of a poem; to invent a falsehood." {
+      
+      example sentence="Whate’er his cruel malice could invent." {
+        citation source="Milton."
+      }
+      
+      example sentence="He had invented some circumstances, and put the worst possible construction on others." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To frame by the imagination; to fabricate mentally; to forge; -- in a good or a bad sense; as, to invent the machinery of a poem; to invent a falsehood. Whate'er his cruel malice could invent. --Milton. He had invented some circumstances, and put the worst possible construction on others. --Sir W. Scott. Syn: To discover; contrive; devise; frame; design; fabricate; concoct; elaborate. See" {
-      cross-reference type="related term" target="Discover"
-    }
-
-  }
-
 }

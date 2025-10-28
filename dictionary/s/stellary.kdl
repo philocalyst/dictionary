@@ -1,18 +1,22 @@
 dictionary-entry headword="Stellary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Stel\"lar" region="General American"
-
-  etymology "L. stellaris, fr. stella a star. See {Star}."
-
+  
+  etymology "[L. stellaris, fr. stella a star. See Star.]"
+  pronunciation respelling="Stel′lar" language="en" script="Latn"
+  pronunciation respelling="Stel′la-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to stars; astral; as, a stellar figure; stellary orbs. [These soft fires] in part shed down Their stellar virtue. --Milton" {
+    
+    sense definition="Of or pertaining to stars; astral; as, a stellar figure; stellary orbs." {
+      
+      example sentence="""
+[These soft fires] in part shed down
+ Their stellar virtue.
+""" {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Full of stars; starry; as, stellar regions" {
+    
+    sense definition="Full of stars; starry; as, stellar regions." {
     }
-
   }
-
 }

@@ -1,27 +1,118 @@
 dictionary-entry headword="Express" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*press\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Exactly representing; exact. Their human countenance The express resemblance of the gods. --Milton" {
-    }
-
-    sense definition="Directly and distinctly stated; declared in terms; not implied or left to inference; made unambiguous by intention and care; clear; not dubious; as, express consent; an express statement. I have express commandment. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[F. exprès, L. expressus, p. p. of exprimere to express; ex. out + premere To press. See Press.]"
+  pronunciation respelling="(ĕks-prĕs′)" language="en" script="Latn"
+  pronunciation respelling="Ex-press′ " language="en" script="Latn"
+  pronunciation respelling="Ex-press′" language="en" script="Latn"
+  pronunciation respelling="Ex-press′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Intended for a particular purpose; relating to an express; sent on a particular errand; dispatched with special speed; as, an express messenger or train. Also used adverbially. A messenger sent express from the other world. --Atterbury" {
+    
+    sense definition="Exactly representing; exact." {
+      
+      example sentence="""
+Their human countenance
+ The express resemblance of the gods.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Directly and distinctly stated; declared in terms; not implied or left to inference; made unambiguous by intention and care; clear; not dubious; as, express consent; an express statement." {
+      
+      example sentence="I have *express *commandment." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Intended for a particular purpose; relating to an express; sent on a particular errand; dispatched with special speed; as, an express messenger or train. Also used adverbially." {
+      
+      example sentence="A messenger sent express from the other world." {
+        citation source="Atterbury."
+      }
+    }
   }
-
-  phrase key="Express color" {
-    definition "To press or squeeze out; as, to express the juice of grapes, or of apples; hence, to extort; to elicit. All the fruits out of which drink is expressed. --Bacon. And th'idle breath all utterly expressed. --Spenser. Halters and racks can not express from thee More than by deeds. --B. Jonson"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A clear image or representation; an expression; a plain declaration." {
+      
+      example sentence="The only remanent express of Christ’s sacrifice on earth." {
+        citation source="Jer. Taylor."
+      }
+    }
+    
+    sense definition="A messenger sent on a special errand; a courier; hence, a regular and fast conveyance; commonly, a company or system for the prompt and safe transportation of merchandise or parcels." {
+    }
+    
+    sense definition="An express office." {
+      
+      example sentence="She charged him . . . to ask at the express if anything came up from town." {
+        citation source="E. E. Hale."
+      }
+    }
+    
+    sense definition="That which is sent by an express messenger or message." {
+    }
   }
-
-  phrase key="Express office" {
-    definition "an office where packages for an express are received or delivered"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To press or squeeze out; as, to express the juice of grapes, or of apples; hence, to extort; to elicit." {
+      
+      example sentence="All the fruits out of which drink is expressed." {
+        citation source="Bacon."
+      }
+      
+      example sentence="And th'idle breath all utterly expressed." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Halters and racks can not express from thee
+ More than by deeds.
+""" {
+        citation source="B. Jonson."
+      }
+    }
+    
+    sense definition="To make or offer a representation of; to show by a copy or likeness; to represent; to resemble." {
+      
+      example sentence="Each skillful artist shall express thy form." {
+        citation source="E. Smith."
+      }
+      
+      example sentence="So kids and whelps their sires and dams express." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To give a true impression of; to represent and make known; to manifest plainly; to show in general; to exhibit, as an opinion or feeling, by a look, gesture, and esp. by language; to declare; to utter; to tell." {
+      
+      example sentence="My words express my purpose." {
+        citation source="Shak."
+      }
+      
+      example sentence="They expressed in their lives those excellent doctrines of morality." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To make known the opinions or feelings of; to declare what is in the mind of; to show (one's self); to cause to appear; – used reflexively." {
+      
+      example sentence="Mr. Phillips did express with much indignation against me, one evening." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To denote; to designate." {
+      
+      example sentence="Moses and Aaron took these men, which are expressed by their names." {
+        citation source="Num. i. 17."
+      }
+    }
+    
+    sense definition="To send by express messenger; to forward by special opportunity, or through the medium of an express; as, to express a package." {
+    }
   }
-
 }

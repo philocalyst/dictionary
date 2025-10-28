@@ -1,26 +1,40 @@
 dictionary-entry headword="Furniture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fur\"ni*ture" region="General American"
-
-  etymology "F. fourniture. See {Furnish}, v. t."
-
-  part-of-speech pos="noun" {
-    sense definition="That with which anything is furnished or supplied; supplies; outfit; equipment. The form and all the furniture of the earth. --Tillotson. The thoughts which make the furniture of their minds. --M. Arnold" {
+  
+  etymology "[F. fourniture. See Furnish, transitive verb]"
+  pronunciation respelling="Fur′ni-ture" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="That with which anything is furnished or supplied; supplies; outfit; equipment." {
+      
+      example sentence="The form and all the furniture of the earth." {
+        citation source="Tillotson."
+      }
+      
+      example sentence="The thoughts which make the furniture of their minds." {
+        citation source="M. Arnold."
+      }
     }
-
+    
+    sense definition="Articles used for convenience or decoration in a house or apartment, as tables, chairs, bedsteads, sofas, carpets, curtains, pictures, vases, etc." {
+    }
+    
+    sense definition="The necessary appendages to anything, as to a machine, a carriage, a ship, etc." {
+    }
+    
+    sense definition="The masts and rigging of a ship." {
+    }
+    
+    sense definition="The mountings of a gun." {
+    }
+    
+    sense definition="Builders’ hardware such as locks, door and window trimmings." {
+    }
+    
+    sense definition="Pieces of wood or metal of a lesser height than the type, placed around the pages or other matter in a form, and, with the quoins, serving to secure the form in its place in the chase." {
+    }
+    
+    sense definition="A mixed or compound stop in an organ; – sometimes called mixture." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Articles used for convenience or decoration in a house or apartment, as tables, chairs, bedsteads, sofas, carpets, curtains, pictures, vases, etc" {
-    }
-
-    sense definition="The necessary appendages to anything, as to a machine, a carriage, a ship, etc. The masts and rigging of a ship. (b) The mountings of a gun. (c) Builders' hardware such as locks, door and window trimmings. (d) Pieces of wood or metal of a lesser height than the type, placed around the pages or other matter in a form, and, with the quoins, serving to secure the form in its place in the chase" {
-      label type="domain" value="Nautical"
-    }
-
-    sense definition="A mixed or compound stop in an organ; -- sometimes called mixture" {
-      label type="domain" value="Music"
-    }
-
-  }
-
 }

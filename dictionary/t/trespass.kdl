@@ -1,41 +1,64 @@
 dictionary-entry headword="Trespass" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tres\"pass" region="General American"
-
-  etymology "imp. & p. p. {Trespassed}; p. pr. & vb. n. {Trespassing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To pass beyond a limit or boundary; hence, to depart; to go. [Obs.] Soon after this, noble Robert de Bruce . . . trespassed out of this uncertain world. --Ld. Berners" {
+  
+  etymology "[OF. trespasser to go across or over, transgress, F. trépasser to die; pref. tres- (L. trans across, over) + passer to pass. See Pass, intransitive verb, and cf. Transpass.]"
+  pronunciation respelling="Tres′pass" language="en" script="Latn"
+  pronunciation respelling="Tres′pass" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pass beyond a limit or boundary; hence, to depart; to go." {
+      
+      example sentence="Soon after this, noble Robert de Bruce . . . trespassed out of this uncertain world." {
+        citation source="Ld. Berners."
+      }
     }
-
-    sense definition="To commit a trespass; esp., to enter unlawfully upon the land of another" {
+    
+    sense definition="To commit a trespass; esp., to enter unlawfully upon the land of another." {
+    }
+    
+    sense definition="To go too far; to put any one to inconvenience by demand or importunity; to intrude; as, to trespass upon the time or patience of another." {
+    }
+    
+    sense definition="To commit any offense, or to do any act that injures or annoys another; to violate any rule of rectitude, to the injury of another; hence, in a moral sense, to transgress voluntarily any divine law or command; to violate any known rule of duty; to sin; – often followed by against." {
+      
+      example sentence="In the time of his distress did he trespass yet more against the Lord." {
+        citation source="2 Chron. xxviii. 22."
+      }
+    }
+  }
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Any injury or offence done to another." {
+      
+      example sentence="I you forgive all wholly this trespass." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="If ye forgive not men their trespasses, neither will your Father forgive your trespasses." {
+        citation source="Matt. vi. 15."
+      }
+    }
+    
+    sense definition="Any voluntary transgression of the moral law; any violation of a known rule of duty; sin." {
+      
+      example sentence="The fatal trespass done by Eve." {
+        citation source="Milton."
+      }
+      
+      example sentence="You . . . who were dead in trespasses and sins." {
+        citation source="Eph. if. 1."
+      }
+    }
+    
+    sense definition="An unlawful act committed with force and violence (vi et armis) on the person, property, or relative rights of another." {
+    }
+    
+    sense definition="An action for injuries accompanied with force." {
+      
+      label type="domain" value="Jewish Antiq."
+      
       label type="domain" value="Law"
     }
-
-    sense definition="To commit any offense, or to do any act that injures or annoys another; to violate any rule of rectitude, to the injury of another; hence, in a moral sense, to transgress voluntarily any divine law or command; to violate any known rule of duty; to sin; -- often followed by against. In the time of his distress did he trespass yet more against the Lord. --2 Chron. xxviii. 22. Trespass \\Tres\"pass\\, n. [OF. trespas, F. tr['e]pas death. See" {
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To go too far; to put any one to inconvenience by demand or importunity; to intrude; as, to trespass upon the time or patience of another" {
-    }
-
-  }
-
-  phrase key="Trespass" {
-    definition "Any injury or offence done to another. I you forgive all wholly this trespass. --Chaucer. If ye forgive not men their trespasses, neither will your Father forgive your trespasses. --Matt. vi"
-  }
-
-  phrase key="Trespass offering" {
-    definition "an offering in expiation of a trespass"
-  }
-
-  phrase key="Trespass on the case" {
-    definition "See , under"
-  }
-
-  phrase key="Case" {
-    definition "Syn: Offense; breach; infringement; transgression; misdemeanor; misdeed"
-  }
-
 }

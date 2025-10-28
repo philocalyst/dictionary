@@ -1,21 +1,32 @@
 dictionary-entry headword="Alliance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al*li\"ance" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="The state of being allied; the act of allying or uniting; a union or connection of interests between families, states, parties, etc., especially between families by marriage and states by compact, treaty, or league; as, matrimonial alliances; an alliance between church and state; an alliance between France and England" {
-    }
-
-  }
-
+  
+  etymology "[OE. aliaunce, OF. aliance, F. alliance, fr. OF. alier, F. allier. See Ally, and cf. LL. alligantia.]"
+  pronunciation respelling="Al-li′ance" language="en" script="Latn"
+  pronunciation respelling="Al-li′ance" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Any union resembling that of families or states; union by relationship in qualities; affinity. The alliance of the principles of the world with those of the gospel. --C. J. Smith. The alliance . . . between logic and metaphysics. --Mansel" {
+    
+    sense definition="The state of being allied; the act of allying or uniting; a union or connection of interests between families, states, parties, etc., especially between families by marriage and states by compact, treaty, or league; as, matrimonial alliances; an alliance between church and state; an alliance between France and England." {
     }
-
-    sense definition="The persons or parties allied. --Udall. Syn: Connection; affinity; union; confederacy; confederation; league; coalition" {
+    
+    sense definition="Any union resembling that of families or states; union by relationship in qualities; affinity." {
+      
+      example sentence="The alliance of the principles of the world with those of the gospel." {
+        citation source="C. J. Smith."
+      }
+      
+      example sentence="The alliance . . . between logic and metaphysics." {
+        citation source="Mansel."
+      }
     }
-
+    
+    sense definition="The persons or parties allied." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To connect by alliance; to ally." {
+    }
+  }
 }

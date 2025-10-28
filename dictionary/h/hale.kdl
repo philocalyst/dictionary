@@ -1,18 +1,41 @@
 dictionary-entry headword="Hale" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. heil, Icel. heill; akin to E. whole. See Whole.]"
+  pronunciation respelling="(hāl)" language="en" script="Latn"
+  pronunciation respelling="(hāl or ha̤l; 277)" language="en" script="Latn"
+  pronunciation respelling="(hāld or ha̤ld)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Hale (hl), a. [Written also .] [OE. heil, Icel. heill; akin to E. whole. See .] Sound; entire; healthy; robust; not impaired; as, a hale body. Last year we thought him strong and hale. --Swift. Hale \\Hale\\, n. Welfare. [Obs.] All heedless of his dearest hale. --Spenser. Hale \\Hale\\ (h[=a]l or h[add]l; 277), v. t. [imp. & p. p" {
-      cross-reference type="related term" target="hail"
-      cross-reference type="related term" target="Whole"
+    
+    sense definition="Sound; entire; healthy; robust; not impaired; as, a hale body." {
+      
+      example sentence="Last year we thought him strong and hale." {
+        citation source="Swift."
+      }
     }
-
   }
-
-  phrase key="Haled" {
-    definition "(hld or h[add]ld); p. pr. & vb. n. .] [OE. halen, halien; cf. AS. holian, to acquire, get. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Welfare." {
+      
+      example sentence="All heedless of his dearest hale." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Haul" {
-    definition "] To pull; to drag; to haul. See . --Chaucer. Easier both to freight, and to hale ashore. --Milton. As some dark priest hales the reluctant victim. --Shelley"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pull; to drag; to haul." {
+      
+      example sentence="Easier both to freight, and to hale ashore." {
+        citation source="Milton."
+      }
+      
+      example sentence="As some dark priest hales the reluctant victim." {
+        citation source="Shelley."
+      }
+    }
   }
-
 }

@@ -1,14 +1,25 @@
 dictionary-entry headword="Auspicate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Aus\"pi*cate" region="General American"
-
+  
+  etymology "[L. auspicatus, p. p. of auspicari to take auspices, fr. auspex a bird seer, an augur, a contr. of avispex; avis bird + specere, spicere, to view. See Aviary, Spy.]"
+  pronunciation respelling="Aus′pi-cate" language="en" script="Latn"
+  pronunciation respelling="Aus′pi-cate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Auspicate , a. [L. auspicatus, p. p. of auspicari to take auspices, fr. auspex a bird seer, an augur, a contr. of avispex; avis bird + specere, spicere, to view. See" {
+    
+    sense definition="Auspicious." {
     }
-
   }
-
-  phrase key="Aviary" {
-    definition "To foreshow; to foretoken. [Obs.] --B. Jonson"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To foreshow; to foretoken." {
+    }
+    
+    sense definition="To give a favorable turn to in commencing; to inaugurate; – a sense derived from the Roman practice of taking the auspicium, or inspection of birds, before undertaking any important business." {
+      
+      example sentence="They auspicate all their proceedings." {
+        citation source="Burke."
+      }
+    }
   }
-
 }

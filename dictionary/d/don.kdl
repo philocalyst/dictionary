@@ -1,17 +1,35 @@
 dictionary-entry headword="Don" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Don , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Donned"
+  
+  etymology "[Sp. don; akin to Pg. dom, It. donno; fr. L. dominus master. See Dame, and cf. Domine, Dominie, Domino, Dan, Dom.]"
+  pronunciation respelling="(dŏn)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Sir; Mr; Signior; – a title in Spain, formerly given to noblemen and gentlemen only, but now common to all classes." {
+      
+      example sentence="Don is used in Italy, though not so much as in Spain. France talks of Dom Calmet, England of Dan Lydgate." {
+        citation source="Oliphant."
+      }
     }
-
+    
+    sense definition="A grand personage, or one making pretension to consequence; especially, the head of a college, or one of the fellows at the English universities." {
+    }
   }
-
-  phrase key="Donning" {
-    definition "] To put on; to dress in; to invest one's self with. Should I don this robe and trouble you. --Shak. At night, or in the rain, He dons a surcoat which he doffs at morn. --Emerson. Don \\Don\\, n. [Sp. don; akin to Pg. dom, It. donno; fr. L. dominus master. See , and cf"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put on; to dress in; to invest one’s self with." {
+      
+      example sentence="Should I don this robe and trouble you." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+At night, or in the rain,
+ He dons a surcoat which he doffs at morn.
+""" {
+        citation source="Emerson."
+      }
+    }
   }
-
-  phrase key="Domino" {
-    definition "Sir; Mr; Signior; -- a title in Spain, formerly given to noblemen and gentlemen only, but now common to all classes. Don is used in Italy, though not so much as in Spain France talks of Dom Calmet, England of Dom Calmet, England of Dan Lydgate. --Oliphant"
-  }
-
 }

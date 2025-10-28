@@ -1,22 +1,34 @@
 dictionary-entry headword="Pendant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pend\"ant" region="General American"
-
+  
+  etymology "[F., orig. p. pr. of pendre to hang, L. pendere. Cf. Pendent, Pansy, Pensive, Poise, Ponder.]"
+  pronunciation respelling="(pĕnd′ant)" language="en" script="Latn"
+  pronunciation respelling="Pend′ant " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pendant , n. [F., orig. p. pr. of pendre to hang, L. pendere. Cf" {
-      cross-reference type="related term" target="Pendent"
-      cross-reference type="related term" target="Pansy"
-      cross-reference type="related term" target="Pensive"
-      cross-reference type="related term" target="Poise"
+    
+    sense definition="Something which hangs or depends; something suspended; a hanging appendage, especially one of an ornamental character, as to a chandelier or an eardrop; also, an appendix or addition, as to a book." {
+      
+      example sentence="Some hang upon the pendants of her ear." {
+        citation source="Pope."
+      }
+      
+      example sentence="Many . . . have been pleased with this work and its pendant, the Tales and Popular Fictions." {
+        citation source="Keightley."
+      }
     }
-
+    
+    sense definition="A hanging ornament on roofs, ceilings, etc., much used in the later styles of Gothic architecture, where it is of stone, and an important part of the construction. There are imitations in plaster and wood, which are mere decorative features." {
+    }
+    
+    sense definition="One of a pair; a counterpart; as, one vase is the pendant to the other vase." {
+    }
+    
+    sense definition="A pendulum." {
+    }
+    
+    sense definition="The stem and ring of a watch, by which it is suspended." {
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Ponder" {
-    definition "Something which hangs or depends; something suspended; a hanging appendage, especially one of an ornamental character; as to a chandelier or an eardrop; also, an appendix or addition, as to a book. Some hang upon the pendants of her ear. --Pope. Many . . . have been pleased with this work and its pendant, the Tales and Popular Fictions. --Keightley"
-  }
-
-  phrase key="Pendant post" {
-    definition "a part of the framing of an open timber roof; a post set close against the wall, and resting upon a corbel or other solid support, and supporting the ends of a collar beam or any part of the roof"
-  }
-
 }

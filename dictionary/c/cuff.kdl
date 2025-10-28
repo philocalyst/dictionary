@@ -1,27 +1,66 @@
 dictionary-entry headword="Cuff" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Cuffed} (k?ft); p. pr. & vb. n. {Cuffing}."
-
-  part-of-speech pos="interjection" {
-    sense definition="To strike; esp., to smite with the palm or flat of the hand; to slap. I swear I'll cuff you, if you strike again. --Shak. They with their quills did all the hurt they could, And cuffed the tender chickens from their food. --Dryden" {
+  
+  etymology "[Cf. Sw. kuffa to knock, push,kufva to check, subdue, and E. cow, v. t. ]"
+  pronunciation respelling="(k?f)" language="en" script="Latn"
+  pronunciation respelling="(k�ft)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strike; esp., to smite with the palm or flat of the hand; to slap." {
+      
+      example sentence="I swear I’ll cuff you, if you strike again." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+They with their quills did all the hurt they could,
+ And cuffed the tender chickens from their food.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To buffet." {
+    }
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To buffet. --Tennyson. Cuff \\Cuff\\, v. i. To fight; to scuffle; to box. While the peers cuff to make the rabble sport. --Dryden. Cuff \\Cuff\\, n. A blow; esp.,, a blow with the open hand; a box; a slap. Snatcheth his sword, and fiercely to him flies; Who well it wards, and quitten cuff with cuff. --Spenser. Many a bitter kick and cuff. --Hudibras. Cuff \\Cuff\\, n. [Perh. from F. coiffe headdress, hood, or coif; as if the cuff were a cap for the hand. Cf. .]" {
-      example "Cuffed by the gale."
-      cross-reference type="related term" target="Coif"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fight; to scuffle; to box." {
+      
+      example sentence="While the peers cuff to make the rabble sport." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The fold at the end of a sleeve; the part of a sleeve turned back from the hand. He would visit his mistress in a morning gown, band, short cuffs, and a peaked beard. --Arbuthnot" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A blow; esp.,, a blow with the open hand; a box; a slap." {
+      
+      example sentence="""
+Snatcheth his sword, and fiercely to him flies;
+ Who well it wards, and quitten cuff with cuff.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Many a bitter kick and cuff." {
+        citation source="Hudibras."
+      }
     }
-
-    sense definition="Any ornamental appendage at the wrist, whether attached to the sleeve of the garment or separate; especially, in modern times, such an appendage of starched linen, or a substitute for it of paper, or the like" {
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The fold at the end of a sleeve; the part of a sleeve turned back from the hand." {
+      
+      example sentence="He would visit his mistress in a morning gown, band, short cuffs, and a peaked beard." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="Any ornamental appendage at the wrist, whether attached to the sleeve of the garment or separate; especially, in modern times, such an appendage of starched linen, or a substitute for it of paper, or the like." {
+    }
+  }
 }

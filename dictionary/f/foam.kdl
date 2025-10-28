@@ -1,17 +1,33 @@
 dictionary-entry headword="Foam" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Foam , v.i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Foamed"
+  
+  etymology "[OE. fam, fom, AS. fām; akin to OHG. & G. feim.]"
+  pronunciation respelling="(fōm)" language="en" script="Latn"
+  pronunciation respelling="(fōm)" language="en" script="Latn"
+  pronunciation respelling="(fōmd)" language="en" script="Latn"
+  pronunciation respelling="(fōm)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The white substance, consisting of an aggregation of bubbles, which is formed on the surface of liquids, or in the mouth of an animal, by violent agitation or fermentation; froth; spume; scum; as, the foam of the sea." {
     }
-
   }
-
-  phrase key="Foaming" {
-    definition "To gather foam; to froth; as, the billows foam. He foameth, and gnasheth with his teeth. --Mark ix"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To gather foam; to froth; as, the billows foam." {
+      
+      example sentence="He foameth, and gnasheth with his teeth." {
+        citation source="Mark ix. 18."
+      }
+    }
+    
+    sense definition="To form foam, or become filled with foam; – said of a steam boiler when the water is unduly agitated and frothy, as because of chemical action." {
+    }
   }
-
-  phrase key="Foam cock" {
-    definition "in steam boilers, a cock at the water level, to blow off impurities"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to foam; as, to foam the goblet; also (with out), to throw out with rage or violence, as foam." {
+    }
   }
-
 }

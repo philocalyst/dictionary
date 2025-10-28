@@ -1,29 +1,28 @@
 dictionary-entry headword="Compounder" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*pound\"er" region="General American"
-
-  etymology "Eng."
-
-  part-of-speech pos="adjective" {
-    sense definition="One who, or that which, compounds or mixes; as, a compounder of medicines" {
-    }
-
-    sense definition="One who compounds a debt, obligation, or crime. Religious houses made compounders For the horrid actions of their founders. --Hudibras" {
-    }
-
-    sense definition="One at a university who pays extraordinary fees for the degree he is to take. --A. Wood" {
-    }
-
-    sense definition="A Jacobite who favored the restoration of James II, on condition of a general amnesty and of guarantees for the security of the civil and ecclesiastical constitution of the realm" {
-      label type="domain" value="Eng. Hist"
-    }
-
-  }
-
+  pronunciation respelling="Com-pound′er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One who attempts to bring persons or parties to terms of agreement, or to accomplish, ends by compromises. --Burke" {
-      example "Compounders in politics."
+    
+    sense definition="One who, or that which, compounds or mixes; as, a compounder of medicines." {
     }
-
+    
+    sense definition="One who attempts to bring persons or parties to terms of agreement, or to accomplish ends by compromises." {
+    }
+    
+    sense definition="One who compounds a debt, obligation, or crime." {
+      
+      example sentence="""
+Religious houses made compounders
+ For the horrid actions of their founders.
+""" {
+        citation source="Hudibras."
+      }
+    }
+    
+    sense definition="One at a university who pays extraordinary fees for the degree he is to take." {
+    }
+    
+    sense definition="A Jacobite who favored the restoration of James II, on condition of a general amnesty and of guarantees for the security of the civil and ecclesiastical constitution of the realm." {
+    }
   }
-
 }

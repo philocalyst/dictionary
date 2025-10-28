@@ -1,14 +1,29 @@
 dictionary-entry headword="Dame" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. dame, LL. domna, fr. L. domina mistress, lady, fem. of dominus master, ruler, lord; akin to domare to tame, subdue. See Tame, and cf. Dam a mother, Dan, Danger, Dungeon, Dominie, Don, noun, Duenna.]"
+  pronunciation respelling="(dām)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dame (dm), n. [F. dame, LL. domna, fr. L. domina mistress, lady, fem. of dominus master, ruler, lord; akin to domare to tame, subdue. See , and cf. a mother" {
-      cross-reference type="related term" target="Tame"
-      cross-reference type="related term" target="Dam"
+    
+    sense definition="A mistress of a family, who is a lady; a woman in authority; especially, a lady." {
+      
+      example sentence="""
+Then shall these lords do vex me half so much,
+ As that proud dame, the lord protector’s wife.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The mistress of a family in common life, or the mistress of a common school; as, a dame's school." {
+      
+      example sentence="In the dame's classes at the village school."
+    }
+    
+    sense definition="A woman in general, esp. an elderly woman." {
+    }
+    
+    sense definition="A mother; – applied to human beings and quadrupeds." {
+    }
   }
-
-  phrase key="Dan" {
-    definition "A mistress of a family, who is a lady; a woman in authority; especially, a lady. Then shall these lords do vex me half so much, As that proud dame, the lord protector's wife. --Shak"
-  }
-
 }

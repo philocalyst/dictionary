@@ -1,52 +1,83 @@
 dictionary-entry headword="Bind" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. bindan, perfect tense band, bundon, p. p. bunden; akin to D. & G. binden, Dan. binde, Sw. & Icel. binda, Goth. bindan, Skr. bandh (for bhandh) to bind, cf. Gr. � (for �) cable, and L. offendix. √90.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To tie, or confine with a cord, band, ligature, chain, etc.; to fetter; to make fast; as, to bind grain in bundles; to bind a prisoner." {
+    }
+    
+    sense definition="To confine, restrain, or hold by physical force or influence of any kind; as, attraction binds the planets to the sun; frost binds the earth, or the streams." {
+      
+      example sentence="He bindeth the floods from overflowing." {
+        citation source="Job xxviii. 11."
+      }
+      
+      example sentence="Whom Satan hath bound, lo, these eighteen years." {
+        citation source="Luke xiii. 16."
+      }
+    }
+    
+    sense definition="To cover, as with a bandage; to bandage or dress; – sometimes with up; as, to bind up a wound." {
+    }
+    
+    sense definition="To make fast ( a thing) about or upon something, as by tying; to encircle with something; as, to bind a belt about one; to bind a compress upon a part." {
+    }
+    
+    sense definition="To prevent or restrain from customary or natural action; as, certain drugs bind the bowels." {
+    }
+    
+    sense definition="To protect or strengthen by a band or binding, as the edge of a carpet or garment." {
+    }
+    
+    sense definition="To sew or fasten together, and inclose in a cover; as, to bind a book." {
+    }
+    
+    sense definition="Fig.: To oblige, restrain, or hold, by authority, law, duty, promise, vow, affection, or other moral tie; as, to bind the conscience; to bind by kindness; bound by affection; commerce binds nations to each other." {
+      
+      example sentence="Who made our laws to bind us, not himself." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To bring (any one) under definite legal obligations; esp. under the obligation of a bond or covenant." {
+    }
+    
+    sense definition="To place under legal obligation to serve; to indenture; as, to bind an apprentice; – sometimes with out; as, bound out to service." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To tie; to confine by any ligature." {
+      
+      example sentence="They that reap must sheaf and bind." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To contract; to grow hard or stiff; to cohere or stick together in a mass; as, clay binds by heat." {
+    }
+    
+    sense definition="To be restrained from motion, or from customary or natural action, as by friction." {
+    }
+    
+    sense definition="To exert a binding or restraining influence." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To tie; to confine by any ligature. They that reap must sheaf and bind. --Shak" {
+    
+    sense definition="That which binds or ties." {
     }
-
-    sense definition="To be restrained from motion, or from customary or natural action, as by friction" {
+    
+    sense definition="Any twining or climbing plant or stem, esp. a hop vine; a bine." {
     }
-
-    sense definition="That which binds or ties" {
+    
+    sense definition="Indurated clay, when much mixed with the oxide of iron." {
     }
-
-    sense definition="Indurated clay, when much mixed with the oxide of iron. --Kirwan" {
-      label type="domain" value="Metal"
+    
+    sense definition="A ligature or tie for grouping notes." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To contract; to grow hard or stiff; to cohere or stick together in a mass; as, clay binds by heat. --Mortimer" {
-    }
-
-    sense definition="To exert a binding or restraining influence. --Locke. Bind \\Bind\\, n" {
-    }
-
-    sense definition="Any twining or climbing plant or stem, esp. a hop vine; a bine" {
-    }
-
-    sense definition="A ligature or tie for grouping notes. Bind \\Bind\\, v. t. [imp. ; p. p. , formerly" {
-      label type="domain" value="Music"
-      cross-reference type="related term" target="Bound"
-      cross-reference type="related term" target="Bound"
-    }
-
-  }
-
-  phrase key="Bounden" {
-    definition "To tie, or confine with a cord, band, ligature, chain, etc.; to fetter; to make fast; as, to bind grain in bundles; to bind a prisoner"
-  }
-
-  phrase key="To bind over" {
-    definition "to put under bonds to do something, as to appear at court, to keep the peace, etc"
-  }
-
-  phrase key="To bind to" {
-    definition "to contract; as, to bind one's self to a wife"
-  }
-
-  phrase key="To bind up in" {
-    definition "to cause to be wholly engrossed with; to absorb in. Syn: To fetter; tie; fasten; restrain; restrict; oblige"
-  }
-
 }

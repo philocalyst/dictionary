@@ -1,16 +1,30 @@
 dictionary-entry headword="Expostulate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*pos\"tu*late" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Expostulate , v. t. To discuss; to examine. To expostulate What majesty should be, what duty is. --Shak. Expostulate \\Ex*pos\"tu*late\\ (?; 135), v. i. [imp. & p. p" {
+  
+  etymology "[L. expostulatus, p. p. of expostulare to demand vehemently; ex out + postulare to ask, require. See Postulate.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Ex-pos′tu-late " language="en" script="Latn"
+  pronunciation respelling="Ex-pos′tu-late" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To reason earnestly with a person on some impropriety of his conduct, representing the wrong he has done or intends, and urging him to make redress or to desist; to remonstrate; – followed by with." {
+      
+      example sentence="Men expostulate with erring friends; they bring accusations against enemies who have done them a wrong." {
+        citation source="Jowett (Thuc. )."
+      }
     }
-
   }
-
-  phrase key="Expostulated" {
-    definition "p. pr. & vb. n. .] To reason earnestly with a person on some impropriety of his conduct, representing the wrong he has done or intends, and urging him to make redress or to desist; to remonstrate; -- followed by with. Men expostulate with erring friends; they bring accusations against enemies who have done them a wrong. --Jowett (Thuc. ). Syn: To remonstrate; reason. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To discuss; to examine." {
+      
+      example sentence="""
+To expostulate
+ What majesty should be, what duty is.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

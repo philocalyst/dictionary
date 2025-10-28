@@ -1,18 +1,92 @@
 dictionary-entry headword="Wink" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Wink , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Winked"
+  
+  etymology "[OE. winken, AS. wincian; akin to D. wenken, G. winken to wink, nod, beckon, OHG. winchan, Sw. vinka, Dan. vinke, AS. wancol wavering, OHG. wanchal wavering, wanch�n to waver, G. wanken, and perhaps to E. weak; cf. AS. wincel a corner. Cf. Wench, Wince, intransitive verb]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To nod; to sleep; to nap." {
     }
-
+    
+    sense definition="To shut the eyes quickly; to close the eyelids with a quick motion." {
+      
+      example sentence="He must wink, so loud he would cry." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="And I will wink, so shall the day seem night." {
+        citation source="Shak."
+      }
+      
+      example sentence="They are not blind, but they wink." {
+        citation source="Tillotson."
+      }
+    }
+    
+    sense definition="To close and open the eyelids quickly; to nictitate; to blink." {
+      
+      example sentence="A baby of some three months old, who winked, and turned aside its little face from the too vivid light of day." {
+        citation source="Hawthorne."
+      }
+    }
+    
+    sense definition="To give a hint by a motion of the eyelids, often those of one eye only." {
+      
+      example sentence="Wink at the footman to leave him without a plate." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To avoid taking notice, as if by shutting the eyes; to connive at anything; to be tolerant; – generally with at." {
+      
+      example sentence="The times of this ignorance God winked at." {
+        citation source="Acts xvii. 30."
+      }
+      
+      example sentence="""
+And yet, as though he knew it not,
+ His knowledge winks, and lets his humors reign.
+""" {
+        citation source="Herbert."
+      }
+      
+      example sentence="Obstinacy can not be winked at, but must be subdued." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="To be dim and flicker; as, the light winks." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Winking" {
-    definition "To nod; to sleep; to nap. [Obs.] --Chaucer"
-    example "Although I wake or wink."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause (the eyes) to wink." {
+    }
   }
-
-  phrase key="Winking monkey" {
-    definition "The act of closing, or closing and opening, the eyelids quickly; hence, the time necessary for such an act; a moment. I have not slept one wink. --Shak. I could eclipse and cloud them with a wink. --Donne"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of closing, or closing and opening, the eyelids quickly; hence, the time necessary for such an act; a moment." {
+      
+      example sentence="I have not slept one wink." {
+        citation source="Shak."
+      }
+      
+      example sentence="I could eclipse and cloud them with a wink." {
+        citation source="Donne."
+      }
+    }
+    
+    sense definition="A hint given by shutting the eye with a significant cast." {
+      
+      example sentence="""
+The stockjobber thus from Change Alley goes down,
+ And tips you, the freeman, a wink.
+""" {
+        citation source="Swift."
+      }
+    }
   }
-
 }

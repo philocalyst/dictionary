@@ -1,17 +1,56 @@
 dictionary-entry headword="Peel" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. pel. Cf. {Pile} a heap."
-
-  part-of-speech pos="verb" {
-    sense definition="Peel , v. i. To lose the skin, bark, or rind; to come off, as the skin, bark, or rind does; -- often used with an adverb; as, the bark peels easily or readily. Peel \\Peel\\, n. The skin or rind; as, the peel of an orange. Peel \\Peel\\, n. A small tower, fort, or castle; a keep. [Scot.] Peel \\Peel\\, n. [F. pelle, L. pala.] A spadelike implement, variously used, as for removing loaves of bread from a baker's oven; also, a T-shaped implement used by printers and bookbinders for hanging wet sheets of paper on lines or poles to dry. Also, the blade of an oar. Peel \\Peel\\, v. t. [Confused with peel to strip, but fr. F. piller to pillage. See to rob, .] To plunder; to pillage; to rob. [Obs.] But govern ill the nations under yoke, Peeling their provinces. --Milton. Peel \\Peel\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pill"
-      cross-reference type="related term" target="Pillage"
-      cross-reference type="related term" target="Peeled"
+  
+  etymology "[OE. pel. Cf. Pile a heap.]"
+  pronunciation respelling="(pēl)" language="en" script="Latn"
+  pronunciation respelling="(pēld)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small tower, fort, or castle; a keep." {
     }
-
   }
-
-  phrase key="Peeling" {
-    definition "To strip off the skin, bark, or rind of; to strip by drawing or tearing off the skin, bark, husks, etc.; to flay; to decorticate; as, to peel an orange. The skillful shepherd peeled me certain wands. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A spadelike implement, variously used, as for removing loaves of bread from a baker’s oven; also, a T-shaped implement used by printers and bookbinders for hanging wet sheets of paper on lines or poles to dry. Also, the blade of an oar." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To plunder; to pillage; to rob." {
+      
+      example sentence="""
+But govern ill the nations under yoke,
+ Peeling their provinces.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strip off the skin, bark, or rind of; to strip by drawing or tearing off the skin, bark, husks, etc.; to flay; to decorticate; as, to peel an orange." {
+      
+      example sentence="The skillful shepherd peeled me certain wands." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To strip or tear off; to remove by stripping, as the skin of an animal, the bark of a tree, etc." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lose the skin, bark, or rind; to come off, as the skin, bark, or rind does; – often used with an adverb; as, the bark peels easily or readily." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The skin or rind; as, the peel of an orange." {
+    }
+  }
 }

@@ -1,38 +1,39 @@
 dictionary-entry headword="Actual" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac\"tu*al" region="General American"
-
-  etymology "OE. actuel, F. actuel, L. actualis, fr. agere to do, act."
-
+  
+  etymology "[OE. actuel, F. actuel, L. actualis, fr. agere to do, act.]"
+  pronunciation respelling="(#; 135)" language="en" script="Latn"
+  pronunciation respelling="Ac′tu-al " language="en" script="Latn"
+  pronunciation respelling="Ac′tu-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Involving or comprising action; active. [Obs.] Her walking and other actual performances. --Shak. Let your holy and pious intention be actual; that is . . . by a special prayer or action, . . . given to God. --Jer. Taylor" {
+    
+    sense definition="Involving or comprising action; active." {
+      
+      example sentence="Her walking and other actual performances." {
+        citation source="Shak."
+      }
+      
+      example sentence="Let your holy and pious intention be actual; that is . . . by a special prayer or action, . . . given to God." {
+        citation source="Jer. Taylor."
+      }
     }
-
+    
+    sense definition="Existing in act or reality; really acted or acting; in fact; real; – opposed to potential, possible, virtual, speculative, conceivable, theoretical, or nominal; as, the actual cost of goods; the actual case under discussion." {
+    }
+    
+    sense definition="In action at the time being; now exiting; present; as the actual situation of the country." {
+      
+      label type="domain" value="Theol."
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Existing in act or reality; really acted or acting; in fact; real; -- opposed to" {
-      cross-reference type="related term" target="potential"
-      cross-reference type="related term" target="possible"
+    
+    sense definition="Something actually received; real, as distinct from estimated, receipts." {
+      
+      example sentence="The accounts of revenues supplied . . . were not real receipts: not, in financial language, “actuals,” but only Egyptian budget estimates." {
+        citation source="Fortnightly Review."
+      }
     }
-
   }
-
-  phrase key="virtual" {
-    definition "or"
-  }
-
-  phrase key="nominal" {
-    definition "In action at the time being; now exiting; present; as the actual situation of the country"
-  }
-
-  phrase key="Actual cautery" {
-    definition "See under"
-  }
-
-  phrase key="Actual sin" {
-    definition "that kind of sin which is done by ourselves in contradistinction to Syn: Real; genuine; positive; certain. See . Actual \\Ac\"tu*al\\, n. Something actually received; real, as distinct from estimated, receipts. The accounts of revenues supplied . . . were not real receipts: not, in financial language, but only Egyptian budget estimates. --Fortnightly Review"
-    example "original sin."
-    example "actuals,"
-  }
-
 }

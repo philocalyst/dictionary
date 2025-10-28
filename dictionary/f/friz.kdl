@@ -1,21 +1,34 @@
 dictionary-entry headword="Friz" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Friz , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Frizzed"
+  
+  etymology "[Cf. F. friser to curl, crisp, frizzle, to raise the nap (on certain stuffs); prob.akin to OFries. frisle hair of the head. Cf. Frieze kind of cloth.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To curl or form into small curls, as hair, with a crisping pin; to crisp." {
+      
+      example sentence="With her hair frizzed short up to her ears." {
+        citation source="Pepys."
+      }
     }
-
+    
+    sense definition="To form into little burs, prominences, knobs, or tufts, as the nap of cloth." {
+    }
+    
+    sense definition="To soften and make of even thickness by rubbing, as with pumice stone or a blunt instrument." {
+      
+      label type="domain" value="Fabrics"
+      
+      label type="domain" value="Wood Working"
+    }
   }
-
-  phrase key="Frizzing" {
-    definition "] [Written also"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is frizzed; anything crisped or curled, as a wig; a frizzle." {
+      
+      example sentence="He [Dr. Johnson], who saw in his glass how his wig became his face and head, might easily infer that a similar fullbottomed, well-curled friz of words would be no less becoming to his thoughts." {
+        citation source="Hare."
+      }
+    }
   }
-
-  phrase key="frizz" {
-    definition "To curl or form into small curls, as hair, with a crisping pin; to crisp. With her hair frizzed short up to her ears. --Pepys"
-  }
-
-  phrase key="Frizzing machine" {
-    definition "A machine for frizzing the surface of cloth. (b) A bench with a revolving cutter head slightly protruding above its surface, for dressing boards. Friz \\Friz\\, n.; pl. . That which is frizzed; anything crisped or curled, as a wig; a frizzle. He [Dr. Johnson], who saw in his glass how his wig became his face and head, might easily infer that a similar fullbottomed, well-curled friz of words would be no less becoming to his thoughts. --Hare"
-  }
-
 }

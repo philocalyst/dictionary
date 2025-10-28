@@ -1,28 +1,52 @@
 dictionary-entry headword="Critical" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Crit\"ic*al" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Critical (kr?t\"?-kal), a. [See , n" {
-      cross-reference type="related term" target="Critic"
+  
+  etymology "[See Critic, noun, Crisis.]"
+  pronunciation respelling="(krĭt′ĭ-kal)" language="en" script="Latn"
+  pronunciation respelling="Crit′ic-al " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Qualified to criticise, or pass judgment upon, literary or artistic productions." {
+      
+      example sentence="It is submitted to the judgment of more critical ears to direct and determine what is graceful and what is not." {
+        citation source="Holder."
+      }
     }
-
+    
+    sense definition="Pertaining to criticism or the critic’s art; of the nature of a criticism; accurate; as, critical knowledge; a critical dissertation." {
+    }
+    
+    sense definition="Inclined to make nice distinctions, or to exercise careful judgment and selection; exact; nicely judicious." {
+      
+      example sentence="Virgil was so critical in the rites of religion, that he would never have brought in such prayers as these, if they had not been agreeable to the Roman customs." {
+        citation source="Bp. Stillingfleet."
+      }
+    }
+    
+    sense definition="Inclined to criticise or find fault; fastidious; captious; censorious; exacting." {
+      
+      example sentence="""
+O gentle lady, do not put me to 't,
+ For I am nothing, if not critical.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Characterized by thoroughness and a reference to principles, as becomes a critic; as, a critical analysis of a subject." {
+    }
+    
+    sense definition="Pertaining to, or indicating, a crisis, turning point, or specially important juncture; important as regards consequences; hence, of doubtful issue; attended with risk; dangerous; as, the critical stage of a fever; a critical situation." {
+      
+      example sentence="Our circumstances are indeed critical." {
+        citation source="Burke."
+      }
+      
+      example sentence="The small moment, the exact point, the critical minute, on which every good work so much depends." {
+        citation source="South."
+      }
+      
+      label type="domain" value="Optics"
+    }
   }
-
-  phrase key="Crisis" {
-    definition "Qualified to criticise, or pass judgment upon, literary or artistic productions. It is submitted to the judgment of more critical ears to direct and determine what is graceful and what is not. --Holder"
-  }
-
-  phrase key="Critical angle" {
-    definition "that angle of incidence of a luminous ray at which it is wholly reflected, and no portion of it transmitted. The sine of this angle is the reciprocal of the refractive index of the medium"
-  }
-
-  phrase key="Critical philosophy" {
-    definition "the metaphysical system of Kant; -- so called from his most important work, the"
-    example "Critique of Pure Reason."
-  }
-
-  phrase key="Critical point" {
-    definition "a certain temperature, different for different gases, but always the same for each gas, regarded as the limit above which no amount of pressure can produce condensation to a liquid"
-  }
-
 }

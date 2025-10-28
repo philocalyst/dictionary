@@ -1,14 +1,32 @@
 dictionary-entry headword="Fatal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fa\"tal" region="General American"
-
+  
+  etymology "[L. fatalis, fr. fatum: cf. F. fatal. See Fate.]"
+  pronunciation respelling="Fa′tal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Fatal , a. [L. fatalis, fr. fatum: cf. F. fatal. See" {
+    
+    sense definition="Proceeding from, or appointed by, fate or destiny; necessary; inevitable." {
+      
+      example sentence="These thing are fatal and necessary." {
+        citation source="Tillotson."
+      }
+      
+      example sentence="It was fatal to the king to fight for his money." {
+        citation source="Bacon."
+      }
     }
-
+    
+    sense definition="Foreboding death or great disaster." {
+      
+      example sentence="""
+That fatal screech owl to our house
+ That nothing sung but death to us and ours.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Causing death or destruction; deadly; mortal; destructive; calamitous; as, a fatal wound; a fatal disease; a fatal day; a fatal error." {
+    }
   }
-
-  phrase key="Fate" {
-    definition "Proceeding from, or appointed by, fate or destiny; necessary; inevitable. These thing are fatal and necessary. --Tillotson. It was fatal to the king to fight for his money. --Bacon"
-  }
-
 }

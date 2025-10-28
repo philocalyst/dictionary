@@ -1,23 +1,27 @@
 dictionary-entry headword="Century" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cen\"tu*ry" region="General American"
-
+  
+  etymology "[L. centuria (in senses 1 & 3), fr. centum a hundred: cf. F. centurie. See Cent.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Cen′tu-ry" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Century , n.; pl. . [L. centuria (in senses 1 & 3), fr. centum a hundred: cf. F. centurie. See" {
-      cross-reference type="related term" target="Centuries"
+    
+    sense definition="A hundred; as, a century of sonnets; an aggregate of a hundred things." {
+      
+      example sentence="And on it said a century of prayers." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A period of a hundred years; as, this event took place over two centuries ago." {
+    }
+    
+    sense definition="A division of the Roman people formed according to their property, for the purpose of voting for civil officers." {
+    }
+    
+    sense definition="One of sixty companies into which a legion of the army was divided. It was Commanded by a centurion." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Cent" {
-    definition "A hundred; as, a century of sonnets; an aggregate of a hundred things. And on it said a century of prayers. --Shak"
-  }
-
-  phrase key="Century plant" {
-    definition "the , formerly supposed to flower but once in a century; -- hence the name. See"
-  }
-
-  phrase key="The Magdeburg Centuries" {
-    definition "an ecclesiastical history of the first thirteen centuries, arranged in thirteen volumes, compiled in the 16th century by Protestant scholars at Magdeburg"
-  }
-
 }

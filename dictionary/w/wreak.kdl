@@ -1,20 +1,55 @@
 dictionary-entry headword="Wreak" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. AS. wr[ae"
-
-  part-of-speech pos="noun" {
-    sense definition="Wreak , n. c exile, persecution, misery. See , v. t.] Revenge; vengeance; furious passion; resentment. [Obs.] --Shak. Spenser. Wreak \\Wreak\\, v. i. To reck; to care. [Obs.] --Shak. Wreak \\Wreak\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wreak"
-      cross-reference type="related term" target="Wreaked"
+  
+  etymology "[OE. wreken to revenge, punish, drive out, AS. wrecan; akin to OFries. wreka, OS. wrekan to punish, D. wreken to avenge, G. rächen, OHG. rehhan, Icel. reka to drive, to take vengeance, Goth. wrikan to persecute, Lith. vargas distress, vargti to suffer distress, L. urgere to drive, urge, Gr. εἴργειν to shut, Skr. vṛj to turn away. Cf. Urge, Wreck, Wretch.]"
+  pronunciation respelling="(rēk)" language="en" script="Latn"
+  pronunciation respelling="(rēk)" language="en" script="Latn"
+  pronunciation respelling="(rēkt)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To reck; to care." {
     }
-
   }
-
-  phrase key="Wreaking" {
-    definition "] chen, OHG. rehhan, Icel. reka to drive, to take vengeance, Goth. wrikan to persecute, Lith. vargas distress, vargti to suffer distress, L. urgere to drive, urge, Gr. ? to shut, Skr. ? to turn away. Cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To revenge; to avenge." {
+      
+      example sentence="He should wreake him on his foes." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Another’s wrongs to wreak upon thyself." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Come wreak his loss, whom bootless ye complain." {
+        citation source="Fairfax."
+      }
+    }
+    
+    sense definition="To inflict or execute, especially in vengeance or passion; to hurl or drive; as, to wreak vengeance on an enemy; to wreak havoc." {
+      
+      example sentence="On me let Death wreak all his rage." {
+        citation source="Milton."
+      }
+      
+      example sentence="Now was the time to be avenged on his old enemy, to wreak a grudge of seventeen years." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="""
+But gather all thy powers,
+ And wreak them on the verse that thou dost weave.
+""" {
+        citation source="Bryant."
+      }
+    }
   }
-
-  phrase key="Wreck" {
-    definition "To revenge; to avenge. He should wreake him on his foes. --Chaucer. Another's wrongs to wreak upon thyself. --Spenser. Come wreak his loss, whom bootless ye complain. --Fairfax"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Revenge; vengeance; furious passion; resentment." {
+    }
   }
-
 }

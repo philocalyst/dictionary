@@ -1,17 +1,36 @@
 dictionary-entry headword="Succor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Suc\"cor" region="General American"
-
-  etymology "imp. & p. p. {Succored}; p. pr. & vb. n. {Succoring}."
-
-  part-of-speech pos="noun" {
-    sense definition="Syn: To aid; assist; relieve; deliver; help; comfort. Succor \\Suc\"cor\\, n. [OE. socours, sucurs, OF. sucurs, socors, secors, F. secours, L. succursus, fr. L. succurrere. See" {
+  
+  etymology "[OE. socouren, OF. sucurre, soucourre, secorre, F. secourir, L. succurrere, succursum, to run under, run to the aid of, help, succor; sub under + currere to run. See Current.]"
+  pronunciation respelling="Suc′cor" language="en" script="Latn"
+  pronunciation respelling="Suc′cor" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To run to, or run to support; hence, to help or relieve when in difficulty, want, or distress; to assist and deliver from suffering; to relieve; as, to succor a besieged city." {
+      
+      example sentence="He is able to succor them that are tempted." {
+        citation source="Heb. ii. 18."
+      }
     }
-
   }
-
-  phrase key="Succor" {
-    definition "Aid; help; assistance; esp., assistance that relieves and delivers from difficulty, want, or distress. --Chaucer. My noble father . . . Flying for succor to his servant Bannister. --Shak"
-    example "We beseech mercy and succor."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Aid; help; assistance; esp., assistance that relieves and delivers from difficulty, want, or distress." {
+      
+      example sentence="""
+My noble father . . . 
+ Flying for succor to his servant Bannister.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The person or thing that brings relief." {
+      
+      example sentence="This mighty succor, which made glad the foe." {
+        citation source="Dryden."
+      }
+    }
   }
-
 }

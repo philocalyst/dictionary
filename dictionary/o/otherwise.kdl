@@ -1,27 +1,37 @@
 dictionary-entry headword="Otherwise" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Oth\"er*wise`" region="General American"
-
-  etymology "Other + wise manner."
-
-  part-of-speech pos="adjective" {
-    sense definition="In a different manner; in another way, or in other ways; differently; contrarily. --Chaucer. Thy father was a worthy prince, And merited, alas! a better fate; But Heaven thought otherwise. --Addison" {
+  
+  etymology "[Other + wise manner.]"
+  pronunciation respelling="Oth′er-wiseˊ" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a different manner; in another way, or in other ways; differently; contrarily." {
+      
+      example sentence="""
+Thy father was a worthy prince,
+ And merited, alas! a better fate;
+ But Heaven thought otherwise.
+""" {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="In other respects." {
+      
+      example sentence="It is said, truly, that the best men otherwise are not always the best in regard of society." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="In different circumstances; under other conditions; as, I am engaged, otherwise I would accept." {
+      
+      example sentence="Let no man think me a fool; if otherwise, yet as a fool receive me." {
+        citation source="2 Cor. xi. 16."
+      }
+      
+      example sentence="Her eyebrows . . . rather full than otherwise." {
+        citation source="Fielding."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="In other respects. It is said, truly, that the best men otherwise are not always the best in regard of society. --Hooker" {
-    }
-
-    sense definition="Her eyebrows . . . rather full than otherwise. --Fielding" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="In different circumstances; under other conditions; as, I am engaged, otherwise I would accept. Note: Otherwise, like so and thus, may be used as a substitute for the opposite of a previous adjective, noun, etc. Let no man think me a fool; if otherwise, yet as a fool receive me. --2 Cor. xi" {
-    }
-
-  }
-
 }

@@ -1,17 +1,55 @@
 dictionary-entry headword="Dart" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Dart , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Darted"
+  
+  etymology "[OF. dart, of German origin; cf. OHG. tart javelin, dart, AS. darað, daroð, Sw. dart dagger, Icel. darraðr dart.]"
+  pronunciation respelling="(därt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pointed missile weapon, intended to be thrown by the hand; a short lance; a javelin; hence, any sharp-pointed missile weapon, as an arrow." {
+      
+      example sentence="And he [Joab] took three darts in his hand, and thrust them through the heart of Absalom." {
+        citation source="2 Sa. xviii. 14."
+      }
     }
-
+    
+    sense definition="Anything resembling a dart; anything that pierces or wounds like a dart." {
+      
+      example sentence="""
+The artful inquiry, whose venomed dart
+ Scarce wounds the hearing while it stabs the heart.
+""" {
+        citation source="Hannan More."
+      }
+    }
+    
+    sense definition="A spear set as a prize in running." {
+    }
+    
+    sense definition="A fish; the dace. See Dace." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Darting" {
-    definition "To throw with a sudden effort or thrust, as a dart or other missile weapon; to hurl or launch"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To throw with a sudden effort or thrust, as a dart or other missile weapon; to hurl or launch." {
+    }
+    
+    sense definition="To throw suddenly or rapidly; to send forth; to emit; to shoot; as, the sun darts forth his beams." {
+      
+      example sentence="Or what ill eyes malignant glances dart?" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Dart sac" {
-    definition "a sac connected with the reproductive organs of land snails, which contains a dart, or arrowlike structure"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fly or pass swiftly, as a dart." {
+    }
+    
+    sense definition="To start and run with velocity; to shoot rapidly along; as, the deer darted from the thicket." {
+    }
   }
-
 }

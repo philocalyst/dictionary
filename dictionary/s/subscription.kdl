@@ -1,29 +1,39 @@
 dictionary-entry headword="Subscription" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sub*scrip\"tion" region="General American"
-
-  etymology "L. subscriptio: cf. F. souscription."
-
+  
+  etymology "[L. subscriptio: cf. F. souscription.]"
+  pronunciation respelling="Sub-scrip′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of subscribing" {
+    
+    sense definition="The act of subscribing." {
     }
-
-    sense definition="The acceptance of articles, or other tests tending to promote uniformity; esp. (Ch. of Eng.), formal assent to the Thirty-nine Articles and the Book of Common Prayer, required before ordination" {
-      label type="domain" value="Eccl"
+    
+    sense definition="That which is subscribed." {
     }
-
-    sense definition="Submission; obedience. [Obs.] You owe me no subscription. --Shak" {
+    
+    sense definition="A paper to which a signature is attached." {
     }
-
+    
+    sense definition="The signature attached to a paper." {
+    }
+    
+    sense definition="Consent or attestation by underwriting the name." {
+    }
+    
+    sense definition="Sum subscribed; amount of sums subscribed; as, an individual subscription to a fund." {
+    }
+    
+    sense definition="The acceptance of articles, or other tests tending to promote uniformity; esp. (Ch. of Eng.), formal assent to the Thirty-nine Articles and the Book of Common Prayer, required before ordination." {
+    }
+    
+    sense definition="Submission; obedience." {
+      
+      example sentence="You owe me no subscription." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="That part of a prescription which contains the direction to the apothecary." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which is subscribed. Specifically: A paper to which a signature is attached. (b) The signature attached to a paper. (c) Consent or attestation by underwriting the name. (d) Sum subscribed; amount of sums subscribed; as, an individual subscription to a fund" {
-    }
-
-    sense definition="That part of a prescription which contains the direction to the apothecary" {
-      label type="domain" value="Pharm"
-    }
-
-  }
-
 }

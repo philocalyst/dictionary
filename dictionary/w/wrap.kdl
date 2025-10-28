@@ -1,26 +1,62 @@
 dictionary-entry headword="Wrap" language="en" script="Latn" is-multiword-expression=false {
-  etymology "A corrupt spelling of rap."
-
+  
+  etymology "[A corrupt spelling of rap.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To snatch up; transport; – chiefly used in the p. p. wrapt." {
+      
+      example sentence="Lo! where the stripling, wrapt in wonder, roves." {
+        citation source="Beattie."
+      }
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To wind or fold together; to arrange in folds." {
+      
+      example sentence="Then cometh Simon Peter, . . . and seeth . . . the napkin that was about his head, not lying with the linen clothes, but wrapped together in a place by itself." {
+        citation source="John xx. 6, 7."
+      }
+      
+      example sentence="""
+Like one that wraps the drapery of his couch
+ About him, and lies down to pleasant dreams.
+""" {
+        citation source="Bryant."
+      }
+    }
+    
+    sense definition="To cover by winding or folding; to envelop completely; to involve; to infold; – often with up." {
+      
+      example sentence="""
+I . . . wrapt in mist
+ Of midnight vapor, glide obscure.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To conceal by enveloping or infolding; to hide; hence, to involve, as an effect or consequence; to be followed by." {
+      
+      example sentence="Wise poets that wrap truth in tales." {
+        citation source="Carew."
+      }
+      
+      example sentence="Leontine’s young wife, in whom all his happiness was wrapped up, died in a few days after the death of her daughter." {
+        citation source="Addison."
+      }
+      
+      example sentence="Things reflected on in gross and transiently . . . are thought to be wrapped up in impenetrable obscurity." {
+        citation source="Locke."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To wind or fold together; to arrange in folds. Then cometh Simon Peter, . . . and seeth . . . the napkin that was about his head, not lying with the linen clothes, but wrapped together in a place by itself. --John xx. 6" {
+    
+    sense definition="A wrapper; – often used in the plural for blankets, furs, shawls, etc., used in riding or traveling." {
     }
-
-    sense definition="Like one that wraps the drapery of his couch About him, and lies down to pleasant dreams. --Bryant" {
-    }
-
-    sense definition="To conceal by enveloping or infolding; to hide; hence, to involve, as an effect or consequence; to be followed by. Wise poets that wrap truth in tales. --Carew" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To cover by winding or folding; to envelop completely; to involve; to infold; -- often with up. I . . . wrapt in mist Of midnight vapor, glide obscure. --Milton" {
-    }
-
-  }
-
-  phrase key="To be wrapped up in" {
-    definition "to be wholly engrossed in; to be entirely dependent on; to be covered with. Leontine's young wife, in whom all his happiness was wrapped up, died in a few days after the death of her daughter. --Addison. Things reflected on in gross and transiently . . . are thought to be wrapped up in impenetrable obscurity. --Locke"
-  }
-
 }

@@ -1,13 +1,27 @@
 dictionary-entry headword="Remand" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*mand\"" region="General American"
-
-  etymology "imp. & p. p. {Remanded}; p. pr. & vb. n. {Remanding}."
-
-  part-of-speech pos="verb" {
-    sense definition="Remand (r?-m?nd\"), v. t. [F. remander to send word again, L. remandare; pref. re- re- + mandare to commit, order, send word. See .] To recommit; to send back. Remand it to its former place. --South. Then were they remanded to the cage again. --Bunyan. Remand \\Re*mand\"\\, n. The act of remanding; the order for recommitment" {
-      cross-reference type="related term" target="Mandate"
+  
+  etymology "[F. remander to send word again, L. remandare; pref. re- re- + mandare to commit, order, send word. See Mandate.]"
+  pronunciation respelling="(r?-m?nd′)" language="en" script="Latn"
+  pronunciation respelling="Re-mand′ " language="en" script="Latn"
+  pronunciation respelling="Re-mand′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To recommit; to send back." {
+      
+      example sentence="Remand it to its former place." {
+        citation source="South."
+      }
+      
+      example sentence="Then were they remanded to the cage again." {
+        citation source="Bunyan."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of remanding; the order for recommitment." {
+    }
+  }
 }

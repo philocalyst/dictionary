@@ -1,24 +1,38 @@
 dictionary-entry headword="Anatomy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*nat\"o*my" region="General American"
-
-  etymology "F. anatomie, L. anatomia, Gr. ? dissection, fr. ? to cut up; ? + ? to cut."
-
+  
+  etymology "[F. anatomie, L. anatomia, Gr. � dissection, fr. � to cut up; � + � to cut.]"
+  pronunciation respelling="A-nat′o-my" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The art of dissecting, or artificially separating the different parts of any organized body, to discover their situation, structure, and economy; dissection" {
+    
+    sense definition="The art of dissecting, or artificially separating the different parts of any organized body, to discover their situation, structure, and economy; dissection." {
     }
-
-    sense definition="The science which treats of the structure of organic bodies; anatomical structure or organization. Let the muscles be well inserted and bound together, according to the knowledge of them which is given us by anatomy. --Dryden. Note: is sometimes called" {
-      example "Animal anatomy"
-      example "vegetable anatomy,"
-      example "human anatomy,"
-      cross-reference type="related term" target="zomy"
-      cross-reference type="related term" target="phytotomy"
+    
+    sense definition="The science which treats of the structure of organic bodies; anatomical structure or organization." {
+      
+      example sentence="Let the muscles be well inserted and bound together, according to the knowledge of them which is given us by anatomy." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="A treatise or book on anatomy." {
+    }
+    
+    sense definition="The act of dividing anything, corporeal or intellectual, for the purpose of examining its parts; analysis; as, the anatomy of a discourse." {
+    }
+    
+    sense definition="A skeleton; anything anatomized or dissected, or which has the appearance of being so." {
+      
+      example sentence="The anatomy of a little child, representing all parts thereof, is accounted a greater rarity than the skeleton of a man in full stature." {
+        citation source="Fuller."
+      }
+      
+      example sentence="""
+They brought one Pinch, a hungry, lean-faced villain,
+ A mere anatomy.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Comparative anatomy" {
-    definition "A treatise or book on anatomy"
-  }
-
 }

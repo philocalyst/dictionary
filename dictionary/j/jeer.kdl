@@ -1,19 +1,48 @@
 dictionary-entry headword="Jeer" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. {Gear}."
-
+  
+  etymology "[Cf. Gear.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Jeer , n. A gear; a tackle. (b) pl. An assemblage or combination of tackles, for hoisting or lowering the lower yards of a ship" {
-      label type="domain" value="Nautical"
+    
+    sense definition="A gear; a tackle." {
     }
-
+    
+    sense definition="An assemblage or combination of tackles, for hoisting or lowering the lower yards of a ship." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Jeer capstan" {
-    definition "an extra capstan usually placed between the foremast and mainmast. Jeer \\Jeer\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="To utter sarcastic or scoffing reflections; to speak with mockery or derision; to use taunting language; to scoff; as, to jeer at a speaker." {
+      
+      example sentence="But when he saw her toy and gibe and jeer." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Jeering" {
-    definition "] To utter sarcastic or scoffing reflections; to speak with mockery or derision; to use taunting language; to scoff; as, to jeer at a speaker. But when he saw her toy and gibe and jeer. --Spenser. Syn: To sneer; scoff; flout; gibe; mock. Jeer \\Jeer\\, v. t. To treat with scoffs or derision; to address with jeers; to taunt; to flout; to mock at. And if we can not jeer them, we jeer ourselves. --B. Jonson. Jeer \\Jeer\\, n. A railing remark or reflection; a scoff; a taunt; a biting jest; a flout; a jibe; mockery. Midas, exposed to all their jeers, Had lost his art, and kept his ears. --Swift"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To treat with scoffs or derision; to address with jeers; to taunt; to flout; to mock at." {
+      
+      example sentence="And if we can not jeer them, we jeer ourselves." {
+        citation source="B. Jonson."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A railing remark or reflection; a scoff; a taunt; a biting jest; a flout; a jibe; mockery." {
+      
+      example sentence="""
+Midas, exposed to all their jeers,
+ Had lost his art, and kept his ears.
+""" {
+        citation source="Swift."
+      }
+    }
+  }
 }

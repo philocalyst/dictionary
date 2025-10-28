@@ -1,12 +1,26 @@
 dictionary-entry headword="Restorative" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*stor\"a*tive" region="General American"
-
-  etymology "Cf. F. restoratif."
-
-  part-of-speech pos="verb" {
-    sense definition="Restorative (r?*st?r\"?*t?v), a. Of or pertaining to restoration; having power to restore. Destroys life's enemy, Hunger, with sweet restorative delight. --Milton. Restorative \\Re*stor\"a*tive\\, n. Something which serves to restore; especially, a restorative medicine. --Arbuthnot" {
+  
+  etymology "[Cf. F. restoratif.]"
+  pronunciation respelling="(r?-st?r′?-t?v)" language="en" script="Latn"
+  pronunciation respelling="Re-stor′a-tive " language="en" script="Latn"
+  pronunciation respelling="Re-stor′a-tive" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to restoration; having power to restore." {
+      
+      example sentence="""
+Destroys life’s enemy,
+ Hunger, with sweet restorative delight.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something which serves to restore; especially, a restorative medicine." {
+    }
+  }
 }

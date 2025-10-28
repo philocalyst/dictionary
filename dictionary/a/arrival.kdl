@@ -1,24 +1,35 @@
 dictionary-entry headword="Arrival" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ar*riv\"al" region="General American"
-
-  etymology "From {Arrive}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of arriving, or coming; the act of reaching a place from a distance, whether by water (as in its original sense) or by land. Our watchmen from the towers, with longing eyes, Expect his swift arrival. --Dryden" {
-    }
-
-    sense definition="An approach. [Obs.] The house has a corner arrival. --H. Walpole" {
-    }
-
-  }
-
+  
+  etymology "[From Arrive.]"
+  pronunciation respelling="Ar-riv′al" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The attainment or reaching of any object, by effort, or in natural course; as, our arrival at this conclusion was wholly unexpected" {
+    
+    sense definition="The act of arriving, or coming; the act of reaching a place from a distance, whether by water (as in its original sense) or by land." {
+      
+      example sentence="""
+Our watchmen from the towers, with longing eyes,
+ Expect his swift arrival.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="The person or thing arriving or which has arrived; as, news brought by the last arrival. Another arrival still more important was speedily announced. --Macaulay" {
+    
+    sense definition="The attainment or reaching of any object, by effort, or in natural course; as, our arrival at this conclusion was wholly unexpected." {
     }
-
+    
+    sense definition="The person or thing arriving or which has arrived; as, news brought by the last arrival." {
+      
+      example sentence="Another arrival still more important was speedily announced." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="An approach." {
+      
+      example sentence="The house has a corner arrival." {
+        citation source="H. Walpole."
+      }
+    }
   }
-
 }

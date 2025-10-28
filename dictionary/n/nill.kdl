@@ -1,26 +1,35 @@
 dictionary-entry headword="Nill" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Nill , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Nilled"
+  
+  etymology "[AS. nilan, nyllan; ne not + willan to will. See No, and Will.]"
+  pronunciation respelling="(nĭl)" language="en" script="Latn"
+  pronunciation respelling="(nĭld)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="Not to will; to refuse; to reject." {
+      
+      example sentence="Certes, said he, I nill thine offered grace." {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="Nilling" {
-    definition "] [AS. nilan, nyllan; ne not + willan to will. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be unwilling; to refuse to act." {
+      
+      example sentence="The actions of the will are “velle” and “nolle,” to will and nill." {
+        citation source="Burton."
+      }
+    }
   }
-
-  phrase key="No" {
-    definition "and .] Not to will; to refuse; to reject. Certes, said he, I nill thine offered grace. --Spenser. Nill \\Nill\\, v. i. To be unwilling; to refuse to act. The actions of the will are and to will and nill. --Burton"
-    example "nolle,"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Shining sparks thrown off from melted brass." {
+    }
+    
+    sense definition="Scales of hot iron from the forge." {
+    }
   }
-
-  phrase key="Will he, nill he" {
-    definition "whether he wills it or not. Nill \\Nill\\, n. [Cf. Ir. & Gael. neul star, light. Cf"
-  }
-
-  phrase key="Nebula" {
-    definition "Shining sparks thrown off from melted brass"
-  }
-
 }

@@ -1,43 +1,68 @@
 dictionary-entry headword="Vain" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Vainer}; superl. {Vainest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Having no real substance, value, or importance; empty; void; worthless; unsatisfying. --Shak. Every man walketh in a vain show. --Ps. xxxix" {
-      example "Thy vain excuse."
+  
+  etymology "[F. vain, L. vanus empty, void, vain. Cf. Vanish, Vanity, Vaunt to boast.]"
+  pronunciation respelling="(vān)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having no real substance, value, or importance; empty; void; worthless; unsatisfying." {
+      
+      example sentence="Every man walketh in a vain show." {
+        citation source="Ps. xxxix. 6."
+      }
+      
+      example sentence="Let no man deceive you with vain words." {
+        citation source="Eph. v. 6."
+      }
+      
+      example sentence="Vain pomp, and glory of this world, I hate ye!" {
+        citation source="Shak."
+      }
+      
+      example sentence="Vain wisdom all, and false philosophy." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Destitute of forge or efficacy; effecting no purpose; fruitless; ineffectual; as, vain toil; a vain attempt. Bring no more vain oblations. --Isa. i. 13. Vain is the force of man To crush the pillars which the pile sustain. --Dryden" {
+    
+    sense definition="Destitute of force or efficacy; effecting no purpose; fruitless; ineffectual; as, vain toil; a vain attempt." {
+      
+      example sentence="Bring no more vain oblations." {
+        citation source="Isa. i. 13."
+      }
+      
+      example sentence="""
+Vain is the force of man
+ To crush the pillars which the pile sustain.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Proud of petty things, or of trifling attainments; having a high opinion of one's own accomplishments with slight reason; conceited; puffed up; inflated. But wilt thou know, O vain man, that faith apart from works is barren? --James ii. 20 . The minstrels played on every side, Vain of their art. --Dryden" {
+    
+    sense definition="Proud of petty things, or of trifling attainments; having a high opinion of one’s own accomplishments with slight reason; conceited; puffed up; inflated." {
+      
+      example sentence="But wilt thou know, O vain man, that faith apart from works is barren?" {
+        citation source="James ii. 20 (Rev. Ver.)."
+      }
+      
+      example sentence="""
+The minstrels played on every side,
+ Vain of their art.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Showy; ostentatious." {
+      
+      example sentence="Load some vain church with old theatric state." {
+        citation source="Pope."
+      }
+    }
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Let no man deceive you with vain words. --Eph. v. 6. Vain pomp, and glory of this world, I hate ye! --Shak. Vain visdom all, and false philosophy. --Milton" {
-    }
-
-  }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Showy; ostentatious. Load some vain church with old theatric state. --Pope. Syn: Empty; worthless; fruitless; ineffectual; idle; unreal; shadowy; showy; ostentatious; light; inconstant; deceitful; delusive; unimportant; trifling. Vain \\Vain\\, n. Vanity; emptiness; -- now used only in the phrase in vain" {
+    
+    sense definition="Vanity; emptiness; – now used only in the phrase in vain." {
     }
-
   }
-
-  phrase key="For vain" {
-    definition "See . --Shak"
-  }
-
-  phrase key="In vain" {
-    definition "to no purpose; without effect; ineffectually. --Milton. --Matt. xv. 9"
-    example "In vain doth valor bleed."
-    example "In vain they do worship me."
-  }
-
-  phrase key="To take the name of God in vain" {
-    definition "to use the name of God with levity or profaneness"
-  }
-
 }

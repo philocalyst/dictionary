@@ -1,17 +1,21 @@
 dictionary-entry headword="Golf" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Golf , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Golfed"
+  
+  etymology "[D. kolf club or bat, also a Dutch game played in an inclosed area with clubs and balls; akin to G. kolben club, but end, Icel. k�lfr tongue of a bell. bolt, Sw. kolf bolt, dart, but end, Dan. kolv bolt, arrow. Cf. Club, Globe.]"
+  pronunciation respelling="(gŏlf)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A game played with a small ball and a bat or club crooked at the lower end. He who drives the ball into each of a series of small holes in the ground and brings it into the last hole with the fewest strokes is the winner." {
     }
-
   }
-
-  phrase key="Golfing" {
-    definition "] To play at golf. Last mystery of all, he learned to golf. --Kipling. Golf \\Golf\\, n. [D. kolf club or bat, also a Dutch game played in an inclosed area with clubs and balls; akin to G. kolben club, but end, Icel. k?lfr tongue of a bell. bolt, Sw. kolf bolt, dart, but end, Dan. kolv bolt, arrow. Cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To play at golf." {
+      
+      example sentence="Last mystery of all, he learned to golf." {
+        citation source="Kipling."
+      }
+    }
   }
-
-  phrase key="Globe" {
-    definition "] A game played with a small ball and a bat or club crooked at the lower end. He who drives the ball into each of a series of small holes in the ground and brings it into the last hole with the fewest strokes is the winner. --Strutt"
-  }
-
 }

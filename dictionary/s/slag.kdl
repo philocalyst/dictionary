@@ -1,32 +1,25 @@
 dictionary-entry headword="Slag" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Sw. slagg, or LG. slacke, whence G. schlacke; originally, perhaps, the splinters struck off from the metal by hammering. See {Slay}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="The dross, or recrement, of a metal; also, vitrified cinders" {
+  
+  etymology "[Sw. slagg, or LG. slacke, whence G. schlacke; originally, perhaps, the splinters struck off from the metal by hammering. See Slay, transitive verb]"
+  pronunciation respelling="(slăg)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The dross, or recrement, of a metal; also, vitrified cinders." {
     }
-
-    sense definition="The scoria of a volcano" {
+    
+    sense definition="The scoria of a volcano." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Thomas phosphate or slag \\slag\\ . Same as , above" {
-      cross-reference type="related term" target="Basic slag"
+    
+    sense definition="A product of smelting, containing, mostly as silicates, the substances not sought to be produced as matte or metal, and having a lower specific gravity than the latter; – called also, esp. in iron smelting, cinder. The slag of iron blast furnaces is essentially silicate of calcium, magnesium, and aluminium; that of lead and copper smelting furnaces contains iron." {
+      
+      label type="domain" value="Metal."
     }
-
   }
-
-  phrase key="Slag furnace" {
-    definition "or , a furnace, or hearth, for extracting lead from slags or poor ore"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form, or form into, a slag; to agglomerate when heated below the fusion point." {
+    }
   }
-
-  phrase key="Slag wool" {
-    definition "mineral wool. See under . Slag \\Slag\\, n. A product of smelting, containing, mostly as silicates, the substances not sought to be produced as matte or metal, and having a lower specific gravity than the latter; -- called also, esp. in iron smelting, . The slag of iron blast furnaces is essentially silicate of calcium, magnesium, and aluminium; that of lead and copper smelting furnaces contains iron. Slag \\Slag\\, v. i. & t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Slagging" {
-    definition "] To form, or form into, a slag; to agglomerate when heated below the fusion point"
-  }
-
 }

@@ -1,24 +1,27 @@
 dictionary-entry headword="Intrusion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*tru\"sion" region="General American"
-
-  etymology "Cf. F. intrusion. See {Intrude}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of intruding, or of forcing in; especially, the forcing (one's self) into a place without right or welcome; encroachment. Why this intrusion? Were not my orders that I should be private? --Addison" {
+  
+  etymology "[Cf. F. intrusion. See Intrude.]"
+  pronunciation respelling="In-tru′sion" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of intruding, or of forcing in; especially, the forcing (one’s self) into a place without right or welcome; encroachment." {
+      
+      example sentence="""
+Why this intrusion?
+ Were not my orders that I should be private?
+""" {
+        citation source="Addison."
+      }
     }
-
-    sense definition="The penetrating of one rock, while in a plastic or metal state, into the cavities of another" {
-      label type="domain" value="Geol"
+    
+    sense definition="The penetrating of one rock, while in a plastic or metal state, into the cavities of another." {
     }
-
-    sense definition="The entry of a stranger, after a particular estate or freehold is determined, before the person who holds in remainder or reversion has taken possession" {
-      label type="domain" value="Law"
+    
+    sense definition="The entry of a stranger, after a particular estate or freehold is determined, before the person who holds in remainder or reversion has taken possession." {
     }
-
-    sense definition="The settlement of a minister over 3 congregation without their consent" {
-      label type="domain" value="Scotch Ch"
+    
+    sense definition="The settlement of a minister over a congregation without their consent." {
     }
-
   }
-
 }

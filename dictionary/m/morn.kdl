@@ -1,15 +1,18 @@
 dictionary-entry headword="Morn" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. morwen, morgen, AS. morgen; akin to D. morgen, OS. morgan, G. morgen, Icel. morginn, morgunn, Sw. morgon, Dan. morgen, Goth. ma['u"
-
+  
+  etymology "[OE. morwen, morgen, AS. morgen; akin to D. morgen, OS. morgan, G. morgen, Icel. morginn, morgunn, Sw. morgon, Dan. morgen, Goth. maúrgins. Cf. Morrow, Morning.]"
+  pronunciation respelling="(môrn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Morn , n. rgins. Cf" {
-      cross-reference type="related term" target="Morrow"
+    
+    sense definition="The first part of the day; the morning; – used chiefly in poetry." {
+      
+      example sentence="""
+From morn
+ To noon he fell, from noon to dewy eve.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Morning" {
-    definition "] The first part of the day; the morning; -- used chiefly in poetry. From morn To noon he fell, from noon to dewy eve. --Milton"
-  }
-
 }

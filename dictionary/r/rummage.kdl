@@ -1,24 +1,59 @@
 dictionary-entry headword="Rummage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rum\"mage" region="General American"
-
-  etymology "His house"
-
-  part-of-speech pos="verb" {
-    sense definition="Rummage , v. i. To search a place narrowly. I have often rummaged for old books in Little Britain and Duck Lane. --Swift. was haunted with a jolly ghost, that . . . . . . rummaged like a rat. --Tennyson. Rummage \\Rum\"mage\\ (?; 48), n. [For roomage, fr. room; hence originally, a making room, a packing away closely. See" {
+  
+  etymology "[For roomage, fr. room; hence originally, a making room, a packing away closely. See Room.]"
+  pronunciation respelling="(?; 48)" language="en" script="Latn"
+  pronunciation respelling="Rum′mage " language="en" script="Latn"
+  pronunciation respelling="Rum′mage" language="en" script="Latn"
+  pronunciation respelling="Rum′mage" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A place or room for the stowage of cargo in a ship; also, the act of stowing cargo; the pulling and moving about of packages incident to close stowage; – formerly written romage." {
     }
-
+    
+    sense definition="A searching carefully by looking into every corner, and by turning things over." {
+      
+      example sentence="He has made such a general rummage and reform in the office of matrimony." {
+        citation source="Walpole."
+      }
+    }
   }
-
-  phrase key="Room" {
-    definition "A place or room for the stowage of cargo in a ship; also, the act of stowing cargo; the pulling and moving about of packages incident to close stowage; -- formerly written romage"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make room in, as a ship, for the cargo; to move about, as packages, ballast, so as to permit close stowage; to stow closely; to pack; – formerly written roomage, and romage." {
+      
+      example sentence="They might bring away a great deal more than they do, if they would take pain in the romaging." {
+        citation source="Hakluyt."
+      }
+    }
+    
+    sense definition="To search or examine thoroughly by looking into every corner, and turning over or removing goods or other things; to examine, as a book, carefully, turning over leaf after leaf." {
+      
+      example sentence="He . . . searcheth his pockets, and taketh his keys, and so rummageth all his closets and trunks." {
+        citation source="Howell."
+      }
+      
+      example sentence="What schoolboy of us has not rummaged his Greek dictionary in vain for a satisfactory account!" {
+        citation source="M. Arnold."
+      }
+    }
   }
-
-  phrase key="Rummage sale" {
-    definition "To make room in, as a ship, for the cargo; to move about, as packages, ballast, so as to permit close stowage; to stow closely; to pack; -- formerly written"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To search a place narrowly." {
+      
+      example sentence="I have often rummaged for old books in Little Britain and Duck Lane." {
+        citation source="Swift."
+      }
+      
+      example sentence="""
+[His house] was haunted with a jolly ghost, that . . .
+ . . . rummaged like a rat.
+""" {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="roomage" {
-    definition "To search or examine thoroughly by looking into every corner, and turning over or removing goods or other things; to examine, as a book, carefully, turning over leaf after leaf. He . . . searcheth his pockets, and taketh his keys, and so rummageth all his closets and trunks. --Howell. What schoolboy of us has not rummaged his Greek dictionary in vain for a satisfactory account! --M. Arnold"
-  }
-
 }

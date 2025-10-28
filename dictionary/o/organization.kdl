@@ -1,23 +1,29 @@
 dictionary-entry headword="Organization" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Or`gan*i*za\"tion" region="General American"
-
-  etymology "Cf. F. organisation."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of organizing; the act of arranging in a systematic way for use or action; as, the organization of an army, or of a deliberative body. --Pickering" {
-      example "The first organization of the general government."
-    }
-
-    sense definition="The state of being organized; also, the relations included in such a state or condition. What is organization but the connection of parts in and for a whole, so that each part is, at once, end and means? --Coleridge" {
-    }
-
-  }
-
+  
+  etymology "[Cf. F. organisation.]"
+  pronunciation respelling="(ôrˊgan-ī-zā′shŭn)" language="en" script="Latn"
+  pronunciation respelling="Orˊgan-i-za′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is organized; an organized existence; an organism; specif. , an arrangement of parts for the performance of the functions necessary to life. The cell may be regarded as the most simple, the most common, and the earliest form of organization. --McKendrick" {
-      label type="domain" value="Biol"
+    
+    sense definition="The act of organizing; the act of arranging in a systematic way for use or action; as, the organization of an army, or of a deliberative body." {
     }
-
+    
+    sense definition="The state of being organized." {
+    }
+    
+    sense definition="That which is organized; an organized existence; an organism" {
+    }
+    
+    sense definition="an arrangement of parts for the performance of the functions necessary to life." {
+      
+      example sentence="The cell may be regarded as the most simple, the most common, and the earliest form of organization." {
+        citation source="McKendrick."
+      }
+      
+      example sentence="What is organization but the connection of parts in and for a whole, so that each part is, at once, end and means?" {
+        citation source="Coleridge."
+      }
+    }
   }
-
 }

@@ -1,25 +1,63 @@
 dictionary-entry headword="Combine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*bine\"" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="To form a union; to agree; to coalesce; to confederate. You with your foes combine, And seem your own destruction to design --Dryden. So sweet did harp and voice combine. --Sir W. Scott" {
+  
+  etymology "[LL. combinare, combinatum; L. com- + binus, pl. bini, two and two, double: cf. F. combiner. See Binary.]"
+  pronunciation respelling="(kŏm-bīn′)" language="en" script="Latn"
+  pronunciation respelling="(kŏm-bīnd′)" language="en" script="Latn"
+  pronunciation respelling="Com-bine′ " language="en" script="Latn"
+  pronunciation respelling="Com-bine′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To unite or join; to link closely together; to bring into harmonious union; to cause or unite so as to form a homogeneous substance, as by chemical union." {
+      
+      example sentence="So fitly them in pairs thou hast combined." {
+        citation source="Milton."
+      }
+      
+      example sentence="Friendship is the cement which really combines mankind." {
+        citation source="Dr. H. More."
+      }
+      
+      example sentence="""
+And all combined, save what thou must combine
+ By holy marriage.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Earthly sounds, though sweet and well combined." {
+        citation source="Cowper."
+      }
     }
-
-    sense definition="To unite by affinity or natural attraction; as, two substances, which will not combine of themselves, may be made to combine by the intervention of a third" {
+    
+    sense definition="To bind; to hold by a moral tie." {
+      
+      example sentence="I am combined by a sacred vow." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="In the game of casino, to play a card which will take two or more cards whose aggregate number of pips equals those of the card played" {
-      label type="domain" value="Card Playing"
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form a union; to agree; to coalesce; to confederate." {
+      
+      example sentence="""
+You with your foes combine,
+ And seem your own destruction to design
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="So sweet did harp and voice combine." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="To unite by affinity or natural attraction; as, two substances, which will not combine of themselves, may be made to combine by the intervention of a third." {
+    }
+    
+    sense definition="In the game of casino, to play a card which will take two or more cards whose aggregate number of pips equals those of the card played." {
+    }
   }
-
-  phrase key="Combining weight" {
-    definition "that proportional weight, usually referred to hydrogen as a standard, and for each element fixed and exact, by which an element unites with another to form a distinct compound. The combining weights either are identical with, or are multiples or submultiples of, the atomic weight. See , under , a. Combine \\Com*bine\"\\, v. t. [LL. combinare, combinatum; L. com- + binus, pl. bini, two and two, double: cf. F. combiner. See"
-  }
-
-  phrase key="Binary" {
-    definition "To unite or join; to link closely together; to bring into harmonious union; to cause or unite so as to form a homogeneous substance, as by chemical union. So fitly them in pairs thou hast combined. --Milton. Friendship is the cement which really combines mankind. --Dr. H. More. And all combined, save what thou must combine By holy marriage. --Shak. Earthly sounds, though sweet and well combined. --Cowper"
-  }
-
 }

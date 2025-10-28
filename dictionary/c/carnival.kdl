@@ -1,15 +1,26 @@
 dictionary-entry headword="Carnival" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Car\"ni*val" region="General American"
-
-  etymology "It. carnevale, prob. for older carnelevale, prop., the putting away of meat; fr. L. caro, carnis, flesh + levare to take away, lift up, fr. levis light."
-
-  part-of-speech pos="adjective" {
-    sense definition="A festival celebrated with merriment and revelry in Roman Gatholic countries during the week before Lent, esp. at Rome and Naples, during a few days (three to ten) before Lent, ending with Shrove Tuesday. The carnival at Venice is everywhere talked of. --Addison" {
+  
+  etymology "[It. carnevale, prob. for older carnelevale, prop., the putting away of meat; fr. L. caro, carnis, flesh + levare to take away, lift up, fr. levis light.]"
+  pronunciation respelling="(kär′nĭ-val)" language="en" script="Latn"
+  pronunciation respelling="Car′ni-val " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A festival celebrated with merriment and revelry in Roman Catholic countries during the week before Lent, esp. at Rome and Naples, during a few days (three to ten) before Lent, ending with Shrove Tuesday." {
+      
+      example sentence="The carnival at Venice is everywhere talked of." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="Any merrymaking, feasting, or masquerading, especially when overstepping the bounds of decorum; a time of riotous excess. --Tennyson. He saw the lean dogs beneath the wall Hold o'er the dead their carnival --Byron" {
+    
+    sense definition="Any merrymaking, feasting, or masquerading, especially when overstepping the bounds of decorum; a time of riotous excess." {
+      
+      example sentence="""
+He saw the lean dogs beneath the wall
+ Hold o’er the dead their carnival
+""" {
+        citation source="Byron."
+      }
     }
-
   }
-
 }

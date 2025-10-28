@@ -1,24 +1,41 @@
 dictionary-entry headword="Victual" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vict\"ual" region="General American"
-
-  etymology "Scot."
-
+  pronunciation respelling="(vĭt′’l)" language="en" script="Latn"
+  pronunciation respelling="(vĭt′’l)" language="en" script="Latn"
+  pronunciation respelling="(vĭt′’ld)" language="en" script="Latn"
+  pronunciation respelling="Vict′ual " language="en" script="Latn"
+  pronunciation respelling="Vict′ual " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Food; -- now used chiefly in the plural. See . --2 Chron. xi. 23. Shak. He was not able to keep that place three days for lack of victual. --Knolles. There came a fair-hair'd youth, that in his hand Bare victual for the movers. --Tennyson. Short allowance of victual. --Longfellow" {
-      cross-reference type="related term" target="Victuals"
+    
+    sense definition="Food; – now used chiefly in the plural. See Victuals." {
+      
+      example sentence="He was not able to keep that place three days for lack of victual." {
+        citation source="Knolles."
+      }
+      
+      example sentence="""
+There came a fair-hair’d youth, that in his hand
+ Bare victual for the mowers.
+""" {
+        citation source="Tennyson."
+      }
+      
+      example sentence="Short allowance of victual." {
+        citation source="Longfellow."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Grain of any kind. --Jamieson. Victual \\Vict\"ual\\, v. t. [imp. & p. p. or" {
-      cross-reference type="related term" target="Victualed"
+    
+    sense definition="Grain of any kind." {
     }
-
   }
-
-  phrase key="Victualled" {
-    definition "p. pr. & vb. n. or .] To supply with provisions for subsistence; to provide with food; to store with sustenance; as, to victual an army; to victual a ship. I must go victual Orleans forthwith. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To supply with provisions for subsistence; to provide with food; to store with sustenance; as, to victual an army; to victual a ship." {
+      
+      example sentence="I must go victual Orleans forthwith." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

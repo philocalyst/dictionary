@@ -1,19 +1,23 @@
 dictionary-entry headword="Reluctant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*luc\"tant" region="General American"
-
-  etymology "L. reluctans, -antis, p. pr. of reluctari. See {Reluct}."
-
-  part-of-speech pos="interjection" {
-    sense definition="Striving against; opposed in desire; unwilling; disinclined; loth. Reluctant, but in vain. --Milton. Reluctant now I touched the trembling string. --Tickell" {
+  
+  etymology "[L. reluctans, -antis, p. pr. of reluctari. See Reluct.]"
+  pronunciation respelling="(-tant)" language="en" script="Latn"
+  pronunciation respelling="Re-luc′tant " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Striving against; opposed in desire; unwilling; disinclined; loth." {
+      
+      example sentence="Reluctant, but in vain." {
+        citation source="Milton."
+      }
+      
+      example sentence="Reluctant now I touched the trembling string." {
+        citation source="Tickell."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Proceeding from an unwilling mind; granted with reluctance; as, reluctant obedience. --Mitford. Syn: Averse; unwilling; loth; disinclined; repugnant; backward; coy. See" {
-      cross-reference type="related term" target="Averse"
+    
+    sense definition="Proceeding from an unwilling mind; granted with reluctance; as, reluctant obedience." {
     }
-
   }
-
 }

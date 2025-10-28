@@ -1,16 +1,42 @@
 dictionary-entry headword="Owe" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Owed}, ({Ought}obs.); p. pr. & vb. n. {Owing}."
-
+  
+  etymology "[OE. owen, awen, aghen, to have, own, have (to do), hence, owe, AS. āgan to have; akin to G. eigen, a., own, Icel. eiga to have, Dan. eie, Sw. äga, Goth. áigan, Skr. īç. √110. Cf. Ought, verb, 2d Own, Fraught.]"
+  pronunciation respelling="(ō)" language="en" script="Latn"
+  pronunciation respelling="(ōd)" language="en" script="Latn"
+  pronunciation respelling="(a̤t)" language="en" script="Latn"
+  pronunciation respelling="(ō′ĭng)" language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="Owe , v. t. [OE. owen, awen,aghen, to have, own, have (to do), hence, owe, AS. [=a]gan to have; akin to G. eigen, a., own, Icel. eiga to have, Dan. eie, Sw. [\"a]ga, Goth. ['a]igan, Skr. ?. ????. Cf. , v., 2d" {
-      cross-reference type="related term" target="Ought"
-      cross-reference type="related term" target="Own"
+    
+    sense definition="To possess; to have, as the rightful owner; to own." {
+      
+      example sentence="""
+Thou dost here usurp
+ The name thou ow’st not.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To have or possess, as something derived or bestowed; to be obliged to ascribe (something to some source); to be indebted or obliged for; as, he owed his wealth to his father; he owed his victory to his lieutenants." {
+      
+      example sentence="O deem thy fall not owed to man's decree." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To have or be under an obligation to restore, pay, or render (something) in return or compensation for something received; to be indebted in the sum of; as, the subject owes allegiance; the fortunate owe assistance to the unfortunate." {
+      
+      example sentence="The one ought five hundred pence, and the other fifty." {
+        citation source="Bible (1551)."
+      }
+      
+      example sentence="A son owes help and honor to his father." {
+        citation source="Holyday."
+      }
+    }
+    
+    sense definition="To have an obligation to (some one) on account of something done or received; to be indebted to; as, to owe the grocer for supplies, or a laborer for services." {
+    }
   }
-
-  phrase key="Fraught" {
-    definition "To possess; to have, as the rightful owner; to own. Thou dost here usurp The name thou ow'st not. --Shak"
-  }
-
 }

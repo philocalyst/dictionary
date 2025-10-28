@@ -1,16 +1,54 @@
 dictionary-entry headword="Truant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tru\"ant" region="General American"
-
-  etymology "Cf. F. truander."
-
-  part-of-speech pos="verb" {
-    sense definition="Truant , v. i. To idle away time; to loiter, or wander; to play the truant. --Shak. By this means they lost their time and truanted on the fundamental grounds of saving knowledge. --Lowell. Truant \\Tru\"ant\\, v. t. To idle away; to waste. [R.] I dare not be the author Of truanting the time. --Ford. Truant \\Tru\"ant\\, n. [F. truand, OF. truant, a vagrant, beggar; of Celtic origin; cf. W. tru, truan, wretched, miserable, truan a wretch, Ir. trogha miserable, Gael. truaghan a poor, distressed, or wretched creature, truagh wretched.] One who stays away from business or any duty; especially, one who stays out of school without leave; an idler; a loiterer; a shirk. --Dryden. I have a truant been to chivalry. --Shak" {
+  
+  etymology "[F. truand, OF. truant, a vagrant, beggar; of Celtic origin; cf. W. tru, truan, wretched, miserable, truan a wretch, Ir. trogha miserable, Gael. truaghan a poor, distressed, or wretched creature, truagh wretched.]"
+  pronunciation respelling="Tru′ant" language="en" script="Latn"
+  pronunciation respelling="Tru′ant" language="en" script="Latn"
+  pronunciation respelling="Tru′ant" language="en" script="Latn"
+  pronunciation respelling="Tru′ant" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who stays away from business or any duty; especially, one who stays out of school without leave; an idler; a loiterer; a shirk." {
+      
+      example sentence="I have a truant been to chivalry." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="To play truant" {
-    definition "to stray away; to loiter; especially, to stay out of school without leave. --Sir T. Browne Truant \\Tru\"ant\\, a. Wandering from business or duty; loitering; idle, and shirking duty; as, a truant boy. While truant Jove, in infant pride, Played barefoot on Olympus' side. --Trumbull"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Wandering from business or duty; loitering; idle, and shirking duty; as, a truant boy." {
+      
+      example sentence="""
+While truant Jove, in infant pride,
+ Played barefoot on Olympus’ side.
+""" {
+        citation source="Trumbull."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To idle away time; to loiter, or wander; to play the truant." {
+      
+      example sentence="By this means they lost their time and truanted on the fundamental grounds of saving knowledge." {
+        citation source="Lowell."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To idle away; to waste." {
+      
+      example sentence="""
+I dare not be the author
+ Of truanting the time.
+""" {
+        citation source="Ford."
+      }
+    }
+  }
 }

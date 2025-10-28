@@ -1,20 +1,40 @@
 dictionary-entry headword="Conceal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*ceal\"" region="General American"
-
-  etymology "imp. & p. p. {Concealed}; p. pr. & vb. n. {Concealing}."
-
-  part-of-speech pos="noun" {
-    sense definition="Declare ye among the nations, . . . publish and conceal not. --Jer. l. 2. He which finds him shall deserve our thanks, . . . He that conceals him, death. --Shak. Syn: To hide; secrete; screen; cover; disguise; dissemble; mask; veil; cloak; screen. Usage:" {
-      cross-reference type="related term" target="To Conceal"
-      cross-reference type="related term" target="Hide"
-      cross-reference type="related term" target="Disguise"
-      cross-reference type="related term" target="Dissemble"
+  
+  etymology "[OF. conceler, L. concelare; con- + celareto hide; akin to AS. helan, G. hehlen, E. hele (to cover), helmet. See Hell, Helmet.]"
+  pronunciation respelling="(kŏn-sēl′)" language="en" script="Latn"
+  pronunciation respelling="(kŏn-sēld′)" language="en" script="Latn"
+  pronunciation respelling="Con-ceal′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To hide or withdraw from observation; to cover; to cover or keep from sight; to prevent the discovery of; to withhold knowledge of." {
+      
+      example sentence="It is the glory of God to conceal a thing." {
+        citation source="Prov. xxv. 2."
+      }
+      
+      example sentence="Declare ye among the nations, . . . publish and conceal not." {
+        citation source="Jer. l. 2."
+      }
+      
+      example sentence="""
+He which finds him shall deserve our thanks, . . . 
+ He that conceals him, death.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Bur double griefs afflict concealing hearts." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Both dissemble deeply their affections." {
+        citation source="Shak."
+      }
+      
+      example sentence="We have in these words a primary sense, which reveals a future state, and a secondary sense, which hides and secretes it." {
+        citation source="Warburton."
+      }
     }
-
   }
-
-  phrase key="Secrete" {
-    definition "To disguise or dissemble is to conceal by assuming some false appearance. To secrete is to hide in some place of secrecy. A man may conceal facts, disguise his sentiments, dissemble his feelings, secrete stolen goods. Bur double griefs afflict concealing hearts. --Spenser. Both dissemble deeply their affections. --Shak. We have in these words a primary sense, which reveals a future state, and a secondary sense, which hides and secretes it. --Warburton"
-  }
-
 }

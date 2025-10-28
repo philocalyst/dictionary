@@ -1,27 +1,43 @@
 dictionary-entry headword="Suggest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sug*gest\"" region="General American"
-
-  etymology "imp. & p. p. {Suggested}; p. pr. & vb. n. {Suggesting}."
-
-  part-of-speech pos="noun" {
-    sense definition="To introduce indirectly to the thoughts; to cause to be thought of, usually by the agency of other objects. Some ideas . . . are suggested to the mind by all the ways of sensation and reflection. --Locke" {
+  
+  etymology "[L. suggestus, p. p. of suggerere to put under, furnish, suggest; sub under + gerere to carry, to bring. See Jest.]"
+  pronunciation respelling="Sug-gest′" language="en" script="Latn"
+  pronunciation respelling="Sug-gest′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To introduce indirectly to the thoughts; to cause to be thought of, usually by the agency of other objects." {
+      
+      example sentence="Some ideas . . . are suggested to the mind by all the ways of sensation and reflection." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="To seduce; to prompt to evil; to tempt. [Obs.] Knowing that tender youth is soon suggested. --Shak" {
+    
+    sense definition="To propose with difference or modesty; to hint; to intimate; as, to suggest a difficulty." {
     }
-
+    
+    sense definition="To seduce; to prompt to evil; to tempt." {
+      
+      example sentence="Knowing that tender youth is soon suggested." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To inform secretly." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To propose with difference or modesty; to hint; to intimate; as, to suggest a difficulty" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make suggestions; to tempt." {
+      
+      example sentence="""
+And ever weaker grows through acted crime,
+ Or seeming-genial, venial fault,
+ Recurring and suggesting still.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To inform secretly. [Obs.] Syn: To hint; allude to; refer to; insinuate. Suggest \\Sug*gest\"\\, v. i. To make suggestions; to tempt. [Obs.] And ever weaker grows through acted crime, Or seeming-genial, venial fault, Recurring and suggesting still. --Tennyson" {
-    }
-
-  }
-
 }

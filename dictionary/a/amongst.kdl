@@ -1,15 +1,46 @@
 dictionary-entry headword="Amongst" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*mong\"" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Among , Amongst \\A*mongst\"\\, prep. [OE. amongist, amonges, amonge, among, AS. onmang, ongemang, gemang, in a crowd or mixture. For the ending -st see . See" {
-      cross-reference type="related term" target="Amidst"
+  
+  etymology "[OE. amongist, amonges, amonge, among, AS. onmang, ongemang, gemang, in a crowd or mixture. For the ending -st see Amidst. See Mingle.]"
+  pronunciation respelling="A-mong′" language="en" script="Latn"
+  pronunciation respelling="A-mongst′" language="en" script="Latn"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="Mixed or mingled; surrounded by." {
+      
+      example sentence="""
+They heard,
+ And from his presence hid themselves among
+ The thickest trees.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Conjoined, or associated with, or making part of the number of; in the number or class of." {
+      
+      example sentence="Blessed art thou among women." {
+        citation source="Luke i. 28."
+      }
+    }
+    
+    sense definition="Expressing a relation of dispersion, distribution, etc.; also, a relation of reciprocal action." {
+      
+      example sentence="What news among the merchants?" {
+        citation source="Shak."
+      }
+      
+      example sentence="Human sacrifices were practiced among them." {
+        citation source="Hume."
+      }
+      
+      example sentence="Divide that gold amongst you." {
+        citation source="Marlowe."
+      }
+      
+      example sentence="Whether they quarreled among themselves, or with their neighbors." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Mingle" {
-    definition "Mixed or mingled; surrounded by. They heard, And from his presence hid themselves among The thickest trees. --Milton"
-  }
-
 }

@@ -1,25 +1,56 @@
 dictionary-entry headword="Prune" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Prune , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pruned"
+  
+  etymology "[OE. proine, probably fr. F. provigner to lay down vine stocks for propagation; hence, probably, the meaning, to cut away superfluous shoots. See Provine.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lop or cut off the superfluous parts, branches, or shoots of; to clear of useless material; to shape or smooth by trimming; to trim: as, to prune trees; to prune an essay." {
+      
+      example sentence="Taking into consideration how they [laws] are to be pruned and reformed." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+Our delightful task
+ To prune these growing plants, and tend these flowers.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To cut off or cut out, as useless parts." {
+      
+      example sentence="Horace will our superfluous branches prune." {
+        citation source="Waller."
+      }
+    }
+    
+    sense definition="To preen; to prepare; to dress." {
+      
+      example sentence="""
+His royal bird
+ Prunes the immortal wing and cloys his beak.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Pruning" {
-    definition "To lop or cut off the superfluous parts, branches, or shoots of; to clear of useless material; to shape or smooth by trimming; to trim: as, to prune trees; to prune an essay. --Thackeray. Taking into consideration how they [laws] are to be pruned and reformed. --Bacon. Our delightful task To prune these growing plants, and tend these flowers. --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To dress; to prink; -used humorously or in contempt." {
+    }
   }
-
-  phrase key="German prune" {
-    definition "a large dark purple plum, of oval shape, often one-sided. It is much used for preserving, either dried or in sirup"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A plum; esp., a dried plum, used in cookery; as, French or Turkish prunes; California prunes." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Prune tree" {
-    definition "A tree of the genus (), which produces prunes. (b) The West Indian tree"
-  }
-
-  phrase key="South African prune" {
-    definition "the edible fruit of a sapindaceous tree ()"
-  }
-
 }

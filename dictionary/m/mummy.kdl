@@ -1,27 +1,37 @@
 dictionary-entry headword="Mummy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mum\"my" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Mummy , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Mummied"
+  
+  etymology "[F. momie; cf. Sp. & Pg. momia, It. mummia; all fr. Per. mūmiyā, fr. mūm wax.]"
+  pronunciation respelling="(mŭm′my̆)" language="en" script="Latn"
+  pronunciation respelling="(mŭm′mĭz)" language="en" script="Latn"
+  pronunciation respelling="Mum′my " language="en" script="Latn"
+  pronunciation respelling="Mum′my" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A dead body embalmed and dried after the manner of the ancient Egyptians; also, a body preserved, by any means, in a dry state, from the process of putrefaction." {
     }
-
+    
+    sense definition="Dried flesh of a mummy." {
+    }
+    
+    sense definition="A gummy liquor that exudes from embalmed flesh when heated; – formerly supposed to have magical and medicinal properties." {
+    }
+    
+    sense definition="A brown color obtained from bitumen. See Mummy brown (below)." {
+    }
+    
+    sense definition="A sort of wax used in grafting, etc." {
+    }
+    
+    sense definition="One whose affections and energies are withered." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Mummying" {
-    definition "A dead body embalmed and dried after the manner of the ancient Egyptians; also, a body preserved, by any means, in a dry state, from the process of putrefaction. --Bacon"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To embalm; to mummify." {
+    }
   }
-
-  phrase key="Mummy brown" {
-    definition "a brown color, nearly intermediate in tint between burnt umber and raw umber. A pigment of this color is prepared from bitumen, etc., obtained from Egyptian tombs"
-  }
-
-  phrase key="Mummy wheat" {
-    definition "wheat found in the ancient mummy cases of Egypt. No botanist now believes that genuine mummy wheat has been made to germinate in modern times"
-  }
-
-  phrase key="To beat to a mummy" {
-    definition "to beat to a senseless mass; to beat soundly"
-  }
-
 }

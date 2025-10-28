@@ -1,14 +1,28 @@
 dictionary-entry headword="Warder" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ward\"er" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="One who wards or keeps; a keeper; a guard. --Dryden" {
-      example "The warders of the gate."
+  pronunciation respelling="Ward′er" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who wards or keeps; a keeper; a guard." {
     }
-
-    sense definition="A truncheon or staff carried by a king or a commander in chief, and used in signaling his will. When, lo! the king suddenly changed his mind, Casts down his warder to arrest them there. --Daniel. Wafting his warder thrice about his head, He cast it up with his auspicious hand, Which was the signal, through the English spread, This they should charge. --Drayton" {
+    
+    sense definition="A truncheon or staff carried by a king or a commander in chief, and used in signaling his will." {
+      
+      example sentence="""
+When, lo! the king suddenly changed his mind,
+ Casts down his warder to arrest them there.
+""" {
+        citation source="Daniel."
+      }
+      
+      example sentence="""
+Wafting his warder thrice about his head,
+ He cast it up with his auspicious hand,
+ Which was the signal, through the English spread,
+ This they should charge.
+""" {
+        citation source="Drayton."
+      }
     }
-
   }
-
 }

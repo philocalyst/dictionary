@@ -1,20 +1,28 @@
 dictionary-entry headword="Mercenary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mer\"ce*na*ry" region="General American"
-
-  etymology "OE. mercenarie, F. mercenaire, fr. L. mercenarius, fr. merces wages, reward. See {Mercy}."
-
+  
+  etymology "[OE. mercenarie, F. mercenaire, fr. L. mercenarius, fr. merces wages, reward. See Mercy.]"
+  pronunciation respelling="Mer′ce-na-ry" language="en" script="Latn"
+  pronunciation respelling="Mer′ce-na-ry" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Acting for reward; serving for pay; paid; hired; hireling; venal; as, mercenary soldiers." {
+    }
+    
+    sense definition="Moved primarily by considerations of pay or profit; greedy of gain; sordid; selfish." {
+      
+      example sentence="""
+For God forbid I should my papers blot
+ With mercenary lines, with servile pen.
+""" {
+        citation source="Daniel."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Acting for reward; serving for pay; paid; hired; hireling; venal; as, mercenary soldiers" {
+    
+    sense definition="One who is hired; a hireling; especially, a soldier hired into foreign service." {
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Hence: Moved by considerations of pay or profit; greedy of gain; sordid; selfish. --Shak. For God forbid I should my papers blot With mercenary lines, with servile pen. --Daniel. Syn: See . Mercenary \\Mer\"ce*na*ry\\, n.; pl. . One who is hired; a hireling; especially, a soldier hired into foreign service. --Milman" {
-      cross-reference type="related term" target="Venal"
-      cross-reference type="related term" target="Mercenaries"
-    }
-
-  }
-
 }

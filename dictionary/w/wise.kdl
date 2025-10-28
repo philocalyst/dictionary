@@ -1,28 +1,25 @@
-dictionary-entry headword="Wise" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Wiser}; superl. {Wisest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Wise , a. [OE. wis, AS. w[=i]s; akin to OS. & OFries. w[=i]s, D. wijs, G. weise, OHG. w[=i]s, w[=i]si, Icel. v[=i]ss, Sw. vis, Dan. viis, Goth. weis; akin to wit, v. i. See , v., and cf" {
-      cross-reference type="related term" target="Wit"
+dictionary-entry headword="wise" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. wise, AS. wīse; akin to OS. wīsa, OFries. wīs, D. wijs, wijze, OHG. wīsa, G. weise, Sw. vis, Dan. viis, Icel. öðruvīs otherwise; from the root of E. wit; hence, originally, knowledge, skill. See Wit, verb, and cf. Guise.]"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Way of being or acting; manner; mode; fashion." {
+      
+      example sentence="To love her in my beste wyse." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="This song she sings in most commanding wise." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="""
+Let not these blessings then, sent from above,
+ Abused be, or spilt in profane wise.
+""" {
+        citation source="Fairfax."
+      }
     }
-
   }
-
-  phrase key="Righteous" {
-    definition "Having knowledge; knowing; enlightened; of extensive information; erudite; learned. They are wise to do evil, but to do good they have no knowledge. --Jer. iv. 22"
-  }
-
-  phrase key="To make it wise" {
-    definition "to make it a matter of deliberation. --Chaucer"
-    example "We thought it was not worth to make it wise."
-  }
-
-  phrase key="Wise in years" {
-    definition "old enough to be wise; wise from age and experience; hence, aged; old. A very grave, state bachelor, my dainty one; He's wise in years, and of a temperate warmth. --Ford. You are too wise in years, too full of counsel, For my green experience. --Ford. Wise \\Wise\\, a. [OE. wise, AS. w[=i]se; akin to OS. w[=i]sa, OFries. w[=i]s, D. wijs, wijze, OHG. w[=i]sa, G. weise, Sw. vis, Dan. viis, Icel. [\"o]?ruv[=i]s otherwise; from the root of E. wit; hence, originally, knowledge, skill. See , v., and cf. .] Way of being or acting; manner; mode; fashion. --Spenser. To love her in my beste wyse. --Chaucer. This song she sings in most commanding wise. --Sir P. Sidney. Let not these blessings then, sent from above, Abused be, or spilt in profane wise. --Fairfax. Note: This word is nearly obsolete, except in such phrases as in any wise, in no wise, on this wise, etc. --Ps. xxxvii. 8. --Matt. x. 42. --Num. vi. 23. Note: Wise is often used as a suffix in composition, as in likewise, nowise, lengthwise, etc., in which words -ways is often substituted with the same sense; as, noways, lengthways, etc"
-    example "All armed in complete wise."
-    example "Fret not thyself in any wise to do evil."
-    example "He shall in no wise lose his reward."
-    example "On this wise ye shall bless the children of Israel."
-  }
-
 }

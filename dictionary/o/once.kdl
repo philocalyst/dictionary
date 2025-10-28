@@ -1,39 +1,51 @@
 dictionary-entry headword="Once" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. ones, anes, an adverbial form fr. one, on, an, one. See {One-}, {-Wards}."
-
+  
+  etymology "[OE. ones, anes, an adverbial form fr. one, on, an, one. See One-, -Wards.]"
+  pronunciation respelling="(ŏns)" language="en" script="Latn"
+  pronunciation respelling="(wŭns)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="By limitation to the number one; for one time; not twice nor any number of times more than one. Ye shall . . . go round about the city once. --Josh. vi. 3. Trees that bear mast are fruitful but once in two years. --Bacon" {
+    
+    sense definition="The ounce." {
     }
-
-    sense definition="At some one period of time; -- used indefinitely. My soul had once some foolish fondness for thee. --Addison. That court which we shall once govern. --Bp. Hall" {
-    }
-
-    sense definition="At any one time; -- often nearly equivalent to ever, if ever, or whenever; as, once kindled, it may not be quenched. Wilt thou not be made clean? When shall it once be? --Jer. xiii" {
-    }
-
-    sense definition="Ounce , n. (Zo[\"o]l.) A feline quadruped () resembling the leopard in size, and somewhat in color, but it has longer and thicker fur, which forms a short mane on the back. The ounce is pale yellowish gray, with irregular dark spots on the neck and limbs, and dark rings on the body. It inhabits the lofty mountain ranges of Asia. Called also" {
-      cross-reference type="related term" target="Felis irbis, or uncia"
-      cross-reference type="related term" target="once"
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To be once in doubt Is once to be resolved. --Shak. Note: Once is used as a noun when preceded by this or that; as, this once, that once. It is also sometimes used elliptically, like an adjective, for once-existing. --J. N. Pomeroy" {
-      example "The once province of Britain."
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="For one time; by limitation to the number one; not twice nor any number of times more than one." {
+      
+      example sentence="Ye shall . . . go round about the city once." {
+        citation source="Josh. vi. 3."
+      }
+      
+      example sentence="Trees that bear mast are fruitful but once in two years." {
+        citation source="Bacon."
+      }
     }
-
+    
+    sense definition="At some one period of time; – used indefinitely." {
+      
+      example sentence="My soul had once some foolish fondness for thee." {
+        citation source="Addison."
+      }
+      
+      example sentence="That court which we shall once govern." {
+        citation source="Bp. Hall."
+      }
+    }
+    
+    sense definition="At any one time; – often nearly equivalent to ever, if ever, or whenever; as, once kindled, it may not be quenched." {
+      
+      example sentence="Wilt thou not be made clean? When shall it once be?" {
+        citation source="Jer. xiii. 27."
+      }
+      
+      example sentence="""
+To be once in doubt
+ Is once to be resolved.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="At once" {
-    definition "At the same point of time; immediately; without delay. --Shak. --Jeffrey. (b) At one and the same time; simultaneously; in one body; as, they all moved at once"
-    example "Stand not upon the order of your going, but go at once."
-    example "I . . . withdrew at once and altogether."
-  }
-
-  phrase key="Once and again" {
-    definition "once and once more; repeatedly. --Milton"
-    example "A dove sent forth once and again, to spy."
-  }
-
 }

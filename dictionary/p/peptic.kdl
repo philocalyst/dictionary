@@ -1,28 +1,39 @@
 dictionary-entry headword="Peptic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pep\"tic" region="General American"
-
-  etymology "L. pepticus, Gr. ?. See {Pepsin}."
-
-  part-of-speech pos="noun" {
-    sense definition="An agent that promotes digestion" {
-    }
-
-    sense definition="Relating to digestion; promoting digestion; digestive; as, peptic sauces" {
-    }
-
-  }
-
+  
+  etymology "[L. pepticus, Gr. πεπτικός. See Pepsin.]"
+  pronunciation respelling="(pĕp′tĭk)" language="en" script="Latn"
+  pronunciation respelling="Pep′tic " language="en" script="Latn"
+  pronunciation respelling="Pep′tic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="pl. The digestive organs. Is there some magic in the place, Or do my peptics differ? --Tennyson. Peptic \\Pep\"tic\\, a" {
+    
+    sense definition="Relating to digestion; promoting digestion; digestive; as, peptic sauces." {
     }
-
-    sense definition="Able to digest. [R.] Tolerably nutritive for a mind as yet so peptic. --Carlyle" {
+    
+    sense definition="Able to digest." {
+      
+      example sentence="Tolerably nutritive for a mind as yet so peptic." {
+        citation source="Carlyle."
+      }
     }
-
-    sense definition="Pertaining to pepsin; resembling pepsin in its power of digesting or dissolving albuminous matter; containing or yielding pepsin, or a body of like properties; as, the peptic glands" {
-      label type="domain" value="Physiol. Chem"
+    
+    sense definition="Pertaining to pepsin; resembling pepsin in its power of digesting or dissolving albuminous matter; containing or yielding pepsin, or a body of like properties; as, the peptic glands." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An agent that promotes digestion." {
+    }
+    
+    sense definition="The digestive organs." {
+      
+      example sentence="""
+Is there some magic in the place,
+ Or do my peptics differ?
+""" {
+        citation source="Tennyson."
+      }
+    }
+  }
 }

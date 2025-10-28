@@ -1,106 +1,121 @@
 dictionary-entry headword="Wave" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To play loosely; to move like a wave, one way and the other; to float; to flutter; to undulate. His purple robes waved careless to the winds. --Trumbull. Where the flags of three nations has successively waved. --Hawthorne" {
+  
+  etymology "[OE. waven, AS. wafian to waver, to hesitate, to wonder; akin to wæfre wavering, restless, MHG. wabern to be in motion, Icel. vafra to hover about; cf. Icel. vāfa to vibrate. Cf. Waft, Waver.]"
+  pronunciation respelling="(wāv)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="See Waive." {
     }
-
-    sense definition="To be moved to and fro as a signal. --B. Jonson" {
-    }
-
-    sense definition="An advancing ridge or swell on the surface of a liquid, as of the sea, resulting from the oscillatory motion of the particles composing it when disturbed by any force their position of rest; an undulation. The wave behind impels the wave before. --Pope" {
-    }
-
-    sense definition="A vibration propagated from particle to particle through a body or elastic medium, as in the transmission of sound; an assemblage of vibrating molecules in all phases of a vibration, with no phase repeated; a wave of vibration; an undulation. See" {
-      label type="domain" value="Physics"
-      cross-reference type="related term" target="Undulation"
-    }
-
-    sense definition="Water; a body of water. [Poetic] --Sir W. Scott. Build a ship to save thee from the flood, I 'll furnish thee with fresh wave, bread, and wine. --Chapman" {
-      example "Deep drank Lord Marmion of the wave."
-    }
-
-    sense definition="A waving or undulating motion; a signal made with the hand, a flag, etc" {
-    }
-
-    sense definition="Fig.: A swelling or excitement of thought, feeling, or energy; a tide; as, waves of enthusiasm" {
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To fluctuate; to waver; to be in an unsettled state; to vacillate. [Obs.] He waved indifferently 'twixt doing them neither good nor harm. --Shak. Wave \\Wave\\, n. [From , v.; not the same word as OE. wawe, waghe, a wave, which is akin to E. wag to move. [root]136. See , v. i.]" {
-      cross-reference type="related term" target="Wave"
-      cross-reference type="related term" target="Wave"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To play loosely; to move like a wave, one way and the other; to float; to flutter; to undulate." {
+      
+      example sentence="His purple robes waved careless to the winds." {
+        citation source="Trumbull."
+      }
+      
+      example sentence="Where the flags of three nations has successively waved." {
+        citation source="Hawthorne."
+      }
     }
-
-    sense definition="The undulating line or streak of luster on cloth watered, or calendered, or on damask steel" {
+    
+    sense definition="To be moved to and fro as a signal." {
     }
-
+    
+    sense definition="To fluctuate; to waver; to be in an unsettled state; to vacillate." {
+      
+      example sentence="He waved indifferently ’twixt doing them neither good nor harm." {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Unevenness; inequality of surface. --Sir I. Newton" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To move one way and the other; to brandish." {
     }
-
+    
+    sense definition="To raise into inequalities of surface; to give an undulating form a surface to." {
+      
+      example sentence="Horns whelked and waved like the enridged sea." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To move like a wave, or by floating; to waft." {
+    }
+    
+    sense definition="To call attention to, or give a direction or command to, by a waving motion, as of the hand; to signify by waving; to beckon; to signal; to indicate." {
+      
+      example sentence="""
+Look, with what courteous action
+ It waves you to a more removed ground.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+She spoke, and bowing waved
+ Dismissal.
+""" {
+        citation source="Tennyson."
+      }
+    }
   }
-
+  
   part-of-speech pos="verb" {
-    sense definition="Waive , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Waived"
+    
+    sense definition="An advancing ridge or swell on the surface of a liquid, as of the sea, resulting from the oscillatory motion of the particles composing it when disturbed by any force their position of rest; an undulation." {
+      
+      example sentence="The wave behind impels the wave before." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="A vibration propagated from particle to particle through a body or elastic medium, as in the transmission of sound; an assemblage of vibrating molecules in all phases of a vibration, with no phase repeated; a wave of vibration; an undulation. See Undulation." {
+    }
+    
+    sense definition="Water; a body of water." {
+      
+      example sentence="""
+Build a ship to save thee from the flood,
+ I 'll furnish thee with fresh wave, bread, and wine.
+""" {
+        citation source="Chapman."
+      }
+    }
+    
+    sense definition="Unevenness; inequality of surface." {
+    }
+    
+    sense definition="A waving or undulating motion; a signal made with the hand, a flag, etc." {
+    }
+    
+    sense definition="The undulating line or streak of luster on cloth watered, or calendered, or on damask steel." {
+    }
+    
+    sense definition="Something resembling or likened to a water wave, as in rising unusually high, in being of unusual extent, or in progressive motion; a swelling or excitement, as of feeling or energy; a tide; flood; period of intensity, usual activity, or the like; as, a wave of enthusiasm; waves of applause." {
+      
+      label type="domain" value="Physics"
+      
+      label type="domain" value="Physics"
+      
+      label type="domain" value="Shipbuilding"
+      
+      label type="domain" value="Shipbuilding"
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Physics"
+      
+      label type="domain" value="Physics"
+      
+      label type="domain" value="Geom."
+      
+      label type="domain" value="Physics"
+    }
   }
-
-  phrase key="Wave front" {
-    definition "the surface of initial displacement of the particles in a medium, as a wave of vibration advances"
-  }
-
-  phrase key="Wave length" {
-    definition "the space, reckoned in the direction of propagation, occupied by a complete wave or undulation, as of light, sound, etc.; the distance from a point or phase in a wave to the nearest point at which the same phase occurs"
-  }
-
-  phrase key="Wave line" {
-    definition "a line of a vessel's hull, shaped in accordance with the wave-line system"
-  }
-
-  phrase key="Wave-line system" {
-    definition "a system or theory of designing the lines of a vessel, which takes into consideration the length and shape of a wave which travels at a certain speed"
-  }
-
-  phrase key="Wave loaf" {
-    definition "a loaf for a wave offering. --Lev. viii. 27"
-  }
-
-  phrase key="Wave moth" {
-    definition "any one of numerous species of small geometrid moths belonging to and allied genera; -- so called from the wavelike color markings on the wings"
-  }
-
-  phrase key="Wave offering" {
-    definition "an offering made in the Jewish services by waving the object, as a loaf of bread, toward the four cardinal points. --Num. xviii. 11"
-  }
-
-  phrase key="Wave of vibration" {
-    definition "a wave which consists in, or is occasioned by, the production and transmission of a vibratory state from particle to particle through a body"
-  }
-
-  phrase key="Wave surface" {
-    definition "A surface of simultaneous and equal displacement of the particles composing a wave of vibration. (b) A mathematical surface of the fourth order which, upon certain hypotheses, is the locus of a wave surface of light in the interior of crystals. It is used in explaining the phenomena of double refraction. See under"
-  }
-
-  phrase key="Wave theory" {
-    definition "See , under"
-  }
-
-  phrase key="Undulatory" {
-    definition "To move one way and the other; to brandish. --Dryden"
-    example "neas] waved his fatal sword."
-  }
-
-  phrase key="Waiving" {
-    definition "] [OE. waiven, weiven, to set aside, remove, OF. weyver, quesver, to waive, of Scand. origin; cf. Icel. veifa to wave, to vibrate, akin to Skr. vip to tremble. Cf"
-  }
-
-  phrase key="Vibrate" {
-    definition "To relinquish; to give up claim to; not to insist on or claim; to refuse; to forego. He waiveth milk, and flesh, and all. --Chaucer. We absolutely do renounce or waive our own opinions, absolutely yielding to the direction of others. --Barrow"
-  }
-
 }

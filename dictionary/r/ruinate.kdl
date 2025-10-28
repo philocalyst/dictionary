@@ -1,18 +1,50 @@
 dictionary-entry headword="Ruinate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ru\"in*ate" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="interjection" {
-    sense definition="To demolish; to subvert; to destroy; to reduce to poverty; to ruin. I will not ruinate my f?ther's house. --Shak. Ruinating thereby the health of their bodies. --Burton" {
+  
+  etymology "[LL. ruinatus, p. p. of ruinare to ruin. See Ruin.]"
+  pronunciation respelling="Ru′in-ate" language="en" script="Latn"
+  pronunciation respelling="Ru′in-ate" language="en" script="Latn"
+  pronunciation respelling="Ru′in-ate" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To demolish; to subvert; to destroy; to reduce to poverty; to ruin." {
+      
+      example sentence="I will not ruinate my father’s house." {
+        citation source="Shak."
+      }
+      
+      example sentence="Ruinating thereby the health of their bodies." {
+        citation source="Burton."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To cause to fall; to cast down. On the other side they saw that perilous rock Threatening itself on them to ruinate. --Spenser" {
+    
+    sense definition="To cause to fall; to cast down." {
+      
+      example sentence="""
+On the other side they saw that perilous rock
+ Threatening itself on them to ruinate.
+""" {
+        citation source="Spenser."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fall; to tumble." {
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Involved in ruin; ruined." {
+      
+      example sentence="""
+My brother Edward lives in pomp and state,
+ I in a mansion here all ruinate.
+""" {
+        citation source="J. Webster."
+      }
+    }
+  }
 }

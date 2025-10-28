@@ -1,67 +1,98 @@
 dictionary-entry headword="Spot" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. Scot. & D. spat, Dan. spette, Sw. spott spittle, slaver; from the root of E. spit. See {Spit} to eject from the mouth, and cf. {Spatter}."
-
+  
+  etymology "[Cf. Scot. & D. spat, Dan. spette, Sw. spott spittle, slaver; from the root of E. spit. See Spit to eject from the mouth, and cf. Spatter.]"
+  pronunciation respelling="(spŏt)" language="en" script="Latn"
+  pronunciation respelling="(spŏt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mark on a substance or body made by foreign matter; a blot; a place discolored." {
+      
+      example sentence="Out, damned spot! Out, I say!" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A stain on character or reputation; something that soils purity; disgrace; reproach; fault; blemish." {
+      
+      example sentence="Yet Chloe, sure, was formed without a spot." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A small part of a different color from the main part, or from the ground upon which it is; as, the spots of a leopard; the spots on a playing card." {
+    }
+    
+    sense definition="A small extent of space; a place; any particular place." {
+      
+      example sentence="That spot to which I point is Paradise." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+“A jolly place,” said he, “in times of old!
+ But something ails it now: the spot is cursed.”
+""" {
+        citation source="Wordsworth."
+      }
+    }
+    
+    sense definition="A variety of the common domestic pigeon, so called from a spot on its head just above its beak." {
+    }
+    
+    sense definition="A sciaenoid food fish (Liostomus xanthurus) of the Atlantic coast of the United States. It has a black spot behind the shoulders and fifteen oblique dark bars on the sides. Called also goody, Lafayette, masooka, and old wife." {
+    }
+    
+    sense definition="The southern redfish, or red horse, which has a spot on each side at the base of the tail. See Redfish." {
+    }
+    
+    sense definition="Commodities, as merchandise and cotton, sold for immediate delivery." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Microscopy"
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Astron."
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make visible marks upon with some foreign matter; to discolor in or with spots; to stain; to cover with spots or figures; as, to spot a garment; to spot paper." {
+    }
+    
+    sense definition="To mark or note so as to insure recognition; to recognize; to detect; as, to spot a criminal." {
+    }
+    
+    sense definition="To stain; to blemish; to taint; to disgrace; to tarnish, as reputation; to asperse." {
+      
+      example sentence="My virgin life no spotted thoughts shall stain." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="""
+If ever I shall close these eyes but once,
+ May I live spotted for my perjury.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become stained with spots." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A mark on a substance or body made by foreign matter; a blot; a place discolored. Out, damned spot! Out, I say! --Shak" {
+    
+    sense definition="Lit., being on the spot, or place;" {
     }
-
-    sense definition="A stain on character or reputation; something that soils purity; disgrace; reproach; fault; blemish. Yet Chloe, sure, was formed without a spot. --Pope" {
+    
+    sense definition="on hand for immediate delivery after sale; – said of commodities; as, spot wheat." {
     }
-
-    sense definition="A small part of a different color from the main part, or from the ground upon which it is; as, the spots of a leopard; the spots on a playing card" {
-    }
-
-    sense definition="A small extent of space; a place; any particular place. --Otway. That spot to which I point is Paradise. --Milton. said he, --Wordsworth" {
-      example "Fixed to one spot."
-      example "A jolly place,"
-      example "in times of old! But something ails it now: the spot is cursed."
-    }
-
-    sense definition="(Zo[\"o]l.) A variety of the common domestic pigeon, so called from a spot on its head just above its beak" {
-    }
-
-    sense definition="(Zo[\"o]l.) A sci[ae]noid food fish () of the Atlantic coast of the United States. It has a black spot behind the shoulders and fifteen oblique dark bars on the sides. Called also" {
-      cross-reference type="related term" target="Liostomus xanthurus"
-      cross-reference type="related term" target="goody"
-      cross-reference type="related term" target="Lafayette"
-    }
-
   }
-
-  phrase key="masooka" {
-    definition "pl. Commodities, as merchandise and cotton, sold for immediate delivery"
-  }
-
-  phrase key="Crescent spot" {
-    definition "any butterfly of the family"
-  }
-
-  phrase key="Melit[ae]id[ae]" {
-    definition "having crescent-shaped white spots along the margins of the red or brown wings"
-  }
-
-  phrase key="Spot lens" {
-    definition "a condensing lens in which the light is confined to an annular pencil by means of a small, round diaphragm (the spot), and used in dark-field ilumination; -- called also"
-  }
-
-  phrase key="Spot rump" {
-    definition "the Hudsonian godwit ()"
-  }
-
-  phrase key="Spots on the sun" {
-    definition "See , ander"
-  }
-
-  phrase key="On" {
-    definition "or , , immediately; before moving; without changing place. It was determined upon the spot. --Swift. Syn: Stain; flaw; speck; blot; disgrace; reproach; fault; blemish; place; site; locality. Spot \\Spot\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Spotting" {
-    definition "To make visible marks upon with some foreign matter; to discolor in or with spots; to stain; to cover with spots or figures; as, to spot a garnment; to spot paper"
-  }
-
-  phrase key="To spot timber" {
-    definition "to cut or chip it, in preparation for hewing"
-  }
-
 }

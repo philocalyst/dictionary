@@ -1,15 +1,45 @@
 dictionary-entry headword="Dishonor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*hon\"or" region="General American"
-
+  
+  etymology "[OE. deshonour, dishonour, OF. deshonor, deshonur, F. déshonneur; pref. des- (L. dis-) + honor, honur, F. honneur, fr. L. honor. See Honor.]"
+  pronunciation respelling="(dĭs-ŏn′ẽr or dĭz-ŏn′ẽr)" language="en" script="Latn"
+  pronunciation respelling="(dĭs-ŏn′ẽr or dĭz-ŏn′ẽr)" language="en" script="Latn"
+  pronunciation respelling="(dĭs-ŏn′ẽrd or dĭz-ŏn′ẽrd)" language="en" script="Latn"
+  pronunciation respelling="Dis-hon′or " language="en" script="Latn"
+  pronunciation respelling="Dis-hon′or " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dishonor (ds*[o^]n\"[~e]r or d[i^]z-), n. [OE. deshonour, dishonour, OF. deshonor, deshonur, F. d['e]shonneur; pref. des- (L. dis-) + honor, honur, F. honneur, fr. L. honor. See .] [Written also" {
-      cross-reference type="related term" target="Honor"
+    
+    sense definition="Lack of honor; disgrace; ignominy; shame; reproach." {
+      
+      example sentence="It was not meet for us to see the king’s dishonor." {
+        citation source="Ezra iv. 14."
+      }
+      
+      example sentence="His honor rooted in dishonor stood." {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="The nonpayment or nonacceptance of commercial paper by the party on whom it is drawn." {
+    }
   }
-
-  phrase key="dishonour" {
-    definition "Lack of honor; disgrace; ignominy; shame; reproach. It was not meet for us to see the king's dishonor. --Ezra iv. 14. His honor rooted in dishonor stood. --Tennyson"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To deprive of honor; to disgrace; to bring reproach or shame on; to treat with indignity, or as unworthy in the sight of others; to stain the character of; to lessen the reputation of; as, the duelist dishonors himself to maintain his honor." {
+      
+      example sentence="""
+Nothing . . . that may dishonor
+ Our law, or stain my vow of Nazarite.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To violate the chastity of; to debauch." {
+    }
+    
+    sense definition="To refuse or decline to accept or pay; – said of a bill, check, note, or draft which is due or presented; as, to dishonor a bill exchange." {
+    }
   }
-
 }

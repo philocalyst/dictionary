@@ -1,17 +1,42 @@
 dictionary-entry headword="Phrase" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Phrase , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Phrased"
+  
+  etymology "[F., fr. L. phrasis diction, phraseology, Gr. �, fr. � to speak.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A brief expression, sometimes a single word, but usually two or more words forming an expression by themselves, or being a portion of a sentence; as, an adverbial phrase." {
+      
+      example sentence="“Convey” the wise it call. “Steal!” foh! a fico for the phrase." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A short, pithy expression; especially, one which is often employed; a peculiar or idiomatic turn of speech; as, to err is human." {
+    }
+    
+    sense definition="A mode or form of speech; the manner or style in which any one expreses himself; diction; expression." {
+      
+      example sentence="""
+Thou speak’st
+ In better phrase and matter than thou didst.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A short clause or portion of a period." {
+    }
   }
-
-  phrase key="Phrasing" {
-    definition "To use proper or fine phrases. [R.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To express in words, or in peculiar words; to call; to style." {
+    }
   }
-
-  phrase key="Phrase book" {
-    definition "a book of idiomatic phrases. --J. S. Blackie"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To use proper or fine phrases." {
+    }
   }
-
 }

@@ -1,13 +1,34 @@
 dictionary-entry headword="Doff" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Doff , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Doffed"
+  
+  etymology "[Do + off. See Do, transitive verb, 7.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put off, as dress; to divest one’s self of; hence, figuratively, to put or thrust away; to rid one's self of." {
+      
+      example sentence="And made us doff our easy robes of peace." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+At night, or in the rain,
+ He dons a surcoat which he doffs at morn.
+""" {
+        citation source="Emerson."
+      }
     }
-
+    
+    sense definition="To strip; to divest; to undress." {
+      
+      example sentence="Heaven's King, who doffs himself our flesh to wear." {
+        citation source="Crashaw."
+      }
+    }
   }
-
-  phrase key="Doffing" {
-    definition "To put off, as dress; to divest one's self of; hence, figuratively, to put or thrust away; to rid one's self of. And made us doff our easy robes of peace. -- Shak. At night, or in the rain, He dons a surcoat which he doffs at morn. -- Emerson"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To put off dress; to take off the hat." {
+    }
   }
-
 }

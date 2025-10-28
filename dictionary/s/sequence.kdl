@@ -1,32 +1,52 @@
 dictionary-entry headword="Sequence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Se\"quence" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The state of being sequent; succession; order of following; arrangement. How art thou a king But by fair sequence and succession? --Shak. Sequence and series of the seasons of the year. --Bacon" {
-    }
-
-    sense definition="Any succession of chords (or harmonic phrase) rising or falling by the regular diatonic degrees in the same scale; a succession of similar harmonic steps. (b) A melodic phrase or passage successively repeated one tone higher; a rosalia" {
-      label type="domain" value="Music"
-    }
-
-    sense definition="(R.C.Ch.) A hymn introduced in the Mass on certain festival days, and recited or sung immediately before the gospel, and after the gradual or introit, whence the name. --Bp. Fitzpatrick. Originally the sequence was called a Prose, because its early form was rhythmical prose. --Shipley" {
-    }
-
-    sense definition="Three or more cards of the same suit in immediately consecutive order of value; as, ace, king, and queen; or knave, ten, nine, and eight. (b) All five cards, of a hand, in consecutive order as to value, but not necessarily of the same suit; when of one suit, it is called a" {
-      label type="domain" value="Card Playing"
-      cross-reference type="related term" target="sequence flush"
-    }
-
-  }
-
+  
+  etymology "[F. séquence, L. sequentia, fr. sequens. See Sequent.]"
+  pronunciation respelling="(sē′kwens)" language="en" script="Latn"
+  pronunciation respelling="Se′quence " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which follows or succeeds as an effect; sequel; consequence; result. The inevitable sequences of sin and punishment. --Bp. Hall" {
+    
+    sense definition="The state of being sequent; succession; order of following; arrangement." {
+      
+      example sentence="""
+How art thou a king
+ But by fair sequence and succession?
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Sequence and series of the seasons of the year." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Simple succession, or the coming after in time, without asserting or implying causative energy; as, the reactions of chemical agents may be conceived as merely invariable sequences" {
-      label type="domain" value="Philos"
+    
+    sense definition="That which follows or succeeds as an effect; sequel; consequence; result." {
+      
+      example sentence="The inevitable sequences of sin and punishment." {
+        citation source="Bp. Hall."
+      }
     }
-
+    
+    sense definition="Simple succession, or the coming after in time, without asserting or implying causative energy; as, the reactions of chemical agents may be conceived as merely invariable sequences." {
+    }
+    
+    sense definition="Any succession of chords (or harmonic phrase) rising or falling by the regular diatonic degrees in the same scale; a succession of similar harmonic steps." {
+    }
+    
+    sense definition="A melodic phrase or passage successively repeated one tone higher; a rosalia." {
+    }
+    
+    sense definition="A hymn introduced in the Mass on certain festival days, and recited or sung immediately before the gospel, and after the gradual or introit, whence the name." {
+      
+      example sentence="Originally the sequence was called a Prose, because its early form was rhythmical prose." {
+        citation source="Shipley."
+      }
+    }
+    
+    sense definition="Three or more cards of the same suit in immediately consecutive order of value; as, ace, king, and queen; or knave, ten, nine, and eight." {
+    }
+    
+    sense definition="All five cards, of a hand, in consecutive order as to value, but not necessarily of the same suit; when of one suit, it is called a sequence flush." {
+    }
   }
-
 }

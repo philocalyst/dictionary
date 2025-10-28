@@ -1,12 +1,21 @@
 dictionary-entry headword="Underling" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un\"der*ling" region="General American"
-
-  etymology "Under + -ling."
-
+  
+  etymology "[Under + -ling.]"
+  pronunciation respelling="Un′der-ling" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Underling , n. An inferior person or agent; a subordinate; hence, a mean, sorry fellow. --Milton. he fault, dear Brutus, is not in our stars, But in ourselves, that we are underlings. --Shak" {
+    
+    sense definition="An inferior person or agent; a subordinate; a low-ranking employee." {
     }
-
+    
+    sense definition="A mean, sorry fellow." {
+      
+      example sentence="""
+The fault, dear Brutus, is not in our stars,
+ But in ourselves, that we are underlings.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

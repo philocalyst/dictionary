@@ -1,29 +1,63 @@
 dictionary-entry headword="Win" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Won}, Obs. {Wan}; p. pr. & vb. n. {Winning}."
-
-  part-of-speech pos="verb" {
-    sense definition="Win , v. t. [OE. winnen, AS. winnan to strive, labor, fight, endure; akin to OFries. winna, OS. winnan, D. winnen to win, gain, G. gewinnen, OHG. winnan to strive, struggle, Icel. vinna to labor, suffer, win, Dan. vinde to win, Sw. vinna, Goth. winnan to suffer, Skr. van to wish, get, gain, conquer. [root]138. Cf" {
-      cross-reference type="related term" target="Venerate"
-      cross-reference type="related term" target="Winsome"
-      cross-reference type="related term" target="Wish"
+  
+  etymology "[OE. winnen, AS. winnan to strive, labor, fight, endure; akin to OFries. winna, OS. winnan, D. winnen to win, gain, G. gewinnen, OHG. winnan to strive, struggle, Icel. vinna to labor, suffer, win, Dan. vinde to win, Sw. vinna, Goth. winnan to suffer, Skr. van to wish, get, gain, conquer. √138. Cf. Venerate, Winsome, Wish, Wont, adjective]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To gain by superiority in competition or contest; to obtain by victory over competitors or rivals; as, to win the prize in a gate; to win money; to win a battle, or to win a country." {
+      
+      example sentence="""
+Thy well-breathed horse
+ Impels the flying car, and wins the course.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To allure to kindness; to bring to compliance; to gain or obtain, as by solicitation or courtship." {
+      
+      example sentence="Thy virtue wan me; with virtue preserve me." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="She is a woman; therefore to be won." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To gain over to one’s side or party; to obtain the favor, friendship, or support of; to render friendly or approving; as, to win an enemy; to win a jury." {
+    }
+    
+    sense definition="To come to by toil or effort; to reach; to overtake." {
+      
+      example sentence="Even in the porch he him did win." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+And when the stony path began,
+ By which the naked peak they wan,
+ Up flew the snowy ptarmigan.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To extract, as ore or coal." {
+    }
   }
-
-  phrase key="Wont" {
-    definition "To gain by superiority in competition or contest; to obtain by victory over competitors or rivals; as, to win the prize in a gate; to win money; to win a battle, or to win a country. --Chaucer. --Milton. Thy well-breathed horse Impels the flying car, and wins the course. --Dryden"
-    example "This city for to win."
-    example "Who thus shall Canaan win."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To gain the victory; to be successful; to triumph; to prevail." {
+      
+      example sentence="""
+Nor is it aught but just
+ That he, who in debate of truth hath won,
+ should win in arms.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="To win of" {
-    definition "to be conqueror over. --Shak"
-  }
-
-  phrase key="To win on" {
-    definition "or . To gain favor or influence with. --Dryden. (b) To gain ground on. --Shak"
-    example "You have a softness and beneficence winning on the hearts of others."
-    example "The rabble . . . will in time win upon power."
-  }
-
 }

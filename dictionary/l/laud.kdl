@@ -1,32 +1,30 @@
 dictionary-entry headword="Laud" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L. laus, laudis. See {Laud}, v. i."
-
-  part-of-speech pos="noun" {
-    sense definition="High commendation; praise; honor; exaltation; glory. --Shak. So do well and thou shalt have laud of the same. --Tyndals" {
-      example "Laud be to God."
+  
+  etymology "[L. laus, laudis. See Laud, intransitive verb]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="High commendation; praise; honor; exaltation; glory." {
+      
+      example sentence="So do well and thou shalt have laud of the same." {
+        citation source="Tyndals."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A part of divine worship, consisting chiefly of praise; -- usually in the pl. Note: In the Roman Catholic Church, the prayers used at daybreak, between those of matins and prime, are called lauds" {
+    
+    sense definition="A part of divine worship, consisting chiefly of praise; – usually in the pl." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Music or singing in honor of any one. Laud \\Laud\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Lauded"
+    
+    sense definition="Music or singing in honor of any one." {
     }
-
   }
-
-  phrase key="Lauding" {
-    definition "] [L. laudare, fr. laus, laudis, praise. Cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To praise in words alone, or with words and singing; to celebrate; to extol." {
+      
+      example sentence="With all the company of heaven, we laud and magnify thy glorious name." {
+        citation source="Book of Common Prayer."
+      }
+    }
   }
-
-  phrase key="Allow" {
-    definition "] To praise in words alone, or with words and singing; to celebrate; to extol. With all the company of heaven, we laud and magnify thy glorious name. --Book of Common Prayer"
-  }
-
 }

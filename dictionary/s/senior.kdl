@@ -1,31 +1,37 @@
 dictionary-entry headword="Senior" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sen\"ior" region="General American"
-
-  etymology "L. senior, compar. of senex, gen. senis, old. See {Sir}."
-
-  part-of-speech pos="noun" {
-    sense definition="More advanced than another in age; prior in age; elder; hence, more advanced in dignity, rank, or office; superior; as, senior member; senior counsel" {
-    }
-
-    sense definition="Belonging to the final year of the regular course in American colleges, or in professional schools. Senior \\Sen\"ior\\, n" {
-    }
-
-    sense definition="One older in office, or whose entrance upon office was anterior to that of another; one prior in grade" {
-    }
-
-    sense definition="An aged person; an older. --Dryden. Each village senior paused to scan, And speak the lovely caravan. --Emerson" {
-    }
-
-  }
-
+  
+  etymology "[L. senior, compar. of senex, gen. senis, old. See Sir.]"
+  pronunciation respelling="Sen′ior" language="en" script="Latn"
+  pronunciation respelling="Sen′ior" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A person who is older than another; one more advanced in life" {
+    
+    sense definition="More advanced than another in age; prior in age; elder; hence, more advanced in dignity, rank, or office; superior; as, senior member; senior counsel." {
     }
-
-    sense definition="One in the fourth or final year of his collegiate course at an American college; -- originally called ; also, one in the last year of the course at a professional schools or at a seminary" {
-      cross-reference type="related term" target="senior sophister"
+    
+    sense definition="Belonging to the final year of the regular course in American colleges, or in professional schools." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A person who is older than another; one more advanced in life." {
+    }
+    
+    sense definition="One older in office, or whose entrance upon office was anterior to that of another; one prior in grade." {
+    }
+    
+    sense definition="An aged person; an older." {
+      
+      example sentence="""
+Each village senior paused to scan,
+ And speak the lovely caravan.
+""" {
+        citation source="Emerson."
+      }
+    }
+    
+    sense definition="One in the fourth or final year of his collegiate course at an American college; – originally called senior sophister; also, one in the last year of the course at a professional schools or at a seminary." {
+    }
+  }
 }

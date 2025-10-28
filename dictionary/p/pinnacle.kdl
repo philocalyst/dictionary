@@ -1,18 +1,39 @@
 dictionary-entry headword="Pinnacle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pin\"na*cle" region="General American"
-
-  etymology "OE. pinacle, F. pinacle, L. pinnaculum, fr. pinna pinnacle, feather. See {Pin} a peg."
-
-  part-of-speech pos="adjective" {
-    sense definition="An architectural member, upright, and generally ending in a small spire, -- used to finish a buttress, to constitute a part in a proportion, as where pinnacles flank a gable or spire, and the like. Pinnacles may be considered primarily as added weight, where it is necessary to resist the thrust of an arch, etc. Some renowned metropolis With glistering spires and pinnacles around. --Milton" {
-      label type="domain" value="Arch"
+  
+  etymology "[OE. pinacle, F. pinacle, L. pinnaculum, fr. pinna pinnacle, feather. See Pin a peg.]"
+  pronunciation respelling="Pin′na-cle" language="en" script="Latn"
+  pronunciation respelling="Pin′na-cle" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An architectural member, upright, and generally ending in a small spire, – used to finish a buttress, to constitute a part in a proportion, as where pinnacles flank a gable or spire, and the like. Pinnacles may be considered primarily as added weight, where it is necessary to resist the thrust of an arch, etc." {
+      
+      example sentence="""
+Some renowned metropolis
+ With glistering spires and pinnacles around.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Anything resembling a pinnacle; a lofty peak; a pointed summit. Three silent pinnacles of aged snow. --Tennyson. The slippery tops of human state, The gilded pinnacles of fate. --Cowley. Pinnacle \\Pin\"na*cle\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To build or furnish with a pinnacle or pinnacles. --T. Warton" {
-      cross-reference type="related term" target="Pinnacled"
-      cross-reference type="related term" target="Pinnacling"
+    
+    sense definition="Anything resembling a pinnacle; a lofty peak; a pointed summit." {
+      
+      example sentence="Three silent pinnacles of aged snow." {
+        citation source="Tennyson."
+      }
+      
+      example sentence="""
+The slippery tops of human state,
+ The gilded pinnacles of fate.
+""" {
+        citation source="Cowley."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To build or furnish with a pinnacle or pinnacles." {
+    }
+  }
 }

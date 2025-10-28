@@ -1,16 +1,37 @@
 dictionary-entry headword="Venal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ve\"nal" region="General American"
-
-  etymology "L. vena a vein."
-
+  
+  etymology "[L. vena a vein.]"
+  pronunciation respelling="(vē′nal)" language="en" script="Latn"
+  pronunciation respelling="Ve′nal " language="en" script="Latn"
+  pronunciation respelling="Ve′nal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Venal , a. Of or pertaining to veins; venous; as, venal blood. [R.] Venal \\Ve\"nal\\, a. [L. venalis, from venus sale; akin to Gr. ? price, Skr. vasna: cf. F. v['e]nal.] Capable of being bought or obtained for money or other valuable consideration; made matter of trade or barter; held for sale; salable; mercenary; purchasable; hireling; as, venal services. --Macaulay. The venal cry and prepared vote of a passive senate. --Burke. Syn: Mercenary; hireling; vendible. Usage: , . One is mercenary who is either actually a hireling (as, mercenary soldiers, a mercenary judge, etc.), or is governed by a sordid love of gain; hence, we speak of mercenary motives, a mercenary marriage, etc. Venal goes further, and supposes either an actual purchase, or a readiness to be purchased, which places a person or thing wholly in the power of the purchaser; as, a venal press. Brissot played ingeniously on the latter word in his celebrated saying, meaning that he wrote books, and sold them to the publishers, in order to avoid the necessity of being the hireling of any political party. Thus needy wits a vile revenue made, And verse became a mercenary trade. --Dryden. This verse be thine, my friend, nor thou refuse This, from no venal or ungrateful muse. --Pope" {
-      example "Paid court to venal beauties."
-      example "My pen is venal that it may not be mercenary,"
-      cross-reference type="related term" target="Venal"
-      cross-reference type="related term" target="Mercenary"
+    
+    sense definition="Of or pertaining to veins; venous; as, venal blood." {
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Capable of being bought or obtained for money or other valuable consideration; made matter of trade or barter; held for sale; salable; mercenary; purchasable; hireling; as, venal services." {
+      
+      example sentence="The venal cry and prepared vote of a passive senate." {
+        citation source="Burke."
+      }
+      
+      example sentence="""
+Thus needy wits a vile revenue made,
+ And verse became a mercenary trade.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+This verse be thine, my friend, nor thou refuse
+ This, from no venal or ungrateful muse.
+""" {
+        citation source="Pope."
+      }
+    }
+  }
 }

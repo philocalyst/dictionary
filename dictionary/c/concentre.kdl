@@ -1,16 +1,32 @@
 dictionary-entry headword="Concentre" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*cen\"ter" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Concenter , Concentre \\Con*cen\"tre\\, v. i. [imp. & p. p. or ; p. pr & vb. n" {
-      cross-reference type="related term" target="Concentered"
-      cross-reference type="related term" target="Concentred"
+  
+  etymology "[F. concentrer, fr. L. con- + centrum center. See Center, and cf. Concentrate]"
+  pronunciation respelling="Con-cen′ter" language="en" script="Latn"
+  pronunciation respelling="Con-cen′tre " language="en" script="Latn"
+  pronunciation respelling="Con-cen′ter" language="en" script="Latn"
+  pronunciation respelling="Con-cen′tre " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To come to one point; to meet in, or converge toward, a common center; to have a common center." {
+      
+      example sentence="God, in whom all perfections concenter." {
+        citation source="Bp. Beveridge."
+      }
     }
-
   }
-
-  phrase key="Concentering" {
-    definition "or .] To come to one point; to meet in, or converge toward, a common center; to have a common center. God, in whom all perfections concenter. --Bp. Beveridge. Concenter \\Con*cen\"ter\\, Concentre \\Con*cen\"tre\\, v. t. To draw or direct to a common center; to bring together at a focus or point, as two or more lines; to concentrate. In thee concentering all their precious beams. --Milton. All is concentered in a life intense. --Byren"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To draw or direct to a common center; to bring together at a focus or point, as two or more lines; to concentrate." {
+      
+      example sentence="In thee concentering all their precious beams." {
+        citation source="Milton."
+      }
+      
+      example sentence="All is concentered in a life intense." {
+        citation source="Byren."
+      }
+    }
   }
-
 }

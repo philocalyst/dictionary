@@ -1,31 +1,53 @@
 dictionary-entry headword="Intimate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"ti*mate" region="General American"
-
-  etymology "Formerly intime, L. intimus, a superl. corresponding to the compar. interior: cf. F. intime. The form intimate is due to confusion with intimate, v. t. See {Interior}."
-
-  part-of-speech pos="interjection" {
-    sense definition="Innermost; inward; internal; deep-seated; hearty. --Milton" {
-      example "I knew from intimate impulse."
+  
+  etymology "[Formerly intime, L. intimus, a superl. corresponding to the compar. interior: cf. F. intime. The form intimate is due to confusion with intimate, v. t. See Interior.]"
+  pronunciation respelling="In′ti-mate" language="en" script="Latn"
+  pronunciation respelling="In′ti-mate" language="en" script="Latn"
+  pronunciation respelling="In′ti-mate" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Innermost; inward; internal; deep-seated; hearty." {
     }
-
+    
+    sense definition="Near; close; direct; thorough; complete." {
+      
+      example sentence="He was honored with an intimate and immediate admission." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="Close in friendship or acquaintance; familiar; confidential; as, an intimate friend." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Near; close; direct; thorough; complete. He was honored with an intimate and immediate admission. --South" {
+    
+    sense definition="An intimate friend or associate; a confidant." {
     }
-
-    sense definition="Close in friendship or acquaintance; familiar; confidential; as, an intimate friend. Syn: Familiar; near; friendly; confidential. Intimate \\In\"ti*mate\\, n. An intimate friend or associate; a confidant. --Gov. of the Tongue. Intimate \\In\"ti*mate\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. intimatus, p. p. of intimare to put, bring, drive, or press into, to announce, make known, from intimus the inmost. See , a.]" {
-      cross-reference type="related term" target="Intimated"
-      cross-reference type="related term" target="Intimating"
-      cross-reference type="related term" target="Intimate"
-    }
-
-    sense definition="To announce; to declare; to publish; to communicate; to make known. [Obs.] He, incontinent, did proclaim and intimate open war. --E. Hall. So both conspiring 'gan to intimate Each other's grief. --Spenser" {
-    }
-
-    sense definition="To suggest obscurely or indirectly; to refer to remotely; to give slight notice of; to hint; as, he intimated his intention of resigning his office. The names of simple ideas and substances, with the abstract ideas in the mind, intimate some real existence, from which was derived their original pattern. --Locke" {
-    }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To announce; to declare; to publish; to communicate; to make known." {
+      
+      example sentence="He, incontinent, did proclaim and intimate open war." {
+        citation source="E. Hall."
+      }
+      
+      example sentence="""
+So both conspiring ’gan to intimate
+ Each other's grief.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To suggest obscurely or indirectly; to refer to remotely; to give slight notice of; to hint; as, he intimated his intention of resigning his office." {
+      
+      example sentence="The names of simple ideas and substances, with the abstract ideas in the mind, intimate some real existence, from which was derived their original pattern." {
+        citation source="Locke."
+      }
+    }
+  }
 }

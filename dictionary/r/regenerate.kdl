@@ -1,26 +1,44 @@
 dictionary-entry headword="Regenerate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*gen\"er*ate" region="General American"
-
-  etymology "L. regeneratus, p. p. of regenerare to regenerate; pref. re- re- + generare to beget. See {Generate}."
-
+  
+  etymology "[L. regeneratus, p. p. of regenerare to regenerate; pref. re- re- + generare to beget. See Generate.]"
+  pronunciation respelling="(-?t)" language="en" script="Latn"
+  pronunciation respelling="(r?-j?n′?r-?t)" language="en" script="Latn"
+  pronunciation respelling="Re-gen′er-ate " language="en" script="Latn"
+  pronunciation respelling="Re-gen′er-ate " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Reproduced. The earthly author of my blood, Whose youthful spirit, in me regenerate, Doth with a twofold vigor lift me up. --Shak" {
+    
+    sense definition="Reproduced." {
+      
+      example sentence="""
+The earthly author of my blood,
+ Whose youthful spirit, in me regenerate,
+ Doth with a twofold vigor lift me up.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Born anew; become Christian; renovated in heart; changed from a natural to a spiritual state. Regenerate \\Re*gen\"er*ate\\ (r?*j?n\"?r*?t), v. t" {
-      label type="domain" value="Theol"
+    
+    sense definition="Born anew; become Christian; renovated in heart; changed from a natural to a spiritual state." {
     }
-
-    sense definition="To generate or produce anew; to reproduce; to give new life, strength, or vigor to. Through all the soil a genial fferment spreads. Regenerates the plauts, and new adorns the meads. --Blackmore" {
-    }
-
-    sense definition="To cause to be spiritually born anew; to cause to become a Christian; to convert from sin to holiness; to implant holy affections in the heart of" {
-      label type="domain" value="Theol"
-    }
-
-    sense definition="Hence, to make a radical change for the better in the character or condition of; as, to regenerate society" {
-    }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To generate or produce anew; to reproduce; to give new life, strength, or vigor to." {
+      
+      example sentence="""
+Through all the soil a genial fferment spreads.
+ Regenerates the plauts, and new adorns the meads.
+""" {
+        citation source="Blackmore."
+      }
+    }
+    
+    sense definition="To cause to be spiritually born anew; to cause to become a Christian; to convert from sin to holiness; to implant holy affections in the heart of." {
+    }
+    
+    sense definition="Hence, to make a radical change for the better in the character or condition of; as, to regenerate society." {
+    }
+  }
 }

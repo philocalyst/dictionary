@@ -1,59 +1,42 @@
 dictionary-entry headword="Itch" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="An eruption of small, isolated, acuminated vesicles, produced by the entrance of a parasitic mite (the ), and attended with itching. It is transmissible by contact" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Sarcoptes scabei"
+  
+  etymology "[OE. icchen, ȝicchen, AS. giccan; akin to D. jeuken, joken, G. jucken, OHG. jucchen.]"
+  pronunciation respelling="(ĭch)" language="en" script="Latn"
+  pronunciation respelling="(ĭcht)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To have an uneasy sensation in the skin, which inclines the person to scratch the part affected." {
+      
+      example sentence="My mouth hath itched all this long day." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="A sensation in the skin occasioned (or resembling that occasioned) by the itch eruption; -- called also" {
+    
+    sense definition="To have a constant desire or teasing uneasiness; to long for; as, itching ears." {
     }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Any itching eruption" {
+    
+    sense definition="An eruption of small, isolated, acuminated vesicles, produced by the entrance of a parasitic mite (the Sarcoptes scabei), and attended with itching. It is transmissible by contact." {
     }
-
+    
+    sense definition="Any itching eruption." {
+    }
+    
+    sense definition="A sensation in the skin occasioned (or resembling that occasioned) by the itch eruption; – called also scabies, psora, etc." {
+    }
+    
+    sense definition="A constant irritating desire." {
+      
+      example sentence="An itch of being thought a divine king." {
+        citation source="Dryden."
+      }
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="scabies" {
-    definition "A constant irritating desire. An itch of being thought a divine king. --Dryden"
-  }
-
-  phrase key="Baker's itch" {
-    definition "See under"
-  }
-
-  phrase key="Barber's itch" {
-    definition "sycosis"
-  }
-
-  phrase key="Bricklayer's itch" {
-    definition "an eczema of the hands attended with much itching, occurring among bricklayers"
-  }
-
-  phrase key="Grocer's itch" {
-    definition "an itching eruption, being a variety of eczema, produced by the sugar mite ()"
-  }
-
-  phrase key="Itch insect" {
-    definition "a small parasitic mite () which burrows and breeds beneath the human skin, thus causing the disease known as the itch. See Illust. in Append"
-  }
-
-  phrase key="Itch mite" {
-    definition "Same as , above. Also, other similar mites affecting the lower animals, as the horse and ox"
-  }
-
-  phrase key="Sugar baker's itch" {
-    definition "a variety of eczema, due to the action of sugar upon the skin"
-  }
-
-  phrase key="Washerwoman's itch" {
-    definition "eczema of the hands and arms, occurring among washerwomen. Itch \\Itch\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Itching" {
-    definition "To have an uneasy sensation in the skin, which inclines the person to scratch the part affected. My mouth hath itched all this long day. --Chaucer"
-  }
-
 }

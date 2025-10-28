@@ -1,26 +1,44 @@
 dictionary-entry headword="Expedite" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"pe*dite" region="General American"
-
-  etymology "L. expeditus, p. p. of expedire to free one caught by the foot, to extricate, set free, bring forward, make ready; ex out + pes, prdis, t. See {Foot}."
-
-  part-of-speech pos="noun" {
-    sense definition="Free of impediment; unimpeded. To make the way plain and expedite. --Hooker" {
-    }
-
-    sense definition="To relieve of impediments; to facilitate; to accelerate the process or progress of; to hasten; to quicken; as, to expedite the growth of plants. To expedite your glorious march. --Milton" {
-    }
-
-    sense definition="To despatch; to send forth; to issue officially. Such charters be expedited of course. --Bacon" {
-    }
-
-  }
-
+  
+  etymology "[L. expeditus, p. p. of expedire to free one caught by the foot, to extricate, set free, bring forward, make ready; ex out + pes, prdis, t. See Foot.]"
+  pronunciation respelling="Ex′pe-dite" language="en" script="Latn"
+  pronunciation respelling="Ex′pe-dite" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Expeditious; quick; speedily; prompt. Nimble and expedite . . . in its operation. --Tollotson. Speech is a very short and expedite way of conveying their thoughts. --Locke. Expedite \\Ex\"pe*dite\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="Expedited"
-      cross-reference type="related term" target="Expediting"
+    
+    sense definition="Free of impediment; unimpeded." {
+      
+      example sentence="To make the way plain and expedite." {
+        citation source="Hooker."
+      }
     }
-
+    
+    sense definition="Expeditious; quick; speedily; prompt." {
+      
+      example sentence="Nimble and expedite . . . in its operation." {
+        citation source="Tollotson."
+      }
+      
+      example sentence="Speech is a very short and expedite way of conveying their thoughts." {
+        citation source="Locke."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To relieve of impediments; to facilitate; to accelerate the process or progress of; to hasten; to quicken; as, to expedite the growth of plants." {
+      
+      example sentence="To expedite your glorious march." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To despatch; to send forth; to issue officially." {
+      
+      example sentence="Such charters be expedited of course." {
+        citation source="Bacon."
+      }
+    }
+  }
 }

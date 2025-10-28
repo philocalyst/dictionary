@@ -1,19 +1,25 @@
 dictionary-entry headword="Modern" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mod\"ern" region="General American"
-
-  etymology "F. moderne, L. modernus; akin to modo just now, orig. abl. of modus measure; hence, by measure, just now. See {Mode}."
-
+  
+  etymology "[F. moderne, L. modernus; akin to modo just now, orig. abl. of modus measure; hence, by measure, just now. See Mode.]"
+  pronunciation respelling="Mod′ern" language="en" script="Latn"
+  pronunciation respelling="Mod′ern" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to the present time, or time not long past; late; not ancient or remote in past time; of recent period; as, modern days, ages, or time; modern authors; modern fashions; modern taste; modern practice." {
+    }
+    
+    sense definition="New and common; trite; commonplace." {
+      
+      example sentence="We have our philosophical persons, to make modern and familiar, things supernatural and causeless." {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the present time, or time not long past; late; not ancient or remote in past time; of recent period; as, modern days, ages, or time; modern authors; modern fashions; modern taste; modern practice. --Bacon" {
+    
+    sense definition="A person of modern times; – opposed to ancient." {
     }
-
-    sense definition="New and common; trite; commonplace. [Obs.] We have our philosophical persons, to make modern and familiar, things supernatural and causeless. --Shak" {
-    }
-
   }
-
-  phrase key="Modern English" {
-    definition "See the Note under"
-  }
-
 }

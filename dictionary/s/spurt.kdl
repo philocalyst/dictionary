@@ -1,19 +1,55 @@
 dictionary-entry headword="Spurt" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. Icel. sprette a spurt, spring, run, spretta to sprit, spring."
-
-  part-of-speech pos="noun" {
-    sense definition="Spurt , n. A sudden and energetic effort, as in an emergency; an increased exertion for a brief space. The long, steady sweep of the so-called tried him almost as much as the breathless strain of the spurt. --T. Hughes. Spurt \\Spurt\\, v. i. [Written also spirt, and originally the same word as sprit; OE. sprutten to sprout, AS. spryttan. See" {
-      example "paddle"
+  
+  etymology "[Written also spirt, and originally the same word as sprit; OE. sprutten to sprout, AS. spryttan. See Sprit, intransitive verb, Sprout, intransitive verb]"
+  pronunciation respelling="(spûrt)" language="en" script="Latn"
+  pronunciation respelling="(spûrt)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To gush or issue suddenly or violently out in a stream, as liquor from a cask; to rush from a confined place in a small stream or jet; to spirt." {
+      
+      example sentence="""
+Thus the small jet, which hasty hands unlock,
+ Spurts in the gardener’s eyes who turns the cock.
+""" {
+        citation source="Pope."
+      }
     }
-
   }
-
-  phrase key="Sprit" {
-    definition "v. i., , v. i.] To gush or issue suddenly or violently out in a stream, as liquor from a cask; to rush from a confined place in a small stream or jet; to spirt. Thus the small jet, which hasty hands unlock, Spurts in the gardener's eyes who turns the cock. --Pope. Spurt \\Spurt\\, v. t. To throw out, as a liquid, in a stream or jet; to drive or force out with violence, as a liquid from a pipe or small orifice; as, to spurt water from the mouth. Spurt \\Spurt\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To throw out, as a liquid, in a stream or jet; to drive or force out with violence, as a liquid from a pipe or small orifice; as, to spurt water from the mouth." {
+    }
   }
-
-  phrase key="Spurting" {
-    definition "] To make a sudden and violent exertion, as in an emergency"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sudden or violent ejection or gushing of a liquid, as of water from a tube, orifice, or other confined place, or of blood from a wound; a jet; a spirt." {
+    }
+    
+    sense definition="A shoot; a bud." {
+    }
+    
+    sense definition="A sudden outbreak; as, a spurt of jealousy." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sudden and energetic effort, as in an emergency; an increased exertion for a brief space." {
+      
+      example sentence="The long, steady sweep of the so-called “paddle” tried him almost as much as the breathless strain of the spurt." {
+        citation source="T. Hughes."
+      }
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a sudden and violent exertion, as in an emergency." {
+    }
+  }
 }

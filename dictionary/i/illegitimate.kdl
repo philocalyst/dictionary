@@ -1,27 +1,31 @@
 dictionary-entry headword="Illegitimate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Il`le*git\"i*mate" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Not according to law; not regular or authorized; unlawful; improper" {
+  pronunciation respelling="Ilˊle-git′i-mate" language="en" script="Latn"
+  pronunciation respelling="Ilˊle-git′i-mate" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Not according to law; not regular or authorized; unlawful; improper." {
     }
-
-    sense definition="Unlawfully begotten; born out of wedlock; bastard; as, an illegitimate child" {
+    
+    sense definition="Unlawfully begotten; born out of wedlock; bastard; as, an illegitimate child." {
     }
-
-    sense definition="Not legitimately deduced or inferred; illogical; as, an illegitimate inference" {
+    
+    sense definition="Not legitimately deduced or inferred; illogical; as, an illegitimate inference." {
     }
-
-    sense definition="Not authorized by good usage; not genuine; spurious; as, an illegitimate word" {
+    
+    sense definition="Not authorized by good usage; not genuine; spurious; as, an illegitimate word." {
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Illegitimate fertilization" {
-    definition "or , the fertilization of pistils by stamens not of their own length, in heterogonously dimorphic and trimorphic flowers. --Darwin. Illegitimate \\Il`le*git\"i*mate\\, v. t. [imp. & p. p"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To render illegitimate; to declare or prove to be born out of wedlock; to bastardize; to illegitimatize." {
+      
+      example sentence="The marriage should only be dissolved for the future, without illegitimating the issue." {
+        citation source="Bp. Burnet."
+      }
+    }
   }
-
-  phrase key="Illegitimated" {
-    definition "p. pr. & vb. n. .] To render illegitimate; to declare or prove to be born out of wedlock; to bastardize; to illegitimatize. The marriage should only be dissolved for the future, without illegitimating the issue. --Bp. Burnet"
-  }
-
 }

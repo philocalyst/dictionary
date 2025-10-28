@@ -1,30 +1,36 @@
-dictionary-entry headword="Frank" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OF. franc."
-
-  part-of-speech pos="noun" {
-    sense definition="Unbounded by restrictions, limitations, etc.; free. [R.] --Spenser" {
-      example "It is of frank gift."
-    }
-
-    sense definition="Liberal; generous; profuse. [Obs.] Frank of civilities that cost them nothing. --L'Estrange" {
-    }
-
-  }
-
+dictionary-entry headword="frank" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. franc free, frank, L. Francus a Frank, fr. OHG. Franko the name of a Germanic people on the Rhine, who afterward founded the French monarchy; cf. AS. franca javelin, Icel. frakka. Cf. Franc, French, adjective, Franchise, noun]"
+  pronunciation respelling="(frăṉk)" language="en" script="Latn"
+  pronunciation respelling="(frăṉk′ẽr)" language="en" script="Latn"
+  pronunciation respelling="(frăṉk)" language="en" script="Latn"
+  pronunciation respelling="(frăṉkt)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Free in uttering one's real sentiments; not reserved; using no disguise; candid; ingenuous; as, a frank nature, conversation, manner, etc" {
+    
+    sense definition="Unbounded by restrictions, limitations, etc.; free." {
     }
-
-    sense definition="Unrestrained; loose; licentious; -- used in a bad sense. --Spenser. Syn: Ingenuous; candid; artless; plain; open; unreserved; undisguised; sincere. See , . Frank \\Frank\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Candid"
-      cross-reference type="related term" target="Ingenuous"
-      cross-reference type="related term" target="Franked"
+    
+    sense definition="Free in uttering one’s real sentiments; not reserved; using no disguise; candid; ingenuous; as, a frank nature, conversation, manner, etc." {
     }
-
+    
+    sense definition="Liberal; generous; profuse." {
+      
+      example sentence="Frank of civilities that cost them nothing." {
+        citation source="L'Estrange."
+      }
+    }
+    
+    sense definition="Unrestrained; loose; licentious; – used in a bad sense." {
+    }
   }
-
-  phrase key="Franking" {
-    definition "To send by public conveyance free of expense. --Dickens"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To send by public conveyance free of expense." {
+    }
+    
+    sense definition="To extempt from charge for postage, as a letter, package, or packet, etc." {
+    }
   }
-
 }

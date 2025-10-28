@@ -1,28 +1,36 @@
 dictionary-entry headword="Squire" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OF. esquierre, F. ['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A shield-bearer or armor-bearer who attended a knight" {
+  
+  etymology "[OF. esquierre, F. équerre. See Square, noun]"
+  pronunciation respelling="(skwīr)" language="en" script="Latn"
+  pronunciation respelling="(skwīrd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A square; a measure; a rule." {
     }
-
-    sense definition="A title of dignity next in degree below knight, and above gentleman. See . [Eng.] --Chaucer" {
-      example "His privy knights and squires."
-      cross-reference type="related term" target="Esquire"
-    }
-
-    sense definition="A male attendant on a great personage; also , a devoted attendant or follower of a lady; a beau" {
-      label type="domain" value="Colloq"
-    }
-
-    sense definition="A title of office and courtesy. See under . Squire \\Squire\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Esquire"
-      cross-reference type="related term" target="squired"
-    }
-
   }
-
-  phrase key="squiring" {
-    definition "To attend as a squire. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A shield-bearer or armor-bearer who attended a knight." {
+    }
+    
+    sense definition="A title of dignity next in degree below knight, and above gentleman. See Esquire." {
+    }
+    
+    sense definition="A male attendant on a great personage; also (Colloq.), a devoted attendant or follower of a lady; a beau." {
+    }
+    
+    sense definition="A title of office and courtesy. See under Esquire." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To attend as a squire." {
+    }
+    
+    sense definition="To attend as a beau, or gallant, for aid and protection; as, to squire a lady." {
+    }
+  }
 }

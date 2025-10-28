@@ -1,14 +1,42 @@
 dictionary-entry headword="Interdict" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"ter*dict`" region="General American"
-
+  
+  etymology "[OE. entrediten to forbid communion, L. interdicere, interdictum. See Interdict, noun]"
+  pronunciation respelling="Inˊter-dict′" language="en" script="Latn"
+  pronunciation respelling="In′ter-dictˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Interdict , n. [OE. entredit, enterdit, OF. entredit, F. interdit, fr. L. interdictum, fr. interdicere to interpose, prohibit; inter between + dicere to say. See" {
+    
+    sense definition="To forbid; to prohibit or debar; as, to interdict intercourse with foreign nations." {
+      
+      example sentence="Charged not to touch the interdicted tree." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To lay under an interdict; to cut off from the enjoyment of religious privileges, as a city, a church, an individual." {
+      
+      example sentence="An archbishop may not only excommunicate and interdict his suffragans, but his vicar general may do the same." {
+        citation source="Ayliffe."
+      }
+    }
   }
-
-  phrase key="Diction" {
-    definition "A prohibitory order or decree; a prohibition. These are not fruits forbidden; no interdict Defends the touching of these viands pure. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A prohibitory order or decree; a prohibition." {
+      
+      example sentence="""
+These are not fruits forbidden; no interdict
+ Defends the touching of these viands pure.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A prohibition of the pope, by which the clergy or laymen are restrained from performing, or from attending, divine service, or from administering the offices or enjoying the privileges of the church." {
+    }
+    
+    sense definition="An order of the court of session, having the like purpose and effect with a writ of injunction out of chancery in England and America." {
+    }
   }
-
 }

@@ -1,23 +1,52 @@
 dictionary-entry headword="Query" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Que\"ry" region="General American"
-
+  
+  etymology "[L. quaere, imperative sing. of quaerere, quaesitum to seek or search for, to ask, inquire. Cf. Acquire, Conquer, Exquisite, Quest, Require.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Que′ry" language="en" script="Latn"
+  pronunciation respelling="Que′ry" language="en" script="Latn"
+  pronunciation respelling="Que′ry" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Query , n.; pl. . [L. quaere, imperative sing. of quaerere, quaesitum to seek or search for, to ask, inquire. Cf" {
-      cross-reference type="related term" target="Queries"
-      cross-reference type="related term" target="Acquire"
-      cross-reference type="related term" target="Conquer"
-      cross-reference type="related term" target="Exquisite"
-      cross-reference type="related term" target="Quest"
+    
+    sense definition="A question; an inquiry to be answered or solved." {
+      
+      example sentence="I shall conclude with proposing only some queries, in order to a . . . search to be made by others." {
+        citation source="Sir I. Newton."
+      }
     }
-
+    
+    sense definition="A question in the mind; a doubt; as, I have a query about his sincerity." {
+    }
+    
+    sense definition="An interrogation point [?] as the sign of a question or a doubt." {
+    }
   }
-
-  phrase key="Require" {
-    definition "A question; an inquiry to be answered or solved. I shall conclude with proposing only some queries, in order to a . . . search to be made by others. --Sir I. Newton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To ask questions; to make inquiry." {
+      
+      example sentence="Each prompt to query, answer, and debate." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To have a doubt; as, I query if he is right." {
+    }
   }
-
-  phrase key="Querying" {
-    definition "To put questions about; to elicit by questioning; to inquire into; as, to query the items or the amount; to query the motive or the fact"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put questions about; to elicit by questioning; to inquire into; as, to query the items or the amount; to query the motive or the fact." {
+    }
+    
+    sense definition="To address questions to; to examine by questions." {
+    }
+    
+    sense definition="To doubt of; to regard with incredulity." {
+    }
+    
+    sense definition="To write “ query” (qu., qy., or ?) against, as a doubtful spelling, or sense, in a proof. See Quære." {
+    }
   }
-
 }

@@ -1,32 +1,38 @@
 dictionary-entry headword="Devotion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*vo\"tion" region="General American"
-
-  etymology "F. d['e"
-
+  
+  etymology "[F. dévotion, L. devotio.]"
+  pronunciation respelling="De-vo′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of devoting; consecration" {
+    
+    sense definition="The act of devoting; consecration." {
     }
-
-    sense definition="The state of being devoted; addiction; eager inclination; strong attachment love or affection; zeal; especially, feelings toward God appropriately expressed by acts of worship; devoutness. Genius animated by a fervent spirit of devotion. --Macaulay" {
+    
+    sense definition="The state of being devoted; addiction; eager inclination; strong attachment love or affection; zeal; especially, feelings toward God appropriately expressed by acts of worship; devoutness." {
+      
+      example sentence="Genius animated by a fervent spirit of devotion." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="Act of devotedness or devoutness; manifestation of strong attachment; act of worship; prayer. --Hooker" {
-      example "The love of public devotion."
+    
+    sense definition="Act of devotedness or devoutness; manifestation of strong attachment; act of worship; prayer." {
     }
-
-    sense definition="Disposal; power of disposal. [Obs.] They are entirely at our devotion, and may be turned backward and forward, as we please. --Godwin" {
+    
+    sense definition="Disposal; power of disposal." {
+      
+      example sentence="They are entirely at our devotion, and may be turned backward and forward, as we please." {
+        citation source="Godwin."
+      }
     }
-
+    
+    sense definition="A thing consecrated; an object of devotion." {
+      
+      example sentence="""
+Churches and altars, priests and all devotions,
+ Tumbled together into rude chaos.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A thing consecrated; an object of devotion. [R.] Churches and altars, priests and all devotions, Tumbled together into rude chaos. --Beau. & Fl" {
-    }
-
-  }
-
-  phrase key="Days of devotion" {
-    definition "See under . Syn: Consecration; devoutness; religiousness; piety; attachment; devotedness; ardor; earnestness"
-  }
-
 }

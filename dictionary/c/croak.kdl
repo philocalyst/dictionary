@@ -1,16 +1,51 @@
 dictionary-entry headword="Croak" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Croaked}. (kr?kt); p. pr. & vb. n. {Croaking}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To make a low, hoarse noise in the throat, as a frog, a raven, or a crow; hence, to make any hoarse, dismal sound. Loud thunder to its bottom shook the bog, And the hoarse nation croaked. --Pope" {
+  
+  etymology "[From the primitive of AS. cracettan to croak as a raven; akin to G. krächzen to croak, and to E. creak, crake.]"
+  pronunciation respelling="(krōk)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a low, hoarse noise in the throat, as a frog, a raven, or a crow; hence, to make any hoarse, dismal sound." {
+      
+      example sentence="""
+Loud thunder to its bottom shook the bog,
+ And the hoarse nation croaked.
+""" {
+        citation source="Pope."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To complain; especially, to grumble; to forebode evil; to utter complaints or forebodings habitually. Marat . . . croaks with reasonableness. --Carlyle. Croak \\Croak\\, v. t. To utter in a low, hoarse voice; to announce by croaking; to forebode; as, to croak disaster. The raven himself is hoarse, That croaks the fatal entrance of Duncan. --Shak. Two ravens now began to croak Their nuptial song. --Wordsworth. Croak \\Croak\\, n. The coarse, harsh sound uttered by a frog or a raven, or a like sound" {
+    
+    sense definition="To complain; especially, to grumble; to forebode evil; to utter complaints or forebodings habitually." {
+      
+      example sentence="Marat . . . croaks with reasonableness." {
+        citation source="Carlyle."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter in a low, hoarse voice; to announce by croaking; to forebode; as, to croak disaster." {
+      
+      example sentence="""
+The raven himself is hoarse,
+ That croaks the fatal entrance of Duncan.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Two ravens now began to croak
+ Their nuptial song.
+""" {
+        citation source="Wordsworth."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The coarse, harsh sound uttered by a frog or a raven, or a like sound." {
+    }
+  }
 }

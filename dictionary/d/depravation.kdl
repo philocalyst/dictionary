@@ -1,14 +1,32 @@
 dictionary-entry headword="Depravation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dep`ra*va\"tion" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Depravation (dp`r[.a]*v[=a]\"sh[u^]n), n. [L. depravitio, from depravare: cf. F. d['e]pravation. See" {
+  
+  etymology "[L. depravitio, from depravare: cf. F. dépravation. See Deprave.]"
+  pronunciation respelling="(dĕpˊrȧ-vā′shŭn)" language="en" script="Latn"
+  pronunciation respelling="Depˊra-va′tion " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Detraction; depreciation." {
+      
+      example sentence="""
+To stubborn critics, apt, without a theme,
+ For depravation.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The act of depraving, or making anything bad; the act of corrupting." {
+    }
+    
+    sense definition="The state of being depraved or degenerated; degeneracy; depravity." {
+      
+      example sentence="The depravation of his moral character destroyed his judgment." {
+        citation source="Sir G. C. Lewis."
+      }
+    }
+    
+    sense definition="Change for the worse; deterioration; morbid perversion." {
+    }
   }
-
-  phrase key="Deprave" {
-    definition "Detraction; depreciation. To stubborn critics, apt, without a theme, For depravation. --Shak"
-  }
-
 }

@@ -1,19 +1,46 @@
 dictionary-entry headword="Tissue" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tis\"sue" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Tissue , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tissued"
+  
+  etymology "[F. tissu, fr. tissu, p. p. of tisser, tistre, to weave, fr. L. texere. See Text.]"
+  pronunciation respelling="Tis′sue" language="en" script="Latn"
+  pronunciation respelling="Tis′sue" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A woven fabric." {
     }
-
+    
+    sense definition="A fine transparent silk stuff, used for veils, etc.; specifically, cloth interwoven with gold or silver threads, or embossed with figures." {
+      
+      example sentence="A robe of tissue, stiff with golden wire." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+In their glittering tissues bear emblazed
+ Holy memorials.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="One of the elementary materials or fibres, having a uniform structure and a specialized function, of which ordinary animals and plants are composed; a texture; as, epithelial tissue; connective tissue." {
+    }
+    
+    sense definition="Fig.: Web; texture; complicated fabrication; connected series; as, a tissue of forgeries, or of falsehood." {
+      
+      example sentence="Unwilling to leave the dry bones of Agnosticism wholly unclothed with any living tissue of religious emotion." {
+        citation source="A. J. Balfour."
+      }
+    }
   }
-
-  phrase key="Tissuing" {
-    definition "A woven fabric"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form tissue of; to interweave." {
+      
+      example sentence="Covered with cloth of gold tissued upon blue." {
+        citation source="Bacon."
+      }
+    }
   }
-
-  phrase key="Tissue paper" {
-    definition "very thin, gauzelike paper, used for protecting engravings in books, for wrapping up delicate articles, etc"
-  }
-
 }

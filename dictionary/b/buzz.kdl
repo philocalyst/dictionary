@@ -1,13 +1,72 @@
 dictionary-entry headword="Buzz" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Buzz , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Buzzed"
+  
+  etymology "[An onomatopœia.]"
+  pronunciation respelling="(bŭz)" language="en" script="Latn"
+  pronunciation respelling="(bŭzd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a low, continuous, humming or sibilant sound, like that made by bees with their wings. Hence: To utter a murmuring sound; to speak with a low, humming voice." {
+      
+      example sentence="Like a wasp is buzzed, and stung him." {
+        citation source="Longfellow."
+      }
+      
+      example sentence="""
+However these disturbers of our peace
+ Buzz in the people’s ears.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Buzzing" {
-    definition "To sound forth by buzzing. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To sound forth by buzzing." {
+    }
+    
+    sense definition="To whisper; to communicate, as tales, in an under tone; to spread, as report, by whispers, or secretly." {
+      
+      example sentence="""
+I will buzz abroad such prophecies
+ That Edward shall be fearful of his life.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To talk to incessantly or confidentially in a low humming voice." {
+    }
+    
+    sense definition="To sound with a “buzz”." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A continuous, humming noise, as of bees; a confused murmur, as of general conversation in low tones, or of a general expression of surprise or approbation." {
+      
+      example sentence="I found the whole room in a buzz of politics." {
+        citation source="Addison."
+      }
+      
+      example sentence="There is a buzz all around regarding the sermon." {
+        citation source="Thackeray."
+      }
+    }
+    
+    sense definition="A whisper; a report spread secretly or cautiously." {
+      
+      example sentence="""
+There's a certain buzz
+ Of a stolen marriage.
+""" {
+        citation source="Massinger."
+      }
+    }
+    
+    sense definition="The audible friction of voice consonants." {
+    }
+  }
 }

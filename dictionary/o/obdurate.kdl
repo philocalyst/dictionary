@@ -1,18 +1,37 @@
 dictionary-entry headword="Obdurate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ob\"du*rate" region="General American"
-
+  
+  etymology "[L. obduratus, p. p. of obdurare to harden; ob (see Ob-)+ durare to harden, durus hard. See Dure.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Ob′du-rate" language="en" script="Latn"
+  pronunciation respelling="Ob′du-rate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Obdurate , a. [L. obduratus, p. p. of obdurare to harden; ob (see Ob-)+ durare to harden, durus hard. See" {
+    
+    sense definition="Hardened in feelings, esp. against moral or mollifying influences; unyielding; hard-hearted; stubbornly wicked." {
+      
+      example sentence="The very custom of evil makes the heart obdurate against whatsoever instructions to the contrary." {
+        citation source="Hooker."
+      }
+      
+      example sentence="""
+Art thou obdurate, flinty, hard as steel,
+ Nay, more than flint, for stone at rain relenteth?
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Hard; harsh; rugged; rough; intractable." {
+      
+      example sentence="There is no flesh in man’s obdurate heart." {
+        citation source="Cowper."
+      }
+    }
   }
-
-  phrase key="Dure" {
-    definition "Hardened in feelings, esp. against moral or mollifying influences; unyielding; hard-hearted; stubbornly wicked. The very custom of evil makes the heart obdurate against whatsoever instructions to the contrary. --Hooker. Art thou obdurate, flinty, hard as steel, Nay, more than flint, for stone at rain relenteth? --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To harden." {
+    }
   }
-
-  phrase key="Ob\"du*rate*ly" {
-    definition "adv. -- , n. Obdurate \\Ob\"du*rate\\, v. t. To harden"
-  }
-
 }

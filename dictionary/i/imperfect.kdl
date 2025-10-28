@@ -1,57 +1,74 @@
 dictionary-entry headword="Imperfect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*per\"fect" region="General American"
-
-  etymology "Pref. preter- + imperfect."
-
+  
+  etymology "[L. imperfectus: pref. im- not + perfectus perfect: cf. F imparfait, whence OE. imparfit. See Perfect.]"
+  pronunciation respelling="(ĭm-pẽr′fĕkt)" language="en" script="Latn"
+  pronunciation respelling="Im-per′fect" language="en" script="Latn"
+  pronunciation respelling="Im-per′fect " language="en" script="Latn"
+  pronunciation respelling="Im-per′fect" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Imperfect , a. [L. imperfectus: pref. im- not + perfectus perfect: cf. F imparfait, whence OE. imparfit. See" {
+    
+    sense definition="Not perfect; not complete in all its parts; wanting a part; defective; deficient." {
+      
+      example sentence="Something he left imperfect in the state." {
+        citation source="Shak."
+      }
+      
+      example sentence="Why, then, your other senses grow imperfect." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Preterimperfect , a. & n. Old name of the tense also called" {
-      label type="domain" value="Gram"
-      cross-reference type="related term" target="imperfect"
+    
+    sense definition="Wanting in some elementary organ that is essential to successful or normal activity." {
+      
+      example sentence="He . . . stammered like a child, or an amazed, imperfect person." {
+        citation source="Jer. Taylor."
+      }
     }
-
+    
+    sense definition="Not fulfilling its design; not realizing an ideal; not conformed to a standard or rule; not satisfying the taste or conscience; aesthetically or morally defective." {
+      
+      example sentence="""
+Nothing imperfect or deficient left
+ Of all that he created.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Then say not man’s imperfect, Heaven in fault;
+ Say rather, man's as perfect as he ought.
+""" {
+        citation source="Pope."
+      }
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Gram."
+    }
   }
-
-  phrase key="Perfect" {
-    definition "Not perfect; not complete in all its parts; wanting a part; deective; deficient. Something he left imperfect in the state. --Shak. Why, then, your other senses grow imperfect. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The imperfect tense; or the form of a verb denoting the imperfect tense." {
+    }
   }
-
-  phrase key="Imperfect arch" {
-    definition "an arch of less than a semicircle; a skew arch"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make imperfect." {
+    }
   }
-
-  phrase key="Imperfect cadence" {
-    definition "one not ending with the tonic, but with the dominant or some other chord; one not giving complete rest; a half close"
-  }
-
-  phrase key="Imperfect consonances" {
-    definition "chords like the third and sixth, whose ratios are less simple than those of the fifth and forth"
-  }
-
-  phrase key="Imperfect flower" {
-    definition "a flower wanting either stamens or pistils. --Gray"
-  }
-
-  phrase key="Imperfect interval" {
-    definition "one a semitone less than perfect; as, an imperfect fifth"
-  }
-
-  phrase key="Imperfect number" {
-    definition "a number either greater or less than the sum of its several divisors; in the former case, it is called also a ; in the latter, an"
-  }
-
-  phrase key="Imperfect obligations" {
-    definition "obligations as of charity or gratitude, which cannot be enforced by law"
-  }
-
-  phrase key="Imperfect power" {
-    definition "a number which can not be produced by taking any whole number or vulgar fraction, as a factor, the number of times indicated by the power; thus, 9 is a perfect square, but an imperfect cube"
-  }
-
-  phrase key="Imperfect tense" {
-    definition "a tense expressing past time and incomplete action. Imperfect \\Im*per\"fect\\, n. The imperfect tense; or the form of a verb denoting the imperfect tense. Imperfect \\Im*per\"fect\\, v. t. To make imperfect"
-  }
-
 }

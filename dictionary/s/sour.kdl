@@ -1,73 +1,94 @@
 dictionary-entry headword="Sour" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. s?rian to sour, to become sour."
-
+  
+  etymology "[OE. sour, sur, AS. s�r; akin to D. zuur, G. sauer, OHG. s�r, Icel. s�rr, Sw. sur, Dan. suur, Lith. suras salt, Russ. surovui harsh, rough. Cf. Sorrel, the plant.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having an acid or sharp, biting taste, like vinegar, and the juices of most unripe fruits; acid; tart." {
+      
+      example sentence="All sour things, as vinegar, provoke appetite." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="Changed, as by keeping, so as to be acid, rancid, or musty, turned." {
+    }
+    
+    sense definition="Disagreeable; unpleasant; hence; cross; crabbed; peevish; morose; as, a man of a sour temper; a sour reply." {
+      
+      example sentence="""
+He was a scholar . . . 
+ Lofty and sour to them that loved him not,
+ But to those men that sought him sweet as summer.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Afflictive; painful." {
+    }
+    
+    sense definition="Cold and unproductive; as, sour land; a sour marsh." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To cause to become sour; to cause to turn from sweet to sour; as, exposure to the air sours many substances. So the sun's heat, with different powers, Ripens the grape, the liquor sours. --Swift" {
+    
+    sense definition="A sour or acid substance; whatever produces a painful effect." {
     }
-
-    sense definition="To make cold and unproductive, as soil. --Mortimer" {
-    }
-
-    sense definition="To cause or permit to become harsh or unkindly. --Shak. Pride had not sour'd nor wrath debased my heart. --Harte" {
-      example "Souring his cheeks."
-    }
-
-    sense definition="Having an acid or sharp, biting taste, like vinegar, and the juices of most unripe fruits; acid; tart. All sour things, as vinegar, provoke appetite. --Bacon" {
-    }
-
-    sense definition="Changed, as by keeping, so as to be acid, rancid, or musty, turned" {
-    }
-
-    sense definition="Afflictive; painful. --Shak" {
-      example "Sour adversity."
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To make unhappy, uneasy, or less agreeable. To sour your happiness I must report, The queen is dead. --Shak" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to become sour; to cause to turn from sweet to sour; as, exposure to the air sours many substances." {
+      
+      example sentence="""
+So the sun’s heat, with different powers,
+ Ripens the grape, the liquor sours.
+""" {
+        citation source="Swift."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To macerate, and render fit for plaster or mortar; as, to sour lime for business purposes. Sour \\Sour\\, a. [Compar. ; superl. .] [OE. sour, sur, AS. s?r; akin to D. zuur, G. sauer, OHG. s?r, Icel. s?rr, Sw. sur, Dan. suur, Lith. suras salt, Russ. surovui harsh, rough. Cf. , the plant.]" {
-      cross-reference type="related term" target="Sourer"
-      cross-reference type="related term" target="Sourest"
-      cross-reference type="related term" target="Sorrel"
+    
+    sense definition="To make cold and unproductive, as soil." {
     }
-
-    sense definition="Disagreeable; unpleasant; hence; cross; crabbed; peevish; morose; as, a man of a sour temper; a sour reply. --Swift. He was a scholar . . . Lofty and sour to them that loved him not, But to those men that sought him sweet as summer. --Shak" {
-      example "A sour countenance."
+    
+    sense definition="To make unhappy, uneasy, or less agreeable." {
+      
+      example sentence="""
+To sour your happiness I must report,
+ The queen is dead.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Cold and unproductive; as, sour land; a sour marsh" {
+    
+    sense definition="To cause or permit to become harsh or unkindly." {
+      
+      example sentence="Pride had not sour'd nor wrath debased my heart." {
+        citation source="Harte."
+      }
     }
-
+    
+    sense definition="To macerate, and render fit for plaster or mortar; as, to sour lime for business purposes." {
+    }
   }
-
-  phrase key="Sour dock" {
-    definition "sorrel"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To become sour; to turn from sweet to sour; as, milk soon sours in hot weather; a kind temper sometimes sours in adversity." {
+      
+      example sentence="They keep out melancholy from the virtuous, and hinder the hatred of vice from souring into severity." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Sour gourd" {
-    definition "the gourdlike fruit , and ; also, either of the trees bearing this fruit. See"
-  }
-
-  phrase key="Sour grapes" {
-    definition "See under"
-  }
-
-  phrase key="Sour gum" {
-    definition "See"
-  }
-
-  phrase key="Sour plum" {
-    definition "the edible acid fruit of an Australian tree (); also, the tree itself, which furnished a hard reddish wood used by wheelwrights. Syn: Acid; sharp; tart; acetous; acetose; harsh; acrimonious; crabbed; currish; peevish. Sour \\Sour\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Souring" {
-    definition "] To become sour; to turn from sweet to sour; as, milk soon sours in hot weather; a kind temper sometimes sours in adversity. They keep out melancholy from the virtuous, and hinder the hatred of vice from souring into severity. --Addison"
-  }
-
 }

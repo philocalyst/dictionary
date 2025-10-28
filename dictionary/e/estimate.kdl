@@ -1,16 +1,40 @@
 dictionary-entry headword="Estimate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Es\"ti*mate" region="General American"
-
-  etymology "imp. & p. p. {Estimated}; p. pr. & vb. n. {Estimating}."
-
-  part-of-speech pos="verb" {
-    sense definition="Estimate , v. t. [L. aestimatus, p. p. of aestimare. See" {
+  
+  etymology "[L. aestimatus, p. p. of aestimare. See Esteem, transitive verb]"
+  pronunciation respelling="Es′ti-mate" language="en" script="Latn"
+  pronunciation respelling="Es′ti-mate" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To judge and form an opinion of the value of, from imperfect data, – either the extrinsic (money), or intrinsic (moral), value; to fix the worth of roughly or in a general way; as, to estimate the value of goods or land; to estimate the worth or talents of a person." {
+      
+      example sentence="It is by the weight of silver, and not the name of the piece, that men estimate commodities and exchange them." {
+        citation source="Locke."
+      }
+      
+      example sentence="It is always very difficult to estimate the age in which you are living." {
+        citation source="J. C. Shairp."
+      }
     }
-
+    
+    sense definition="To from an opinion of, as to amount,, number, etc., from imperfect data, comparison, or experience; to make an estimate of; to calculate roughly; to rate; as, to estimate the cost of a trip, the number of feet in a piece of land." {
+    }
   }
-
-  phrase key="Esteem" {
-    definition "To judge and form an opinion of the value of, from imperfect data, -- either the extrinsic (money), or intrinsic (moral), value; to fix the worth of roughly or in a general way; as, to estimate the value of goods or land; to estimate the worth or talents of a person. It is by the weight of silver, and not the name of the piece, that men estimate commodities and exchange them. --Locke. It is always very difficult to estimate the age in which you are living. --J. C. Shairp"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A valuing or rating by the mind, without actually measuring, weighing, or the like; rough or approximate calculation; as, an estimate of the cost of a building, or of the quantity of water in a pond." {
+      
+      example sentence="Weigh success in a moral balance, and our whole estimate is changed." {
+        citation source="J. C. Shairp."
+      }
+      
+      example sentence="""
+No; dear as freedom is, and in my heart’s
+ Just estimation prized above all price.
+""" {
+        citation source="Cowper."
+      }
+    }
   }
-
 }

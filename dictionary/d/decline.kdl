@@ -1,59 +1,115 @@
 dictionary-entry headword="Decline" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*cline\"" region="General American"
-
-  etymology "imp. & p. p. {Declined}; p. pr. & vb. n. {Declining}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To bend, or lean downward; to take a downward direction; to bend over or hang down, as from weakness, weariness, despondency, etc.; to condescend. --Shak. He . . . would decline even to the lowest of his family. --Lady Hutchinson. Disdaining to decline, Slowly he falls, amidst triumphant cries. --Byron. The ground at length became broken and declined rapidly. --Sir W. Scott" {
-      example "With declining head."
+  
+  etymology "[OE. declinen to bend down, lower, sink, decline (a noun), F. décliner to decline, refuse, fr. L. declinare to turn aside, inflect (a part of speech), avoid; de- + clinare to incline; akin to E. lean. See Lean, intransitive verb]"
+  pronunciation respelling="De-cline′" language="en" script="Latn"
+  pronunciation respelling="De-cline′" language="en" script="Latn"
+  pronunciation respelling="De-cline′" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bend, or lean downward; to take a downward direction; to bend over or hang down, as from weakness, weariness, despondency, etc.; to condescend." {
+      
+      example sentence="He . . . would decline even to the lowest of his family." {
+        citation source="Lady Hutchinson."
+      }
+      
+      example sentence="""
+Disdaining to decline,
+ Slowly he falls, amidst triumphant cries.
+""" {
+        citation source="Byron."
+      }
+      
+      example sentence="The ground at length became broken and declined rapidly." {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="To tend or draw towards a close, decay, or extinction; to tend to a less perfect state; to become diminished or impaired; to fail; to sink; to diminish; to lessen; as, the day declines; virtue declines; religion declines; business declines. That empire must decline Whose chief support and sinews are of coin. --Waller. And presume to know . . . Who thrives, and who declines. --Shak" {
+    
+    sense definition="To tend or draw towards a close, decay, or extinction; to tend to a less perfect state; to become diminished or impaired; to fail; to sink; to diminish; to lessen; as, the day declines; virtue declines; religion declines; business declines." {
+      
+      example sentence="""
+That empire must decline
+ Whose chief support and sinews are of coin.
+""" {
+        citation source="Waller."
+      }
+      
+      example sentence="""
+And presume to know . . . 
+ Who thrives, and who declines.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To turn or bend aside; to deviate; to stray; to withdraw; as, a line that declines from straightness; conduct that declines from sound morals. Yet do I not decline from thy testimonies. --Ps. cxix. 157" {
+    
+    sense definition="To turn or bend aside; to deviate; to stray; to withdraw; as, a line that declines from straightness; conduct that declines from sound morals." {
+      
+      example sentence="Yet do I not decline from thy testimonies." {
+        citation source="Ps. cxix. 157."
+      }
     }
-
-    sense definition="To put or turn aside; to turn off or away from; to refuse to undertake or comply with; reject; to shun; to avoid; as, to decline an offer; to decline a contest; he declined any participation with them. Could I Decline this dreadful hour? --Massinger" {
+    
+    sense definition="To turn away; to shun; to refuse; – the opposite of accept or consent; as, he declined, upon principle." {
     }
-
-    sense definition="To inflect, or rehearse in order the changes of grammatical form of; as, to decline a noun or an adjective. Note: Now restricted to such words as have case inflections; but formerly it was applied both to declension and conjugation. After the first declining of a noun and a verb. --Ascham" {
-      label type="domain" value="Gram"
-    }
-
-    sense definition="To run through from first to last; to repeat like a schoolboy declining a noun. [R.] --Shak. Decline \\De*cline\"\\, n. [F. d['e]clin. See , v. i.]" {
-      cross-reference type="related term" target="Decline"
-    }
-
-    sense definition="A falling off; a tendency to a worse state; diminution or decay; deterioration; also, the period when a thing is tending toward extinction or a less perfect state; as, the decline of life; the decline of strength; the decline of virtue and religion. Their fathers lived in the decline of literature. --Swift" {
-    }
-
-    sense definition="That period of a disorder or paroxysm when the symptoms begin to abate in violence; as, the decline of a fever" {
-      label type="domain" value="Medicine"
-    }
-
-    sense definition="A gradual sinking and wasting away of the physical faculties; any wasting disease, esp. pulmonary consumption; as, to die of a decline. --Dunglison. Syn: , , . Usage: Decline marks the first stage in a downward progress; decay indicates the second stage, and denotes a tendency to ultimate destruction; consumption marks a steady decay from an internal exhaustion of strength. The health may experience a decline from various causes at any period of life; it is naturally subject to decay with the advance of old age; consumption may take place at almost any period of life, from disease which wears out the constitution. In popular language decline is often used as synonymous with consumption. By a gradual decline, states and communities lose their strength and vigor; by progressive decay, they are stripped of their honor, stability, and greatness; by a consumption of their resources and vital energy, they are led rapidly on to a completion of their existence" {
-      cross-reference type="related term" target="Decline"
-      cross-reference type="related term" target="Decay"
-      cross-reference type="related term" target="Consumption"
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To turn away; to shun; to refuse; -- the opposite of accept or consent; as, he declined, upon principle. Decline \\De*cline\"\\, v. t" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To bend downward; to bring down; to depress; to cause to bend, or fall." {
+      
+      example sentence="In melancholy deep, with head declined." {
+        citation source="Thomson."
+      }
+      
+      example sentence="""
+And now fair Phoebus gan decline in haste
+ His weary wagon to the western vale.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="To cause to decrease or diminish." {
+      
+      example sentence="He knoweth his error, but will not seek to decline it." {
+        citation source="Burton."
+      }
+    }
+    
+    sense definition="To put or turn aside; to turn off or away from; to refuse to undertake or comply with; reject; to shun; to avoid; as, to decline an offer; to decline a contest; he declined any participation with them." {
+      
+      example sentence="""
+Could I
+ Decline this dreadful hour?
+""" {
+        citation source="Massinger."
+      }
+    }
+    
+    sense definition="To inflect, or rehearse in order the changes of grammatical form of; as, to decline a noun or an adjective." {
+      
+      example sentence="After the first declining of a noun and a verb." {
+        citation source="Ascham."
+      }
+    }
+    
+    sense definition="To run through from first to last; to repeat like a schoolboy declining a noun." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To bend downward; to bring down; to depress; to cause to bend, or fall. In melancholy deep, with head declined. --Thomson. And now fair Phoebus gan decline in haste His weary wagon to the western vale. --Spenser" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A falling off; a tendency to a worse state; diminution or decay; deterioration; also, the period when a thing is tending toward extinction or a less perfect state; as, the decline of life; the decline of strength; the decline of virtue and religion." {
+      
+      example sentence="Their fathers lived in the decline of literature." {
+        citation source="Swift."
+      }
     }
-
-    sense definition="To cause to decrease or diminish. [Obs.] --Beau. & Fl. He knoweth his error, but will not seek to decline it. --Burton" {
-      example "You have declined his means."
+    
+    sense definition="That period of a disorder or paroxysm when the symptoms begin to abate in violence; as, the decline of a fever." {
     }
-
+    
+    sense definition="A gradual sinking and wasting away of the physical faculties; any wasting disease, esp. pulmonary consumption; as, to die of a decline." {
+    }
   }
-
 }

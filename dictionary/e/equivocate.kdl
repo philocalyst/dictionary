@@ -1,17 +1,26 @@
 dictionary-entry headword="Equivocate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*quiv\"o*cate" region="General American"
-
-  etymology "imp. & p. p. {Equivocated}; p. pr. & vb. n. {Equivocating}."
-
-  part-of-speech pos="verb" {
-    sense definition="Equivocate , v. i. [L. aequivocatus, p. p. of aequivocari to be called by the same name, fr. L. aequivocus: cf. F. ['e]quivoquer. See , a.] To use words of equivocal or doubtful signification; to express one's opinions in terms which admit of different senses, with intent to deceive; to use ambiguous expressions with a view to mislead; as, to equivocate is the work of duplicity. All that Garnet had to say for him was that he supposed he meant to equivocate. --Bp. Stillingfleet. Syn: To prevaricate; evade; shuffle; quibble. See" {
-      cross-reference type="related term" target="Equivocal"
+  
+  etymology "[L. aequivocatus, p. p. of aequivocari to be called by the same name, fr. L. aequivocus: cf. F. équivoquer. See Equivocal, adjective]"
+  pronunciation respelling="E-quiv′o-cate" language="en" script="Latn"
+  pronunciation respelling="E-quiv′o-cate" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To use words of equivocal or doubtful signification; to express one’s opinions in terms which admit of different senses, with intent to deceive; to use ambiguous expressions with a view to mislead; as, to equivocate is the work of duplicity." {
+      
+      example sentence="All that Garnet had to say for him was that he supposed he meant to equivocate." {
+        citation source="Bp. Stillingfleet."
+      }
     }
-
   }
-
-  phrase key="Prevaricate" {
-    definition "Equivocate \\E*quiv\"o*cate\\, v. t. To render equivocal or ambiguous. He equivocated his vow by a mental reservation. --Sir G. Buck"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To render equivocal or ambiguous." {
+      
+      example sentence="He equivocated his vow by a mental reservation." {
+        citation source="Sir G. Buck."
+      }
+    }
   }
-
 }

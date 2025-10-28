@@ -1,30 +1,36 @@
 dictionary-entry headword="Duke" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. duc, fr. L. dux, ducis, leader, commander, fr. ducere to lead; akin to AS. te['o"
-
+  
+  etymology "[F. duc, fr. L. dux, ducis, leader, commander, fr. ducere to lead; akin to AS. teón to draw; cf. AS. heretoga (here army) an army leader, general, G. herzog duke. See Tue, and cf. Doge, Duchess, Ducat, Duct, Adduce, Deduct.]"
+  pronunciation respelling="(dūk)" language="en" script="Latn"
+  pronunciation respelling="(dūk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Duke n. n to draw; cf. AS. heretoga (here army) an army leader, general, G. herzog duke. See" {
+    
+    sense definition="A leader; a chief; a prince." {
+      
+      example sentence="Hannibal, duke of Carthage." {
+        citation source="Sir T. Elyot."
+      }
+      
+      example sentence="All were dukes once, who were “duces” – captains or leaders of their people." {
+        citation source="Trench."
+      }
     }
-
+    
+    sense definition="In England, one of the highest order of nobility after princes and princesses of the royal blood and the four archbishops of England and Ireland." {
+    }
+    
+    sense definition="In some European countries, a sovereign prince, without the title of king." {
+    }
   }
-
-  phrase key="Tue" {
-    definition "and cf"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To play the duke." {
+      
+      example sentence="Lord Angelo dukes it well in his absence." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Deduct" {
-    definition "A leader; a chief; a prince. Hannibal, duke of Carthage. --Sir T. Elyot. All were dukes once, who were -- captains or leaders of their people. --Trench"
-  }
-
-  phrase key="Duke's coronet" {
-    definition "See . of"
-  }
-
-  phrase key="To dine with Duke Humphrey" {
-    definition "to go without dinner. See under"
-  }
-
-  phrase key="Dine" {
-    definition "Duke \\Duke\\, v. i. To play the duke. Lord Angelo dukes it well in his absence. -- Shak"
-  }
-
 }

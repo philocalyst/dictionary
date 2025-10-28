@@ -1,15 +1,30 @@
 dictionary-entry headword="Human" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hu\"man" region="General American"
-
-  etymology "Colloq."
-
-  part-of-speech pos="noun" {
-    sense definition="Human , n. A human being. Sprung of humans that inhabit earth. --Chapman. We humans often find ourselves in strange position. --Prof. Wilson. Human \\Hu\"man\\, a. [L. humanus; akin to homo man: cf. F. humain. See , and cf. , .] Belonging to man or mankind; having the qualities or attributes of a man; of or pertaining to man or to the race of man; as, a human voice; human shape; human nature; human sacrifices. To err is human; to forgive, divine. --Pope" {
-      cross-reference type="related term" target="Homage"
-      cross-reference type="related term" target="Humane"
-      cross-reference type="related term" target="Omber"
+  
+  etymology "[L. humanus; akin to homo man: cf. F. humain. See Homage, and cf. Humane, Omber.]"
+  pronunciation respelling="Hu′man" language="en" script="Latn"
+  pronunciation respelling="Hu′man" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Belonging to man or mankind; having the qualities or attributes of a man; of or pertaining to man or to the race of man; as, a human voice; human shape; human nature; human sacrifices." {
+      
+      example sentence="To err is human; to forgive, divine." {
+        citation source="Pope."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A human being." {
+      
+      example sentence="Sprung of humans that inhabit earth." {
+        citation source="Chapman."
+      }
+      
+      example sentence="We humans often find ourselves in strange position." {
+        citation source="Prof. Wilson."
+      }
+    }
+  }
 }

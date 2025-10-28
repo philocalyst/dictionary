@@ -1,14 +1,26 @@
 dictionary-entry headword="Anthem" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="An\"them" region="General American"
-
+  
+  etymology "[OE. antym, antefne, AS. antefen, fr. LL. antiphona, fr. Gr. ἀντίφωνα, neut. pl. of ἀντίφωνον antiphon, or anthem, n. neut., from ἀντίφωνοσ sounding contrary, returning a sound; ἀντί over against + φωνή sound, voice: the anthem being sung by the choristers alternately, one half-choir answering the other: cf. OF. anthaine, anteine, antieune, F. antienne. See Antiphon.]"
+  pronunciation respelling="(ăn′thĕm)" language="en" script="Latn"
+  pronunciation respelling="An′them " language="en" script="Latn"
+  pronunciation respelling="An′them" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Anthem , n. [OE. antym, antefne, AS. antefen, fr. LL. antiphona, fr. Gr. ?, neut. pl. of ? antiphon, or anthem, n. neut., from ? sounding contrary, returning a sound; ? over against + ? sound, voice: the anthem being sung by the choristers alternately, one half-choir answering the other: cf. OF. anthaine, anteine, antieune, F. antienne. See" {
+    
+    sense definition="Formerly, a hymn sung in alternate parts, in present usage, a selection from the Psalms, or other parts of the Scriptures or the liturgy, set to sacred music." {
     }
-
+    
+    sense definition="A song or hymn of praise or devotion; as, a national anthem." {
+    }
   }
-
-  phrase key="Antiphon" {
-    definition "Formerly, a hymn sung in alternate parts, in present usage, a selection from the Psalms, or other parts of the Scriptures or the liturgy, set to sacred music"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To celebrate with anthems." {
+      
+      example sentence="Sweet birds antheming the morn." {
+        citation source="Keats."
+      }
+    }
   }
-
 }

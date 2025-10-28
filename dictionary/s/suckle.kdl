@@ -1,17 +1,36 @@
 dictionary-entry headword="Suckle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Suc\"kle" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[Freq. of suck.]"
+  pronunciation respelling="Suc′kle" language="en" script="Latn"
+  pronunciation respelling="Suc′kle" language="en" script="Latn"
+  pronunciation respelling="Suc′kle" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Suckle , n. A teat. --Sir T. Herbert. Suckle \\Suc\"kle\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Suckled"
+    
+    sense definition="A teat." {
     }
-
   }
-
-  phrase key="Suckling" {
-    definition "] To give suck to; to nurse at the breast. --Addison. The breasts of Hecuba When she did suckle Hector, looked not lovelier. --Shak. They are not weak, suckled by Wisdom. --Landor. Suckle \\Suc\"kle\\, v. i. To nurse; to suck. [R.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give suck to; to nurse at the breast." {
+      
+      example sentence="""
+The breasts of Hecuba
+ When she did suckle Hector, looked not lovelier.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="They are not weak, suckled by Wisdom." {
+        citation source="Landor."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To nurse; to suck." {
+    }
+  }
 }

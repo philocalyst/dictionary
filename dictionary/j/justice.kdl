@@ -1,30 +1,53 @@
 dictionary-entry headword="Justice" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Jus\"tice" region="General American"
-
-  etymology "F., fr. L. justitia, fr. justus just. See {Just}, a."
-
-  part-of-speech pos="noun" {
-    sense definition="The quality of being just; conformity to the principles of righteousness and rectitude in all things; strict performance of moral obligations; practical conformity to human or divine law; integrity in the dealings of men with each other; rectitude; equity; uprightness. Justice and judgment are the haditation of thy throne. -- Ps. ixxxix" {
-    }
-
-    sense definition="The rendering to every one his due or right; just treatment; requital of desert; merited reward or punishment; that which is due to one's conduct or motives. This even-handed justice Commends the ingredients of our poisoned chalice To our own lips. -- Shak" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="The king-becoming graces, As justice, verity, temperance, stableness, . . . I have no relish of them. -- Shak" {
-    }
-
-  }
-
+  
+  etymology "[F., fr. L. justitia, fr. justus just. See Just, adjective]"
+  pronunciation respelling="(jŭs′tĭs)" language="en" script="Latn"
+  pronunciation respelling="Jus′tice " language="en" script="Latn"
+  pronunciation respelling="Jus′tice" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Conformity to truth and reality in expressing opinions and in conduct; fair representation of facts respecting merit or demerit; honesty; fidelity; impartiality; as, the justice of a description or of a judgment; historical justice" {
+    
+    sense definition="The quality of being just; conformity to the principles of righteousness and rectitude in all things; strict performance of moral obligations; practical conformity to human or divine law; integrity in the dealings of men with each other; rectitude; equity; uprightness." {
+      
+      example sentence="Justice and judgment are the haditation of thy throne." {
+        citation source="Ps. ixxxix. 11."
+      }
+      
+      example sentence="""
+The king-becoming graces,
+ As justice, verity, temperance, stableness, . . . 
+ I have no relish of them.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Agreeableness to right; equity; justness; as, the justice of a claim. Justice \\Jus\"tice\\, v. t. To administer justice to. [Obs.] --Bacon" {
+    
+    sense definition="Conformity to truth and reality in expressing opinions and in conduct; fair representation of facts respecting merit or demerit; honesty; fidelity; impartiality; as, the justice of a description or of a judgment; historical justice." {
     }
-
+    
+    sense definition="The rendering to every one his due or right; just treatment; requital of desert; merited reward or punishment; that which is due to one’s conduct or motives." {
+      
+      example sentence="""
+This even-handed justice
+ Commends the ingredients of our poisoned chalice
+ To our own lips.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Agreeableness to right; equity; justness; as, the justice of a claim." {
+    }
+    
+    sense definition="A person duly commissioned to hold courts, or to try and decide controversies and administer justice." {
+      
+      label type="domain" value="Law"
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To administer justice to." {
+    }
+  }
 }

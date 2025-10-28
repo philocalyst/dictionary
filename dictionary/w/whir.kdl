@@ -1,13 +1,33 @@
 dictionary-entry headword="Whir" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Whir , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Whirred"
+  
+  etymology "[Perhaps of imitative origin; cf. D. hvirre to whirl, and E. hurr, hurry, whirl. ���.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To whirl round, or revolve, with a whizzing noise; to fly or more quickly with a buzzing or whizzing sound; to whiz." {
+      
+      example sentence="The partridge bursts away on whirring wings." {
+        citation source="Beattie."
+      }
     }
-
   }
-
-  phrase key="Whirring" {
-    definition "] To whirl round, or revolve, with a whizzing noise; to fly or more quickly with a buzzing or whizzing sound; to whiz. The partridge bursts away on whirring wings. --Beattie. Whir \\Whir\\, v. t. [See to whiz.] To hurry a long with a whizzing sound. [R.] This world to me is like a lasting storm, Whirring me from my friends. --Shak. Whir \\Whir\\, n. A buzzing or whizzing sound produced by rapid or whirling motion; as, the whir of a partridge; the whir of a spinning wheel"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To hurry a long with a whizzing sound." {
+      
+      example sentence="""
+This world to me is like a lasting storm,
+ Whirring me from my friends.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A buzzing or whizzing sound produced by rapid or whirling motion; as, the whir of a partridge; the whir of a spinning wheel." {
+    }
+  }
 }

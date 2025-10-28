@@ -1,25 +1,28 @@
 dictionary-entry headword="Rabid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rab\"id" region="General American"
-
-  etymology "L. rabidus, from rabere to rave. See {Rage}, n."
-
+  
+  etymology "[L. rabidus, from rabere to rave. See Rage, noun]"
+  pronunciation respelling="(răb′ĭd)" language="en" script="Latn"
+  pronunciation respelling="Rab′id " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Furious; raging; extremely violent. The rabid flight Of winds that ruin ships. --Chapman" {
+    
+    sense definition="Furious; raging; extremely violent." {
+      
+      example sentence="""
+The rabid flight
+ Of winds that ruin ships.
+""" {
+        citation source="Chapman."
+      }
     }
-
-    sense definition="Of or pertaining to rabies, or hydrophobia; as, rabid virus" {
-      label type="domain" value="Medicine"
+    
+    sense definition="Extreme, unreasonable, or fanatical in opinion; excessively zealous; as, a rabid socialist." {
     }
-
+    
+    sense definition="Affected with the distemper called rabies; mad; as, a rabid dog or fox." {
+    }
+    
+    sense definition="Of or pertaining to rabies, or hydrophobia; as, rabid virus." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Extreme, unreasonable, or fanatical in opinion; excessively zealous; as, a rabid socialist" {
-    }
-
-    sense definition="Affected with the distemper called rabies; mad; as, a rabid god or fox" {
-    }
-
-  }
-
 }

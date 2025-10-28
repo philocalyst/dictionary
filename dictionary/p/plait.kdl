@@ -1,21 +1,28 @@
 dictionary-entry headword="Plait" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Plait , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Plaited"
+  
+  etymology "[OE. playte, OF. pleit, L. plicatum, plicitum, p. p. of plicare to fold, akin to plectere to plait. See Ply, and cf. Plat to weave, Pleat, Plight fold.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A flat fold; a doubling, as of cloth; a pleat; as, a box plait." {
+      
+      example sentence="The plaits and foldings of the drapery." {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="A braid, as of hair or straw; a plat." {
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Plaiting" {
-    definition "To fold; to double in narrow folds; to pleat; as, to plait a ruffle"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fold; to double in narrow folds; to pleat; as, to plait a ruffle." {
+    }
+    
+    sense definition="To interweave the strands or locks of; to braid; to plat; as, to plait hair; to plait rope." {
+    }
   }
-
-  phrase key="Ply" {
-    definition "A flat fold; a doubling, as of cloth; a pleat; as, a box plait. The plaits and foldings of the drapery. --Addison"
-  }
-
-  phrase key="Polish plait" {
-    definition "Same as"
-  }
-
 }

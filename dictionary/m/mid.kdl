@@ -1,17 +1,40 @@
 dictionary-entry headword="Mid" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Mid (md), a. [Compar. wanting; superl. .] [AS. midd; akin to OS. middi, D. mid (in comp.), OHG. mitti, Icel. mi[eth]r, Goth. midjis, L. medius, Gr. me`sos, Skr. madhya. [root]271. Cf" {
-      cross-reference type="related term" target="Midmost"
-      cross-reference type="related term" target="Amid"
-      cross-reference type="related term" target="Middle"
-      cross-reference type="related term" target="Midst"
-      cross-reference type="related term" target="Mean"
+  
+  etymology "[AS. midd; akin to OS. middi, D. mid (in comp.), OHG. mitti, Icel. miðr, Goth. midjis, L. medius, Gr. μέσος, Skr. madhya. √271. Cf. Amid, Middle, Midst, Mean, Mediate, Meridian, Mizzen, Moiety.]"
+  pronunciation respelling="(mĭd)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Denoting the middle part; as, in mid ocean." {
+      
+      example sentence="""
+No more the mounting larks, while Daphne sings,
+ Shall list’ning in mid air suspend their wings.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Occupying a middle position; middle; as, the mid finger; the mid hour of night." {
+    }
+    
+    sense definition="Made with a somewhat elevated position of some certain part of the tongue, in relation to the palate; midway between the high and the low; – said of certain vowel sounds; as, ā (āle), ĕ (ĕll), ō (ōld). See Guide to Pronunciation, §§ 10, 11." {
+    }
   }
-
-  phrase key="Mediate" {
-    definition "Denoting the middle part; as, in mid ocean. No more the mounting larks, while Daphne sings, Shall list'ning in mid air suspend their wings. --Pope"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Middle." {
+      
+      example sentence="About the mid of night come to my tent." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="See Amid." {
+    }
+  }
 }

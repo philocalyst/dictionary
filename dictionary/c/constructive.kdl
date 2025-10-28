@@ -1,27 +1,20 @@
 dictionary-entry headword="Constructive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*struct\"ive" region="General American"
-
-  etymology "Cf. F. constructif."
-
-  part-of-speech pos="noun" {
-    sense definition="Having ability to construct or form; employed in construction; as, to exhibit constructive power. The constructive fingers of Watts. --Emerson" {
+  
+  etymology "[Cf. F. constructif.]"
+  pronunciation respelling="Con-struct′ive" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Having ability to construct or form; employed in construction; as, to exhibit constructive power." {
+      
+      example sentence="The constructive fingers of Watts." {
+        citation source="Emerson."
+      }
     }
-
-    sense definition="Derived from, or depending on, construction or interpretation; not directly expressed, but inferred" {
+    
+    sense definition="Derived from, or depending on, construction, inference, or interpretation; not directly expressed, but inferred." {
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Constructive crimes" {
-    definition "acts having effects analogous to those of some statutory or common law crimes; as, constructive treason. Constructive crimes are no longer recognized by the courts"
-  }
-
-  phrase key="Constructive notice" {
-    definition "notice imputed by construction of law"
-  }
-
-  phrase key="Constructive trust" {
-    definition "a trust which may be assumed to exist, though no actual mention of it be made"
-  }
-
 }

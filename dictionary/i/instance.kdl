@@ -1,46 +1,66 @@
 dictionary-entry headword="Instance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"stance" region="General American"
-
-  etymology "imp. & p. p. {Instanced}; p. pr. & vb. n. {Instancing}."
-
+  
+  etymology "[F. instance, L. instantia, fr. instans. See Instant.]"
+  pronunciation respelling="In′stance" language="en" script="Latn"
+  pronunciation respelling="In′stance" language="en" script="Latn"
+  pronunciation respelling="In′stance" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act or quality of being instant or pressing; urgency; solicitation; application; suggestion; motion. Undertook at her instance to restore them. --Sir W. Scott" {
+    
+    sense definition="The act or quality of being instant or pressing; urgency; solicitation; application; suggestion; motion." {
+      
+      example sentence="Undertook at her instance to restore them." {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="That which is instant or urgent; motive. [Obs.] The instances that second marriage move Are base respects of thrift, but none of love. --Shak" {
+    
+    sense definition="That which is instant or urgent; motive." {
+      
+      example sentence="""
+The instances that second marriage move
+ Are base respects of thrift, but none of love.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Occasion; order of occurrence. These seem as if, in the time of Edward I., they were drawn up into the form of a law, in the first instance. --Sir M. Hale" {
+    
+    sense definition="Occasion; order of occurrence." {
+      
+      example sentence="These seem as if, in the time of Edward I., they were drawn up into the form of a law, in the first instance." {
+        citation source="Sir M. Hale."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which offers itself or is offered as an illustrative case; something cited in proof or exemplification; a case occurring; an example. Most remarkable instances of suffering. --Atterbury" {
+    
+    sense definition="That which offers itself or is offered as an illustrative case; something cited in proof or exemplification; a case occurring; an example; as, we could find no instance of poisoning in the town within the past year." {
+      
+      example sentence="Most remarkable instances of suffering." {
+        citation source="Atterbury."
+      }
     }
-
-    sense definition="A token; a sign; a symptom or indication. --Shak" {
+    
+    sense definition="A token; a sign; a symptom or indication." {
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Causes of instance" {
-    definition "those which proceed at the solicitation of some party. --Hallifax"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To mention as a case or example; to refer to; to cite; as, to instance a fact." {
+      
+      example sentence="I shall not instance an abstruse author." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Court of first instance" {
-    definition "the court by which a case is first tried"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To give an example." {
+      
+      example sentence="This story doth not only instance in kingdoms, but in families too." {
+        citation source="Jer. Taylor."
+      }
+    }
   }
-
-  phrase key="For instance" {
-    definition "by way of example or illustration"
-  }
-
-  phrase key="Instance Court" {
-    definition "the Court of Admiralty acting within its ordinary jurisdiction, as distinguished from its action as a prize court. Syn: Example; case. See"
-  }
-
 }

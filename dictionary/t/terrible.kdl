@@ -1,20 +1,26 @@
 dictionary-entry headword="Terrible" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ter\"ri*ble" region="General American"
-
-  etymology "F., fr. L. terribilis, fr. terrere to frighten. See {Terror}."
-
-  part-of-speech pos="noun" {
-    sense definition="Adapted or likely to excite terror, awe, or dread; dreadful; formidable. Prudent in peace, and terrible in war. --Prior. Thou shalt not be affrighted at them; for the Lord thy God is among you, a mighty God and terrible. --Deut. vii" {
+  
+  etymology "[F., fr. L. terribilis, fr. terrere to frighten. See Terror.]"
+  pronunciation respelling="Ter′ri-ble" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Adapted or likely to excite terror, awe, or dread; dreadful; formidable." {
+      
+      example sentence="Prudent in peace, and terrible in war." {
+        citation source="Prior."
+      }
+      
+      example sentence="Thou shalt not be affrighted at them; for the Lord thy God is among you, a mighty God and terrible." {
+        citation source="Deut. vii. 21."
+      }
     }
-
-    sense definition="2. Excessive; extreme; severe. [Colloq.] The terrible coldness of the season. --Clarendon. Syn: Terrific; fearful; frightful; formidable; dreadful; horrible; shocking; awful. -- , n. --" {
-      cross-reference type="related term" target="Ter\"ri*ble*ness"
+    
+    sense definition="Excessive; extreme; severe." {
+      
+      example sentence="The terrible coldness of the season." {
+        citation source="Clarendon."
+      }
     }
-
   }
-
-  phrase key="Ter\"ri*bly" {
-    definition "adv"
-  }
-
 }

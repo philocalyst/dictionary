@@ -1,18 +1,40 @@
 dictionary-entry headword="Retail" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re\"tail" region="General American"
-
-  etymology "imp. & p. p. {Retailed};p. pr. & vb. n. {Retailing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Retail , a. Done at retail; engaged in retailing commodities; as a retail trade; a retail grocer. Retail \\Re*tail\"\\, v. t. [Cf. F. retailler to cut again; pref. re- re + tailler to cut. See , n., , and cf" {
-      cross-reference type="related term" target="Retail"
-      cross-reference type="related term" target="Tailor"
+  
+  etymology "[F. retaille piece cut off, shred, paring, or OF. retail, from retailler. See Retail, verb]"
+  pronunciation respelling="(rē′tāl)" language="en" script="Latn"
+  pronunciation respelling="(rē̍-tāl′)" language="en" script="Latn"
+  pronunciation respelling="Re′tail " language="en" script="Latn"
+  pronunciation respelling="Re′tail" language="en" script="Latn"
+  pronunciation respelling="Re-tail′ " language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="The sale of commodities in small quantities or parcels; – opposed to wholesale; sometimes, the sale of commodities at second hand." {
     }
-
   }
-
-  phrase key="Detail" {
-    definition "To sell in small quantities, as by the single yard, pound, gallon, etc.; to sell directly to the consumer; as, to retail cloth or groceries"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Done at retail; engaged in retailing commodities; as a retail trade; a retail grocer." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To sell in small quantities, as by the single yard, pound, gallon, etc.; to sell directly to the consumer; as, to retail cloth or groceries." {
+    }
+    
+    sense definition="To sell at second hand." {
+    }
+    
+    sense definition="To distribute in small portions or at second hand; to tell again or to many (what has been told or done); to report; as, to retail slander." {
+      
+      example sentence="""
+He is wit’s peddler, and retails his wares
+ At wakes and wassails.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

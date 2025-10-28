@@ -1,23 +1,27 @@
 dictionary-entry headword="Ordination" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Or`di*na\"tion" region="General American"
-
-  etymology "L. ordinatio: cf. F. ordination."
-
+  
+  etymology "[L. ordinatio: cf. F. ordination.]"
+  pronunciation respelling="Orˊdi-na′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of ordaining, appointing, or setting apart; the state of being ordained, appointed, etc. The holy and wise ordination of God. --Jer. Taylor. Virtue and vice have a natural ordination to the happiness and misery of life respectively. --Norris" {
+    
+    sense definition="The act of ordaining, appointing, or setting apart; the state of being ordained, appointed, etc." {
+      
+      example sentence="The holy and wise ordination of God." {
+        citation source="Jer. Taylor."
+      }
+      
+      example sentence="Virtue and vice have a natural ordination to the happiness and misery of life respectively." {
+        citation source="Norris."
+      }
     }
-
-    sense definition="The act of setting apart to an office in the Christian ministry; the conferring of holy orders" {
-      label type="domain" value="Eccl"
+    
+    sense definition="The act of setting apart to an office in the Christian ministry; the conferring of holy orders." {
     }
-
-    sense definition="Disposition; arrangement; order. [R.]" {
+    
+    sense definition="Disposition; arrangement; order." {
+      
+      label type="domain" value="Geom."
     }
-
   }
-
-  phrase key="Angle of ordination" {
-    definition "the angle between the axes of cordinates"
-  }
-
 }

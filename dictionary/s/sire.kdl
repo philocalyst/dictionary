@@ -1,16 +1,48 @@
 dictionary-entry headword="Sire" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. sire, originally, an older person. See Sir.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Sire , n. [F. sire, originally, an older person. See" {
+    
+    sense definition="A lord, master, or other person in authority. See Sir." {
+      
+      example sentence="""
+Pain and distress, sickness and ire,
+ And melancholy that angry sire,
+ Be of her palace senators.
+""" {
+        citation source="Rom. of R."
+      }
     }
-
+    
+    sense definition="A tittle of respect formerly used in speaking to elders and superiors, but now only in addressing a sovereign." {
+    }
+    
+    sense definition="A father; the head of a family; the husband." {
+      
+      example sentence="Jankin thet was our sire [i.e., husband]." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="And raise his issue, like a loving sire." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A creator; a maker; an author; an originator." {
+      
+      example sentence="[He] was the sire of an immortal strain." {
+        citation source="Shelley."
+      }
+    }
+    
+    sense definition="The male parent of a beast; – applied especially to horses; as, the horse had a good sire." {
+    }
   }
-
-  phrase key="Sir" {
-    definition "A lord, master, or other person in authority. See . Pain and distress, sickness and ire, And melancholy that angry sire, Be of her palace senators. --Rom. of R"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To beget; to procreate; – used of beasts, and especially of stallions." {
+    }
   }
-
-  phrase key="Siring" {
-    definition "] To beget; to procreate; -- used of beasts, and especially of stallions"
-  }
-
 }

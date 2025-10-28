@@ -1,44 +1,99 @@
 dictionary-entry headword="Sport" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="That which diverts, and makes mirth; pastime; amusement. It is as sport a fool do mischief. --prov. x. 23. Her sports were such as carried riches of knowledge upon the stream of delight. --Sir P. Sidney. Think it but a minute spent in sport. --Shak" {
-    }
-
-    sense definition="That with which one plays, or which is driven about in play; a toy; a plaything; an object of mockery. Flitting leaves, the sport of every wind. --Dryden. Never does man appear to greater disadvantage than when he is the sport of his own ungoverned pasions. --John Clarke" {
-    }
-
-    sense definition="Play; idle jingle. An author who should introduce such a sport of words upon our stage would meet with small applause. --Broome" {
-    }
-
-    sense definition="(Bot. & Zo[\"o]l.) A plant or an animal, or part of a plant or animal, which has some peculiarity not usually seen in the species; an abnormal variety or growth. See , under" {
-      cross-reference type="related term" target="Sporting plant"
-      cross-reference type="related term" target="Sporting"
-    }
-
-    sense definition="A sportsman; a gambler. [Slang]" {
-    }
-
-  }
-
+  
+  etymology "[Abbreviated from disport.]"
+  pronunciation respelling="(spōrt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Mock; mockery; contemptuous mirth; derision. Then make sport at me; then let me be your jest.Shak" {
+    
+    sense definition="That which diverts, and makes mirth; pastime; amusement." {
+      
+      example sentence="It is as sport to a fool to do mischief." {
+        citation source="Prov. x. 23."
+      }
+      
+      example sentence="Her sports were such as carried riches of knowledge upon the stream of delight." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="Think it but a minute spent in sport." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Diversion of the field, as fowling, hunting, fishing, racing, games, and the like, esp. when money is staked" {
+    
+    sense definition="Mock; mockery; contemptuous mirth; derision." {
+      
+      example sentence="Then make sport at me; then let me be your jest." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="That with which one plays, or which is driven about in play; a toy; a plaything; an object of mockery." {
+      
+      example sentence="Flitting leaves, the sport of every wind." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Never does man appear to greater disadvantage than when he is the sport of his own ungoverned passions." {
+        citation source="John Clarke."
+      }
+    }
+    
+    sense definition="Play; idle jingle." {
+      
+      example sentence="An author who should introduce such a sport of words upon our stage would meet with small applause." {
+        citation source="Broome."
+      }
+    }
+    
+    sense definition="Diversion of the field, as fowling, hunting, fishing, racing, games, and the like, esp. when money is staked." {
+    }
+    
+    sense definition="A plant or an animal, or part of a plant or animal, which has some peculiarity not usually seen in the species; an abnormal variety or growth. See Sporting plant, under Sporting." {
+    }
+    
+    sense definition="A sportsman; a gambler." {
+    }
   }
-
-  phrase key="In sport" {
-    definition "in jest; for play or diversion. --Prov. xxvi. 19. Syn: Play; game; diversion; frolic; mirth; mock; mockery; jeer. Sport \\Sport\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-    example "So is the man that deceiveth his neighbor, and saith, Am not I in sport?"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To play; to frolic; to wanton." {
+      
+      example sentence="""
+[Fish], sporting with quick glance,
+ Show to the sun their waved coats dropt with gold.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To practice the diversions of the field or the turf; to be given to betting, as upon races." {
+    }
+    
+    sense definition="To trifle." {
+    }
   }
-
-  phrase key="Sporting" {
-    definition "To play; to frolic; to wanton. , sporting with quick glance, Show to the sun their waved coats dropt with gold. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To divert; to amuse; to make merry; – used with the reciprocal pronoun." {
+      
+      example sentence="Against whom do ye sport yourselves?" {
+        citation source="Isa. lvii. 4."
+      }
+    }
+    
+    sense definition="To represent by any kind of play." {
+      
+      example sentence="Now sporting on thy lyre the loves of youth." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To exhibit, or bring out, in public; to use or wear; as, to sport a new equipage." {
+    }
+    
+    sense definition="To give utterance to in a sportive manner; to throw out in an easy and copious manner; – with off; as, to sport off epigrams." {
+    }
   }
-
-  phrase key="To sport one's oak" {
-    definition "See under , n"
-  }
-
 }

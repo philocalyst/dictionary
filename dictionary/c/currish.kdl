@@ -1,14 +1,23 @@
 dictionary-entry headword="Currish" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cur\"rish" region="General American"
-
-  etymology "From {Cur}."
-
+  
+  etymology "[From Cur.]"
+  pronunciation respelling="(k?r′r?sh)" language="en" script="Latn"
+  pronunciation respelling="Cur′rish " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Currish (k?r\"r?sh), a. Having the qualities, or exhibiting the characteristics, of a cur; snarling; quarrelsome; snappish; churlish; hence, also malicious; malignant; brutal. Thy currish spirit Governed a wolf. --Shak. Some currish plot, -- some trick. --Lockhart. -- , adv. -- , n" {
-      cross-reference type="related term" target="Cur\"rish*ly"
-      cross-reference type="related term" target="Cur\"rish*ness"
+    
+    sense definition="Having the qualities, or exhibiting the characteristics, of a cur; snarling; quarrelsome; snappish; churlish; hence, also malicious; malignant; brutal." {
+      
+      example sentence="""
+Thy currish spirit
+ Governed a wolf.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Some currish plot, – some trick." {
+        citation source="Lockhart."
+      }
     }
-
   }
-
 }

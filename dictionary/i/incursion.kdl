@@ -1,14 +1,29 @@
 dictionary-entry headword="Incursion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*cur\"sion" region="General American"
-
+  
+  etymology "[L. incursio: cf. F. incursion. See Incur.]"
+  pronunciation respelling="In-cur′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Incursion , n. [L. incursio: cf. F. incursion. See" {
+    
+    sense definition="A running into; hence, an entering into a territory with hostile intention; a temporary invasion; a predatory or harassing inroad; a raid." {
+      
+      example sentence="""
+The Scythian, whose incursions wild
+ Have wasted Sogdiana.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The incursions of the Goths disordered the affairs of the Roman Empire." {
+        citation source="Arbuthnot."
+      }
     }
-
+    
+    sense definition="Attack; occurrence." {
+      
+      example sentence="Sins of daily incursion." {
+        citation source="South."
+      }
+    }
   }
-
-  phrase key="Incur" {
-    definition "A running into; hence, an entering into a territory with hostile intention; a temporary invasion; a predatory or harassing inroad; a raid. The Scythian, whose incursions wild Have wasted Sogdiana. --Milton. The incursions of the Goths disordered the affairs of the Roman Empire. --Arbuthnot"
-  }
-
 }

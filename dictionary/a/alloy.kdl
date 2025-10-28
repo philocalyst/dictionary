@@ -1,37 +1,48 @@
 dictionary-entry headword="Alloy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al*loy\"" region="General American"
-
-  etymology "OE. alai, OF. alei, F. aloyer, to alloy, alier to ally. See {Alloy}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="Any combination or compound of metals fused together; a mixture of metals; for example, brass, which is an alloy of copper and zinc. But when mercury is one of the metals, the compound is called an amalgam" {
+  
+  etymology "[OE. alai, OF. alei, F. aloyer, to alloy, alier to ally. See Alloy, transitive verb]"
+  pronunciation respelling="Al-loy′" language="en" script="Latn"
+  pronunciation respelling="Al-loy′" language="en" script="Latn"
+  pronunciation respelling="Al-loy′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Any combination or compound of metals fused together; a mixture of metals; for example, brass, which is an alloy of copper and zinc. But when mercury is one of the metals, the compound is called an amalgam." {
     }
-
-    sense definition="A baser metal mixed with a finer. Fine silver is silver without the mixture of any baser metal. Alloy is baser metal mixed with it. --Locke" {
+    
+    sense definition="The quality, or comparative purity, of gold or silver; fineness." {
     }
-
+    
+    sense definition="A baser metal mixed with a finer." {
+      
+      example sentence="Fine silver is silver without the mixture of any baser metal. Alloy is baser metal mixed with it." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="Admixture of anything which lessens the value or detracts from; as, no happiness is without alloy." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="The quality, or comparative purity, of gold or silver; fineness" {
+    
+    sense definition="To reduce the purity of by mixing with a less valuable substance; as, to alloy gold with silver or copper, or silver with copper." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Admixture of anything which lessens the value or detracts from; as, no happiness is without alloy. --F. Harrison. Alloy \\Al*loy\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      example "Pure English without Latin alloy."
-      cross-reference type="related term" target="Alloyed"
+    
+    sense definition="To mix, as metals, so as to form a compound." {
     }
-
+    
+    sense definition="To abate, impair, or debase by mixture; to allay; as, to alloy pleasure with misfortunes." {
+    }
   }
-
-  phrase key="Alloying" {
-    definition "] [F. aloyer, OF. alier, allier, later allayer, fr. L. aligare. See , n., , v. t., and cf"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To form a metallic compound." {
+      
+      example sentence="Gold and iron alloy with ease." {
+        citation source="Ure."
+      }
+    }
   }
-
-  phrase key="Allay" {
-    definition "To reduce the purity of by mixing with a less valuable substance; as, to alloy gold with silver or copper, or silver with copper"
-  }
-
 }

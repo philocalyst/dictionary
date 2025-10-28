@@ -1,30 +1,80 @@
 dictionary-entry headword="Gorge" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. gorge, LL. gorgia, throat, narrow pass, and gorga abyss, whirlpool, prob. fr. L. gurgea whirlpool, gulf, abyss; cf. Skr. gargara whirlpool, gṛ to devour. Cf. Gorget.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Gorge , n. A primitive device used instead of a fishhook, consisting of an object easy to be swallowed but difficult to be ejected or loosened, as a piece of bone or stone pointed at each end and attached in the middle to a line. Gorge \\Gorge\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Angling"
-      cross-reference type="related term" target="Gorged"
+    
+    sense definition="The throat; the gullet; the canal by which food passes to the stomach." {
+      
+      example sentence="Wherewith he gripped her gorge with so great pain." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Now, how abhorred! . . . my gorge rises at it." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A narrow passage or entrance" {
+    }
+    
+    sense definition="A defile between mountains." {
+    }
+    
+    sense definition="The entrance into a bastion or other outwork of a fort; – usually synonymous with rear. See Illust. of Bastion." {
+    }
+    
+    sense definition="That which is gorged or swallowed, especially by a hawk or other fowl." {
+      
+      example sentence="""
+And all the way, most like a brutish beast,
+ e spewed up his gorge, that all did him detest.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A filling or choking of a passage or channel by an obstruction; as, an ice gorge in a river." {
+    }
+    
+    sense definition="A concave molding; a cavetto." {
+    }
+    
+    sense definition="The groove of a pulley." {
+    }
+    
+    sense definition="A primitive device used instead of a fishhook, consisting of an object easy to be swallowed but difficult to be ejected or loosened, as a piece of bone or stone pointed at each end and attached in the middle to a line." {
+      
+      label type="domain" value="Gearing"
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Gorging" {
-    definition "To swallow; especially, to swallow with greediness, or in large mouthfuls or quantities. The fish has gorged the hook. --Johnson"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To swallow; especially, to swallow with greediness, or in large mouthfuls or quantities." {
+      
+      example sentence="The fish has gorged the hook." {
+        citation source="Johnson."
+      }
+    }
+    
+    sense definition="To glut; to fill up to the throat; to satiate." {
+      
+      example sentence="The giant gorged with flesh." {
+        citation source="Addison."
+      }
+      
+      example sentence="Gorge with my blood thy barbarous appetite." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Gorget" {
-    definition "The throat; the gullet; the canal by which food passes to the stomach. Wherewith he gripped her gorge with so great pain. --Spenser. Now, how abhorred! . . . my gorge rises at it. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To eat greedily and to satiety." {
+    }
   }
-
-  phrase key="Bastion" {
-    definition "That which is gorged or swallowed, especially by a hawk or other fowl. And all the way, most like a brutish beast, e spewed up his gorge, that all did him detest. --Spenser"
-  }
-
-  phrase key="Gorge circle" {
-    definition "the outline of the smallest cross section of a hyperboloid of revolution"
-  }
-
-  phrase key="Gorge hook" {
-    definition "two fishhooks, separated by a piece of lead. --Knight. Gorge \\Gorge\\, v. i. To eat greedily and to satiety. --Milton"
-  }
-
 }

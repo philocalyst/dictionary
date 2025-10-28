@@ -1,12 +1,22 @@
 dictionary-entry headword="Ensample" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="En*sam\"ple" region="General American"
-
-  etymology "OF. ensample, essample, F. exemple. See {Example}."
-
+  
+  etymology "[OF. ensample, essample, F. exemple. See Example.]"
+  pronunciation respelling="En-sam′ple" language="en" script="Latn"
+  pronunciation respelling="En-sam′ple" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Ensample , n. An example; a pattern or model for imitation. [Obs.] --Tyndale. Being ensamples to the flock. --1 Pet. v. 3. Ensample \\En*sam\"ple\\, v. t. To exemplify, to show by example. [Obs.] --Spenser" {
+    
+    sense definition="An example; a pattern or model for imitation." {
+      
+      example sentence="Being ensamples to the flock." {
+        citation source="1 Pet. v. 3."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To exemplify, to show by example." {
+    }
+  }
 }

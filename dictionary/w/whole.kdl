@@ -1,47 +1,56 @@
 dictionary-entry headword="Whole" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. hole, hol, hal, hool, AS. h[=a"
-
-  part-of-speech pos="noun" {
-    sense definition="Containing the total amount, number, etc.; comprising all the parts; free from deficiency; all; total; entire; as, the whole earth; the whole solar system; the whole army; the whole nation. --Milton. The whole race of mankind. --Shak" {
-      example "On their whole host I flew unarmed."
-    }
-
-    sense definition="When Sir Lancelot's deadly hurt was whole. --Tennyson" {
-    }
-
-  }
-
+  
+  etymology "[OE. hole, hol, hal, hool, AS. hāl well, sound, healthy; akin to OFries. & OS. h�l, D. heel, G. heil, Icel. heill, Sw. hel whole, Dan. heel, Goth. hails well, sound, OIr. c�l augury. Cf. Hale, Hail to greet, Heal to cure, Health, Holy.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="Complete; entire; not defective or imperfect; not broken or fractured; unimpaired; uninjured; integral; as, a whole orange; the egg is whole; the vessel is whole. My life is yet whole in me. --2 Sam. i. 9" {
+    
+    sense definition="Containing the total amount, number, etc.; comprising all the parts; free from deficiency; all; total; entire; as, the whole earth; the whole solar system; the whole army; the whole nation." {
+      
+      example sentence="The whole race of mankind." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Possessing, or being in a state of, heath and soundness; healthy; sound; well. [She] findeth there her friends hole and sound. --Chaucer. They that be whole need not a physician. --Matt. ix" {
+    
+    sense definition="Complete; entire; not defective or imperfect; not broken or fractured; unimpaired; uninjured; integral; as, a whole orange; the egg is whole; the vessel is whole." {
+      
+      example sentence="My life is yet whole in me." {
+        citation source="2 Sam. i. 9."
+      }
     }
-
+    
+    sense definition="Possessing, or being in a state of, heath and soundness; healthy; sound; well." {
+      
+      example sentence="[She] findeth there her friends hole and sound." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="They that be whole need not a physician." {
+        citation source="Matt. ix. 12."
+      }
+      
+      example sentence="When Sir Lancelot’s deadly hurt was whole." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Whole blood" {
-    definition "(Law of Descent) See under , n., 2"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The entire thing; the entire assemblage of parts; totality; all of a thing, without defect or exception; a thing complete in itself." {
+      
+      example sentence="""
+This not the whole of life to live,
+ Nor all of death to die.
+""" {
+        citation source="J. Montgomery."
+      }
+    }
+    
+    sense definition="A regular combination of parts; a system." {
+      
+      example sentence="Parts answering parts shall slide into a whole." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Whole note" {
-    definition "the note which represents a note of longest duration in common use; a semibreve"
-  }
-
-  phrase key="Whole number" {
-    definition "a number which is not a fraction or mixed number; an integer"
-  }
-
-  phrase key="Whole snipe" {
-    definition "The entire thing; the entire assemblage of parts; totality; all of a thing, without defect or exception; a thing complete in itself. ``This not the whole of life to live, Nor all of death to die. --J. Montgomery"
-  }
-
-  phrase key="Committee of the whole" {
-    definition "See under"
-  }
-
-  phrase key="Upon the whole" {
-    definition "considering all things; taking everything into account; in view of all the circumstances or conditions. Syn: Totality; total; amount; aggregate; gross"
-  }
-
 }

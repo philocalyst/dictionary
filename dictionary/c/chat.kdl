@@ -1,32 +1,48 @@
 dictionary-entry headword="Chat" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A twig, cone, or little branch. See" {
-      cross-reference type="related term" target="Chit"
+  
+  etymology "[From Chatter. √22.]"
+  pronunciation respelling="(chăt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To talk in a light and familiar manner; to converse without form or ceremony; to gossip." {
+      
+      example sentence="To chat a while on their adventures." {
+        citation source="Dryden."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To talk of." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="pl. Small stones with ore" {
-      label type="domain" value="Mining"
+    
+    sense definition="Light, familiar talk; conversation; gossip." {
+      
+      example sentence="""
+Snuff, or fan, supply each pause of chat,
+ With singing, laughing, ogling, and all that.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="A bird of the genus Icteria, allied to the warblers, in America. The best known species are the yellow-breasted chat (Icteria viridis), and the long-tailed chat (Icteria longicauda). In Europe the name is given to several birds of the family Saxicolidæ, as the stonechat, and whinchat." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Chat potatoes" {
-    definition "small potatoes, such as are given to swine. Chat \\Chat\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A twig, cone, or little branch. See Chit." {
+    }
+    
+    sense definition="Small stones with ore." {
+    }
   }
-
-  phrase key="Chatting" {
-    definition "Light, familiar talk; conversation; gossip. Snuff, or fan, supply each pause of chat, With singing, laughing, ogling, and all that. --Pope"
-  }
-
-  phrase key="stonechat" {
-    definition "and"
-  }
-
-  phrase key="Bush chat" {
-    definition "See under"
-  }
-
 }

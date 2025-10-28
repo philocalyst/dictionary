@@ -1,32 +1,44 @@
 dictionary-entry headword="Shack" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Prov. E., to shake, to shed. See {Shake}."
-
+  
+  etymology "[Prov. E., to shake, to shed. See Shake.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To shed or fall, as corn or grain at harvest." {
+    }
+    
+    sense definition="To feed in stubble, or upon waste corn." {
+    }
+    
+    sense definition="To wander as a vagabond or a tramp." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="a small simple dwelling, usually having only one room and of flimsy construction; a hut; a shanty; a cabin." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To shed or fall, as corn or grain at harvest. [Prov. Eng.] --Grose" {
+    
+    sense definition="The grain left after harvest or gleaning; also, nuts which have fallen to the ground." {
     }
-
-    sense definition="To feed in stubble, or upon waste corn. [Prov. Eng.]" {
+    
+    sense definition="Liberty of winter pasturage." {
     }
-
-    sense definition="The grain left after harvest or gleaning; also, nuts which have fallen to the ground. [Prov. Eng.]" {
+    
+    sense definition="A shiftless fellow; a low, itinerant beggar; a vagabond; a tramp." {
+      
+      example sentence="All the poor old shacks about the town found a friend in Deacon Marble." {
+        citation source="H. W. Beecher."
+      }
+      
+      example sentence="These miserable shacks are so low that their occupants cannot stand erect." {
+        citation source="D. C. Worcester."
+      }
+      
+      label type="domain" value="Eng.Law"
     }
-
-    sense definition="Liberty of winter pasturage. [Prov. Eng.]" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To wander as a vagabond or a tramp. [Prev.Eng.] Shack \\Shack\\, n. [Cf. Scot. shag refuse of barley or oats.]" {
-    }
-
-    sense definition="A shiftless fellow; a low, itinerant beggar; a vagabond; a tramp. [Prov. Eng. & Colloq. U.S.] --Forby. All the poor old shacks about the town found a friend in Deacon Marble. --H. W. Beecher" {
-    }
-
-  }
-
-  phrase key="Common of shack" {
-    definition "(Eng.Law), the right of persons occupying lands lying together in the same common field to turn out their cattle to range in it after harvest. --Cowell. Shack \\Shack\\, n. A hut; a shanty; a cabin. [Colloq.] These miserable shacks are so low that their occupants cannot stand erect. --D. C. Worcester"
-  }
-
 }

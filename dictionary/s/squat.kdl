@@ -1,23 +1,66 @@
 dictionary-entry headword="Squat" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. squatten to crush, OF. esquater, esquatir (cf. It. quatto squat, cowering), perhaps fr. L. ex + coactus, p. p. of cogere to drive or urge together. See Cogent, Squash, transitive verb]"
+  pronunciation respelling="(skwŏt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Squat , n. The angel fish (). Squat \\Squat\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="Squatina angelus"
-      cross-reference type="related term" target="Squatted"
+    
+    sense definition="The angel fish (Squatina angelus)." {
     }
-
   }
-
-  phrase key="Squatting" {
-    definition "] [OE. squatten to crush, OF. esquater, esquatir (cf. It. quatto squat, cowering), perhaps fr. L. ex + coactus, p. p. cogere to drive or urge together. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To sit down upon the hams or heels; as, the savages squatted near the fire." {
+    }
+    
+    sense definition="To sit close to the ground; to cower; to stoop, or lie close, to escape observation, as a partridge or rabbit." {
+    }
+    
+    sense definition="To settle on another’s land without title; also, to settle on common or public lands." {
+    }
   }
-
-  phrase key="Cogent" {
-    definition "To sit down upon the hams or heels; as, the savages squatted near the fire"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To bruise or make flat by a fall." {
+    }
   }
-
-  phrase key="Squat snipe" {
-    definition "the jacksnipe; -- called also"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Sitting on the hams or heels; sitting close to the ground; cowering; crouching." {
+      
+      example sentence="""
+Him there they found,
+ Squat like a toad, close at the ear of Eve.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Short and thick, like the figure of an animal squatting." {
+      
+      example sentence="The head [of the squill insect] is broad and squat." {
+        citation source="Grew."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The posture of one that sits on his heels or hams, or close to the ground." {
+    }
+    
+    sense definition="A sudden or crushing fall." {
+    }
+    
+    sense definition="A small vein of ore." {
+    }
+    
+    sense definition="A mineral consisting of tin ore and spar." {
+      
+      label type="domain" value="Zool."
+    }
+  }
 }

@@ -1,30 +1,39 @@
 dictionary-entry headword="Foundation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Foun*da\"tion" region="General American"
-
+  
+  etymology "[F. fondation, L. fundatio. See Found to establish.]"
+  pronunciation respelling="Foun-da′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Foundation , n. [F. fondation, L. fundatio. See" {
+    
+    sense definition="The act of founding, fixing, establishing, or beginning to erect." {
     }
-
+    
+    sense definition="That upon which anything is founded; that on which anything stands, and by which it is supported; the lowest and supporting layer of a superstructure; groundwork; basis." {
+      
+      example sentence="Behold, I lay in Zion, for a foundation, a stone . . . a precious corner stone, a sure foundation." {
+        citation source="Is. xxviii. 16."
+      }
+      
+      example sentence="The foundation of a free common wealth." {
+        citation source="Motley."
+      }
+    }
   }
-
-  phrase key="Found" {
-    definition "The act of founding, fixing, establishing, or beginning to erect"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A donation or legacy appropriated to support a charitable institution, and constituting a permanent fund; endowment." {
+      
+      example sentence="He was entered on the foundation of Westminster." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="That which is founded, or established by endowment; an endowed institution or charity; as, the Ford Foundation." {
+      
+      example sentence="Against the canon laws of our foundation." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Foundation course" {
-    definition "See , under , n"
-  }
-
-  phrase key="Foundation muslin" {
-    definition "an open-worked gummed fabric used for stiffening dresses, bonnets, etc"
-  }
-
-  phrase key="Foundation school" {
-    definition "in England, an endowed school"
-  }
-
-  phrase key="To be on a foundation" {
-    definition "to be entitled to a support from the proceeds of an endowment, as a scholar or a fellow of a college"
-  }
-
 }

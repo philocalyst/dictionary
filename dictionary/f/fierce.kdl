@@ -1,24 +1,28 @@
 dictionary-entry headword="Fierce" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Fiercer}; superl. {Fiercest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Furious; violent; unrestrained; impetuous; as, a fierce wind. His fierce thunder drove us to the deep. --Milton" {
+  
+  etymology "[OE. fers, fiers, OF. fier, nom. fiers, fierce, savage, cruel, F. fier proud, from L. ferus wild, savage, cruel; perh. akin to E. bear the animal. Cf. Feral, Ferocity.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Furious; violent; unrestrained; impetuous; as, a fierce wind." {
+      
+      example sentence="His fierce thunder drove us to the deep." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Vehement in anger or cruelty; ready or eager to kill or injure; of a nature to inspire terror; ferocious. --Dickens. --Pope. The fierce foe hung upon our broken rear. --Milton. Thou huntest me as a fierce lion. --Job. x. 16" {
-      example "A fierce whisper."
-      example "A fierce tyrant."
+    
+    sense definition="Vehement in anger or cruelty; ready or eager to kill or injure; of a nature to inspire terror; ferocious." {
+      
+      example sentence="The fierce foe hung upon our broken rear." {
+        citation source="Milton."
+      }
+      
+      example sentence="Thou huntest me as a fierce lion." {
+        citation source="Job. x. 16."
+      }
     }
-
+    
+    sense definition="Excessively earnest, eager, or ardent." {
+    }
   }
-
-  part-of-speech pos="adverb" {
-    sense definition="Excessively earnest, eager, or ardent. Syn: Ferocious; savage; cruel; vehement; impetuous; barbarous; fell. See . -- , adv. -- , n" {
-      cross-reference type="related term" target="Ferocious"
-      cross-reference type="related term" target="Fierce\"ly"
-      cross-reference type="related term" target="Fierce\"ness"
-    }
-
-  }
-
 }

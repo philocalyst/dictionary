@@ -1,19 +1,28 @@
 dictionary-entry headword="Diagnosis" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di`ag*no\"sis" region="General American"
-
+  
+  etymology "[NL., fr. Gr. διάγνωσις, fr. διαγιγνώσκω to distinguish; διά through, asunder + γιγνώσκω to know. See Know.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Diˊag-no′sis" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Diagnosis , n.; pl. . [NL., fr. Gr. ?, fr. ? to distinguish; dia` through, asunder + ? to know. See" {
-      cross-reference type="related term" target="Diagnoses"
+    
+    sense definition="The art or act of recognizing the presence of disease from its signs or symptoms, and deciding as to its character; also, the decision arrived at." {
     }
-
+    
+    sense definition="Scientific determination of any kind; the concise description of characterization of a species." {
+    }
+    
+    sense definition="Critical perception or scrutiny; judgment based on such scrutiny; esp., perception of, or judgment concerning, motives and character." {
+      
+      example sentence="The quick eye for effects, the clear diagnosis of men’s minds, and the love of epigram." {
+        citation source="Compton Reade."
+      }
+      
+      example sentence="My diagnosis of his character proved correct." {
+        citation source="J. Payn."
+      }
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Know" {
-    definition "The art or act of recognizing the presence of disease from its signs or symptoms, and deciding as to its character; also, the decision arrived at"
-  }
-
-  phrase key="Differential diagnosis" {
-    definition "the determination of the distinguishing characteristics as between two similar diseases or conditions"
-  }
-
 }

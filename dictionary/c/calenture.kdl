@@ -1,13 +1,25 @@
 dictionary-entry headword="Calenture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cal\"en*ture" region="General American"
-
-  etymology "F. calenture, fr. Sp. calenture heat, fever, fr. calentar to heat, fr. p. pr. of L. calere to be warm."
-
+  
+  etymology "[F. calenture, fr. Sp. calenture heat, fever, fr. calentar to heat, fr. p. pr. of L. calere to be warm.]"
+  pronunciation respelling="Cal′en-ture" language="en" script="Latn"
+  pronunciation respelling="Cal′en-ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Calenture , n. A name formerly given to various fevers occuring in tropics; esp. to a form of furious delirium accompanied by fever, among sailors, which sometimes led the affected person to imagine the sea to be a green field, and to throw himself into it. Calenture \\Cal\"en*ture\\, v. i. To see as in the delirium of one affected with calenture. [Poetic] Hath fed on pageants floating through the air Or calentures in depths of limpid flood. --Wordsworth" {
-      label type="domain" value="Medicine"
+    
+    sense definition="A name formerly given to various fevers occurring in tropics; esp. to a form of furious delirium accompanied by fever, among sailors, which sometimes led the affected person to imagine the sea to be a green field, and to throw himself into it." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To see as in the delirium of one affected with calenture." {
+      
+      example sentence="""
+Hath fed on pageants floating through the air
+ Or calentures in depths of limpid flood.
+""" {
+        citation source="Wordsworth."
+      }
+    }
+  }
 }

@@ -1,18 +1,19 @@
 dictionary-entry headword="Basso" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bas\"so" region="General American"
-
-  etymology "It., fr. LL. bassus. See {Base}, a."
-
-  part-of-speech pos="noun" {
-    sense definition="Basso , n. The bass or lowest part; as, to sing basso. (b) One who sings the lowest part. (c) The double bass, or" {
-      label type="domain" value="Music"
-      cross-reference type="related term" target="contrabasso"
+  
+  etymology "[It., fr. LL. bassus. See Base, adjective]"
+  pronunciation respelling="Bas′so" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="The bass or lowest part; as, to sing basso." {
     }
-
+    
+    sense definition="One who sings the lowest part." {
+    }
+    
+    sense definition="The double bass, or contrabasso." {
+      
+      label type="domain" value="Mus."
+    }
   }
-
-  phrase key="Basso continuo" {
-    definition "A bass part written out continuously, while the other parts of the harmony are indicated by figures attached to the bass; continued bass"
-  }
-
 }

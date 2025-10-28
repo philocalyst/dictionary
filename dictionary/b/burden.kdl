@@ -1,45 +1,90 @@
 dictionary-entry headword="Burden" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bur\"den" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="That which is borne or carried; a load. Plants with goodly burden bowing. --Shak" {
-    }
-
-    sense definition="That which is borne with labor or difficulty; that which is grievous, wearisome, or oppressive. Deaf, giddy, helpless, left alone, To all my friends a burden grown. --Swift" {
-    }
-
-    sense definition="The capacity of a vessel, or the weight of cargo that she will carry; as, a ship of a hundred tons burden" {
-    }
-
-    sense definition="The proportion of ore and flux to fuel, in the charge of a blast furnace. --Raymond" {
-      label type="domain" value="Metal"
-    }
-
-    sense definition="A fixed quantity of certain commodities; as, a burden of gad steel, 120 pounds" {
-    }
-
-    sense definition="A birth. [Obs. & R.] --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OE. burden, burthen, birthen, birden, AS. byrðen; akin to Icel. byrði, Dan. byrde, Sw. börda, G. bürde, OHG. burdi, Goth. baúrþei, fr. the root of E. bear, AS. beran, Goth. bairan. √92. See 1st Bear.]"
+  pronunciation respelling="(bû′d’n)" language="en" script="Latn"
+  pronunciation respelling="(bûr′d’n)" language="en" script="Latn"
+  pronunciation respelling="Bur′den " language="en" script="Latn"
+  pronunciation respelling="Bur′den" language="en" script="Latn"
+  pronunciation respelling="Bur′den " language="en" script="Latn"
+  pronunciation respelling="Bur′den" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The tops or heads of stream-work which lie over the stream of tin" {
-      label type="domain" value="Mining"
+    
+    sense definition="That which is borne or carried; a load." {
+      
+      example sentence="Plants with goodly burden bowing." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Burdon , n. A pilgrim's staff. [Written also .] --Rom. of R" {
-      cross-reference type="related term" target="burden"
+    
+    sense definition="That which is borne with labor or difficulty; that which is grievous, wearisome, or oppressive." {
+      
+      example sentence="""
+Deaf, giddy, helpless, left alone,
+ To all my friends a burden grown.
+""" {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="The capacity of a vessel, or the weight of cargo that she will carry; as, a ship of a hundred tons burden." {
+    }
+    
+    sense definition="The tops or heads of stream-work which lie over the stream of tin." {
+    }
+    
+    sense definition="The proportion of ore and flux to fuel, in the charge of a blast furnace." {
+    }
+    
+    sense definition="A fixed quantity of certain commodities; as, a burden of gad steel, 120 pounds." {
+    }
+    
+    sense definition="A birth." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Beast of burden" {
-    definition "an animal employed in carrying burdens"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To encumber with weight (literal or figurative); to lay a heavy load upon; to load." {
+      
+      example sentence="I mean not that other men be eased, and ye burdened." {
+        citation source="2 Cor. viii. 13."
+      }
+    }
+    
+    sense definition="To oppress with anything grievous or trying; to overload; as, to burden a nation with taxes." {
+      
+      example sentence="My burdened heart would break." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To impose, as a load or burden; to lay or place as a burden (something heavy or objectionable)." {
+      
+      example sentence="It is absurd to burden this act on Cromwell." {
+        citation source="Coleridge."
+      }
+    }
   }
-
-  phrase key="Burden of proof" {
-    definition "To encumber with weight (literal or figurative); to lay a heavy load upon; to load. I mean not that other men be eased, and ye burdened. --2 Cor. viii"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The verse repeated in a song, or the return of the theme at the end of each stanza; the chorus; refrain. Hence: That which is often repeated or which is dwelt upon; the main topic; as, the burden of a prayer." {
+      
+      example sentence="I would sing my song without a burden." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The drone of a bagpipe." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A club." {
+    }
+  }
 }

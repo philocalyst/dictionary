@@ -1,20 +1,54 @@
 dictionary-entry headword="Mourn" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="interjection" {
-    sense definition="To grieve for; to lament; to deplore; to bemoan; to bewail. As if he mourned his rival's ill success. --Addison. And looking over the hills, I mourn The darling who shall not return. --Emerson" {
+  
+  etymology "[AS. murnan; akin to OS. mornian, OHG. mornen, Goth. maúrnan.]"
+  pronunciation respelling="(mōrn)" language="en" script="Latn"
+  pronunciation respelling="(mōrnd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To express or to feel grief or sorrow; to grieve; to be sorrowful; to lament; to be in a state of grief or sadness." {
+      
+      example sentence="Abraham came to mourn for Sarah, and to weep for her." {
+        citation source="Gen. xxiii. 2."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To utter in a mournful manner or voice. The lovelorn nightingale Nightly to thee her sad song mourneth well. --Milton. Syn: See . Mourn \\Mourn\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Deplore"
-      cross-reference type="related term" target="Mourned"
+    
+    sense definition="To wear the customary garb of a mourner." {
+      
+      example sentence="We mourn in black; why mourn we not in blood?" {
+        citation source="Shak."
+      }
+      
+      example sentence="Grieve for an hour, perhaps, then mourn a year." {
+        citation source="Pope."
+      }
     }
-
   }
-
-  phrase key="Mourning" {
-    definition "To express or to feel grief or sorrow; to grieve; to be sorrowful; to lament; to be in a state of grief or sadness. Abraham came to mourn for Sarah, and to weep for her. --Gen. xxiii"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To grieve for; to lament; to deplore; to bemoan; to bewail." {
+      
+      example sentence="As if he mourned his rival’s ill success." {
+        citation source="Addison."
+      }
+      
+      example sentence="""
+And looking over the hills, I mourn
+ The darling who shall not return.
+""" {
+        citation source="Emerson."
+      }
+    }
+    
+    sense definition="To utter in a mournful manner or voice." {
+      
+      example sentence="""
+The lovelorn nightingale
+ Nightly to thee her sad song mourneth well.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

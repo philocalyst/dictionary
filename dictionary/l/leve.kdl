@@ -1,15 +1,39 @@
 dictionary-entry headword="Leve" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE., fr. AS. lēfan, abbrev. fr. gelēfan. See Believe.]"
+  pronunciation respelling="(lēv)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Leve (lv), a. Dear. See . [Obs.] --Chaucer. Leve \\Leve\\, n. & v. Same as 3d & 4th . [Obs.] Leve \\Leve\\, v. i. To live. [Obs.] --Chaucer. Leve \\Leve\\, v. t. [OE., fr. AS. l[=e]fan, abbrev. fr. gel[=e]fan. See .] To believe. [Obs.] --Chaucer. Leve \\Leve\\, v. t. [OE. leven, AS. l[=e]fan, l[=y]fan. See" {
-      cross-reference type="related term" target="Lief"
-      cross-reference type="related term" target="Leave"
-      cross-reference type="related term" target="Believe"
+    
+    sense definition="Dear. See Lief." {
     }
-
   }
-
-  phrase key="Leave" {
-    definition "permission.] To grant; -- used esp. in exclamations or prayers followed by a dependent clause. God leve all be well. --Chaucer"
+  
+  part-of-speech pos="noun or verb" {
+    
+    sense definition="Same as 3d & 4th Leave." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To live." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To believe." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To grant; – used esp. in exclamations or prayers followed by a dependent clause." {
+      
+      example sentence="God leve all be well." {
+        citation source="Chaucer."
+      }
+    }
+  }
 }

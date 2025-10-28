@@ -1,50 +1,67 @@
 dictionary-entry headword="Default" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*fault\"" region="General American"
-
-  etymology "imp. & p. p. {Defaulted}; p. pr. & vb. n. {Defaulting}."
-
+  
+  etymology "[OE. defaute, OF. defaute, defalte, fem., F. défaut, masc., LL. defalta, fr. a verb meaning, to be deficient, to want, fail, fr. L. de- + fallere to deceive. See Fault.]"
+  pronunciation respelling="De-fault′" language="en" script="Latn"
+  pronunciation respelling="De-fault′" language="en" script="Latn"
+  pronunciation respelling="De-fault′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To fail in duty; to offend. That he gainst courtesy so foully did default. --Spenser" {
+    
+    sense definition="A failing or failure; omission of that which ought to be done; neglect to do what duty or law requires; as, this evil has happened through the governor’s default." {
     }
-
-    sense definition="To leave out of account; to omit. [Obs.] Defaulting unnecessary and partial discourses. --Hales. Default \\De*fault\"\\, n. [OE. defaute, OF. defaute, defalte, fem., F. d['e]faut, masc., LL. defalta, fr. a verb meaning, to be deficient, to want, fail, fr. L. de- + fallere to deceive. See .]" {
-      cross-reference type="related term" target="Fault"
+    
+    sense definition="Fault; offense; ill deed; wrong act; failure in virtue or wisdom." {
+      
+      example sentence="And pardon craved for his so rash default." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Regardless of our merit or default." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="Fault; offense; ill deed; wrong act; failure in virtue or wisdom. And pardon craved for his so rash default. --Spenser. Regardless of our merit or default. --Pope" {
+    
+    sense definition="A neglect of, or failure to take, some step necessary to secure the benefit of law, as a failure to appear in court at a day assigned, especially of the defendant in a suit when called to make answer; also of jurors, witnesses, etc." {
+      
+      example sentence="Cooks could make artificial birds and fishes in default of the real ones." {
+        citation source="Arbuthnot."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To fail in fulfilling a contract, agreement, or duty" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fail in duty; to offend." {
+      
+      example sentence="That he gainst courtesy so foully did default." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="To fail to appear in court; to let a case go by default. Default \\De*fault\"\\, v. t" {
+    
+    sense definition="To fail in fulfilling a contract, agreement, or duty." {
     }
-
-    sense definition="To fail to perform or pay; to be guilty of neglect of; to omit; as, to default a dividend. What they have defaulted towards him as no king. --Milton" {
+    
+    sense definition="To fail to appear in court; to let a case go by default." {
     }
-
-    sense definition="To call a defendant or other party whose duty it is to be present in court, and make entry of his default, if he fails to appear; to enter a default against" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="A failing or failure; omission of that which ought to be done; neglect to do what duty or law requires; as, this evil has happened through the governor's default" {
-    }
-
-    sense definition="A neglect of, or failure to take, some step necessary to secure the benefit of law, as a failure to appear in court at a day assigned, especially of the defendant in a suit when called to make answer; also of jurors, witnesses, etc" {
-      label type="domain" value="Law"
-    }
-
   }
-
-  phrase key="In default of" {
-    definition "in case of failure or lack of. Cooks could make artificial birds and fishes in default of the real ones. --Arbuthnot"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To fail to perform or pay; to be guilty of neglect of; to omit; as, to default a dividend." {
+      
+      example sentence="What they have defaulted towards him as no king." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To call a defendant or other party whose duty it is to be present in court, and make entry of his default, if he fails to appear; to enter a default against." {
+    }
+    
+    sense definition="To leave out of account; to omit." {
+      
+      example sentence="Defaulting unnecessary and partial discourses." {
+        citation source="Hales."
+      }
+    }
   }
-
-  phrase key="To suffer a default" {
-    definition "to permit an action to be called without appearing to answer"
-  }
-
 }

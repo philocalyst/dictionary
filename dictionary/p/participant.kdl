@@ -1,12 +1,22 @@
 dictionary-entry headword="Participant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Par*tic\"i*pant" region="General American"
-
-  etymology "L. participans, p. pr. of participare: cf. F. participant. See {Participate}."
-
-  part-of-speech pos="noun" {
-    sense definition="Participant , n. A participator; a partaker. Participants in their . . . mysterious rites. --Bp. Warburton. Participant \\Par*tic\"i*pant\\, a. Sharing; participating; having a share of part. --Bacon" {
+  
+  etymology "[L. participans, p. pr. of participare: cf. F. participant. See Participate.]"
+  pronunciation respelling="Par-tic′i-pant" language="en" script="Latn"
+  pronunciation respelling="Par-tic′i-pant" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Sharing; participating; having a share or part." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A participator; a partaker." {
+      
+      example sentence="Participants in their . . . mysterious rites." {
+        citation source="Bp. Warburton."
+      }
+    }
+  }
 }

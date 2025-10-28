@@ -1,17 +1,22 @@
 dictionary-entry headword="Glooming" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gloom\"ing" region="General American"
-
-  etymology "Cf. {Gloaming}."
-
+  
+  etymology "[Cf. Gloaming.]"
+  pronunciation respelling="Gloom′ing" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Glooming , n. Twilight (of morning or evening); the gloaming. When the faint glooming in the sky First lightened into day. --Trench. The balmy glooming, crescent-lit. --Tennyson. Gloom \\Gloom\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Gloomed"
+    
+    sense definition="Twilight (of morning or evening); the gloaming." {
+      
+      example sentence="""
+When the faint glooming in the sky
+ First lightened into day.
+""" {
+        citation source="Trench."
+      }
+      
+      example sentence="The balmy glooming, crescent-lit." {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Glooming" {
-    definition "To shine or appear obscurely or imperfectly; to glimmer"
-  }
-
 }

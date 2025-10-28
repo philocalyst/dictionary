@@ -1,26 +1,35 @@
 dictionary-entry headword="Vanquish" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Van\"quish" region="General American"
-
-  etymology "imp. & p. p. {Vanquished}; p. pr. & vb. n. {Vanquishing}."
-
+  
+  etymology "[OE. venquishen, venquissen, venkisen, F. vaincre, pret. vainquis, OF. veintre, pret. venqui, venquis (cf. an OF. infin. vainquir), fr. L. vincere; akin to AS. wīg war, battle, wīgend a warrior, wīgan to contend, fight, OHG. wīgant a warrior, wīgan to fight, Icel. vīg battle, Goth. weihan to fight, contend. Cf. Convince, Evict, Invincible, Victor.]"
+  pronunciation respelling="(văṉ′kwĭsh)" language="en" script="Latn"
+  pronunciation respelling="(văṉ′kwĭsht)" language="en" script="Latn"
+  pronunciation respelling="Van′quish " language="en" script="Latn"
+  pronunciation respelling="Van′quish" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To conquer, overcome, or subdue in battle, as an enemy." {
+      
+      example sentence="They . . . vanquished the rebels in all encounters." {
+        citation source="Clarendon."
+      }
+    }
+    
+    sense definition="Hence, to defeat in any contest; to get the better of; to put down; to refute." {
+      
+      example sentence="This bold assertion has been fully vanquished in a late reply to the Bishop of Meaux’s treatise." {
+        citation source="Atterbury."
+      }
+      
+      example sentence="For e'en though vanquished, he could argue still." {
+        citation source="Goldsmith."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To conquer, overcome, or subdue in battle, as an enemy. --Hakluyt. They . . . Vanquished the rebels in all encounters. --Clarendon" {
+    
+    sense definition="A disease in sheep, in which they pine away." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Hence, to defeat in any contest; to get the better of; to put down; to refute. This bold assertion has been fully vanquished in a late reply to the Bishop of Meaux's treatise. --Atterbury. For e'en though vanquished, he could argue still. --Goldsmith. Syn: To conquer; surmount; overcome; confute; silence. See" {
-    }
-
-  }
-
-  phrase key="Conquer" {
-    definition "Vanquish \\Van\"quish\\, n. A disease in sheep, in which they pine away. [Written also"
-  }
-
-  phrase key="vinquish" {
-    definition "]"
-  }
-
 }

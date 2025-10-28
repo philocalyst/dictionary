@@ -1,16 +1,29 @@
 dictionary-entry headword="To-day" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="To-day\"" region="General American"
-
-  etymology "AS. t[=o"
-
-  part-of-speech pos="adverb" {
-    sense definition="To-day , adv. d[ae]g. See , prep., and" {
+  
+  etymology "[AS. tō dæg. See To, preposition, and Day.]"
+  pronunciation respelling="To-day′" language="en" script="Latn"
+  pronunciation respelling="To-day′" language="en" script="Latn"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="On this day; on the present day." {
+      
+      example sentence="Worcester’s horse came but to-day." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Day" {
-    definition "] On this day; on the present day. Worcester's horse came but to-day. --Shak. To-day \\To-day\"\\, n. The present day"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The present day." {
+      
+      example sentence="""
+On to-day
+ Is worth for me a thousand yesterdays.
+""" {
+        citation source="Longfellow."
+      }
+    }
   }
-
 }

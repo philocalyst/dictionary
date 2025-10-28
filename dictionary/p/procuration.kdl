@@ -1,29 +1,22 @@
 dictionary-entry headword="Procuration" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Proc`u*ra\"tion" region="General American"
-
-  etymology "L. procuratio: cf. F. procuration. See {Procure}."
-
+  
+  etymology "[L. procuratio: cf. F. procuration. See Procure.]"
+  pronunciation respelling="Procˊu-ra′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of procuring; procurement" {
+    
+    sense definition="The act of procuring; procurement." {
     }
-
-    sense definition="The management of another's affairs" {
+    
+    sense definition="The management of another’s affairs." {
     }
-
+    
+    sense definition="The instrument by which a person is empowered to transact the affairs of another; a proxy." {
+    }
+    
+    sense definition="A sum of money paid formerly to the bishop or archdeacon, now to the ecclesiastical commissioners, by an incumbent, as a commutation for entertainment at the time of visitation; – called also proxy." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The instrument by which a person is empowered to transact the affairs of another; a proxy" {
-    }
-
-    sense definition="(Ch. of Eng.) A sum of money paid formerly to the bishop or archdeacon, now to the ecclesiastical commissioners, by an incumbent, as a commutation for entertainment at the time of visitation; -- called also" {
-      cross-reference type="related term" target="proxy"
-    }
-
-  }
-
-  phrase key="Procuration money" {
-    definition "money paid for procuring a loan. --Blackstone"
-  }
-
 }

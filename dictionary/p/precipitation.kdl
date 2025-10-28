@@ -1,26 +1,34 @@
 dictionary-entry headword="Precipitation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pre*cip`i*ta\"tion" region="General American"
-
-  etymology "L. praecipitatio: cf. F. pr['e"
-
+  
+  etymology "[L. praecipitatio: cf. F. précipitation.]"
+  pronunciation respelling="Pre-cipˊi-ta′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of precipitating, or the state of being precipitated, or thrown headlong. In peril of precipitation From off rock Tarpeian. --Shak" {
+    
+    sense definition="The act of precipitating, or the state of being precipitated, or thrown headlong." {
+      
+      example sentence="""
+In peril of precipitation
+ From off rock Tarpeian.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Great hurry; rash, tumultuous haste; impetuosity. --Rambler" {
-      example "The precipitation of inexperience."
+    
+    sense definition="A falling, flowing, or rushing downward with violence and rapidity." {
+      
+      example sentence="The hurry, precipitation, and rapid motion of the water, returning . . . towards the sea." {
+        citation source="Woodward."
+      }
     }
-
+    
+    sense definition="Great hurry; rash, tumultuous haste; impetuosity." {
+    }
+    
+    sense definition="The act or process of precipitating from a solution." {
+    }
+    
+    sense definition="A deposit on the earth of hail, mist, rain, sleet, or snow; also, the quantity of water deposited." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A falling, flowing, or rushing downward with violence and rapidity. The hurry, precipitation, and rapid motion of the water, returning . . . towards the sea. --Woodward" {
-    }
-
-    sense definition="The act or process of precipitating from a solution" {
-      label type="domain" value="Chemistry"
-    }
-
-  }
-
 }

@@ -1,17 +1,42 @@
 dictionary-entry headword="Hymn" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Hymn , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Hymned"
+  
+  etymology "[OE. hympne, ympne, F. hymne, OF. also ymne, L. hymnus, Gr. �; perh. akin to � web, � to weave, and so to E. weave.]"
+  pronunciation respelling="(hĭm)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An ode or song of praise or adoration; especially, a religious ode, a sacred lyric; a song of praise or thanksgiving intended to be used in religious service; as, the Homeric hymns; Watts’ hymns." {
+      
+      example sentence="Admonishing one another in psalms and hymns." {
+        citation source="Col. iii. 16."
+      }
+      
+      example sentence="""
+Where angels first should practice hymns, and string
+ Their tuneful harps.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Hymning" {
-    definition "] To praise in song; to worship or extol by singing hymns; to sing. To hymn the bright of the Lord. --Keble. Their praise is hymned by loftier harps than mine. --Byron. Hymn \\Hymn\\, v. i. To sing in praise or adoration. --Milton. Hymn \\Hymn\\, n. [OE. hympne, ympne, F. hymne, OF. also ymne, L. hymnus, Gr. ?; perh. akin to ? web, ? to weave, and so to E. weave.] An ode or song of praise or adoration; especially, a religious ode, a sacred lyric; a song of praise or thankgiving intended to be used in religious service; as, the Homeric hymns; Watts' hymns. Admonishing one another in psalms and hymns. --Col. iii. 16. Where angels first should practice hymns, and string Their tuneful harps. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To praise in song; to worship or extol by singing hymns; to sing." {
+      
+      example sentence="To hymn the bright of the Lord." {
+        citation source="Keble."
+      }
+      
+      example sentence="Their praise is hymned by loftier harps than mine." {
+        citation source="Byron."
+      }
+    }
   }
-
-  phrase key="Hymn book" {
-    definition "a book containing a collection of hymns, as for use in churches; a hymnal"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sing in praise or adoration." {
+    }
   }
-
 }

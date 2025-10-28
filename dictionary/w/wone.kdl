@@ -1,13 +1,27 @@
 dictionary-entry headword="Wone" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wonen, wunen, wonien, wunien, AS. wunian. ????. See {Wont}, a."
-
-  part-of-speech pos="noun" {
-    sense definition="Dwelling; habitation; abode. [Obs.] --Chaucer" {
+  
+  etymology "[OE. wonen, wunen, wonien, wunien, AS. wunian. ����. See Wont, adjective]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To dwell; to abide." {
+      
+      example sentence="Their habitation in which they woned." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="Custom; habit; wont; use; usage. [Obs.] To liven in delight was all his wone. --Chaucer" {
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Dwelling; habitation; abode." {
+    }
+    
+    sense definition="Custom; habit; wont; use; usage." {
+      
+      example sentence="To liven in delight was all his wone." {
+        citation source="Chaucer."
+      }
+    }
+  }
 }

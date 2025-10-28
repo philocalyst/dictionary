@@ -1,15 +1,36 @@
 dictionary-entry headword="Recluse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*cluse\"" region="General American"
-
-  etymology "L. reclus, L. reclusus, from recludere, reclusum, to unclose, open, in LL., to shut up. See {Close}."
-
+  
+  etymology "[F. reclus, L. reclusus, from recludere, reclusum, to unclose, open, in LL., to shut up. See Close.]"
+  pronunciation respelling="(rē̍-klūs′)" language="en" script="Latn"
+  pronunciation respelling="Re-cluse′ " language="en" script="Latn"
+  pronunciation respelling="Re-cluse′" language="en" script="Latn"
+  pronunciation respelling="Re-cluse′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A person who lives in seclusion from intercourse with the world, as a hermit or monk; specifically, one of a class of secluded devotees who live in single cells; usually attached to monasteries" {
+    
+    sense definition="Shut up, sequestered; retired from the world or from public notice; solitary; living apart; as, a recluse monk or hermit; a recluse life" {
+      
+      example sentence="""
+In meditation deep, recluse
+ From human converse.
+""" {
+        citation source="J. Philips."
+      }
     }
-
-    sense definition="The place where a recluse dwells. [Obs.] --Foxe. Recluse \\Re*cluse\"\\, v. t. To shut; to seclude. [Obs.]" {
-    }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A person who lives in seclusion from intercourse with the world, as a hermit or monk; specifically, one of a class of secluded devotees who live in single cells, usually attached to monasteries." {
+    }
+    
+    sense definition="The place where a recluse dwells." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To shut up; to seclude." {
+    }
+  }
 }

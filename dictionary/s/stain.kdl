@@ -1,35 +1,77 @@
 dictionary-entry headword="Stain" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A discoloration by foreign matter; a spot; as, a stain on a garment or cloth. --Shak" {
+  
+  etymology "[Abbrev. fr. distain.]"
+  pronunciation respelling="(stān)" language="en" script="Latn"
+  pronunciation respelling="(stānd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To discolor by the application of foreign matter; to make foul; to spot; as, to stain the hand with dye; armor stained with blood." {
     }
-
-    sense definition="A natural spot of a color different from the gound. Swift trouts, diversified with crimson stains. --Pope" {
+    
+    sense definition="To color, as wood, glass, paper, cloth, or the like, by processes affecting, chemically or otherwise, the material itself; to tinge with a color or colors combining with, or penetrating, the substance; to dye; as, to stain wood with acids, colored washes, paint rubbed in, etc.; to stain glass." {
     }
-
-    sense definition="A tincture; a tinge. You have some stain of soldier in you. --Shak. Syn: Blot; spot; taint; pollution; blemish; tarnish; color; disgrace; infamy; shame. Stain \\Stain\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Stained"
+    
+    sense definition="To spot with guilt or infamy; to bring reproach on; to blot; to soil; to tarnish." {
+      
+      example sentence="""
+Of honor void,
+ Of innocence, of faith, of purity,
+ Our wonted ornaments now soiled and stained.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To cause to seem inferior or soiled by comparison." {
+      
+      example sentence="She stains the ripest virgins of her age." {
+        citation source="Beau. & Fl."
+      }
+      
+      example sentence="That did all other beasts in beauty stain." {
+        citation source="Spenser."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To give or receive a stain; to grow dim." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Taint of guilt; tarnish; disgrace; reproach. Nor death itself can wholly wash their stains. --Dryden. Our opinion . . . is, I trust, without any blemish or stain of heresy. --Hooker" {
+    
+    sense definition="A discoloration by foreign matter; a spot; as, a stain on a garment or cloth." {
     }
-
-  }
-
-  part-of-speech pos="pronoun" {
-    sense definition="Cause of reproach; shame. --Sir P. Sidney" {
+    
+    sense definition="A natural spot of a color different from the ground." {
+      
+      example sentence="Swift trouts, diversified with crimson stains." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Taint of guilt; tarnish; disgrace; reproach." {
+      
+      example sentence="Nor death itself can wholly wash their stains." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Our opinion . . . is, I trust, without any blemish or stain of heresy." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="Cause of reproach; shame." {
+    }
+    
+    sense definition="A tincture; a tinge." {
+      
+      example sentence="You have some stain of soldier in you." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Staining" {
-    definition "To discolor by the application of foreign matter; to make foul; to spot; as, to stain the hand with dye; armor stained with blood"
-  }
-
-  phrase key="Stained glass" {
-    definition "glass colored or stained by certain metallic pigments fused into its substance, -- often used for making ornament windows. Syn: To paint; dye; blot; soil; sully; discolor; disgrace; taint. Usage: , , . These denote three different processes; the first mechanical, the other two, chiefly chemical. To paint a thing is so spread a coat of coloring matter over it; to stain or dye a thing is to impart color to its substance. To stain is said chiefly of solids, as wood, glass, paper; to dye, of fibrous substances, textile fabrics, etc.; the one, commonly, a simple process, as applying a wash; the other more complex, as fixing colors by mordants"
-  }
-
 }

@@ -1,27 +1,35 @@
 dictionary-entry headword="Theatre" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="The\"a*ter" region="General American"
-
-  etymology "F. th['e"
-
+  
+  etymology "[F. théâtre, L. theatrum, Gr. �, fr. � to see, view; cf. Skr. dhyā to meditate, think. Cf. Theory.]"
+  pronunciation respelling="The′a-ter" language="en" script="Latn"
+  pronunciation respelling="The′a-tre " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An edifice in which dramatic performances or spectacles are exhibited for the amusement of spectators; anciently uncovered, except the stage, but in modern times roofed" {
+    
+    sense definition="An edifice in which dramatic performances or spectacles are exhibited for the amusement of spectators; anciently uncovered, except the stage, but in modern times roofed." {
     }
-
-    sense definition="Any room adapted to the exhibition of any performances before an assembly, as public lectures, scholastic exercises, anatomical demonstrations, surgical operations, etc" {
+    
+    sense definition="Any room adapted to the exhibition of any performances before an assembly, as public lectures, scholastic exercises, anatomical demonstrations, surgical operations, etc." {
     }
-
+    
+    sense definition="That which resembles a theater in form, use, or the like; a place rising by steps or gradations, like the seats of a theater." {
+      
+      example sentence="""
+Shade above shade, a woody theater
+ Of stateliest view.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A sphere or scheme of operation." {
+      
+      example sentence="For if a man can be partaker of God’s theater, he shall likewise be partaker of God's rest." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="A place or region where great events are enacted; as, the theater of war." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which resembles a theater in form, use, or the like; a place rising by steps or gradations, like the seats of a theater. --Burns. Shade above shade, a woody theater Of stateliest view. --Milton" {
-    }
-
-    sense definition="A sphere or scheme of operation. [Obs.] For if a man can be partaker of God's theater, he shall likewise be partaker of God's rest. --Bacon" {
-    }
-
-    sense definition="A place or region where great events are enacted; as, the theater of war" {
-    }
-
-  }
-
 }

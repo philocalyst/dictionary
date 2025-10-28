@@ -1,23 +1,42 @@
 dictionary-entry headword="Inquisition" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In`qui*si\"tion" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="interjection" {
-    sense definition="The act of inquiring; inquiry; search; examination; inspection; investigation. As I could learn through earnest inquisition. --Latimer. Let not search and inquisition quail To bring again these foolish runaways. --Shak" {
+  
+  etymology "[L. inquisitio : cf. F. inquisition. See Inquire, and cf. Inquest.]"
+  pronunciation respelling="Inˊqui-si′tion" language="en" script="Latn"
+  pronunciation respelling="Inˊqui-si′tion" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of inquiring; inquiry; search; examination; inspection; investigation." {
+      
+      example sentence="As I could learn through earnest inquisition." {
+        citation source="Latimer."
+      }
+      
+      example sentence="""
+Let not search and inquisition quail
+ To bring again these foolish runaways.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Judicial inquiry; official examination; inquest." {
+    }
+    
+    sense definition="The finding of a jury, especially such a finding under a writ of inquiry." {
+      
+      example sentence="The justices in eyre had it formerly in charge to make inquisition concerning them by a jury of the county." {
+        citation source="Blackstone."
+      }
+    }
+    
+    sense definition="A court or tribunal for the examination and punishment of heretics, fully established by Pope Gregory IX. in 1235. Its operations were chiefly confined to Spain, Portugal, and their dependencies, and a part of Italy." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Judicial inquiry; official examination; inquest. (b) The finding of a jury, especially such a finding under a writ of inquiry. --Bouvier. The justices in eyre had it formerly in charge to make inquisition concerning them by a jury of the county. --Blackstone" {
-      label type="domain" value="Law"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make inquisition concerning; to inquire into." {
     }
-
-    sense definition="A court or tribunal for the examination and punishment of heretics, fully established by Pope Gregory IX. in 1235. Its operations were chiefly confined to Spain, Portugal, and their dependencies, and a part of Italy" {
-      label type="domain" value="R. C. Ch"
-    }
-
   }
-
 }

@@ -1,27 +1,35 @@
 dictionary-entry headword="Retrograde" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re\"tro*grade" region="General American"
-
-  etymology "imp. & p. p. {Retrograded}; p. pr. & vb. n. {Retrograding}."
-
+  
+  etymology "[L. retrogradus, from retrogradi, retrogressus, to retrograde; retro back + gradi to step: cf. F. rétrograde. See Grade.]"
+  pronunciation respelling="Re′tro-grade" language="en" script="Latn"
+  pronunciation respelling="Re′tro-grade" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To go in a retrograde direction; to move, or appear to move, backward, as a planet" {
+    
+    sense definition="Apparently moving backward, and contrary to the succession of the signs, that is, from east to west, as a planet." {
+      
+      example sentence="And if he be in the west side in that condition, then is he retrograde." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="Hence, to decline from a better to a worse condition, as in morals or intelligence. Retrograde \\Re\"tro*grade\\, a. [L. retrogradus, from retrogradi, retrogressus, to retrograde; retro back + gradi to step: cf. F. r['e]trograde. See .]" {
-      cross-reference type="related term" target="Grade"
+    
+    sense definition="Tending or moving backward; having a backward course; contrary; as, a retrograde motion; – opposed to progressive." {
+      
+      example sentence="It is most retrograde to our desire." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Apparently moving backward, and contrary to the succession of the signs, that is, from east to west, as a planet. --Hutton. And if he be in the west side in that condition, then is he retrograde. --Chaucer" {
-      label type="domain" value="Astron"
+    
+    sense definition="Declining from a better to a worse state; as, a retrograde people; retrograde ideas, morals, etc." {
     }
-
-    sense definition="Tending or moving backward; having a backward course; contrary; as, a retrograde motion; -- opposed to" {
-    }
-
   }
-
-  phrase key="progressive" {
-    definition "Declining from a better to a worse state; as, a retrograde people; retrograde ideas, morals, etc. --Bacon"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To go in a retrograde direction; to move, or appear to move, backward, as a planet." {
+    }
+    
+    sense definition="Hence, to decline from a better to a worse condition, as in morals or intelligence." {
+    }
   }
-
 }

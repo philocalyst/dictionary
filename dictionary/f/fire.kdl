@@ -1,70 +1,120 @@
 dictionary-entry headword="Fire" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Fire , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Fired"
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="An authoritative order requiring obedience; a mandate; an injunction. Awaiting what command their mighty chief Had to impose. --Milton" {
-    }
-
-    sense definition="A body of troops, or any naval or military force or post, or the whole territory under the authority or control of a particular officer" {
-    }
-
-  }
-
+  
+  etymology "[OE. fir, fyr, fur AS. fȳr; akin to D. vuur, OS. & OHG. fiur, G. feuer, Icel. fȳri, fūrr, Gr. πῦρ, and perh. to L. purus pure, E. pure Cf. Empyrean, Pyre.]"
+  pronunciation respelling="(fīr)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The possession or exercise of authority. Command and force may often create, but can never cure, an aversion. --Locke" {
+    
+    sense definition="The evolution of light and heat in the combustion of bodies; combustion; state of ignition." {
     }
-
-    sense definition="Authority; power or right of control; leadership; as, the forces under his command" {
+    
+    sense definition="Fuel in a state of combustion, as on a hearth, or in a stove or a furnace." {
     }
-
-    sense definition="Power to dominate, command, or overlook by means of position; scope of vision; survey. The steepy stand Which overlooks the vale with wide command. --Dryden" {
+    
+    sense definition="The burning of a house or town; a conflagration." {
     }
-
-    sense definition="Control; power over something; sway; influence; as, to have command over one's temper or voice; the fort has command of the bridge. He assumed an absolute command over his readers. --Dryden" {
+    
+    sense definition="Anything which destroys or affects like fire." {
     }
-
+    
+    sense definition="Ardor of passion, whether love or hate; excessive warmth; consuming violence of temper." {
+      
+      example sentence="he had fire in his temper." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="Liveliness of imagination or fancy; intellectual and moral enthusiasm; capacity for ardor and zeal." {
+      
+      example sentence="And bless their critic with a poet’s fire." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Splendor; brilliancy; luster; hence, a star." {
+      
+      example sentence="Stars, hide your fires." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+As in a zodiac
+ representing the heavenly fires.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Torture by burning; severe trial or affliction." {
+    }
+    
+    sense definition="The discharge of firearms; firing; as, the troops were exposed to a heavy fire." {
+      
+      label type="domain" value="Pyrotech."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Fine Arts"
+      
+      label type="domain" value="Fine Arts"
+      
+      label type="domain" value="Mil."
+      
+      label type="domain" value="Mining"
+    }
   }
-
-  phrase key="Fring" {
-    definition "To set on fire; to kindle; as, to fire a house or chimney; to fire a pile"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set on fire; to kindle; as, to fire a house or chimney; to fire a pile." {
+    }
+    
+    sense definition="To subject to intense heat; to bake; to burn in a kiln; as, to fire pottery." {
+    }
+    
+    sense definition="To inflame; to irritate, as the passions; as, to fire the soul with anger, pride, or revenge." {
+      
+      example sentence="Love had fired my mind." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To animate; to give life or spirit to; as, to fire the genius of a young man." {
+    }
+    
+    sense definition="To feed or serve the fire of; as, to fire a boiler." {
+    }
+    
+    sense definition="To light up as if by fire; to illuminate." {
+      
+      example sentence="[The sun] fires the proud tops of the eastern pines." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To cause to explode; as, to fire a torpedo; to discharge; as, to fire a rifle, pistol, or cannon; to fire cannon balls, rockets, etc." {
+    }
+    
+    sense definition="To drive by fire." {
+      
+      example sentence="Till my bad angel fire my good one out." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To cauterize." {
+    }
   }
-
-  phrase key="To fire up" {
-    definition "To take fire; to be kindled; to kindle"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take fire; to be kindled; to kindle." {
+    }
+    
+    sense definition="To be irritated or inflamed with passion." {
+    }
+    
+    sense definition="To discharge artillery or firearms; as, they fired on the town." {
+    }
   }
-
-  phrase key="To fire up" {
-    definition "to grow irritated or angry. --Macaulay. Fire \\Fire\\ (fr), n. [OE. fir, fyr, fur AS. f[=y]r; akin to D. vuur, OS. & OHG. fiur, G. feuer, Icel. f[=y]ri, f[=u]rr, Gr. py^r, and perh. to L. purus pure, E. pure Cf"
-    example "He . . . fired up, and stood vigorously on his defense."
-  }
-
-  phrase key="Empyrean" {
-    definition "The evolution of light and heat in the combustion of bodies; combustion; state of ignition. Note: The form of fire exhibited in the combustion of gases in an ascending stream or current is called flame. Anciently, fire, air, earth, and water were regarded as the four elements of which all things are composed"
-  }
-
-  phrase key="Blue fire" {
-    definition "compositions of various combustible substances, as sulphur, niter, lampblack, etc., the flames of which are colored by various metallic salts, as those of antimony, strontium, barium, etc"
-  }
-
-  phrase key="Fire alarm" {
-    definition "A signal given on the breaking out of a fire. (b) An apparatus for giving such an alarm"
-  }
-
-  phrase key="Fire annihilator" {
-    definition "a machine, device, or preparation to be kept at hand for extinguishing fire by smothering it with some incombustible vapor or gas, as carbonic acid"
-  }
-
-  phrase key="Fire balloon" {
-    definition "A balloon raised in the air by the buoyancy of air heated by a fire placed in the lower part"
-  }
-
-  phrase key="Word of command" {
-    definition "a word or phrase of definite and established meaning, used in directing the movements of soldiers; as, ; ; , etc. Syn: Control; sway; power; authority; rule; dominion; sovereignty; mandate; order; injunction; charge; behest. See"
-  }
-
 }

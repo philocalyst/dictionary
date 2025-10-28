@@ -1,16 +1,92 @@
 dictionary-entry headword="Dear" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Dear , n. A dear one; lover; sweetheart. That kiss I carried from thee, dear. --Shak. Dear \\Dear\\, adv. Dearly; at a high price. If thou attempt it, it will cost thee dear. --Shak. Dear \\Dear\\, v. t. To endear. --Shelton. Dear \\Dear\\, a. [Compar. ; superl. .] [OE. dere, deore, AS. de['o]re; akin to OS. diuri, D. duur, OHG. tiuri, G. theuer, teuer, Icel. d?r, Dan. & Sw. dyr. Cf" {
-      cross-reference type="related term" target="Dearer"
-      cross-reference type="related term" target="Dearest"
+  
+  etymology "[OE. dere, deore, AS. deóre; akin to OS. diuri, D. duur, OHG. tiuri, G. theuer, teuer, Icel. dȳrr, Dan. & Sw. dyr. Cf. Darling, Dearth.]"
+  pronunciation respelling="(dēr)" language="en" script="Latn"
+  pronunciation respelling="(dēr′ẽr)" language="en" script="Latn"
+  pronunciation respelling="(dēr′ĕst)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Bearing a high price; high-priced; costly; expensive." {
+      
+      example sentence="The cheapest of us is ten groats too dear." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Marked by scarcity or dearth, and exorbitance of price; as, a dear year." {
+    }
+    
+    sense definition="Highly valued; greatly beloved; cherished; precious." {
+      
+      example sentence="Neither count I my life dear unto myself." {
+        citation source="Acts xx. 24."
+      }
+      
+      example sentence="And the last joy was dearer than the rest." {
+        citation source="Pope."
+      }
+      
+      example sentence="Dear as remember’d kisses after death." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="Hence, close to the heart; heartfelt; present in mind; engaging the attention." {
+    }
+    
+    sense definition="Of agreeable things and interests." {
+      
+      example sentence="""
+[I'll] leave you to attend him: some dear cause
+ Will in concealment wrap me up awhile.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="His dearest wish was to escape from the bustle and glitter of Whitehall." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="Of disagreeable things and antipathies." {
+      
+      example sentence="In our dear peril." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Would I had met my dearest foe in heaven
+ Or ever I had seen that day.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Darling" {
-    definition "Bearing a high price; high-priced; costly; expensive. The cheapest of us is ten groats too dear. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A dear one; lover; sweetheart." {
+      
+      example sentence="That kiss I carried from thee, dear." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Dearly; at a high price." {
+      
+      example sentence="If thou attempt it, it will cost thee dear." {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To endear." {
+    }
+  }
 }

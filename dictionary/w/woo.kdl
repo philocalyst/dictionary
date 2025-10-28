@@ -1,13 +1,40 @@
 dictionary-entry headword="Woo" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Woo , v. i. To court; to make love. --Dryden. Woo \\Woo\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wooed"
+  
+  etymology "[OE. wowen, wo�en, AS. w�gian, fr. w�h bent, crooked, bad; akin to OS. wāh evil, Goth. unwahs blameless, Skr. va�c to waver, and perhaps to E. vaccilate.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To solicit in love; to court." {
+      
+      example sentence="""
+Each, like the Grecian artist, wooes
+ The image he himself has wrought.
+""" {
+        citation source="Prior."
+      }
     }
-
+    
+    sense definition="To court solicitously; to invite with importunity." {
+      
+      example sentence="""
+Thee, chantress, oft the woods among
+ I woo, to hear thy even song.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+I woo the wind
+ That still delays his coming.
+""" {
+        citation source="Bryant."
+      }
+    }
   }
-
-  phrase key="Wooing" {
-    definition "To solicit in love; to court. Each, like the Grecian artist, wooes The image he himself has wrought. --Prior"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To court; to make love." {
+    }
   }
-
 }

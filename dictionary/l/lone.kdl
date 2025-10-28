@@ -1,24 +1,51 @@
 dictionary-entry headword="Lone" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Abbrev. fr. alone."
-
-  part-of-speech pos="adjective" {
-    sense definition="Being without a companion; being by one's self; also, sad from lack of companionship; lonely; as, a lone traveler or watcher. When I have on those pathless wilds a appeared, And the lone wanderer with my presence cheered. --Shenstone" {
-    }
-
-    sense definition="Single; unmarried, or in widowhood. [Archaic] Queen Elizabeth being a lone woman. --Collection of Records (1642). A hundred mark is a long one for a poor lone woman to bear. --Shak" {
-    }
-
-    sense definition="Being apart from other things of the kind; being by itself; also, apart from human dwellings and resort; as, a lone house. --Pope. By a lone well a lonelier column rears. --Byron" {
-      example "A lone isle."
-    }
-
-  }
-
+  
+  etymology "[Abbrev. fr. alone.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Unfrequented by human beings; solitary. Thus vanish scepters, coronets, and balls, And leave you on lone woods, or empty walls. --Pope. Lone \\Lone\\, n. A lane. See . [Prov. Eng.]" {
-      cross-reference type="related term" target="Loanin"
+    
+    sense definition="A lane. See Loanin." {
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Being without a companion; being by one’s self; also, sad from lack of companionship; lonely; as, a lone traveler or watcher." {
+      
+      example sentence="""
+When I have on those pathless wilds a appeared,
+ And the lone wanderer with my presence cheered.
+""" {
+        citation source="Shenstone."
+      }
+    }
+    
+    sense definition="Single; unmarried, or in widowhood." {
+      
+      example sentence="Queen Elizabeth being a lone woman." {
+        citation source="Collection of Records (1642)."
+      }
+      
+      example sentence="A hundred mark is a long one for a poor lone woman to bear." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Being apart from other things of the kind; being by itself; also, apart from human dwellings and resort; as, a lone house." {
+      
+      example sentence="By a lone well a lonelier column rears." {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="Unfrequented by human beings; solitary." {
+      
+      example sentence="""
+Thus vanish scepters, coronets, and balls,
+ And leave you on lone woods, or empty walls.
+""" {
+        citation source="Pope."
+      }
+    }
+  }
 }

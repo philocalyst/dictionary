@@ -1,21 +1,26 @@
 dictionary-entry headword="Splice" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Splice , n. A junction or joining made by splicing. Splice \\Splice\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Spliced"
+  
+  etymology "[D. splitsen, splitten; akin to G. splissen, Sw. splissa, Dan. splisse, and E. split; – from the dividing or splitting the ends into separate strands. See Split, transitive verb]"
+  pronunciation respelling="(splīs)" language="en" script="Latn"
+  pronunciation respelling="(splīst)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To unite, as two ropes, or parts of a rope, by a particular manner of interweaving the strands, – the union being between two ends, or between an end and the body of a rope." {
     }
-
+    
+    sense definition="To unite, as spars, timbers, rails, etc., by lapping the two ends together, or by applying a piece which laps upon the two ends, and then binding, or in any way making fast." {
+    }
+    
+    sense definition="To unite in marriage." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Splicing" {
-    definition "To unite, as two ropes, or parts of a rope, by a particular manner of interweaving the strands, -- the union being between two ends, or between an end and the body of a rope"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A junction or joining made by splicing." {
+    }
   }
-
-  phrase key="Splice grafting" {
-    definition "ee under"
-  }
-
-  phrase key="To splice the main brace" {
-    definition "to give out, or drink, an extra allowance of spirits on occasion of special exposure to wet or cold, or to severe fatigue; hence, to take a dram"
-  }
-
 }

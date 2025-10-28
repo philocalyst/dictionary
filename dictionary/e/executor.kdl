@@ -1,26 +1,26 @@
 dictionary-entry headword="Executor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*ec\"u*tor" region="General American"
-
-  etymology "L. executor, exsecutor: cf. F. ex['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="One who executes or performs; a doer; as, an executor of baseness. --Shak" {
+  
+  etymology "[L. executor, exsecutor: cf. F. exécuteur. Cf. Executer.]"
+  pronunciation respelling="Ex-ec′u-tor" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who executes or performs; a doer; as, an executor of baseness." {
     }
-
-    sense definition="The person appointed by a testator to execute his will, or to see its provisions carried into effect, after his decease" {
+    
+    sense definition="An executioner." {
+      
+      example sentence="""
+Delivering o’er to executors paw�
+ The lazy, yawning drone.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The person appointed by a testator to execute his will, or to see its provisions carried into effect, after his decease." {
+      
       label type="domain" value="Law"
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="An executioner. [Obs.] Delivering o'er to executors paw? The lazy, yawning drone. --Shak" {
-    }
-
-  }
-
-  phrase key="Executor de son tort" {
-    definition "a stranger who intermeddles without authority in the distribution of the estate of a deceased person"
-  }
-
 }

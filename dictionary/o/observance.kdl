@@ -1,23 +1,67 @@
 dictionary-entry headword="Observance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ob*serv\"ance" region="General American"
-
-  etymology "F. observance, L. observantia. See {Observant}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act or practice of observing or noticing with attention; a heeding or keeping with care; performance; -- usually with a sense of strictness and fidelity; as, the observance of the Sabbath is general; the strict observance of duties. It is a custom More honored in the breach than the observance. --Shak" {
-    }
-
-    sense definition="An act, ceremony, or rite, as of worship or respect; especially, a customary act or service of attention; a form; a practice; a rite; a custom. At dances These young folk kept their observances. --Chaucer. Use all the observance of civility. --Shak. Some represent to themselves the whole of religion as consisting in a few easy observances. --Rogers. O I that wasted time to tend upon her, To compass her with sweet observances! --Tennyson" {
-    }
-
-  }
-
+  
+  etymology "[F. observance, L. observantia. See Observant.]"
+  pronunciation respelling="Ob-serv′ance" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Servile attention; sycophancy. [Obs.] Salads and flesh, such as their haste could get, Served with observance. --Chapman. This is not atheism, But court observance. --Beau. & Fl. Syn: , . These words are discriminated by the two distinct senses of observe. To observe means (1) to keep strictly; as, to observe a fast day, and hence, observance denotes the keeping or heeding with strictness; (2) to consider attentively, or to remark; and hence, observation denotes either the act of observing, or some remark made as the result thereof. We do not say the observation of Sunday, though the word was formerly so used. The Pharisees were curious in external observances; the astronomers are curious in celestial observations. Love rigid honesty, And strict observance of impartial laws. --Roscommon" {
-      cross-reference type="related term" target="Observance"
-      cross-reference type="related term" target="Observation"
+    
+    sense definition="The act or practice of observing or noticing with attention; a heeding or keeping with care; performance; – usually with a sense of strictness and fidelity; as, the observance of the Sabbath is general; the strict observance of duties." {
+      
+      example sentence="""
+It is a custom
+ More honored in the breach than the observance.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="An act, ceremony, or rite, as of worship or respect; especially, a customary act or service of attention; a form; a practice; a rite; a custom." {
+      
+      example sentence="""
+At dances
+ These young folk kept their observances.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Use all the observance of civility." {
+        citation source="Shak."
+      }
+      
+      example sentence="Some represent to themselves the whole of religion as consisting in a few easy observances." {
+        citation source="Rogers."
+      }
+      
+      example sentence="""
+O I that wasted time to tend upon her,
+ To compass her with sweet observances!
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="Servile attention; sycophancy." {
+      
+      example sentence="""
+Salads and flesh, such as their haste could get,
+ Served with observance.
+""" {
+        citation source="Chapman."
+      }
+      
+      example sentence="""
+This is not atheism,
+ But court observance.
+""" {
+        citation source="Beau. & Fl."
+      }
+      
+      example sentence="""
+Love rigid honesty,
+ And strict observance of impartial laws.
+""" {
+        citation source="Roscommon."
+      }
+    }
   }
-
 }

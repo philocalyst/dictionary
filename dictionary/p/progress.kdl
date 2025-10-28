@@ -1,17 +1,72 @@
 dictionary-entry headword="Progress" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pro*gress\"" region="General American"
-
+  
+  etymology "[L. progressus, from progredi, p. p. progressus, to go forth or forward; pro forward + gradi to step, go: cf. F. progrès. See Grade.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="(?; formerly pronounced like Progress, n.)" language="en" script="Latn"
+  pronunciation respelling="(?; see Progress, v. i.)" language="en" script="Latn"
+  pronunciation respelling="Prog′ress " language="en" script="Latn"
+  pronunciation respelling="Pro-gress′ " language="en" script="Latn"
+  pronunciation respelling="Prog′ress " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Progress (?; formerly pronounced like , n.), v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Progress"
-      cross-reference type="related term" target="Progressed"
+    
+    sense definition="A moving or going forward; a proceeding onward; an advance" {
     }
-
+    
+    sense definition="In actual space, as the progress of a ship, carriage, etc." {
+    }
+    
+    sense definition="In the growth of an animal or plant; increase." {
+    }
+    
+    sense definition="In business of any kind; as, the progress of a negotiation; the progress of art." {
+    }
+    
+    sense definition="In knowledge; in proficiency; as, the progress of a child at school." {
+    }
+    
+    sense definition="Toward ideal completeness or perfection in respect of quality or condition; – applied to individuals, communities, or the race; as, social, moral, religious, or political progress." {
+    }
+    
+    sense definition="A journey of state; a circuit; especially, one made by a sovereign through parts of his own dominions." {
+      
+      example sentence="The king being returned from his progresse." {
+        citation source="Evelyn."
+      }
+    }
   }
-
-  phrase key="Progressing" {
-    definition "To make progress; to move forward in space; to continue onward in course; to proceed; to advance; to go on; as, railroads are progressing. --Thackeray. Let me wipe off this honorable dew, That silverly doth progress on thy checks. --Shak. They progress in that style in proportion as their pieces are treated with contempt. --Washington. The war had progressed for some time. --Marshall"
-    example "As his recovery progressed."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make progress; to move forward in space; to continue onward in course; to proceed; to advance; to go on; as, railroads are progressing." {
+      
+      example sentence="""
+Let me wipe off this honorable dew,
+ That silverly doth progress on thy checks.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="They progress in that style in proportion as their pieces are treated with contempt." {
+        citation source="Washington."
+      }
+      
+      example sentence="The war had progressed for some time." {
+        citation source="Marshall."
+      }
+    }
+    
+    sense definition="To make improvement; to advance." {
+      
+      example sentence="If man progresses, art must progress too." {
+        citation source="Caird."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make progress in; to pass through." {
+    }
+  }
 }

@@ -1,31 +1,34 @@
 dictionary-entry headword="Graving" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Grave" region="General American"
-
-  etymology "imp. {Graved} (gr[=a"
-
-  part-of-speech pos="adjective" {
-    sense definition="To dig. [Obs.] Chaucer. He hath graven and digged up a pit. --Ps. vii. 16 (Book of Common Prayer)" {
-    }
-
-    sense definition="3. To carve out or give shape to, by cutting with a chisel; to sculpture; as, to grave an image. With gold men may the hearte grave. --Chaucer" {
-    }
-
-  }
-
+  
+  etymology "[From Grave to clean.]"
+  pronunciation respelling="Grav′ing" language="en" script="Latn"
+  pronunciation respelling="Grav′ing" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To carve or cut, as letters or figures, on some hard substance; to engrave. Thou shalt take two onyx stones, and grave on them the names of the children of Israel. --Ex. xxviii" {
+    
+    sense definition="The act of cleaning a ship’s bottom." {
+      
+      label type="domain" value="Naut."
     }
-
-    sense definition="To impress deeply (on the mind); to fix indelibly. O! may they graven in thy heart remain. --Prior" {
-    }
-
-    sense definition="To entomb; to bury. [Obs.] --Chaucer. Lie full low, graved in the hollow ground. --Shak. Graving \\Grav\"ing\\, n. [From Grave to clean.] The act of cleaning a ship's bottom" {
-    }
-
   }
-
-  phrase key="Graving dock" {
-    definition "That which is graved or carved. [R.] Skillful to . . . grave any manner of graving. --2 Chron. ii. 14"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act or art of carving figures in hard substances, especially by incision or in intaglio." {
+    }
+    
+    sense definition="That which is graved or carved." {
+      
+      example sentence="Skillful to . . . grave any manner of graving." {
+        citation source="2 Chron. ii. 14."
+      }
+    }
+    
+    sense definition="Impression, as upon the mind or heart." {
+      
+      example sentence="New gravings upon their souls." {
+        citation source="Eikon Basilike"
+      }
+    }
   }
-
 }

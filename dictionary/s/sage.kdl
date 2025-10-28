@@ -1,60 +1,63 @@
 dictionary-entry headword="Sage" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Sager}; superl. {Sagest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Sage , a. [F., fr. L. sapius (only in nesapius unwise, foolish), fr. sapere to be wise; perhaps akin to E. sap. Cf" {
-      cross-reference type="related term" target="Savor"
-      cross-reference type="related term" target="Sapient"
+  
+  etymology "[OE. sauge, F. sauge, L. salvia, from salvus saved, in allusion to its reputed healing virtues. See Safe.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A suffruticose labiate plant (Salvia officinalis) with grayish green foliage, much used in flavoring meats, etc. The name is often extended to the whole genus, of which many species are cultivated for ornament, as the scarlet sage, and Mexican red and blue sage." {
     }
-
+    
+    sense definition="The sagebrush." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Insipid" {
-    definition "Having nice discernment and powers of judging; prudent; grave; sagacious. All you sage counselors, hence! --Shak"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having nice discernment and powers of judging; prudent; grave; sagacious." {
+      
+      example sentence="All you sage counselors, hence!" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Proceeding from wisdom; well judged; shrewd; well adapted to the purpose." {
+      
+      example sentence="Commanders, who, cloaking their fear under show of sage advice, counseled the general to retreat." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Grave; serious; solemn." {
+    }
   }
-
-  phrase key="Safe" {
-    definition "] A suffruticose labiate plant () with grayish green foliage, much used in flavoring meats, etc. The name is often extended to the whole genus, of which many species are cultivated for ornament, as the scarlet sage, and Mexican red and blue sage. (b) The sagebrush"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wise man; a man of gravity and wisdom; especially, a man venerable for years, and of sound judgment and prudence; a grave philosopher." {
+      
+      example sentence="""
+At his birth a star,
+ Unseen before in heaven, proclaims him come,
+ And guides the Eastern sages.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Meadow sage" {
-    definition "a blue-flowered species of Salvia () growing in meadows in Europe"
-  }
-
-  phrase key="Sage cheese" {
-    definition "cheese flavored with sage, and colored green by the juice of leaves of spinach and other plants which are added to the milk"
-  }
-
-  phrase key="Sage cock" {
-    definition "the male of the sage grouse; in a more general sense, the specific name of the sage grouse"
-  }
-
-  phrase key="Sage green" {
-    definition "of a dull grayish green color, like the leaves of garden sage"
-  }
-
-  phrase key="Sage grouse" {
-    definition "a very large American grouse (), native of the dry sagebrush plains of Western North America. Called also . The male is called , and the female"
-  }
-
-  phrase key="Sage hare" {
-    definition "or , a species of hare () which inhabits the arid regions of Western North America and lives among sagebrush. By recent writers it is considered to be merely a variety of the common cottontail, or wood rabbit"
-  }
-
-  phrase key="Sage hen" {
-    definition "the female of the sage grouse"
-  }
-
-  phrase key="Sage sparrow" {
-    definition "a small sparrow (, var. ) which inhabits the dry plains of the Rocky Mountain region, living among sagebrush"
-  }
-
-  phrase key="Sage thrasher" {
-    definition "a singing bird () which inhabits the sagebrush plains of Western North America"
-  }
-
-  phrase key="Sage willow" {
-    definition "a species of willow () forming a low bush with nearly sessile grayish green leaves. Sage \\Sage\\, n. A wise man; a man of gravity and wisdom; especially, a man venerable for years, and of sound judgment and prudence; a grave philosopher. At his birth a star, Unseen before in heaven, proclaims him come, And guides the Eastern sages. --Milton"
-  }
-
 }

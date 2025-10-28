@@ -1,13 +1,29 @@
 dictionary-entry headword="Threat" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. þreát, akin to āþreótan to vex, G. verdriessen, OHG. irdriozan, Icel. þrjōta to fail, want, lack, Goth. usþriutan to vex, to trouble, Russ. trudite to impose a task, irritate, vex, L. trudere to push. Cf. Abstruse, Intrude, Obstrude, Protrude.]"
+  pronunciation respelling="(thrĕt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Threat (thrt), n. [AS. [thorn]re['a]t, akin to [=a][thorn]re['o]tan to vex, G. verdriessen, OHG. irdriozan, Icel. [thorn]rj[=o]ta to fail, want, lack, Goth. us[thorn]riutan to vex, to trouble, Russ. trudite to impose a task, irritate, vex, L. trudere to push. Cf" {
-      cross-reference type="related term" target="Abstruse"
+    
+    sense definition="The expression of an intention to inflict evil or injury on another; the declaration of an evil, loss, or pain to come; menace; threatening; denunciation." {
+      
+      example sentence="There is no terror, Cassius, in your threats." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Intrude" {
-    definition "] The expression of an intention to inflict evil or injury on another; the declaration of an evil, loss, or pain to come; menace; threatening; denunciation. There is no terror, Cassius, in your threats. --Shak. Threat \\Threat\\, v. t. & i. reten, AS. [thorn]re['a]tian. See , n.] To threaten. [Obs. or Poetic] --Shak. Of all his threating reck not a mite. --Chaucer. Our dreaded admiral from far they threat. --Dryden"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To threaten." {
+      
+      example sentence="Of all his threating reck not a mite." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Our dreaded admiral from far they threat." {
+        citation source="Dryden."
+      }
+    }
   }
-
 }

@@ -1,31 +1,70 @@
 dictionary-entry headword="Due" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OF. deu, F. dû, p. p. of devoir to owe, fr. L. debere. See Debt, Habit, and cf. Duty.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="Owed, as a debt; that ought to be paid or done to or for another; payable; owing and demandable" {
+    
+    sense definition="Owed, as a debt; that ought to be paid or done to or for another; payable; owing and demandable." {
     }
-
-    sense definition="Justly claimed as a right or property; proper; suitable; becoming; appropriate; fit. Her obedience, which is due to me. --Shak. With dirges due, in sad array, Slow through the churchway path we saw him borne. --Gray" {
+    
+    sense definition="Justly claimed as a right or property; proper; suitable; becoming; appropriate; fit." {
+      
+      example sentence="Her obedience, which is due to me." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+With dirges due, in sad array,
+ Slow through the churchway path we saw him borne.
+""" {
+        citation source="Gray."
+      }
     }
-
-    sense definition="Such as (a thing) ought to be; fulfilling obligation; proper; lawful; regular; appointed; sufficient; exact; as, due process of law; due service; in due time" {
+    
+    sense definition="Such as (a thing) ought to be; fulfilling obligation; proper; lawful; regular; appointed; sufficient; exact; as, due process of law; due service; in due time." {
     }
-
-    sense definition="Appointed or required to arrive at a given time; as, the steamer was due yesterday" {
+    
+    sense definition="Appointed or required to arrive at a given time; as, the steamer was due yesterday." {
     }
-
-    sense definition="Owing; ascribable, as to a cause. This effect is due to the attraction of the sun. --J. D. Forbes. Due \\Due\\, adv. Directly; exactly; as, a due east course. Due \\Due\\, n" {
+    
+    sense definition="Owing; ascribable, as to a cause." {
+      
+      example sentence="This effect is due to the attraction of the sun." {
+        citation source="J. D. Forbes."
+      }
     }
-
-    sense definition="That which is owed; debt; that which one contracts to pay, or do, to or for another; that which belongs or may be claimed as a right; whatever custom, law, or morality requires to be done; a fee; a toll. He will give the devil his due. --Shak. Yearly little dues of wheat, and wine, and oil. --Tennyson" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Right; just title or claim. The key of this infernal pit by due . . . I keep. --Milton" {
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Directly; exactly; as, a due east course." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is owed; debt; that which one contracts to pay, or do, to or for another; that which belongs or may be claimed as a right; whatever custom, law, or morality requires to be done; a fee; a toll." {
+      
+      example sentence="He will give the devil his due." {
+        citation source="Shak."
+      }
+      
+      example sentence="Yearly little dues of wheat, and wine, and oil." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="Right; just title or claim." {
+      
+      example sentence="The key of this infernal pit by due . . . I keep." {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To endue." {
+    }
+  }
 }

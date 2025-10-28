@@ -1,26 +1,63 @@
 dictionary-entry headword="Ambush" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Am\"bush" region="General American"
-
-  etymology "F. emb[^u"
-
-  part-of-speech pos="adjective" {
-    sense definition="A disposition or arrangement of troops for attacking an enemy unexpectedly from a concealed station. Hence: Unseen peril; a device to entrap; a snare. Heaven, whose high walls fear no assault or siege Or ambush from the deep. --Milton" {
+  
+  etymology "[F. embûche, fr. the verb. See Ambush, transitive verb]"
+  pronunciation respelling="(ăm′boo͝sh)" language="en" script="Latn"
+  pronunciation respelling="(ăm′boo͝sh)" language="en" script="Latn"
+  pronunciation respelling="(ăm′boo͝shd)" language="en" script="Latn"
+  pronunciation respelling="Am′bush " language="en" script="Latn"
+  pronunciation respelling="Am′bush " language="en" script="Latn"
+  pronunciation respelling="Am′bush" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A disposition or arrangement of troops for attacking an enemy unexpectedly from a concealed station. Hence: Unseen peril; a device to entrap; a snare." {
+      
+      example sentence="""
+Heaven, whose high walls fear no assault or siege
+ Or ambush from the deep.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A concealed station, where troops or enemies lie in wait to attack by surprise. Bold in close ambush, base in open field. --Dryden" {
+    
+    sense definition="A concealed station, where troops or enemies lie in wait to attack by surprise." {
+      
+      example sentence="Bold in close ambush, base in open field." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="The troops posted in a concealed place, for attacking by surprise; liers in wait. [Obs.] The ambush arose quickly out of their place. --Josh. viii. 19" {
+    
+    sense definition="The troops posted in a concealed place, for attacking by surprise; liers in wait." {
+      
+      example sentence="The ambush arose quickly out of their place." {
+        citation source="Josh. viii. 19."
+      }
     }
-
   }
-
-  phrase key="To lay an ambush" {
-    definition "to post a force in ambush. Ambush \\Am\"bush\\, v. t. [OE. enbussen, enbushen, OF. embushier, embuissier, F. emb[^u]cher, embusquer, fr. LL. imboscare; in + LL. boscus, buscus, a wood; akin to G. bush, E. bush. See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To station in ambush with a view to surprise an enemy." {
+      
+      example sentence="""
+By ambushed men behind their temple laid,
+ We have the king of Mexico betrayed.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To attack by ambush; to waylay." {
+    }
   }
-
-  phrase key="Ambuscade" {
-    definition "To station in ambush with a view to surprise an enemy. By ambushed men behind their temple ?ai?, We have the king of Mexico betrayed. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lie in wait, for the purpose of attacking by surprise; to lurk." {
+      
+      example sentence="Nor saw the snake that ambushed for his prey." {
+        citation source="Trumbull."
+      }
+    }
   }
-
 }

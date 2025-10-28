@@ -1,11 +1,20 @@
 dictionary-entry headword="Foeman" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Foe\"man" region="General American"
-
+  
+  etymology "[AS. fāhman.]"
+  pronunciation respelling="(fō′man)" language="en" script="Latn"
+  pronunciation respelling="(-men)" language="en" script="Latn"
+  pronunciation respelling="Foe′man " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Foeman (f\"man), n.; pl. (-men). [AS. f[=a]hman.] An enemy in war. And the stern joy which warriors feel In foemen worthy of their steel. --Sir W. Scott" {
-      cross-reference type="related term" target="Foemen"
+    
+    sense definition="An enemy in war." {
+      
+      example sentence="""
+And the stern joy which warriors feel
+ In foemen worthy of their steel.
+""" {
+        citation source="Sir W. Scott"
+      }
     }
-
   }
-
 }

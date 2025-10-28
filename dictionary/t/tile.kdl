@@ -1,41 +1,49 @@
 dictionary-entry headword="Tile" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Tile , n. [OE. tile, tigel, AS. tigel, tigol, fr. L. tegula, from tegere to cover. See , and cf" {
-      cross-reference type="related term" target="Thatch"
+  
+  etymology "[See 2d Tiler.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To protect from the intrusion of the uninitiated; as, to tile a Masonic lodge." {
     }
-
   }
-
-  phrase key="Tegular" {
-    definition "A plate, or thin piece, of baked clay, used for covering the roofs of buildings, for floors, for drains, and often for ornamental mantel works"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A plate, or thin piece, of baked clay, used for covering the roofs of buildings, for floors, for drains, and often for ornamental mantel works." {
+    }
+    
+    sense definition="A small slab of marble or other material used for flooring." {
+    }
+    
+    sense definition="A plate of metal used for roofing." {
+    }
+    
+    sense definition="A small, flat piece of dried earth or earthenware, used to cover vessels in which metals are fused." {
+    }
+    
+    sense definition="A draintile." {
+    }
+    
+    sense definition="A stiff hat." {
+      
+      label type="domain" value="Min."
+    }
   }
-
-  phrase key="Tile drain" {
-    definition "a drain made of tiles"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cover with tiles; as, to tile a house." {
+    }
+    
+    sense definition="Fig.: To cover, as if with tiles." {
+      
+      example sentence="""
+The muscle, sinew, and vein,
+ Which tile this house, will come again.
+""" {
+        citation source="Donne."
+      }
+    }
   }
-
-  phrase key="Tile earth" {
-    definition "a species of strong, clayey earth; stiff and stubborn land"
-  }
-
-  phrase key="Tile kiln" {
-    definition "a kiln in which tiles are burnt; a tilery"
-  }
-
-  phrase key="Tile ore" {
-    definition "an earthy variety of cuprite"
-  }
-
-  phrase key="Tile red" {
-    definition "light red like the color of tiles or bricks"
-  }
-
-  phrase key="Tile tea" {
-    definition "a kind of hard, flat brick tea. See , under . Tile \\Tile\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Tiling" {
-    definition "To cover with tiles; as, to tile a house"
-  }
-
 }

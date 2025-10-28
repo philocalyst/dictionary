@@ -1,44 +1,45 @@
 dictionary-entry headword="Pace" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="To walk over with measured tread; to move slowly over or upon; as, the guard paces his round. --T. Warton" {
-      example "Pacing light the velvet plain."
+  pronunciation respelling="(pās)" language="en" script="Latn"
+  pronunciation respelling="(pāst)" language="en" script="Latn"
+  pronunciation respelling="(pā′sĭng)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To go; to walk; specifically, to move with regular or measured steps." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To measure by steps or paces; as, to pace a piece of ground" {
+    
+    sense definition="To proceed; to pass on." {
+      
+      example sentence="Or [ere] that I further in this tale pace." {
+        citation source="Chaucer."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To develop, guide, or control the pace or paces of; to teach the pace; to break in. If you can, pace your wisdom In that good path that I would wish it go. --Shak" {
+    
+    sense definition="To move quickly by lifting the legs on the same side together, as a horse; to amble with rapidity; to rack." {
     }
-
+    
+    sense definition="To pass away; to die." {
+    }
   }
-
-  phrase key="To pace the web" {
-    definition "to wind up the cloth on the beam, periodically, as it is woven, in a loom. Pace \\Pace\\, n. [OE. pas, F. pas, from L. passus a step, pace, orig., a stretching out of the feet in walking; cf. pandere, passum, to spread, stretch; perh. akin to E. patent. Cf"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To walk over with measured tread; to move slowly over or upon; as, the guard paces his round." {
+    }
+    
+    sense definition="To measure by steps or paces; as, to pace a piece of ground. Often used with out; as, to pace out the distance." {
+    }
+    
+    sense definition="To develop, guide, or control the pace or paces of; to teach the pace; to break in." {
+      
+      example sentence="""
+If you can, pace your wisdom
+ In that good path that I would wish it go.
+""" {
+        citation source="Shak"
+      }
+      
+      label type="domain" value="Weaving"
+    }
   }
-
-  phrase key="Pas" {
-    definition "A single movement from one foot to the other in walking; a step"
-  }
-
-  phrase key="Geometrical pace" {
-    definition "the space from heel to heel between the spot where one foot is set down and that where the same foot is again set down, loosely estimated at five feet, or by some at four feet and two fifths. See in the Note under def. 2"
-  }
-
-  phrase key="To" {
-    definition "to keep up with; to go as fast as. --Southey. Pace \\Pace\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-    example "In intellect and attainments he kept pace with his age."
-  }
-
-  phrase key="Pacing" {
-    definition "To go; to walk; specifically, to move with regular or measured steps. --Pope. --Shak"
-    example "I paced on slowly."
-    example "With speed so pace."
-  }
-
 }

@@ -1,26 +1,44 @@
 dictionary-entry headword="Picture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pic\"ture" region="General American"
-
+  
+  etymology "[L. pictura, fr. pingere, pictum, to paint: cf. F. peinture. See Paint.]"
+  pronunciation respelling="Pic′ture" language="en" script="Latn"
+  pronunciation respelling="Pic′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Picture , n" {
+    
+    sense definition="The art of painting; representation by painting." {
+      
+      example sentence="Any well-expressed image . . . either in picture or sculpture." {
+        citation source="Sir H. Wotton."
+      }
     }
-
+    
+    sense definition="A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, produced by means of painting, drawing, engraving, photography, etc.; a representation in colors. By extension, a figure; a model." {
+      
+      example sentence="Pictures and shapes are but secondary objects." {
+        citation source="Bacon."
+      }
+      
+      example sentence="The young king’s picture . . . in virgin wax." {
+        citation source="Howell."
+      }
+    }
+    
+    sense definition="An image or resemblance; a representation, either to the eye or to the mind; that which, by its likeness, brings vividly to mind some other thing; as, a child is the picture of his father; the man is the picture of grief." {
+      
+      example sentence="My eyes make pictures when they are shut." {
+        citation source="Coleridge."
+      }
+    }
   }
-
-  phrase key="Animated picture" {
-    definition "The art of painting; representation by painting. [Obs.] Any well-expressed image . . . either in picture or sculpture. --Sir H. Wotton"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To draw or paint a resemblance of; to delineate; to represent; to form or present an ideal likeness of; to bring before the mind." {
+      
+      example sentence="I have not seen him so pictured." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Picture gallery" {
-    definition "a gallery, or large apartment, devoted to the exhibition of pictures"
-  }
-
-  phrase key="Picture red" {
-    definition "a rod of metal tube fixed to the walls of a room, from which pictures are hung"
-  }
-
-  phrase key="Picture writing" {
-    definition "The art of recording events, or of expressing messages, by means of pictures representing the actions or circumstances in question. --Tylor. (b) The record or message so represented; as, the picture writing of the American Indians. Syn: , . Usage: Every kind of representation by drawing or painting is a picture, whether made with oil colors, water colors, pencil, crayons, or India ink; strictly, a painting is a picture made by means of colored paints, usually applied moist with a brush"
-  }
-
 }

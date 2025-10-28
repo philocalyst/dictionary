@@ -1,14 +1,28 @@
 dictionary-entry headword="Circumscription" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cir`cum*scrip\"tion" region="General American"
-
+  
+  etymology "[L. circumscriptio. See Circumscribe.]"
+  pronunciation respelling="Cirˊcum-scrip′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Circumscription , n. [L. circumscriptio. See" {
+    
+    sense definition="An inscription written around anything." {
     }
-
+    
+    sense definition="The exterior line which determines the form or magnitude of a body; outline; periphery." {
+    }
+    
+    sense definition="The act of limiting, or the state of being limited, by conditions or restraints; bound; confinement; limit." {
+      
+      example sentence="The circumscriptions of terrestrial nature." {
+        citation source="Johnson."
+      }
+      
+      example sentence="""
+I would not my unhoused, free condition
+ Put into circumscription and confine.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Circumscribe" {
-    definition "An inscription written around anything. --Ashmole"
-  }
-
 }

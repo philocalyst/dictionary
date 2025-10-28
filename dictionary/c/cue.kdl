@@ -1,26 +1,61 @@
 dictionary-entry headword="Cue" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="The tail; the end of a thing; especially, a tail-like twist of hair worn at the back of the head; a queue" {
-    }
-
-    sense definition="The last words of a play actor's speech, serving as an intimation for the next succeeding player to speak; any word or words which serve to remind a player to speak or to do something; a catchword. When my cue comes, call me, and I will answer. --Shak" {
-    }
-
-    sense definition="A hint or intimation. Give them [the servants] their cue to attend in two lines as he leaves the house. --Swift" {
-    }
-
-    sense definition="The part one has to perform in, or as in, a play. Were it my cueto fight, I should have known it Without a prompter. --Shak" {
-    }
-
-    sense definition="A straight tapering rod used to impel the balls in playing billiards. Cue \\Cue\\, v. t. To form into a cue; to braid; to twist. Cue \\Cue\\, n. [From q, an abbreviation for quadrans a farthing.] A small portion of bread or beer; the quantity bought with a farthing or half farthing. [Obs.] Note: The term was formerly current in the English universities, the letter q being the mark in the buttery books to denote such a portion. --Nares. Hast thou worn Gowns in the university, tossed logic, Sucked philosophy, eat cues? --Old Play" {
-    }
-
-  }
-
+  
+  etymology "[ OF. coue, coe, F. queue, fr. L. coda, cauda, tail. Cf. Caudal, Coward, Queue.]"
+  pronunciation respelling="(kū)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Humor; temper of mind. [Colloq.] --Dickens" {
+    
+    sense definition="The tail; the end of a thing; especially, a tail-like twist of hair worn at the back of the head; a queue." {
     }
-
+    
+    sense definition="The last words of a play actor’s speech, serving as an intimation for the next succeeding player to speak; any word or words which serve to remind a player to speak or to do something; a catchword." {
+      
+      example sentence="When my cue comes, call me, and I will answer." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A hint or intimation." {
+      
+      example sentence="Give them [the servants] their cue to attend in two lines as he leaves the house." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="The part one has to perform in, or as in, a play." {
+      
+      example sentence="""
+Were it my cueto fight, I should have known it
+ Without a prompter.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Humor; temper of mind." {
+    }
+    
+    sense definition="A straight tapering rod used to impel the balls in playing billiards." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To form into a cue; to braid; to twist." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small portion of bread or beer; the quantity bought with a farthing or half farthing." {
+      
+      example sentence="""
+Hast thou worn
+ Gowns in the university, tossed logic,
+ Sucked philosophy, eat cues?
+""" {
+        citation source="Old Play."
+      }
+    }
+  }
 }

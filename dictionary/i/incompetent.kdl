@@ -1,24 +1,25 @@
 dictionary-entry headword="Incompetent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*com\"pe*tent" region="General American"
-
-  etymology "L. incompetens: cf. F. incomp['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Not competent; wanting in adequate strength, power, capacity, means, qualifications, or the like; incapable; unable; inadequate; unfit. Incompetent to perform the duties of the place. --Macaulay" {
-    }
-
-    sense definition="Not lying within one's competency, capacity, or authorized power; not permissible. Syn: Incapable; unable; inadequate; insufficient; inefficient; disqualified; unfit; improper. Usage: , . Incompetent is a relative term, denoting a want of the requisite qualifications for performing a given act, service, etc.; incapable is absolute in its meaning, denoting want of power, either natural or moral. We speak of a man as incompetent to a certain task, of an incompetent judge, etc. We say of an idiot that he is incapable of learning to read; and of a man distinguished for his honor, that he is incapable of a mean action" {
-      cross-reference type="related term" target="Incompetent"
-      cross-reference type="related term" target="Incapable"
-    }
-
-  }
-
+  
+  etymology "[L. incompetens: cf. F. incompétent. See In- not, and Competent.]"
+  pronunciation respelling="In-com′pe-tent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Wanting the legal or constitutional qualifications; inadmissible; as, a person professedly wanting in religious belief is an incompetent witness in a court of law or equity; incompetent evidence. Richard III. had a resolution, out of hatred to his brethren, to disable their issues, upon false and incompetent pretexts, the one of attainder, the other of illegitimation. --Bacon" {
-      label type="domain" value="Law"
+    
+    sense definition="Not competent; wanting in adequate strength, power, capacity, means, qualifications, or the like; incapable; unable; inadequate; unfit." {
+      
+      example sentence="Incompetent to perform the duties of the place." {
+        citation source="Macaulay."
+      }
     }
-
+    
+    sense definition="Wanting the legal or constitutional qualifications; inadmissible; as, a person professedly wanting in religious belief is an incompetent witness in a court of law or equity; incompetent evidence; a mentally defective person is incompetent to care for himself and requires a legal guardian." {
+      
+      example sentence="Richard III. had a resolution, out of hatred to his brethren, to disable their issues, upon false and incompetent pretexts, the one of attainder, the other of illegitimation." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="Not lying within one’s competency, capacity, or authorized power; not permissible." {
+    }
   }
-
 }

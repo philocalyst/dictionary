@@ -1,31 +1,21 @@
 dictionary-entry headword="Recurrent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*cur\"rent" region="General American"
-
-  etymology "L. recurrens, -entis, p. pr. of recurrere: cf.F. r['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Returning from time to time; recurring; as, recurrent pains" {
-    }
-
-  }
-
+  
+  etymology "[L. recurrens, -entis, p. pr. of recurrere: cf.F. récurrent. See Recur.]"
+  pronunciation respelling="(-rent)" language="en" script="Latn"
+  pronunciation respelling="Re-cur′rent " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Running back toward its origin; as, a recurrent nerve or artery" {
-      label type="domain" value="Anat"
+    
+    sense definition="Returning from time to time; recurring; as, recurrent pains." {
     }
-
+    
+    sense definition="Running back toward its origin; as, a recurrent nerve or artery." {
+      
+      label type="domain" value="Med."
+      
+      label type="domain" value="Physiol."
+      
+      label type="domain" value="Physiol."
+    }
   }
-
-  phrase key="Recurrent fever" {
-    definition "See , under"
-  }
-
-  phrase key="Recurrent pulse" {
-    definition "the pulse beat which appears (when the radial artery is compressed at the wrist) on the distal side of the point of pressure through the arteries of the palm of the hand"
-  }
-
-  phrase key="Recurrent sensibility" {
-    definition "the sensibility manifested by the anterior, or motor, roots of the spinal cord (their stimulation causing pain) owing to the presence of sensory fibers from the corresponding sensory or posterior roots"
-  }
-
 }

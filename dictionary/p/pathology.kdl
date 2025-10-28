@@ -1,25 +1,16 @@
-dictionary-entry headword="Pathology" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pa*thol\"o*gy" region="General American"
-
+dictionary-entry headword="pathology" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Gr. πάθοσ a suffering, disease + -logy: cf. F. pathologie.]"
+  pronunciation respelling="(-jy̆)" language="en" script="Latn"
+  pronunciation respelling="(-jĭz)" language="en" script="Latn"
+  pronunciation respelling="pa-thol′o-gy " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pathology , n. The condition of an organ, tissue, or fluid produced by disease. Pathology \\Pa*thol\"o*gy\\ (-j), n.; pl. (-j[i^]z). [Gr. pa`qos a suffering, disease + -logy: cf. F. pathologie.] The science which treats of diseases, their nature, causes, progress, symptoms, etc. Note: Pathology is general or special, according as it treats of disease or morbid processes in general, or of particular diseases; it is also subdivided into internal and external, or medical and surgical pathology. Its departments are" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Pathologies"
-      cross-reference type="related term" target="nosology"
+    
+    sense definition="The science which treats of diseases, their nature, causes, progress, symptoms, etc." {
     }
-
+    
+    sense definition="The condition of an organ, tissue, or fluid produced by disease." {
+    }
   }
-
-  phrase key="[ae]tiology" {
-    definition "and"
-  }
-
-  phrase key="therapeutics" {
-    definition "which treat respectively of the classification, causation, organic changes, symptoms, and cure of diseases"
-  }
-
-  phrase key="Celluar pathology" {
-    definition "a theory that gives prominence to the vital action of cells in the healthy and diseased function of the body. --Virchow"
-  }
-
 }

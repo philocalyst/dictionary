@@ -1,36 +1,88 @@
 dictionary-entry headword="Accord" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*cord\"" region="General American"
-
-  etymology "OE. acord, accord, OF. acort, acorde, F. accord, fr. OF. acorder, F. accorder. See {Accord}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="Agreement or concurrence of opinion, will, or action; harmony of mind; consent; assent. A mediator of an accord and peace between them. --Bacon. These all continued with one accord in prayer. --Acts i. 14" {
+  
+  etymology "[OE. acord, accord, OF. acort, acorde, F. accord, fr. OF. acorder, F. accorder. See Accord, transitive verb]"
+  pronunciation respelling="Ac-cord′" language="en" script="Latn"
+  pronunciation respelling="Ac-cord′" language="en" script="Latn"
+  pronunciation respelling="Ac-cord′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Agreement or concurrence of opinion, will, or action; harmony of mind; consent; assent." {
+      
+      example sentence="A mediator of an accord and peace between them." {
+        citation source="Bacon."
+      }
+      
+      example sentence="These all continued with one accord in prayer." {
+        citation source="Acts i. 14."
+      }
     }
-
-    sense definition="5. An agreement between parties in controversy, by which satisfaction for an injury is stipulated, and which, when executed, bars a suit. --Blackstone" {
-      label type="domain" value="Law"
+    
+    sense definition="Harmony of sounds; agreement in pitch and tone; concord; as, the accord of tones." {
+      
+      example sentence="Those sweet accords are even the angels’ lays."
     }
-
+    
+    sense definition="Agreement, harmony, or just correspondence of things; as, the accord of light and shade in painting." {
+    }
+    
+    sense definition="Voluntary or spontaneous motion or impulse to act; – preceded by own; as, of one's own accord." {
+      
+      example sentence="That which groweth of its own accord of thy harvest thou shalt not reap." {
+        citation source="Lev. xxv. 5."
+      }
+      
+      example sentence="Of his own accord he went unto you." {
+        citation source="2 Cor. vii. 17."
+      }
+    }
+    
+    sense definition="An agreement between parties in controversy, by which satisfaction for an injury is stipulated, and which, when executed, bars a suit." {
+      
+      example sentence="They rushed with one accord into the theater." {
+        citation source="Acts xix. 29."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Harmony of sounds; agreement in pitch and tone; concord; as, the accord of tones. Those sweet accords are even the angels' lays. --Sir J. Davies" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make to agree or correspond; to suit one thing to another; to adjust; – followed by to." {
+      
+      example sentence="Her hands accorded the lute's music to the voice." {
+        citation source="Sidney."
+      }
     }
-
-    sense definition="Agreement, harmony, or just correspondence of things; as, the accord of light and shade in painting" {
+    
+    sense definition="To bring to an agreement, as persons; to reconcile; to settle, adjust, harmonize, or compose, as things; as, to accord suits or controversies." {
+      
+      example sentence="When they were accorded from the fray." {
+        citation source="Spenser."
+      }
+      
+      example sentence="All which particulars, being confessedly knotty and difficult can never be accorded but by a competent stock of critical learning." {
+        citation source="South."
+      }
     }
-
-    sense definition="Voluntary or spontaneous motion or impulse to act; -- preceded by own; as, of one's own accord. That which groweth of its own accord of thy harvest thou shalt not reap. --Lev. xxv. 5. Of his own accord he went unto you. --2 Cor. vii" {
+    
+    sense definition="To grant as suitable or proper; to concede; to award; as, to accord to one due praise." {
     }
-
   }
-
-  phrase key="With one accord" {
-    definition "with unanimity. They rushed with one accord into the theater. --Acts xix. 29. Accord \\Ac*cord\"\\, v. t. [OE. acorden, accorden, OF. acorder, F. accorder, fr. LL. accordare; L. ad + cor, cordis, heart. Cf"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To agree; to correspond; to be in harmony; – followed by with, formerly also by to; as, his disposition accords with his looks." {
+      
+      example sentence="My heart accordeth with my tongue." {
+        citation source="Shak."
+      }
+      
+      example sentence="Thy actions to thy words accord." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To agree in pitch and tone." {
+    }
   }
-
-  phrase key="Concord" {
-    definition "To make to agree or correspond; to suit one thing to another; to adjust; -- followed by to. Her hands accorded the lute's music to the voice. --Sidney"
-  }
-
 }

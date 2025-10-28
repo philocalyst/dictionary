@@ -1,16 +1,31 @@
 dictionary-entry headword="Whereof" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Where*of\"" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="Of which; of whom; formerly, also, with which; -- used relatively. I do not find the certain numbers whereof their armies did consist. --Sir J. Davies. Let it work like Borgias' wine, Whereof his sire, the pope, was poisoned. --Marlowe. Edward's seven sons, whereof thyself art one. --Shak" {
+  pronunciation respelling="Where-of′" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Of which; of whom; formerly, also, with which; – used relatively." {
+      
+      example sentence="I do not find the certain numbers whereof their armies did consist." {
+        citation source="Sir J. Davies."
+      }
+      
+      example sentence="""
+Let it work like Borgias’ wine,
+ Whereof his sire, the pope, was poisoned.
+""" {
+        citation source="Marlowe."
+      }
+      
+      example sentence="Edward's seven sons, whereof thyself art one." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Of what; -- used interrogatively. Whereof was the house built? --Johnson" {
+    
+    sense definition="Of what; – used interrogatively." {
+      
+      example sentence="Whereof was the house built?" {
+        citation source="Johnson."
+      }
     }
-
   }
-
 }

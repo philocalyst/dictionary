@@ -1,15 +1,25 @@
 dictionary-entry headword="Diffident" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dif\"fi*dent" region="General American"
-
-  etymology "L. diffidens, -entis, p. pr. of diffidere; dif- = dis + fidere to trust; akin to fides faith. See {Faith}, and cf. {Defy}."
-
-  part-of-speech pos="noun" {
-    sense definition="Wanting confidence in others; distrustful. [Archaic] You were always extremely diffident of their success. --Melmoth" {
+  
+  etymology "[L. diffidens, -entis, p. pr. of diffidere; dif- = dis + fidere to trust; akin to fides faith. See Faith, and cf. Defy.]"
+  pronunciation respelling="Dif′fi-dent" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Wanting confidence in others; distrustful." {
+      
+      example sentence="You were always extremely diffident of their success." {
+        citation source="Melmoth."
+      }
     }
-
-    sense definition="Wanting confidence in one's self; distrustful of one's own powers; not self-reliant; timid; modest; bashful; characterized by modest reserve. The diffident maidens, Folding their hands in prayer. --Longfellow. Syn: Distrustful; suspicious; hesitating; doubtful; modest; bashful; lowly; reserved" {
+    
+    sense definition="Wanting confidence in one’s self; distrustful of one's own powers; not self-reliant; timid; modest; bashful; characterized by modest reserve." {
+      
+      example sentence="""
+The diffident maidens,
+ Folding their hands in prayer.
+""" {
+        citation source="Longfellow."
+      }
     }
-
   }
-
 }

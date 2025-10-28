@@ -1,17 +1,27 @@
 dictionary-entry headword="Betide" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Be*tide\"" region="General American"
-
-  etymology "imp. & p. p. {Betided}, Obs. {Betid}; p. pr. & vb. n. {Betiding}."
-
-  part-of-speech pos="verb" {
-    sense definition="Betide , v. t. [OE. bitiden; pref. bi-, be- + tiden, fr. AS. t[=i]dan, to happen, fr. t[=i]d time. See" {
+  
+  etymology "[OE. bitiden; pref. bi-, be- + tiden, fr. AS. tīdan, to happen, fr. tīd time. See Tide.]"
+  pronunciation respelling="(bē̍-tīd′)" language="en" script="Latn"
+  pronunciation respelling="Be-tide′ " language="en" script="Latn"
+  pronunciation respelling="Be-tide′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To happen to; to befall; to come to ; as, woe betide the wanderer." {
+      
+      example sentence="What will betide the few ?" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Tide" {
-    definition "] To happen to; to befall; to come to; as, woe betide the wanderer. What will betide the few ? --Milton. Betide \\Be*tide\"\\, v. i. To come to pass; to happen; to occur. A salve for any sore that may betide. --Shak. Note: Shakespeare has used it with of"
-    example "What would betide of me ?"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To come to pass; to happen; to occur." {
+      
+      example sentence="A salve for any sore that may betide." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

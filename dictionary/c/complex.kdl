@@ -1,30 +1,38 @@
 dictionary-entry headword="Complex" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"plex" region="General American"
-
-  etymology "L. complexus, p. p. of complecti to entwine around, comprise; com- + plectere to twist, akin to plicare to fold. See {Plait}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="Composed of two or more parts; composite; not simple; as, a complex being; a complex idea. Ideas thus made up of several simple ones put together, I call complex; such as beauty, gratitude, a man, an army, the universe. --Locke" {
-    }
-
-  }
-
+  
+  etymology "[L. complexus, p. p. of complecti to entwine around, comprise; com- + plectere to twist, akin to plicare to fold. See Plait, noun]"
+  pronunciation respelling="(kŏm′plĕks)" language="en" script="Latn"
+  pronunciation respelling="Com′plex " language="en" script="Latn"
+  pronunciation respelling="Com′plex" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Involving many parts; complicated; intricate. When the actual motions of the heavens are calculated in the best possible way, the process is difficult and complex. --Whewell" {
+    
+    sense definition="Composed of two or more parts; composite; not simple; as, a complex being; a complex idea." {
+      
+      example sentence="Ideas thus made up of several simple ones put together, I call complex; such as beauty, gratitude, a man, an army, the universe." {
+        citation source="Locke."
+      }
     }
-
+    
+    sense definition="Involving many parts; complicated; intricate." {
+      
+      example sentence="When the actual motions of the heavens are calculated in the best possible way, the process is difficult and complex." {
+        citation source="Whewell."
+      }
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Complex fraction" {
-    definition "See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Assemblage of related things; collection; complication." {
+      
+      example sentence="This parable of the wedding supper comprehends in it the whole complex of all the blessings and privileges exhibited by the gospel." {
+        citation source="South."
+      }
+      
+      label type="domain" value="Geom."
+    }
   }
-
-  phrase key="Complex number" {
-    definition "in the theory of numbers, an expression of the form a + b-1, when a and b are ordinary integers. Syn: See . Complex \\Com\"plex\\, n. [L. complexus] Assemblage of related things; collection; complication. This parable of the wedding supper comprehends in it the whole complex of all the blessings and privileges exhibited by the gospel. --South"
-  }
-
-  phrase key="Complex of lines" {
-    definition "all the possible straight lines in space being considered, the entire system of lines which satisfy a single relation constitute a complex; as, all the lines which meet a given curve make up a complex. The lines which satisfy two relations constitute a congruency of lines; as, the entire system of lines, each one of which meets two given surfaces, is a congruency"
-  }
-
 }

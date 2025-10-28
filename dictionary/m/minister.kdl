@@ -1,14 +1,79 @@
 dictionary-entry headword="Minister" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Min\"is*ter" region="General American"
-
+  
+  etymology "[OE. ministre, F. ministre, fr. L. minister, orig. a double comparative from the root of minor less, and hence meaning, an inferior, a servant. See 1st Minor, and cf. Master, Minstrel.]"
+  pronunciation respelling="Min′is-ter" language="en" script="Latn"
+  pronunciation respelling="Min′is-ter" language="en" script="Latn"
+  pronunciation respelling="Min′is-ter" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Minister , n. [OE. ministre, F. ministre, fr. L. minister, orig. a double comparative from the root of minor less, and hence meaning, an inferior, a servant. See 1st" {
+    
+    sense definition="A servant; a subordinate; an officer or assistant of inferior rank; hence, an agent, an instrument." {
+      
+      example sentence="Moses rose up, and his minister Joshua." {
+        citation source="Ex. xxiv. 13."
+      }
+      
+      example sentence="""
+I chose
+ Camillo for the minister, to poison
+ My friend Polixenes.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="An officer of justice." {
+      
+      example sentence="""
+I cry out the on the ministres, quod he,
+ That shoulde keep and rule this cité.
+""" {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="One to whom the sovereign or executive head of a government intrusts the management of affairs of state, or some department of such affairs." {
+      
+      example sentence="Ministers to kings, whose eyes, ears, and hands they are, must be answerable to God and man." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="A representative of a government, sent to the court, or seat of government, of a foreign nation to transact diplomatic business." {
+    }
+    
+    sense definition="One who serves at the altar; one who performs sacerdotal duties; the pastor of a church duly authorized or licensed to preach the gospel and administer the sacraments." {
+    }
   }
-
-  phrase key="Minor" {
-    definition "A servant; a subordinate; an officer or assistant of inferior rank; hence, an agent, an instrument. Moses rose up, and his minister Joshua. --Ex. xxiv"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To furnish or apply; to afford; to supply; to administer." {
+      
+      example sentence="He that ministereth seed to the sower." {
+        citation source="2 Cor. ix. 10."
+      }
+      
+      example sentence="We minister to God reason to suspect us." {
+        citation source="Jer. Taylor."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To act as a servant, attendant, or agent; to attend and serve; to perform service in any office, sacred or secular." {
+      
+      example sentence="The Son of man came not to be ministered unto, but to minister." {
+        citation source="Matt. xx. 28."
+      }
+    }
+    
+    sense definition="To supply or to things needful; esp., to supply consolation or remedies; as, to minister to the sick." {
+      
+      example sentence="Canst thou not minister to a mind diseased?" {
+        citation source="Shak."
+      }
+    }
+  }
 }

@@ -1,13 +1,46 @@
 dictionary-entry headword="Heresy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Her\"e*sy" region="General American"
-
-  etymology "OE. heresie, eresie, OF. heresie, iresie, F. h['e"
-
+  
+  etymology "[OE. heresie, eresie, OF. heresie, iresie, F. hérésie, L. haeresis, Gr. � a taking, a taking for one’s self, choosing, a choice, a sect, a heresy, fr. � to take, choose.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Her′e-sy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Heresy , n.; pl. . r['e]sie, L. haeresis, Gr. ? a taking, a taking for one's self, choosing, a choice, a sect, a heresy, fr. ? to take, choose.]" {
-      cross-reference type="related term" target="Heresies"
+    
+    sense definition="An opinion held in opposition to the established or commonly received doctrine, and tending to promote a division or party, as in politics, literature, philosophy, etc.; – usually, but not necessarily, said in reproach." {
+      
+      example sentence="""
+New opinions
+ Divers and dangerous, which are heresies,
+ And, not reformed, may prove pernicious.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="After the study of philosophy began in Greece, and the philosophers, disagreeing amongst themselves, had started many questions . . . because every man took what opinion he pleased, each several opinion was called a heresy; which signified no more than a private opinion, without reference to truth or falsehood." {
+        citation source="Hobbes."
+      }
     }
-
+    
+    sense definition="Religious opinion opposed to the authorized doctrinal standards of any particular church, especially when tending to promote schism or separation; lack of orthodox or sound belief; rejection of, or erroneous belief in regard to, some fundamental religious doctrine or truth; heterodoxy." {
+      
+      example sentence="""
+Doubts 'mongst divines, and difference of texts,
+ From whence arise diversity of sects,
+ And hateful heresies by God abhor'd.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Deluded people! that do not consider that the greatest heresy in the world is a wicked life." {
+        citation source="Tillotson."
+      }
+    }
+    
+    sense definition="An offense against Christianity, consisting in a denial of some essential doctrine, which denial is publicly avowed, and obstinately maintained." {
+      
+      example sentence="A second offense is that of heresy, which consists not in a total denial of Christianity, but of some its essential doctrines, publicly and obstinately avowed." {
+        citation source="Blackstone."
+      }
+    }
   }
-
 }

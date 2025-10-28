@@ -1,25 +1,35 @@
 dictionary-entry headword="Ambulatory" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Am\"bu*la*to*ry" region="General American"
-
-  etymology "Cf. LL. ambulatorium."
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to walking; having the faculty of walking; formed or fitted for walking; as, an ambulatory animal" {
-    }
-
-    sense definition="Accustomed to move from place to place; not stationary; movable; as, an ambulatory court, which exercises its jurisdiction in different places. The priesthood . . . before was very ambulatory, and dispersed into all families. --Jer. Taylor" {
-    }
-
-  }
-
+  
+  etymology "[L. ambulatorius.]"
+  pronunciation respelling="Am′bu-la-to-ry" language="en" script="Latn"
+  pronunciation respelling="Am′bu-la-to-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Pertaining to a walk. [R.] The princess of whom his majesty had an ambulatory view in his travels. --Sir H. Wotton" {
+    
+    sense definition="Of or pertaining to walking; having the faculty of walking; formed or fitted for walking; as, an ambulatory animal." {
     }
-
-    sense definition="Not yet fixed legally, or settled past alteration; alterable; as, the dispositions of a will are ambulatory until the death of the testator" {
-      label type="domain" value="Law"
+    
+    sense definition="Accustomed to move from place to place; not stationary; movable; as, an ambulatory court, which exercises its jurisdiction in different places." {
+      
+      example sentence="The priesthood . . . before was very ambulatory, and dispersed into all families." {
+        citation source="Jer. Taylor."
+      }
     }
-
+    
+    sense definition="Pertaining to a walk." {
+      
+      example sentence="The princess of whom his majesty had an ambulatory view in his travels." {
+        citation source="Sir H. Wotton."
+      }
+    }
+    
+    sense definition="Not yet fixed legally, or settled past alteration; alterable; as, the dispositions of a will are ambulatory until the death of the testator." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A place to walk in, whether in the open air, as the gallery of a cloister, or within a building." {
+    }
+  }
 }

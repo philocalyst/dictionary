@@ -1,16 +1,39 @@
 dictionary-entry headword="Confuse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*fuse\"" region="General American"
-
-  etymology "F. confus, L. confusus, p. p. of confundere. See {Confound}."
-
+  
+  etymology "[F. confus, L. confusus, p. p. of confundere. See Confound.]"
+  pronunciation respelling="Con-fuse′" language="en" script="Latn"
+  pronunciation respelling="Con-fuse′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To mix or blend so that things can not be distinguished; to jumble together; to confound; to render indistinct or obscure; as, to confuse accounts; to confuse one's vision. A universal hubbub wild Of stunning sounds and voices all confused. --Milton" {
+    
+    sense definition="Mixed; confounded." {
     }
-
-    sense definition="To perplex; to disconcert; to abash; to cause to lose self-possession. Nor thou with shadowed hint confuse A life that leads melodious days. --Tennyson. Confused and sadly she at length replied. --Pope. Syn: To abash; disorder; disarrange; disconcert; confound; obscure; distract. See" {
-      cross-reference type="related term" target="Abash"
-    }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To mix or blend so that things can not be distinguished; to jumble together; to confound; to render indistinct or obscure; as, to confuse accounts; to confuse one’s vision." {
+      
+      example sentence="""
+A universal hubbub wild
+ Of stunning sounds and voices all confused.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To perplex; to disconcert; to abash; to cause to lose self-possession." {
+      
+      example sentence="""
+Nor thou with shadowed hint confuse
+ A life that leads melodious days.
+""" {
+        citation source="Tennyson."
+      }
+      
+      example sentence="Confused and sadly she at length replied." {
+        citation source="Pope."
+      }
+    }
+  }
 }

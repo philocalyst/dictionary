@@ -1,18 +1,41 @@
 dictionary-entry headword="Decease" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*cease\"" region="General American"
-
-  etymology "OE. deses, deces, F. d['e"
-
+  
+  etymology "[OE. deses, deces, F. décès, fr. L. decessus departure, death, fr. decedere to depart, die; de- + cedere to withdraw. See Cease, Cede.]"
+  pronunciation respelling="De-cease′" language="en" script="Latn"
+  pronunciation respelling="De-cease′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Decease , n. c[`e]s, fr. L. decessus departure, death, fr. decedere to depart, die; de- + cedere to withdraw. See , .] Departure, especially departure from this life; death. His decease, which he should accomplish at Jerusalem. --Luke ix. 31. And I, the whilst you mourn for his decease, Will with my mourning plaints your plaint increase. --Spenser. Syn: Death; departure; dissolution; demise; release. See" {
-      cross-reference type="related term" target="Cease"
-      cross-reference type="related term" target="Cede"
+    
+    sense definition="Departure, especially departure from this life; death." {
+      
+      example sentence="His decease, which he should accomplish at Jerusalem." {
+        citation source="Luke ix. 31."
+      }
+      
+      example sentence="""
+And I, the whilst you mourn for his decease,
+ Will with my mourning plaints your plaint increase.
+""" {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="Death" {
-    definition "Decease \\De*cease\"\\, v. i. To depart from this life; to die; to pass away. She's dead, deceased, she's dead. --Shak. When our summers have deceased. --Tennyson. Inasmuch as he carries the malignity and the lie with him, he so far deceases from nature. --Emerson"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To depart from this life; to die; to pass away." {
+      
+      example sentence="She’s dead, deceased, she's dead." {
+        citation source="Shak."
+      }
+      
+      example sentence="When our summers have deceased." {
+        citation source="Tennyson."
+      }
+      
+      example sentence="Inasmuch as he carries the malignity and the lie with him, he so far deceases from nature." {
+        citation source="Emerson."
+      }
+    }
   }
-
 }

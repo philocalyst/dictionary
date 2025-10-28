@@ -1,18 +1,44 @@
 dictionary-entry headword="Execute" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"e*cute" region="General American"
-
-  etymology "imp. & p. p. {Executed}; p. pr. & vb. n. {Executing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Execute , v. t. [F. ex['e]cuter, L. executus, exsecutus, p. p. of exequi to follow to the end, pursue; ex out + sequi to follow. See , to follow up, and cf" {
-      cross-reference type="related term" target="Second"
-      cross-reference type="related term" target="Sue"
+  
+  etymology "[F. exécuter, L. executus, exsecutus, p. p. of exequi to follow to the end, pursue; ex out + sequi to follow. See Second, Sue to follow up, and cf. Exequy.]"
+  pronunciation respelling="Ex′e-cute" language="en" script="Latn"
+  pronunciation respelling="Ex′e-cute" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To follow out or through to the end; to carry out into complete effect; to complete; to finish; to effect; to perform." {
+      
+      example sentence="""
+Why delays
+ His hand to execute what his decree
+ Fixed on this day?
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To complete, as a legal instrument; to perform what is required to give validity to, as by signing and perhaps sealing and delivering; as, to execute a deed, lease, mortgage, will, etc." {
+    }
+    
+    sense definition="To give effect to; to do what is provided or required by; to perform the requirements or stipulations of; as, to execute a decree, judgment, writ, or process." {
+    }
+    
+    sense definition="To infect capital punishment on; to put to death in conformity to a legal sentence; as, to execute a traitor." {
+    }
+    
+    sense definition="To put to death illegally; to kill." {
+    }
+    
+    sense definition="To perform, as a piece of music or other feat of skill, whether on an instrument or with the voice, or in any other manner requiring physical activity; as, to execute a difficult part brilliantly; to execute a coup; to execute a double play." {
+    }
   }
-
-  phrase key="Exequy" {
-    definition "To follow out or through to the end; to carry out into complete effect; to complete; to finish; to effect; to perform. Why delays His hand to execute what his decree Fixed on this day? --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To do one’s work; to act one's part or purpose." {
+    }
+    
+    sense definition="To perform musically." {
+    }
   }
-
 }

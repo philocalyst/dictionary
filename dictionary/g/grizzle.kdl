@@ -1,14 +1,36 @@
 dictionary-entry headword="Grizzle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Griz\"zle" region="General American"
-
-  etymology "Etym. uncertain."
-
-  part-of-speech pos="verb" {
-    sense definition="Grizzle , v. t. & i. To make or become grizzly, or grayish. Hardship of the way such as would grizzle little children. --R. F. Burton. I found grizzling man whom men addressed as Collins Bey. --Pall Mall Mag. Grizzle \\Griz\"zle\\, v. i. & t. To worry; to fret; to bother; grumble. [Prov. Eng.] `` Don't sit grizzling there.'' --Charles Reade. Grizzle \\Griz\"zle\\, n. [F. gris: cf. grisaille hair partly gray, fr. gris gray. See , and cf. .] Gray; a gray color; a mixture of white and black. --Shak" {
-      cross-reference type="related term" target="Gris"
-      cross-reference type="related term" target="Grisaille"
+  
+  etymology "[F. gris: cf. grisaille hair partly gray, fr. gris gray. See Gris, and cf. Grisaille.]"
+  pronunciation respelling="Griz′zle" language="en" script="Latn"
+  pronunciation respelling="Griz′zle" language="en" script="Latn"
+  pronunciation respelling="Griz′zle" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Gray; a gray color; a mixture of white and black." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To make or become grizzly, or grayish." {
+      
+      example sentence="Hardship of the way such as would grizzle little children." {
+        citation source="R. F. Burton."
+      }
+      
+      example sentence="""
+I found myself on the Nubian desert shaking hands with a
+ grizzling man whom men addressed as Collins Bey.
+""" {
+        citation source="Pall Mall Mag."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive or transitive verb" {
+    
+    sense definition="To worry; to fret; to bother; grumble." {
+    }
+  }
 }

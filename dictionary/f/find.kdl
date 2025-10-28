@@ -1,13 +1,83 @@
 dictionary-entry headword="Find" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Find , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Found"
+  
+  etymology "[AS. findan; akin to D. vinden, OS. & OHG. findan, G. finden, Dan. finde, icel. & Sw. finna, Goth. finþan; and perh. to L. petere to seek, Gr. πίπτειν to fall, Skr. pat to fall, fly, E. petition.]"
+  pronunciation respelling="(fīnd)" language="en" script="Latn"
+  pronunciation respelling="(found)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To meet with, or light upon, accidentally; to gain the first sight or knowledge of, as of something new, or unknown; hence, to fall in with, as a person." {
+      
+      example sentence="""
+Searching the window for a flint, I found
+ This paper, thus sealed up.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="In woods and forests thou art found." {
+        citation source="Cowley."
+      }
     }
-
+    
+    sense definition="To learn by experience or trial; to perceive; to experience; to discover by the intellect or the feelings; to detect; to feel." {
+      
+      example sentence="The torrid zone is now found habitable." {
+        citation source="Cowley."
+      }
+    }
+    
+    sense definition="To come upon by seeking; as, to find something lost." {
+    }
+    
+    sense definition="To discover by sounding; as, to find bottom." {
+    }
+    
+    sense definition="To discover by study or experiment direct to an object or end; as, water is found to be a compound substance." {
+    }
+    
+    sense definition="To gain, as the object of desire or effort; as, to find leisure; to find means." {
+    }
+    
+    sense definition="To attain to; to arrive at; to acquire." {
+      
+      example sentence="Seek, and ye shall find." {
+        citation source="Matt. vii. 7."
+      }
+      
+      example sentence="Every mountain now hath found a tongue." {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="To provide for; to supply; to furnish; as, to find food for workemen; he finds his nephew in money." {
+      
+      example sentence="Wages £14 and all found." {
+        citation source="London Times."
+      }
+      
+      example sentence="Nothing a day and find yourself." {
+        citation source="Dickens."
+      }
+    }
+    
+    sense definition="To arrive at, as a conclusion; to determine as true; to establish; as, to find a verdict; to find a true bill (of indictment) against an accused person." {
+      
+      example sentence="To find his title with some shows of truth." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Finding" {
-    definition "To meet with, or light upon, accidentally; to gain the first sight or knowledge of, as of something new, or unknown; hence, to fall in with, as a person. Searching the window for a flint, I found This paper, thus sealed up. --Shak. In woods and forests thou art found. --Cowley"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To determine an issue of fact, and to declare such a determination to a court; as, the jury find for the plaintiff." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Anything found; a discovery of anything valuable; especially, a deposit, discovered by archæologists, of objects of prehistoric or unknown origin." {
+    }
+  }
 }

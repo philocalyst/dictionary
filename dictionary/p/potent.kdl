@@ -1,28 +1,42 @@
 dictionary-entry headword="Potent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Po\"tent" region="General American"
-
+  
+  etymology "[L. potens, -entis, p. pr. of posse to be able, to have power, fr. potis able, capable (akin to Skr. pati master, lord) + esse to be. See Host a landlord, Am, and cf. Despot, Podesta, Possible, Power, Puissant.]"
+  pronunciation respelling="Po′tent" language="en" script="Latn"
+  pronunciation respelling="Po′tent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Potent , a. [L. potens, -entis, p. pr. of posse to be able, to have power, fr. potis able, capable (akin to Skr. pati master, lord) + esse to be. See a landlord, , and cf" {
-      cross-reference type="related term" target="Host"
-      cross-reference type="related term" target="Despot"
-      cross-reference type="related term" target="Podesta"
-      cross-reference type="related term" target="Possible"
-      cross-reference type="related term" target="Power"
+    
+    sense definition="Producing great physical effects; forcible; powerful’ efficacious; as, a potent medicine." {
+      
+      example sentence="Moses once more his potent rod extends." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Having great authority, control, or dominion; puissant; mighty; influential; as, a potent prince." {
+      
+      example sentence="Most potent, grave, and reverend signiors." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Powerful, in an intellectual or moral sense; having great influence; as, potent interest; a potent argument." {
+      
+      label type="domain" value="Her."
+    }
   }
-
-  phrase key="Puissant" {
-    definition "Producing great physical effects; forcible; powerful' efficacious; as, a potent medicine. --Shak. Moses once more his potent rod extends. --Milton"
-    example "Harsh and potent injuries."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A prince; a potentate." {
+    }
+    
+    sense definition="A staff or crutch." {
+    }
+    
+    sense definition="One of the furs; a surface composed of patches which are supposed to represent crutch heads; they are always alternately argent and azure, unless otherwise specially mentioned." {
+      
+      label type="domain" value="Her."
+    }
   }
-
-  phrase key="Cross potent" {
-    definition "A prince; a potentate. --Shak"
-  }
-
-  phrase key="Counter potent" {
-    definition "a fur differing from potent in the arrangement of the patches"
-  }
-
 }

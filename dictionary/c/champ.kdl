@@ -1,15 +1,29 @@
 dictionary-entry headword="Champ" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. champ, L. campus field."
-
-  part-of-speech pos="verb" {
-    sense definition="Champ , v. i. To bite or chew impatiently. They began . . . irefully to champ upon the bit. --Hooker. Champ \\Champ\\, Champe \\Champe\\, n. The field or ground on which carving appears in relief. Champ \\Champ\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Champed"
+  
+  etymology "[Prob, of Scand. orgin; cf. dial. Sw. kämsa to chew with difficulty, champ; but cf. also OF. champier, champeyer, champoyer, to graze in fields, fr. F. champ field, fr. L. campus. Cf. Camp.]"
+  pronunciation respelling="(chămp)" language="en" script="Latn"
+  pronunciation respelling="(chămt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bite with repeated action of the teeth so as to be heard." {
+      
+      example sentence="Foamed and champed the golden bit." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To bite into small pieces; to crunch." {
+    }
   }
-
-  phrase key="Champing" {
-    definition "To bite with repeated action of the teeth so as to be heard. Foamed and champed the golden bit. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bite or chew impatiently." {
+      
+      example sentence="They began . . . irefully to champ upon the bit." {
+        citation source="Hooker."
+      }
+    }
   }
-
 }

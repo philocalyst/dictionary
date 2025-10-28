@@ -1,34 +1,49 @@
 dictionary-entry headword="Lee" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Lee , a. Of or pertaining to the part or side opposite to that against which the wind blows; -- opposed to ; as, the lee side or lee rail of a vessel" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="weather"
+  
+  etymology "[F. lie, perh. fr. L. levare to lift up, raise. Cf. Lever.]"
+  pronunciation respelling="(lē)" language="en" script="Latn"
+  pronunciation respelling="(lēz)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lie; to speak falsely." {
     }
-
   }
-
-  phrase key="Lee gauge" {
-    definition "See , n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which settles at the bottom, as of a cask of liquor (esp. wine); sediment; dregs; – used now only in the plural." {
+      
+      example sentence="A thousand demons lurk within the lee." {
+        citation source="Young."
+      }
+      
+      example sentence="""
+The wine of life is drawn, and the mere lees
+ Is left this vault to brag of.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Lee shore" {
-    definition "the shore on the lee side of a vessel"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sheltered place; esp., a place protected from the wind by some object; the side sheltered from the wind; shelter; protection; as, the lee of a mountain, an island, or a ship." {
+      
+      example sentence="We lurked under lee." {
+        citation source="Morte d’Arthure."
+      }
+      
+      example sentence="Desiring me to take shelter in his lee." {
+        citation source="Tyndall."
+      }
+    }
   }
-
-  phrase key="Lee tide" {
-    definition "a tide running in the same direction that the wind blows"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to the part or side opposite to that against which the wind blows; – opposed to weather; as, the lee side or lee rail of a vessel." {
+    }
   }
-
-  phrase key="On the lee beam" {
-    definition "A sheltered place; esp., a place protected from the wind by some object; the side sheltered from the wind; shelter; protection; as, the lee of a mountain, an island, or a ship. We lurked under lee. --Morte d'Arthure. Desiring me to take shelter in his lee. --Tyndall"
-  }
-
-  phrase key="By the lee" {
-    definition "See under , and"
-  }
-
-  phrase key="Under the lee of" {
-    definition "on that side which is sheltered from the wind; as, to be under the lee of a ship"
-  }
-
 }

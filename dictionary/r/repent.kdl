@@ -1,39 +1,65 @@
 dictionary-entry headword="Repent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*pent\"" region="General American"
-
-  etymology "L. repens, -entis, creeping, p. pr. of repere to creep."
-
-  part-of-speech pos="interjection" {
-    sense definition="To feel pain on account of; to remember with sorrow. I do repent it from my very soul. --Shak. Repent \\Re\"pent\\ (r?\"p?nt), a" {
+  
+  etymology "[L. repens, -entis, creeping, p. pr. of repere to creep.]"
+  pronunciation respelling="(r?′p?nt)" language="en" script="Latn"
+  pronunciation respelling="(r?-p?nt′)" language="en" script="Latn"
+  pronunciation respelling="Re′pent " language="en" script="Latn"
+  pronunciation respelling="Re-pent′ " language="en" script="Latn"
+  pronunciation respelling="Re-pent′" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Prostrate and rooting; – said of stems." {
     }
-
+    
+    sense definition="Same as Reptant." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Prostrate and rooting; -- said of stems. --Gray" {
-      label type="domain" value="Botany"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To feel pain, sorrow, or regret, for what one has done or omitted to do." {
+      
+      example sentence="""
+First she relents
+ With pity; of that pity then repents.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To feel pain, sorrow, or regret, for what one has done or omitted to do. First she relents With pity; of that pity then repents. --Dryden" {
+    
+    sense definition="To change the mind, or the course of conduct, on account of regret or dissatisfaction." {
+      
+      example sentence="Lest, peradventure, the people repent when they see war, and they return to Egypt." {
+        citation source="Ex. xiii. 17."
+      }
     }
-
-    sense definition="To change the mind, or the course of conduct, on account of regret or dissatisfaction. Lest, peradventure, the people repent when they see war, and they return to Egypt. --Ex. xiii" {
+    
+    sense definition="To be sorry for sin as morally evil, and to seek forgiveness; to cease to love and practice sin." {
+      
+      example sentence="Except ye repent, ye shall likewise perish." {
+        citation source="Luke xii. 3."
+      }
     }
-
-    sense definition="3. To be sorry for sin as morally evil, and to seek forgiveness; to cease to love and practice sin. Except ye repent, ye shall likewise perish. --Luke xii. 3" {
-      label type="domain" value="Theol"
-    }
-
   }
-
-  part-of-speech pos="pronoun" {
-    sense definition="(Zo[\"o]l.) Same as . Repent \\Re*pent\"\\ (r?-p?nt\"), v. i. [imp. & p. p. ; p. pr. & vb. n. .] [F. se repentir; L. pref. re- re- + poenitere to make repent, poenitet me it repents me, I repent. See .]" {
-      cross-reference type="related term" target="Reptant"
-      cross-reference type="related term" target="Repented"
-      cross-reference type="related term" target="Repenting"
-      cross-reference type="related term" target="Penitent"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To feel pain on account of; to remember with sorrow." {
+      
+      example sentence="I do repent it from my very soul." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To feel regret or sorrow; – used reflexively." {
+      
+      example sentence="My father has repented him ere now." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To cause to have sorrow or regret; – used impersonally." {
+    }
   }
-
 }

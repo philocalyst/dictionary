@@ -1,26 +1,37 @@
 dictionary-entry headword="Vermin" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ver\"min" region="General American"
-
-  etymology "OE. vermine, F. vermine, from L. vermis a worm; cf. LL. vermen a worm, L. verminosus full of worms. See {Vermicular}, {Worm}."
-
-  part-of-speech pos="noun" {
-    sense definition="An animal, in general. [Obs.] Wherein were all manner of fourfooted beasts of the earth, and vermin, and worms, and fowls. --Acts x" {
+  
+  etymology "[OE. vermine, F. vermine, from L. vermis a worm; cf. LL. vermen a worm, L. verminosus full of worms. See Vermicular, Worm.]"
+  pronunciation respelling="Ver′min" language="en" script="Latn"
+  
+  part-of-speech pos="singular or plural noun" {
+    
+    sense definition="An animal, in general." {
+      
+      example sentence="Wherein were all manner of fourfooted beasts of the earth, and vermin, and worms, and fowls." {
+        citation source="Acts x. 12. (Geneva Bible)."
+      }
+      
+      example sentence="This crocodile is a mischievous fourfooted beast, a dangerous vermin, used to both elements." {
+        citation source="Holland."
+      }
     }
-
-    sense definition="Hence, in contempt, noxious human beings. You are my prisoners, base vermin. --Hudibras" {
+    
+    sense definition="A noxious or mischievous animal; especially, noxious little animals or insects, collectively, as squirrels, rats, mice, worms, flies, lice, bugs, etc." {
+      
+      example sentence="Great injuries these vermin, mice and rats, do in the field." {
+        citation source="Mortimer."
+      }
+      
+      example sentence="They disdain such vermin when the mighty boar of the forest . . . is before them." {
+        citation source="Burke."
+      }
     }
-
+    
+    sense definition="Hence, in contempt, noxious human beings." {
+      
+      example sentence="You are my prisoners, base vermin." {
+        citation source="Hudibras."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="This crocodile is a mischievous fourfooted beast, a dangerous vermin, used to both elements. --Holland" {
-      label type="domain" value="Geneva Bible"
-    }
-
-    sense definition="A noxious or mischievous animal; especially, noxious little animals or insects, collectively, as squirrels, rats, mice, flies, lice, bugs, etc. --Chaucer. Great injuries these vermin, mice and rats, do in the field. --Mortimer. They disdain such vermin when the mighty boar of the forest . . . is before them. --Burke" {
-      example "Cruel hounds or some foul vermin."
-    }
-
-  }
-
 }

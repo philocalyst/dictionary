@@ -1,26 +1,23 @@
 dictionary-entry headword="Foresight" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fore\"sight`" region="General American"
-
+  pronunciation respelling="Fore′sightˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act or the power of foreseeing; prescience; foreknowledge. --Milton" {
+    
+    sense definition="The act or the power of foreseeing; prescience; foreknowledge." {
     }
-
+    
+    sense definition="Action in reference to the future; provident care; prudence; wise forethought." {
+      
+      example sentence="This seems an unseasonable foresight." {
+        citation source="Milton."
+      }
+      
+      example sentence="A random expense, without plan or foresight." {
+        citation source="Burke."
+      }
+    }
+    
+    sense definition="Any sight or reading of the leveling staff, except the backsight; any sight or bearing taken by a compass or theodolite in a forward direction." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Action in reference to the future; provident care; prudence; wise forethought. This seems an unseasonable foresight. --Milton. A random expense, without plan or foresight. --Burke" {
-    }
-
-    sense definition="Any sight or reading of the leveling staff, except the backsight; any sight or bearing taken by a compass or theodolite in a forward direction" {
-      label type="domain" value="Surv"
-    }
-
-    sense definition="Muzzle sight. See , under , a" {
-      label type="domain" value="Gunnery"
-      cross-reference type="related term" target="Fore sight"
-      cross-reference type="related term" target="Fore"
-    }
-
-  }
-
 }

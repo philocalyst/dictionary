@@ -1,13 +1,21 @@
 dictionary-entry headword="Salad" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sal\"ad" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A preparation of vegetables, as lettuce, celery, water cress, onions, etc., usually dressed with salt, vinegar, oil, and spice, and eaten for giving a relish to other food; as, lettuce salad; tomato salad, etc. Leaves eaten raw are termed salad. --I. Watts" {
+  
+  etymology "[F. salade, OIt. salata, It. insalata, fr. salare to salt, fr. L. sal salt. See Salt, and cf. Slaw.]"
+  pronunciation respelling="(săl′ad)" language="en" script="Latn"
+  pronunciation respelling="Sal′ad " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A preparation of vegetables, as lettuce, celery, water cress, onions, etc., usually dressed with salt, vinegar, oil, and spice, and eaten for giving a relish to other food; as, lettuce salad; tomato salad, etc." {
+      
+      example sentence="Leaves eaten raw are termed salad." {
+        citation source="I. Watts."
+      }
     }
-
-    sense definition="A dish composed of chopped meat or fish, esp. chicken or lobster, mixed with lettuce or other vegetables, and seasoned with oil, vinegar, mustard, and other condiments; as, chicken salad; lobster salad" {
+    
+    sense definition="A dish composed of chopped meat or fish, esp. chicken or lobster, mixed with lettuce or other vegetables, and seasoned with oil, vinegar, mustard, and other condiments; as, chicken salad; lobster salad." {
+      
+      label type="domain" value="Bot."
     }
-
   }
-
 }

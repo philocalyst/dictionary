@@ -1,14 +1,22 @@
 dictionary-entry headword="Grizzly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Griz\"zly" region="General American"
-
+  pronunciation respelling="Griz′zly" language="en" script="Latn"
+  pronunciation respelling="Griz′zly" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Grizzly , a. Somewhat gray; grizzled. Old squirrels that turn grizzly. --Bacon" {
+    
+    sense definition="Somewhat gray; grizzled." {
+      
+      example sentence="Old squirrels that turn grizzly." {
+        citation source="Bacon."
+      }
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Grizzly bear" {
-    definition "(Zo[\"o]l.) A grizzly bear. See under , a"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="In hydraulic mining, gratings used to catch and throw out large stones from the sluices." {
+    }
   }
-
 }

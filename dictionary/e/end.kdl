@@ -1,25 +1,106 @@
 dictionary-entry headword="End" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. & AS. ende; akin to OS. endi, D. einde, eind, OHG. enti, G. ende, Icel. endir, endi, Sw. [\"a"
-
+  
+  etymology "[OE. & AS. ende; akin to OS. endi, D. einde, eind, OHG. enti, G. ende, Icel. endir, endi, Sw. ände, Dan. ende, Goth. andeis, Skr. anta. √208. Cf. Ante-, Anti-, Answer.]"
+  pronunciation respelling="(ĕnd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="End , n. nde, Dan. ende, Goth. andeis, Skr. anta. ????. Cf" {
-      cross-reference type="related term" target="Ante-"
-      cross-reference type="related term" target="Anti-"
+    
+    sense definition="The extreme or last point or part of any material thing considered lengthwise (the extremity of breadth being side); hence, extremity, in general; the concluding part; termination; close; limit; as, the end of a field, line, pole, road; the end of a year, of a discourse; put an end to pain; – opposed to beginning, when used of anything having a first part." {
+      
+      example sentence="Better is the end of a thing than the beginning thereof." {
+        citation source="Eccl. vii. 8."
+      }
     }
-
+    
+    sense definition="Point beyond which no procession can be made; conclusion; issue; result, whether successful or otherwise; conclusive event; consequence." {
+      
+      example sentence="My guilt be on my head, and there an end." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+O that a man might know
+ The end of this day’s business ere it come!
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Termination of being; death; destruction; extermination; also, cause of death or destruction." {
+      
+      example sentence="Unblamed through life, lamented in thy end." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Confound your hidden falsehood, and award
+ Either of you to be the other's end.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="I shall see an end of him." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The object aimed at in any effort considered as the close and effect of exertion; purpose; intention; aim; as, to labor for private or public ends." {
+      
+      example sentence="Losing her, the end of living lose." {
+        citation source="Dryden."
+      }
+      
+      example sentence="When every man is his own end, all things will come to a bad end." {
+        citation source="Coleridge."
+      }
+    }
+    
+    sense definition="That which is left; a remnant; a fragment; a scrap; as, odds and ends." {
+      
+      example sentence="""
+I clothe my naked villainy
+ With old odd ends stolen out of holy writ,
+ And seem a saint, when most I play the devil.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="One of the yarns of the worsted warp in a Brussels carpet." {
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Mach."
+      
+      label type="domain" value="Horol."
+    }
   }
-
-  phrase key="Answer" {
-    definition "The extreme or last point or part of any material thing considered lengthwise (the extremity of breadth being side); hence, extremity, in general; the concluding part; termination; close; limit; as, the end of a field, line, pole, road; the end of a year, of a discourse; put an end to pain; -- opposed to , when used of anything having a first part. Better is the end of a thing than the beginning thereof. --Eccl. vii"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring to an end or conclusion; to finish; to close; to terminate; as, to end a speech." {
+      
+      example sentence="On the seventh day God ended his work." {
+        citation source="Gen. ii. 2."
+      }
+    }
+    
+    sense definition="To form or be at the end of; as, the letter k ends the word back." {
+    }
+    
+    sense definition="To destroy; to put to death." {
+    }
   }
-
-  phrase key="Ending" {
-    definition "To bring to an end or conclusion; to finish; to close; to terminate; as, to end a speech. --Shak. On the seventh day God ended his work. --Gen. ii. 2"
-    example "I shall end this strife."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To come to the ultimate point; to be finished; to come to a close; to cease; to terminate; as, a voyage ends; life ends; winter ends." {
+    }
   }
-
-  phrase key="To end up" {
-    definition "to lift or tilt, so as to set on end; as, to end up a hogshead"
-  }
-
 }

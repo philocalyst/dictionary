@@ -1,50 +1,41 @@
 dictionary-entry headword="Platform" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Plat\"form`" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="To place on a platform" {
-    }
-
-    sense definition="To form a plan of; to model; to lay out. [Obs.] Church discipline is platformed in the Bible. --Milton. Platform \\Plat\"form`\\, n. [Plat, a. + -form: cf. F. plateforme.]" {
-    }
-
-    sense definition="A plat; a plan; a sketch; a model; a pattern. Used also figuratively. [Obs.] --Bacon" {
-    }
-
-    sense definition="A place laid out after a model. [Obs.] lf the platform just reflects the order. --Pope" {
-    }
-
-    sense definition="Any flat or horizontal surface; especially, one that is raised above some particular level, as a framework of timber or boards horizontally joined so as to form a roof, or a raised floor, or portion of a floor; a landing; a dais; a stage, for speakers, performers, or workmen; a standing place" {
-    }
-
-    sense definition="A declaration of the principles upon which a person, a sect, or a party proposes to stand; a declared policy or system; as, the Saybrook platform; a political platform. --Hooker" {
-      example "The platform of Geneva."
-    }
-
-    sense definition="A light deck, usually placed in a section of the hold or over the floor of the magazine. See" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="Orlop"
-    }
-
-  }
-
+  
+  etymology "[Plat, a. + -form: cf. F. plateforme.]"
+  pronunciation respelling="Plat′formˊ" language="en" script="Latn"
+  pronunciation respelling="Plat′formˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Halfpace , n. A platform of a staircase where the stair turns back in exactly the reverse direction of the lower flight. See" {
-      label type="domain" value="Arch"
+    
+    sense definition="A plat; a plan; a sketch; a model; a pattern. Used also figuratively." {
     }
-
+    
+    sense definition="A place laid out after a model." {
+      
+      example sentence="lf the platform just reflects the order." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Any flat or horizontal surface; especially, one that is raised above some particular level, as a framework of timber or boards horizontally joined so as to form a roof, or a raised floor, or portion of a floor; a landing; a dais; a stage, for speakers, performers, or workmen; a standing place." {
+    }
+    
+    sense definition="A declaration of the principles upon which a person, a sect, or a party proposes to stand; a declared policy or system; as, the Saybrook platform; a political platform." {
+    }
+    
+    sense definition="A light deck, usually placed in a section of the hold or over the floor of the magazine. See Orlop." {
+    }
   }
-
-  phrase key="Platform car" {
-    definition "a railway car without permanent raised sides or covering; a f?at"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To place on a platform." {
+    }
+    
+    sense definition="To form a plan of; to model; to lay out." {
+      
+      example sentence="Church discipline is platformed in the Bible." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Platform scale" {
-    definition "a weighing machine, with a flat platform on which objects are weighed"
-  }
-
-  phrase key="Quarterpace" {
-    definition "Note: This term and quartepace are rare or unknown in the United States, or being used instead"
-  }
-
 }

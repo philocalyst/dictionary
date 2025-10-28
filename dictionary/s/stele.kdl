@@ -1,17 +1,23 @@
 dictionary-entry headword="Stele" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ste\"le" region="General American"
-
+  
+  etymology "[NL.]"
+  pronunciation respelling="(stē′lē)" language="en" script="Latn"
+  pronunciation respelling="(stēl)" language="en" script="Latn"
+  pronunciation respelling="Ste′le " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Stele , n. Same as . One of these steles, containing the Greek version of the ordinance, has recently been discovered. --I. Taylor . Stele \\Stele\\, n. [See a handle.] A stale, or handle; a stalk. [Obs.] --Chaucer. Holland" {
-      cross-reference type="related term" target="Stela"
-      cross-reference type="related term" target="Stale"
+    
+    sense definition="Same as Stela." {
+      
+      example sentence="One of these steles, containing the Greek version of the ordinance, has recently been discovered." {
+        citation source="I. Taylor (The Alphabet)."
+      }
     }
-
-    sense definition="Stale , n. l, stel; akin to LG. & D. steel, G. stiel; cf. L. stilus stake, stalk, stem, Gr. ? a handle, and E. stall, stalk, n.] The stock or handle of anything; as, the stale of a rake. [Written also , , etc.] But seeling the arrow's stale without, and that the head did go No further than it might be seen. --Chapman" {
-      cross-reference type="related term" target="steal"
-      cross-reference type="related term" target="stele"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A stale, or handle; a stalk." {
+    }
+  }
 }

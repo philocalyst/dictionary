@@ -1,32 +1,25 @@
 dictionary-entry headword="Vale" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Aphetic form of avale. See {Avale}, {Vale}."
-
+  
+  etymology "[OE. val, F. val, L. vallis; perhaps akin to Gr. ἔλοσ low ground, marsh meadow. Cf. Avalanche, Vail to lower, Valley.]"
+  pronunciation respelling="(vāl)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Vale , n. See 2d , 3. Vale \\Vale\\, n. [OE. val, F. val, L. vallis; perhaps akin to Gr. ? low ground, marsh meadow. Cf. , to lower" {
-      cross-reference type="related term" target="Vail"
-      cross-reference type="related term" target="Avalanche"
-      cross-reference type="related term" target="Vail"
+    
+    sense definition="A tract of low ground, or of land between hills; a valley." {
+      
+      example sentence="Beyond this vale of tears there is a life above." {
+        citation source="Montgomery."
+      }
+      
+      example sentence="In those fair vales, by nature formed to please." {
+        citation source="Harte."
+      }
     }
-
-    sense definition="To lower, or take off, in token of inferiority, reverence, submission, or the like. France must vail her lofty-plumed crest! --Shak. Without vailing his bonnet or testifying any reverence for the alleged sanctity of the relic. --Sir. W. Scott. Vail \\Vail\\, v. i. To yield or recede; to give place; to show respect by yielding, uncovering, or the like. [Written also , and" {
-      cross-reference type="related term" target="vale"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="See 2d Vail, 3." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To let fail; to allow or cause to sink. [Obs.] Vail your regard Upon a wronged, I would fain have said, a maid! --Shak" {
-    }
-
-  }
-
-  phrase key="Valley" {
-    definition "] A tract of low ground, or of land between hills; a valley. --Tennyson. Beyond this vale of tears there is a life above. --Montgomery. In those fair vales, by nature formed to please. --Harte. Note: Vale is more commonly used in poetry, and valley in prose and common discourse. Syn: Valley; dingle; dell; dale"
-    example "Make me a cottage in the vale."
-  }
-
-  phrase key="veil" {
-    definition "Avails; profit; return; proceeds. [Obs.] My house is as were the cave where the young outlaw hoards the stolen vails of his occupation. --Chapman"
-  }
-
 }

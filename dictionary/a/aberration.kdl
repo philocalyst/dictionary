@@ -1,27 +1,30 @@
 dictionary-entry headword="Aberration" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ab`er*ra\"tion" region="General American"
-
-  etymology "L. aberratio: cf. F. aberration. See {Aberrate}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of wandering; deviation, especially from truth or moral rectitude, from the natural state, or from a type. --Hall. --Burke" {
-      example "The aberration of youth."
-      example "Aberrations from theory."
+  
+  etymology "[L. aberratio: cf. F. aberration. See Aberrate.]"
+  pronunciation respelling="Abˊer-ra′tion" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of wandering; deviation, especially from truth or moral rectitude, from the natural state, or from a type." {
     }
-
-    sense definition="A partial alienation of reason. --Lingard. Whims, which at first are the aberrations of a single brain, pass with heat into epidemic form. --I. Taylor" {
-      example "Occasional aberrations of intellect."
+    
+    sense definition="A partial alienation of reason." {
+      
+      example sentence="Whims, which at first are the aberrations of a single brain, pass with heat into epidemic form." {
+        citation source="I. Taylor."
+      }
     }
-
-    sense definition="A small periodical change of position in the stars and other heavenly bodies, due to the combined effect of the motion of light and the motion of the observer; called , when the observer's motion is that of the earth in its orbit, and daily or" {
-      label type="domain" value="Astron"
-      cross-reference type="related term" target="annual aberration"
+    
+    sense definition="A small periodical change of position in the stars and other heavenly bodies, due to the combined effect of the motion of light and the motion of the observer; called annual aberration, when the observer’s motion is that of the earth in its orbit, and daily or diurnal aberration, when of the earth on its axis; amounting when greatest, in the former case, to 20.4'', and in the latter, to 0.3''. Planetary aberration is that due to the motion of light and the motion of the planet relative to the earth." {
     }
-
+    
+    sense definition="The convergence to different foci, by a lens or mirror, of rays of light emanating from one and the same point, or the deviation of such rays from a single focus; called spherical aberration, when due to the spherical form of the lens or mirror, such form giving different foci for central and marginal rays; and chromatic aberration, when due to different refrangibilities of the colored rays of the spectrum, those of each color having a distinct focus." {
+    }
+    
+    sense definition="The passage of blood or other fluid into parts not appropriate for it." {
+    }
+    
+    sense definition="The producing of an unintended effect by the glancing of an instrument, as when a shot intended for A glances and strikes B." {
+    }
   }
-
-  phrase key="diurnal aberration" {
-    definition "The convergence to different foci, by a lens or mirror, of rays of light emanating from one and the same point, or the deviation of such rays from a single focus; called , when due to the spherical form of the lens or mirror, such form giving different foci for central and marginal rays; and , when due to different refrangibilities of the colored rays of the spectrum, those of each color having a distinct focus"
-  }
-
 }

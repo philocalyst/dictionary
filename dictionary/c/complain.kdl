@@ -1,15 +1,42 @@
 dictionary-entry headword="Complain" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*plain\"" region="General American"
-
-  etymology "imp. & p. p. {Complained}; p. pr. & vb. n. {Complaining}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To give utterance to expression of grief, pain, censure, regret. etc.; to lament; to murmur; to find fault; -- commonly used with of. Also, to creak or squeak, as a timber or wheel. O loss of sight, of thee I most complain! --Milton" {
+  
+  etymology "[F. complaindre, LL. complangere; com- + L. plangere to strike, beat, to beat the breast or head as a sign of grief, to lament. See Plaint.]"
+  pronunciation respelling="(kŏm-plān′)" language="en" script="Latn"
+  pronunciation respelling="(kŏm-plānd′)" language="en" script="Latn"
+  pronunciation respelling="Com-plain′ " language="en" script="Latn"
+  pronunciation respelling="Com-plain′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give utterance to expression of grief, pain, censure, regret. etc.; to lament; to murmur; to find fault; – commonly used with of. Also, to creak or squeak, as a timber or wheel." {
+      
+      example sentence="O loss of sight, of thee I most complain!" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To make a formal accusation; to make a charge. Now, Master Shallow, you'll complain of me to the king? --Shak. Syn: To repine; grumble; deplore; bewail; grieve; mourn; regret; murmur. Complain \\Com*plain\"\\, v. t. To lament; to bewail. [Obs.] They might the grievance inwardly complain. --Daniel. By chaste Lucrece's soul that late complain'd Her wrongs to us. --Shak" {
+    
+    sense definition="To make a formal accusation; to make a charge." {
+      
+      example sentence="Now, Master Shallow, you’ll complain of me to the king?" {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To lament; to bewail." {
+      
+      example sentence="They might the grievance inwardly complain." {
+        citation source="Daniel."
+      }
+      
+      example sentence="""
+By chaste Lucrece's soul that late complain'd
+ Her wrongs to us.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

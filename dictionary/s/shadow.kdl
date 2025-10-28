@@ -1,44 +1,123 @@
 dictionary-entry headword="Shadow" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Shad\"ow" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Shade within defined limits; obscurity or deprivation of light, apparent on a surface, and representing the form of the body which intercepts the rays of light; as, the shadow of a man, of a tree, or of a tower. See the Note under , n., 1" {
-      cross-reference type="related term" target="Shade"
-    }
-
-    sense definition="A shaded place; shelter; protection; security. In secret shadow from the sunny ray, On a sweet bed of lilies softly laid. --Spenser" {
-    }
-
-    sense definition="A reflected image, as in a mirror or in water. --Shak" {
-    }
-
-    sense definition="That which follows or attends a person or thing like a shadow; an inseparable companion; hence, an obsequious follower. Sin and her shadow Death. --Milton" {
-    }
-
-    sense definition="A spirit; a ghost; a shade; a phantom. --Shak" {
-      example "Hence, horrible shadow!"
-    }
-
-    sense definition="An imperfect and faint representation; adumbration; indistinct image; dim bodying forth; hence, mystical representation; type. The law having a shadow of good things to come. --Heb. x. 1. [Types] and shadows of that destined seed. --Milton" {
-    }
-
-    sense definition="A small degree; a shade. --James i. 17" {
-      example "No variableness, neither shadow of turning."
-    }
-
-    sense definition="An uninvited guest coming with one who is invited. [A Latinism] --Nares. I must not have my board pastered with shadows That under other men's protection break in Without invitement. --Massinger" {
-    }
-
-  }
-
+  
+  etymology "[Originally the same word as shade. √162. See Shade.]"
+  pronunciation respelling="(shăd′ō̍)" language="en" script="Latn"
+  pronunciation respelling="Shad′ow " language="en" script="Latn"
+  pronunciation respelling="Shad′ow" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Darkness; shade; obscurity. Night's sable shadows from the ocean rise. --Denham" {
+    
+    sense definition="Darkness; shade; obscurity." {
+      
+      example sentence="Night’s sable shadows from the ocean rise." {
+        citation source="Denham."
+      }
     }
-
+    
+    sense definition="A shaded place; shelter; protection; security." {
+      
+      example sentence="""
+In secret shadow from the sunny ray,
+ On a sweet bed of lilies softly laid.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A reflected image, as in a mirror or in water." {
+    }
+    
+    sense definition="That which follows or attends a person or thing like a shadow; an inseparable companion; hence, an obsequious follower." {
+      
+      example sentence="Sin and her shadow Death." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A spirit; a ghost; a shade; a phantom." {
+    }
+    
+    sense definition="An imperfect and faint representation; adumbration; indistinct image; dim bodying forth; hence, mystical representation; type." {
+      
+      example sentence="The law having a shadow of good things to come." {
+        citation source="Heb. x. 1."
+      }
+      
+      example sentence="[Types] and shadows of that destined seed." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A small degree; a shade." {
+    }
+    
+    sense definition="An uninvited guest coming with one who is invited." {
+      
+      example sentence="""
+I must not have my board pastered with shadows
+ That under other men's protection break in
+ Without invitement.
+""" {
+        citation source="Massinger."
+      }
+    }
   }
-
-  phrase key="Shadow of death" {
-    definition "To cut off light from; to put in shade; to shade; to throw a shadow upon; to overspead with obscurity. The warlike elf much wondered at this tree, So fair and great, that shadowed all the ground. --Spenser"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To cut off light from; to put in shade; to shade; to throw a shadow upon; to overspead with obscurity." {
+      
+      example sentence="""
+The warlike elf much wondered at this tree,
+ So fair and great, that shadowed all the ground.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To conceal; to hide; to screen." {
+      
+      example sentence="""
+Let every soldier hew him down a bough.
+ And bear't before him; thereby shall we shadow
+ The numbers of our host.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To protect; to shelter from danger; to shroud." {
+      
+      example sentence="Shadowing their right under your wings of war." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To mark with gradations of light or color; to shade." {
+    }
+    
+    sense definition="To represent faintly or imperfectly; to adumbrate; hence, to represent typically." {
+      
+      example sentence="Augustus is shadowed in the person of Æneas." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To cloud; to darken; to cast a gloom over." {
+      
+      example sentence="The shadowed livery of the burnished sun." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Why sad?
+ I must not see the face O love thus shadowed.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="To attend as closely as a shadow; to follow and watch closely, especially in a secret or unobserved manner; as, a detective shadows a criminal." {
+    }
   }
-
 }

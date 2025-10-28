@@ -1,19 +1,35 @@
 dictionary-entry headword="Halse" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. healsian."
-
-  part-of-speech pos="noun" {
-    sense definition="To embrace about the neck; to salute; to greet. [Obs.] Each other kissed glad And lovely halst. --Spenser" {
+  
+  etymology "[AS. healsian.]"
+  pronunciation respelling="(ha̤ls)" language="en" script="Latn"
+  pronunciation respelling="(ha̤lst)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To embrace about the neck; to salute; to greet." {
+      
+      example sentence="""
+Each other kissed glad
+ And lovely halst.
+""" {
+        citation source="Spenser."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To adjure; to beseech; to entreat. [Obs.] O dere child, I halse thee, In virtue of the Holy Trinity. --Chaucer. Halse \\Halse\\, v. t. [imp. & p. p. (h?lst); p. pr. & vb. n. .] [Cf. .] To haul; to hoist. [Obs.]" {
-      cross-reference type="related term" target="Halsed"
-      cross-reference type="related term" target="Halsing"
-      cross-reference type="related term" target="Hawser"
+    
+    sense definition="To adjure; to beseech; to entreat." {
+      
+      example sentence="""
+O dere child, I halse thee,
+ In virtue of the Holy Trinity.
+""" {
+        citation source="Chaucer."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To haul; to hoist." {
+    }
+  }
 }

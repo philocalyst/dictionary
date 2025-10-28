@@ -1,22 +1,33 @@
 dictionary-entry headword="Investiture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*ves\"ti*ture" region="General American"
-
-  etymology "LL. investitura: cf. F. investiture."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act or ceremony of investing, or the of being invested, as with an office; a giving possession; also, the right of so investing. He had refused to yield up to the pope the investiture of bishops. --Sir W. Raleigh" {
-    }
-
-    sense definition="Livery of seizin. The grant of land or a feud was perfected by the ceremony o? corporal investiture, or open delivery of possession. --Blackstone" {
-      label type="domain" value="Feudal Law"
-    }
-
-  }
-
+  
+  etymology "[LL. investitura: cf. F. investiture.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="In-ves′ti-ture " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That with which anyone is invested or clothed; investment; clothing; covering. While we yet have on Our gross investiture of mortal weeds. --Trench" {
+    
+    sense definition="The act or ceremony of investing, or the state of being invested, as with an office; a giving possession; also, the right of so investing." {
+      
+      example sentence="He had refused to yield up to the pope the investiture of bishops." {
+        citation source="Sir W. Raleigh."
+      }
     }
-
+    
+    sense definition="Livery of seizin." {
+      
+      example sentence="The grant of land or a feud was perfected by the ceremony of corporal investiture, or open delivery of possession." {
+        citation source="Blackstone."
+      }
+    }
+    
+    sense definition="That with which anyone is invested or clothed; investment; clothing; covering." {
+      
+      example sentence="""
+While we yet have on
+ Our gross investiture of mortal weeds.
+""" {
+        citation source="Trench."
+      }
+    }
   }
-
 }

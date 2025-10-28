@@ -1,27 +1,44 @@
 dictionary-entry headword="Puddle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pud\"dle" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="A small quantity of dirty standing water; a muddy plash; a small pool. --Spenser" {
+  
+  etymology "[OE. podel; cf. LG. pudel, Ir. & Gael. plod pool.]"
+  pronunciation respelling="Pud′dle" language="en" script="Latn"
+  pronunciation respelling="Pud′dle" language="en" script="Latn"
+  pronunciation respelling="Pud′dle" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small quantity of dirty standing water; a muddy plash; a small pool." {
     }
-
-    sense definition="Clay, or a mixture of clay and sand, kneaded or worked, when wet, to render it impervious to water" {
+    
+    sense definition="Clay, or a mixture of clay and sand, kneaded or worked, when wet, to render it impervious to water." {
     }
-
   }
-
-  phrase key="Puddle poet" {
-    definition "a low or worthless poet. --Fuller. Puddle \\Pud\"dle\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make foul or muddy; to pollute with dirt; to mix dirt with (water)." {
+      
+      example sentence="""
+Some unhatched practice . . . 
+ Hath puddled his clear spirit.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To make dense or close, as clay or loam, by working when wet, so as to render impervious to water." {
+    }
+    
+    sense definition="To make impervious to liquids by means of puddle; to apply puddle to." {
+    }
+    
+    sense definition="To subject to the process of puddling, as iron, so as to convert it from the condition of cast iron to that of wrought iron." {
+    }
   }
-
-  phrase key="Puddling" {
-    definition "To make foul or muddy; to pollute with dirt; to mix dirt with (water). Some unhatched practice . . . Hath puddled his clear spirit. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a dirty stir." {
+    }
   }
-
-  phrase key="Puddled steel" {
-    definition "steel made directly from cast iron by a modification of the puddling process"
-  }
-
 }

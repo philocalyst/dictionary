@@ -1,49 +1,45 @@
 dictionary-entry headword="Species" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Spe\"cies" region="General American"
-
-  etymology "L., a sight, outward appearance, shape, form, a particular sort, kind, or quality, a species. See {Spice}, n., and cf. {Specie}, {Special}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Visible or sensible presentation; appearance; a sensible percept received by the imagination; an image. [R.] --Sir I. Newton. Wit, . . . the faculty of imagination in the writer, which searches over all the memory for the species or ideas of those things which it designs to represent. --Dryden. Note: In the scholastic philosophy, the species was sensible and intelligible. The sensible species was that in any material, object which was in fact discerned by the mind through the organ of perception, or that in any object which rendered it possible that it should be perceived. The sensible species, as apprehended by the understanding in any of the relations of thought, was called an intelligible species. --Bacon" {
-      example "The species of the letters illuminated with indigo and violet."
-      example "An apparent diversity between the species visible and audible is, that the visible doth not mingle in the medium, but the audible doth."
-    }
-
-    sense definition="A group of individuals agreeing in common attributes, and designated by a common name; a conception subordinated to another conception, called a genus, or generic conception, from which it differs in containing or comprehending more attributes, and extending to fewer individuals. Thus, is a species, under as a genus; and man, in its turn, may be regarded as a genus with respect to , , or the like, as species" {
-      label type="domain" value="Logic"
-      cross-reference type="related term" target="man"
-      cross-reference type="related term" target="animal"
-      cross-reference type="related term" target="European"
-      cross-reference type="related term" target="American"
-    }
-
-    sense definition="In science, a more or less permanent group of existing things or beings, associated according to attributes, or properties determined by scientific observation. Note: In mineralogy and chemistry, objects which possess the same definite chemical structure, and are fundamentally the same in crystallization and physical characters, are classed as belonging to a species. In zo[\"o]logy and botany, a species is an ideal group of individuals which are believed to have descended from common ancestors, which agree in essential characteristics, and are capable of indefinitely continued fertile reproduction through the sexes. A species, as thus defined, differs from a variety or subspecies only in the greater stability of its characters and in the absence of individuals intermediate between the related groups" {
-    }
-
-    sense definition="A sort; a kind; a variety; as, a species of low cunning; a species of generosity; a species of cloth" {
-    }
-
-    sense definition="Coin, or coined silver, gold, ot other metal, used as a circulating medium; specie. [Obs.] There was, in the splendor of the Roman empire, a less quantity of current species in Europe than there is now. --Arbuthnot" {
-    }
-
-    sense definition="A public spectacle or exhibition. [Obs.] --Bacon" {
-    }
-
-    sense definition="A component part of compound medicine; a simple. (b) An officinal mixture or compound powder of any kind; esp., one used for making an aromatic tea or tisane; a tea mixture. --Quincy" {
-      label type="domain" value="Pharmacy"
-    }
-
-  }
-
+  
+  etymology "[L., a sight, outward appearance, shape, form, a particular sort, kind, or quality, a species. See Spice, noun, and cf. Specie, Special.]"
+  pronunciation respelling="Spe′cies" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The form or shape given to materials; fashion or shape; form; figure. --Burill" {
-      label type="domain" value="Civil Law"
+    
+    sense definition="Visible or sensible presentation; appearance; a sensible percept received by the imagination; an image." {
+      
+      example sentence="Wit, . . . the faculty of imagination in the writer, which searches over all the memory for the species or ideas of those things which it designs to represent." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="A group of individuals agreeing in common attributes, and designated by a common name; a conception subordinated to another conception, called a genus, or generic conception, from which it differs in containing or comprehending more attributes, and extending to fewer individuals. Thus, man is a species, under animal as a genus; and man, in its turn, may be regarded as a genus with respect to European, American, or the like, as species." {
+    }
+    
+    sense definition="In science, a more or less permanent group of existing things or beings, associated according to attributes, or properties determined by scientific observation." {
+    }
+    
+    sense definition="A sort; a kind; a variety; as, a species of low cunning; a species of generosity; a species of cloth." {
+    }
+    
+    sense definition="Coin, or coined silver, gold, or other metal, used as a circulating medium; specie." {
+      
+      example sentence="There was, in the splendor of the Roman empire, a less quantity of current species in Europe than there is now." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="A public spectacle or exhibition." {
+    }
+    
+    sense definition="A component part of a compound medicine; a simple." {
+    }
+    
+    sense definition="An officinal mixture or compound powder of any kind; esp., one used for making an aromatic tea or tisane; a tea mixture." {
+    }
+    
+    sense definition="The form or shape given to materials; fashion or shape; form; figure." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Incipient species" {
-    definition "a subspecies, or variety, which is in process of becoming permanent, and thus changing to a true species, usually by isolation in localities from which other varieties are excluded"
-  }
-
 }

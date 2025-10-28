@@ -1,18 +1,51 @@
 dictionary-entry headword="Withal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="With*al\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="With this; with that. [Obs.] He will scarce be pleased withal. --Shak" {
+  
+  etymology "[With + all.]"
+  pronunciation respelling="With-al′" language="en" script="Latn"
+  pronunciation respelling="With-al′" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="With this; with that." {
+      
+      example sentence="He will scarce be pleased withal." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Together with this; likewise; at the same time; in addition; also. [Archaic] Fy on possession But if a man be virtuous withal. --Chaucer. If you choose that, then I am yours withal. --Shak. How modest in exception, and withal How terrible in constant resolution. --Shak" {
+    
+    sense definition="Together with this; likewise; at the same time; in addition; also." {
+      
+      example sentence="""
+Fy on possession
+ But if a man be virtuous withal.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="If you choose that, then I am yours withal." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+How modest in exception, and withal
+ How terrible in constant resolution.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="With; – put after its object, at the end of sentence or clause in which it stands." {
+      
+      example sentence="This diamond he greets your wife withal." {
+        citation source="Shak."
+      }
+      
+      example sentence="Whatsoever uncleanness it be that a man shall be defiled withal." {
+        citation source="Lev. v. 3."
+      }
+    }
+  }
 }

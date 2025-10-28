@@ -1,38 +1,44 @@
 dictionary-entry headword="Gypsy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gyp\"sy" region="General American"
-
-  etymology "OE. Gypcyan, F. gyptien Egyptian, gypsy, L. Aegyptius. See {Egyptian}."
-
-  part-of-speech pos="adjective" {
-    sense definition="One of a vagabond race, whose tribes, coming originally from India, entered Europe in 14th or 15th centry, and are now scattered over Turkey, Russia, Hungary, Spain, England, etc., living by theft, fortune telling, horsejockeying, tinkering, etc. Cf. , . Like a right gypsy, hath, at fast and loose, Beguiled me to the very heart of loss. --Shak" {
-      cross-reference type="related term" target="Bohemian"
-      cross-reference type="related term" target="Romany"
-    }
-
-    sense definition="A dark-complexioned person. --Shak" {
-    }
-
-    sense definition="A cunning or crafty person [Collog.] --Prior. Gypsy \\Gyp\"sy\\ a. Pertaining to, or suitable for, gypsies" {
-    }
-
-  }
-
+  
+  etymology "[OE. Gypcyan, F. égyptien Egyptian, gypsy, L. Aegyptius. See Egyptian.]"
+  pronunciation respelling="(jĭp′sy̆)" language="en" script="Latn"
+  pronunciation respelling="(jĭp′sĭz)" language="en" script="Latn"
+  pronunciation respelling="(jĭp′sy̆)" language="en" script="Latn"
+  pronunciation respelling="Gyp′sy " language="en" script="Latn"
+  pronunciation respelling="Gyp′sy " language="en" script="Latn"
+  pronunciation respelling="Gyp′sy " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The language used by the gypsies. --Shak" {
+    
+    sense definition="One of a vagabond race, whose tribes, coming originally from India, entered Europe in the 14th or 15th century, and are now scattered over Turkey, Russia, Hungary, Spain, England, etc., living by theft, fortune telling, horsejockeying, tinkering, etc. Cf. Bohemian, Romany." {
+      
+      example sentence="""
+Like a right gypsy, hath, at fast and loose,
+ Beguiled me to the very heart of loss.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The language used by the gypsies." {
+    }
+    
+    sense definition="A dark-complexioned person." {
+    }
+    
+    sense definition="A cunning or crafty person." {
+    }
   }
-
-  phrase key="Gypsy hat" {
-    definition "a woman's or child's broad-brimmed hat, usually of straw or felt"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Pertaining to, or suitable for, gypsies." {
+    }
   }
-
-  phrase key="Gypsy winch" {
-    definition "a small winch, which may be operated by a crank, or by a ratchet and pawl through a lever working up and down. Gypsy \\Gyp\"sy\\, v. i. To play the gypsy; to picnic in the woods. Mostly"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To play the gypsy; to picnic in the woods." {
+    }
   }
-
-  phrase key="Gyp\"sy*ing" {
-    definition "vb. n"
-  }
-
 }

@@ -1,36 +1,73 @@
 dictionary-entry headword="Boast" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Of uncertain etymology."
-
-  part-of-speech pos="adjective" {
-    sense definition="To dress, as a stone, with a broad chisel. --Weale" {
-      label type="domain" value="Masonry"
+  
+  etymology "[OE. bosten, boosten, v., bost, boost, n., noise, boasting; cf. G. bausen, bauschen, to swell, pusten, Dan. puste, Sw. pusta, to blow, Sw. pösa to swell; or W. bostio to boast, bost boast, Gael. bosd. But these last may be from English.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To vaunt one’s self; to brag; to say or tell things which are intended to give others a high opinion of one's self or of things belonging to one's self; as, to boast of one's exploits courage, descent, wealth." {
+      
+      example sentence="By grace are ye saved through faith; and that not of yourselves: . . not of works, lest any man should boast." {
+        citation source="Eph. ii. 8, 9."
+      }
     }
-
-    sense definition="To shape roughly as a preparation for the finer work to follow; to cut to the general form required. Boast \\Boast\\, n" {
-      label type="domain" value="Sculp"
+    
+    sense definition="To speak in exulting language of another; to glory; to exult." {
+      
+      example sentence="In God we boast all the day long." {
+        citation source="Ps. xliv. 8"
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To display in ostentatious language; to speak of with pride, vanity, or exultation, with a view to self-commendation; to extol." {
+      
+      example sentence="""
+Lest bad men should boast
+ Their specious deeds.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To display vaingloriously." {
+    }
+    
+    sense definition="To possess or have; as, to boast a name." {
+      
+      example sentence="Boast not thyself of to-morrow." {
+        citation source="Prov. xxvii. 1"
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To dress, as a stone, with a broad chisel." {
+    }
+    
+    sense definition="To shape roughly as a preparation for the finer work to follow; to cut to the general form required." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Act of boasting; vaunting or bragging. Reason and morals? and where live they most, In Christian comfort, or in Stoic boast! --Byron" {
+    
+    sense definition="Act of boasting; vaunting or bragging." {
+      
+      example sentence="""
+Reason and morals? and where live they most,
+ In Christian comfort, or in Stoic boast!
+""" {
+        citation source="Byron."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="The cause of boasting; occasion of pride or exultation, -- sometimes of laudable pride or exultation. The boast of historians. --Macaulay. Boast \\Boast\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Boasted"
+    
+    sense definition="The cause of boasting; occasion of pride or exultation, – sometimes of laudable pride or exultation." {
+      
+      example sentence="The boast of historians." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
-  phrase key="Boasting" {
-    definition "To vaunt one's self; to brag; to say or tell things which are intended to give others a high opinion of one's self or of things belonging to one's self; as, to boast of one's exploits courage, descent, wealth. By grace are ye saved through faith; and that not of yourselves: . . not of works, lest any man should boast. --Eph. ii. 8"
-  }
-
-  phrase key="To boast one's self" {
-    definition "to speak with unbecoming confidence in, and approval of, one's self; -- followed by of and the thing to which the boasting relates. Boast not thyself of to-morrow. --Prov. xxvii. 1"
-  }
-
 }

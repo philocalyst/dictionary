@@ -1,20 +1,29 @@
 dictionary-entry headword="Advancement" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad*vance\"ment" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of advancing, or the state of being advanced; progression; improvement; furtherance; promotion to a higher place or dignity; as, the advancement of learning. In heaven . . . every one (so well they love each other) rejoiceth and hath his part in each other's advancement. --Sir T. More. True religion . . . proposes for its end the joint advancement of the virtue and happiness of the people. --Horsley" {
+  
+  etymology "[OE. avancement, F. avancement. See Advance, transitive verb]"
+  pronunciation respelling="(ăd-vȧns′ment)" language="en" script="Latn"
+  pronunciation respelling="Ad-vance′ment " language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of advancing, or the state of being advanced; progression; improvement; furtherance; promotion to a higher place or dignity; as, the advancement of learning." {
+      
+      example sentence="In heaven . . . every one (so well they love each other) rejoiceth and hath his part in each other’s advancement." {
+        citation source="Sir T. More."
+      }
+      
+      example sentence="True religion . . . proposes for its end the joint advancement of the virtue and happiness of the people." {
+        citation source="Horsley."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="An advance of money or value; payment in advance. See" {
+    
+    sense definition="An advance of money or value; payment in advance. See Advance, 5." {
     }
-
+    
+    sense definition="Property given, usually by a parent to a child, in advance of a future distribution." {
+    }
+    
+    sense definition="Settlement on a wife, or jointure." {
+    }
   }
-
-  phrase key="Advance" {
-    definition "Property given, usually by a parent to a child, in advance of a future distribution"
-  }
-
 }

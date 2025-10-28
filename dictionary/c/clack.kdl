@@ -1,43 +1,48 @@
 dictionary-entry headword="Clack" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. F. claque a slap or smack, MHG. klac crack, W. clec crack, gossip. See {Clack}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="A sharp, abrupt noise, or succession of noises, made by striking an object" {
-    }
-
-    sense definition="Anything that causes a clacking noise, as the clapper of a mill, or a clack valve" {
-    }
-
-  }
-
+  
+  etymology "[Prob. of imitative origin; cf. F.claquer to clap, crack, D. klakken, MHG. klac crack, Ir. clagaim I make a noise, ring. Cf. Clack, noun, Clatter, Click.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Continual or importunate talk; prattle; prating. Whose chief intent is to vaunt his spiritual clack. --South" {
+    
+    sense definition="To make a sudden, sharp noise, or a succession of such noises, as by striking an object, or by collision of parts; to rattle; to click." {
+      
+      example sentence="We heard Mr.Hodson’s whip clacking on the ahoulders of the poor little wretches." {
+        citation source="Thackeray."
+      }
     }
-
+    
+    sense definition="To utter words rapidly and continually, or with abruptness; to let the tongue run." {
+    }
   }
-
-  phrase key="Clack box" {
-    definition "the box or chamber in which a clack valve works"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to make a sudden, sharp noise, or succession of noises; to click." {
+    }
+    
+    sense definition="To utter rapidly and inconsiderately." {
+    }
   }
-
-  phrase key="Clack dish" {
-    definition "a dish with a movable lid, formerly carried by beggars, who clacked the lid to attract notice. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A sharp, abrupt noise, or succession of noises, made by striking an object." {
+    }
+    
+    sense definition="Anything that causes a clacking noise, as the clapper of a mill, or a clack valve." {
+    }
+    
+    sense definition="Continual or importunate talk; prattle; prating." {
+      
+      example sentence="Whose chief intent is to vaunt his spiritual clack." {
+        citation source="South."
+      }
+      
+      label type="domain" value="Mach."
+      
+      label type="domain" value="Mining"
+      
+      label type="domain" value="Mach."
+    }
   }
-
-  phrase key="Clack door" {
-    definition "removable cover of the opening through which access is had to a pump valve"
-  }
-
-  phrase key="Clack valve" {
-    definition "a valve; esp. one hinged at one edge, which, when raised from its seat, falls with a clacking sound. Clack \\Clack\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Clacking" {
-    definition "To make a sudden, sharp noise, or a succesion of such noises, as by striking an object, or by collision of parts; to rattle; to click. We heard Mr.Hodson's whip clacking on the ahoulders of the poor little wretches. --Thackeray. Clack \\Clack\\, v. t"
-  }
-
-  phrase key="To clack wool" {
-    definition "to cut off the sheep's mark, in order to make the wool weigh less and thus yield less duty"
-  }
-
 }

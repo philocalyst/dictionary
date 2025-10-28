@@ -1,45 +1,54 @@
 dictionary-entry headword="Ought" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Was or were under obligation to pay; owed. [Obs.] This due obedience which they ought to the king. --Tyndale. The love and duty I long have ought you. --Spelman. [He] said . . . you ought him a thousand pound. --Shak" {
+  
+  etymology "[Orig. the preterit of the verb to owe. OE. oughte, aughte, ahte, AS. āhte. √110. See Owe.]"
+  pronunciation respelling="(a̤t)" language="en" script="Latn"
+  
+  part-of-speech pos="noun or adverb" {
+    
+    sense definition="See Aught." {
     }
-
-    sense definition="Owned; possessed. [Obs.] The knight the which that castle ought. --Spenser" {
-    }
-
-    sense definition="To be bound in duty or by moral obligation. We then that are strong ought to bear the infirmities of the weak. --Rom. xv. 1" {
-    }
-
-    sense definition="Aught , n. wiht, [=a] ever + wiht. [root]136. See ever, and , .] Anything; any part. [Also written .] There failed not aught of any good thing which the Lord has spoken. --Josh. xxi. 45 But go, my son, and see if aught be wanting. --Addison" {
-      cross-reference type="related term" target="Aye"
-      cross-reference type="related term" target="Whit"
-      cross-reference type="related term" target="Wight"
-      cross-reference type="related term" target="ought"
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To be necessary, fit, becoming, or expedient; to behoove; -- in this sense formerly sometimes used impersonally or without a subject expressed. --Chaucer. To speak of this as it ought, would ask a volume. --Milton. Ought not Christ to have suffered these things? --Luke xxiv" {
-      example "Well ought us work."
+  
+  part-of-speech pos="imperfect or past participle or auxiliary verb" {
+    
+    sense definition="Was or were under obligation to pay; owed." {
+      
+      example sentence="This due obedience which they ought to the king." {
+        citation source="Tyndale."
+      }
+      
+      example sentence="The love and duty I long have ought you." {
+        citation source="Spelman."
+      }
+      
+      example sentence="[He] said . . . you ought him a thousand pound." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="pronoun" {
-    sense definition="Note: Ought is now chiefly employed as an auxiliary verb, expressing fitness, expediency, propriety, moral obligation, or the like, in the action or state indicated by the principal verb. Syn: , . Usage: Both words imply obligation, but ought is the stronger. Should may imply merely an obligation of propriety, expendiency, etc.; ought denotes an obligation of duty. Owe \\Owe\\, v. t. [imp. & p. p. , (obs.); p. pr. & vb. n. .] [OE. owen, awen,aghen, to have, own, have (to do), hence, owe, AS. [=a]gan to have; akin to G. eigen, a., own, Icel. eiga to have, Dan. eie, Sw. [\"a]ga, Goth. ['a]igan, Skr. ?. ????. Cf. , v., 2d" {
-      cross-reference type="related term" target="Ought"
-      cross-reference type="related term" target="Should"
-      cross-reference type="related term" target="Owed"
-      cross-reference type="related term" target="Ought"
-      cross-reference type="related term" target="Owing"
-      cross-reference type="related term" target="Ought"
-      cross-reference type="related term" target="Own"
+    
+    sense definition="Owned; possessed." {
+      
+      example sentence="The knight the which that castle ought." {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="To be bound in duty or by moral obligation." {
+      
+      example sentence="We then that are strong ought to bear the infirmities of the weak." {
+        citation source="Rom. xv. 1."
+      }
+    }
+    
+    sense definition="To be necessary, fit, becoming, or expedient; to behoove; – in this sense formerly sometimes used impersonally or without a subject expressed." {
+      
+      example sentence="To speak of this as it ought, would ask a volume." {
+        citation source="Milton."
+      }
+      
+      example sentence="Ought not Christ to have suffered these things?" {
+        citation source="Luke xxiv. 26."
+      }
+    }
   }
-
-  phrase key="Fraught" {
-    definition "To possess; to have, as the rightful owner; to own. Thou dost here usurp The name thou ow'st not. --Shak"
-  }
-
 }

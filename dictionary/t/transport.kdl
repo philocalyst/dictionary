@@ -1,38 +1,62 @@
 dictionary-entry headword="Transport" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Trans\"port" region="General American"
-
-  etymology "F. See {Transport}, v."
-
-  part-of-speech pos="noun" {
-    sense definition="Transportation; carriage; conveyance. The Romans . . . stipulated with the Carthaginians to furnish them with ships for transport and war. --Arbuthnot" {
+  
+  etymology "[F. transporter, L. transportare; trans across + portare to carry. See Port bearing, demeanor.]"
+  pronunciation respelling="Trans-port′" language="en" script="Latn"
+  pronunciation respelling="Trans′port" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To carry or bear from one place to another; to remove; to convey; as, to transport goods; to transport troops." {
     }
-
-    sense definition="Vehement emotion; passion; ecstasy; rapture. With transport views the airy rule his own, And swells on an imaginary throne. --Pope. Say not, in transports of despair, That all your hopes are fled. --Doddridge" {
+    
+    sense definition="To carry, or cause to be carried, into banishment, as a criminal; to banish." {
     }
-
-    sense definition="To carry or bear from one place to another; to remove; to convey; as, to transport goods; to transport troops. --Hakluyt" {
+    
+    sense definition="To carry away with vehement emotion, as joy, sorrow, complacency, anger, etc.; to ravish with pleasure or ecstasy; as, music transports the soul." {
+      
+      example sentence="""
+[They] laugh as if transported with some fit
+ Of passion.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="We shall then be transported with a nobler . . . wonder." {
+        citation source="South."
+      }
     }
-
-    sense definition="To carry away with vehement emotion, as joy, sorrow, complacency, anger, etc.; to ravish with pleasure or ecstasy; as, music transports the soul. [They] laugh as if transported with some fit Of passion. --Milton. We shall then be transported with a nobler . . . wonder. --South" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A vessel employed for transporting, especially for carrying soldiers, warlike stores, or provisions, from one place to another, or to convey convicts to their destination; -- called also" {
-      cross-reference type="related term" target="transport ship"
-      cross-reference type="related term" target="transport vessel"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Transportation; carriage; conveyance." {
+      
+      example sentence="The Romans . . . stipulated with the Carthaginians to furnish them with ships for transport and war." {
+        citation source="Arbuthnot."
+      }
     }
-
-    sense definition="A convict transported, or sentenced to exile. Transport \\Trans*port\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. transporter, L. transportare; trans across + portare to carry. See bearing, demeanor.]" {
-      cross-reference type="related term" target="Transported"
-      cross-reference type="related term" target="Transporting"
-      cross-reference type="related term" target="Port"
+    
+    sense definition="A vessel employed for transporting, especially for carrying soldiers, warlike stores, or provisions, from one place to another, or to convey convicts to their destination; – called also transport ship, transport vessel." {
     }
-
-    sense definition="To carry, or cause to be carried, into banishment, as a criminal; to banish" {
+    
+    sense definition="Vehement emotion; passion; ecstasy; rapture." {
+      
+      example sentence="""
+With transport views the airy rule his own,
+ And swells on an imaginary throne.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Say not, in transports of despair,
+ That all your hopes are fled.
+""" {
+        citation source="Doddridge."
+      }
     }
-
+    
+    sense definition="A convict transported, or sentenced to exile." {
+    }
   }
-
 }

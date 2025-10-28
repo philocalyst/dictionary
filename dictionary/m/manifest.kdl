@@ -1,39 +1,80 @@
 dictionary-entry headword="Manifest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Man\"i*fest" region="General American"
-
-  etymology "F. manifeste, L. manifestus, lit., struck by the hand, hence, palpable; manus hand + fendere (in comp.) to strike. See {Manual}, and {Defend}."
-
-  part-of-speech pos="noun" {
-    sense definition="Evident to the senses, esp. to the sight; apparent; distinctly perceived; hence, obvious to the understanding; apparent to the mind; easily apprehensible; plain; not obscure or hidden. Neither is there any creature that is not manifest in his sight. -- Heb. iv" {
-    }
-
-    sense definition="Detected; convicted; -- with of. [R.] Calistho there stood manifest of shame. --Dryden. Syn: Open; clear; apparent; evident; visible; conspicuous; plain; obvious. Usage: , , , , . What is clear can be seen readily; what is obvious lies directly in our way, and necessarily arrests our attention; what isevident is seen so clearly as to remove doubt; what is manifest is very distinctly evident. So clear, so shining, and so evident, That it will glimmer through a blind man's eye. --Shak. Entertained with solitude, Where obvious duty er?while appeared unsought. --Milton. I saw, I saw him manifest in view, His voice, his figure, and his gesture knew. --Dryden. Manifest \\Man\"i*fest\\, n.; pl. . [Cf. F. manifeste. See , a., and cf. .]" {
-      cross-reference type="related term" target="Manifest"
-      cross-reference type="related term" target="Clear"
-      cross-reference type="related term" target="Plain"
-      cross-reference type="related term" target="Obvious"
-      cross-reference type="related term" target="Evident"
-      cross-reference type="related term" target="Manifests"
-      cross-reference type="related term" target="Manifest"
-      cross-reference type="related term" target="Manifesto"
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="That which may be known of God is manifest in them. --Rom. i. 19. Thus manifest to sight the god appeared. --Dryden" {
-    }
-
-  }
-
+  
+  etymology "[F. manifeste, L. manifestus, lit., struck by the hand, hence, palpable; manus hand + fendere (in comp.) to strike. See Manual, and Defend.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Man′i-fest" language="en" script="Latn"
+  pronunciation respelling="Man′i-fest" language="en" script="Latn"
+  pronunciation respelling="Man′i-fest" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A public declaration; an open statement; a manifesto. See" {
+    
+    sense definition="Evident to the senses, esp. to the sight; apparent; distinctly perceived; hence, obvious to the understanding; apparent to the mind; easily apprehensible; plain; not obscure or hidden." {
+      
+      example sentence="Neither is there any creature that is not manifest in his sight." {
+        citation source="Heb. iv. 13."
+      }
+      
+      example sentence="That which may be known of God is manifest in them." {
+        citation source="Rom. i. 19."
+      }
+      
+      example sentence="Thus manifest to sight the god appeared." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Detected; convicted; – with of." {
+      
+      example sentence="Calistho there stood manifest of shame." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+So clear, so shining, and so evident,
+ That it will glimmer through a blind man’s eye.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Entertained with solitude,
+ Where obvious duty erewhile appeared unsought.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+I saw, I saw him manifest in view,
+ His voice, his figure, and his gesture knew.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Manifesto" {
-    definition "A list or invoice of a ship's cargo, containing a description by marks, numbers, etc., of each package of goods, to be exhibited at the customhouse. Manifest \\Man\"i*fest\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A public declaration; an open statement; a manifesto. See Manifesto." {
+    }
+    
+    sense definition="A list or invoice of a ship's cargo, containing a description by marks, numbers, etc., of each package of goods, to be exhibited at the customhouse; as, to inspect the ship's manifest." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To show plainly; to make to appear distinctly, – usually to the mind; to put beyond question or doubt; to display; to exhibit." {
+      
+      example sentence="There is nothing hid which shall not be manifested." {
+        citation source="Mark iv. 22."
+      }
+      
+      example sentence="Thy life did manifest thou lovedst me not." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To exhibit the manifests or prepared invoices of; to declare at the customhouse." {
+    }
+  }
 }

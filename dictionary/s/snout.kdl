@@ -1,22 +1,33 @@
 dictionary-entry headword="Snout" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. snoute, probably of Scand, or Low German origin; cf. LG. snute, D. snuit, G. schnauze, Sw. snut, snyte, Dan. snude, Icel. sn�ta to blow the nose; probably akin to E. snuff, v.t. Cf. Snite, Snot, Snuff.]"
+  pronunciation respelling="(snout)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Snout (snout), n. [OE. snoute, probably of Scand, or Low German origin; cf. LG. snute, D. snuit, G. schnauze, Sw. snut, snyte, Dan. snude, Icel. sn?ta to blow the nose; probably akin to E. snuff, v.t. Cf" {
-      cross-reference type="related term" target="Snite"
-      cross-reference type="related term" target="Snot"
+    
+    sense definition="The long, projecting nose of a beast, as of swine." {
     }
-
+    
+    sense definition="The nose of a man; – in contempt." {
+    }
+    
+    sense definition="The nozzle of a pipe, hose, etc." {
+    }
+    
+    sense definition="The anterior prolongation of the head of a gastropod; – called also rostrum." {
+    }
+    
+    sense definition="The anterior prolongation of the head of weevils and allied beetles." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Snuff" {
-    definition "The long, projecting nose of a beast, as of swine"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To furnish with a nozzle or point." {
+    }
   }
-
-  phrase key="Snout beetle" {
-    definition "any one of many species of beetles having an elongated snout and belonging to the tribe Rhynchophora; a weevil"
-  }
-
-  phrase key="Snout moth" {
-    definition "any pyralid moth. See . Snout \\Snout\\, v. t. To furnish with a nozzle or point"
-  }
-
 }

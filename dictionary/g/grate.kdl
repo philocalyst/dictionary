@@ -1,22 +1,70 @@
 dictionary-entry headword="Grate" language="en" script="Latn" is-multiword-expression=false {
-  etymology "LL. grata, fr. L. crates hurdle; or It. grata, of the same origin. Sae Crate, Hurdle."
-
+  
+  etymology "[L. gratus agreeable, grateful: cf. It. & Sp. grato. See Grace, and cf. Agree.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="A structure or frame containing parallel or crosed bars, with interstices; a kind of latticework, such as is used ia the windows of prisons and cloisters. --Shak" {
-      example "A secret grate of iron bars."
+    
+    sense definition="Serving to gratify; agreeable." {
     }
-
-    sense definition="A frame or bed, or kind of basket, of iron bars, for holding fuel while burning" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A structure or frame containing parallel or crosed bars, with interstices; a kind of latticework, such as is used ia the windows of prisons and cloisters." {
     }
-
+    
+    sense definition="A frame or bed, or kind of basket, of iron bars, for holding fuel while burning." {
+      
+      label type="domain" value="Steam, Boiler"
+    }
   }
-
-  phrase key="Grate surface" {
-    definition "(Steam, Boiler) the area of the surface of the grate upon which the fuel lies in the furnace. Grate \\Grate\\, v. t. [imp. & p. p. ; p. pr. &. vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish with grates; to protect with a grating or crossbars; as, to grate a window." {
+    }
   }
-
-  phrase key="Grating" {
-    definition "To rub roughly or harshly, as one body against another, causing a harsh sound; as, to grate the teeth; to produce (a harsh sound) by rubbing. On their hinges grate Harsh thunder. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To rub roughly or harshly, as one body against another, causing a harsh sound; as, to grate the teeth; to produce (a harsh sound) by rubbing." {
+      
+      example sentence="""
+On their hinges grate
+ Harsh thunder.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To reduce to small particles by rubbing with anything rough or indented; as, to grate a nutmeg." {
+    }
+    
+    sense definition="To fret; to irritate; to offend." {
+      
+      example sentence="News, my good lord Rome . . . grates me." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a harsh sound by friction." {
+      
+      example sentence="""
+I had rather hear a brazen canstick turned,
+ Or a dry wheel grate on the exletree.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To produce the effect of rubbing with a hard rough material; to cause wearing, tearing, or bruising. Hence; To produce exasperation, soreness, or grief; to offend by oppression or importunity." {
+      
+      example sentence="This grated harder upon the hearts of men." {
+        citation source="South."
+      }
+    }
+  }
 }

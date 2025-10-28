@@ -1,37 +1,74 @@
 dictionary-entry headword="Proof" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OF. prove, proeve, F. preuve, fr. L. proba, fr. probare to prove. See {Prove}."
-
+  
+  etymology "[OF. prove, proeve, F. preuve, fr. L. proba, fr. probare to prove. See Prove.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any effort, process, or operation designed to establish or discover a fact or truth; an act of testing; a test; a trial." {
+      
+      example sentence="""
+For whatsoever mother wit or art
+ Could work, he put in proof.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="You shall have many proofs to show your skill." {
+        citation source="Ford."
+      }
+      
+      example sentence="Formerly, a very rude mode of ascertaining the strength of spirits was practiced, called the proof." {
+        citation source="Ure."
+      }
+    }
+    
+    sense definition="That degree of evidence which convinces the mind of any truth or fact, and produces belief; a test by facts or arguments that induce, or tend to induce, certainty of the judgment; conclusive evidence; demonstration." {
+      
+      example sentence="I’ll have some proof." {
+        citation source="Shak."
+      }
+      
+      example sentence="It is no proof of a man's understanding to be able to confirm whatever he pleases." {
+        citation source="Emerson."
+      }
+    }
+    
+    sense definition="The quality or state of having been proved or tried; firmness or hardness that resists impression, or does not yield to force; impenetrability of physical bodies." {
+    }
+    
+    sense definition="Firmness of mind; stability not to be shaken." {
+    }
+    
+    sense definition="A trial impression, as from type, taken for correction or examination; – called also proof sheet." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Armor of excellent or tried quality, and deemed impenetrable; properly, armor of proof." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="Used in proving or testing; as, a proof load, or proof charge" {
+    
+    sense definition="Used in proving or testing; as, a proof load, or proof charge." {
     }
-
-    sense definition="Being of a certain standard as to strength; -- said of alcoholic liquors. Proof \\Proof\\, n" {
+    
+    sense definition="Firm or successful in resisting; as, proof against harm; waterproof; bombproof." {
+      
+      example sentence="""
+I . . . have found thee
+ Proof against all temptation.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="This was a good, stout proof article of faith." {
+        citation source="Burke."
+      }
     }
-
-    sense definition="Any effort, process, or operation designed to establish or discover a fact or truth; an act of testing; a test; a trial. For whatsoever mother wit or art Could work, he put in proof. --Spenser. You shall have many proofs to show your skill. --Ford. Formerly, a very rude mode of ascertaining the strength of spirits was practiced, called the proof. --Ure" {
+    
+    sense definition="Being of a certain standard as to strength; – said of alcoholic liquors." {
     }
-
-    sense definition="That degree of evidence which convinces the mind of any truth or fact, and produces belief; a test by facts or arguments that induce, or tend to induce, certainty of the judgment; conclusive evidence; demonstration. I'll have some proof. --Shak. It is no proof of a man's understanding to be able to confirm whatever he pleases. --Emerson. Note: Properly speaking, proof is the effect or result of evidence, evidence is the medium of proof. Cf" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Firm or successful in resisting; as, proof against harm; waterproof; bombproof. I . . . have found thee Proof against all temptation. --Milton. This was a good, stout proof article of faith. --Burke" {
-    }
-
-  }
-
-  phrase key="Demonstration" {
-    definition "The quality or state of having been proved or tried; firmness or hardness that resists impression, or does not yield to force; impenetrability of physical bodies"
-  }
-
-  phrase key="Artist's proof" {
-    definition "a very early proof impression of an engraving, or the like; -- often distinguished by the artist's signature"
-  }
-
-  phrase key="Proof reader" {
-    definition "one who reads, and marks correction in, proofs. See def. 5, above. Syn: Testimony; evidence; reason; argument; trial; demonstration. See"
-  }
-
 }

@@ -1,20 +1,35 @@
 dictionary-entry headword="Legend" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Leg\"end" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Legend , v. t. To tell or narrate, as a legend. --Bp. Hall. Legend \\Leg\"end\\ (lj\"[e^]nd or l[=e]\"j[e^]nd; 277), n. [OE. legende, OF. legende, F. l['e]gende, LL. legenda, fr. L. legendus to be read, fr. legere to read, gather; akin to Gr. le`gein to gather, speak. Cf" {
-      cross-reference type="related term" target="Collect"
-      cross-reference type="related term" target="Dialogue"
+  
+  etymology "[OE. legende, OF. legende, F. légende, LL. legenda, fr. L. legendus to be read, fr. legere to read, gather; akin to Gr. λέγειν to gather, speak. Cf. Collect, Dialogue, Lesson, Logic.]"
+  pronunciation respelling="(lĕj′ĕnd or lē′jĕnd; 277)" language="en" script="Latn"
+  pronunciation respelling="Leg′end " language="en" script="Latn"
+  pronunciation respelling="Leg′end" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is appointed to be read; especially, a chronicle or register of the lives of saints, formerly read at matins, and in the refectories of religious houses." {
     }
-
+    
+    sense definition="A story respecting saints; especially, one of a marvelous nature." {
+    }
+    
+    sense definition="Any wonderful story coming down from the past, but not verifiable by historical record; a myth; a fable." {
+      
+      example sentence="""
+And in this legend all that glorious deed
+ Read, whilst you arm you.
+""" {
+        citation source="Fairfax."
+      }
+    }
+    
+    sense definition="An inscription, motto, or title, esp. one surrounding the field in a medal or coin, or placed upon an heraldic shield or beneath an engraving or illustration." {
+    }
   }
-
-  phrase key="Lesson" {
-    definition "That which is appointed to be read; especially, a chronicle or register of the lives of saints, formerly read at matins, and in the refectories of religious houses"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To tell or narrate, as a legend." {
+    }
   }
-
-  phrase key="Golden legend" {
-    definition "See under"
-  }
-
 }

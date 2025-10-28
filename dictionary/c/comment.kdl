@@ -1,18 +1,52 @@
 dictionary-entry headword="Comment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"ment" region="General American"
-
-  etymology "Archaic."
-
-  part-of-speech pos="adjective" {
-    sense definition="A remark, observation, or criticism; gossip; discourse; talk. Their lavish comment when her name was named. --Tennyson" {
+  
+  etymology "[F. commenter, L. commentari to meditate upon, explain, v. intens. of comminisci, commentus, to reflect upon, invent; com- + the root of meminisse to remember, mens mind. See Mind.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Com′ment " language="en" script="Latn"
+  pronunciation respelling="Com′ment" language="en" script="Latn"
+  pronunciation respelling="Com′ment" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make remarks, observations, or criticism; especially, to write notes on the works of an author, with a view to illustrate his meaning, or to explain particular passages; to write annotations; – often followed by on or upon." {
+      
+      example sentence="A physician to comment on your malady." {
+        citation source="Shak."
+      }
+      
+      example sentence="Critics . . . proceed to comment on him." {
+        citation source="Dryden."
+      }
+      
+      example sentence="I must translate and comment." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="A note or observation intended to explain, illustrate, or criticise the meaning of a writing, book, etc.; explanation; annotation; exposition. All the volumes of philosophy, With all their comments. --Prior. Comment \\Com\"ment\\ (?; 277), v. i. [imp. & p. p. ; p. pr. & vb. n. .] [F. commenter, L. commentari to meditate upon, explain, v. intens. of comminisci, commentus, to reflect upon, invent; com- + the root of meminisse to remember, mens mind. See .] To make remarks, observations, or criticism; especially, to write notes on the works of an author, with a view to illustrate his meaning, or to explain particular passages; to write annotations; -- often followed by on or upon. A physician to comment on your malady. --Shak. Critics . . . proceed to comment on him. --Dryden. I must translate and comment. --Pope" {
-      cross-reference type="related term" target="Commented"
-      cross-reference type="related term" target="Commenting"
-      cross-reference type="related term" target="Mind"
-    }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To comment on." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A remark, observation, or criticism; gossip; discourse; talk." {
+      
+      example sentence="Their lavish comment when her name was named." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="A note or observation intended to explain, illustrate, or criticise the meaning of a writing, book, etc.; explanation; annotation; exposition." {
+      
+      example sentence="""
+All the volumes of philosophy,
+ With all their comments.
+""" {
+        citation source="Prior."
+      }
+    }
+  }
 }

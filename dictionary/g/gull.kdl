@@ -1,21 +1,37 @@
 dictionary-entry headword="Gull" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Gull , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Gulled"
+  
+  etymology "[Prob. fr. gull the bird; but cf. OSw. gylla to deceive, D. kullen, and E. cullibility.]"
+  pronunciation respelling="(gŭl)" language="en" script="Latn"
+  pronunciation respelling="(gŭld)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To deceive; to cheat; to mislead; to trick; to defraud." {
+      
+      example sentence="The rulgar, gulled into rebellion, armed." {
+        citation source="Dryden."
+      }
+      
+      example sentence="I’m not gulling him for the emperor's service." {
+        citation source="Coleridge."
+      }
     }
-
   }
-
-  phrase key="Gulling" {
-    definition "A cheating or cheat; trick; fraud. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A cheating or cheat; trick; fraud." {
+    }
+    
+    sense definition="One easily cheated; a dupe." {
+    }
   }
-
-  phrase key="Larus" {
-    definition "and allied genera. Note: Among the best known American species are the herring gull (), the great black-backed gull () the laughing gull (), and Bonaparte's gull (). The common European gull is"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One of many species of long-winged sea birds of the genus Larus and allied genera." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Gull teaser" {
-    definition "the jager; -- also applied to certain species of terns"
-  }
-
 }

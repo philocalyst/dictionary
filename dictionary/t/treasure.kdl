@@ -1,25 +1,40 @@
 dictionary-entry headword="Treasure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Treas\"ure" region="General American"
-
-  etymology "OE. tresor, tresour, F. tr['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="Wealth accumulated; especially, a stock, or store of money in reserve. This treasure hath fortune unto us given. --Chaucer" {
-    }
-
-    sense definition="A great quantity of anything collected for future use; abundance; plenty. We have treasures in the field, of wheat and of barley, and of oil and of honey. --Jer. xli. 8" {
-    }
-
-  }
-
+  
+  etymology "[OE. tresor, tresour, F. trésor, L. thesaurus, Gr. � a stone laid up, treasure, probably from the root of � to put, place. See Thesis, and cf. Thesaurus.]"
+  pronunciation respelling="Treas′ure" language="en" script="Latn"
+  pronunciation respelling="Treas′ure" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is very much valued. Ye shall be peculiar treasure unto me. --Ex. xix. 5. From thy wardrobe bring thy chiefest treasure. --Milton" {
+    
+    sense definition="Wealth accumulated; especially, a stock, or store of money in reserve." {
+      
+      example sentence="This treasure hath fortune unto us given." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="A great quantity of anything collected for future use; abundance; plenty." {
+      
+      example sentence="We have treasures in the field, of wheat and of barley, and of oil and of honey." {
+        citation source="Jer. xli. 8."
+      }
+    }
+    
+    sense definition="That which is very much valued." {
+      
+      example sentence="Ye shall be peculiar treasure unto me." {
+        citation source="Ex. xix. 5."
+      }
+      
+      example sentence="From thy wardrobe bring thy chiefest treasure." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Treasure city" {
-    definition "Treasure \\Treas\"ure\\, v. t. To collect and deposit, as money or other valuable things, for future use; to lay up; to hoard; usually with up; as, to treasure up gold"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To collect and deposit, as money or other valuable things, for future use; to lay up; to hoard; usually with up; as, to treasure up gold." {
+    }
   }
-
 }

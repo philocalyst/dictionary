@@ -1,24 +1,53 @@
 dictionary-entry headword="Retrieve" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*trieve\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="A seeking again; a discovery. --B. Jonson" {
+  
+  etymology "[OE. retreven, OF. retrover to find again, recover (il retroevee finds again), F. retrouver; pref. re- re- + OF. trover to find, F. trouver. See Trover.]"
+  pronunciation respelling="Re-trieve′" language="en" script="Latn"
+  pronunciation respelling="Re-trieve′" language="en" script="Latn"
+  pronunciation respelling="Re-trieve′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To find again; to recover; to regain; to restore from loss or injury; as, to retrieve one’s character; to retrieve independence." {
+      
+      example sentence="""
+With late repentance now they would retrieve
+ The bodies they forsook, and wish to live.
+""" {
+        citation source="Dryden"
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="The recovery of game once sprung; -- an old sporting term. [Obs.] --Nares. Retrieve \\Re*trieve\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [OE. retreven, OF. retrover to find again, recover (il retroevee finds again), F. retrouver; pref. re- re- + OF. trover to find, F. trouver. See" {
-      cross-reference type="related term" target="Retrieved"
-      cross-reference type="related term" target="Retrieving"
+    
+    sense definition="To recall; to bring back." {
+      
+      example sentence="To retrieve them from their cold, trivial conceits." {
+        citation source="Berkeley."
+      }
     }
-
+    
+    sense definition="To remedy the evil consequence of, to repair, as a loss or damadge." {
+      
+      example sentence="Accept my sorrow, and retrieve my fall." {
+        citation source="Prior."
+      }
+      
+      example sentence="There is much to be done . . . and much to be retrieved." {
+        citation source="Burke."
+      }
+    }
   }
-
-  phrase key="Trover" {
-    definition "To find again; to recover; to regain; to restore from loss or injury; as, to retrieve one's character; to retrieve independence. With late repentance now they would retrieve The bodies they forsook, and wish to live. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To discover and bring in game that has been killed or wounded; as, a dog naturally inclined to retrieve." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A seeking again; a discovery." {
+    }
+    
+    sense definition="The recovery of game once sprung; – an old sporting term." {
+    }
+  }
 }

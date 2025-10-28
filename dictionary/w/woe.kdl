@@ -1,21 +1,54 @@
 dictionary-entry headword="Woe" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wo, wa, woo, AS. w[=a"
-
+  
+  etymology "[OE. wo, wa, woo, AS. wā, interj.; akin to D. wee, OS. & OHG. wē, G. weh, Icel. vei, Dan. vee, Sw. ve, Goth. wai; cf. L. vae, Gr. �. √128. Cf. Wail.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Grief; sorrow; misery; heavy calamity. Thus saying, from her side the fatal key, Sad instrument of all our woe, she took. --Milton. [They] weep each other's woe. --Pope" {
+    
+    sense definition="Grief; sorrow; misery; heavy calamity." {
+      
+      example sentence="""
+Thus saying, from her side the fatal key,
+ Sad instrument of all our woe, she took.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="[They] weep each other’s woe." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="A curse; a malediction." {
+      
+      example sentence="Can there be a woe or curse in all the stores of vengeance equal to the malignity of such a practice?" {
+        citation source="South."
+      }
+      
+      example sentence="O! woe were us alive [i.e., in life]." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Woe unto him that striveth with his Maker!" {
+        citation source="Isa. xlv. 9."
+      }
+    }
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="A curse; a malediction. Can there be a woe or curse in all the stores of vengeance equal to the malignity of such a practice? --South. Note: Woe is used in denunciation, and in exclamations of sorrow. --Isa. vi. 5. O! woe were us alive [i.e., in life]. --Chaucer. Woe unto him that striveth with his Maker! --Isa. xlv. 9" {
-      example "Woe is me! for I am undone."
+    
+    sense definition="Woeful; sorrowful." {
+      
+      example sentence="His clerk was woe to do that deed." {
+        citation source="Robert of Brunne."
+      }
+      
+      example sentence="Woe was this knight and sorrowfully he sighed." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="And looking up he waxed wondrous woe." {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="Woe worth" {
-    definition "Woe be to. See , v. i. Woe worth the chase, woe worth the day, That costs thy life, my gallant gray! --Sir W. Scott. Woe \\Woe\\, a. Woeful; sorrowful. His clerk was woe to do that deed. --Robert of Brunne. Woe was this knight and sorrowfully he sighed. --Chaucer. And looking up he waxed wondrous woe. --Spenser"
-  }
-
 }

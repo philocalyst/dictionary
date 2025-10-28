@@ -1,14 +1,30 @@
 dictionary-entry headword="Quaff" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Quaff , v. i. To drink largely or luxuriously. Twelve days the gods their solemn revels keep, And quaff with blameless Ethiops in the deep. --Dryden. Quaff \\Quaff\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Quaffed"
+  
+  etymology "[For quach, fr. Gael. & Ir. cuach a drinking cup; cf. L. caucus a drinking vessel. Cf. Quaigh.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To drink with relish; to drink copiously of; to swallow in large draughts." {
+      
+      example sentence="""
+They eat, they drink, and in communion sweet
+ Quaff immortality and joy.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Quaffing" {
-    definition "] To drink with relish; to drink copiously of; to swallow in large draughts. --Shak. They eat, they drink, and in communion sweet Quaff immortality and joy. --Milton"
-    example "Quaffed off the muscadel."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To drink largely or luxuriously." {
+      
+      example sentence="""
+Twelve days the gods their solemn revels keep,
+ And quaff with blameless Ethiops in the deep.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
 }

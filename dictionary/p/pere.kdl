@@ -1,11 +1,19 @@
 dictionary-entry headword="Pere" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="P[`e]re" region="General American"
-
+  
+  etymology "[F., fr. L. pater. See Father.]"
+  pronunciation respelling="(pēr)" language="en" script="Latn"
+  pronunciation respelling="(pâr)" language="en" script="Latn"
+  pronunciation respelling="Père " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pere (pr), n. [F., fr. L. pater. See .] Father; -- often used after French proper names to distinguish a father from his son; as, Dumas p[`e]re. Pere \\Pere\\, n. A peer. [Obs.] --Chaucer" {
-      cross-reference type="related term" target="Father"
+    
+    sense definition="A peer." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Father; – often used after French proper names to distinguish a father from his son; as, Dumas père." {
+    }
+  }
 }

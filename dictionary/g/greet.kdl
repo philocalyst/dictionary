@@ -1,18 +1,59 @@
 dictionary-entry headword="Greet" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OE. greten, AS. grǣtan, grētan; akin to Icel. grāta, Sw. gråta, Dan. græde, Goth. grēctan; cf. Skr. hrād to sound, roar. √50.]"
+  pronunciation respelling="(grēt)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Greet , a. Great. --Chaucer. Greet \\Greet\\, v. i. [OE. greten, AS. gr[=ae]tan, gr[=e]tan; akin to Icel. gr[=a]ta, Sw. gr[*a]ta, Dan. gr[ae]de, Goth. gr[=e]ctan; cf. Skr. hr[=a]d to sound, roar. [root]50.] To weep; to cry; to lament. [Obs. or Scot.] [Written also" {
+    
+    sense definition="Great." {
     }
-
   }
-
-  phrase key="greit" {
-    definition "] --Spenser. Greet \\Greet\\, n. Mourning. --Spenser. Greet \\Greet\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To weep; to cry; to lament." {
+    }
   }
-
-  phrase key="Greeting" {
-    definition "To address with salutations or expressions of kind wishes; to salute; to hail; to welcome; to accost with friendship; to pay respects or compliments to, either personally or through the intervention of another, or by writing or token. My lord, the mayor of London comes to greet you. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Mourning." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To address with salutations or expressions of kind wishes; to salute; to hail; to welcome; to accost with friendship; to pay respects or compliments to, either personally or through the intervention of another, or by writing or token." {
+      
+      example sentence="My lord, the mayor of London comes to greet you." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To come upon, or meet, as with something that makes the heart glad." {
+      
+      example sentence="In vain the spring my senses greets." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To accost; to address." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To meet and give salutations." {
+      
+      example sentence="There greet in silence, as the dead are wont, And sleep in peace." {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Greeting." {
+    }
+  }
 }

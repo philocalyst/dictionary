@@ -1,51 +1,50 @@
 dictionary-entry headword="Fang" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="To catch; to seize, as with the teeth; to lay hold of; to gripe; to clutch. [Obs.] --Shak. He's in the law's clutches; you see he's fanged. --J. Webster" {
-    }
-
-    sense definition="To enable to catch or tear; to furnish with fangs. --Philips. Fang \\Fang\\, n. [From , v. t.; cf. AS. fang a taking, booty, G. fang.]" {
-      example "Chariots fanged with scythes."
-      cross-reference type="related term" target="Fang"
-    }
-
-    sense definition="Any shoot or other thing by which hold is taken. The protuberant fangs of the yucca. --Evelyn" {
-    }
-
-  }
-
+  
+  etymology "[OE. fangen, fongen, fon (g orig. only in p. p. and imp. tense), AS. fōn; akin to D. vangen, OHG. fāhan, G. fahen, fangen, Icel. fā, Sw. få, fånga, Dan. fange, faae, Goth. fahan, and prob. to E. fair, peace, pact. Cf. Fair, adjective]"
+  pronunciation respelling="(făng)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="(Zo[\"o]l.) The tusk of an animal, by which the prey is seized and held or torn; a long pointed tooth; esp., one of the usually erectile, venomous teeth of serpents. Also, one of the falcers of a spider. Since I am a dog, beware my fangs. --Shak" {
+    
+    sense definition="To catch; to seize, as with the teeth; to lay hold of; to gripe; to clutch." {
+      
+      example sentence="He’s in the law's clutches; you see he's fanged." {
+        citation source="J. Webster."
+      }
     }
-
-    sense definition="The root, or one of the branches of the root, of a tooth. See" {
-      label type="domain" value="Anat"
-      cross-reference type="related term" target="Tooth"
+    
+    sense definition="To enable to catch or tear; to furnish with fangs." {
     }
-
-    sense definition="A niche in the side of an adit or shaft, for an air course. --Knight" {
-      label type="domain" value="Mining"
-    }
-
-    sense definition="A projecting tooth or prong, as in a part of a lock, or the plate of a belt clamp, or the end of a tool, as a chisel, where it enters the handle" {
-      label type="domain" value="Mech"
-    }
-
-    sense definition="The valve of a pump box. (b) A bend or loop of a rope" {
-      label type="domain" value="Nautical"
-    }
-
   }
-
-  phrase key="In a fang" {
-    definition "fast entangled"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The tusk of an animal, by which the prey is seized and held or torn; a long pointed tooth; esp., one of the usually erectile, venomous teeth of serpents. Also, one of the falcers of a spider." {
+      
+      example sentence="Since I am a dog, beware my fangs." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Any shoot or other thing by which hold is taken." {
+      
+      example sentence="The protuberant fangs of the yucca." {
+        citation source="Evelyn."
+      }
+    }
+    
+    sense definition="The root, or one of the branches of the root, of a tooth. See Tooth." {
+    }
+    
+    sense definition="A niche in the side of an adit or shaft, for an air course." {
+    }
+    
+    sense definition="A projecting tooth or prong, as in a part of a lock, or the plate of a belt clamp, or the end of a tool, as a chisel, where it enters the handle." {
+    }
+    
+    sense definition="The valve of a pump box." {
+    }
+    
+    sense definition="A bend or loop of a rope." {
+    }
   }
-
-  phrase key="To lose the fang" {
-    definition "said of a pump when the water has gone out; hence:"
-  }
-
-  phrase key="To fang a pump" {
-    definition "to supply it with the water necessary to make it operate"
-  }
-
 }

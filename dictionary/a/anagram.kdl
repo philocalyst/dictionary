@@ -1,12 +1,23 @@
 dictionary-entry headword="Anagram" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="An\"a*gram" region="General American"
-
-  etymology "F. anagramme, LL. anagramma, fr. Gr. ? back, again + ? to write. See {Graphic}."
-
-  part-of-speech pos="verb" {
-    sense definition="Anagram , v. t. To anagrammatize. Some of these anagramed his name, Benlowes, into Benevolus. --Warburton. Anagram \\An\"a*gram\\, n. Literally, the letters of a word read backwards, but in its usual wider sense, the change or one word or phrase into another by the transposition of its letters. Thus Galenus becomes angelus; William Noy (attorney-general to Charles I., and a laborious man) may be turned into I moyl in law" {
+  
+  etymology "[F. anagramme, LL. anagramma, fr. Gr. ἀνά back, again + γράφειν to write. See Graphic.]"
+  pronunciation respelling="(ăn′ȧ-grăm)" language="en" script="Latn"
+  pronunciation respelling="An′a-gram " language="en" script="Latn"
+  pronunciation respelling="An′a-gram" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Literally, the letters of a word read backwards, but in its usual wider sense, the change of one word or phrase into another by the transposition of its letters. Thus Galenus becomes angelus; William Noy (attorney-general to Charles I., and a laborious man) may be turned into I moyl in law." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To anagrammatize." {
+      
+      example sentence="Some of these anagramed his name, Benlowes, into Benevolus." {
+        citation source="Warburton."
+      }
+    }
+  }
 }

@@ -1,14 +1,21 @@
-dictionary-entry headword="Bust" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A piece of sculpture representing the upper part of the human figure, including the head, shoulders, and breast. Ambition sighed: she found it vain to trust The faithless column, and the crumbling bust. --Pope" {
-    }
-
-  }
-
+dictionary-entry headword="bust" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. buste, fr. It. busto; cf. LL. busta, bustula, box, of the same origin as E. box a case; cf., for the change of meaning, E. chest. See Bushel.]"
+  pronunciation respelling="(bŭst)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The portion of the human figure included between the head and waist, whether in statuary or in the person; the chest or thorax; the upper part of the trunk of the body" {
+    
+    sense definition="A piece of sculpture representing the upper part of the human figure, including the head, shoulders, and breast." {
+      
+      example sentence="""
+Ambition sighed: she found it vain to trust
+ The faithless column, and the crumbling bust.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="The portion of the human figure included between the head and waist, whether in statuary or in the person; the chest or thorax; the upper part of the trunk of the body." {
+    }
   }
-
 }

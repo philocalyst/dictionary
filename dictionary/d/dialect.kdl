@@ -1,19 +1,31 @@
 dictionary-entry headword="Dialect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di\"a*lect" region="General American"
-
-  etymology "F. dialecte, L. dialectus, fr. Gr. ?, fr. ? to converse, discourse. See {Dialogue}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Means or mode of expressing thoughts; language; tongue; form of speech. This book is writ in such a dialect As may the minds of listless men affect. Bunyan. The universal dialect of the world. --South" {
+  
+  etymology "[F. dialecte, L. dialectus, fr. Gr. διάλεκτος, fr. διαλέγομαι to converse, discourse. See Dialogue.]"
+  pronunciation respelling="Di′a-lect" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Means or mode of expressing thoughts; language; tongue; form of speech." {
+      
+      example sentence="""
+This book is writ in such a dialect
+ As may the minds of listless men affect.
+ Bunyan.
+ The universal dialect of the world.
+""" {
+        citation source="South."
+      }
     }
-
-    sense definition="The form of speech of a limited region or people, as distinguished from ether forms nearly related to it; a variety or subdivision of a language; speech characterized by local peculiarities or specific circumstances; as, the Ionic and Attic were dialects of Greece; the Yorkshire dialect; the dialect of the learned. In the midst of this Babel of dialects there suddenly appeared a standard English language. --Earle. [Charles V.] could address his subjects from every quarter in their native dialect. --Prescott. Syn: Language; idiom; tongue; speech; phraseology. See" {
+    
+    sense definition="The form of speech of a limited region or people, as distinguished from ether forms nearly related to it; a variety or subdivision of a language; speech characterized by local peculiarities or specific circumstances; as, the Ionic and Attic were dialects of Greece; the Yorkshire dialect; the dialect of the learned." {
+      
+      example sentence="In the midst of this Babel of dialects there suddenly appeared a standard English language." {
+        citation source="Earle."
+      }
+      
+      example sentence="[Charles V.] could address his subjects from every quarter in their native dialect." {
+        citation source="Prescott."
+      }
     }
-
   }
-
-  phrase key="Language" {
-    definition "and"
-  }
-
 }

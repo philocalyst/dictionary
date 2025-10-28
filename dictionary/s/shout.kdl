@@ -1,14 +1,47 @@
 dictionary-entry headword="Shout" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Shouted}; p. pr. & vb. n. {Shouting}."
-
-  part-of-speech pos="verb" {
-    sense definition="Shout (shout), v. i. [OE. shouten, of unknown origin; perhaps akin to shoot; cf. Icel. sk[=u]ta, sk[=u]ti, a taunt.] To utter a sudden and loud outcry, as in joy, triumph, or exultation, or to attract attention, to animate soldiers, etc. Shouting of the men and women eke. --Chaucer. They shouted thrice: what was the last cry for? --Shak" {
+  
+  etymology "[OE. shouten, of unknown origin; perhaps akin to shoot; cf. Icel. skūta, skūti, a taunt.]"
+  pronunciation respelling="(shout)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To utter a sudden and loud outcry, as in joy, triumph, or exultation, or to attract attention, to animate soldiers, etc." {
+      
+      example sentence="Shouting of the men and women eke." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="They shouted thrice: what was the last cry for?" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To entertain with refreshments or the like gratuitously; to treat." {
+    }
   }
-
-  phrase key="To shout at" {
-    definition "To utter with a shout; to cry; -- sometimes with out; as, to shout, or to shout out, a man's name"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter with a shout; to cry; – sometimes with out; as, to shout, or to shout out, a man’s name." {
+    }
+    
+    sense definition="To treat with shouts or clamor." {
+    }
+    
+    sense definition="To treat (one) to something; also, to give (something) by way of treating." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A loud burst of voice or voices; a vehement and sudden outcry, especially of a multitudes expressing joy, triumph, exultation, or animated courage." {
+      
+      example sentence="The Rhodians, seeing the enemy turn their backs, gave a great shout in derision." {
+        citation source="Knolles."
+      }
+    }
+    
+    sense definition="A gratuitous entertainment, with refreshments or the like; a treat." {
+    }
+  }
 }

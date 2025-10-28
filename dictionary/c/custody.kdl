@@ -1,14 +1,34 @@
 dictionary-entry headword="Custody" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cus\"to*dy" region="General American"
-
+  
+  etymology "[L. custodia, fr. custos guard; prob. akin to Gr. ������ to hide, and E. hide. Seee Hide to cover.]"
+  pronunciation respelling="(k?s′t?-d?)" language="en" script="Latn"
+  pronunciation respelling="Cus′to-dy " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Custody (k?s\"t?-d?), n. [L. custodia, fr. custos guard; prob. akin to Gr. ?????? to hide, and E. hide. See" {
+    
+    sense definition="A keeping or guarding; care, watch, inspection, for keeping, preservation, or security." {
+      
+      example sentence="A fleet of thirty ships for the custody of the narrow seas." {
+        citation source="Bacon."
+      }
     }
-
+    
+    sense definition="Judicial or penal safe-keeping." {
+      
+      example sentence="Jailer, take him to thy custody." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="State of being guarded and watched to prevent escape; restraint of liberty; confinement; imprisonment." {
+      
+      example sentence="""
+What pease will be given
+ To us enslaved, but custody severe,
+ And stripes and arbitrary punishment?
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Hide" {
-    definition "A keeping or guarding; care, watch, inspection, for keeping, preservation, or security. A fleet of thirty ships for the custody of the narrow seas. --Bacon"
-  }
-
 }

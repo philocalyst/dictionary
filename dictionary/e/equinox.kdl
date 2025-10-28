@@ -1,20 +1,22 @@
 dictionary-entry headword="Equinox" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E\"qui*nox" region="General American"
-
-  etymology "OE. equinoxium, equenoxium, L. aequinoctium; aequus equal + nox, noctis, night: cf. F. ['e"
-
+  
+  etymology "[OE. equinoxium, equenoxium, L. aequinoctium; aequus equal + nox, noctis, night: cf. F. équinoxe. See Equal, and Night.]"
+  pronunciation respelling="E′qui-nox" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The time when the sun enters one of the equinoctial points, that is, about March 21 and September 22. See" {
+    
+    sense definition="The time when the sun enters one of the equinoctial points, that is, about March 21 and September 22. See Autumnal equinox, Vernal equinox, under Autumnal and Vernal." {
+      
+      example sentence="""
+When descends on the Atlantic
+ The gigantic
+ Stormwind of the equinox.
+""" {
+        citation source="Longfellow."
+      }
     }
-
+    
+    sense definition="Equinoctial wind or storm." {
+    }
   }
-
-  phrase key="Autumnal equinox" {
-    definition "under and"
-  }
-
-  phrase key="Vernal" {
-    definition "Equinoctial wind or storm. --Dryden"
-  }
-
 }

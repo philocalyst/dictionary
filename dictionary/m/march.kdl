@@ -1,40 +1,100 @@
 dictionary-entry headword="March" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pen\"ny*wort`" region="General American"
-
+  
+  etymology "[L. Martius mensis Mars’month fr. Martius belonging to Mars, the god of war: cf. F. mars. Cf. Martial.]"
+  pronunciation respelling="(märch)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pennywort , n. A European trailing herb () with roundish, reniform leaves. It is often cultivated in hanging baskets" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Linaria Cymbalaria"
+    
+    sense definition="The third month of the year, containing thirty-one days." {
+      
+      example sentence="""
+The stormy March is come at last,
+ With wind, and cloud, and changing skies.
+""" {
+        citation source="Bryant."
+      }
     }
-
   }
-
-  phrase key="March" {
-    definition "or , . See under . March \\March\\, n. 106. Cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A territorial border or frontier; a region adjacent to a boundary line; a confine; – used chiefly in the plural, and in English history applied especially to the border land on the frontiers between England and Scotland, and England and Wales." {
+      
+      example sentence="Geneva is situated in the marches of several dominions – France, Savoy, and Switzerland." {
+        citation source="Fuller."
+      }
+      
+      example sentence="Lords of waste marches, kings of desolate isles." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Marquis" {
-    definition "] A territorial border or frontier; a region adjacent to a boundary line; a confine; -- used chiefly in the plural, and in English history applied especially to the border land on the frontiers between England and Scotland, and England and Wales. Geneva is situated in the marches of several dominions -- France, Savoy, and Switzerland. --Fuller. Lords of waste marches, kings of desolate isles. --Tennyson. March \\March\\, n. [L. Martius mensis Mars'month fr. Martius belonging to Mars, the god of war: cf. F. mars. Cf"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To border; to be contiguous; to lie side by side." {
+      
+      example sentence="""
+That was in a strange land
+ Which marcheth upon Chimerie.
+""" {
+        citation source="Gower."
+      }
+    }
   }
-
-  phrase key="Martial" {
-    definition "] The third month of the year, containing thirty-one days. The stormy March is come at last, With wind, and cloud, and changing skies. --Bryant"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move with regular steps, as a soldier; to walk in a grave, deliberate, or stately manner; to advance steadily." {
+    }
+    
+    sense definition="To proceed by walking in a body or in military order; as, the German army marched into France." {
+    }
   }
-
-  phrase key="As mad as a March Hare" {
-    definition "an old English Saying derived from the fact that March is the rutting time of hares, when they are excitable and violent. --Wright. March \\March\\, v. i. To border; to be contiguous; to lie side by side. [Obs.] That was in a strange land Which marcheth upon Chimerie. --Gower"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to move with regular steps in the manner of a soldier; to cause to move in military array, or in a body, as troops; to cause to advance in a steady, regular, or stately manner; to cause to go by peremptory command, or by force." {
+      
+      example sentence="March them again in fair array." {
+        citation source="Prior."
+      }
+    }
   }
-
-  phrase key="To march with" {
-    definition "to have the same boundary for a greater or less distance; -- said of an estate. March \\March\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of marching; a movement of soldiers from one stopping place to another; military progress; advance of troops." {
+      
+      example sentence="These troops came to the army harassed with a long and wearisome march." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="Hence: Measured and regular advance or movement, like that of soldiers moving in order; stately or deliberate walk; steady onward movement; as, the march of time." {
+      
+      example sentence="""
+With solemn march
+ Goes slow and stately by them.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="This happens merely because men will not bide their time, but will insist on precipitating the march of affairs." {
+        citation source="Buckle."
+      }
+    }
+    
+    sense definition="The distance passed over in marching; as, an hour's march; a march of twenty miles." {
+    }
+    
+    sense definition="A piece of music designed or fitted to accompany and guide the movement of troops; a piece of music in the march form." {
+      
+      example sentence="The drums presently striking up a march." {
+        citation source="Knolles."
+      }
+      
+      label type="domain" value="Card Playing"
+    }
   }
-
-  phrase key="Marching" {
-    definition "To move with regular steps, as a soldier; to walk in a grave, deliberate, or stately manner; to advance steadily. --Shak"
-  }
-
-  phrase key="To make a march" {
-    definition "to take all the tricks of a hand, in the game of euchre"
-  }
-
 }

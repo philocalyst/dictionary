@@ -1,13 +1,24 @@
 dictionary-entry headword="Relume" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*lume\"" region="General American"
-
-  etymology "imp. & p. p. {Relumed} (-l?md\"); p. pr. & vb. n. {Reluming}."
-
-  part-of-speech pos="verb" {
-    sense definition="Relume (r?-l?m\"), v. t. [OF. relumer (cf. F. rallumer), L. reluminare; pref. re- re- + luminare to light. Cf. .] To rekindle; to light again. Relumed her ancient light, not kindled new. --Pope. I know not where is that Promethean heat That can thy light relume. --Shak" {
-      cross-reference type="related term" target="Reillume"
+  
+  etymology "[OF. relumer (cf. F. rallumer), L. reluminare; pref. re- re- + luminare to light. Cf. Reillume.]"
+  pronunciation respelling="(r?-l?m′)" language="en" script="Latn"
+  pronunciation respelling="(-l?md′)" language="en" script="Latn"
+  pronunciation respelling="Re-lume′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To rekindle; to light again." {
+      
+      example sentence="Relumed her ancient light, not kindled new." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+I know not where is that Promethean heat
+ That can thy light relume.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

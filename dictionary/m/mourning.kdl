@@ -1,31 +1,37 @@
 dictionary-entry headword="Mourning" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mourn" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Mourn , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Mourned"
+  
+  etymology "[AS. murnung.]"
+  pronunciation respelling="Mourn′ing" language="en" script="Latn"
+  pronunciation respelling="Mourn′ing" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of sorrowing or expressing grief; lamentation; sorrow." {
     }
-
+    
+    sense definition="Garb, drapery, or emblems indicative of grief, esp. clothing or a badge of somber black." {
+      
+      example sentence="""
+The houses to their tops with black were spread,
+ And ev’n the pavements were with mourning hid.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Mourning" {
-    definition "To express or to feel grief or sorrow; to grieve; to be sorrowful; to lament; to be in a state of grief or sadness. Abraham came to mourn for Sarah, and to weep for her. --Gen. xxiii"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Grieving; sorrowing; lamenting." {
+    }
+    
+    sense definition="Employed to express sorrow or grief; worn or used as appropriate to the condition of one bereaved or sorrowing; as, mourning garments; a mourning ring; a mourning pin, and the like." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Deep mourning" {
-    definition "Grieving; sorrowing; lamenting"
-  }
-
-  phrase key="Mourning bride" {
-    definition "a garden flower () with dark purple or crimson flowers in flattened heads"
-  }
-
-  phrase key="Mourning dove" {
-    definition "a wild dove () found throughout the United States; -- so named from its plaintive note. Called also . See Illust. under"
-  }
-
-  phrase key="Mourning warbler" {
-    definition "an American ground warbler (). The male has the head, neck, and chest, deep ash-gray, mixed with black on the throat and chest; other lower parts are pure yellow"
-  }
-
 }

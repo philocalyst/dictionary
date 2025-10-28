@@ -1,18 +1,48 @@
 dictionary-entry headword="Request" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*quest\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Request (r?-kw?st\"), v. t. [imp. & p. p" {
+  
+  etymology "[OE. requeste, OF. requeste, F. requête, LL. requesta, for requisita, fr. L. requirere, requisitum, to seek again, ask for. See Require, and cf. Quest.]"
+  pronunciation respelling="(rē̍-kwĕst′)" language="en" script="Latn"
+  pronunciation respelling="(r?-kw?st′)" language="en" script="Latn"
+  pronunciation respelling="Re-quest′ " language="en" script="Latn"
+  pronunciation respelling="Re-quest′ " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of asking for anything desired; expression of desire or demand; solicitation; prayer; petition; entreaty." {
+      
+      example sentence="I will marry her, sir, at your request." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="That which is asked for or requested." {
+      
+      example sentence="I will both hear and grant you your requests." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A state of being desired or held in such estimation as to be sought after or asked for; demand." {
+      
+      example sentence="Knowledge and fame were in as great request as wealth among us now." {
+        citation source="Sir W. Temple."
+      }
+    }
   }
-
-  phrase key="Requested" {
-    definition "To ask for (something); to express desire ffor; to solicit; as, to request his presence, or a favor"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To ask for (something); to express desire ffor; to solicit; as, to request his presence, or a favor." {
+    }
+    
+    sense definition="To address with a request; to ask." {
+      
+      example sentence="""
+I request you
+ To give my poor host freedom.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Court of Requests" {
-    definition "A local tribunal, sometimes called , founded by act of Parliament to facilitate the recovery of small debts from any inhabitant or trader in the district defined by the act; -- now mostly abolished. (b) A court of equity for the relief of such persons as addressed the sovereign by supplication; -- now abolished. It was inferior to the Court of Chancery. --Brande & C. Syn: Asking; solicitation; petition; prayer; supplication; entreaty; suit"
-  }
-
 }

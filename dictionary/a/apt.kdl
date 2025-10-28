@@ -1,25 +1,65 @@
 dictionary-entry headword="Apt" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. apte, L. aptus, fr. obsolete apere to fasten, to join, to fit, akin to apisci to reach, attain: cf. Gr. ? to fasten, Skr. [=a"
-
+  
+  etymology "[F. apte, L. aptus, fr. obsolete apere to fasten, to join, to fit, akin to apisci to reach, attain: cf. Gr. � to fasten, Skr. āpta fit, fr. āp to reach attain.]"
+  pronunciation respelling="(ăpt)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Fit or fitted; suited; suitable; appropriate. They have always apt instruments. --Burke. A river . . . apt to be forded by a lamb. --Jer. Taylor" {
+    
+    sense definition="Fit or fitted; suited; suitable; appropriate." {
+      
+      example sentence="They have always apt instruments." {
+        citation source="Burke."
+      }
+      
+      example sentence="A river . . . apt to be forded by a lamb." {
+        citation source="Jer. Taylor."
+      }
     }
-
-    sense definition="Having an habitual tendency; habitually liable or likely; -- used of things. My vines and peaches . . . were apt to have a soot or smuttiness upon their leaves and fruit. --Temple. This tree, if unprotected, is apt to be stripped of the leaves by a leaf-cutting ant. --Lubbock" {
+    
+    sense definition="Having an habitual tendency; habitually liable or likely; – used of things." {
+      
+      example sentence="My vines and peaches . . . were apt to have a soot or smuttiness upon their leaves and fruit." {
+        citation source="Temple."
+      }
+      
+      example sentence="This tree, if unprotected, is apt to be stripped of the leaves by a leaf-cutting ant." {
+        citation source="Lubbock."
+      }
     }
-
-    sense definition="Ready; especially fitted or qualified (to do something); quick to learn; prompt; expert; as, a pupil apt to learn; an apt scholar. --Johnson. Live a thousand years, I shall not find myself so apt to die. --Shak. I find thee apt . . . Now, Hamlet, hear. --Shak. Syn: Fit; meet; suitable; qualified; inclined; disposed; liable; ready; quick; prompt. Apt \\Apt\\, v. t. [L. aptare. See .] To fit; to suit; to adapt. [Obs.] --B. Jonson. That our speech be apted to edification. --Jer. Taylor" {
-      example "An apt wit."
-      example "To apt their places."
-      cross-reference type="related term" target="Aptate"
+    
+    sense definition="Inclined; disposed customarily; given; ready; – used of persons." {
+      
+      example sentence="Apter to give than thou wit be to ask." {
+        citation source="Beau. & Fl."
+      }
+      
+      example sentence="That lofty pity with which prosperous folk are apt to remember their grandfathers." {
+        citation source="F. Harrison."
+      }
     }
-
+    
+    sense definition="Ready; especially fitted or qualified (to do something); quick to learn; prompt; expert; as, a pupil apt to learn; an apt scholar." {
+      
+      example sentence="""
+Live a thousand years,
+ I shall not find myself so apt to die.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="I find thee apt . . . Now, Hamlet, hear." {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Inclined; disposed customarily; given; ready; -- used of persons. Apter to give than thou wit be to ask. --Beau. & Fl. That lofty pity with which prosperous folk are apt to remember their grandfathers. --F. Harrison" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To fit; to suit; to adapt." {
+      
+      example sentence="That our speech be apted to edification." {
+        citation source="Jer. Taylor."
+      }
     }
-
   }
-
 }

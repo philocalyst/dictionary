@@ -1,71 +1,93 @@
 dictionary-entry headword="Warrant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="War\"rant" region="General American"
-
-  etymology "OE. warant, OF. warant a warrant, a defender, protector, F. garant, originally a p. pr. pf German origin, fr. OHG. wer[=e"
-
-  part-of-speech pos="adjective" {
-    sense definition="That which warrants or authorizes; a commission giving authority, or justifying the doing of anything; an act, instrument, or obligation, by which one person authorizes another to do something which he has not otherwise a right to do; an act or instrument investing one with a right or authority, and thus securing him from loss or damage; commission; authority. Specifically: A writing which authorizes a person to receive money or other thing. (b) A precept issued by a magistrate authorizing an officer to make an arrest, a seizure, or a search, or do other acts incident to the administration of justice. (c) (Mil. & Nav.) An official certificate of appointment issued to an officer of lower rank than a commissioned officer. See , below" {
-      cross-reference type="related term" target="Warrant officer"
-    }
-
-    sense definition="That which attests or proves; a voucher" {
-    }
-
-    sense definition="A substitute; a proxy; an agent. [Obs.] And will have no attorney but myself. --Shak" {
-    }
-
-    sense definition="One who is legally appointed by another to transact any business for him; an attorney in fact. (b) A legal agent qualified to act for suitors and defendants in legal proceedings; an attorney at law. Note: An attorney is either public or private. A private attorney, or an attorney in fact, is a person appointed by another, by a letter or power of attorney, to transact any business for him out of court; but in a more extended sense, this class includes any agent employed in any business, or to do any act in pais, for another. A public attorney, or attorney at law, is a practitioner in a court of law, legally qualified to prosecute and defend actions in such court, on the retainer of clients. --Bouvier. -- The attorney at law answers to the procurator of the civilians, to the solicitor in chancery, and to the proctor in the ecclesiastical and admiralty courts, and all of these are comprehended under the more general term lawyer. In Great Britain and in some states of the United States, attorneys are distinguished from counselors in that the business of the former is to carry on the practical and formal parts of the suit. In many states of the United States however, no such distinction exists. In England, since 1873, attorneys at law are by statute called solicitors" {
-      label type="domain" value="Law"
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="That which vouches or insures for anything; guaranty; security. I give thee warrant of thy place. --Shak. His worth is warrant for his welcome hither. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OE. warant, OF. warant a warrant, a defender, protector, F. garant, originally a p. pr. of German origin, fr. OHG. werēn to grant, warrant, G. gewähren; akin to OFries. wera. Cf. Guarantee.]"
+  pronunciation respelling="War′rant" language="en" script="Latn"
+  pronunciation respelling="War′rant" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Right; legality; allowance. [Obs.] --Shak" {
+    
+    sense definition="That which warrants or authorizes; a commission giving authority, or justifying the doing of anything; an act, instrument, or obligation, by which one person authorizes another to do something which he has not otherwise a right to do; an act or instrument investing one with a right or authority, and thus securing him from loss or damage; commission; authority." {
     }
-
+    
+    sense definition="A writing which authorizes a person to receive money or other thing." {
+    }
+    
+    sense definition="A precept issued by a magistrate authorizing an officer to make an arrest, a seizure, or a search, or do other acts incident to the administration of justice." {
+    }
+    
+    sense definition="An official certificate of appointment issued to an officer of lower rank than a commissioned officer. See Warrant officer, below." {
+    }
+    
+    sense definition="That which vouches or insures for anything; guaranty; security." {
+      
+      example sentence="I give thee warrant of thy place." {
+        citation source="Shak."
+      }
+      
+      example sentence="His worth is warrant for his welcome hither." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="That which attests or proves; a voucher." {
+    }
+    
+    sense definition="Right; legality; allowance." {
+    }
   }
-
-  phrase key="Bench warrant" {
-    definition "See in the Vocabulary"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To make secure; to give assurance against harm; to guarantee safety to; to give authority or power to do, or forbear to do, anything by which the person authorized is secured, or saved harmless, from any loss or damage by his action." {
+      
+      example sentence="That show I first my body to warrant." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="I’ll warrant him from drowning." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+In a place
+ Less warranted than this, or less secure,
+ I can not be.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To support by authority or proof; to justify; to maintain; to sanction; as, reason warrants it." {
+      
+      example sentence="""
+True fortitude is seen in great exploits,
+ That justice warrants, and that wisdom guides.
+""" {
+        citation source="Addison."
+      }
+      
+      example sentence="How little while it is since he went forth out of his study, – chewing a Hebrew text of Scripture in his mouth, I warrant." {
+        citation source="Hawthorne."
+      }
+    }
+    
+    sense definition="To give a warrant or warranty to; to assure as if by giving a warrant to." {
+      
+      example sentence="[My neck is] as smooth as silk, I warrant ye." {
+        citation source="L' Estrange."
+      }
+    }
+    
+    sense definition="To secure to, as a grantee, an estate granted; to assure." {
+    }
+    
+    sense definition="To secure to, as a purchaser of goods, the title to the same; to indemnify against loss." {
+    }
   }
-
-  phrase key="Dock warrant" {
-    definition "a customhouse license or authority"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To assure, as a thing sold, to the purchaser; that is, to engage that the thing is what it appears, or is represented, to be, which implies a covenant to make good any defect or loss incurred by it." {
+    }
   }
-
-  phrase key="General warrant" {
-    definition "See under"
-  }
-
-  phrase key="Land warrant" {
-    definition "See under"
-  }
-
-  phrase key="Search warrant" {
-    definition "See under , n"
-  }
-
-  phrase key="Warrant of attorney" {
-    definition "written authority given by one person to another empowering him to transact business for him; specifically, written authority given by a client to his attorney to appear for him in court, and to suffer judgment to pass against him by confession in favor of some specified person. --Bouvier"
-  }
-
-  phrase key="Warrant officer" {
-    definition "a noncommissioned officer, as a sergeant, corporal, bandmaster, etc., in the army, or a quartermaster, gunner, boatswain, etc., in the navy"
-  }
-
-  phrase key="Warrant to sue and defend" {
-    definition "To make secure; to give assurance against harm; to guarantee safety to; to give authority or power to do, or forbear to do, anything by which the person authorized is secured, or saved harmless, from any loss or damage by his action. That show I first my body to warrant. --Chaucer. I'll warrant him from drowning. --Shak. In a place Less warranted than this, or less secure, I can not be. --Milton"
-  }
-
-  phrase key="A power" {
-    definition "or , , a written authority from one person empowering another to transact business for him"
-  }
-
 }

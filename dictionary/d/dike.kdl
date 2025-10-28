@@ -1,17 +1,50 @@
 dictionary-entry headword="Dike" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Dike , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Diked"
+  
+  etymology "[OE. dic, dike, diche, ditch, AS. dīc dike, ditch; akin to D. dijk dike, G. deich, and prob. teich pond, Icel. dīki dike, ditch, Dan. dige; perh. akin to Gr. τεῖχοσ (for θεῖχος) wall, and even E. dough; or perh. to Gr. τῖφοσ pool, marsh. Cf. Ditch.]"
+  pronunciation respelling="(dī)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A ditch; a channel for water made by digging." {
+      
+      example sentence="Little channels or dikes cut to every bed." {
+        citation source="Ray."
+      }
     }
-
+    
+    sense definition="An embankment to prevent inundations; a levee." {
+      
+      example sentence="""
+Dikes that the hands of the farmers had raised . . . 
+ Shut out the turbulent tides.
+""" {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="A wall of turf or stone." {
+    }
+    
+    sense definition="A wall-like mass of mineral matter, usually an intrusion of igneous rocks, filling up rents or fissures in the original strata." {
+    }
   }
-
-  phrase key="Diking" {
-    definition "] cian to dike. See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To surround or protect with a dike or dry bank; to secure with a bank." {
+    }
+    
+    sense definition="To drain by a dike or ditch." {
+    }
   }
-
-  phrase key="Dike" {
-    definition "To surround or protect with a dike or dry bank; to secure with a bank"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To work as a ditcher; to dig." {
+      
+      example sentence="He would thresh and thereto dike and delve." {
+        citation source="Chaucer."
+      }
+    }
   }
-
 }

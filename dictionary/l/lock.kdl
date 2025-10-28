@@ -1,58 +1,83 @@
 dictionary-entry headword="Lock" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. locc; akin to D. lok, G. locke, OHG. loc, Icel. lokkr, and perh. to Gr. ? to bend, twist."
-
+  
+  etymology "[AS. locc; akin to D. lok, G. locke, OHG. loc, Icel. lokkr, and perh. to Gr. � to bend, twist.]"
+  pronunciation respelling="(lŏk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Lock , n. A tuft of hair; a flock or small quantity of wool, hay, or other like substance; a tress or ringlet of hair. These gray locks, the pursuivants of death. --Shak. Lock \\Lock\\, n. [AS. loc inclosure, an inclosed place, the fastening of a door, fr. l[=u]can to lock, fasten; akin to OS. l[=u]kan (in comp.), D. luiken, OHG. l[=u]hhan, Icel. l?ka, Goth. l[=u]kan (in comp.); cf. Skr. ruj to break. Cf" {
+    
+    sense definition="A tuft of hair; a flock or small quantity of wool, hay, or other like substance; a tress or ringlet of hair." {
+      
+      example sentence="These gray locks, the pursuivants of death." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Locket" {
-    definition "Anything that fastens; specifically, a fastening, as for a door, a lid, a trunk, a drawer, and the like, in which a bolt is moved by a key so as to hold or to release the thing fastened"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Anything that fastens; specifically, a fastening, as for a door, a lid, a trunk, a drawer, and the like, in which a bolt is moved by a key so as to hold or to release the thing fastened." {
+    }
+    
+    sense definition="A fastening together or interlacing; a closing of one thing upon another; a state of being fixed or immovable." {
+      
+      example sentence="Albemarle Street closed by a lock of carriages." {
+        citation source="De Quincey."
+      }
+    }
+    
+    sense definition="A place from which egress is prevented, as by a lock." {
+    }
+    
+    sense definition="The barrier or works which confine the water of a stream or canal." {
+    }
+    
+    sense definition="An inclosure in a canal with gates at each end, used in raising or lowering boats as they pass from one level to another; – called also lift lock." {
+    }
+    
+    sense definition="That part or apparatus of a firearm by which the charge is exploded; as, a matchlock, flintlock, percussion lock, etc." {
+    }
+    
+    sense definition="A device for keeping a wheel from turning." {
+    }
+    
+    sense definition="A grapple in wrestling." {
+      
+      label type="domain" value="Canals"
+      
+      label type="domain" value="Arch."
+      
+      label type="domain" value="Masonry"
+    }
   }
-
-  phrase key="Detector lock" {
-    definition "a lock containing a contrivance for showing whether it as has been tampered with"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fasten with a lock, or as with a lock; to make fast; to prevent free movement of; as, to lock a door, a carriage wheel, a river, etc." {
+    }
+    
+    sense definition="To prevent ingress or access to, or exit from, by fastening the lock or locks of; – often with up; as, to lock or lock up, a house, jail, room, trunk. etc." {
+    }
+    
+    sense definition="To fasten in or out, or to make secure by means of, or as with, locks; to confine, or to shut in or out – often with up; as, to lock one’s self in a room; to lock up the prisoners; to lock up one's silver; to lock intruders out of the house; to lock money into a vault; to lock a child in one's arms; to lock a secret in one's breast." {
+    }
+    
+    sense definition="To link together; to clasp closely; as, to lock arms." {
+    }
+    
+    sense definition="To furnish with locks; also, to raise or lower (a boat) in a lock." {
+    }
+    
+    sense definition="To seize, as the sword arm of an antagonist, by turning the left arm around it, to disarm him." {
+    }
   }
-
-  phrase key="Lock bay" {
-    definition "the body of water in a lock chamber"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become fast, as by means of a lock or by interlacing; as, the door locks close." {
+      
+      example sentence="When it locked none might through it pass." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Lock chamber" {
-    definition "the inclosed space between the gates of a canal lock"
-  }
-
-  phrase key="Lock nut" {
-    definition "See , under"
-  }
-
-  phrase key="Lock plate" {
-    definition "a plate to which the mechanism of a gunlock is attached"
-  }
-
-  phrase key="Lock rail" {
-    definition "in ordinary paneled doors, the rail nearest the lock"
-  }
-
-  phrase key="Lock rand" {
-    definition "a range of bond stone. --Knight"
-  }
-
-  phrase key="Mortise lock" {
-    definition "a door lock inserted in a mortise"
-  }
-
-  phrase key="Rim lock" {
-    definition "a lock fastened to the face of a door, thus differing from a . Lock \\Lock\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Locking" {
-    definition "To fasten with a lock, or as with a lock; to make fast; to prevent free movement of; as, to lock a door, a carriage wheel, a river, etc"
-  }
-
-  phrase key="To lock into" {
-    definition "to fit or slide into; as, they lock into each other. --Boyle"
-  }
-
 }

@@ -1,21 +1,24 @@
 dictionary-entry headword="Hustings" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hus\"tings" region="General American"
-
-  etymology "OE. husting an assembly, coucil, AS. h?sting; of Scand. origin; cf. Icel. h?s?ing; h?s home + ?ing thing, assembly, meeting; akin to Dan. & Sw. ting, E. thing. See {House}, and {Thing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A court formerly held in several cities of England; specif., a court held in London, before the lord mayor, recorder, and sheriffs, to determine certain classes of suits for the recovery of lands within the city. In the progress of law reform this court has become unimportant. --Mozley & W" {
+  
+  etymology "[OE. husting an assembly, coucil, AS. h�sting; of Scand. origin; cf. Icel. h�s�ing; h�s home + �ing thing, assembly, meeting; akin to Dan. & Sw. ting, E. thing. See House, and Thing.]"
+  pronunciation respelling="Hus′tings" language="en" script="Latn"
+  
+  part-of-speech pos="plural noun" {
+    
+    sense definition="A court formerly held in several cities of England; specif., a court held in London, before the lord mayor, recorder, and sheriffs, to determine certain classes of suits for the recovery of lands within the city. In the progress of law reform this court has become unimportant." {
     }
-
+    
+    sense definition="Any one of the temporary courts held for the election of members of the British Parliament." {
+    }
+    
+    sense definition="The platform on which candidates for Parliament formerly stood in addressing the electors." {
+      
+      example sentence="""
+When the rotten hustings shake
+ In another month to his brazen lies.
+""" {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Any one of the temporary courts held for the election of members of the British Parliament" {
-    }
-
-    sense definition="The platform on which candidates for Parliament formerly stood in addressing the electors. [Eng.] When the rotten hustings shake In another month to his brazen lies. --Tennyson" {
-    }
-
-  }
-
 }

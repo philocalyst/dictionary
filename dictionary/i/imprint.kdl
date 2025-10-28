@@ -1,24 +1,39 @@
 dictionary-entry headword="Imprint" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*print\"" region="General American"
-
-  etymology "imp. & p. p. {Imptrinted}; p. pr. & vb. n. {Imprinting}."
-
-  part-of-speech pos="noun" {
-    sense definition="To impress; to mark by pressure; to indent; to stamp. And sees his num'rous herds imprint her sands. --Prior" {
+  
+  etymology "[OE. emprenten, F. empreint, p. p. of empreindre to imprint, fr. L. imprimere to impres, imprint. See 1st In-, Print, and cf. Impress.]"
+  pronunciation respelling="Im-print′" language="en" script="Latn"
+  pronunciation respelling="Im′print" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To impress; to mark by pressure; to indent; to stamp." {
+      
+      example sentence="And sees his num’rous herds imprint her sands." {
+        citation source="Prior."
+      }
     }
-
-    sense definition="To stamp or mark, as letters on paper, by means of type, plates, stamps, or the like; to print the mark (figures, letters, etc., upon something). Nature imprints upon whate'er we see, That has a heart and life in it, --Cowper" {
-      example "Be free."
+    
+    sense definition="To stamp or mark, as letters on paper, by means of type, plates, stamps, or the like; to print the mark (figures, letters, etc., upon something)." {
+      
+      example sentence="""
+Nature imprints upon whate'er we see,
+ That has a heart and life in it, “Be free.”
+""" {
+        citation source="Cowper."
+      }
     }
-
-    sense definition="To fix indelibly or permanently, as in the mind or memory; to impress. Ideas of those two different things distinctly imprinted on his mind. --Locke. Imprint \\Im\"print\\, n. [Cf. F. empreinte impress, stamp. See" {
+    
+    sense definition="To fix indelibly or permanently, as in the mind or memory; to impress." {
+      
+      example sentence="Ideas of those two different things distinctly imprinted on his mind." {
+        citation source="Locke."
+      }
     }
-
   }
-
-  phrase key="Imprint" {
-    definition "v. t.] Whatever is impressed or imprinted; the impress or mark left by something; specifically, the name of the printer or publisher (usually) with the time and place of issue, in the title-page of a book, or on any printed sheet. --Buckle"
-    example "That imprint of their hands."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Whatever is impressed or imprinted; the impress or mark left by something; specifically, the name of the printer or publisher (usually) with the time and place of issue, in the title-page of a book, or on any printed sheet." {
+    }
   }
-
 }

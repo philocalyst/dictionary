@@ -1,17 +1,27 @@
 dictionary-entry headword="Impersonal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*per\"son*al" region="General American"
-
-  etymology "L. impersonalis; pref. im- not + personalis personal: cf. F. impersonnel. See {Personal}."
-
-  part-of-speech pos="noun" {
-    sense definition="Impersonal , n. That which wants personality; specifically , an impersonal verb. Impersonal \\Im*per\"son*al\\, a. Not personal; not representing a person; not having personality. An almighty but impersonal power, called Fate. --Sir J. Stephen" {
-      label type="domain" value="Gram"
+  
+  etymology "[L. impersonalis; pref. im- not + personalis personal: cf. F. impersonnel. See Personal.]"
+  pronunciation respelling="Im-per′son-al" language="en" script="Latn"
+  pronunciation respelling="Im-per′son-al" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Not personal; not representing a person; not having personality." {
+      
+      example sentence="An almighty but impersonal power, called Fate." {
+        citation source="Sir J. Stephen."
+      }
+      
+      label type="domain" value="Gram."
     }
-
   }
-
-  phrase key="Impersonal verb" {
-    definition "a verb used with an indeterminate subject, commonly, in English, with the impersonal pronoun it; as, it rains; it snows; methinks (it seems to me). Many verbs which are not strictly impersonal are often used impersonally; as, it goes well with him"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which wants personality;" {
+    }
+    
+    sense definition="an impersonal verb." {
+    }
   }
-
 }

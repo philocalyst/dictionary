@@ -1,13 +1,74 @@
 dictionary-entry headword="Starve" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Starve , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Starved"
+  
+  etymology "[OE. sterven to die, AS. steorfan; akin to D. sterven, G. sterben, OHG. sterban, Icel. starf labor, toil.]"
+  pronunciation respelling="(stärv)" language="en" script="Latn"
+  pronunciation respelling="(stärvd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To die; to perish." {
+      
+      example sentence="""
+In hot coals he hath himself raked . . . 
+ Thus starved this worthy mighty Hercules.
+""" {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="To perish with hunger; to suffer extreme hunger or want; to be very indigent." {
+      
+      example sentence="Sometimes virtue starves, while vice is fed." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To perish or die with cold." {
+      
+      example sentence="Have I seen the naked starve for cold?" {
+        citation source="Sandys."
+      }
+      
+      example sentence="Starving with cold as well as hunger." {
+        citation source="W. Irving."
+      }
+    }
   }
-
-  phrase key="Starving" {
-    definition "To die; to perish. [Obs., except in the sense of perishing with cold or hunger.] --Lydgate. In hot coals he hath himself raked . . . Thus starved this worthy mighty Hercules. --Chaucer"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To destroy with cold." {
+      
+      example sentence="""
+From beds of raging fire, to starve in ice
+ Their soft ethereal warmth.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To kill with hunger; as, maliciously to starve a man is, in law, murder." {
+    }
+    
+    sense definition="To distress or subdue by famine; as, to starve a garrison into a surrender." {
+      
+      example sentence="Attalus endeavored to starve Italy by stopping their convoy of provisions from Africa." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="To destroy by want of any kind; as, to starve plants by depriving them of proper light and air." {
+    }
+    
+    sense definition="To deprive of force or vigor; to disable." {
+      
+      example sentence="The pens of historians, writing thereof, seemed starved for matter in an age so fruitful of memorable actions." {
+        citation source="Fuller."
+      }
+      
+      example sentence="The powers of their minds are starved by disuse." {
+        citation source="Locke."
+      }
+    }
   }
-
 }

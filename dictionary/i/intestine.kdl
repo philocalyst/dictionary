@@ -1,24 +1,57 @@
 dictionary-entry headword="Intestine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*tes\"tine" region="General American"
-
-  etymology "L. intestinum: cf. F. intestin. See {Intestine}, a."
-
-  part-of-speech pos="noun" {
-    sense definition="That part of the alimentary canal between the stomach and the anus. See Illust. of Digestive apparatus" {
-      label type="domain" value="Anat"
+  
+  etymology "[L. intestinus, fr. intus on the inside, within, fr. in in: cf. F. intestine. See In.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="In-tes′tine" language="en" script="Latn"
+  pronunciation respelling="In-tes′tine" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Internal; inward; – opposed to external." {
+      
+      example sentence="""
+Epilepsies, fierce catarrhs,
+ Intestine stone and ulcers.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="pl. The bowels; entrails; viscera" {
+    
+    sense definition="Internal with regard to a state or country; domestic; not foreign; – applied usually to that which is evil; as, intestine disorders, calamities, etc." {
+      
+      example sentence="""
+Hoping here to end
+ Intestine war in heaven, the arch foe subdued.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="An intestine struggle . . . between authority and liberty." {
+        citation source="Hume."
+      }
     }
-
+    
+    sense definition="Depending upon the internal constitution of a body or entity; subjective." {
+      
+      example sentence="Everything labors under an intestine necessity." {
+        citation source="Cudworth."
+      }
+    }
+    
+    sense definition="Shut up; inclosed." {
+    }
   }
-
-  phrase key="Large intestine" {
-    definition "(Human Anat. & Med.), the lower portion of the bowel, terminating at the anus. It is adapted for the retention of fecal matter, being shorter, broader, and less convoluted than the small intestine; it consists of three parts, the ccum, colon, and rectum"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That part of the alimentary canal between the stomach and the anus. See Illust. of Digestive apparatus." {
+    }
+    
+    sense definition="The bowels; entrails; viscera." {
+      
+      label type="domain" value="Human Anat. & Med."
+      
+      label type="domain" value="Human Anat. & Med."
+    }
   }
-
-  phrase key="Small intestine" {
-    definition "Internal; inward; -- opposed to . Epilepsies, fierce catarrhs, Intestine stone and ulcers. --Milton"
-  }
-
 }

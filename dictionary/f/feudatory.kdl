@@ -1,11 +1,24 @@
 dictionary-entry headword="Feudatory" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Feu\"da*to*ry" region="General American"
-
+  pronunciation respelling="Feu′da-to-ry" language="en" script="Latn"
+  pronunciation respelling="Feu′da-to-ry" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Feudatory , n.; pl. . A tenant or vassal who held his lands of a superior on condition of feudal service; the tenant of a feud or fief. The grantee . . . was styled the feudatory or vassal. --Blackstone. had for feudatories great princes. --J. H. Newman" {
-      cross-reference type="related term" target="Feudatories"
+    
+    sense definition="A tenant or vassal who held his lands of a superior on condition of feudal service; the tenant of a feud or fief." {
+      
+      example sentence="The grantee . . . was styled the feudatory or vassal." {
+        citation source="Blackstone."
+      }
+      
+      example sentence="[He] had for feudatories great princes." {
+        citation source="J. H. Newman."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Held from another on some conditional tenure; as, a feudatory title." {
+    }
+  }
 }

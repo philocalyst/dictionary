@@ -1,36 +1,21 @@
 dictionary-entry headword="Gorse" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. & AS. gorst; perh. akin to E. grow, grass."
-
+  
+  etymology "[OE. & AS. gorst; perh. akin to E. grow, grass.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Gorse , n. Furze. See . The common, overgrown with fern, and rough With prickly gorse. --Cowper" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Furze"
+    
+    sense definition="Furze. See Furze." {
+      
+      example sentence="""
+The common, overgrown with fern, and rough
+ With prickly gorse.
+""" {
+        citation source="Cowper."
+      }
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
     }
-
-    sense definition="Furze , n. A thorny evergreen shrub (), with beautiful yellow flowers, very common upon the plains and hills of Great Britain; -- called also , and . The dwarf furze is" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Ulex Europ[ae]us"
-      cross-reference type="related term" target="gorse"
-      cross-reference type="related term" target="whin"
-      cross-reference type="related term" target="Ulex nanus"
-    }
-
   }
-
-  phrase key="Gorse bird" {
-    definition "the European linnet; -- called also"
-  }
-
-  phrase key="Gorse chat" {
-    definition "the winchat"
-  }
-
-  phrase key="Gorse duck" {
-    definition "the corncrake; -- called also"
-  }
-
-  phrase key="land drake" {
-    definition "and"
-  }
-
 }

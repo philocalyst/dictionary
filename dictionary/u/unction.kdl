@@ -1,28 +1,48 @@
 dictionary-entry headword="Unction" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Unc\"tion" region="General American"
-
-  etymology "OE. unccioun, uncioun, OF. oncion, onction, F. onction, fr. L. unctio, fr. ungere, unctum, to anoint. See {Unguent}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of anointing, smearing, or rubbing with an unguent, oil, or ointment, especially for medical purposes, or as a symbol of consecration; as, mercurial unction. To be heir, and to be king By sacred unction, thy deserved right. --Milton" {
-    }
-
-    sense definition="That quality in language, address, or the like, which excites emotion; especially, strong devotion; religious fervor and tenderness; sometimes, a simulated, factitious, or unnatural fervor. The delightful equivoque and unction of the passage in Farquhar. --Hazlitt. The mention of thy glory Is unction to the breast. --Neale (Rhythm of St. Bernard)" {
-    }
-
-  }
-
+  
+  etymology "[OE. unccioun, uncioun, OF. oncion, onction, F. onction, fr. L. unctio, fr. ungere, unctum, to anoint. See Unguent.]"
+  pronunciation respelling="Unc′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is used for anointing; an unguent; an ointment; hence, anything soothing or lenitive. The king himself the sacred unction made. --Dryden. Lay not that flattering unction to your soul. --Shak" {
+    
+    sense definition="The act of anointing, smearing, or rubbing with an unguent, oil, or ointment, especially for medical purposes, or as a symbol of consecration; as, mercurial unction." {
+      
+      example sentence="""
+To be heir, and to be king
+ By sacred unction, thy deserved right.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Divine or sanctifying grace. [R.]" {
+    
+    sense definition="That which is used for anointing; an unguent; an ointment; hence, anything soothing or lenitive." {
+      
+      example sentence="The king himself the sacred unction made." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Lay not that flattering unction to your soul." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Divine or sanctifying grace." {
+    }
+    
+    sense definition="That quality in language, address, or the like, which excites emotion; especially, strong devotion; religious fervor and tenderness; sometimes, a simulated, factitious, or unnatural fervor." {
+      
+      example sentence="The delightful equivoque and unction of the passage in Farquhar." {
+        citation source="Hazlitt."
+      }
+      
+      example sentence="""
+The mention of thy glory
+ Is unction to the breast.
+""" {
+        citation source="Neale (Rhythm of St. Bernard)."
+      }
+      
+      label type="domain" value="R. C. Ch. & Gr. Ch."
+    }
   }
-
-  phrase key="Extreme unction" {
-    definition "(R. C. Ch. & Gr. Ch.), the sacrament of anointing in the last hours; the application of consecrated oil by a priest to all the senses, that is, to eyes, ears, nostrils, etc., of a person when in danger of death from illness, -- done for remission of sins"
-  }
-
 }

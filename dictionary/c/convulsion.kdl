@@ -1,19 +1,26 @@
 dictionary-entry headword="Convulsion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*vul\"sion" region="General American"
-
-  etymology "L. convulsio: cf. F. convulsion."
-
+  
+  etymology "[L. convulsio: cf. F. convulsion.]"
+  pronunciation respelling="Con-vul′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An unnatural, violent, and unvoluntary contraction of the muscular parts of an animal body" {
-      label type="domain" value="Medicine"
+    
+    sense definition="An unnatural, violent, and involuntary contraction of the muscular parts of an animal body." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Any violent and irregular motion or agitation; a violent shaking; a tumult; a commotion. Those two massy pillars, With horrible convulsion, to and fro He tugged, he shook, till down they came. --Milton. Times of violence and convulsion. --Ames. Syn: Agitation; commotion; tumult; disturbance" {
+    
+    sense definition="Any violent and irregular motion or agitation; a violent shaking; a tumult; a commotion." {
+      
+      example sentence="""
+Those two massy pillars,
+ With horrible convulsion, to and fro
+ He tugged, he shook, till down they came.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Times of violence and convulsion." {
+        citation source="Ames."
+      }
     }
-
   }
-
 }

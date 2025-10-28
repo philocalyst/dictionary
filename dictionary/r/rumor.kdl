@@ -1,15 +1,46 @@
 dictionary-entry headword="Rumor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ru\"mor" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Rumor , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Rumored"
+  
+  etymology "[F. rumeur, L. rumor; cf. rumificare, rumitare to rumor, Skr. ru to cry.]"
+  pronunciation respelling="Ru′mor" language="en" script="Latn"
+  pronunciation respelling="Ru′mor" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A flying or popular report; the common talk; hence, public fame; notoriety." {
+      
+      example sentence="This rumor of him went forth throughout all Judea, and throughout all the region round about." {
+        citation source="Luke vii. 17."
+      }
+      
+      example sentence="Great is the rumor of this dreadful knight." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A current story passing from one person to another, without any known authority for its truth; – in this sense often personified." {
+      
+      example sentence="""
+Rumor next, and Chance,
+ And Tumult, and Confusion, all embroiled.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A prolonged, indistinct noise." {
+    }
   }
-
-  phrase key="Rumoring" {
-    definition "A flying or popular report; the common talk; hence, public fame; notoriety. This rumor of him went forth throughout all Judea, and throughout all the region round about. --Luke vii. 17. Great is the rumor of this dreadful knight. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To report by rumor; to tell." {
+      
+      example sentence="""
+’T was rumored
+ My father 'scaped from out the citadel.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
 }

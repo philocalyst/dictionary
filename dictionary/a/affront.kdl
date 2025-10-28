@@ -1,54 +1,60 @@
 dictionary-entry headword="Affront" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Af*front\"" region="General American"
-
-  etymology "Cf. F. affront, fr. affronter."
-
-  part-of-speech pos="interjection" {
-    sense definition="An encounter either friendly or hostile. [Obs.] I walked about, admired of all, and dreaded On hostile ground, none daring my affront. --Milton" {
+  
+  etymology "[OF. afronter, F. affronter, to confront, LL. affrontare to strike against, fr. L. ad + frons forehead, front. See Front.]"
+  pronunciation respelling="Af-front′" language="en" script="Latn"
+  pronunciation respelling="Af-front′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To front; to face in position; to meet or encounter face to face." {
+      
+      example sentence="All the sea-coasts do affront the Levant." {
+        citation source="Holland."
+      }
+      
+      example sentence="""
+That he, as ’t were by accident, may here
+ Affront Ophelia.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To face in defiance; to confront; as, to affront death; hence, to meet in hostile encounter." {
+    }
+    
+    sense definition="To offend by some manifestation of disrespect; to insult to the face by demeanor or language; to treat with marked incivility." {
+      
+      example sentence="How can any one imagine that the fathers would have dared to affront the wife of Aurelius?" {
+        citation source="Addison."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Contemptuous or rude treatment which excites or justifies resentment; marked disrespect; a purposed indignity; insult. Offering an affront to our understanding. --Addison" {
-    }
-
-    sense definition="An offense to one's self-respect; shame. --Arbuthnot. Syn: , , . Usage: An affront is a designed mark of disrespect, usually in the presence of others. An insult is a personal attack either by words or actions, designed to humiliate or degrade. An outrage is an act of extreme and violent insult or abuse. An affront piques and mortifies; an insult irritates and provokes; an outrage wounds and injures. Captious persons construe every innocent freedom into an affront. When people are in a state of animosity, they seek opportunities of offering each other insults. Intoxication or violent passion impels men to the commission of outrages. --Crabb. Affront \\Af*front\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [OF. afronter, F. affronter, to confront, LL. affrontare to strike against, fr. L. ad + frons forehead, front. See .]" {
-      cross-reference type="related term" target="Affront"
-      cross-reference type="related term" target="Insult"
-      cross-reference type="related term" target="Outrage"
-      cross-reference type="related term" target="Affronted"
-      cross-reference type="related term" target="Affronting"
-      cross-reference type="related term" target="Front"
-    }
-
-  }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To front; to face in position; to meet or encounter face to face. [Obs.] All the sea-coasts do affront the Levant. --Holland. That he, as 't were by accident, may here Affront Ophelia. --Shak" {
+    
+    sense definition="An encounter either friendly or hostile." {
+      
+      example sentence="""
+I walked about, admired of all, and dreaded
+ On hostile ground, none daring my affront.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To face in defiance; to confront; as, to affront death; hence, to meet in hostile encounter. [Archaic]" {
+    
+    sense definition="Contemptuous or rude treatment which excites or justifies resentment; marked disrespect; a purposed indignity; insult." {
+      
+      example sentence="Offering an affront to our understanding." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="To offend by some manifestation of disrespect; to insult to the face by demeanor or language; to treat with marked incivility. How can any one imagine that the fathers would have dared to affront the wife of Aurelius? --Addison. Syn: To insult; abuse; outrage; wound; illtreat; slight; defy; offend; provoke; pique; nettle" {
+    
+    sense definition="An offense to one's self-respect; shame." {
+      
+      example sentence="Captious persons construe every innocent freedom into an affront. When people are in a state of animosity, they seek opportunities of offering each other insults. Intoxication or violent passion impels men to the commission of outrages." {
+        citation source="Crabb."
+      }
     }
-
-    sense definition="To put, or conceal, in the pocket; as, to pocket the change. He would pocket the expense of the license. --Sterne" {
-    }
-
-    sense definition="To take clandestinely or fraudulently. He pocketed pay in the names of men who had long been dead. --Macaulay" {
-    }
-
   }
-
-  phrase key="To pocket a ball" {
-    definition "to drive a ball into a pocket of the table"
-  }
-
-  phrase key="To pocket an insult" {
-    definition "etc., to receive an affront without open resentment, or without seeking redress. --Shak"
-    example "I must pocket up these wrongs."
-  }
-
 }

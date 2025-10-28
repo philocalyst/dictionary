@@ -1,18 +1,38 @@
 dictionary-entry headword="Text" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Text , v. t. To write in large characters, as in text hand. --Beau. & Fl. Text \\Text\\ (t[e^]kst), n. [F. texte, L. textus, texture, structure, context, fr. texere, textum, to weave, construct, compose; cf. Gr. te`ktwn carpenter, Skr. taksh to cut, carve, make. Cf. , , n" {
-      cross-reference type="related term" target="Context"
-      cross-reference type="related term" target="Mantle"
-      cross-reference type="related term" target="Pretext"
-      cross-reference type="related term" target="Tissue"
+  
+  etymology "[F. texte, L. textus, texture, structure, context, fr. texere, textum, to weave, construct, compose; cf. Gr. τέκτων carpenter, Skr. taksh to cut, carve, make. Cf. Context, Mantle, noun, Pretext, Tissue, Toil a snare.]"
+  pronunciation respelling="(tĕkst)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A discourse or composition on which a note or commentary is written; the original words of an author, in distinction from a paraphrase, annotation, or commentary." {
     }
-
+    
+    sense definition="The four Gospels, by way of distinction or eminence." {
+    }
+    
+    sense definition="A verse or passage of Scripture, especially one chosen as the subject of a sermon, or in proof of a doctrine." {
+      
+      example sentence="""
+How oft, when Paul has served us with a text,
+ Has Epictetus, Plato, Tully, preached!
+""" {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="Hence, anything chosen as the subject of an argument, literary composition, or the like; topic; theme." {
+    }
+    
+    sense definition="A style of writing in large characters; text-hand also, a kind of type used in printing; as, German text." {
+      
+      label type="domain" value="Physiol."
+    }
   }
-
-  phrase key="Toil" {
-    definition "A discourse or composition on which a note or commentary is written; the original words of an author, in distinction from a paraphrase, annotation, or commentary. --Chaucer"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To write in large characters, as in text hand." {
+    }
   }
-
 }

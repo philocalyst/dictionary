@@ -1,19 +1,59 @@
 dictionary-entry headword="Earn" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Earn , n. See , n. --Sir W. Scott. Earn \\Earn\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="Ern"
-      cross-reference type="related term" target="Earned"
+  
+  etymology "[AS. earnian; akin to OHG. arnōn to reap, aran harvest, G. ernte, Goth. asans harvest, asneis hireling, AS. esne; cf. Icel. önn working season, work.]"
+  pronunciation respelling="(ẽrn)" language="en" script="Latn"
+  pronunciation respelling="(ẽrn)" language="en" script="Latn"
+  pronunciation respelling="(ẽrnd)" language="en" script="Latn"
+  pronunciation respelling="(ẽrn)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To merit or deserve, as by labor or service; to do that which entitles one to (a reward, whether the reward is received or not)." {
+      
+      example sentence="""
+The high repute
+ Which he through hazard huge must earn.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To acquire by labor, service, or performance; to deserve and receive as compensation or wages; as, to earn a good living; to earn honors or laurels." {
+      
+      example sentence="I earn that [what] I eat." {
+        citation source="Shak."
+      }
+      
+      example sentence="The bread I have earned by the hazard of my life or the sweat of my brow." {
+        citation source="Burke."
+      }
+      
+      label type="domain" value="Baseball"
+    }
   }
-
-  phrase key="Earning" {
-    definition "To merit or deserve, as by labor or service; to do that which entitles one to (a reward, whether the reward is received or not). The high repute Which he through hazard huge must earn. --Milton"
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To grieve." {
+    }
   }
-
-  phrase key="Earned run" {
-    definition "a run which is made without the assistance of errors on the opposing side. Syn: See . Earn \\Earn\\, v. t. & i. To grieve. [Obs.] Earn \\Earn\\, v. i. [See 4th .] To long; to yearn. [Obs.] And ever as he rode, his heart did earn To prove his puissance in battle brave. --Spenser. Earn \\Earn\\, v. i. [AS. irnan to run. [root]11. See , and cf. .] To curdle, as milk. [Prov. Eng.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To long; to yearn." {
+      
+      example sentence="""
+And ever as he rode, his heart did earn
+ To prove his puissance in battle brave.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To curdle, as milk." {
+    }
+  }
 }

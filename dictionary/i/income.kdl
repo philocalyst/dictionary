@@ -1,37 +1,40 @@
 dictionary-entry headword="Income" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"come" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="A coming in; entrance; admittance; ingress; infusion. --Shak. More abundant incomes of light and strength from God. --Bp. Rust. At mine income I louted low. --Drant" {
-    }
-
-    sense definition="That gain which proceeds from labor, business, property, or capital of any kind, as the produce of a farm, the rent of houses, the proceeds of professional business, the profits of commerce or of occupation, or the interest of money or stock in funds, etc.; revenue; receipts; salary; especially, the annual receipts of a private person, or a corporation, from property; as, a large income. No fields afford So large an income to the village lord. --Dryden" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="That which is caused to enter; inspiration; influence; hence, courage or zeal imparted. [R.] I would then make in and steep My income in their blood. --Chapman" {
-    }
-
-  }
-
+  pronunciation respelling="In′come" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is taken into the body as food; the ingesta; -- sometimes restricted to the nutritive, or digestible, portion of the food. See . Opposed to" {
-      label type="domain" value="Physiol"
-      cross-reference type="related term" target="Food"
+    
+    sense definition="A coming in; entrance; admittance; ingress; infusion." {
+      
+      example sentence="More abundant incomes of light and strength from God." {
+        citation source="Bp. Rust."
+      }
+      
+      example sentence="At mine income I louted low." {
+        citation source="Drant."
+      }
     }
-
+    
+    sense definition="That which is caused to enter; inspiration; influence; hence, courage or zeal imparted." {
+      
+      example sentence="""
+I would then make in and steep
+ My income in their blood.
+""" {
+        citation source="Chapman."
+      }
+    }
+    
+    sense definition="That gain which proceeds from labor, business, property, or capital of any kind, as the produce of a farm, the rent of houses, the proceeds of professional business, the profits of commerce or of occupation, or the interest of money or stock in funds, etc.; revenue; receipts; salary; especially, the annual receipts of a private person, or a corporation, from property; as, a large income." {
+      
+      example sentence="""
+No fields afford
+ So large an income to the village lord.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="That which is taken into the body as food; the ingesta; – sometimes restricted to the nutritive, or digestible, portion of the food. See Food. Opposed to output." {
+    }
   }
-
-  phrase key="Income bond" {
-    definition "a bond issued on the income of the corporation or company issuing it, and the interest of which is to be paid from the earnings of the company before any dividends are made to stockholders; -- issued chiefly or exclusively by railroad companies"
-  }
-
-  phrase key="Income tax" {
-    definition "a tax upon a person's incomes, emoluments, profits, etc., or upon the excess beyond a certain amount. Syn: Gain; profit; proceeds; salary; revenue; receipts; interest; emolument; produce"
-  }
-
 }

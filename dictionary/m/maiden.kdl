@@ -1,53 +1,76 @@
 dictionary-entry headword="Maiden" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Maid\"en" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to a maiden, or to maidens; suitable to, or characteristic of, a virgin; as, maiden innocence. --Addison. Have you no modesty, no maiden shame ? --Shak" {
-      example "Amid the maiden throng."
-    }
-
-    sense definition="Never having been married; not having had sexual intercourse; virgin; -- said usually of the woman, but sometimes of the man; as, a maiden aunt. --Thackeray" {
-      example "A surprising old maiden lady."
-    }
-
-    sense definition="Used of a fortress, signifying that it has never been captured, or violated. -- T. Warton. Macaulay" {
-    }
-
-  }
-
+  
+  etymology "[OE. maiden, meiden, AS. maegden, dim. of AS. maegð, fr. mago son, servant; akin to G. magd, mädchen, maid, OHG. magad, Icel. mögr son, Goth. magus boy, child, magaps virgin, and perh. to Zend. magu youth. Cf. Maid a virgin.]"
+  pronunciation respelling="(mād′’n)" language="en" script="Latn"
+  pronunciation respelling="Maid′en " language="en" script="Latn"
+  pronunciation respelling="Maid′en" language="en" script="Latn"
+  pronunciation respelling="Maid′en" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fresh; innocent; unpolluted; pure; hitherto unused. --Shak. Full bravely hast thou fleshed Thy maiden sword. --Shak" {
-      example "Maiden flowers."
+    
+    sense definition="An unmarried woman; a girl or woman who has not experienced sexual intercourse; a virgin; a maid." {
+      
+      example sentence="She employed the residue of her life to repairing of highways, building of bridges, and endowing of maidens." {
+        citation source="Carew."
+      }
+      
+      example sentence="A maiden of our century, yet most meek." {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="A female servant." {
+    }
+    
+    sense definition="An instrument resembling the guillotine, formerly used in Scotland for beheading criminals." {
+    }
+    
+    sense definition="A machine for washing linen." {
+    }
   }
-
-  phrase key="Maiden assize" {
-    definition "an assize which there is no criminal prosecution; an assize which is unpolluted with blood. It was usual, at such an assize, for the sheriff to present the judge with a pair of white gloves. --Smart"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to a maiden, or to maidens; suitable to, or characteristic of, a virgin; as, maiden innocence." {
+      
+      example sentence="Have you no modesty, no maiden shame ?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Never having been married; not having had sexual intercourse; virgin; – said usually of the woman, but sometimes of the man; as, a maiden aunt." {
+    }
+    
+    sense definition="Fresh; innocent; unpolluted; pure; hitherto unused." {
+      
+      example sentence="""
+Full bravely hast thou fleshed
+ Thy maiden sword.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Used of a fortress, signifying that it has never been captured, or violated." {
+      
+      label type="domain" value="Eng. Law"
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Maiden name" {
-    definition "the surname of a woman before her marriage"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To act coyly like a maiden; – with it as an indefinite object." {
+      
+      example sentence="""
+For had I maiden’d it, as many use.
+ Loath for to grant, but loather to refuse.
+""" {
+        citation source="Bp. Hall."
+      }
+    }
   }
-
-  phrase key="Maiden pink" {
-    definition "See under"
-  }
-
-  phrase key="Maiden plum" {
-    definition "a West Indian tree () with purplish drupes. The sap of the tree is glutinous, and gives a persistent black stain"
-  }
-
-  phrase key="Maiden speech" {
-    definition "the first speech made by a person, esp. by a new member in a public body"
-  }
-
-  phrase key="Maiden tower" {
-    definition "the tower most capable of resisting an enemy. Maiden \\Maid\"en\\, n. gden, dim. of AS. m[ae]g?, fr. mago son, servant; akin to G. magd, m[\"a]dchen, maid, OHG. magad, Icel. m[\"o]gr son, Goth. magus boy, child, magaps virgin, and perh. to Zend. magu youth. Cf"
-  }
-
-  phrase key="Maid" {
-    definition "An unmarried woman; a girl or woman who has not experienced sexual intercourse; a virgin; a maid. She employed the residue of her life to repairing of highways, building of bridges, and endowing of maidens. --Carew. A maiden of our century, yet most meek. --Tennyson"
-  }
-
 }

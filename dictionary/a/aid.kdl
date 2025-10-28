@@ -1,29 +1,45 @@
 dictionary-entry headword="Aid" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Aid , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Aided"
+  
+  etymology "[F. aider, OF. aidier, fr. L. adjutare to help, freq. of adjuvare to help; ad + juvare to help. Cf. Adjutant.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To support, either by furnishing strength or means in coöperation to effect a purpose, or to prevent or to remove evil; to help; to assist." {
+      
+      example sentence="""
+You speedy helpers . . . 
+ Appear and aid me in this enterprise.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Aiding" {
-    definition "] [F. aider, OF. aidier, fr. L. adjutare to help, freq. of adjuvare to help; ad + juvare to help. Cf"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Help; succor; assistance; relief." {
+      
+      example sentence="An unconstitutional mode of obtaining aid." {
+        citation source="Hallam."
+      }
+    }
+    
+    sense definition="The person or thing that promotes or helps in something done; a helper; an assistant." {
+      
+      example sentence="It is not good that man should be alone; let us make unto him an aid like unto himself." {
+        citation source="Tobit viii. 6."
+      }
+    }
+    
+    sense definition="A subsidy granted to the king by Parliament; also, an exchequer loan." {
+    }
+    
+    sense definition="A pecuniary tribute paid by a vassal to his lord on special occasions." {
+    }
+    
+    sense definition="An aid-de-camp, so called by abbreviation; as, a general’s aid." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Adjutant" {
-    definition "] To support, either by furnishing strength or means in coperation to effect a purpose, or to prevent or to remove evil; to help; to assist. You speedy helpers . . . Appear and aid me in this enterprise. --Shak. Syn: To help; assist; support; sustain; succor; relieve; befriend; co[\"o]perate; promote. See . Aid \\Aid\\, n. [F. aide, OF. a[\"i]de, a[\"i]e, fr. the verb. See"
-  }
-
-  phrase key="Aid" {
-    definition "Help; succor; assistance; relief. An unconstitutional mode of obtaining aid. --Hallam"
-  }
-
-  phrase key="Aid prayer" {
-    definition "a proceeding by which a defendant beseeches and claims assistance from some one who has a further or more permanent interest in the matter in suit"
-  }
-
-  phrase key="To pray in aid" {
-    definition "to beseech and claim such assistance"
-  }
-
 }

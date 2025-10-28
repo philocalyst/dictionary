@@ -1,26 +1,35 @@
 dictionary-entry headword="Squall" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. Sw. sqval an impetuous running of water, sqvalregn a violent shower of rain, sqala to stream, to gush."
-
+  
+  etymology "[Cf. Sw. sqval an impetuous running of water, sqvalregn a violent shower of rain, sqvala to stream, to gush.]"
+  pronunciation respelling="(skwa̤l)" language="en" script="Latn"
+  pronunciation respelling="(skwa̤ld)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Squall , n. A sudden violent gust of wind often attended with rain or snow. The gray skirts of a lifting squall. --Tennyson" {
+    
+    sense definition="A sudden and violent gust of wind often attended with rain or snow." {
+      
+      example sentence="The gray skirts of a lifting squall." {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Black squall" {
-    definition "a squall attended with dark, heavy clouds"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cry out; to scream or cry violently, as a woman frightened, or a child in anger or distress; as, the infant squalled." {
+    }
   }
-
-  phrase key="Thick squall" {
-    definition "a black squall accompanied by rain, hail, sleet, or snow. --Totten"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A loud scream; a harsh cry." {
+      
+      example sentence="""
+There oft are heard the notes of infant woe, –
+ The short, thick sob, loud scream, and shriller squall.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="White squall" {
-    definition "a squall which comes unexpectedly, without being marked in its approach by the clouds. --Totten. Squall \\Squall\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Squalling" {
-    definition "] To cry out; to scream or cry violently, as a woman frightened, or a child in anger or distress; as, the infant squalled. Squall \\Squall\\, n. A loud scream; a harsh cry. There oft are heard the notes of infant woe, - The short, thick sob, loud scream, and shriller squall. --Pope"
-  }
-
 }

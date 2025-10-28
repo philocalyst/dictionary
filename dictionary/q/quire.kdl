@@ -1,39 +1,27 @@
 dictionary-entry headword="Quire" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OE. quaer, quair, OF. quayer, cayer, caïer, F. cahier, a book of loose sheets, a quarter of a quire, LL. quaternus, quaternum, sheets of paper packed together, properly, four together, fr. L. quaterni four each, by fours, quattuor four. See Four and cf. Cahier.]"
+  pronunciation respelling="(kwīr)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Quire , n. See . --Spenser. A quire of such enticing birds. --Shak. Quire \\Quire\\, v. i. To sing in concert. [R.] --Shak. Quire \\Quire\\, n. [OE. quaer, quair, OF. quayer, cayer, ca[\"i]er, F. cahier, a book of loose sheets, a quarter of a quire, LL. quaternus, quaternum, sheets of paper packed together, properly, four together, fr. L. quaterni four each, by fours, quattuor, four. See and cf. .] A collection of twenty-four sheets of paper of the same size and quality, unfolded or having a single fold; one twentieth of a ream" {
-      cross-reference type="related term" target="Choir"
-      cross-reference type="related term" target="Four"
-      cross-reference type="related term" target="Cahier"
+    
+    sense definition="See Choir." {
+      
+      example sentence="A quire of such enticing birds." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The chancel" {
-      label type="domain" value="Arch"
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sing in concert." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A band or organized company of singers, especially in church service. [Formerly written also .]" {
-      cross-reference type="related term" target="quire"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A collection of twenty-four sheets of paper of the same size and quality, unfolded or having a single fold; one twentieth of a ream." {
     }
-
-    sense definition="That part of a church appropriated to the singers" {
-    }
-
   }
-
-  phrase key="Choir organ" {
-    definition "one of the three or five distinct organs included in the full organ, each separable from the rest, but all controlled by one performer; a portion of the full organ, complete in itself, and more practicable for ordinary service and in the accompanying of the vocal choir"
-  }
-
-  phrase key="Choir screen" {
-    definition "a screen or low wall separating the choir from the aisles"
-  }
-
-  phrase key="Choir service" {
-    definition "the service of singing performed by the choir. --T. Warton"
-  }
-
 }

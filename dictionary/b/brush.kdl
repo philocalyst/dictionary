@@ -1,58 +1,105 @@
 dictionary-entry headword="Brush" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. brusche, OF. broche, broce, brosse, brushwood, F. brosse brush, LL. brustia, bruscia, fr. OHG. brusta, brust, bristle, G. borste bristle, b[\"u"
-
-  part-of-speech pos="adjective" {
-    sense definition="An instrument composed of bristles, or other like material, set in a suitable back or handle, as of wood, bone, or ivory, and used for various purposes, as in removing dust from clothes, laying on colors, etc. Brushes have different shapes and names according to their use; as, clothes brush, paint brush, tooth brush, etc" {
-    }
-
-    sense definition="The bushy tail of a fox" {
-    }
-
-    sense definition="(Zo[\"o]l.) A tuft of hair on the mandibles" {
-    }
-
-    sense definition="A thicket of shrubs or small trees; the shrubs and small trees in a wood; underbrush" {
-    }
-
-    sense definition="A bundle of flexible wires or thin plates of metal, used to conduct an electrical current to or from the commutator of a dynamo, electric motor, or similar apparatus" {
-      label type="domain" value="Elec"
-    }
-
-    sense definition="The act of brushing; as, to give one's clothes a brush; a rubbing or grazing with a quick motion; a light touch; as, we got a brush from the wheel as it passed. [As leaves] have with one winter's brush Fell from their boughts. --Shak" {
-    }
-
-    sense definition="A skirmish; a slight encounter; a shock or collision; as, to have a brush with an enemy. Let grow thy sinews till their knots be strong, And tempt not yet the brushes of the war. --Shak" {
-    }
-
-    sense definition="A short contest, or trial, of speed. Let us enjoy a brush across the country. --Cornhill Mag" {
-    }
-
-  }
-
+  
+  etymology "[OE. brusche, OF. broche, broce, brosse, brushwood, F. brosse brush, LL. brustia, bruscia, fr. OHG. brusta, brust, bristle, G. borste bristle, bürste brush. See Bristle, noun, and cf. Browse.]"
+  pronunciation respelling="(brŭsh)" language="en" script="Latn"
+  pronunciation respelling="(brŭsht)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Branches of trees lopped off; brushwood" {
+    
+    sense definition="An instrument composed of bristles, or other like material, set in a suitable back or handle, as of wood, bone, or ivory, and used for various purposes, as in removing dust from clothes, laying on colors, etc. Brushes have different shapes and names according to their use; as, clothes brush, paint brush, tooth brush, etc." {
     }
-
+    
+    sense definition="The bushy tail of a fox." {
+    }
+    
+    sense definition="A tuft of hair on the mandibles." {
+    }
+    
+    sense definition="Branches of trees lopped off; brushwood." {
+    }
+    
+    sense definition="A thicket of shrubs or small trees; the shrubs and small trees in a wood; underbrush." {
+    }
+    
+    sense definition="land covered with brush{5}; in Australia, a dense growth of vegetation in good soil, including shrubs and trees, mostly small." {
+    }
+    
+    sense definition="A bundle of flexible wires or thin plates of metal, used to conduct an electrical current to or from the commutator of a dynamo, electric motor, or similar apparatus." {
+    }
+    
+    sense definition="The act of brushing; as, to give one’s clothes a brush; a rubbing or grazing with a quick motion; a light touch; as, we got a brush from the wheel as it passed." {
+      
+      example sentence="""
+[As leaves] have with one winter's brush
+ Fell from their boughts.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A skirmish; a slight encounter; a shock or collision; as, to have a brush with an enemy; a brush with the law." {
+      
+      example sentence="""
+Let grow thy sinews till their knots be strong,
+ And tempt not yet the brushes of the war.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A short contest, or trial, of speed." {
+      
+      example sentence="Let us enjoy a brush across the country." {
+        citation source="Cornhill Mag."
+      }
+    }
   }
-
-  phrase key="Electrical brush" {
-    definition "a form of the electric discharge characterized by a brushlike appearance of luminous rays diverging from an electrified body. Brush \\Brush\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To apply a brush to, according to its particular use; to rub, smooth, clean, paint, etc., with a brush." {
+    }
+    
+    sense definition="To touch in passing, or to pass lightly over, as with a brush." {
+      
+      example sentence="""
+Some spread their sailes, some with strong oars sweep
+ The waters smooth, and brush the buxom wave.
+""" {
+        citation source="Fairfax."
+      }
+      
+      example sentence="Brushed with the kiss of rustling wings." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To remove or gather by brushing, or by an act like that of brushing, or by passing lightly over, as wind; – commonly with off." {
+      
+      example sentence="""
+As wicked dew as e'er my mother brushed
+ With raven's feather from unwholesome fen.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="And from the boughts brush off the evil dew." {
+        citation source="Milton."
+      }
+      
+      example sentence="You have commissioned me to paint your shop, and I have done my best to brush you up like your neighbors." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Brushing" {
-    definition "To apply a brush to, according to its particular use; to rub, smooth, clean, paint, etc., with a brush. ``A' brushes his hat o' mornings.'' --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To move nimbly in haste; to move so lightly as scarcely to be perceived; as, to brush by." {
+      
+      example sentence="Snatching his hat, he brushed off like the wind." {
+        citation source="Goldsmith."
+      }
+    }
   }
-
-  phrase key="To brush aside" {
-    definition "to remove from one's way, as with a brush"
-  }
-
-  phrase key="To brush away" {
-    definition "to remove, as with a brush or brushing motion"
-  }
-
-  phrase key="To brush up" {
-    definition "to paint, or make clean or bright with a brush; to cleanse or improve; to renew. You have commissioned me to paint your shop, and I have done my best to brush you up like your neighbors. --Pope. Brush \\Brush\\, v. i. To move nimbly in haste; to move so lightly as scarcely to be perceived; as, to brush by. Snatching his hat, he brushed off like the wind. --Goldsmith"
-  }
-
 }

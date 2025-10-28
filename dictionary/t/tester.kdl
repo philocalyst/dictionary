@@ -1,24 +1,32 @@
 dictionary-entry headword="Tester" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tes\"ter" region="General American"
-
+  
+  etymology "[OE. testere a headpiece, helmet, OF. testiere, F. têtière a head covering, fr. OF. teste the head, F. tête, fr. L. testa an earthen pot, the skull. See Test a cupel, and cf. Testière.]"
+  pronunciation respelling="Tes′ter" language="en" script="Latn"
+  pronunciation respelling="Tes′ter" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Tester , n. [For testern, teston, fr. F. teston, fr. OF. teste the head, the head of the king being impressed upon the coin. See a covering, and cf" {
-      cross-reference type="related term" target="Tester"
-      cross-reference type="related term" target="Testone"
+    
+    sense definition="A headpiece; a helmet." {
+      
+      example sentence="The shields bright, testers, and trappures." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="A flat canopy, as over a pulpit or tomb." {
+    }
+    
+    sense definition="A canopy over a bed, supported by the bedposts." {
+      
+      example sentence="No testers to the bed, and the saddles and portmanteaus heaped on me to keep off the cold." {
+        citation source="Walpole."
+      }
+    }
   }
-
-  phrase key="Testoon" {
-    definition "] An old French silver coin, originally of the value of about eighteen pence, subsequently reduced to ninepence, and later to sixpence, sterling. Hence, in modern English slang, a sixpence; -- often contracted to . Called also"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An old French silver coin, originally of the value of about eighteen pence, subsequently reduced to ninepence, and later to sixpence, sterling. Hence, in modern English slang, a sixpence; – often contracted to tizzy. Called also teston." {
+    }
   }
-
-  phrase key="teston" {
-    definition "--Shak. Tester \\Tes\"ter\\, n. ti[`e]re a head covering, fr. OF. teste the head, F. t[^e]te, fr. L. testa an earthen pot, the skull. See"
-  }
-
-  phrase key="Test" {
-    definition "A headpiece; a helmet. [Obs.] The shields bright, testers, and trappures. --Chaucer"
-  }
-
 }

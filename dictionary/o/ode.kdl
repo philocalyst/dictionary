@@ -1,14 +1,22 @@
 dictionary-entry headword="Ode" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F., fr. L. ode, oda, Gr. ? a song, especially a lyric song, contr. fr. ?, fr. ? to sing; cf.Skr. vad to speak, sing. Cf. {Comedy}, {Melody}, {Monody}."
-
+  
+  etymology "[F., fr. L. ode, oda, Gr. ὠ,δή a song, especially a lyric song, contr. fr. ἀοιδή, fr. ἀείδειν to sing; cf. Skr. vad to speak, sing. Cf. Comedy, Melody, Monody.]"
+  pronunciation respelling="(ōd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Ode , n. A short poetical composition proper to be set to music or sung; a lyric poem; esp., now, a poem characterized by sustained noble sentiment and appropriate dignity of style. Hangs odes upon hawthorns and elegies on brambles. --Shak. O! run; prevent them with thy humble ode, And lay it lowly at his blessed feet. --Milton" {
+    
+    sense definition="A short poetical composition proper to be set to music or sung; a lyric poem; esp., now, a poem characterized by sustained noble sentiment and appropriate dignity of style." {
+      
+      example sentence="Hangs odes upon hawthorns and elegies on brambles." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+O! run; prevent them with thy humble ode,
+ And lay it lowly at his blessed feet.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Ode factor" {
-    definition "one who makes, or who traffics in, odes; -- used contemptuously"
-  }
-
 }

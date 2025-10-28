@@ -1,15 +1,20 @@
 dictionary-entry headword="Wretch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wrecche, AS. wrecca, wr[ae"
-
-  part-of-speech pos="adjective" {
-    sense definition="A miserable person; one profoundly unhappy. --Shak. Hovered thy spirit o'er thy sorrowing son, Wretch even then, life's journey just begun? --Cowper" {
-      example "The wretch that lies in woe."
+  
+  etymology "[OE. wrecche, AS. wrecca, wræcca, an exile, a wretch, fr. wrecan to drive out, punish; properly, an exile, one driven out, akin to AS. wræc an exile, OS. wrekkio a stranger, OHG. reccheo an exile. See Wreak, transitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A miserable person; one profoundly unhappy." {
+      
+      example sentence="""
+Hovered thy spirit o’er thy sorrowing son,
+ Wretch even then, life's journey just begun?
+""" {
+        citation source="Cowper."
+      }
     }
-
-    sense definition="One sunk in vice or degradation; a base, despicable person; a vile knave; as, a profligate wretch. Note: Wretch is sometimes used by way of slight or ironical pity or contempt, and sometimes to express tenderness; as we say, poor thing. --Drayton" {
-      example "Poor wretch was never frighted so."
+    
+    sense definition="One sunk in vice or degradation; a base, despicable person; a vile knave; as, a profligate wretch." {
     }
-
   }
-
 }

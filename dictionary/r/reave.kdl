@@ -1,19 +1,33 @@
 dictionary-entry headword="Reave" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Reave , v. t. [imp. & p. p. , , or" {
-      cross-reference type="related term" target="Reaved"
-      cross-reference type="related term" target="Reft"
+  
+  etymology "[AS. reáfian, from reáf spoil, plunder, clothing, reófan to break (cf. bireófan to deprive of); akin to G. rauben to rob, Icel. raufa to rob, rjūfa to break, violate, Goth. biráubōn to despoil, L. rumpere to break; cf. Skr. lup to break. √114. Cf. Bereave, Rob, transitive verb, Robe, Rove, intransitive verb, Rupture.]"
+  pronunciation respelling="(rēv)" language="en" script="Latn"
+  pronunciation respelling="(rēvd)" language="en" script="Latn"
+  pronunciation respelling="(rĕft)" language="en" script="Latn"
+  pronunciation respelling="(rȧft)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To take away by violence or by stealth; to snatch away; to rob; to despoil; to bereave. [Archaic]." {
+      
+      example sentence="He golden apples raft of the dragon." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+If the wooers reave
+ By privy stratagem my life at home.
+""" {
+        citation source="Chapman."
+      }
+      
+      example sentence="To reave the orphan of his patrimony." {
+        citation source="Shak."
+      }
+      
+      example sentence="The heathen caught and reft him of his tongue." {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Raft" {
-    definition "(obs.); p. pr. & vb. n. .] fian, from re['a]f spoil, plunder, clothing, re['o]fan to break (cf. bire['o]fan to deprive of); akin to G. rauben to rob, Icel. raufa to rob, rj[=u]fa to break, violate, Goth. bir['a]ubon to despoil, L. rumpere to break; cf. Skr. lup to break. [root]114. Cf. , , v. t"
-  }
-
-  phrase key="Rove" {
-    definition "v. t., .] To take away by violence or by stealth; to snatch away; to rob; to despoil; to bereave. . --Spenser. He golden apples raft of the dragon. --Chaucer. By privy stratagem my life at home. --Chapman"
-    example "To reave his life."
-  }
-
 }

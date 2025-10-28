@@ -1,24 +1,31 @@
 dictionary-entry headword="Imitative" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im\"i*ta*tive" region="General American"
-
-  etymology "L. imitavitus: cf. F. imitatif."
-
+  
+  etymology "[L. imitavitus: cf. F. imitatif.]"
+  pronunciation respelling="Im′i-ta-tive" language="en" script="Latn"
+  pronunciation respelling="Im′i-ta-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Inclined to imitate, copy, or follow; imitating; exhibiting some of the qualities or characteristics of a pattern or model; dependent on example; not original; as, man is an imitative being; painting is an imitative art" {
+    
+    sense definition="Inclined to imitate, copy, or follow; imitating; exhibiting some of the qualities or characteristics of a pattern or model; dependent on example; not original; as, man is an imitative being; painting is an imitative art." {
     }
-
-    sense definition="Formed after a model, pattern, or original. This temple, less in form, with equal grace, Was imitative of the first in Thrace. --Dryden" {
+    
+    sense definition="Formed after a model, pattern, or original." {
+      
+      example sentence="""
+This temple, less in form, with equal grace,
+ Was imitative of the first in Thrace.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Designed to imitate another species of animal, or a plant, or inanimate object, for some useful purpose, such as protection from enemies; having resamblance to something else; as, imitative colors; imitative habits; dendritic and mammillary forms of minerals are imitative. -- , adv. --" {
-      label type="domain" value="Nat. Hist"
-      cross-reference type="related term" target="Im\"i*ta*tive*ly"
+    
+    sense definition="Designed to imitate another species of animal, or a plant, or inanimate object, for some useful purpose, such as protection from enemies; having resemblance to something else; as, imitative colors; imitative habits; dendritic and mammillary forms of minerals are imitative." {
     }
-
   }
-
-  phrase key="Im\"i*ta*tive*ness" {
-    definition "n. Imitative \\Im\"i*ta*tive\\, n. A verb expressive of imitation or resemblance"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A verb expressive of imitation or resemblance." {
+    }
   }
-
 }

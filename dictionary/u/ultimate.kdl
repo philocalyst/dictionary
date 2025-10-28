@@ -1,61 +1,43 @@
 dictionary-entry headword="Ultimate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ul\"ti*mate" region="General American"
-
-  etymology "imp. & p. p. {Ultimated}; p. pr. & vb. n. {Ultimating}."
-
-  part-of-speech pos="noun" {
-    sense definition="To come or bring to an end; to eventuate; to end. [R.]" {
-    }
-
-    sense definition="Farthest; most remote in space or time; extreme; last; final. My harbor, and my ultimate repose. --Milton. Many actions apt to procure fame are not conductive to this our ultimate happiness. --Addison" {
-    }
-
-    sense definition="Incapable of further analysis; incapable of further division or separation; constituent; elemental; as, an ultimate constituent of matter" {
-    }
-
-  }
-
+  
+  etymology "[LL. ultimatus last, extreme, fr. L. ultimare to come to an end, fr. ultimus the farthest, last, superl. from the same source as ulterior. See Ulterior, and cf. Ultimatum.]"
+  pronunciation respelling="Ul′ti-mate" language="en" script="Latn"
+  pronunciation respelling="Ul′ti-mate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To come or bring into use or practice. [R.] Ultimate \\Ul\"ti*mate\\, a. [LL. ultimatus last, extreme, fr. L. ultimare to come to an end, fr. ultimus the farthest, last, superl. from the same source as ulterior. See , and cf. .]" {
-      cross-reference type="related term" target="Ulterior"
-      cross-reference type="related term" target="Ultimatum"
+    
+    sense definition="Farthest; most remote in space or time; extreme; last; final." {
+      
+      example sentence="My harbor, and my ultimate repose." {
+        citation source="Milton."
+      }
+      
+      example sentence="Many actions apt to procure fame are not conductive to this our ultimate happiness." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="Last in a train of progression or consequences; tended toward by all that precedes; arrived at, as the last result; final. Those ultimate truths and those universal laws of thought which we can not rationally contradict. --Coleridge" {
+    
+    sense definition="Last in a train of progression or consequences; tended toward by all that precedes; arrived at, as the last result; final." {
+      
+      example sentence="Those ultimate truths and those universal laws of thought which we can not rationally contradict." {
+        citation source="Coleridge."
+      }
     }
-
+    
+    sense definition="Incapable of further analysis; incapable of further division or separation; constituent; elemental; as, an ultimate particle; an ultimate constituent of matter." {
+      
+      label type="domain" value="Chem."
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Ultimate analysis" {
-    definition "organic analysis. See under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To come or bring to an end or issue; to eventuate; to end." {
+    }
+    
+    sense definition="To come or bring into use or practice." {
+    }
   }
-
-  phrase key="Ultimate belief" {
-    definition "See under"
-  }
-
-  phrase key="Ultimate ratio" {
-    definition "A resolution of anything, whether an object of the senses or of the intellect, into its constituent or original elements; an examination of the component parts of a subject, each separately, as the words which compose a sentence, the tones of a tune, or the simple propositions which enter into an argument. It is opposed to"
-  }
-
-  phrase key="synthesis" {
-    definition "The separation of a compound substance, by chemical processes, into its constituents, with a view to ascertain either what elements it contains, or (b) how much of each element is present. The former is called"
-  }
-
-  phrase key="qualitative" {
-    definition "The tracing of things to their source, and the resolving of knowledge into its original principles"
-  }
-
-  phrase key="Ultimate" {
-    definition "and"
-  }
-
-  phrase key="Volumetric analysis" {
-    definition "See under"
-  }
-
-  phrase key="Proximate" {
-    definition "etc"
-  }
-
 }

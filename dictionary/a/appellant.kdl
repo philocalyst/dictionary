@@ -1,29 +1,32 @@
 dictionary-entry headword="Appellant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ap*pel\"lant" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[L. appellans, p. pr. of appellare; cf. F. appelant. See Appeal.]"
+  pronunciation respelling="Ap-pel′lant" language="en" script="Latn"
+  pronunciation respelling="Ap-pel′lant" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="One who accuses another of felony or treason. (b) One who appeals, or asks for a rehearing or review of a cause by a higher tribunal" {
+    
+    sense definition="Relating to an appeal; appellate." {
+      
       label type="domain" value="Law"
     }
-
-    sense definition="A challenger. [Obs.] --Milton" {
-    }
-
-    sense definition="One who appealed to a general council against the bull Unigenitus" {
-      label type="domain" value="Eccl. Hist"
-    }
-
-    sense definition="One who appeals or entreats. Appellant \\Ap*pel\"lant\\, a. [L. appellans, p. pr. of appellare; cf. F. appelant. See .] Relating to an appeal; appellate. --Hallam" {
-      example "An appellant jurisdiction."
-      cross-reference type="related term" target="Appeal"
-    }
-
   }
-
-  phrase key="Party appellant" {
-    definition "the party who appeals; appellant; -- opposed to , or . --Tomlins"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who accuses another of felony or treason." {
+    }
+    
+    sense definition="One who appeals, or asks for a rehearing or review of a cause by a higher tribunal." {
+    }
+    
+    sense definition="A challenger." {
+    }
+    
+    sense definition="One who appealed to a general council against the bull Unigenitus." {
+    }
+    
+    sense definition="One who appeals or entreats." {
+    }
   }
-
 }

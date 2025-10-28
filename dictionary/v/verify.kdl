@@ -1,21 +1,33 @@
 dictionary-entry headword="Verify" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ver\"i*fy" region="General American"
-
-  etymology "Verb + -fy."
-
-  part-of-speech pos="adjective" {
-    sense definition="To prove to be true or correct; to establish the truth of; to confirm; to substantiate. This is verified by a number of examples. --Bacon. So shalt thou best fulfill, best verify. The prophets old, who sung thy endless reign. --Milton" {
+  
+  etymology "[F. vérifier, LL. verificare, from L. verus true + -ficare to make. See Very, and -fy.]"
+  pronunciation respelling="(vĕr′ĭ-fī)" language="en" script="Latn"
+  pronunciation respelling="Ver′i-fy " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To prove to be true or correct; to establish the truth of; to confirm; to substantiate." {
+      
+      example sentence="This is verified by a number of examples." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+So shalt thou best fulfill, best verify.
+ The prophets old, who sung thy endless reign.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To confirm or establish the authenticity of by examination or competent evidence; to authenciate; as, to verify a written statement; to verify an account, a pleading, or the like. To verify our title with their lives. --Shak" {
+    
+    sense definition="To confirm or establish the authenticity of by examination or competent evidence; to authenticate; as, to verify a written statement; to verify an account, a pleading, or the like." {
+      
+      example sentence="To verify our title with their lives." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To maintain; to affirm; to support." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To maintain; to affirm; to support. [Obs.] --Shak" {
-    }
-
-  }
-
 }

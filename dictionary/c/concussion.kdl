@@ -1,18 +1,30 @@
 dictionary-entry headword="Concussion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*cus\"sion" region="General American"
-
+  
+  etymology "[L. concussio, fr. concutere, concussum, to shake violenty; con- + quatere to shake. See Cashier, Quash.]"
+  pronunciation respelling="Con-cus′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Concussion , n. [L. concussio, fr. concutere, concussum, to shake violenty; con- + quatere to shake. See" {
+    
+    sense definition="A shaking or agitation; a shock; caused by the collision of two bodies." {
+      
+      example sentence="It is believed that great ringing of bells, in populous cities, hath dissipated pestilent air; which may be from the concussion of the air." {
+        citation source="Bacon."
+      }
     }
-
+    
+    sense definition="A condition of lowered functional activity, without visible structural change, produced in an organ by a shock, as by fall or blow; as, a concussion of the brain." {
+    }
+    
+    sense definition="The unlawful forcing of another by threats of violence to yield up something of value." {
+      
+      example sentence="""
+Then concussion, rapine, pilleries,
+ Their catalogue of accusations fill.
+""" {
+        citation source="Daniel."
+      }
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Cashier" {
-    definition "A shaking or agitation; a shock; caused by the collision of two bodies. It is believed that great ringing of bells, in populous cities, hath dissipated pestilent air; which may be from the concussion of the air. --Bacon"
-  }
-
-  phrase key="Concussion fuse" {
-    definition "one that is ignited by the concussion of the shell when it strikes. Syn: See"
-  }
-
 }

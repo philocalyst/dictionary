@@ -1,19 +1,33 @@
 dictionary-entry headword="Forehand" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fore\"hand`" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="All that part of a horse which is before the rider. --Johnson" {
-    }
-
-    sense definition="Superiority; advantage; start; precedence. And, but for ceremony, such a wretch . . . Had the forehand and vantage of a king. --Shak" {
-    }
-
-  }
-
+  pronunciation respelling="Fore′handˊ" language="en" script="Latn"
+  pronunciation respelling="Fore′handˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The chief or most important part. --Shak" {
+    
+    sense definition="All that part of a horse which is before the rider." {
     }
-
+    
+    sense definition="The chief or most important part." {
+    }
+    
+    sense definition="Superiority; advantage; start; precedence." {
+      
+      example sentence="""
+And, but for ceremony, such a wretch . . . 
+ Had the forehand and vantage of a king.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Done beforehand; anticipative." {
+      
+      example sentence="And so extenuate the forehand sin." {
+        citation source="Shak."
+      }
+    }
+  }
 }

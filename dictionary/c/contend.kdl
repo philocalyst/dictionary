@@ -1,18 +1,59 @@
 dictionary-entry headword="Contend" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*tend\"" region="General American"
-
-  etymology "imp. & p. p. {Contended}; p. pr. & vb. n. {Contending}."
-
-  part-of-speech pos="noun" {
-    sense definition="To strive in opposition; to contest; to dispute; to vie; to quarrel; to fight. For never two such kingdoms did contend Without much fall of blood. --Shak. The Lord said unto me, Distress not the Moabites, neither contend with them in battle. --Deut. ii. 9. In ambitious strength I did Contend against thy valor. --Shak" {
+  
+  etymology "[OF. contendre, L. contendere, -tentum; con- + tendere to strech. See Tend.]"
+  pronunciation respelling="Con-tend′" language="en" script="Latn"
+  pronunciation respelling="Con-tend′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strive in opposition; to contest; to dispute; to vie; to quarrel; to fight." {
+      
+      example sentence="""
+For never two such kingdoms did contend
+ Without much fall of blood.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The Lord said unto me, Distress not the Moabites, neither contend with them in battle." {
+        citation source="Deut. ii. 9."
+      }
+      
+      example sentence="""
+In ambitious strength I did
+ Contend against thy valor.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To struggle or exert one's self to obtain or retain possession of, or to defend. You sit above, and see vain men below Contend for what you only can bestow. --Dryden" {
+    
+    sense definition="To struggle or exert one’s self to obtain or retain possession of, or to defend." {
+      
+      example sentence="""
+You sit above, and see vain men below
+ Contend for what you only can bestow.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To strive in debate; to engage in discussion; to dispute; to argue. The question which our author would contend for. --Locke. Many things he fiercely contended about were trivial. --Dr. H. More. Syn: To struggle; fight; combat; vie; strive; oppose; emulate; contest; litigate; dispute; debate. Contend \\Con*tend\"\\, v. t. To struggle for; to contest. [R.] Carthage shall contend the world with Rome.Dryden" {
+    
+    sense definition="To strive in debate; to engage in discussion; to dispute; to argue." {
+      
+      example sentence="The question which our author would contend for." {
+        citation source="Locke."
+      }
+      
+      example sentence="Many things he fiercely contended about were trivial." {
+        citation source="Dr. H. More."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To struggle for; to contest." {
+      
+      example sentence="Carthage shall contend the world with Rome.Dryden."
+    }
+  }
 }

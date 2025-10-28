@@ -1,17 +1,23 @@
 dictionary-entry headword="Parotid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pa*rot\"id" region="General American"
-
-  etymology "L. parotis, -idis, Gr. ?, ?; ? beside, near + ?, ?, the ear: cf. F. parotide."
-
-  part-of-speech pos="noun" {
-    sense definition="Parotid , n. The parotid gland. Parotid \\Pa*rot\"id\\, a. Situated near the ear; -- applied especially to the salivary gland near the ear. (b) Of, pertaining to, or in the region of, the parotid gland" {
-      label type="domain" value="Anat"
+  
+  etymology "[L. parotis, -idis, Gr. �, �; παρά beside, near + �, �, the ear: cf. F. parotide. ]"
+  pronunciation respelling="Pa-rot′id" language="en" script="Latn"
+  pronunciation respelling="Pa-rot′id" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Situated near the ear; – applied especially to the salivary gland near the ear." {
     }
-
+    
+    sense definition="Of, pertaining to, or in the region of, the parotid gland." {
+      
+      label type="domain" value="Anat."
+    }
   }
-
-  phrase key="Parotid gland" {
-    definition "one of the salivary glands situated just in front of or below the ear. It is the largest of the salivary glands in man, and its duct opens into the interior of the mouth opposite the second molar of the upper jaw"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The parotid gland." {
+    }
   }
-
 }

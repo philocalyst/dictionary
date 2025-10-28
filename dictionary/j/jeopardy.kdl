@@ -1,13 +1,26 @@
 dictionary-entry headword="Jeopardy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Jeop\"ard*y" region="General American"
-
-  etymology "OE. jupartie, juperti, jeuparti, OF. jeu parti an even game, a game in which the chances are even; OF. jeu, ju, F. jeu (L. jocus jest) + F. partier to divide, L. partire to divide. See {Joke}, and {Part}."
-
+  
+  etymology "[OE. jupartie, juperti, jeuparti, OF. jeu parti an even game, a game in which the chances are even; OF. jeu, ju, F. jeu (L. jocus jest) + F. partier to divide, L. partire to divide. See Joke, and Part.]"
+  pronunciation respelling="Jeop′ard-y" language="en" script="Latn"
+  pronunciation respelling="Jeop′ard-y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Jeopardy , n. Exposure to death, loss, or injury; hazard; danger. There came down a storm of wind on the lake; and they were filled with water, and were in jeopardy. --Luke viii. 23. Look to thyself, thou art in jeopardy. --Shak. Syn: Danger; peril; hazard; risk. See . Jeopardy \\Jeop\"ard*y\\, v. t. To jeopardize. [R.] --Thackeray" {
-      cross-reference type="related term" target="Danger"
+    
+    sense definition="Exposure to death, loss, or injury; hazard; danger." {
+      
+      example sentence="There came down a storm of wind on the lake; and they were filled with water, and were in jeopardy." {
+        citation source="Luke viii. 23."
+      }
+      
+      example sentence="Look to thyself, thou art in jeopardy." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To jeopardize." {
+    }
+  }
 }

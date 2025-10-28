@@ -1,26 +1,71 @@
 dictionary-entry headword="Stray" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Stray , v. t. To cause to stray. --Shak. Stray \\Stray\\, a. [Cf. OF. estrai['e], p. p. of estraier. See" {
+  
+  etymology "[OF. estraier, estraer, to stray, or as adj., stray, fr. (assumed) L. stratarius roving the streets, fr. L. strata (sc. via) a paved road. See Street, and Stray, adjective]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To wander, as from a direct course; to deviate, or go out of the way." {
+      
+      example sentence="Thames among the wanton valleys strays." {
+        citation source="Denham."
+      }
     }
-
+    
+    sense definition="To wander from company, or from the proper limits; to rove at large; to roam; to go astray." {
+      
+      example sentence="""
+Now, until the break of day,
+ Through this house each fairy stray.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="A sheep doth very often stray." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Figuratively, to wander from the path of duty or rectitude; to err." {
+      
+      example sentence="We have erred and strayed from thy ways." {
+        citation source="��� of Com. Prayer."
+      }
+      
+      example sentence="""
+While meaner things, whom instinct leads,
+ Are rarely known to stray.
+""" {
+        citation source="Cowper."
+      }
+    }
   }
-
-  phrase key="Stray" {
-    definition "v. i., and cf. , .] Having gone astray; strayed; wandering; as, a strayhorse or sheep"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to stray." {
+    }
   }
-
-  phrase key="Stray line" {
-    definition "that portion of the log line which is veered from the reel to allow the chip to get clear of the stern eddies before the glass is turned"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Having gone astray; strayed; wandering; as, a strayhorse or sheep." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Stray mark" {
-    definition "Any domestic animal that has an inclosure, or its proper place and company, and wanders at large, or is lost; an estray. Used also figuratively. Seeing him wander about, I took him up for a stray. --Dryden"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any domestic animal that has an inclosure, or its proper place and company, and wanders at large, or is lost; an estray. Used also figuratively." {
+      
+      example sentence="Seeing him wander about, I took him up for a stray." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="The act of wandering or going astray." {
+    }
   }
-
-  phrase key="Straying" {
-    definition "To wander, as from a direct course; to deviate, or go out of the way. Thames among the wanton valleys strays. --Denham"
-  }
-
 }

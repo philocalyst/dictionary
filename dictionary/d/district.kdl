@@ -1,36 +1,43 @@
 dictionary-entry headword="District" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis\"trict" region="General American"
-
-  etymology "L. districtus, p. p."
-
+  
+  etymology "[L. districtus, p. p.]"
+  pronunciation respelling="Dis′trict" language="en" script="Latn"
+  pronunciation respelling="Dis′trict" language="en" script="Latn"
+  pronunciation respelling="Dis′trict" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="District , a. Rigorous; stringent; harsh. [Obs.] Punishing with the rod of district severity. --Foxe. District \\Dis\"trict\\, n. [LL. districtus district, fr. L. districtus, p. p. of distringere: cf. F. district. See" {
+    
+    sense definition="Rigorous; stringent; harsh." {
+      
+      example sentence="Punishing with the rod of district severity." {
+        citation source="Foxe."
+      }
     }
-
   }
-
-  phrase key="Distrain" {
-    definition "The territory within which the lord has the power of coercing and punishing"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The territory within which the lord has the power of coercing and punishing." {
+    }
+    
+    sense definition="A division of territory; a defined portion of a state, town, or city, etc., made for administrative, electoral, or other purposes; as, a congressional district, judicial district, land district, school district, etc." {
+      
+      example sentence="To exercise exclusive legislation . . . over such district not exceeding ten miles square." {
+        citation source="The Constitution of the United States."
+      }
+    }
+    
+    sense definition="Any portion of territory of undefined extent; a region; a country; a tract." {
+      
+      example sentence="These districts which between the tropics lie." {
+        citation source="Blackstone."
+      }
+    }
   }
-
-  phrase key="Congressional district" {
-    definition "See under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To divide into districts or limited portions of territory; as, legislatures district States for the choice of representatives." {
+    }
   }
-
-  phrase key="District attorney" {
-    definition "the prosecuting officer of a district or district court"
-  }
-
-  phrase key="District court" {
-    definition "a subordinate municipal, state, or United States tribunal, having jurisdiction in certain cases within a judicial district"
-  }
-
-  phrase key="District judge" {
-    definition "one who presides over a district court"
-  }
-
-  phrase key="District school" {
-    definition "a public school for the children within a school district. Syn: Division; circuit; quarter; province; tract; region; country. District \\Dis\"trict\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To divide into districts or limited portions of territory; as, legislatures district States for the choice of representatives"
-  }
-
 }

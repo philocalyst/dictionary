@@ -1,21 +1,50 @@
 dictionary-entry headword="Hinge" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Hinge , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Hinged"
+  
+  etymology "[OE. henge, heeng; akin to D. heng, LG. henge, Prov. E. hingle a small hinge; connected with hang, v., and Icel. hengja to hang. See Hang.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The hook with its eye, or the joint, on which a door, gate, lid, etc., turns or swings; a flexible piece, as a strip of leather, which serves as a joint to turn on." {
+      
+      example sentence="""
+The gate self-opened wide,
+ On golden hinges turning.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="That on which anything turns or depends; a governing principle; a cardinal point or rule; as, this argument was the hinge on which the question turned." {
+    }
+    
+    sense definition="One of the four cardinal points, east, west, north, or south." {
+      
+      example sentence="When the moon is in the hinge at East." {
+        citation source="Creech."
+      }
+      
+      example sentence="Nor slept the winds . . . but rushed abroad." {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Mech."
+    }
   }
-
-  phrase key="Hinging" {
-    definition "To attach by, or furnish with, hinges"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To attach by, or furnish with, hinges." {
+    }
+    
+    sense definition="To bend." {
+    }
   }
-
-  phrase key="Hinge joint" {
-    definition "See . (b) Any joint resembling a hinge, by which two pieces are connected so as to permit relative turning in one plane"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To stand, depend, hang, or turn, as on a hinge; to depend chiefly for a result or decision or for force and validity; – usually with on or upon; as, the argument hinges on this point." {
+    }
   }
-
-  phrase key="To be off the hinges" {
-    definition "to be in a state of disorder or irregularity; to have lost proper adjustment. --Tillotson"
-  }
-
 }

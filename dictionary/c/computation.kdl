@@ -1,18 +1,22 @@
 dictionary-entry headword="Computation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com`pu*ta\"tion" region="General American"
-
-  etymology "L. computatio: cf. F. computation."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act or process of computing; calculation; reckoning. By just computation of the time. --Shak. By a computation backward from ourselves. --Bacon" {
-    }
-
-  }
-
+  
+  etymology "[L. computatio: cf. F. computation.]"
+  pronunciation respelling="Comˊpu-ta′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The result of computation; the amount computed. Syn: Reckoning; calculation; estimate; account" {
+    
+    sense definition="The act or process of computing; calculation; reckoning." {
+      
+      example sentence="By just computation of the time." {
+        citation source="Shak."
+      }
+      
+      example sentence="By a computation backward from ourselves." {
+        citation source="Bacon."
+      }
     }
-
+    
+    sense definition="The result of computation; the amount computed." {
+    }
   }
-
 }

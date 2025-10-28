@@ -1,22 +1,43 @@
 dictionary-entry headword="Destiny" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Des\"ti*ny" region="General American"
-
-  etymology "OE. destinee, destene, F. destin['e"
-
+  
+  etymology "[OE. destinee, destene, F. destinée, from destiner. See Destine.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Des′ti-ny" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That to which any person or thing is destined; predetermined state; condition foreordained by the Divine or by human will; fate; lot; doom. Thither he Will come to know his destiny. --Shak. No man of woman born, Coward or brave, can shun his destiny. --Bryant" {
+    
+    sense definition="That to which any person or thing is destined; predetermined state; condition foreordained by the Divine or by human will; fate; lot; doom." {
+      
+      example sentence="""
+Thither he
+ Will come to know his destiny.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+No man of woman born,
+ Coward or brave, can shun his destiny.
+""" {
+        citation source="Bryant."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The fixed order of things; invincible necessity; fate; a resistless power or agency conceived of as determining the future, whether in general or of an individual. But who can turn the stream of destiny? --Spenser. Fame comes only when deserved, and then is as inevitable as destiny, for it is destiny. --Longfellow" {
+    
+    sense definition="The fixed order of things; invincible necessity; fate; a resistless power or agency conceived of as determining the future, whether in general or of an individual." {
+      
+      example sentence="But who can turn the stream of destiny?" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Fame comes only when deserved, and then is as inevitable as destiny, for it is destiny." {
+        citation source="Longfellow."
+      }
+      
+      example sentence="Marked by the Destinies to be avoided." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Anc. Myth."
     }
-
   }
-
-  phrase key="The Destinies" {
-    definition "the three Parc, or Fates; the supposed powers which preside over human life, and determine its circumstances and duration. Marked by the Destinies to be avoided. --Shak"
-  }
-
 }

@@ -1,20 +1,31 @@
 dictionary-entry headword="Considerate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*sid\"er*ate" region="General American"
-
-  etymology "L. consideratus, p. p."
-
-  part-of-speech pos="noun" {
-    sense definition="Given to consideration or to sober reflection; regardful of consequences or circumstances; circumspect; careful; esp. careful of the rights, claims, and feelings of other. Of dauntless courage and considerate pride. --Milton. ?neas is patient, considerate, and careful of his people. --Dryden. The wisest and most considerate men in the world. --Sharp" {
+  
+  etymology "[L. consideratus, p. p.]"
+  pronunciation respelling="(kŏn-sĭd′ẽr-ā̍t)" language="en" script="Latn"
+  pronunciation respelling="Con-sid′er-ate " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Given to consideration or to sober reflection; regardful of consequences or circumstances; circumspect; careful; esp. careful of the rights, claims, and feelings of others." {
+      
+      example sentence="Of dauntless courage and considerate pride." {
+        citation source="Milton."
+      }
+      
+      example sentence="Æneas is patient, considerate, and careful of his people." {
+        citation source="Dryden."
+      }
+      
+      example sentence="The wisest and most considerate men in the world." {
+        citation source="Sharp."
+      }
     }
-
-    sense definition="Having respect to; regardful. [R.] They may be . . . more considerate of praise. --Dr. H. More. Syn: Thoughtful; reflective; careful; discreet; prudent; deliberate; serious. See . --" {
-      cross-reference type="related term" target="Thoughtful"
+    
+    sense definition="Having respect to; regardful." {
+      
+      example sentence="They may be . . . more considerate of praise." {
+        citation source="Dr. H. More."
+      }
     }
-
   }
-
-  phrase key="Con*sid\"er*ate*ly" {
-    definition "adv. -- , n"
-  }
-
 }

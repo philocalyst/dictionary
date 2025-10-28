@@ -1,22 +1,39 @@
 dictionary-entry headword="Politic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pol`i*tic" region="General American"
-
-  etymology "Archaic"
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to polity, or civil government; political; as, the body politic. See under . He with his people made all but one politic body. --Sir P. Sidney" {
-      cross-reference type="related term" target="Body"
-    }
-
-  }
-
+  
+  etymology "[L. politicus political, Gr. � belonging to the citizens or to the state, fr.� citizen: cf. F. politique. See Police, and cf. ePolitical.]"
+  pronunciation respelling="Pol′i-tic" language="en" script="Latn"
+  pronunciation respelling="Polˊi-tic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Pertaining to, or promoting, a policy, especially a national policy; well-devised; adapted to its end, whether right or wrong; -- said of things; as, a politic treaty. ``Enrich'd with politic grave counsel.'' --Shak" {
+    
+    sense definition="Of or pertaining to polity, or civil government; political; as, the body politic. See under Body." {
+      
+      example sentence="He with his people made all but one politic body." {
+        citation source="Sir P. Sidney."
+      }
     }
-
-    sense definition="Sagacious in promoting a policy; ingenious in devising and advancing a system of management; devoted to a scheme or system rather than to a principle; hence, in a good sense, wise; prudent; sagacious; and in a bad sense, artful; unscrupulous; cunning; -- said of persons. Politic with my friend, smooth with mine enemy. --Shak. Syn: Wise; prudent; sagacious; discreet; provident; wary; artful; cunning" {
+    
+    sense definition="Pertaining to, or promoting, a policy, especially a national policy; well-devised; adapted to its end, whether right or wrong; – said of things; as, a politic treaty." {
     }
-
+    
+    sense definition="Sagacious in promoting a policy; ingenious in devising and advancing a system of management; devoted to a scheme or system rather than to a principle; hence, in a good sense, wise; prudent; sagacious; and in a bad sense, artful; unscrupulous; cunning; – said of persons." {
+      
+      example sentence="Politic with my friend, smooth with mine enemy." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A politician." {
+      
+      example sentence="""
+Swiftly the politic goes; is it dark? he borrows a lantern;
+ Slowly the statesman and sure, guiding his feet by the stars.
+""" {
+        citation source="Lowell."
+      }
+    }
+  }
 }

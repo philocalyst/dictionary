@@ -1,33 +1,58 @@
 dictionary-entry headword="Forth" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. for[eth"
-
-  part-of-speech pos="verb" {
-    sense definition="Forth , v., fr. for akin to D. voort, G. fort [root]78. See , , and cf" {
-      cross-reference type="related term" target="Fore"
-      cross-reference type="related term" target="For"
-      cross-reference type="related term" target="Afford"
+  
+  etymology "[AS. forð, fr. for akin to D. voort, G. fort √78. See Fore, For, and cf. Afford, Further, adverb]"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Forward; onward in time, place, or order; in advance from a given point; on to end; as, from that day forth; one, two, three, and so forth." {
+      
+      example sentence="Lucas was Paul’s companion, at the leastway from the sixteenth of the Acts forth." {
+        citation source="Tyndale."
+      }
+      
+      example sentence="From this time forth, I never will speak word." {
+        citation source="Shak."
+      }
+      
+      example sentence="I repeated the Ave Maria; the inquisitor bad me say forth; I said I was taught no more." {
+        citation source="Strype."
+      }
     }
-
+    
+    sense definition="Out, as from a state of concealment, retirement, confinement, nondevelopment, or the like; out into notice or view; as, the plants in spring put forth leaves." {
+      
+      example sentence="""
+When winter past, and summer scarce begun,
+ Invites them forth to labor in the sun.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Beyond a (certain) boundary; away; abroad; out." {
+      
+      example sentence="I have no mind of feasting forth to-night." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Throughly; from beginning to end." {
+    }
   }
-
-  phrase key="Further" {
-    definition "Forward; onward in time, place, or order; in advance from a given point; on to end; as, from that day forth; one, two, three, and so forth. Lucas was Paul's companion, at the leastway from the sixteenth of the Acts forth. --Tyndale. From this time forth, I never will speak word. --Shak. I repeated the Ave Maria; the inquisitor bad me say forth; I said I was taught no more. --Strype"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="Forth from; out of." {
+      
+      example sentence="Some forth their cabins peep." {
+        citation source="Donne."
+      }
+    }
   }
-
-  phrase key="And so forth" {
-    definition "See under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A way; a passage or ford." {
+    }
   }
-
-  phrase key="And" {
-    definition "and"
-  }
-
-  phrase key="Forth of" {
-    definition "out of. --Shak"
-  }
-
-  phrase key="To bring forth" {
-    definition "See under . Forth \\Forth\\, prep. Forth from; out of. Some forth their cabins peep. --Donne. Forth \\Forth\\, n. [OE., a ford. ? 78. See .] A way; a passage or ford. [Obs.] --Todd"
-  }
-
 }

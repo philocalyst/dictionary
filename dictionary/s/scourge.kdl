@@ -1,26 +1,55 @@
 dictionary-entry headword="Scourge" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Scourged}; p. pr. & vb. n. {Scourging}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To whip severely; to lash. Is it lawful for you to scourge a . . . Roman? --Acts xxii" {
-    }
-
-    sense definition="A lash; a strap or cord; especially, a lash used to inflict pain or punishment; an instrument of punishment or discipline; a whip. Up to coach then goes The observed maid, takes both the scourge and reins. --Chapman" {
-    }
-
-    sense definition="Hence, a means of inflicting punishment, vengeance, or suffering; an infliction of affliction; a punishment. Sharp scourges of adversity. --Chaucer. What scourge for perjury Can this dark monarchy afford false Clarence? --Shak" {
-    }
-
-  }
-
+  
+  etymology "[F. escourgée, fr. L. excoriata (sc. scutica) a stripped off (lash or whip), fr. excoriare to strip, to skin. See Excoriate.]"
+  
   part-of-speech pos="noun" {
-    sense definition="2. To punish with severity; to chastise; to afflict, as for sins or faults, and with the purpose of correction. Whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth. --Heb. xii. 6" {
+    
+    sense definition="A lash; a strap or cord; especially, a lash used to inflict pain or punishment; an instrument of punishment or discipline; a whip." {
+      
+      example sentence="""
+Up to coach then goes
+ The observed maid, takes both the scourge and reins.
+""" {
+        citation source="Chapman."
+      }
     }
-
-    sense definition="To harass or afflict severely. To scourge and impoverish the people. --Brougham. Scourge \\Scourge\\, n. [F. escourg['e]e, fr. L. excoriata (sc. scutica) a stripped off (lash or whip), fr. excoriare to strip, to skin. See .]" {
-      cross-reference type="related term" target="Excoriate"
+    
+    sense definition="Hence, a means of inflicting punishment, vengeance, or suffering; an infliction of affliction; a punishment." {
+      
+      example sentence="Sharp scourges of adversity." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+What scourge for perjury
+ Can this dark monarchy afford false Clarence?
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To whip severely; to lash." {
+      
+      example sentence="Is it lawful for you to scourge a . . . Roman?" {
+        citation source="Acts xxii. 25."
+      }
+    }
+    
+    sense definition="To punish with severity; to chastise; to afflict, as for sins or faults, and with the purpose of correction." {
+      
+      example sentence="Whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth." {
+        citation source="Heb. xii. 6."
+      }
+    }
+    
+    sense definition="To harass or afflict severely." {
+      
+      example sentence="To scourge and impoverish the people." {
+        citation source="Brougham."
+      }
+    }
+  }
 }

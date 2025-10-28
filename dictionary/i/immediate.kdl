@@ -1,21 +1,34 @@
 dictionary-entry headword="Immediate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*me\"di*ate" region="General American"
-
-  etymology "F. imm['e"
-
+  
+  etymology "[F. immédiat. See In- not, and Mediate.]"
+  pronunciation respelling="Im-me′di-ate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Immediate , a. diat. See not, and" {
-      cross-reference type="related term" target="In-"
+    
+    sense definition="Not separated in respect to place by anything intervening; proximate; close; as, immediate contact." {
+      
+      example sentence="You are the most immediate to our throne." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Not deferred by an interval of time; present; instant." {
+      
+      example sentence="""
+Death . . . not yet inflicted, as he feared,
+ By some immediate stroke.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Acting with nothing interposed or between, or without the intervention of another object as a cause, means, or agency; acting, perceived, or produced, directly; as, an immediate cause." {
+      
+      example sentence="The immediate knowledge of the past is therefore impossible." {
+        citation source="Sir. W. Hamilton."
+      }
+      
+      label type="domain" value="Surg."
+    }
   }
-
-  phrase key="Mediate" {
-    definition "Not separated in respect to place by anything intervening; proximate; close; as, immediate contact. You are the most immediate to our throne. --Shak"
-  }
-
-  phrase key="Immediate amputation" {
-    definition "an amputation performed within the first few hours after an injury, and before the the effects of the shock have passed away. Syn: Proximate; close; direct; next"
-  }
-
 }

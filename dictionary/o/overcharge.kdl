@@ -1,27 +1,43 @@
 dictionary-entry headword="Overcharge" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="O`ver*charge\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Overcharge , v. t. [Cf" {
-      cross-reference type="related term" target="Supercharge"
+  
+  etymology "[Cf. Supercharge, Surcharge.]"
+  pronunciation respelling="Oˊver-charge′" language="en" script="Latn"
+  pronunciation respelling="Oˊver-charge′" language="en" script="Latn"
+  pronunciation respelling="O′ver-chargeˊ" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To charge or load too heavily; to burden; to oppress; to cloy." {
     }
-
+    
+    sense definition="To fill too full; to crowd." {
+      
+      example sentence="Our language is overcharged with consonants." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To charge (a buyer) an excessive price; to charge beyond a fair rate or price." {
+    }
+    
+    sense definition="To exaggerate; as, to overcharge a description." {
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Surcharge" {
-    definition "To charge or load too heavily; to burden; to oppress; to cloy. --Sir W. Raleigh"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make excessive charges." {
+    }
   }
-
-  phrase key="Overcharged mine" {
-    definition "See , under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An excessive load or burden." {
+    }
+    
+    sense definition="An excessive charge in an account." {
+    }
   }
-
-  phrase key="Globe" {
-    definition "Overcharge \\O`ver*charge\"\\, v. i. To make excessive charges. Overcharge \\O\"ver*charge`\\, n. [Cf"
-  }
-
-  phrase key="Supercharge" {
-    definition "An excessive load or burden"
-  }
-
 }

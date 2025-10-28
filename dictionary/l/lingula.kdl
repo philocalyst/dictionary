@@ -1,23 +1,18 @@
-dictionary-entry headword="Lingula" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lin\"gu*la" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A tonguelike process or part" {
-      label type="domain" value="Anat"
-    }
-
-  }
-
+dictionary-entry headword="lingula" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L., a little tongue.]"
+  pronunciation respelling="(lĭṉ′gū̍-lȧ)" language="en" script="Latn"
+  pronunciation respelling="(lĭṉ′gū̍-lē)" language="en" script="Latn"
+  pronunciation respelling="lin′gu-la " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) Any one of numerous species of brachiopod shells belonging to the genus , and related genera. See , and Illustration in Appendix" {
-      cross-reference type="related term" target="Lingula"
-      cross-reference type="related term" target="Brachiopoda"
+    
+    sense definition="A tonguelike process or part." {
     }
-
+    
+    sense definition="Any one of numerous species of brachiopod shells belonging to the genus Lingula, and related genera. See Brachiopoda, and Illustration in Appendix." {
+      
+      label type="domain" value="Geol."
+    }
   }
-
-  phrase key="Lingula flags" {
-    definition "a group of strata in the lower Silurian or Cambrian system of Wales, in which some of the layers contain vast numbers of a species of Lingula"
-  }
-
 }

@@ -1,46 +1,97 @@
 dictionary-entry headword="Pay" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OF. peier, fr. L. picare to pitch, pix pitch: cf. OF. peiz pitch, F. poix. See Pitch a black substance.]"
+  pronunciation respelling="(pā)" language="en" script="Latn"
+  pronunciation respelling="(pād)" language="en" script="Latn"
+  pronunciation respelling="(pā)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cover, as bottom of a vessel, a seam, a spar, etc., with tar or pitch, or waterproof composition of tallow, resin, etc.; to smear." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To satisfy, or content; specifically, to satisfy (another person) for service rendered, property delivered, etc.; to discharge one’s obligation to; to make due return to; to compensate; to remunerate; to recompense; to requite; as, to pay workmen or servants." {
+      
+      example sentence="May no penny ale them pay [*i. e.*, satisfy]." {
+        citation source="P. Plowman."
+      }
+      
+      example sentence="[She] pays me with disdain." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Hence, figuratively: To compensate justly; to requite according to merit; to reward; to punish; to retort or retaliate upon." {
+      
+      example sentence="For which, or pay me quickly, or I'll pay you." {
+        citation source="B. Jonson."
+      }
+    }
+    
+    sense definition="To discharge, as a debt, demand, or obligation, by giving or doing what is due or required; to deliver the amount or value of to the person to whom it is owing; to discharge a debt by delivering (money owed)." {
+      
+      example sentence="Have patience with me, and I will pay thee all." {
+        citation source="Matt. xviii. 26."
+      }
+      
+      example sentence="If they pay this tax, they starve." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To discharge or fulfill, as a duty; to perform or render duty, as that which has been promised." {
+      
+      example sentence="This day have I paid my vows." {
+        citation source="Prov. vii. 14."
+      }
+    }
+    
+    sense definition="To give or offer, without an implied obligation; as, to pay attention; to pay a visit." {
+      
+      example sentence="Not paying me a welcome." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Naut."
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To give a recompense; to make payment, requital, or satisfaction; to discharge a debt." {
+      
+      example sentence="The wicked borroweth, and payeth not again." {
+        citation source="Ps. xxxvii. 21."
+      }
+    }
+    
+    sense definition="Hence, to make or secure suitable return for expense or trouble; to be remunerative or profitable; to be worth the effort or pains required; as, it will pay to ride; it will pay to wait; politeness always pays." {
+      
+      example sentence="'T was I paid for your sleeps; I watched your wakings." {
+        citation source="Beau. & Fl."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Satisfaction; content. --Chaucer" {
+    
+    sense definition="Satisfaction; content." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="An equivalent or return for money due, goods purchased, or services performed; salary or wages for work or service; compensation; recompense; payment; hire; as, the pay of a clerk; the pay of a soldier. Where only merit constant pay receives. --Pope. There is neither pay nor plunder to be got. --L'Estrange" {
+    
+    sense definition="An equivalent or return for money due, goods purchased, or services performed; salary or wages for work or service; compensation; recompense; payment; hire; as, the pay of a clerk; the pay of a soldier." {
+      
+      example sentence="Where only merit constant pay receives." {
+        citation source="Pope."
+      }
+      
+      example sentence="There is neither pay nor plunder to be got." {
+        citation source="L'Estrange."
+      }
+      
+      label type="domain" value="Mining"
     }
-
   }
-
-  phrase key="Full pay" {
-    definition "the whole amount of wages or salary; maximum pay; especially, the highest pay or allowance to civil or military officers of a certain rank, without deductions"
-  }
-
-  phrase key="Half pay" {
-    definition "See under"
-  }
-
-  phrase key="Pay day" {
-    definition "the day of settlement of accounts"
-  }
-
-  phrase key="Pay dirt" {
-    definition "earth which yields a profit to the miner"
-  }
-
-  phrase key="Pay office" {
-    definition "a place where payment is made"
-  }
-
-  phrase key="Pay roll" {
-    definition "Hence, to make or secure suitable return for expense or trouble; to be remunerative or profitable; to be worth the effort or pains required; as, it will pay to ride; it will pay to wait; politeness always pays. Pay \\Pay\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Paying" {
-    definition "To satisfy, or content; specifically, to satisfy (another person) for service rendered, property delivered, etc.; to discharge one's obligation to; to make due return to; to compensate; to remunerate; to recompense; to requite; as, to pay workmen or servants. May no penny ale them pay [i. e., satisfy]. --P. Plowman. [She] pays me with disdain. --Dryden"
-  }
-
-  phrase key="To pay off" {
-    definition "To make compensation to and discharge; as, to pay off the crew of a ship. (b) To allow (a thread, cord, etc.) to run off; to unwind"
-  }
-
 }

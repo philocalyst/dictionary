@@ -1,27 +1,30 @@
 dictionary-entry headword="Military" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mil\"i*ta*ry" region="General American"
-
-  etymology "L. militaris, militarius, from miles, militis, soldier: cf. F. militaire."
-
+  
+  etymology "[L. militaris, militarius, from miles, militis, soldier: cf. F. militaire.]"
+  pronunciation respelling="Mil′i-ta-ry" language="en" script="Latn"
+  pronunciation respelling="Mil′i-ta-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to soldiers, to arms, or to war; belonging to, engaged in, or appropriate to, the affairs of war; as, a military parade; military discipline; military bravery; military conduct; military renown. Nor do I, as an enemy to peace, Troop in the throngs of military men. --Shak" {
+    
+    sense definition="Of or pertaining to soldiers, to arms, or to war; belonging to, engaged in, or appropriate to, the affairs of war; as, a military parade; military discipline; military bravery; military conduct; military renown." {
+      
+      example sentence="""
+Nor do I, as an enemy to peace,
+ Troop in the throngs of military men.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Performed or made by soldiers; as, a military election; a military expedition. --Bacon" {
+    
+    sense definition="Performed or made by soldiers; as, a military election; a military expedition." {
+      
+      label type="domain" value="a"
     }
-
   }
-
-  phrase key="Military law" {
-    definition "See , under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The whole body of soldiers; soldiery; militia; troops; the army." {
+    }
   }
-
-  phrase key="Military order" {
-    definition "A command proceeding from a military superior. (b) An association of military persons under a bond of certain peculiar rules; especially, such an association of knights in the Middle Ages, or a body in modern times taking a similar form, membership of which confers some distinction"
-  }
-
-  phrase key="Military tenure" {
-    definition "tenure of land, on condition of performing military service. Military \\Mil\"i*ta*ry\\, n. The whole body of soldiers; soldiery; militia; troops; the army"
-  }
-
 }

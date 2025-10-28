@@ -1,14 +1,39 @@
 dictionary-entry headword="Bourne" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bourn" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Bourn , Bourne \\Bourne\\, n. [OE. burne, borne, AS. burna; akin to OS. brunno spring, G. born, brunnen, OHG. prunno, Goth. brunna, Icel. brunnr, and perh. to Gr. ?. The root is prob. that of burn, v., because the source of a stream seems to issue forth bubbling and boiling from the earth. Cf" {
+  
+  etymology "[OE. burne, borne, AS. burna; akin to OS. brunno spring, G. born, brunnen, OHG. prunno, Goth. brunna, Icel. brunnr, and perh. to Gr. �. The root is prob. that of burn, v., because the source of a stream seems to issue forth bubbling and boiling from the earth. Cf. Torrent, and see Burn, verb]"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A stream or rivulet; a burn." {
+      
+      example sentence="My little boat can safely pass this perilous bourn." {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="Torrent" {
-    definition "and see , v.] A stream or rivulet; a burn. My little boat can safely pass this perilous bourn. --Spenser. Bourn \\Bourn\\, Bourne \\Bourne\\, n. A bound; a boundary; a limit. Hence: Point aimed at; goal. Where the land slopes to its watery bourn. --Cowper. The undiscovered country, from whose bourn No traveler returns. --Shak. Sole bourn, sole wish, sole object of my song. --Wordsworth. To make the doctrine . . . their intellectual bourne. --Tyndall"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bound; a boundary; a limit. Hence: Point aimed at; goal." {
+      
+      example sentence="Where the land slopes to its watery bourn." {
+        citation source="Cowper."
+      }
+      
+      example sentence="""
+The undiscovered country, from whose bourn
+ No traveler returns.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Sole bourn, sole wish, sole object of my song." {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="To make the doctrine . . . their intellectual bourne." {
+        citation source="Tyndall."
+      }
+    }
   }
-
 }

@@ -1,16 +1,18 @@
 dictionary-entry headword="Foxglove" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fox\"glove`" region="General American"
-
-  etymology "AS. foxes-gl[=o"
-
+  
+  etymology "[AS. foxes-glōfa, foxes-clōfa,foxes-clife.]"
+  pronunciation respelling="Fox′gloveˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Foxglove , n. fa, foxes-cl[=o]fa,foxes-clife.] Any plant of the genus . The common English foxglove () is a handsome perennial or biennial plant, whose leaves are used as a powerful medicine, both as a sedative and diuretic. See . Pan through the pastures oftentimes hath run To pluck the speckled foxgloves from their stem. --W. Browne" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Digitalis"
-      cross-reference type="related term" target="Digitalis purpurea"
-      cross-reference type="related term" target="Digitalis"
+    
+    sense definition="Any plant of the genus Digitalis. The common English foxglove (Digitalis purpurea) is a handsome perennial or biennial plant, whose leaves are used as a powerful medicine, both as a sedative and diuretic. See Digitalis." {
+      
+      example sentence="""
+Pan through the pastures oftentimes hath run
+ To pluck the speckled foxgloves from their stem.
+""" {
+        citation source="W. Browne."
+      }
     }
-
   }
-
 }

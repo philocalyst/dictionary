@@ -1,14 +1,35 @@
 dictionary-entry headword="Extraordinary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*traor\"di*na*ry" region="General American"
-
+  
+  etymology "[L. extraordinarius; extra on the outside + ordinarius: cf. F. extraordinaire. See Ordinary.]"
+  pronunciation respelling="Ex-traor′di-na-ry" language="en" script="Latn"
+  pronunciation respelling="Ex-traor′di-na-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Extraordinary , a. [L. extraordinarius; extra on the outside + ordinarius: cf. F. extraordinaire. See" {
+    
+    sense definition="Beyond or out of the common order or method; not usual, customary, regular, or ordinary; as, extraordinary evils; extraordinary remedies." {
+      
+      example sentence="""
+Which dispose
+ To something extraordinary my thoughts.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Exceeding the common degree, measure. or condition; hence, remarkable; uncommon; rare; wonderful; as, extraordinary talents or grandeur." {
+    }
+    
+    sense definition="Employed or sent upon an unusual or special service; as, an ambassador extraordinary." {
+    }
   }
-
-  phrase key="Ordinary" {
-    definition "Beyond or out of the common order or method; not usual, customary, regular, or ordinary; as, extraordinary evils; extraordinary remedies. Which dispose To something extraordinary my thoughts. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is extraordinary; – used especially in the plural; as, extraordinaries excepted, there is nothing to prevent success." {
+      
+      example sentence="Their extraordinary did consist especially in the matter of prayers and devotions." {
+        citation source="Jer. Taylor."
+      }
+    }
   }
-
 }

@@ -1,12 +1,91 @@
 dictionary-entry headword="Stark" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adverb" {
-    sense definition="Stark , adv. Wholly; entirely; absolutely; quite; as, stark mind. --Shak. Held him strangled in his arms till he was stark dead. --Fuller" {
+  
+  etymology "[OE. stark stiff, strong, AS. stearc; akin to OS. starc strong, D. sterk, OHG. starc, starah, G. & Sw. stark, Dan. staerk, Icel. sterkr, Goth. gastaúrknan to become dried up, Lith. strëgti to stiffen, to freeze. Cf. Starch, adjective & noun]"
+  pronunciation respelling="(stärk)" language="en" script="Latn"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  pronunciation respelling="(stärk)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Stiff; rigid." {
+      
+      example sentence="Whose senses all were straight benumbed and stark." {
+        citation source="Spenser."
+      }
+      
+      example sentence="His heart gan wax as stark as marble stone." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Many a nobleman lies stark and stiff
+ Under the hoofs of vaunting enemies.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The north is not so stark and cold." {
+        citation source="B. Jonson."
+      }
     }
-
+    
+    sense definition="Complete; absolute; full; perfect; entire." {
+      
+      example sentence="""
+Consider the stark security
+ The common wealth is in now.
+""" {
+        citation source="B. Jonson."
+      }
+    }
+    
+    sense definition="Strong; vigorous; powerful." {
+      
+      example sentence="A stark, moss-trooping Scot." {
+        citation source="Sir W. Scott."
+      }
+      
+      example sentence="Stark beer, boy, stout and strong beer." {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="Severe; violent; fierce." {
+    }
+    
+    sense definition="Mere; sheer; gross; entire; downright." {
+      
+      example sentence="He pronounces the citation stark nonsense." {
+        citation source="Collier."
+      }
+      
+      example sentence="Rhetoric is very good or stark naught; there’s no medium in rhetoric." {
+        citation source="Selden."
+      }
+    }
   }
-
-  phrase key="Stark naked" {
-    definition "Stiff; rigid. --Chaucer. Whose senses all were straight benumbed and stark. --Spenser. His heart gan wax as stark as marble stone. --Spenser. Many a nobleman lies stark and stiff Under the hoofs of vaunting enemies. --Shak. The north is not so stark and cold. --B. Jonson"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Wholly; entirely; absolutely; quite; as, stark mad." {
+      
+      example sentence="Held him strangled in his arms till he was stark dead." {
+        citation source="Fuller."
+      }
+      
+      example sentence="Strip your sword stark naked." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To stiffen." {
+      
+      example sentence="If horror have not starked your limbs." {
+        citation source="H. Taylor."
+      }
+    }
+  }
 }

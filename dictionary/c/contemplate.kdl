@@ -1,18 +1,47 @@
 dictionary-entry headword="Contemplate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con\"tem*plate" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Contemplate , v. i. To consider or think studiously; to ponder; to reflect; to muse; to meditate. So many hours must I contemplate. --Shak. Contemplate \\Con\"tem*plate\\ (?; 277), v. t. [imp. & p. p" {
+  
+  etymology "[L. contemplatus, p. p. of contemplari to contemplate; con- + templum a space for observation marked out by the augur. See Temple.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="(# or #)" language="en" script="Latn"
+  pronunciation respelling="Con′tem-plate " language="en" script="Latn"
+  pronunciation respelling="Con′tem-plate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To look at on all sides or in all its bearings; to view or consider with continued attention; to regard with deliberate care; to meditate on; to study." {
+      
+      example sentence="""
+To love, at least contemplate and admire,
+ What I see excellent.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+We thus dilate
+ Our spirits to the size of that they contemplate.
+"""
     }
-
+    
+    sense definition="To consider or have in view, as contingent or probable; to look forward to; to purpose; to intend." {
+      
+      example sentence="There remain some particulars to complete the information contemplated by those resolutions." {
+        citation source="A. Hamilton."
+      }
+      
+      example sentence="If a treaty contains any stipulations which contemplate a state of future war." {
+        citation source="Kent."
+      }
+    }
   }
-
-  phrase key="Contemplated" {
-    definition "(# or #); p. pr. & vb. n. .] [L. contemplatus, p. p. of contemplari to contemplate; con- + templum a space for observation marked out by the augur. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To consider or think studiously; to ponder; to reflect; to muse; to meditate." {
+      
+      example sentence="So many hours must I contemplate." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Temple" {
-    definition "To look at on all sides or in all its bearings; to view or consider with continued attention; to regard with deliberate care; to meditate on; to study. To love, at least contemplate and admire, What I see excellent. --Milton. We thus dilate Our spirits to the size of that they contemplate. --Byron"
-  }
-
 }

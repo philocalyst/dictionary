@@ -1,27 +1,90 @@
 dictionary-entry headword="Mute" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L. mutare to change. See {Molt}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Not speaking; uttering no sound; silent. All the heavenly choir stood mute, And silence was in heaven. --Milton. Note: In law a prisoner is said to stand mute, when, upon being arranged, he makes no answer, or does not plead directly, or will not put himself on trial" {
+  
+  etymology "[L. mutare to change. See Molt.]"
+  pronunciation respelling="(mūt)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cast off; to molt." {
+      
+      example sentence="Have I muted all my feathers?" {
+        citation source="Beau. & Fl."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To eject the contents of the bowels; – said of birds." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Incapable of speaking; dumb. --Dryden" {
+    
+    sense definition="The dung of birds." {
     }
-
-    sense definition="Not uttered; unpronounced; silent; also, produced by complete closure of the mouth organs which interrupt the passage of breath; -- said of certain letters. See 5th" {
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Not speaking; uttering no sound; silent." {
+      
+      example sentence="""
+All the heavenly choir stood mute,
+ And silence was in heaven.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Incapable of speaking; dumb." {
+    }
+    
+    sense definition="Not uttered; unpronounced; silent; also, produced by complete closure of the mouth organs which interrupt the passage of breath; – said of certain letters. See 5th Mute, 2." {
+    }
+    
+    sense definition="Not giving a ringing sound when struck; – said of a metal." {
+      
+      example sentence="""
+They spake not a word;
+ But, like dumb statues, or breathing stones,
+ Gazed each on other.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+All sat mute,
+ Pondering the danger with deep thoughts.
+""" {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Mute" {
-    definition "Not giving a ringing sound when struck; -- said of a metal"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who does not speak, whether from physical inability, unwillingness, or other cause." {
+    }
+    
+    sense definition="One who, from deafness, either congenital or from early life, is unable to use articulate language; a deaf-mute." {
+    }
+    
+    sense definition="A person employed by undertakers at a funeral." {
+    }
+    
+    sense definition="A person whose part in a play does not require him to speak." {
+    }
+    
+    sense definition="Among the Turks, an officer or attendant who is selected for his place because he can not speak." {
+    }
+    
+    sense definition="A letter which represents no sound; a silent letter; also, a close articulation; an element of speech formed by a position of the mouth organs which stops the passage of the breath; as, p, b, d, k, t." {
+    }
+    
+    sense definition="A little utensil made of brass, ivory, or other material, so formed that it can be fixed in an erect position on the bridge of a violin, or similar instrument, in order to deaden or soften the tone." {
+    }
   }
-
-  phrase key="Mute swan" {
-    definition "One who does not speak, whether from physical inability, unwillingness, or other cause. Specifically: One who, from deafness, either congenital or from early life, is unable to use articulate language; a deaf-mute. (b) A person employed by undertakers at a funeral. (c) A person whose part in a play does not require him to speak. (d) Among the Turks, an officer or attendant who is selected for his place because he can not speak"
-  }
-
 }

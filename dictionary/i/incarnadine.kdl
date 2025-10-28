@@ -1,14 +1,27 @@
 dictionary-entry headword="Incarnadine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*car\"na*dine" region="General American"
-
+  
+  etymology "[F. incarnadin, It. incarnatino; L. pref. in- in + caro, carnis, flesh. Cf. Carnation, Incarnate.]"
+  pronunciation respelling="In-car′na-dine" language="en" script="Latn"
+  pronunciation respelling="In-car′na-dine" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Incarnadine , a. [F. incarnadin, It. incarnatino; L. pref. in- in + caro, carnis, flesh. Cf" {
+    
+    sense definition="Flesh-colored; of a carnation or pale red color." {
     }
-
   }
-
-  phrase key="Carnation" {
-    definition "] Flesh-colored; of a carnation or pale red color. --Lovelace. Incarnadine \\In*car\"na*dine\\, v. t. To dye red or crimson. Will all great Neptune's ocean wash this blood Clean from my hand? No; this my hand will rather The multitudinous seas incarnadine, Making the green one red. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To dye red or crimson." {
+      
+      example sentence="""
+Will all great Neptune’s ocean wash this blood
+ Clean from my hand? No; this my hand will rather
+ The multitudinous seas incarnadine,
+ Making the green one red.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

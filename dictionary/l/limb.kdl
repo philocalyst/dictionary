@@ -1,22 +1,55 @@
 dictionary-entry headword="Limb" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. lim, AS. lim; akin to Icel. limr limb, lim branch of a tree, Sw. & Dan. lem limb; cf. also AS. lið, OHG. lid, gilid, G. glied, Goth. liþus. Cf. Lith, Limber.]"
+  pronunciation respelling="(lĭm)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To supply with limbs. --Milton" {
+    
+    sense definition="A part of a tree which extends from the trunk and separates into branches and twigs; a large branch." {
     }
-
-    sense definition="To dismember; to tear off the limbs of. Limb \\Limb\\, n. [L. limbus border. Cf. , .] A border or edge, in certain special uses. The border or upper spreading part of a monopetalous corolla, or of a petal, or sepal; blade. (b) The border or edge of the disk of a heavenly body, especially of the sun and moon. (c) The graduated margin of an arc or circle, in an instrument for measuring angles. Limb \\Limb\\ (l[i^]m), n. [OE. lim, AS. lim; akin to Icel. limr limb, lim branch of a tree, Sw. & Dan. lem limb; cf. also AS. li[eth], OHG. lid, gilid, G. glied, Goth. li[thorn]us. Cf" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Limbo"
-      cross-reference type="related term" target="Limbus"
+    
+    sense definition="An arm or a leg of a human being; a leg, arm, or wing of an animal." {
+      
+      example sentence="""
+A second Hector for his grim aspect,
+ And large proportion of his strong-knit limbs.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A thing or person regarded as a part or member of, or attachment to, something else." {
+      
+      example sentence="That little limb of the devil has cheated the gallows." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="An elementary piece of the mechanism of a lock." {
+    }
   }
-
-  phrase key="Lith" {
-    definition "A part of a tree which extends from the trunk and separates into branches and twigs; a large branch"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To supply with limbs." {
+    }
+    
+    sense definition="To dismember; to tear off the limbs of." {
+    }
   }
-
-  phrase key="Limb of the law" {
-    definition "a lawyer or an officer of the law. --Landor"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A border or edge, in certain special uses." {
+    }
+    
+    sense definition="The border or upper spreading part of a monopetalous corolla, or of a petal, or sepal; blade." {
+    }
+    
+    sense definition="The border or edge of the disk of a heavenly body, especially of the sun and moon." {
+    }
+    
+    sense definition="The graduated margin of an arc or circle, in an instrument for measuring angles." {
+    }
   }
-
 }

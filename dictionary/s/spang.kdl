@@ -1,10 +1,39 @@
 dictionary-entry headword="Spang" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Spang , v. t. To spangle. Spang \\Spang\\, v. i. To spring; to bound; to leap. [Scot.] But when they spang o'er reason's fence, We smart for't at our own expense. --Ramsay. Spang \\Spang\\, n. A bound or spring. [Scot.] --Sir W. Scott. Spang \\Spang\\, n. [AS. spange a clasp or fastening; akin to D. spang, G. spange, OHG. spanga, Icel. sp[\"o]ng a spangle.] A spangle or shining ornament. [Obs.] With glittering spangs that did like stars appear. --Spenser" {
+  
+  etymology "[AS. spange a clasp or fastening; akin to D. spang, G. spange, OHG. spanga, Icel. spöng a spangle.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To spangle." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To spring; to bound; to leap." {
+      
+      example sentence="""
+But when they spang o’er reason's fence,
+ We smart for't at our own expense.
+""" {
+        citation source="Ramsay."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bound or spring." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A spangle or shining ornament." {
+      
+      example sentence="With glittering spangs that did like stars appear." {
+        citation source="Spenser."
+      }
+    }
+  }
 }

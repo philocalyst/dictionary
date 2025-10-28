@@ -1,40 +1,38 @@
 dictionary-entry headword="Integral" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"te*gral" region="General American"
-
-  etymology "Cf. F. int['e"
-
+  
+  etymology "[Cf. F. intégral. See Integer.]"
+  pronunciation respelling="In′te-gral" language="en" script="Latn"
+  pronunciation respelling="In′te-gral" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Lacking nothing of completeness; complete; perfect; uninjured; whole; entire. A local motion keepeth bodies integral. --Bacon" {
+    
+    sense definition="Lacking nothing of completeness; complete; perfect; uninjured; whole; entire." {
+      
+      example sentence="A local motion keepeth bodies integral." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Essential to completeness; constituent, as a part; pertaining to, or serving to form, an integer; integrant. Ceasing to do evil, and doing good, are the two great integral parts that complete this duty. --South" {
+    
+    sense definition="Essential to completeness; constituent, as a part; pertaining to, or serving to form, an integer; integrant." {
+      
+      example sentence="Ceasing to do evil, and doing good, are the two great integral parts that complete this duty." {
+        citation source="South."
+      }
     }
-
-    sense definition="Of, pertaining to, or being, a whole number or undivided quantity; not fractional. (b) Pertaining to, or proceeding by, integration; as, the integral calculus" {
-      label type="domain" value="Math"
+    
+    sense definition="Of, pertaining to, or being, a whole number or undivided quantity; not fractional." {
     }
-
-    sense definition="A current of water; a stream" {
+    
+    sense definition="Pertaining to, or proceeding by, integration; as, the integral calculus." {
     }
-
-    sense definition="[Cf. F. fluente.] A variable quantity, considered as increasing or diminishing; -- called, in the modern calculus, the or" {
-      label type="domain" value="Math"
-      cross-reference type="related term" target="function"
-      cross-reference type="related term" target="integral"
-    }
-
   }
-
-  phrase key="Integral calculus" {
-    definition "A whole; an entire thing; a whole number; an individual"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A whole; an entire thing; a whole number; an individual." {
+    }
+    
+    sense definition="An expression which, being differentiated, will produce a given differential. See differential Differential, and Integration. Cf. Fluent." {
+    }
   }
-
-  phrase key="Differential" {
-    definition "and . Cf"
-  }
-
-  phrase key="Elliptic integral" {
-    definition "one of an important class of integrals, occurring in the higher mathematics; -- so called because one of the integrals expresses the length of an arc of an ellipse"
-  }
-
 }

@@ -1,12 +1,22 @@
 dictionary-entry headword="Doctorate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Doc\"tor*ate" region="General American"
-
-  etymology "Cf. F. doctorat."
-
+  
+  etymology "[Cf. F. doctorat.]"
+  pronunciation respelling="Doc′tor-ate" language="en" script="Latn"
+  pronunciation respelling="Doc′tor-ate" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Doctorate , n. The degree, title, or rank, of a doctor. Doctorate \\Doc\"tor*ate\\, v. t. To make (one) a doctor. He was bred . . . in Oxford and there doctorated. -- Fuller" {
+    
+    sense definition="The degree, title, or rank, of a doctor." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make (one) a doctor." {
+      
+      example sentence="He was bred . . . in Oxford and there doctorated." {
+        citation source="Fuller."
+      }
+    }
+  }
 }

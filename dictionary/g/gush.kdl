@@ -1,18 +1,39 @@
 dictionary-entry headword="Gush" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Collog."
-
-  part-of-speech pos="adjective" {
-    sense definition="A sudden and violent issue of a fluid from an inclosed plase; an emission of a liquid in a large quantity, and with force; the fluid thus emitted; a rapid outpouring of anything; as, a gush of song from a bird. The gush of springs, An fall of lofty foundains. --Byron" {
+  
+  etymology "[OE. guschen, cf. Icel. gusa and gjsa, also D. gucsen; perh. akin to AS. geótan to pour, G. giessen, Goth. giutan, E. gut. Cf. Found to cast.]"
+  pronunciation respelling="(gŭsh)" language="en" script="Latn"
+  pronunciation respelling="(gŭsht)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To issue with violence and rapidity, as a fluid; to rush forth as a fluid from confinement; to flow copiously." {
+      
+      example sentence="He smote the rock that the waters gushed out." {
+        citation source="Ps ixxviii 20."
+      }
+      
+      example sentence="A sea of blood gushed from the gaping wound." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="A sentimental exhibition of affection or enthusiasm, etc.; effusive display of sentiment. Gush \\Gush\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Gushed"
+    
+    sense definition="To make a sentimental or untimely exhibition of affection; to display enthusiasm in a silly, demonstrative manner." {
     }
-
   }
-
-  phrase key="Gushing" {
-    definition "To issue with violence and rapidity, as a fluid; to rush forth as a fluid from confinement; to flow copiously. He smote the rock that the waters gushed out. --Ps ixxviii 20. A sea of blood gushed from the gaping wound. --Spenser"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A sudden and violent issue of a fluid from an inclosed plase; an emission of a liquid in a large quantity, and with force; the fluid thus emitted; a rapid outpouring of anything; as, a gush of song from a bird." {
+      
+      example sentence="""
+The gush of springs,
+ An fall of lofty foundains.
+""" {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="A sentimental exhibition of affection or enthusiasm, etc.; effusive display of sentiment." {
+    }
   }
-
 }

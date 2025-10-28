@@ -1,26 +1,47 @@
 dictionary-entry headword="Mob" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Mobcap}."
-
+  
+  etymology "[See Mobcap.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Mob , n. A mobcap. --Goldsmith. Mob \\Mob\\, v. t. To wrap up in, or cover with, a cowl. [R.] Mob \\Mob\\, n. [L. mobile vulgus, the movable common people. See" {
+    
+    sense definition="A mobcap." {
     }
-
   }
-
-  phrase key="Mobile" {
-    definition "The lower classes of a community; the populace, or the lowest part of it. A cluster of mob were making themselves merry with their betters. --Addison"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To wrap up in, or cover with, a cowl." {
+    }
   }
-
-  phrase key="Mob law" {
-    definition "law administered by the mob; lynch law"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The lower classes of a community; the populace, or the lowest part of it." {
+      
+      example sentence="A cluster of mob were making themselves merry with their betters." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="A throng; a rabble; esp., an unlawful or riotous assembly; a disorderly crowd." {
+      
+      example sentence="The mob of gentlemen who wrote with ease." {
+        citation source="Pope."
+      }
+      
+      example sentence="Had every Athenian citizen been a Socrates, every Athenian assembly would still have been a mob." {
+        citation source="Madison."
+      }
+      
+      example sentence="Confused by brainless mobs." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Swell mob" {
-    definition "well dressed thieves and swindlers, regarded collectively. --Dickens. Mob \\Mob\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To crowd about, as a mob, and attack or annoy; as, to mob a house or a person." {
+    }
   }
-
-  phrase key="Mobbing" {
-    definition "] To crowd about, as a mob, and attack or annoy; as, to mob a house or a person"
-  }
-
 }

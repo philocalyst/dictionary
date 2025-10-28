@@ -1,19 +1,29 @@
 dictionary-entry headword="Remorse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*morse\"" region="General American"
-
-  etymology "OE. remors, OF. remors,F. remords, LL. remorsus, fr. L. remordere, remorsum, to bite again or back, to torment; pref. re- re- + mordere to bite. See {Morsel}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The anguish, like gnawing pain, excited by a sense of guilt; compunction of conscience for a crime committed, or for the sins of one's past life. --Shak" {
-      example "Nero will be tainted with remorse."
-    }
-
-  }
-
+  
+  etymology "[OE. remors, OF. remors,F. remords, LL. remorsus, fr. L. remordere, remorsum, to bite again or back, to torment; pref. re- re- + mordere to bite. See Morsel.]"
+  pronunciation respelling="(r?-m?rs′)" language="en" script="Latn"
+  pronunciation respelling="Re-morse′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Sympathetic sorrow; pity; compassion. Curse on the unpardoning prince, whom tears can draw To no remorse. --Dryden. But evermore it seem'd an easier thing At once without remorse to strike her dead. --Tennyson. Syn: Compunction; regret; anguish; grief; compassion. See" {
+    
+    sense definition="The anguish, like gnawing pain, excited by a sense of guilt; compunction of conscience for a crime committed, or for the sins of one’s past life." {
     }
-
+    
+    sense definition="Sympathetic sorrow; pity; compassion." {
+      
+      example sentence="""
+Curse on the unpardoning prince, whom tears can draw
+ To no remorse.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+But evermore it seem'd an easier thing
+ At once without remorse to strike her dead.
+""" {
+        citation source="Tennyson."
+      }
+    }
   }
-
 }

@@ -1,52 +1,70 @@
 dictionary-entry headword="Now" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. nou, nu, AS. n[=u"
-
-  part-of-speech pos="interjection" {
-    sense definition="At the present time; at this moment; at the time of speaking; instantly; as, I will write now. I have a patient now living, at an advanced age, who discharged blood from his lungs thirty years ago. --Arbuthnot" {
+  
+  etymology "[OE. nou, nu, AS. nū, nu; akin to D., OS., & OHG. nu, G. nu, nun, Icel., nū, Dan., Sw., & Goth. nu, L. nunc, Gr. νύ, νῦν, Skr. nu, nū. √193. Cf. New.]"
+  pronunciation respelling="(nou)" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="At the present time; at this moment; at the time of speaking; instantly; as, I will write now." {
+      
+      example sentence="I have a patient now living, at an advanced age, who discharged blood from his lungs thirty years ago." {
+        citation source="Arbuthnot."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Very lately; not long ago. They that but now, for honor and for plate, Made the sea blush with blood, resign their hate. --Waller" {
+    
+    sense definition="Very lately; not long ago." {
+      
+      example sentence="""
+They that but now, for honor and for plate,
+ Made the sea blush with blood, resign their hate.
+""" {
+        citation source="Waller."
+      }
     }
-
+    
+    sense definition="At a time contemporaneous with something spoken of or contemplated; at a particular time referred to." {
+      
+      example sentence="The ship was now in the midst of the sea." {
+        citation source="Matt. xiv. 24."
+      }
+    }
+    
+    sense definition="In present circumstances; things being as they are; – hence, used as a connective particle, to introduce an inference or an explanation." {
+      
+      example sentence="How shall any man distinguish now betwixt a parasite and a man of honor?" {
+        citation source="L’Estrange."
+      }
+      
+      example sentence="Why should he live, now nature bankrupt is?" {
+        citation source="Shak."
+      }
+      
+      example sentence="Then cried they all again, saying, Not this man, but Barabbas. Now, Barabbas was a robber." {
+        citation source="John xviii. 40."
+      }
+      
+      example sentence="The other great and undoing mischief which befalls men is, by their being misrepresented. Now, by calling evil good, a man is misrepresented to others in the way of slander." {
+        citation source="South."
+      }
+    }
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="At a time contemporaneous with something spoken of or contemplated; at a particular time referred to. The ship was now in the midst of the sea. --Matt. xiv. 24" {
+    
+    sense definition="Existing at the present time; present." {
     }
-
-    sense definition="In present circumstances; things being as they are; -- hence, used as a connective particle, to introduce an inference or an explanation. How shall any man distinguish now betwixt a parasite and a man of honor ? --L'Estrange. Why should he live, now nature bankrupt is ? --Shak. Then cried they all again, saying, Not this man, but Barabbas. Now, Barabbas was a robber. --John xviii" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The present time or moment; the present." {
+      
+      example sentence="""
+Nothing is there to come, and nothing past;
+ But an eternal now does ever last.
+""" {
+        citation source="Cowley."
+      }
     }
-
-    sense definition="The other great and undoing mischief which befalls men is, by their being misrepresented. Now, by calling evil good, a man is misrepresented to others in the way of slander. --South" {
-    }
-
   }
-
-  phrase key="Now and again" {
-    definition "now and then; occasionally"
-  }
-
-  phrase key="Now and now" {
-    definition "again and again; repeatedly. --Chaucer"
-  }
-
-  phrase key="Now and then" {
-    definition "at one time and another; indefinitely; occasionally; not often; at intervals. --Drayton"
-    example "A mead here, there a heath, and now and then a wood."
-  }
-
-  phrase key="Now now" {
-    definition "at this very instant; precisely now. --J. Webster (1607)"
-    example "Why, even now now, at holding up of this finger, and before the turning down of this."
-  }
-
-  phrase key="Now . . . now" {
-    definition "alternately; at one time . . . at another time. --Pope. Now \\Now\\, a. Existing at the present time; present. --Glanvill. Now \\Now\\, n. The present time or moment; the present. Nothing is there to come, and nothing past; But an eternal now does ever last. --Cowley"
-    example "Now high, now low, now master up, now miss."
-    example "Our now happiness."
-  }
-
 }

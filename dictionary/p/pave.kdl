@@ -1,27 +1,34 @@
-dictionary-entry headword="Pav'e" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pa`v['e]\"" region="General American"
-
-  etymology "F., from paver to pave. See {Pave}."
-
+dictionary-entry headword="Pave" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F., from paver to pave. See Pave.]"
+  pronunciation respelling="(pāv)" language="en" script="Latn"
+  pronunciation respelling="(pāvd)" language="en" script="Latn"
+  pronunciation respelling="Paˊvé′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pav'e , n. The pavement" {
+    
+    sense definition="The pavement." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Pave , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Paved"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lay or cover with stone, brick, or other material, so as to make a firm, level, or convenient surface for vehicles, horses, carriages, or persons on foot, to travel on; to floor with brick, stone, or other solid material; as, to pave a street; to pave a court." {
+      
+      example sentence="With silver paved, and all divine with gold." {
+        citation source="Dryden."
+      }
+      
+      example sentence="To pave thy realm, and smooth the broken ways." {
+        citation source="Gay."
+      }
     }
-
+    
+    sense definition="Fig.: To make smooth, easy, and safe; to prepare, as a path or way; as, to pave the way to promotion; to pave the way for an enterprise." {
+      
+      example sentence="It might open and pave a prepared way to his own title." {
+        citation source="Bacon."
+      }
+    }
   }
-
-  phrase key="Nymphe du pav['e]" {
-    definition "a prostitute who solicits in the street"
-  }
-
-  phrase key="Paving" {
-    definition "To lay or cover with stone, brick, or other material, so as to make a firm, level, or convenient surface for horses, carriages, or persons on foot, to travel on; to floor with brick, stone, or other solid material; as, to pave a street; to pave a court"
-  }
-
 }

@@ -1,19 +1,23 @@
 dictionary-entry headword="Soluble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sol\"u*ble" region="General American"
-
+  
+  etymology "[L. solubilis, fr. solvere, solutum, to loosen, to dissolve: cf. F. soluble. See Solve, and cf. Solvable.]"
+  pronunciation respelling="Sol′u-ble" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Soluble , a. [L. solubilis, fr. solvere, solutum, to loosen, to dissolve: cf. F. soluble. See , and cf" {
-      cross-reference type="related term" target="Solve"
+    
+    sense definition="Susceptible of being dissolved in a fluid; capable of solution; as, some substances are soluble in alcohol which are not soluble in water." {
+      
+      example sentence="Sugar is . . . soluble in water and fusible in fire." {
+        citation source="Arbuthnot."
+      }
     }
-
+    
+    sense definition="Susceptible of being solved; as, a soluble algebraic problem; susceptible of being disentangled, unraveled, or explained; as, the mystery is perhaps soluble." {
+    }
+    
+    sense definition="Relaxed; open or readily opened." {
+      
+      label type="domain" value="Chem."
+    }
   }
-
-  phrase key="Solvable" {
-    definition "Susceptible of being dissolved in a fluid; capable of solution; as, some substances are soluble in alcohol which are not soluble in water. Sugar is . . . soluble in water and fusible in fire. --Arbuthnot"
-  }
-
-  phrase key="Soluble glass" {
-    definition "See under"
-  }
-
 }

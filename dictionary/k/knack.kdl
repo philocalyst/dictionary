@@ -1,26 +1,45 @@
 dictionary-entry headword="Knack" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Prob. of imitative origin; cf. G. knacken to break, Dan. knage to crack, and E. knock."
-
-  part-of-speech pos="adjective" {
-    sense definition="To crack; to make a sharp, abrupt noise to chink. [Obs. or Prov. Eng.] --Bp. Hall" {
+  
+  etymology "[Prob. of imitative origin; cf. G. knacken to break, Dan. knage to crack, and E. knock.]"
+  pronunciation respelling="(năk)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To crack; to make a sharp, abrupt noise to chink." {
     }
-
-    sense definition="A petty contrivance; a toy; a plaything; a knickknack. A knack, a toy, a trick, a baby's cap. --Shak" {
+    
+    sense definition="To speak affectedly." {
     }
-
-    sense definition="A readiness in performance; aptness at doing something; skill; facility; dexterity. The fellow . . . has not the knack with his shears. --B. Jonson. The dean was famous in his time, And had a kind of knack at rhyme. --Swift" {
-    }
-
-    sense definition="Something performed, or to be done, requiring aptness and dexterity; a trick; a device. --Chaucer. For how should equal colors do the knack ! --Pope" {
-      example "The knacks of japers."
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To speak affectedly. [Prov. Eng.] --Halliwell. Knack \\Knack\\, n" {
+    
+    sense definition="A petty contrivance; a toy; a plaything; a knickknack." {
+      
+      example sentence="A knack, a toy, a trick, a baby’s cap." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A readiness in performance; aptness at doing a specific task; skill; aptitude; facility; dexterity; – often used with for; as, a knack for playing the guitar." {
+      
+      example sentence="The fellow . . . has not the knack with his shears." {
+        citation source="B. Jonson."
+      }
+      
+      example sentence="""
+The dean was famous in his time,
+ And had a kind of knack at rhyme.
+""" {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Something performed, or to be done, requiring aptness and dexterity; a trick; a device." {
+      
+      example sentence="For how should equal colors do the knack !" {
+        citation source="Pope."
+      }
+    }
   }
-
 }

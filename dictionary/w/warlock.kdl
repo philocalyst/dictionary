@@ -1,16 +1,30 @@
 dictionary-entry headword="Warlock" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="War\"lock" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Warlock , a. Of or pertaining to a warlock or warlock; impish. Thou shalt win the warlock fight. --J. R. Drak?. Warlock \\War\"lock\\, n. [OE. warloghe a deceiver, a name or the Devil, AS. w?rloga a belier or breaker of his agreement, word, or pledge; w?r covenant, troth (aki? to L. verus true; see ) + loga a liar (in comp.), le['o]gan to lie. See 3d .] A male witch; a wizard; a sprite; an imp. [Written also" {
-      cross-reference type="related term" target="Very"
-      cross-reference type="related term" target="Lie"
+  
+  etymology "[OE. warloghe a deceiver, a name or the Devil, AS. w�rloga a belier or breaker of his agreement, word, or pledge; w�r covenant, troth (aki� to L. verus true; see Very) + loga a liar (in comp.), leógan to lie. See 3d Lie.]"
+  pronunciation respelling="War′lock" language="en" script="Latn"
+  pronunciation respelling="War′lock" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A male witch; a wizard; a sprite; an imp." {
+      
+      example sentence="""
+It was Eyvind Kallda’s crew
+ Of warlocks blue,
+ With their caps of darkness hooded!
+""" {
+        citation source="Longfellow."
+      }
     }
-
   }
-
-  phrase key="warluck" {
-    definition "] --Dryden. It was Eyvind Kallda's crew Of warlocks blue, With their caps of darkness hooded! --Longfellow"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to a warlock or warlock; impish." {
+      
+      example sentence="Thou shalt win the warlock fight." {
+        citation source="J. R. Drak�."
+      }
+    }
   }
-
 }

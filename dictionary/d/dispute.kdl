@@ -1,26 +1,64 @@
 dictionary-entry headword="Dispute" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*pute\"" region="General American"
-
-  etymology "imp. & p. p. {Disputed}; p. pr. & vb. n. {Disputing}."
-
-  part-of-speech pos="noun" {
-    sense definition="Dispute \\Dis*pute\"\\, n. [Cf. F. dispute. See , v. i.]" {
-      cross-reference type="related term" target="Dispute"
+  
+  etymology "[OE. desputen, disputen, OF. desputer, disputer, F. disputer, from L. disputare, disputatum; dis- + putare to clean; hence, fig., to clear up, set in order, reckon, think. See Putative, Pure.]"
+  pronunciation respelling="Dis-pute′" language="en" script="Latn"
+  pronunciation respelling="Dis-pute′" language="en" script="Latn"
+  pronunciation respelling="Dis-pute′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To contend in argument; to argue against something maintained, upheld, or claimed, by another; to discuss; to reason; to debate; to altercate; to wrangle." {
+      
+      example sentence="Therefore disputed [reasoned, Rev. Ver.] he in synagogue with the Jews." {
+        citation source="Acts xvii. 17."
+      }
     }
-
-    sense definition="Contest; struggle; quarrel. --De Foe" {
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make a subject of disputation; to argue pro and con; to discuss." {
+      
+      example sentence="The rest I reserve it be disputed how the magistrate is to do herein." {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="pronoun" {
-    sense definition="Verbal controversy; contest by opposing argument or expression of opposing views or claims; controversial discussion; altercation; debate. Addicted more To contemplation and profound dispute. --Milton" {
+    
+    sense definition="To oppose by argument or assertion; to attempt to overthrow; to controvert; to express dissent or opposition to; to call in question; to deny the truth or validity of; as, to dispute assertions or arguments." {
+      
+      example sentence="To seize goods under the disputed authority of writs of assistance." {
+        citation source="Bancroft."
+      }
     }
-
+    
+    sense definition="To strive or contend about; to contest." {
+      
+      example sentence="To dispute the possession of the ground with the Spaniards." {
+        citation source="Prescott."
+      }
+    }
+    
+    sense definition="To struggle against; to resist." {
+      
+      example sentence="Dispute it [grief] like a man." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Beyond dispute" {
-    definition "To make a subject of disputation; to argue pro and con; to discuss. The rest I reserve it be disputed how the magistrate is to do herein. --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Verbal controversy; contest by opposing argument or expression of opposing views or claims; controversial discussion; altercation; debate." {
+      
+      example sentence="""
+Addicted more
+ To contemplation and profound dispute.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Contest; struggle; quarrel." {
+    }
   }
-
 }

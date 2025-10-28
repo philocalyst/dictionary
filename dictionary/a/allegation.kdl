@@ -1,15 +1,21 @@
 dictionary-entry headword="Allegation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al`le*ga\"tion" region="General American"
-
+  
+  etymology "[L. allegatio, fr. allegare, allegatum, to send a message, cite; later, to free by giving reasons; ad + legare to send, commission. Cf. Allege and Adlegation.]"
+  pronunciation respelling="Alˊle-ga′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Allegation , n. [L. allegatio, fr. allegare, allegatum, to send a message, cite; later, to free by giving reasons; ad + legare to send, commission. Cf. and" {
-      cross-reference type="related term" target="Allege"
+    
+    sense definition="The act of alleging or positively asserting." {
     }
-
+    
+    sense definition="That which is alleged, asserted, or declared; positive assertion; formal averment" {
+      
+      example sentence="I thought their allegation but reasonable." {
+        citation source="Steele."
+      }
+    }
+    
+    sense definition="A statement by a party of what he undertakes to prove, – usually applied to each separate averment; the charge or matter undertaken to be proved." {
+    }
   }
-
-  phrase key="Adlegation" {
-    definition "The act of alleging or positively asserting"
-  }
-
 }

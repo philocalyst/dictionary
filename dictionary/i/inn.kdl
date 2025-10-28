@@ -1,21 +1,56 @@
 dictionary-entry headword="Inn" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Inn , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Inned"
+  
+  etymology "[AS. in, inn, house, chamber, inn, from AS. in in; akin to Icel. inni house. See In.]"
+  pronunciation respelling="(ĭn)" language="en" script="Latn"
+  pronunciation respelling="(ĭn)" language="en" script="Latn"
+  pronunciation respelling="(ĭnd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A place of shelter; hence, dwelling; habitation; residence; abode." {
+      
+      example sentence="""
+Therefore with me ye may take up your inn
+ For this same night.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="A house for the lodging and entertainment of travelers or wayfarers; a tavern; a public house; a hotel." {
+      
+      example sentence="The miserable fare and miserable lodgment of a provincial inn." {
+        citation source="W. Irving."
+      }
+    }
+    
+    sense definition="The town residence of a nobleman or distinguished person; as, Leicester Inn." {
+    }
+    
+    sense definition="One of the colleges (societies or buildings) in London, for students of the law barristers; as, the Inns of Court; the Inns of Chancery; Serjeants’ Inns." {
+      
+      label type="domain" value="Eng."
+      
+      label type="domain" value="Eng."
+    }
   }
-
-  phrase key="Inning" {
-    definition "A place of shelter; hence, dwelling; habitation; residence; abode. [Obs.] --Chaucer. Therefore with me ye may take up your inn For this same night. --Spenser"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take lodging; to lodge." {
+    }
   }
-
-  phrase key="Inns of chancery" {
-    definition "colleges in which young students formerly began their law studies, now occupied chiefly by attorneys, solicitors, etc"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To house; to lodge." {
+      
+      example sentence="""
+When he had brought them into his city
+ And inned them, everich at his degree.
+""" {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Inns of court" {
-    definition "To house; to lodge. When he had brought them into his city And inned them, everich at his degree. --Chaucer"
-  }
-
 }

@@ -1,16 +1,21 @@
 dictionary-entry headword="Beverage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bev\"er*age" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Beverage , n. [OF. bevrage, F. breuvage, fr. beivre to drink, fr. L. bibere. Cf. , v. t" {
-      cross-reference type="related term" target="Bib"
-      cross-reference type="related term" target="Poison"
+  
+  etymology "[OF. bevrage, F. breuvage, fr. beivre to drink, fr. L. bibere. Cf. Bib, transitive verb, Poison, Potable.]"
+  pronunciation respelling="Bev′er-age" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Liquid for drinking; drink; – usually applied to drink artificially prepared and of an agreeable flavor; as, an intoxicating beverage." {
+      
+      example sentence="He knew no beverage but the flowing stream." {
+        citation source="Thomson."
+      }
     }
-
+    
+    sense definition="Specifically, a name applied to various kinds of drink." {
+    }
+    
+    sense definition="A treat, or drink money." {
+    }
   }
-
-  phrase key="Potable" {
-    definition "Liquid for drinking; drink; -- usually applied to drink artificially prepared and of an agreeable flavor; as, an intoxicating beverage. He knew no beverage but the flowing stream. --Thomson"
-  }
-
 }

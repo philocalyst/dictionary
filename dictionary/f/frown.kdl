@@ -1,13 +1,49 @@
 dictionary-entry headword="Frown" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Frown , v. i. [imp. &, p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Frowned"
+  
+  etymology "[OF. froignier, F. frogner, in se refrogner, se renfrogner, to knit the brow, to frown; perh. of Teutonic origin; cf. It. in frigno wrinkled, frowning, Prov. It. frignare to cringe the face, to make a wry face, dial. Sw. fryna to make a wry face,]"
+  pronunciation respelling="(froun)" language="en" script="Latn"
+  pronunciation respelling="(fround)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To contract the brow in displeasure, severity, or sternness; to scowl; to put on a stern, grim, or surly look." {
+      
+      example sentence="The frowning wrinkle of her brow." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To manifest displeasure or disapprobation; to look with disfavor or threateningly; to lower; as, polite society frowns upon rudeness." {
+      
+      example sentence="The sky doth frown and lower upon our army." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Frowning" {
-    definition "To contract the brow in displeasure, severity, or sternness; to scowl; to put on a stern, grim, or surly look. The frowning wrinkle of her brow. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To repress or repel by expressing displeasure or disapproval; to rebuke with a look; as, frown the impudent fellow into silence." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wrinkling of the face in displeasure, rebuke, etc.; a sour, severe, or stern look; a scowl." {
+      
+      example sentence="His front yet threatens, and his frowns command." {
+        citation source="Prior."
+      }
+      
+      example sentence="""
+Her very frowns are fairer far
+ Than smiles of other maidens are.
+""" {
+        citation source="H. Coleridge."
+      }
+    }
+    
+    sense definition="Any expression of displeasure; as, the frowns of Providence; the frowns of Fortune." {
+    }
+  }
 }

@@ -1,38 +1,101 @@
 dictionary-entry headword="Echo" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ech\"o" region="General American"
-
-  etymology "L. echo, Gr. ? echo."
-
-  part-of-speech pos="adjective" {
-    sense definition="A sound reflected from an opposing surface and repeated to the ear of a listener; repercussion of sound; repetition of a sound. The babbling echo mocks the hounds. --Shak. The woods shall answer, and the echo ring. --Pope" {
-    }
-
-    sense definition="(Myth. & Poetic) A wood or mountain nymph, regarded as repeating, and causing the reverberation of them. Sweet Echo, sweetest nymph, that liv'st unseen Within thy airy shell. --Milton. (b) A nymph, the daughter of Air and Earth, who, for love of Narcissus, pined away until nothing was left of her but her voice. Compelled me to awake the courteous Echo To give me answer from her mossy couch. --Milton" {
-    }
-
-  }
-
+  
+  etymology "[L. echo, Gr. ἠχώ echo, sound, akin to ἠχή, ἦχος, sound, noise; cf. Skr. vāç to sound, bellow; perh. akin to E. voice: cf. F. écho.]"
+  pronunciation respelling="(ĕk′ō̍)" language="en" script="Latn"
+  pronunciation respelling="(ĕk′ōz)" language="en" script="Latn"
+  pronunciation respelling="Ech′o " language="en" script="Latn"
+  pronunciation respelling="Ech′o" language="en" script="Latn"
+  pronunciation respelling="Ech′o" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fig.: Sympathetic recognition; response; answer. Fame is the echo of actions, resounding them. --Fuller. Many kind, and sincere speeches found an echo in his heart. --R. L. Stevenson" {
+    
+    sense definition="A sound reflected from an opposing surface and repeated to the ear of a listener; repercussion of sound; repetition of a sound." {
+      
+      example sentence="The babbling echo mocks the hounds." {
+        citation source="Shak."
+      }
+      
+      example sentence="The woods shall answer, and the echo ring." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Fig.: Sympathetic recognition; response; answer." {
+      
+      example sentence="Fame is the echo of actions, resounding them." {
+        citation source="Fuller."
+      }
+      
+      example sentence="Many kind, and sincere speeches found an echo in his heart." {
+        citation source="R. L. Stevenson."
+      }
+    }
+    
+    sense definition="A wood or mountain nymph, regarded as repeating, and causing the reverberation of them." {
+      
+      example sentence="""
+Sweet Echo, sweetest nymph, that liv’st unseen
+ Within thy airy shell.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A nymph, the daughter of Air and Earth, who, for love of Narcissus, pined away until nothing was left of her but her voice." {
+      
+      example sentence="""
+Compelled me to awake the courteous Echo
+ To give me answer from her mossy couch.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A signal, played in the same manner as a trump signal, made by a player who holds four or more trumps (or as played by some exactly three trumps) and whose partner has led trumps or signaled for trumps." {
+    }
+    
+    sense definition="A signal showing the number held of a plain suit when a high card in that suit is led by one's partner." {
+      
+      example sentence="""
+I would applaud thee to the very echo,
+ That should applaud again.
+""" {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Mus."
+    }
   }
-
-  phrase key="Echo organ" {
-    definition "a set organ pipes inclosed in a box so as to produce a soft, distant effect; -- generally superseded by the swell"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To send back (a sound); to repeat in sound; to reverberate." {
+      
+      example sentence="Those peals are echoed by the Trojan throng." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+The wondrous sound
+ Is echoed on forever.
+""" {
+        citation source="Keble."
+      }
+    }
+    
+    sense definition="To repeat with assent; to respond; to adopt." {
+      
+      example sentence="They would have echoed the praises of the men whom they envied, and then have sent to the newspaper anonymous libels upon them." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Echo stop" {
-    definition "a stop upon a harpsichord contrived for producing the soft effect of distant sound"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To give an echo; to resound; to be sounded back; as, the hall echoed with acclamations." {
+    }
   }
-
-  phrase key="To applaud to the echo" {
-    definition "to give loud and continuous applause. --M. Arnold. I would applaud thee to the very echo, That should applaud again. --Shak. Echo \\Ech\"o\\, v. i. To give an echo; to resound; to be sounded back; as, the hall echoed with acclamations. --Blackmore. Echo \\Ech\"o\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-    example "Echoing noise."
-  }
-
-  phrase key="Echoing" {
-    definition "To send back (a sound); to repeat in sound; to reverberate. Those peals are echoed by the Trojan throng. --Dryden. The wondrous sound Is echoed on forever. --Keble"
-  }
-
 }

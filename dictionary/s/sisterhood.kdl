@@ -1,16 +1,26 @@
 dictionary-entry headword="Sisterhood" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sis\"ter*hood" region="General American"
-
-  etymology "Sister + hood."
-
-  part-of-speech pos="adjective" {
-    sense definition="The state or relation of being a sister; the office or duty of a sister. She . . . abhorr'd Her proper blood, and left to do the part Of sisterhood, to do that of a wife. --Daniel" {
+  
+  etymology "[Sister + hood.]"
+  pronunciation respelling="Sis′ter-hood" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The state or relation of being a sister; the office or duty of a sister." {
+      
+      example sentence="""
+She . . . abhorr’d
+ Her proper blood, and left to do the part
+ Of sisterhood, to do that of a wife.
+""" {
+        citation source="Daniel."
+      }
     }
-
-    sense definition="A society of sisters; a society of women united in one faith or order; sisters, collectively. --Shak. The fair young flowers . . . a beauteous sisterhood. --Bryant" {
-      example "A sisterhood of holy nuns."
+    
+    sense definition="A society of sisters; a society of women united in one faith or order; sisters, collectively." {
+      
+      example sentence="The fair young flowers . . . a beauteous sisterhood." {
+        citation source="Bryant."
+      }
     }
-
   }
-
 }

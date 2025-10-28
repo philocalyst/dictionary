@@ -1,60 +1,115 @@
 dictionary-entry headword="Labor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="La\"bor" region="General American"
-
-  etymology "OE. labour, OF. labour, laber, labur, F. labeur, L. labor; cf. Gr. lamba`nein to take, Skr. labh to get, seize."
-
+  
+  etymology "[OE. labour, OF. labour, laber, labur, F. labeur, L. labor; cf. Gr. λαμβάνειν to take, Skr. labh to get, seize.]"
+  pronunciation respelling="(lā′bẽr)" language="en" script="Latn"
+  pronunciation respelling="La′bor " language="en" script="Latn"
+  pronunciation respelling="La′bor" language="en" script="Latn"
+  pronunciation respelling="La′bor" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Physical toil or bodily exertion, especially when fatiguing, irksome, or unavoidable, in distinction from sportive exercise; hard, muscular effort directed to some useful end, as agriculture, manufactures, and like; servile toil; exertion; work. God hath set Labor and rest, as day and night, to men Successive. --Milton" {
+    
+    sense definition="Physical toil or bodily exertion, especially when fatiguing, irksome, or unavoidable, in distinction from sportive exercise; hard, muscular effort directed to some useful end, as agriculture, manufactures, and like; servile toil; exertion; work." {
+      
+      example sentence="""
+God hath set
+ Labor and rest, as day and night, to men
+ Successive.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Travail; the pangs and efforts of childbirth. The queen's in labor, They say, in great extremity; and feared She'll with the labor end. --Shak" {
+    
+    sense definition="Intellectual exertion; mental effort; as, the labor of compiling a history." {
     }
-
-    sense definition="Any pang or distress. --Shak" {
+    
+    sense definition="That which requires hard work for its accomplishment; that which demands effort." {
+      
+      example sentence="Being a labor of so great a difficulty, the exact performance thereof we may rather wish than look for." {
+        citation source="Hooker."
+      }
     }
-
-    sense definition="To work at; to work; to till; to cultivate by toil. The most excellent lands are lying fallow, or only labored by children. --W. Tooke" {
+    
+    sense definition="Travail; the pangs and efforts of childbirth." {
+      
+      example sentence="""
+The queen’s in labor,
+ They say, in great extremity; and feared
+ She'll with the labor end.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To form or fabricate with toil, exertion, or care. --Dryden" {
-      example "To labor arms for Troy."
+    
+    sense definition="Any pang or distress." {
     }
-
+    
+    sense definition="The pitching or tossing of a vessel which results in the straining of timbers and rigging." {
+    }
+    
+    sense definition="A measure of land in Mexico and Texas, equivalent to an area of 177⅐ acres." {
+    }
+    
+    sense definition="A stope or set of stopes." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Intellectual exertion; mental effort; as, the labor of compiling a history" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To exert muscular strength; to exert one's strength with painful effort, particularly in servile occupations; to work; to toil." {
+      
+      example sentence="""
+Adam, well may we labor still to dress
+ This garden.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="That which requires hard work for its accomplishment; that which demands effort. Being a labor of so great a difficulty, the exact performance thereof we may rather wish than look for. --Hooker" {
+    
+    sense definition="To exert one's powers of mind in the prosecution of any design; to strive; to take pains." {
     }
-
-    sense definition="The pitching or tossing of a vessel which results in the straining of timbers and rigging" {
-      label type="domain" value="Nautical"
+    
+    sense definition="To be oppressed with difficulties or disease; to do one's work under conditions which make it especially hard, wearisome; to move slowly, as against opposition, or under a burden; to be burdened; – often with under, and formerly with of." {
+      
+      example sentence="The stone that labors up the hill." {
+        citation source="Granville."
+      }
+      
+      example sentence="The line too labors, and the words move slow." {
+        citation source="Pope."
+      }
+      
+      example sentence="To cure the disorder under which he labored." {
+        citation source="Sir W. Scott."
+      }
+      
+      example sentence="Come unto me, all ye that labor and are heavy laden, and I will give you rest." {
+        citation source="Matt. xi. 28"
+      }
     }
-
-    sense definition="[Sp.] A measure of land in Mexico and Texas, equivalent to an area of 1771/7 acres. --Bartlett. Syn: Work; toil; drudgery; task; exertion; effort; industry; painstaking. See . Labor \\La\"bor\\, v. t. [F. labourer, L. laborare.]" {
-      cross-reference type="related term" target="Toll"
+    
+    sense definition="To be in travail; to suffer the pangs of childbirth; to be in labor." {
     }
-
-    sense definition="To prosecute, or perfect, with effort; to urge stre?uously; as, to labor a point or argument" {
+    
+    sense definition="To pitch or roll heavily, as a ship in a turbulent sea." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To belabor; to beat. [Obs.] --Dryden. Labor \\La\"bor\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Labored"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To work at; to work; to till; to cultivate by toil." {
+      
+      example sentence="The most excellent lands are lying fallow, or only labored by children." {
+        citation source="W. Tooke."
+      }
     }
-
+    
+    sense definition="To form or fabricate with toil, exertion, or care." {
+    }
+    
+    sense definition="To prosecute, or perfect, with effort; to urge strenuously; as, to labor a point or argument." {
+    }
+    
+    sense definition="To belabor; to beat." {
+    }
   }
-
-  phrase key="Laboring" {
-    definition "] [OE. labouren, F. labourer, L. laborare. See"
-  }
-
-  phrase key="Labor" {
-    definition "To exert muscular strength; to exert one's strength with painful effort, particularly in servile occupations; to work; to toil. Adam, well may we labor still to dress This garden. --Milton"
-  }
-
 }

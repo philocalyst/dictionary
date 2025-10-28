@@ -1,22 +1,32 @@
 dictionary-entry headword="Consul" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con\"sul" region="General American"
-
+  
+  etymology "[L., prob. fr. consulere to deliberate. See Consult.]"
+  pronunciation respelling="(kŏn′sŭl)" language="en" script="Latn"
+  pronunciation respelling="Con′sul " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Consul , n. [L., prob. fr. consulere to deliberate. See" {
+    
+    sense definition="One of the two chief magistrates of the republic." {
     }
-
+    
+    sense definition="A senator; a counselor." {
+      
+      example sentence="""
+Many of the consuls, raised and met,
+ Are at the duke’s already.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="With kings and consuls of the earth." {
+        citation source="Job. iii. 14 (Douay Ver. )"
+      }
+    }
+    
+    sense definition="One of the three chief magistrates of France from 1799 to 1804, who were called, respectively, first, second, and third consul." {
+    }
+    
+    sense definition="An official commissioned to reside in some foreign country, to care for the commercial interests of the citizens of the appointing government, and to protect its seamen." {
+    }
   }
-
-  phrase key="Consult" {
-    definition "One of the two chief magistrates of the republic. Note: They were chosen annually, originally from the patricians only, but later from the plebeians also"
-  }
-
-  phrase key="Consul general" {
-    definition "a consul of the first rank, stationed in an important place, or having jurisdiction in several places or over several consuls"
-  }
-
-  phrase key="Vice consul" {
-    definition "a consular officer holding the place of a consul during the consul's absence or after he has been relieved"
-  }
-
 }

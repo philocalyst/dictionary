@@ -1,110 +1,48 @@
 dictionary-entry headword="Normal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Nor\"mal" region="General American"
-
-  etymology "L. normalis, fr. norma rule, pattern, carpenter's square; prob. akin to noscere to know; cf. Gr. ? well known, ? gnomon, also, carpenter's square: cf. F. normal. See {Known}, and cf. {Abnormal}, {Enormous}."
-
+  
+  etymology "[L. normalis, fr. norma rule, pattern, carpenter’s square; prob. akin to noscere to know; cf. Gr. γνώριμοσ well known, γνώμων gnomon, also, carpenter's square: cf. F. normal. See Known, and cf. Abnormal, Enormous.]"
+  pronunciation respelling="(nôr′mal)" language="en" script="Latn"
+  pronunciation respelling="(nôr′mal)" language="en" script="Latn"
+  pronunciation respelling="Nor′mal " language="en" script="Latn"
+  pronunciation respelling="Nor′mal " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="According to an established norm, rule, or principle; conformed to a type, standard, or regular form; performing the proper functions; not abnormal; regular; natural; analogical. Deviations from the normal type. --Hallam" {
+    
+    sense definition="According to an established norm, rule, or principle; conformed to a type, standard, or regular form; performing the proper functions; not abnormal; regular; natural; analogical." {
+      
+      example sentence="Deviations from the normal type." {
+        citation source="Hallam."
+      }
     }
-
-    sense definition="According to a square or rule; perpendicular; forming a right angle. Specifically: Of or pertaining to a normal" {
-      label type="domain" value="Geom"
+    
+    sense definition="According to a square or rule; perpendicular; forming a right angle; as, a line normal to the base. Specifically: Of or pertaining to a normal." {
     }
-
-    sense definition="Standard; original; exact; typical. Specifically: Denoting a solution of such strength that every cubic centimeter contains the same number of milligrams of the element in question as the number of its molecular weight. (b) Denoting certain hypothetical compounds, as acids from which the real acids are obtained by dehydration; thus, normal sulphuric acid and normal nitric acid are respectively , and . (c) Denoting that series of hydrocarbons in which no carbon atom is united with more than two other carbon atoms; as, normal pentane, hexane, etc. Cf" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="S(OH)6"
-      cross-reference type="related term" target="N(OH)5"
-      cross-reference type="related term" target="Iso-"
+    
+    sense definition="Standard; original; exact; typical." {
     }
-
-    sense definition="A defective point in an electric circuit due to a crossing of the parts of the conductor, or to contact with another conductor or the earth, or to a break in the circuit" {
-      label type="domain" value="Elec"
+    
+    sense definition="Denoting a solution of such strength that every cubic centimeter contains the same number of milligrams of the element in question as the number of its molecular weight." {
     }
-
-    sense definition="(Geol. & Mining) A dislocation caused by a slipping of rock masses along a plane of facture; also, the dislocated structure resulting from such slipping. Note: The surface along which the dislocated masses have moved is called the" {
+    
+    sense definition="Denoting certain hypothetical compounds, as acids from which the real acids are obtained by dehydration; thus, normal sulphuric acid and normal nitric acid are respectively S(OH)6, and N(OH)5." {
     }
-
+    
+    sense definition="Denoting that series of hydrocarbons in which no carbon atom is bound to more than two other carbon atoms; as, normal pentane, hexane, etc. Cf. Iso-." {
+      
+      label type="domain" value="Method of Least Squares"
+      
+      label type="domain" value="Geol."
+      
+      label type="domain" value="Astron."
+    }
   }
-
-  phrase key="Normal equations" {
-    definition "(Method of Least Squares), a set of equations of the first degree equal in number to the number of unknown quantities, and derived from the observations by a specified process. The solution of the normal equations gives the most probable values of the unknown quantities"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Any perpendicular." {
+    }
+    
+    sense definition="A straight line or plane drawn from any point of a curve or surface so as to be perpendicular to the curve or surface at that point." {
+    }
   }
-
-  phrase key="Normal group" {
-    definition "a group of rocks taken as a standard. --Lyell"
-  }
-
-  phrase key="Normal place" {
-    definition "(of a planet or comet) , the apparent place in the heavens of a planet or comet at a specified time, the place having been determined by a considerable number of observations, extending perhaps over many days, and so combined that the accidental errors of observation have largely balanced each other"
-  }
-
-  phrase key="Normal school" {
-    definition "a school whose methods of instruction are to serve as a model for imitation; an institution for the training of teachers. Normal \\Nor\"mal\\, n. [Cf. F. normale, ligne normale. See"
-  }
-
-  phrase key="Normal" {
-    definition "Any perpendicular"
-  }
-
-  phrase key="fault plane" {
-    definition "When this plane is vertical, the fault is a"
-  }
-
-  phrase key="vertical fault" {
-    definition "when its inclination is such that the present relative position of the two masses could have been produced by the sliding down, along the fault plane, of the mass on its upper side, the fault is a"
-  }
-
-  phrase key="normal" {
-    definition "or , . When the fault plane is so inclined that the mass on its upper side has moved up relatively, the fault is then called a"
-  }
-
-  phrase key="reverse" {
-    definition "(or ), , or"
-  }
-
-  phrase key="fault" {
-    definition "If no vertical displacement has resulted, the fault is then called a"
-  }
-
-  phrase key="horizontal fault" {
-    definition "The linear extent of the dislocation measured on the fault plane and in the direction of movement is the"
-  }
-
-  phrase key="displacement" {
-    definition "the vertical displacement is the"
-  }
-
-  phrase key="throw" {
-    definition "the horizontal displacement is the"
-  }
-
-  phrase key="heave" {
-    definition "The direction of the line of intersection of the fault plane with a horizontal plane is the"
-  }
-
-  phrase key="trend" {
-    definition "of the fault. A fault is a"
-  }
-
-  phrase key="strike fault" {
-    definition "when its trend coincides approximately with the strike of associated strata (i.e., the line of intersection of the plane of the strata with a horizontal plane); it is a"
-  }
-
-  phrase key="dip fault" {
-    definition "when its trend is at right angles to the strike; an"
-  }
-
-  phrase key="oblique fault" {
-    definition "when its trend is oblique to the strike. Oblique faults and dip faults are sometimes called"
-  }
-
-  phrase key="cross faults" {
-    definition "A series of closely associated parallel faults are sometimes called"
-  }
-
-  phrase key="step faults" {
-    definition "and sometimes"
-  }
-
 }

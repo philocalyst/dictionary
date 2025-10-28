@@ -1,16 +1,27 @@
 dictionary-entry headword="Wickedness" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wick\"ed*ness" region="General American"
-
+  pronunciation respelling="Wick′ed-ness" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The quality or state of being wicked; departure from the rules of the divine or the moral law; evil disposition or practices; immorality; depravity; sinfulness. God saw that the wickedness of man was great. --Gen. vi. 5. Their inward part is very wickedness. --Ps. v. 9" {
+    
+    sense definition="The quality or state of being wicked; departure from the rules of the divine or the moral law; evil disposition or practices; immorality; depravity; sinfulness." {
+      
+      example sentence="God saw that the wickedness of man was great." {
+        citation source="Gen. vi. 5."
+      }
+      
+      example sentence="Their inward part is very wickedness." {
+        citation source="Ps. v. 9."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A wicked thing or act; crime; sin; iniquity. I'll never care what wickedness I do, If this man comes to good. --Shak" {
+    
+    sense definition="A wicked thing or act; crime; sin; iniquity." {
+      
+      example sentence="""
+I’ll never care what wickedness I do,
+ If this man comes to good.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

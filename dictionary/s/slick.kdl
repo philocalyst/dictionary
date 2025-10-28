@@ -1,19 +1,38 @@
 dictionary-entry headword="Slick" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Sleek}."
-
+  
+  etymology "[See Sleek.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Slick , n. A slick, or smooth and slippery, surface or place; a sleek. The action of oil upon the water is upon the crest of the wave; the oil forming a slick upon the surface breaks the crest. --The Century. Slich \\Slich\\, Slick \\Slick\\, n. See . Slick \\Slick\\, a. Sleek; smooth. --Chapman. Slick \\Slick\\, v. t. To make sleek or smoth. --Chapman. Slick \\Slick\\, n. A wide paring chisel" {
-      example "Both slick and dainty."
-      example "Slicked all with sweet oil."
-      cross-reference type="related term" target="Schlich"
+    
+    sense definition="See Schlich." {
     }
-
-    sense definition="Schlich , n. ch.] The finer portion of a crushed ore, as of gold, lead, or tin, separated by the water in certain wet processes. [Written also , .]" {
-      label type="domain" value="Metal"
-      cross-reference type="related term" target="slich"
-      cross-reference type="related term" target="slick"
-    }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Sleek; smooth." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make sleek or smoth." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wide paring chisel." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A slick, or smooth and slippery, surface or place; a sleek." {
+      
+      example sentence="The action of oil upon the water is upon the crest of the wave; the oil forming a slick upon the surface breaks the crest." {
+        citation source="The Century."
+      }
+    }
+  }
 }

@@ -1,24 +1,48 @@
 dictionary-entry headword="Discern" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*cern\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="To see or understand the difference; to make distinction; as, to discern between good and evil, truth and falsehood. More than sixscore thousand that cannot discern between their right hand their left. --Jonah iv" {
+  
+  etymology "[F. discerner, L. discernere, discretum; dis- + cernere to separate, distinguish. See Certain, and cf. Discreet.]"
+  pronunciation respelling="Dis-cern′" language="en" script="Latn"
+  pronunciation respelling="Dis-cern′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To see and identify by noting a difference or differences; to note the distinctive character of; to discriminate; to distinguish." {
+      
+      example sentence="To discern such buds as are fit to produce blossoms." {
+        citation source="Boyle."
+      }
+      
+      example sentence="A counterfeit stone which thine eye can not discern from a right stone." {
+        citation source="Robynson (More’s Utopia)."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="2. To make cognizance. --Bacon. Discern \\Dis*cern\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. discerner, L. discernere, discretum; dis- + cernere to separate, distinguish. See" {
-      cross-reference type="related term" target="Discerned"
-      cross-reference type="related term" target="Discerning"
+    
+    sense definition="To see by the eye or by the understanding; to perceive and recognize; as, to discern a difference." {
+      
+      example sentence="And [I] beheld among the simple ones, I discerned among the youths, a young man void of understanding." {
+        citation source="Prov. vii. 7."
+      }
+      
+      example sentence="Our unassisted sight . . . is not acute enough to discern the minute texture of visible objects." {
+        citation source="Beattie."
+      }
+      
+      example sentence="I wake, and I discern the truth." {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Certain" {
-    definition "To see and identify by noting a difference or differences; to note the distinctive character of; to discriminate; to distinguish. To discern such buds as are fit to produce blossoms. --Boyle. A counterfeit stone which thine eye can not discern from a right stone. --Robynson (More's Utopia)"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To see or understand the difference; to make distinction; as, to discern between good and evil, truth and falsehood." {
+      
+      example sentence="More than sixscore thousand that cannot discern between their right hand their left." {
+        citation source="Jonah iv. 11."
+      }
+    }
+    
+    sense definition="To make cognizance." {
+    }
   }
-
 }

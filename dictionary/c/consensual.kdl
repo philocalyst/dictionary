@@ -1,19 +1,16 @@
 dictionary-entry headword="Consensual" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*sen\"su*al" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Consensual , a. [See , v. i., and cf" {
-      cross-reference type="related term" target="Consent"
+  
+  etymology "[See Consent, intransitive verb, and cf. Sensual.]"
+  pronunciation respelling="Con-sen′su-al" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Existing, or made, by the mutual consent of two or more parties." {
     }
-
+    
+    sense definition="Excited or caused by sensation, sympathy, or reflex action, and not by conscious volition; as, consensual motions." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Sensual" {
-    definition "Existing, or made, by the mutual consent of two or more parties"
-  }
-
-  phrase key="Consensual contract" {
-    definition "a contract formed merely by consent, as a marriage contract"
-  }
-
 }

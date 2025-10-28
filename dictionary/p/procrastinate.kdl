@@ -1,14 +1,29 @@
 dictionary-entry headword="Procrastinate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pro*cras\"ti*nate" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Procrastinate , v. t. [imp. & p. p" {
+  
+  etymology "[L. procrastinatus, p. p. of procrastinare to procrastinate; pro forward + crastinus of to-morrow, fr. cras to-morrow.]"
+  pronunciation respelling="Pro-cras′ti-nate" language="en" script="Latn"
+  pronunciation respelling="Pro-cras′ti-nate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put off till to-morrow, or from day to day; to defer; to postpone; to delay; as, to procrastinate repentance." {
+      
+      example sentence="""
+Hopeless and helpless Aegeon wend,
+ But to procrastinate his lifeless end.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Procrastinated" {
-    definition "p. pr. & vb. n. .] To put off till to-morrow, or from day to day; to defer; to postpone; to delay; as, to procrastinate repentance. --Dr. H. More. Hopeless and helpless [AE]geon wend, But to procrastinate his lifeless end. --Shak. Syn: To postpone; adjourn; defer; delay; retard; protract; prolong. Procrastinate \\Pro*cras\"ti*nate\\, v. i. To delay; to be dilatory. I procrastinate more than I did twenty years ago. --Swift"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To delay; to be dilatory." {
+      
+      example sentence="I procrastinate more than I did twenty years ago." {
+        citation source="Swift."
+      }
+    }
   }
-
 }

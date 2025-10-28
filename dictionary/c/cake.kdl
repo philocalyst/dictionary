@@ -1,25 +1,48 @@
 dictionary-entry headword="Cake" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Cake , v. i. To form into a cake, or mass. Cake \\Cake\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Caked"
+  
+  etymology "[OE. cake, kaak; akin to Dan. kage, Sw. & Icel. kaka, D. koek, G.kuchen, OHG. chuocho.]"
+  pronunciation respelling="(kāk)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small mass of dough baked; especially, a thin loaf from unleavened dough; as, an oatmeal cake; johnnycake." {
     }
-
+    
+    sense definition="A sweetened composition of flour and other ingredients, leavened or unleavened, baked in a loaf or mass of any size or shape." {
+    }
+    
+    sense definition="A thin wafer-shaped mass of fried batter; a griddlecake or pancake; as buckwheat cakes." {
+    }
+    
+    sense definition="A mass of matter concreted, congealed, or molded into a solid mass of any form, esp. into a form rather flat than high; as, a cake of soap; an ague cake." {
+      
+      example sentence="Cakes of rusting ice come rolling down the flood." {
+        citation source="Dryden."
+      }
+      
+      label type="domain" value="Zool"
+    }
   }
-
-  phrase key="Caking" {
-    definition "A small mass of dough baked; especially, a thin loaf from unleavened dough; as, an oatmeal cake; johnnycake"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form into a cake, or mass." {
+    }
   }
-
-  phrase key="Cake urchin" {
-    definition "any species of flat sea urchins belonging to the"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To concrete or consolidate into a hard mass, as dough in an oven; to coagulate." {
+      
+      example sentence="Clotted blood that caked within." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Oil cake" {
-    definition "the refuse of flax seed, cotton seed, or other vegetable substance from which oil has been expressed, compacted into a solid mass, and used as food for cattle, for manure, or for other purposes"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To cackle as a goose." {
+    }
   }
-
-  phrase key="To have one's cake dough" {
-    definition "to fail or be disappointed in what one has undertaken or expected. --Shak"
-  }
-
 }

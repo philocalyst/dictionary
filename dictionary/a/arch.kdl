@@ -1,33 +1,71 @@
 dictionary-entry headword="Arch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. arche, fr. LL. arca, for arcus. See {Arc}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Any part of a curved line" {
-      label type="domain" value="Geom"
-    }
-
-    sense definition="Usually a curved member made up of separate wedge-shaped solids, with the joints between them disposed in the direction of the radii of the curve; used to support the wall or other weight above an opening. In this sense arches are segmental, round (i. e., semicircular), or pointed. (b) A flat arch is a member constructed of stones cut into wedges or other shapes so as to support each other without rising in a curve. Note: Scientifically considered, the arch is a means of spanning an opening by resolving vertical pressure into horizontal or diagonal thrust" {
-      label type="domain" value="Arch"
-    }
-
-    sense definition="Any place covered by an arch; an archway; as, to pass into the arch of a bridge" {
-    }
-
-  }
-
+  
+  etymology "[F. arche, fr. LL. arca, for arcus. See Arc.]"
+  pronunciation respelling="(ärch)" language="en" script="Latn"
+  pronunciation respelling="(ärcht)" language="en" script="Latn"
+  pronunciation respelling="(ärch)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Any curvature in the form of an arch; as, the arch of the aorta. --Milton" {
-      example "Colors of the showery arch."
+    
+    sense definition="Any part of a curved line." {
     }
-
+    
+    sense definition="Usually a curved member made up of separate wedge-shaped solids, with the joints between them disposed in the direction of the radii of the curve; used to support the wall or other weight above an opening. In this sense arches are segmental, round (i. e., semicircular), or pointed." {
+    }
+    
+    sense definition="A flat arch is a member constructed of stones cut into wedges or other shapes so as to support each other without rising in a curve." {
+    }
+    
+    sense definition="Any place covered by an arch; an archway; as, to pass into the arch of a bridge." {
+    }
+    
+    sense definition="Any curvature in the form of an arch; as, the arch of the aorta." {
+    }
   }
-
-  phrase key="Triumphal arch" {
-    definition "a monumental structure resembling an arched gateway, with one or more passages, erected to commemorate a triumph. Arch \\Arch\\, n. A chief. [Obs.] My worthy arch and patron comes to-night. --Shak. Arch \\Arch\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cover with an arch or arches." {
+    }
+    
+    sense definition="To form or bend into the shape of an arch." {
+      
+      example sentence="The horse arched his neck." {
+        citation source="Charlesworth."
+      }
+    }
   }
-
-  phrase key="Arching" {
-    definition "To cover with an arch or arches"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form into an arch; to curve." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Chief; eminent; greatest; principal." {
+      
+      example sentence="The most arch act of piteous massacre." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Cunning or sly; sportively mischievous; roguish; as, an arch look, word, lad." {
+      
+      example sentence="[He] spoke his request with so arch a leer." {
+        citation source="Tatler."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A chief." {
+      
+      example sentence="My worthy arch and patron comes to-night." {
+        citation source="Shak."
+      }
+    }
+  }
 }

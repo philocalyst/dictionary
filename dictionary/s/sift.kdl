@@ -1,21 +1,38 @@
 dictionary-entry headword="Sift" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Sift , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Sifted"
+  
+  etymology "[AS. siftan, from sife sieve. √151a. See Sieve.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To separate with a sieve, as the fine part of a substance from the coarse; as, to sift meal or flour; to sift powder; to sift sand or lime." {
     }
-
+    
+    sense definition="To separate or part as if with a sieve." {
+      
+      example sentence="""
+When yellow sands are sifted from below,
+ The glittering billows give a golden show.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To examine critically or minutely; to scrutinize." {
+      
+      example sentence="Sifting the very utmost sentence and syllable." {
+        citation source="Hooker."
+      }
+      
+      example sentence="""
+Opportunity I here have had
+ To try thee, sift thee.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Let him but narrowly sift his ideas." {
+        citation source="I. Taylor."
+      }
+    }
   }
-
-  phrase key="Sifting" {
-    definition "] 151a. See"
-  }
-
-  phrase key="Sieve" {
-    definition "To separate with a sieve, as the fine part of a substance from the coarse; as, to sift meal or flour; to sift powder; to sift sand or lime"
-  }
-
-  phrase key="To sift out" {
-    definition "to search out with care, as if by sifting"
-  }
-
 }

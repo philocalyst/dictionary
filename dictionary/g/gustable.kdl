@@ -1,15 +1,32 @@
 dictionary-entry headword="Gustable" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gust\"a*ble" region="General American"
-
-  etymology "See {Gust}, v."
-
-  part-of-speech pos="adjective" {
-    sense definition="Capable of being tasted; tastable. This position informs us of a vulgar error, terming the gall bitter; whereas there is nothing gustable sweeter. --Harvey" {
+  
+  etymology "[See Gust, verb]"
+  pronunciation respelling="Gust′a-ble" language="en" script="Latn"
+  pronunciation respelling="Gust′a-ble" language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Capable of being tasted; tastable." {
+      
+      example sentence="""
+This position informs us of a vulgar error, terming the gall
+ bitter; whereas there is nothing gustable sweeter.
+""" {
+        citation source="Harvey."
+      }
     }
-
-    sense definition="Pleasant to the taste; toothsome; savory. A gustable thing, seen or smelt, excites the appetite, and affects the glands and parts of the mouth. --Derham. Gustable \\Gust\"a*ble\\, n. Anything that can be tasted. [Obs.]" {
+    
+    sense definition="Pleasant to the taste; toothsome; savory." {
+      
+      example sentence="A gustable thing, seen or smelt, excites the appetite, and affects the glands and parts of the mouth." {
+        citation source="Derham."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Anything that can be tasted." {
+    }
+  }
 }

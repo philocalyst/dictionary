@@ -1,28 +1,35 @@
 dictionary-entry headword="Purvey" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pur*vey\"" region="General American"
-
-  etymology "imp. & p. p. {Purveyed}; p. pr. & vb. n. {Purveying}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To furnish or provide, as with a convenience, provisions, or the like. Give no odds to your foes, but do purvey Yourself of sword before that bloody day. --Spenser" {
+  
+  etymology "[OE. purveien, porveien, OF. porveeir, porveoir, F. pourvoir, fr. L. providere. See Provide, and cf. Purview.]"
+  pronunciation respelling="Pur-vey′" language="en" script="Latn"
+  pronunciation respelling="Pur-vey′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish or provide, as with a convenience, provisions, or the like." {
+      
+      example sentence="""
+Give no odds to your foes, but do purvey
+ Yourself of sword before that bloody day.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="To procure; to get." {
+      
+      example sentence="I mean to purvey me a wife after the fashion of the children of Benjamin." {
+        citation source="Sir W. Scot."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To procure; to get. I mean to purvey me a wife after the fashion of the children of Benjamin. --Sir W. Scot. Purvey \\Pur*vey\"\\, v. i" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To purchase provisions; to provide; to make provision." {
     }
-
+    
+    sense definition="To pander; – with to." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To purchase provisions; to provide; to make provision. --Chaucer. Milton" {
-    }
-
-    sense definition="To pander; -- with to. [R.] --Burke" {
-      example "Their turpitude purveys to their malice."
-    }
-
-  }
-
 }

@@ -1,18 +1,36 @@
 dictionary-entry headword="Maw" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A stomach; the receptacle into which food is taken by swallowing; in birds, the craw; -- now used only of the lower animals, exept humorously or in contempt. --Chaucer. Bellies and maws of living creatures. --Bacon" {
-    }
-
-  }
-
+  
+  etymology "[See Mew a gull.]"
+  pronunciation respelling="(ma̤)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Appetite; inclination. [Obs.] Unless you had more maw to do me good. --Beau. & Fl" {
+    
+    sense definition="A gull." {
     }
-
   }
-
-  phrase key="Fish maw" {
-    definition "See under . Maw \\Maw\\, n. An old game at cards. --Sir A. Weldon"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A stomach; the receptacle into which food is taken by swallowing; in birds, the craw; – now used only of the lower animals, except humorously or in contempt." {
+      
+      example sentence="Bellies and maws of living creatures." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="Appetite; inclination." {
+      
+      example sentence="Unless you had more maw to do me good." {
+        citation source="Beau. & Fl."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An old game at cards." {
+    }
+  }
 }

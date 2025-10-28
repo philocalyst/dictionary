@@ -1,13 +1,35 @@
 dictionary-entry headword="Buss" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. basse, fr. L. basium; cf. G. bus (Luther), Prov. G. busserl, dim. of bus kiss, bussen to kiss, Sw. puss kiss, pussa to kiss, W. & Gael. bus lip, mouth."
-
+  
+  etymology "[OE. basse, fr. L. basium; cf. G. bus (Luther), Prov. G. busserl, dim. of bus kiss, bussen to kiss, Sw. puss kiss, pussa to kiss, W. & Gael. bus lip, mouth.]"
+  pronunciation respelling="(bŭs)" language="en" script="Latn"
+  pronunciation respelling="(bŭst)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Buss , n. A kiss; a rude or playful kiss; a smack. --Shak. Buss \\Buss\\ (b[u^]s), v. t. [imp. & p. p. (b[u^]st); p. pr. & vb. n. .] To kiss; esp. to kiss with a smack, or rudely. --Tennyson. Kissing and bussing differ both in this, We buss our wantons, but our wives we kiss. --Herrick. Buss \\Buss\\, n. [Cf. OF. busse, Pr. bus, LL. bussa, busa, G. b[\"u]se, D. buis.] A small strong vessel with two masts and two cabins; -- used in the herring fishery. The Dutch whalers and herring busses. --Macaulay" {
-      example "Nor bussed the milking maid."
-      cross-reference type="related term" target="Bussed"
-      cross-reference type="related term" target="Bussing"
+    
+    sense definition="A kiss; a rude or playful kiss; a smack." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To kiss; esp. to kiss with a smack, or rudely." {
+      
+      example sentence="""
+Kissing and bussing differ both in this,
+ We buss our wantons, but our wives we kiss.
+""" {
+        citation source="Herrick."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small strong vessel with two masts and two cabins; – used in the herring fishery." {
+      
+      example sentence="The Dutch whalers and herring busses." {
+        citation source="Macaulay."
+      }
+    }
+  }
 }

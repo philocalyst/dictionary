@@ -1,18 +1,32 @@
 dictionary-entry headword="Slake" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Slake , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Slaked"
+  
+  etymology "[OE. slaken to render slack, to slake, AS. sleacian, fr. sleac slack. See Slack, verb or adjective]"
+  
+  part-of-speech pos="verb or adjective" {
+    
+    sense definition="To allay; to quench; to extinguish; as, to slake thirst." {
+      
+      example sentence="It could not slake mine ire nor ease my heart." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To mix with water, so that a true chemical combination shall take place; to slack; as, to slake lime." {
+    }
   }
-
-  phrase key="Slaking" {
-    definition "To allay; to quench; to extinguish; as, to slake thirst. --Spenser. It could not slake mine ire nor ease my heart. --Shak"
-    example "And slake the heavenly fire."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To go out; to become extinct." {
+    }
+    
+    sense definition="To abate; to become less decided." {
+    }
+    
+    sense definition="To slacken; to become relaxed." {
+    }
+    
+    sense definition="To become mixed with water, so that a true chemical combination takes place; as, the lime slakes." {
+    }
   }
-
-  phrase key="Slake trough" {
-    definition "a trough containing water in which a blacksmith cools a forging or tool"
-  }
-
 }

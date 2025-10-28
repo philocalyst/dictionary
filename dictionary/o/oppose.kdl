@@ -1,32 +1,53 @@
 dictionary-entry headword="Oppose" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Op*pose\"" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[F. opposer. See Ob-, Pose, and cf.2d Appose, Puzzle, noun Cf.L. opponere, oppositum.]"
+  pronunciation respelling="(ŏp-pōz′)" language="en" script="Latn"
+  pronunciation respelling="Op-pose′" language="en" script="Latn"
+  pronunciation respelling="Op-pose′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To be set opposite. --Shak" {
+    
+    sense definition="To place in front of, or over against; to set opposite; to exhibit." {
+      
+      example sentence="""
+Her grace sat down . . . 
+ In a rich chair of state; opposing freely
+ The beauty of her person to the people.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To act adversely or in opposition; -- with against or to; as, a servant opposed against the act. --Shak" {
+    
+    sense definition="To put in opposition, with a view to counterbalance or countervail; to set against; to offer antagonistically." {
+      
+      example sentence="I may . . . oppose my single opinion to his." {
+        citation source="Locke."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To make objection or opposition in controversy. Oppose \\Op*pose\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. opposer. See , , and cf.2d" {
-      cross-reference type="related term" target="Opposed"
-      cross-reference type="related term" target="Opposing"
-      cross-reference type="related term" target="Ob-"
-      cross-reference type="related term" target="Pose"
+    
+    sense definition="To resist or antagonize by physical means, or by arguments, etc.; to contend against; to confront; to resist; to withstand; as, to oppose the king in battle; to oppose a bill in Congress." {
     }
-
+    
+    sense definition="To compete with; to strive against; as, to oppose a rival for a prize." {
+      
+      example sentence="""
+I am . . . too weak
+ To oppose your cunning.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Appose" {
-    definition "To place in front of, or over against; to set opposite; to exhibit. Her grace sat down . . . In a rich chair of state; opposing freely The beauty of her person to the people. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be set opposite." {
+    }
+    
+    sense definition="To act adversely or in opposition; – with against or to; as, a servant opposed against the act." {
+    }
+    
+    sense definition="To make objection or opposition in controversy." {
+    }
   }
-
 }

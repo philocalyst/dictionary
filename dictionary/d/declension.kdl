@@ -1,20 +1,37 @@
 dictionary-entry headword="Declension" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*clen\"sion" region="General American"
-
-  etymology "Apparently corrupted fr. F. d['e"
-
+  
+  etymology "[Apparently corrupted fr. F. déclinaison, fr. L. declinatio, fr. declinare. See Decline, and cf. Declination.]"
+  pronunciation respelling="De-clen′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Declension , n. clinaison, fr. L. declinatio, fr. declinare. See" {
+    
+    sense definition="The act or the state of declining; declination; descent; slope." {
+      
+      example sentence="The declension of the land from that place to the sea." {
+        citation source="T. Burnet."
+      }
     }
-
+    
+    sense definition="A falling off towards a worse state; a downward tendency; deterioration; decay; as, the declension of virtue, of science, of a state, etc." {
+      
+      example sentence="""
+Seduced the pitch and height of all his thoughts
+ To base declension.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Act of courteously refusing; act of declining; a declinature; refusal; as, the declension of a nomination." {
+    }
+    
+    sense definition="Inflection of nouns, adjectives, etc., according to the grammatical cases." {
+    }
+    
+    sense definition="The form of the inflection of a word declined by cases; as, the first or the second declension of nouns, adjectives, etc." {
+    }
+    
+    sense definition="Rehearsing a word as declined." {
+    }
   }
-
-  phrase key="Decline" {
-    definition "The act or the state of declining; declination; descent; slope. The declension of the land from that place to the sea. --T. Burnet"
-  }
-
-  phrase key="Declension of the needle" {
-    definition "declination of the needle"
-  }
-
 }

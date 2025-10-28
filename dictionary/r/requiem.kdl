@@ -1,21 +1,33 @@
 dictionary-entry headword="Requiem" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re\"qui*em" region="General American"
-
-  etymology "Acc. of L. requies rest, the first words of the Mass being ``Requiem aeternam dona eis, Domine,'' give eternal rest to them, O lord; pref. re- re + quies quiet. See {Quiet}, n., and cf. {Requin}."
-
-  part-of-speech pos="adjective" {
-    sense definition="(R.C.Ch.) A mass said or sung for the repose of a departed soul. We should profane the service of the dead To sing a requiem and such rest to her As to peace-parted souls. --Shak" {
+  
+  etymology "[Acc. of L. requies rest, the first words of the Mass being “Requiem aeternam dona eis, Domine,” give eternal rest to them, O lord; pref. re- re + quies quiet. See Quiet, noun, and cf. Requin.]"
+  pronunciation respelling="(r?′kw?-?m;277)" language="en" script="Latn"
+  pronunciation respelling="Re′qui-em " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mass said or sung for the repose of a departed soul." {
+      
+      example sentence="""
+We should profane the service of the dead
+ To sing a requiem and such rest to her
+ As to peace-parted souls.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Any grand musical composition, performed in honor of a deceased person" {
+    
+    sense definition="Any grand musical composition, performed in honor of a deceased person." {
     }
-
+    
+    sense definition="Rest; quiet; peace." {
+      
+      example sentence="""
+Else had I an eternal requiem kept,
+ And in the arms of peace forever slept.
+""" {
+        citation source="Sandys."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Rest; quiet; peace. [Obs.] Else had I an eternal requiem kept, And in the arms of peace forever slept. --Sandys" {
-    }
-
-  }
-
 }

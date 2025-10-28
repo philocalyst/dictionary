@@ -1,30 +1,32 @@
 dictionary-entry headword="Volatile" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vol\"a*tile" region="General American"
-
+  
+  etymology "[F. volatil, L. volatilis, fr. volare to fly, perhaps akin to velox swift, E. velocity. Cf. Volley.]"
+  pronunciation respelling="Vol′a-tile" language="en" script="Latn"
+  pronunciation respelling="Vol′a-tile" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Volatile , a. [F. volatil, L. volatilis, fr. volare to fly, perhaps akin to velox swift, E. velocity. Cf" {
+    
+    sense definition="Passing through the air on wings, or by the buoyant force of the atmosphere; flying; having the power to fly." {
     }
-
+    
+    sense definition="Capable of wasting away, or of easily passing into the aeriform state; subject to evaporation." {
+    }
+    
+    sense definition="Fig.: Light-hearted; easily affected by circumstances; airy; lively; hence, changeable; fickle; as, a volatile temper." {
+      
+      example sentence="You are as giddy and volatile as ever." {
+        citation source="Swift."
+      }
+      
+      label type="domain" value="Old Chem."
+      
+      label type="domain" value="Chem."
+    }
   }
-
-  phrase key="Volley" {
-    definition "Passing through the air on wings, or by the buoyant force of the atmosphere; flying; having the power to fly"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A winged animal; wild fowl; game." {
+    }
   }
-
-  phrase key="Volatile alkali" {
-    definition "See under"
-  }
-
-  phrase key="Volatile liniment" {
-    definition "a liniment composed of sweet oil and ammonia, so called from the readiness with which the latter evaporates"
-  }
-
-  phrase key="Volatile oils" {
-    definition "See , under"
-  }
-
-  phrase key="Essential" {
-    definition "Volatile \\Vol\"a*tile\\, n. A winged animal; wild fowl; game. [Obs.] --Chaucer. --Sir T. Browne"
-  }
-
 }

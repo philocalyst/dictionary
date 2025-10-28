@@ -1,18 +1,51 @@
 dictionary-entry headword="Why" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Prov. Eng."
-
-  part-of-speech pos="noun" {
-    sense definition="For what cause, reason, or purpose; on what account; wherefore; -- used interrogatively. See the Note under" {
+  
+  etymology "[OE. whi, why, AS. hwī, hw�, instrumental case of hwā, hwæt; akin to Icel. hvī why, Dan. & Sw. hvi; cf. Goth. hw�. �. See Who.]"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="For what cause, reason, or purpose; on what account; wherefore; – used interrogatively. See the Note under What, pron., 1." {
+      
+      example sentence="Turn ye, turn ye from your evil ways; for why will ye die, O house of Israel?" {
+        citation source="Ezek. xxxiii. 11."
+      }
     }
-
+    
+    sense definition="For which; on account of which; – used relatively." {
+      
+      example sentence="""
+No ground of enmity between us known
+ Why he should mean me ill or seek to harm.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Turn the discourse; I have a reason why
+ I would not have you speak so tenderly.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="The reason or cause for which; that on account of which; on what account; as, I know not why he left town so suddenly; – used as a compound relative." {
+      
+      example sentence="""
+If her chill heart I can not move,
+ Why, I’ll enjoy the very love.
+""" {
+        citation source="Cowley."
+      }
+      
+      example sentence="The how and the why and the where." {
+        citation source="Goldsmith."
+      }
+    }
   }
-
-  phrase key="What" {
-    definition "For which; on account of which; -- used relatively. No ground of enmity between us known Why he should mean me ill or seek to harm. --Milton. Turn the discourse; I have a reason why I would not have you speak so tenderly. --Dryden"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A young heifer." {
+    }
   }
-
-  phrase key="For why" {
-    definition "because; why. See"
-  }
-
 }

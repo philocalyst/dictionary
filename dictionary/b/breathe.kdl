@@ -1,65 +1,118 @@
 dictionary-entry headword="Breathe" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="interjection" {
-    sense definition="To respire; to inhale and exhale air; hence;, to live. --Shak. Breathes there a man with soul so dead? --Sir W. Scott" {
-      example "I am in health, I breathe."
+  
+  etymology "[From Breath.]"
+  pronunciation respelling="(brēth)" language="en" script="Latn"
+  pronunciation respelling="(brēthd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To respire; to inhale and exhale air; hence;, to live." {
+      
+      example sentence="""
+Breathes there a man with soul so dead
+ Who never to himself hath said,
+ This is my own, my native land!
+""" {
+        citation source="Sir W. Scott [The Lay of the Last Minstrel]."
+      }
     }
-
-    sense definition="To promote free respiration in; to exercise. And every man should beat thee. I think thou wast created for men to breathe themselves upon thee. --Shak" {
+    
+    sense definition="To take breath; to rest from action." {
+      
+      example sentence="Well! breathe awhile, and then to it again!" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To pass like breath; noiselessly or gently; to exhale; to emanate; to blow gently." {
+      
+      example sentence="The air breathes upon us here most sweetly." {
+        citation source="Shak."
+      }
+      
+      example sentence="There breathes a living fragrance from the shore." {
+        citation source="Byron."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To take breath; to rest from action. Well! breathe awhile, and then to it again! --Shak" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To inhale and exhale in the process of respiration; to respire." {
+      
+      example sentence="To view the light of heaven, and breathe the vital air." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To inhale and exhale in the process of respiration; to respire. To view the light of heaven, and breathe the vital air. --Dryden" {
+    
+    sense definition="To inject by breathing; to infuse; – with into." {
+      
+      example sentence="Able to breathe life into a stone." {
+        citation source="Shak."
+      }
+      
+      example sentence="And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life." {
+        citation source="Gen. ii. 7."
+      }
     }
-
-    sense definition="To exhale; to emit, as breath; as, the flowers breathe odors or perfumes" {
+    
+    sense definition="To emit or utter by the breath; to utter softly; to whisper; as, to breathe a vow." {
+      
+      example sentence="He softly breathed thy name." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Or let the church, our mother, breathe her curse,
+ A mother’s curse, on her revolting son.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To express; to manifest; to give forth. Others articles breathe the same severe spirit. --Milner" {
+    
+    sense definition="To exhale; to emit, as breath; as, the flowers breathe odors or perfumes." {
     }
-
-    sense definition="To act upon by the breath; to cause to sound by breathing. --Prior" {
-      example "They breathe the flute."
+    
+    sense definition="To express; to manifest; to give forth." {
+      
+      example sentence="Others articles breathe the same severe spirit." {
+        citation source="Milner."
+      }
     }
-
-    sense definition="To utter without vocality, as the nonvocal consonants. The same sound may be pronounces either breathed, voiced, or whispered. --H. Sweet. Breathed elements, being already voiceless, remain unchanged Note: [in whispering]. --H. Sweet" {
-      label type="domain" value="Phonetics"
+    
+    sense definition="To act upon by the breath; to cause to sound by breathing." {
     }
-
+    
+    sense definition="To promote free respiration in; to exercise." {
+      
+      example sentence="And every man should beat thee. I think thou wast created for men to breathe themselves upon thee." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To suffer to take breath, or recover the natural breathing; to rest; as, to breathe a horse." {
+      
+      example sentence="A moment breathed his panting steed." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To put out of breath; to exhaust." {
+      
+      example sentence="Mr. Tulkinghorn arrives in his turret room, a little breathed by the journey up." {
+        citation source="Dickens."
+      }
+    }
+    
+    sense definition="To utter without vocality, as the nonvocal consonants." {
+      
+      example sentence="The same sound may be pronounces either breathed, voiced, or whispered." {
+        citation source="H. Sweet."
+      }
+      
+      example sentence="Breathed elements, being already voiceless, remain unchanged [in whispering]." {
+        citation source="H. Sweet."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To pass like breath; noiselessly or gently; to exhale; to emanate; to blow gently. The air breathes upon us here most sweetly. --Shak. There breathes a living fragrance from the shore. --Byron. Breathe \\Breathe\\, v. t" {
-    }
-
-    sense definition="To inject by breathing; to infuse; -- with into. Able to breathe life into a stone. --Shak. And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life. --Gen. ii. 7" {
-    }
-
-    sense definition="To emit or utter by the breath; to utter softly; to whisper; as, to breathe a vow. He softly breathed thy name. --Dryden. Or let the church, our mother, breathe her curse, A mother's curse, on her revolting son. --Shak" {
-    }
-
-    sense definition="To suffer to take breath, or recover the natural breathing; to rest; as, to breathe a horse. A moment breathed his panting steed. --Sir W. Scott" {
-    }
-
-    sense definition="To put out of breath; to exhaust. Mr. Tulkinghorn arrives in his turret room, a little breathed by the journey up. --Dickens" {
-    }
-
-  }
-
-  phrase key="To breathe again" {
-    definition "to take breath; to feel a sense of relief, as from danger, responsibility, or press of business"
-  }
-
-  phrase key="To breathe one's last" {
-    definition "to die; to expire"
-  }
-
-  phrase key="To breathe a vein" {
-    definition "to open a vein; to let blood. --Dryden"
-  }
-
 }

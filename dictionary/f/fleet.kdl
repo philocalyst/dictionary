@@ -1,34 +1,71 @@
 dictionary-entry headword="Fleet" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Fleeter}; superl. {Fleetest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Swift in motion; moving with velocity; light and quick in going from place to place; nimble. In mail their horses clad, yet fleet and strong. --Milton" {
+  
+  etymology "[Cf. Icel. fljōtr quick. See Fleet, intransitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pass over rapidly; to skin the surface of; as, a ship that fleets the gulf." {
     }
-
-    sense definition="Light; superficially thin; not penetrating deep, as soil. [Prov. Eng.] --Mortimer. Fleet \\Fleet\\, n. [OE. flete, fleote, AS. fle['o]t ship, fr. fle['o]tan to float, swim. See , v. i. and cf" {
-      cross-reference type="related term" target="Fleet"
+    
+    sense definition="To hasten over; to cause to pass away lightly, or in mirth and joy." {
+      
+      example sentence="Many young gentlemen flock to him, and fleet the time carelessly." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To draw apart the blocks of; – said of a tackle." {
+    }
+    
+    sense definition="To cause to slip down the barrel of a capstan or windlass, as a rope or chain." {
+    }
+    
+    sense definition="To move or change in position; used only in special phrases; as, of fleet aft the crew." {
+      
+      example sentence="We got the long “stick” . . . down and “fleeted” aft, where it was secured." {
+        citation source="F. T. Bullen."
+      }
+    }
   }
-
-  phrase key="Float" {
-    definition "] A number of vessels in company, especially war vessels; also, the collective naval force of a country, etc"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Swift in motion; moving with velocity; light and quick in going from place to place; nimble." {
+      
+      example sentence="In mail their horses clad, yet fleet and strong." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Light; superficially thin; not penetrating deep, as soil." {
+    }
   }
-
-  phrase key="Fleet captain" {
-    definition "the senior aid of the admiral of a fleet, when a captain. --Ham. Nav. Encyc. Fleet \\Fleet\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A number of vessels in company, especially war vessels; also, the collective naval force of a country, etc." {
+    }
   }
-
-  phrase key="Fleeting" {
-    definition "To sail; to float. [Obs.] And in frail wood on Adrian Gulf doth fleet. --Spenser"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A flood; a creek or inlet; a bay or estuary; a river; – obsolete, except as a place name, – as Fleet Street in London." {
+      
+      example sentence="""
+Together wove we nets to entrap the fish
+ In floods and sedgy fleets.
+""" {
+        citation source="Matthewes."
+      }
+    }
+    
+    sense definition="A former prison in London, which originally stood near a stream, the Fleet (now filled up)." {
+    }
   }
-
-  phrase key="Fleet" {
-    definition "A flood; a creek or inlet; a bay or estuary; a river; -- obsolete, except as a place name, -- as Fleet Street in London. Together wove we nets to entrap the fish In floods and sedgy fleets. --Matthewes"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take the cream from; to skim." {
+    }
   }
-
-  phrase key="Fleet parson" {
-    definition "a clergyman of low character, in, or in the vicinity of, the Fleet prison, who was ready to unite persons in marriage (called Fleet marriage) at any hour, without public notice, witnesses, or consent of parents. Fleet \\Fleet\\, v. t. t cream, fr. fle['o]tan to float. See , v. i.] To take the cream from; to skim. [Prov. Eng.] --Johnson"
-  }
-
 }

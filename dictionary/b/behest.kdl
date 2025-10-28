@@ -1,17 +1,29 @@
 dictionary-entry headword="Behest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Be*hest\"" region="General American"
-
-  etymology "OE. biheste promise, command, AS. beh[=ae"
-
+  
+  etymology "[OE. biheste promise, command, AS. behǣs promise; pref. be- + hǣs command. See Hest, Hight.]"
+  pronunciation respelling="Be-hest′" language="en" script="Latn"
+  pronunciation respelling="Be-hest′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Behest , n. s promise; pref. be- + h[=ae]s command. See" {
-      cross-reference type="related term" target="Hest"
+    
+    sense definition="That which is willed or ordered; a command; a mandate; an injunction." {
+      
+      example sentence="To do his master’s high behest." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="A vow; a promise." {
+      
+      example sentence="The time is come that I should send it her, if I keep the behest that I have made." {
+        citation source="Paston."
+      }
+    }
   }
-
-  phrase key="Hight" {
-    definition "That which is willed or ordered; a command; a mandate; an injunction. To do his master's high behest. --Sir W. Scott"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To vow." {
+    }
   }
-
 }

@@ -1,29 +1,26 @@
 dictionary-entry headword="They" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="She" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="She , pron. [sing. nom. ; poss. . or ; obj" {
-      cross-reference type="related term" target="She"
-      cross-reference type="related term" target="Her"
-      cross-reference type="related term" target="Hers"
+  
+  etymology "[Icel. þeir they, properly nom. pl. masc. of sā, sū, þat, a demonstrative pronoun, akin to the English definite article, AS. sē, seó, ðaet, nom. pl. ðā. See That.]"
+  pronunciation respelling="(thā)" language="en" script="Latn"
+  
+  part-of-speech pos="possessive" {
+    
+    sense definition="The plural of he, she, or it. They is never used adjectively, but always as a pronoun proper, and sometimes refers to persons without an antecedent expressed." {
+      
+      example sentence="""
+Jolif and glad they went unto here [their] rest
+ And casten hem [them] full early for to sail.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="They of Italy salute you." {
+        citation source="Heb. xiii. 24."
+      }
+      
+      example sentence="Blessed are they which do hunger and thirst after righteousness." {
+        citation source="Matt. v. 6."
+      }
     }
-
   }
-
-  phrase key="Her" {
-    definition "pl. nom. ; poss. or ; obj"
-  }
-
-  phrase key="Them" {
-    definition "This or that female; the woman understood or referred to; the animal of the female sex, or object personified as feminine, which was spoken of. She loved her children best in every wise. --Chaucer. Then Sarah denied, . . . for she was afraid. --Gen. xviii. 15"
-  }
-
-  phrase key="Him" {
-    definition "(hm); pl. nom. ([th][=a]); poss. or"
-  }
-
-  phrase key="Theirs" {
-    definition "The man or male being (or object personified to which the masculine gender is assigned), previously designated; a pronoun of the masculine gender, usually referring to a specified subject already indicated. Thy desire shall be to thy husband, and he shall rule over thee. --Gen. iii"
-  }
-
 }

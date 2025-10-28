@@ -1,35 +1,44 @@
 dictionary-entry headword="Radiant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ra\"di*ant" region="General American"
-
+  
+  etymology "[L. radians, -antis, p. pr. of radiare to emit rays or beams, fr. radius ray: cf. F. radiant. See Radius, Ray a divergent line.]"
+  pronunciation respelling="(rā′dĭ-ant)" language="en" script="Latn"
+  pronunciation respelling="Ra′di-ant " language="en" script="Latn"
+  pronunciation respelling="Ra′di-ant" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="The luminous point or object from which light emanates; also, a body radiating light brightly" {
-      label type="domain" value="Opt"
+    
+    sense definition="Emitting or proceeding as from a center; resembling rays; radiating; radiate." {
     }
-
-    sense definition="A straight line proceeding from a given point, or fixed pole, about which it is conceived to revolve" {
-      label type="domain" value="Geom"
+    
+    sense definition="Especially, emitting or darting rays of light or heat; issuing in beams or rays; beaming with brightness; emitting a vivid light or splendor; as, the radiant sun." {
+      
+      example sentence="Mark what radiant state she spreads." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="The point in the heavens at which the apparent paths of shooting stars meet, when traced backward, or whence they appear to radiate. Radiant \\Ra\"di*ant\\, a. [L. radians, -antis, p. pr. of radiare to emit rays or beams, fr. radius ray: cf. F. radiant. See" {
-      label type="domain" value="Astron"
+    
+    sense definition="Beaming with vivacity and happiness; as, a radiant face." {
     }
-
+    
+    sense definition="Giving off rays; – said of a bearing; as, the sun radiant; a crown radiant." {
+    }
+    
+    sense definition="Having a raylike appearance, as the large marginal flowers of certain umbelliferous plants; – said also of the cluster which has such marginal flowers." {
+    }
+    
+    sense definition="Emitted or transmitted by radiation; as, a radiant energy; radiant heat." {
+    }
   }
-
-  phrase key="Radius" {
-    definition "Emitting or proceeding as from a center; rays; radiating; radiate"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The luminous point or object from which light emanates; also, a body radiating light brightly." {
+    }
+    
+    sense definition="A straight line proceeding from a given point, or fixed pole, about which it is conceived to revolve." {
+    }
+    
+    sense definition="The point in the heavens at which the apparent paths of shooting stars meet, when traced backward, or whence they appear to radiate." {
+    }
   }
-
-  phrase key="Radiant energy" {
-    definition "energy given out or transmitted by radiation, as in the case of light and radiant heat"
-  }
-
-  phrase key="Radiant heat" {
-    definition "proceeding in right lines, or directly from the heated body, after the manner of light, in distinction from heat conducted or carried by intervening media"
-  }
-
-  phrase key="Radiant point" {
-    definition "See , n., 3"
-  }
-
 }

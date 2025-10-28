@@ -1,19 +1,48 @@
 dictionary-entry headword="Capacity" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ca*pac\"i*ty" region="General American"
-
+  
+  etymology "[L. capacitus, fr. capax, capacis; fr. F. capacité. See Capacious.]"
+  pronunciation respelling="(kȧ-păs′ĭ-ty̆)" language="en" script="Latn"
+  pronunciation respelling="(-tĭz)" language="en" script="Latn"
+  pronunciation respelling="Ca-pac′i-ty " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Capacity , n.; pl. (-tz). [L. capacitus, fr. capax, capacis; fr. F. capacit['e]. See" {
-      cross-reference type="related term" target="Capacities"
+    
+    sense definition="The power of receiving or containing; extent of room or space; passive power; – used in reference to physical things." {
+      
+      example sentence="""
+Had our great palace the capacity
+ To camp this host, we all would sup together.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The capacity of the exhausted cylinder." {
+        citation source="Boyle."
+      }
     }
-
+    
+    sense definition="The power of receiving and holding ideas, knowledge, etc.; the comprehensiveness of the mind; the receptive faculty; capability of understanding or feeling." {
+      
+      example sentence="Capacity is now properly limited to these [the mere passive operations of the mind]; its primary signification, which is literally room for, as well as its employment, favors this; although it can not be denied that there are examples of its usage in an active sense." {
+        citation source="Sir W. Hamilton."
+      }
+    }
+    
+    sense definition="Ability; power pertaining to, or resulting from, the possession of strength, wealth, or talent; possibility of being or of doing." {
+      
+      example sentence="The capacity of blessing the people." {
+        citation source="Alex. Hamilton."
+      }
+      
+      example sentence="A cause with such capacities endued." {
+        citation source="Blackmore."
+      }
+    }
+    
+    sense definition="Outward condition or circumstances; occupation; profession; character; position; as, to work in the capacity of a mason or a carpenter." {
+    }
+    
+    sense definition="Legal or moral qualification, as of age, residence, character, etc., necessary for certain purposes, as for holding office, for marrying, for making contracts, wills, etc.; legal power or right; competency." {
+    }
   }
-
-  phrase key="Capacious" {
-    definition "The power of receiving or containing; extent of room or space; passive power; -- used in reference to physical things. Had our great palace the capacity To camp this host, we all would sup together. --Shak. The capacity of the exhausted cylinder. --Boyle"
-  }
-
-  phrase key="Capacity for heat" {
-    definition "the power of absorbing heat. Substances differ in the amount of heat requisite to raise them a given number of thermometric degrees, and this difference is the measure of, or depends upon, what is called their capacity for heat. See , under . Syn: Ability; faculty; talent; capability; skill; efficiency; cleverness. See"
-  }
-
 }

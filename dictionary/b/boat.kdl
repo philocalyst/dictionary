@@ -1,15 +1,39 @@
 dictionary-entry headword="Boat" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To transport in a boat; as, to boat goods" {
+  
+  etymology "[OE. boot, bat, AS. bāt; akin to Icel. bātr, Sw. båt, Dan. baad, D. & G. boot. Cf. Bateau.]"
+  pronunciation respelling="(bōt)" language="en" script="Latn"
+  pronunciation respelling="(bōt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small open vessel, or water craft, usually moved by cars or paddles, but often by a sail." {
     }
-
-    sense definition="To place in a boat; as, to boat oars" {
+    
+    sense definition="Hence, any vessel; usually with some epithet descriptive of its use or mode of propulsion; as, pilot boat, packet boat, passage boat, advice boat, etc. The term is sometimes applied to steam vessels, even of the largest class; as, the Cunard boats." {
     }
-
+    
+    sense definition="A vehicle, utensil, or dish, somewhat resembling a boat in shape; as, a stone boat; a gravy boat." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="To boat the oars" {
-    definition "A small open vessel, or water craft, usually moved by cars or paddles, but often by a sail. Note: Different kinds of boats have different names; as, canoe, yawl, wherry, pinnace, punt, etc"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To transport in a boat; as, to boat goods." {
+    }
+    
+    sense definition="To place in a boat; as, to boat oars." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To go or row in a boat." {
+      
+      example sentence="I boated over, ran my craft aground." {
+        citation source="Tennyson."
+      }
+    }
+  }
 }

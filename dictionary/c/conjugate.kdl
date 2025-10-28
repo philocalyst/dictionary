@@ -1,70 +1,66 @@
 dictionary-entry headword="Conjugate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con\"ju*gate" region="General American"
-
-  etymology "imp. & p. p. {Conjugated}; p. pr. & vb. n. {Conjugating}."
-
-  part-of-speech pos="noun" {
-    sense definition="To unite in marriage; to join. [Obs.] --Sir H. Wotton" {
-    }
-
-    sense definition="United in pairs; yoked together; coupled" {
-    }
-
-    sense definition="In single pairs; coupled" {
-      label type="domain" value="Botany"
-    }
-
-    sense definition="Agreeing in derivation and radical signification; -- said of words" {
-      label type="domain" value="Gram"
-    }
-
-    sense definition="Presenting themselves simultaneously and having reciprocal properties; -- frequently used in pure and applied mathematics with reference to two quantities, points, lines, axes, curves, etc" {
-      label type="domain" value="Math"
-    }
-
-  }
-
+  
+  etymology "[L. conjugatus, p. p. or conjugare to unite; con- + jugare to join, yoke, marry, jugum yoke; akin to jungere to join. See Join.]"
+  pronunciation respelling="Con′ju-gate" language="en" script="Latn"
+  pronunciation respelling="Conˊju-gate" language="en" script="Latn"
+  pronunciation respelling="Con′ju-gate" language="en" script="Latn"
+  pronunciation respelling="Con′ju-gate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To inflect (a verb), or give in order the forms which it assumed in its several voices, moods, tenses, numbers, and persons. Conjugate \\Con\"ju*gate\\, v. i. To unite in a kind of sexual union, as two or more cells or individuals among the more simple plants and animals. Conjugate \\Con`ju*gate\\, n. [L. conjugatum a combining, etymological relationship.]" {
-      label type="domain" value="Gram"
+    
+    sense definition="United in pairs; yoked together; coupled." {
     }
-
-    sense definition="A word agreeing in derivation with another word, and therefore generally resembling it in signification. We have learned, in logic, that conjugates are sometimes in name only, and not in deed. --Abp. Bramhall" {
+    
+    sense definition="In single pairs; coupled." {
     }
-
-    sense definition="A complex radical supposed to act the part of a single radical. [R.] Conjugate \\Con\"ju*gate\\, a. [L. conjugatus, p. p. or conjugare to unite; con- + jugare to join, yoke, marry, jugum yoke; akin to jungere to join. See .]" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="Join"
+    
+    sense definition="Containing two or more compounds or radicals supposed to act the part of a single one." {
     }
-
-    sense definition="Containing two or more radicals supposed to act the part of a single one. [R.]" {
-      label type="domain" value="Chemistry"
+    
+    sense definition="Agreeing in derivation and radical signification; – said of words." {
     }
-
+    
+    sense definition="Presenting themselves simultaneously and having reciprocal properties; – frequently used in pure and applied mathematics with reference to two quantities, points, lines, axes, curves, etc." {
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Conic Sections"
+      
+      label type="domain" value="Opt."
+      
+      label type="domain" value="Optics"
+      
+      label type="domain" value="Geom."
+      
+      label type="domain" value="Conic Sections"
+    }
   }
-
-  phrase key="Conjugate axis of a hyperbola" {
-    definition "the line through the center of the curve, perpendicular to the line through the two foci"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A word agreeing in derivation with another word, and therefore generally resembling it in signification." {
+      
+      example sentence="We have learned, in logic, that conjugates are sometimes in name only, and not in deed." {
+        citation source="Abp. Bramhall."
+      }
+    }
+    
+    sense definition="A complex compound formed from the non-covalent union of two other compounds, behaving as a single compound." {
+    }
   }
-
-  phrase key="Conjugate diameters" {
-    definition "two diameters of an ellipse or hyperbola such that each bisects all chords drawn parallel to the other"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To unite in marriage; to join." {
+    }
+    
+    sense definition="To inflect (a verb), or give in order the forms which it assumes in its several voices, moods, tenses, numbers, and persons." {
+    }
   }
-
-  phrase key="Conjugate focus" {
-    definition "See under"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To unite in a kind of sexual union, as two or more cells or individuals among the more simple plants and animals." {
+    }
   }
-
-  phrase key="Conjugate mirrors" {
-    definition "two mirrors so placed that rays from the focus of one are received at the focus of the other, especially two concave mirrors so placed that rays proceeding from the principal focus of one and reflected in a parallel beam are received upon the other and brought to the principal focus"
-  }
-
-  phrase key="Conjugate point" {
-    definition "an acnode. See , and"
-  }
-
-  phrase key="Self-conjugate triangle" {
-    definition "a triangle each of whose vertices is the pole of the opposite side with reference to a conic"
-  }
-
 }

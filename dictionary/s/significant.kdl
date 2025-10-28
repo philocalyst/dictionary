@@ -1,19 +1,31 @@
 dictionary-entry headword="Significant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sig*nif\"i*cant" region="General American"
-
-  etymology "L. significans, -antis, p. pr. of significare. See {Signify}."
-
+  
+  etymology "[L. significans, -antis, p. pr. of significare. See Signify.]"
+  pronunciation respelling="Sig-nif′i-cant" language="en" script="Latn"
+  pronunciation respelling="Sig-nif′i-cant" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Fitted or designed to signify or make known somethingl having a meaning; standing as a sign or token; expressive or suggestive; as, a significant word or sound; a significant look. It was well said of Plotinus, that the stars were significant, but not efficient. --Sir W. Raleigh" {
+    
+    sense definition="Fitted or designed to signify or make known something having a meaning; standing as a sign or token; expressive or suggestive; as, a significant word or sound; a significant look." {
+      
+      example sentence="It was well said of Plotinus, that the stars were significant, but not efficient." {
+        citation source="Sir W. Raleigh."
+      }
     }
-
-    sense definition="Deserving to be considered; important; momentous; as, a significant event" {
+    
+    sense definition="Deserving to be considered; important; momentous; as, a significant event." {
+      
+      label type="domain" value="Arith."
     }
-
   }
-
-  phrase key="Significant figures" {
-    definition "the figures which remain to any number, or decimal fraction, after the ciphers at the right or left are canceled. Thus, the significant figures of 25,000, or of .0025, are 25. Significant \\Sig*nif\"i*cant\\, n. That which has significance; a sign; a token; a symbol. --Wordsworth. In dumb significants proclaim your thoughts. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which has significance; a sign; a token; a symbol." {
+      
+      example sentence="In dumb significants proclaim your thoughts." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

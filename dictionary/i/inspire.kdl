@@ -1,30 +1,79 @@
 dictionary-entry headword="Inspire" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*spire\"" region="General American"
-
-  etymology "imp. & p. p. {Inspired}; p. pr. & vb. n. {Inspiring}."
-
-  part-of-speech pos="noun" {
-    sense definition="To draw in breath; to inhale air into the lungs; -- opposed to" {
-      cross-reference type="related term" target="expire"
+  
+  etymology "[OE. enspiren, OF. enspirer, inspirer, F. inspirer, fr. L. inspirare; pref. in- in + spirare to breathe. See Spirit.]"
+  pronunciation respelling="(ĭn-spīr′)" language="en" script="Latn"
+  pronunciation respelling="In-spire′ " language="en" script="Latn"
+  pronunciation respelling="In-spire′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To breathe into; to fill with the breath; to animate." {
+      
+      example sentence="""
+When Zephirus eek, with his sweete breath,
+ Inspirèd hath in every holt and heath
+ The tender crops.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+Descend, ye Nine, descend and sing,
+ The breathing instruments inspire.
+""" {
+        citation source="Pope."
+      }
     }
-
-    sense definition="To breathe into; to fill with the breath; to animate. When Zephirus eek, with his sweete breath, Inspir[`e]d hath in every holt and health The tender crops. --Chaucer. Descend, ye Nine, descend and sing, The breathing instruments inspire. --Pope" {
+    
+    sense definition="To infuse by breathing, or as if by breathing." {
+      
+      example sentence="He knew not his Maker, and him that inspired into him an active soul." {
+        citation source="Wisdom xv. 11."
+      }
     }
-
-    sense definition="To infuse by breathing, or as if by breathing. He knew not his Maker, and him that inspired into him an active soul. --Wisdom xv" {
+    
+    sense definition="To draw in by the operation of breathing; to inhale; – opposed to expire." {
+      
+      example sentence="Forced to inspire and expire the air with difficulty." {
+        citation source="Harvey."
+      }
     }
-
-    sense definition="3. To draw in by the operation of breathing; to inhale; -- opposed to . Forced to inspire and expire the air with difficulty. --Harvey" {
-      cross-reference type="related term" target="expire"
+    
+    sense definition="To infuse into the mind; to communicate to the spirit; to convey, as by a divine or supernatural influence; to disclose preternaturally; to produce in, as by inspiration." {
+      
+      example sentence="And generous stout courage did inspire." {
+        citation source="Spenser."
+      }
+      
+      example sentence="But dawning day new comfort hath inspired." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To infuse into; to affect, as with a superior or supernatural influence; to fill with what animates, enlivens, or exalts; to communicate inspiration to; as, to inspire a child with sentiments of virtue; to inspire a person to do extraordinary feats." {
+      
+      example sentence="""
+Erato, thy poet’s mind inspire,
+ And fill his soul with thy celestial fire.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To breathe; to blow gently. [Obs.] And when the wind amongst them did inspire, They wav[`e]d like a penon wide dispread. --Spenser. Inspire \\In*spire\"\\, v. t. [OE. enspiren, OF. enspirer, inspirer, F. inspirer, fr. L. inspirare; pref. in- in + spirare to breathe. See .]" {
-      cross-reference type="related term" target="Spirit"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To draw in breath; to inhale air into the lungs; – opposed to expire." {
     }
-
+    
+    sense definition="To breathe; to blow gently." {
+      
+      example sentence="""
+And when the wind amongst them did inspire,
+ They wavèd like a penon wide dispread.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
 }

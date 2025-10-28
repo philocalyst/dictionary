@@ -1,19 +1,28 @@
 dictionary-entry headword="Exert" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*ert\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Exert , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Exerted"
+  
+  etymology "[L. exertus, exsertus, p. p. of exerere, exserere, to thrust out; ex out + serere to join or bind together. See Series, and cf. Exsert.]"
+  pronunciation respelling="Ex-ert′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To thrust forth; to emit; to push out." {
+      
+      example sentence="""
+So from the seas exerts his radiant head
+ The star by whom the lights of heaven are led.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To put force, ability, or anything of the nature of an active faculty; to put in vigorous action; to bring into active operation; as, to exert the strength of the body, limbs, faculties, or imagination; to exert the mind or the voice." {
+    }
+    
+    sense definition="To put forth, as the result or exercise of effort; to bring to bear; to do or perform." {
+      
+      example sentence="When we will has exerted an act of command on any faculty of the soul or member of the body." {
+        citation source="South."
+      }
+    }
   }
-
-  phrase key="Exerting" {
-    definition "To thrust forth; to emit; to push out. [Obs.] So from the seas exerts his radiant head The star by whom the lights of heaven are led. --Dryden"
-  }
-
-  phrase key="To exert one's self" {
-    definition "to use efforts or endeavors; to strive; to make an attempt"
-  }
-
 }

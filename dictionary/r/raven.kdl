@@ -1,25 +1,58 @@
 dictionary-entry headword="Raven" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ra\"ven" region="General American"
-
-  etymology "OF. ravine impetuosity, violence, F. ravine ravine. See {Ravine}, {Rapine}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Raven , a. Of the color of the raven; jet black; as, raven curls; raven darkness. Raven \\Rav\"en\\, n. [Written also , and" {
-      cross-reference type="related term" target="ravin"
+  
+  etymology "[AS. hræfn; akin to D. raaf, G. rabe, OHG. hraban, Icel. hrafn, Dan. ravn, and perhaps to L. corvus, Gr. κόραξ. √19.]"
+  pronunciation respelling="(rā′v’n)" language="en" script="Latn"
+  pronunciation respelling="(răv′’n)" language="en" script="Latn"
+  pronunciation respelling="(răv′’nd)" language="en" script="Latn"
+  pronunciation respelling="Ra′ven " language="en" script="Latn"
+  pronunciation respelling="Ra′ven" language="en" script="Latn"
+  pronunciation respelling="Rav′en " language="en" script="Latn"
+  pronunciation respelling="Rav′en" language="en" script="Latn"
+  pronunciation respelling="Rav′en" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A large black passerine bird (Corvus corax), similar to the crow, but larger, and has a harsh, loud call. It is native of the northern parts of Europe, Asia and America, and is noted for its sagacity." {
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="ravine" {
-    definition "Rapine; rapacity. --Ray"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of the color of the raven; jet black; as, raven curls; raven darkness." {
+    }
   }
-
-  phrase key="Ravening" {
-    definition "To obtain or seize by violence. --Hakewill"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Rapine; rapacity." {
+    }
+    
+    sense definition="Prey; plunder; food obtained by violence." {
+    }
   }
-
-  phrase key="Sea raven" {
-    definition "the cormorant"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To obtain or seize by violence." {
+    }
+    
+    sense definition="To devour with great eagerness." {
+      
+      example sentence="Like rats that ravin down their proper bane." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To prey with rapacity; to be greedy; to show rapacity." {
+      
+      example sentence="Benjamin shall raven as a wolf." {
+        citation source="Gen. xlix. 27."
+      }
+    }
+  }
 }

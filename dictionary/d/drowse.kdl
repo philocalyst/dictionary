@@ -1,14 +1,32 @@
 dictionary-entry headword="Drowse" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Drowse , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Drowsed"
+  
+  etymology "[AS. drūsian, drūsan, to sink, become slow or inactive; cf. OD. droosen to be sleepy, fall asleep, LG. drūsen, druusken, to slumber, fall down with a noise; prob, akin to AS. dreósan to fall. See Dreary.]"
+  pronunciation respelling="(drouz)" language="en" script="Latn"
+  pronunciation respelling="(drouzd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To sleep imperfectly or unsoundly; to slumber; to be heavy with sleepiness; to doze." {
+      
+      example sentence="In the pool drowsed the cattle up to their knees." {
+        citation source="Lowell."
+      }
     }
-
   }
-
-  phrase key="Drowsing" {
-    definition "] san to fall. See .] To sleep imperfectly or unsoundly; to slumber; to be heavy with sleepiness; to doze. --South. In the pool drowsed the cattle up to their knees. --Lowell. Drowse \\Drowse\\, v. t. To make heavy with sleepiness or imperfect sleep; to make dull or stupid. --Milton. Drowse \\Drowse\\, n. A slight or imperfect sleep; a doze. But smiled on in a drowse of ecstasy. --Mrs. Browning"
-    example "He drowsed upon his couch."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make heavy with sleepiness or imperfect sleep; to make dull or stupid." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A slight or imperfect sleep; a doze." {
+      
+      example sentence="But smiled on in a drowse of ecstasy." {
+        citation source="Mrs. Browning."
+      }
+    }
+  }
 }

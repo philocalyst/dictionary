@@ -1,73 +1,90 @@
 dictionary-entry headword="Service" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Serv\"ice" region="General American"
-
-  etymology "Properly, the tree which bears serve, OE. serves, pl., service berries, AS. syrfe service tree; akin to L. sorbus."
-
+  
+  etymology "[Properly, the tree which bears serve, OE. serves, pl., service berries, AS. syrfe service tree; akin to L. sorbus.]"
+  pronunciation respelling="Serv′ice" language="en" script="Latn"
+  pronunciation respelling="Serv′ice " language="en" script="Latn"
+  pronunciation respelling="Serv′ice" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Service , n., or Service \\Serv\"ice\\ A name given to several trees and shrubs of the genus" {
-      label type="domain" value="Botany"
+    
+    sense definition="A name given to several trees and shrubs of the genus Pyrus, as Pyrus domestica and Pyrus torminalis of Europe, the various species of mountain ash or rowan tree, and the American shad bush (see Shad bush, under Shad). They have clusters of small, edible, applelike berries." {
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Small rope, or strands of rope, or spun yarn, wound round a rope to keep it from chafing; -- called also" {
-      label type="domain" value="Nautical"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of serving; the occupation of a servant; the performance of labor for the benefit of another, or at another’s command; attendance of an inferior, hired helper, slave, etc., on a superior, employer, master, or the like; also, spiritual obedience and love." {
+      
+      example sentence="""
+Madam, I entreat true peace of you,
+ Which I will purchase with my duteous service.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="God requires no man's service upon hard and unreasonable terms." {
+        citation source="Tillotson."
+      }
     }
-
+    
+    sense definition="The deed of one who serves; labor performed for another; duty done or required; office." {
+      
+      example sentence="I have served him from the hour of my nativity, . . . and have nothing at his hands for my service but blows." {
+        citation source="Shak."
+      }
+      
+      example sentence="This poem was the last piece of service I did for my master, King Charles." {
+        citation source="Dryden."
+      }
+      
+      example sentence="To go on the forlorn hope is a service of peril; who will understake it if it be not also a service of honor?" {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="Office of devotion; official religious duty performed; religious rites appropriate to any event or ceremonial; as, a burial service." {
+      
+      example sentence="The outward service of ancient religion, the rites, ceremonies, and ceremonial vestments of the old law." {
+        citation source="Coleridge."
+      }
+    }
+    
+    sense definition="Hence, a musical composition for use in churches." {
+    }
+    
+    sense definition="Duty performed in, or appropriate to, any office or charge; official function; hence, specifically, military or naval duty; performance of the duties of a soldier." {
+      
+      example sentence="When he cometh to experience of service abroad . . . ne maketh a worthy soldier." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Useful office; advantage conferred; that which promotes interest or happiness; benefit; avail." {
+      
+      example sentence="The stork's plea, when taken in a net, was the service she did in picking up venomous creatures." {
+        citation source="L'Estrange."
+      }
+    }
+    
+    sense definition="Profession of respect; acknowledgment of duty owed." {
+    }
+    
+    sense definition="The act and manner of bringing food to the persons who eat it; order of dishes at table; also, a set or number of vessels ordinarily used at table; as, the service was tardy and awkward; a service of plate or glass." {
+      
+      example sentence="There was no extraordinary service seen on the board." {
+        citation source="Hakewill."
+      }
+    }
+    
+    sense definition="The act of bringing to notice, either actually or constructively, in such manner as is prescribed by law; as, the service of a subpœna or an attachment." {
+    }
+    
+    sense definition="The materials used for serving a rope, etc., as spun yarn, small lines, etc." {
+    }
+    
+    sense definition="The act of serving the ball." {
+    }
   }
-
-  phrase key="Pyrus" {
-    definition "as and of Europe, the various species of mountain ash or rowan tree, and the American shad bush (see , under ). They have clusters of small, edible, applelike berries"
-  }
-
-  phrase key="Service berry" {
-    definition "the fruit of any kind of service tree. In British America the name is especially applied to that of the several species or varieties of the shad bush (.) Service \\Serv\"ice\\, n., or Service \\Serv\"ice\\ A name given to several trees and shrubs of the genus"
-  }
-
-  phrase key="Pyrus" {
-    definition "as and of Europe, the various species of mountain ash or rowan tree, and the American shad bush (see , under ). They have clusters of small, edible, applelike berries"
-  }
-
-  phrase key="Service berry" {
-    definition "The act of serving; the occupation of a servant; the performance of labor for the benefit of another, or at another's command; attendance of an inferior, hired helper, slave, etc., on a superior, employer, master, or the like; also, spiritual obedience and love. --Bk. of Com. Prayer. Madam, I entreat true peace of you, Which I will purchase with my duteous service. --Shak. God requires no man's service upon hard and unreasonable terms. --Tillotson"
-    example "O God . . . whose service is perfect freedom."
-  }
-
-  phrase key="Service book" {
-    definition "a prayer book or missal"
-  }
-
-  phrase key="Service line" {
-    definition "a line parallel to the net, and at a distance of 21 feet from it"
-  }
-
-  phrase key="Service of a writ" {
-    definition "etc. , personal delivery or communication of the writ or process, etc., to the party to be affected by it, so as to subject him to its operation; the reading of it to the person to whom notice is intended to be given, or the leaving of an attested copy with the person or his attorney, or at his usual place of abode"
-  }
-
-  phrase key="Service of an attachment" {
-    definition "the seizing of the person or goods according to the direction"
-  }
-
-  phrase key="Service of an execution" {
-    definition "the levying of it upon the goods, estate, or person of the defendant"
-  }
-
-  phrase key="Service pipe" {
-    definition "a pipe connecting mains with a dwelling, as in gas pipes, and the like. --Tomlinson"
-  }
-
-  phrase key="To accept service" {
-    definition "See under"
-  }
-
-  phrase key="To see service" {
-    definition "to do duty in the presence of the enemy, or in actual war"
-  }
-
-  phrase key="service" {
-    definition "Modifying a speech sound by contraction of the lip opening; labializing; labialization. See Guide to Pronunciation, 11"
-  }
-
 }

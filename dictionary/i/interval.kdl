@@ -1,36 +1,29 @@
 dictionary-entry headword="Interval" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"ter*val" region="General American"
-
-  etymology "L. intervallum; inter between + vallum a wall: cf. F. intervalle. See {Wall}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A space between things; a void space intervening between any two objects; as, an interval between two houses or hills. 'Twixt host and host but narrow space was left, A dreadful interval. --Milton" {
-    }
-
-    sense definition="A brief space of time between the recurrence of similar conditions or states; as, the interval between paroxysms of pain; intervals of sanity or delirium" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Space of time between any two points or events; as, the interval between the death of Charles I. of England, and the accession of Charles II" {
-    }
-
-  }
-
+  
+  etymology "[L. intervallum; inter between + vallum a wall: cf. F. intervalle. See Wall.]"
+  pronunciation respelling="In′ter-val" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Difference in pitch between any two tones" {
-      label type="domain" value="Music"
+    
+    sense definition="A space between things; a void space intervening between any two objects; as, an interval between two houses or hills." {
+      
+      example sentence="""
+’Twixt host and host but narrow space was left,
+ A dreadful interval.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Space of time between any two points or events; as, the interval between the death of Charles I. of England, and the accession of Charles II." {
+    }
+    
+    sense definition="A brief space of time between the recurrence of similar conditions or states; as, the interval between paroxysms of pain; intervals of sanity or delirium." {
+    }
+    
+    sense definition="Difference in pitch between any two tones." {
+      
+      label type="domain" value="Mus."
+    }
   }
-
-  phrase key="At intervals" {
-    definition "coming or happening with intervals between; now and then. ``And Miriam watch'd and dozed at intervals.'' --Tennyson"
-  }
-
-  phrase key="Augmented interval" {
-    definition "an interval increased by half a step or half a tone. Interval \\In\"ter*val\\, Intervale \\In\"ter*vale\\, n. A tract of low ground between hills, or along the banks of a stream, usually alluvial land, enriched by the overflowings of the river, or by fertilizing deposits of earth from the adjacent hills. Cf. , n., 7. The woody intervale just beyond the marshy land. --The Century"
-  }
-
 }

@@ -1,31 +1,39 @@
 dictionary-entry headword="Diadem" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di\"a*dem" region="General American"
-
-  etymology "F. diad[`e"
-
-  part-of-speech pos="adjective" {
-    sense definition="Originally, an ornamental head band or fillet, worn by Eastern monarchs as a badge of royalty; hence (later), also, a crown, in general. --Milton" {
-      example "The regal diadem."
-    }
-
-    sense definition="An arch rising from the rim of a crown (rarely also of a coronet), and uniting with others over its center" {
-      label type="domain" value="Heraldry"
-    }
-
-  }
-
+  
+  etymology "[F. diadème, L. diadema, fr. Gr. διάδημα, fr. διαδέω to bind round; διά through, across + δέω to bind; cf. Skr. dā to bind.]"
+  pronunciation respelling="Di′a-dem" language="en" script="Latn"
+  pronunciation respelling="Di′a-dem" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Regal power; sovereignty; empire; -- considered as symbolized by the crown" {
+    
+    sense definition="Originally, an ornamental head band or fillet, worn by Eastern monarchs as a badge of royalty; hence (later), also, a crown, in general." {
     }
-
+    
+    sense definition="Regal power; sovereignty; empire; – considered as symbolized by the crown." {
+    }
+    
+    sense definition="An arch rising from the rim of a crown (rarely also of a coronet), and uniting with others over its center." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Diadem lemur" {
-    definition "See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To adorn with a diadem; to crown." {
+      
+      example sentence="Not so, when diadem’d with rays divine." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+To terminate the evil,
+ To diadem the right.
+""" {
+        citation source="R. H. Neale."
+      }
+    }
   }
-
-  phrase key="Diadem spider" {
-    definition "the garden spider"
-  }
-
 }

@@ -1,28 +1,39 @@
 dictionary-entry headword="Shag" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. sceacga a bush of hair; akin to Icel. skegg the beard, Sw. sk[\"a"
-
+  
+  etymology "[AS. sceacga a bush of hair; akin to Icel. skegg the beard, Sw. skägg, Dan. skj�g. Cf. Schock of hair.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Coarse hair or nap; rough, woolly hair. True Witney broadcloth, with its shag unshorn. --Gay" {
+    
+    sense definition="Coarse hair or nap; rough, woolly hair." {
+      
+      example sentence="True Witney broadcloth, with its shag unshorn." {
+        citation source="Gay."
+      }
     }
-
+    
+    sense definition="A kind of cloth having a long, coarse nap." {
+    }
+    
+    sense definition="A kind of prepared tobacco cut fine." {
+    }
+    
+    sense definition="Any species of cormorant." {
+    }
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="A kind of cloth having a long, coarse nap" {
+    
+    sense definition="Hairy; shaggy." {
     }
-
-    sense definition="A kind of prepared tobacco cut fine" {
-      label type="domain" value="Com"
-    }
-
-    sense definition="(Zo[\"o]l.) Any species of cormorant. Shag \\Shag\\, a. Hairy; shaggy. --Shak. Shag \\Shag\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Shagged"
-    }
-
   }
-
-  phrase key="Shagging" {
-    definition "] To make hairy or shaggy; hence, to make rough. Shag the green zone that bounds the boreal skies. --J. Barlow"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make hairy or shaggy; hence, to make rough." {
+      
+      example sentence="Shag the green zone that bounds the boreal skies." {
+        citation source="J. Barlow."
+      }
+    }
   }
-
 }

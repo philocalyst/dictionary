@@ -1,18 +1,28 @@
 dictionary-entry headword="Domain" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Do*main\"" region="General American"
-
+  
+  etymology "[F. domaine, OF. demaine, L. dominium, property, right of ownership, fr. dominus master, owner. See Dame, and cf Demesne, Dungeon.]"
+  pronunciation respelling="Do-main′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Domain , n. [F. domaine, OF. demaine, L. dominium, property, right of ownership, fr. dominus master, owner. See" {
+    
+    sense definition="Dominion; empire; authority." {
     }
-
+    
+    sense definition="The territory over which dominion or authority is exerted; the possessions of a sovereign or commonwealth, or the like. Also used figuratively." {
+      
+      example sentence="The domain of authentic history." {
+        citation source="E. Everett."
+      }
+      
+      example sentence="The domain over which the poetic spirit ranges." {
+        citation source="J. C. Shairp."
+      }
+    }
+    
+    sense definition="Landed property; estate; especially, the land about the mansion house of a lord, and in his immediate occupancy; demesne." {
+    }
+    
+    sense definition="Ownership of land; an estate or patrimony which one has in his own right; absolute proprietorship; paramount or sovereign ownership." {
+    }
   }
-
-  phrase key="Dame" {
-    definition "Dominion; empire; authority"
-  }
-
-  phrase key="Public domain" {
-    definition "the territory belonging to a State or to the general government; public lands"
-  }
-
 }

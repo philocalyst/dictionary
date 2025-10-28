@@ -1,25 +1,27 @@
 dictionary-entry headword="Revise" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*vise\"" region="General American"
-
-  etymology "imp. & p. p. {Revised}; p. pr. & vb. n. {Revising}."
-
-  part-of-speech pos="verb" {
-    sense definition="Revise , v. t. [F. reviser, fr. L. revidere, revisum, to see again; pref. re- re- + videre, visum, to see. See" {
-      cross-reference type="related term" target="Review"
+  
+  etymology "[F. reviser, fr. L. revidere, revisum, to see again; pref. re- re- + videre, visum, to see. See Review, View.]"
+  pronunciation respelling="Re-vise′" language="en" script="Latn"
+  pronunciation respelling="Re-vise′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To look at again for the detection of errors; to reexamine; to review; to look over with care for correction; as, to revise a writing; to revise a translation." {
     }
-
+    
+    sense definition="To compare (a proof) with a previous proof of the same matter, and mark again such errors as have not been corrected in the type." {
+    }
+    
+    sense definition="To review, alter, and amend; as, to revise statutes; to revise an agreement; to revise a dictionary." {
+    }
   }
-
-  phrase key="View" {
-    definition "To look at again for the detection of errors; to rexamine; to review; to look over with care for correction; as, to revise a writing; to revise a translation"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A review; a revision." {
+    }
+    
+    sense definition="A second proof sheet; a proof sheet taken after the first or a subsequent correction." {
+    }
   }
-
-  phrase key="The Revised Version of the Bible" {
-    definition "a version prepared in accordance with a resolution passed, in 1870, by both houses of the Convocation of the Province of Canterbury, England. Both English and American revisers were employed on the work. It was first published in a complete form in 1885, and is a revised form of the Authorized Version. See"
-  }
-
-  phrase key="Authorized Version" {
-    definition "A review; a revision. --Boyle"
-  }
-
 }

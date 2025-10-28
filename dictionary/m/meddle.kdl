@@ -1,23 +1,47 @@
 dictionary-entry headword="Meddle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Med\"dle" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Meddle , v. t. To mix; to mingle. --Chaucer. --Wyclif (Matt. xxvii. 34). Meddle \\Med\"dle`\\, v. i. [imp. & p. p. ; p. pr. & vb. n. .] [OE. medlen to mix, OF. medler, mesler, F. m[^e]ler, LL. misculare, a dim. fr. L. miscere to mix. ? See" {
-      example "Wine meddled with gall."
-      cross-reference type="related term" target="Meddled"
-      cross-reference type="related term" target="Meddling"
+  
+  etymology "[OE. medlen to mix, OF. medler, mesler, F. mêler, LL. misculare, a dim. fr. L. miscere to mix. √271. See Mix, and cf. Medley, Mellay.]"
+  pronunciation respelling="Med′dleˊ" language="en" script="Latn"
+  pronunciation respelling="Med′dle" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To mix; to mingle." {
+      
+      example sentence="""
+More to know
+ Did never meddle with my thoughts.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To interest or engage one’s self; to have to do; – in a good sense." {
+      
+      example sentence="Study to be quiet, and to meddle with your own business." {
+        citation source="Tyndale."
+      }
+    }
+    
+    sense definition="To interest or engage one's self unnecessarily or impertinently, to interfere or busy one's self improperly with another's affairs; specifically, to handle or disturb another's property without permission; – often followed by with or in." {
+      
+      example sentence="Why shouldst thou meddle to thy hurt?" {
+        citation source="2 Kings xiv. 10."
+      }
+      
+      example sentence="The civil lawyers . . . have meddled in a matter that belongs not to them." {
+        citation source="Locke."
+      }
+    }
   }
-
-  phrase key="Mix" {
-    definition "To mix; to mingle. More to know Did never meddle with my thoughts. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To mix; to mingle." {
+      
+      example sentence="“Wine meddled with gall.”" {
+        citation source="Wyclif (Matt. xxvii. 34)."
+      }
+    }
   }
-
-  phrase key="To meddle and make" {
-    definition "to intrude one's self into another person's concerns. --Shak. Syn: To interpose; interfere; intermeddle"
-  }
-
 }

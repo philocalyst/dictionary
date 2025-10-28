@@ -1,23 +1,52 @@
 dictionary-entry headword="Nothing" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Noth\"ing" region="General American"
-
-  part-of-speech pos="adverb" {
-    sense definition="Nothing , adv. In no degree; not at all; in no wise. Adam, with such counsel nothing swayed. --Milton. The influence of reason in producing our passions is nothing near so extensive as is commonly believed. --Burke" {
+  
+  etymology "[From no, a. + thing.]"
+  pronunciation respelling="Noth′ing" language="en" script="Latn"
+  pronunciation respelling="Noth′ing" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Not anything; no thing (in the widest sense of the word thing); – opposed to anything and something." {
+      
+      example sentence="Yet had his aspect nothing of severe." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Nonexistence; nonentity; absence of being; nihility; nothingness." {
+    }
+    
+    sense definition="A thing of no account, value, or note; something irrelevant and impertinent; something of comparative unimportance; utter insignificance; a trifle." {
+      
+      example sentence="Behold, ye are of nothing, and your work of nought." {
+        citation source="Is. xli. 24."
+      }
+      
+      example sentence="""
+’T is nothing, says the fool; but, says the friend,
+ This nothing, sir, will bring you to your end.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A cipher; naught." {
+    }
   }
-
-  phrase key="Nothing off" {
-    definition "Not anything; no thing (in the widest sense of the word thing); -- opposed to and . Yet had his aspect nothing of severe. --Dryden"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In no degree; not at all; in no wise." {
+      
+      example sentence="Adam, with such counsel nothing swayed." {
+        citation source="Milton."
+      }
+      
+      example sentence="The influence of reason in producing our passions is nothing near so extensive as is commonly believed." {
+        citation source="Burke."
+      }
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Nothing but" {
-    definition "only; no more than. --Chaucer"
-  }
-
-  phrase key="To make nothing of" {
-    definition "To make no difficulty of; to consider as trifling or important. --Ray. (b) Not to understand; as, I could make nothing of what he said"
-    example "We are industrious to preserve our bodies from slavery, but we make nothing of suffering our souls to be slaves to our lusts."
-  }
-
 }

@@ -1,16 +1,52 @@
 dictionary-entry headword="Freeze" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Freeze , v. t" {
+  
+  etymology "[OE. fresen, freosen, AS. freósan; akin to D. vriezen, OHG. iosan, G. frieren, Icel. frjsa, Sw. frysa, Dan. fryse, Goth. frius cold, frost, and prob. to L. prurire to itch, E. prurient, cf. L. prna a burning coal, pruina hoarfrost, Skr. prushvā ice, prush to spirt. � 18. Cf. Frost.]"
+  pronunciation respelling="(frēz)" language="en" script="Latn"
+  pronunciation respelling="(frōz)" language="en" script="Latn"
+  pronunciation respelling="(frō′z’n)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A frieze." {
     }
-
   }
-
-  phrase key="To freeze out" {
-    definition "To congeal; to harden into ice; to convert from a fluid to a solid form by cold, or abstraction of heat"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To become congealed by cold; to be changed from a liquid to a solid state by the abstraction of heat; to be hardened into ice or a like solid body." {
+    }
+    
+    sense definition="To become chilled with cold, or as with cold; to suffer loss of animation or life by lack of heat; as, the blood freezes in the veins." {
+    }
   }
-
-  phrase key="To freeze up" {
-    definition "to become formal and cold in demeanor"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To congeal; to harden into ice; to convert from a fluid to a solid form by cold, or abstraction of heat." {
+    }
+    
+    sense definition="To cause loss of animation or life in, from lack of heat; to give the sensation of cold to; to chill." {
+      
+      example sentence="""
+A faint, cold fear runs through my veins,
+ That almost freezes up the heat of life.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="A railroad which had a London connection must not be allowed to freeze out one that had no such connection." {
+        citation source="A. T. Hadley."
+      }
+      
+      example sentence="It is sometimes a long time before a player who is frozen out can get into a game again." {
+        citation source="R. F. Foster."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of congealing, or the state of being congealed." {
+    }
+  }
 }

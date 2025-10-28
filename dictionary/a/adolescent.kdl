@@ -1,11 +1,26 @@
 dictionary-entry headword="Adolescent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad`o*les\"cent" region="General American"
-
+  
+  etymology "[L. adolescens, p. pr. of adolescere to grow up to; ad + the inchoative olescere to grow: cf. F. adolescent. See Adult.]"
+  pronunciation respelling="(ădˊō̍-lĕs′sent)" language="en" script="Latn"
+  pronunciation respelling="Adˊo-les′cent " language="en" script="Latn"
+  pronunciation respelling="Adˊo-les′cent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Adolescent (d`[-o]*l[e^]s\"sent), a. [L. adolescens, p. pr. of adolescere to grow up to; ad + the inchoative olescere to grow: cf. F. adolescent. See .] Growing; advancing from childhood to maturity. Schools, unless discipline were doubly strong, Detain their adolescent charge too long. --Cowper. Adolescent \\Ad`o*les\"cent\\, n. A youth" {
-      cross-reference type="related term" target="Adult"
+    
+    sense definition="Growing; advancing from childhood to maturity." {
+      
+      example sentence="""
+Schools, unless discipline were doubly strong,
+ Detain their adolescent charge too long.
+""" {
+        citation source="Cowper."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A youth." {
+    }
+  }
 }

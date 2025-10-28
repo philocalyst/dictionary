@@ -1,22 +1,64 @@
 dictionary-entry headword="Mistake" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mis*take\"" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="An apprehending wrongly; a misconception; a misunderstanding; a fault in opinion or judgment; an unintentional error of conduct. Infallibility is an absolute security of the understanding from all possibility of mistake. --Tillotson" {
+  
+  etymology "[Pref. mis- + take: cf. Icel. mistaka.]"
+  pronunciation respelling="(mĭs-tāk′)" language="en" script="Latn"
+  pronunciation respelling="(mĭs-too͝k′)" language="en" script="Latn"
+  pronunciation respelling="(mĭs-tāk′’n)" language="en" script="Latn"
+  pronunciation respelling="(mĭs-tāk′)" language="en" script="Latn"
+  pronunciation respelling="Mis-take′ " language="en" script="Latn"
+  pronunciation respelling="Mis-take′" language="en" script="Latn"
+  pronunciation respelling="Mis-take′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or obsolete past participle" {
+    
+    sense definition="To take or choose wrongly." {
     }
-
-    sense definition="Misconception, error, which when non-negligent may be ground for rescinding a contract, or for refusing to perform it" {
-      label type="domain" value="Law"
+    
+    sense definition="To take in a wrong sense; to misunderstand misapprehend, or misconceive; as, to mistake a remark; to mistake one’s meaning." {
+      
+      example sentence="My father's purposes have been mistook." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To substitute in thought or perception; as, to mistake one person for another." {
+      
+      example sentence="A man may mistake the love of virtue for the practice of it." {
+        citation source="Johnson."
+      }
+    }
+    
+    sense definition="To have a wrong idea of in respect of character, qualities, etc.; to misjudge." {
+      
+      example sentence="""
+Mistake me not so much,
+ To think my poverty is treacherous.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="No mistake" {
-    definition "surely; without fail; as, it will happen at the appointed time, and no mistake. Syn: Blunder; error; bull. See . Mistake \\Mis*take\"\\, v. t. [imp. & obs. p. p. ; p. p"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To err in knowledge, perception, opinion, or judgment; to commit an unintentional error." {
+      
+      example sentence="Servants mistake, and sometimes occasion misunderstanding among friends." {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="Mistaken" {
-    definition "To take or choose wrongly. [Obs. or R.] --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An apprehending wrongly; a misconception; a misunderstanding; a fault in opinion or judgment; an unintentional error of conduct." {
+      
+      example sentence="Infallibility is an absolute security of the understanding from all possibility of mistake." {
+        citation source="Tillotson."
+      }
+    }
+    
+    sense definition="Misconception, error, which when non-negligent may be ground for rescinding a contract, or for refusing to perform it." {
+    }
   }
-
 }

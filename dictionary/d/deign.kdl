@@ -1,17 +1,48 @@
 dictionary-entry headword="Deign" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Deign , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Deigned"
+  
+  etymology "[OE. deinen, deignen, OF. degner, deigner, daigner, F. daigner, fr. L. dignari to deem worthy, deign, fr. dignus worthy; akin to decere to be fitting. See Decent, and cf. Dainty, Dignity, Condign, Disdain.]"
+  pronunciation respelling="(dān)" language="en" script="Latn"
+  pronunciation respelling="(dānd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To esteem worthy; to consider worth notice; – opposed to disdain." {
+      
+      example sentence="I fear my Julia would not deign my lines." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To condescend to give or bestow; to stoop to furnish; to vouchsafe; to allow; to grant." {
+      
+      example sentence="Nor would we deign him burial of his men." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Deigning" {
-    definition "] [OE. deinen, deignen, OF. degner, deigner, daigner, F. daigner, fr. L. dignari to deem worthy, deign, fr. dignus worthy; akin to decere to be fitting. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To think worthy; to vouchsafe; to condescend; - - followed by an infinitive." {
+      
+      example sentence="O deign to visit our forsaken seats." {
+        citation source="Pope."
+      }
+      
+      example sentence="Yet not Lord Cranstone deigned she greet." {
+        citation source="Sir W. Scott."
+      }
+      
+      example sentence="""
+Round turned he, as not deigning
+ Those craven ranks to see.
+""" {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Him deyneth not to set his foot to ground." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Decent" {
-    definition "To esteem worthy; to consider worth notice; -- opposed to disdain. I fear my Julia would not deign my lines. --Shak"
-  }
-
 }

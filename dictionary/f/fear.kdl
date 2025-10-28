@@ -1,39 +1,107 @@
 dictionary-entry headword="Fear" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="A painful emotion or passion excited by the expectation of evil, or the apprehension of impending danger; apprehension; anxiety; solicitude; alarm; dread. Note: The degrees of this passion, beginning with the most moderate, may be thus expressed, -- apprehension, fear, dread, fright, terror. Fear is an uneasiness of the mind, upon the thought of future evil likely to befall us. --Locke. Where no hope is left, is left no fear. --Milton" {
-    }
-
-    sense definition="Apprehension of incurring, or solicitude to avoid, God's wrath; the trembling and awful reverence felt toward the Supreme Belng. (b) Respectful reverence for men of authority or worth. I will put my fear in their hearts. --Jer. xxxii. 40. I will teach you the fear of the Lord. --Ps. xxxiv. 11. render therefore to all their dues; tribute to whom tribute is due . . . fear to whom fear. --Rom. xiii" {
-      label type="domain" value="Script"
-    }
-
-  }
-
+  
+  etymology "[OE. fer, feer, fere, AS. fǣr a coming suddenly upon, fear, danger; akin to D. vaar, OHG. fāra danger, G. gefahr, Icel. fār harm, mischief, plague, and to E. fare, peril. See Fare.]"
+  pronunciation respelling="(fēr)" language="en" script="Latn"
+  pronunciation respelling="(fērd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="3. That which causes, or which is the object of, apprehension or alarm; source or occasion of terror; danger; dreadfulness. There were they in great fear, where no fear was. --Ps. liii. 5. The fear of your adventure would counsel you to a more equal enterprise. --Shak" {
+    
+    sense definition="A variant of Fere, a mate, a companion." {
     }
-
-    sense definition="Fere , n. ra, from f[=e]ran to go, travel, faran to travel. [root]78. See" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A painful emotion or passion excited by the expectation of evil, or the apprehension of impending danger; apprehension; anxiety; solicitude; alarm; dread." {
+      
+      example sentence="Fear is an uneasiness of the mind, upon the thought of future evil likely to befall us." {
+        citation source="Locke."
+      }
+      
+      example sentence="Where no hope is left, is left no fear." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Apprehension of incurring, or solicitude to avoid, God’s wrath; the trembling and awful reverence felt toward the Supreme Being." {
+    }
+    
+    sense definition="Respectful reverence for men of authority or worth." {
+      
+      example sentence="I will put my fear in their hearts." {
+        citation source="Jer. xxxii. 40."
+      }
+      
+      example sentence="I will teach you the fear of the Lord." {
+        citation source="Ps. xxxiv. 11."
+      }
+      
+      example sentence="Render therefore to all their dues; tribute to whom tribute is due . . . fear to whom fear." {
+        citation source="Rom. xiii. 7."
+      }
+    }
+    
+    sense definition="That which causes, or which is the object of, apprehension or alarm; source or occasion of terror; danger; dreadfulness." {
+      
+      example sentence="There were they in great fear, where no fear was." {
+        citation source="Ps. liii. 5."
+      }
+      
+      example sentence="The fear of your adventure would counsel you to a more equal enterprise." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="For fear" {
-    definition "Fear \\Fear\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To feel a painful apprehension of; to be afraid of; to consider or expect with emotion of alarm or solicitude." {
+      
+      example sentence="I will fear no evil, for thou art with me." {
+        citation source="Ps. xxiii. 4."
+      }
+    }
+    
+    sense definition="To have a reverential awe of; to be solicitous to avoid the displeasure of." {
+      
+      example sentence="Leave them to God above; him serve and fear." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To be anxious or solicitous for; now replaced by fear for." {
+      
+      example sentence="The sins of the father are to be laid upon the children, therefore . . . I fear you." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To suspect; to doubt." {
+      
+      example sentence="Ay what else, fear you not her courage?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To affright; to terrify; to drive away or prevent approach of by fear." {
+      
+      example sentence="Fear their people from doing evil." {
+        citation source="Robynson (More's Utopia)."
+      }
+      
+      example sentence="Tush, tush! fear boys with bugs." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Fearing" {
-    definition "To feel a painful apprehension of; to be afraid of; to consider or expect with emotion of alarm or solicitude. I will fear no evil, for thou art with me. --Ps. xxiii. 4. Note: With subordinate clause. I greatly fear my money is not safe. --Shak. I almost fear to quit your hand. --D. Jerrold"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be in apprehension of evil; to be afraid; to feel anxiety on account of some expected evil." {
+      
+      example sentence="I exceedingly fear and quake." {
+        citation source="Heb. xii. 21."
+      }
+    }
   }
-
-  phrase key="Fare" {
-    definition "] A mate or companion; -- often used of a wife. [Written also and .] --Chaucer. And Cambel took Cambrina to his fere. --Spenser"
-  }
-
-  phrase key="In fere" {
-    definition "together; in company. --Chaucer"
-  }
-
 }

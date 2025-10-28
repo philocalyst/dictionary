@@ -1,18 +1,23 @@
 dictionary-entry headword="Binomial" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bi*no\"mi*al" region="General American"
-
+  
+  etymology "[L. bis twice + nomen name: cf. F. binome, LL. binomius (or fr. bi- + Gr. � distribution ?). Cf. Monomial.]"
+  pronunciation respelling="Bi-no′mi-al" language="en" script="Latn"
+  pronunciation respelling="Bi-no′mi-al" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Binomial , n. [L. bis twice + nomen name: cf. F. binome, LL. binomius (or fr. bi- + Gr. ? distribution ?). Cf" {
+    
+    sense definition="An expression consisting of two terms connected by the sign plus (+) or minus (-); as, a + b, or 7 - 3." {
     }
-
   }
-
-  phrase key="Monomial" {
-    definition "Consisting of two terms; pertaining to binomials; as, a binomial root"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Consisting of two terms; pertaining to binomials; as, a binomial root." {
+    }
+    
+    sense definition="Having two names; – used of the system by which every animal and plant receives two names, the one indicating the genus, the other the species, to which it belongs." {
+      
+      label type="domain" value="Alg."
+    }
   }
-
-  phrase key="Binomial theorem" {
-    definition "the theorem which expresses the law of formation of any power of a binomial"
-  }
-
 }

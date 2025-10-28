@@ -1,30 +1,56 @@
 dictionary-entry headword="Garnish" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gar\"nish" region="General American"
-
-  etymology "Cant"
-
-  part-of-speech pos="adjective" {
-    sense definition="Something added for embellishment; decoration; ornament; also, dress; garments, especially such as are showy or decorated. So are you, sweet, Even in the lovely garnish of a boy. --Shak. Matter and figure they produce; For garnish this, and that for use. --Prior" {
+  
+  etymology "[OE. garnischen, garnissen, OF. garnir to provide, strengthen, prepare, garnish, warn, F. garnir to provide, furnish, garnish, – of German origin; cf. OHG. warnōn to provide, equip; akin to G. wahren to watch, E. aware, ware, wary, and cf. also E. warn. See Wary, -ish, and cf. Garment, Garrison.]"
+  pronunciation respelling="Gar′nish" language="en" script="Latn"
+  pronunciation respelling="Gar′nish" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To decorate with ornamental appendages; to set off; to adorn; to embellish." {
+      
+      example sentence="All within with flowers was garnished." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Something set round or upon a dish as an embellishment. See , v. t., 2. --Smart" {
-      label type="domain" value="Cookery"
-      cross-reference type="related term" target="Garnish"
+    
+    sense definition="To ornament, as a dish, with something laid about it; as, a dish garnished with parsley." {
     }
-
-    sense definition="A fee; specifically, in English jails, formerly an unauthorized fee demanded by the old prisoners of a newcomer. [Cant] --Fielding" {
+    
+    sense definition="To furnish; to supply." {
     }
-
+    
+    sense definition="To fit with fetters." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Fetters" {
+    
+    sense definition="Something added for embellishment; decoration; ornament; also, dress; garments, especially such as are showy or decorated." {
+      
+      example sentence="""
+So are you, sweet,
+ Even in the lovely garnish of a boy.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Matter and figure they produce;
+ For garnish this, and that for use.
+""" {
+        citation source="Prior."
+      }
     }
-
   }
-
-  phrase key="Garnish bolt" {
-    definition "To decorate with ornamental appendages; to set off; to adorn; to embellish. All within with flowers was garnished. --Spenser"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Fetters." {
+    }
+    
+    sense definition="A fee; specifically, in English jails, formerly an unauthorized fee demanded by the old prisoners of a newcomer." {
+      
+      label type="domain" value="Carp."
+    }
   }
-
 }

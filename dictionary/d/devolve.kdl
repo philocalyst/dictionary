@@ -1,16 +1,44 @@
 dictionary-entry headword="Devolve" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*volve\"" region="General American"
-
-  etymology "imp. & p. p. {Devolved}; p. pr. & vb. n. {Devolving}."
-
-  part-of-speech pos="verb" {
-    sense definition="Devolve , v. i. To pass by transmission or succession; to be handed over or down; -- generally with on or upon, sometimes with to or into; as, after the general fell, the command devolved upon (or on) the next officer in rank. His estate . . . devolved to Lord Somerville. --Johnson. Devolve \\De*volve\"\\, v. t. [L. devolvere, devolutum, to roll down; de + volvere to roll down; de + volvere to roll. See" {
+  
+  etymology "[L. devolvere, devolutum, to roll down; de + volvere to roll down; de + volvere to roll. See Voluble.]"
+  pronunciation respelling="De-volve′" language="en" script="Latn"
+  pronunciation respelling="De-volve′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To roll onward or downward; to pass on." {
+      
+      example sentence="""
+Every headlong stream
+ Devolves its winding waters to the main.
+""" {
+        citation source="Akenside."
+      }
+      
+      example sentence="Devolved his rounded periods." {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="To transfer from one person to another; to deliver over; to hand down; – generally with upon, sometimes with to or into." {
+      
+      example sentence="They devolved a considerable share of their power upon their favorite." {
+        citation source="Burke."
+      }
+      
+      example sentence="They devolved their whole authority into the hands of the council of sixty." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Voluble" {
-    definition "To roll onward or downward; to pass on. Every headlong stream Devolves its winding waters to the main. --Akenside. Devolved his rounded periods. --Tennyson"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pass by transmission or succession; to be handed over or down; – generally with on or upon, sometimes with to or into; as, after the general fell, the command devolved upon (or on) the next officer in rank." {
+      
+      example sentence="His estate . . . devolved to Lord Somerville." {
+        citation source="Johnson."
+      }
+    }
   }
-
 }

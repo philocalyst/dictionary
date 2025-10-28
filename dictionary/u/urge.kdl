@@ -1,13 +1,53 @@
 dictionary-entry headword="Urge" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Urge , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Urged"
+  
+  etymology "[L. urgere; akin to E. wreak. See Wreak, transitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To press; to push; to drive; to impel; to force onward." {
+      
+      example sentence="Through the thick deserts headlong urged his flight." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="To press the mind or will of; to ply with motives, arguments, persuasion, or importunity." {
+      
+      example sentence="""
+My brother never
+ Did urge me in his act; I did inquire it.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To provoke; to exasperate." {
+      
+      example sentence="Urge not my father’s anger." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To press hard upon; to follow closely" {
+      
+      example sentence="Heir urges heir, like wave impelling wave." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To present in an urgent manner; to press upon attention; to insist upon; as, to urge an argument; to urge the necessity of a case." {
+    }
+    
+    sense definition="To treat with forcible means; to take severe or violent measures with; as, to urge an ore with intense heat." {
+    }
   }
-
-  phrase key="Urging" {
-    definition "To press; to push; to drive; to impel; to force onward. Through the thick deserts headlong urged his flight. --Pope"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To press onward or forward." {
+    }
+    
+    sense definition="To be pressing in argument; to insist; to persist." {
+    }
   }
-
 }

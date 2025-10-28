@@ -1,55 +1,50 @@
 dictionary-entry headword="Moon" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. mone, AS. m[=o"
-
-  part-of-speech pos="adjective" {
-    sense definition="The celestial orb which revolves round the earth; the satellite of the earth; a secondary planet, whose light, borrowed from the sun, is reflected to the earth, and serves to dispel the darkness of night. The diameter of the moon is 2,160 miles, its mean distance from the earth is 240,000 miles, and its mass is one eightieth that of the earth. See , under . The crescent moon, the diadem of night. --Cowper" {
-      cross-reference type="related term" target="Lunar month"
-      cross-reference type="related term" target="Month"
+  
+  etymology "[OE. mone, AS. mōna; akin to D. maan, OS. & OHG. māno, G. mond, Icel. māni, Dan. maane, Sw. måne, Goth. mēna, Lith. menů, L. mensis month, Gr. μήνη moon, μήν month, Skr. mās moon, month; prob. from a root meaning to measure (cf. Skr. mā to measure), from its serving to measure the time. √271. Cf. Mete to measure, Menses, Monday, Month.]"
+  pronunciation respelling="(moo͞n)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The celestial orb which revolves round the earth; the satellite of the earth; a secondary planet, whose light, borrowed from the sun, is reflected to the earth, and serves to dispel the darkness of night. The diameter of the moon is 2,160 miles, its mean distance from the earth is 240,000 miles, and its mass is one eightieth that of the earth. See Lunar month, under Month." {
+      
+      example sentence="The crescent moon, the diadem of night." {
+        citation source="Cowper."
+      }
     }
-
-    sense definition="A secondary planet, or satellite, revolving about any member of the solar system; as, the moons of Jupiter or Saturn" {
+    
+    sense definition="A secondary planet, or satellite, revolving about any member of the solar system; as, the moons of Jupiter or Saturn." {
     }
-
-    sense definition="The time occupied by the moon in making one revolution in her orbit; a month. --Shak" {
+    
+    sense definition="The time occupied by the moon in making one revolution in her orbit; a month; as, it’s been many moons since I last visited Washington." {
     }
-
-    sense definition="A crescentlike outwork. See" {
-      label type="domain" value="Fort"
-      cross-reference type="related term" target="Half-moon"
+    
+    sense definition="A crescentlike outwork. See Half-moon." {
+      
+      label type="domain" value="Far."
+      
+      label type="domain" value="Med."
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Moon blindness" {
-    definition "A kind of ophthalmia liable to recur at intervals of three or four weeks. (b) Hemeralopia"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To expose to the rays of the moon." {
+      
+      example sentence="If they have it to be exceeding white indeed, they seethe it yet once more, after it hath been thus sunned and mooned." {
+        citation source="Holland."
+      }
+    }
   }
-
-  phrase key="Moon dial" {
-    definition "a dial used to indicate time by moonlight"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To act if moonstruck; to wander or gaze about in an abstracted manner." {
+      
+      example sentence="Elsley was mooning down the river by himself." {
+        citation source="C. Kingsley."
+      }
+    }
   }
-
-  phrase key="Moon face" {
-    definition "a round face like a full moon"
-  }
-
-  phrase key="Moon madness" {
-    definition "lunacy"
-  }
-
-  phrase key="Moon month" {
-    definition "a lunar month"
-  }
-
-  phrase key="Moon trefoil" {
-    definition "a shrubby species of medic (). See"
-  }
-
-  phrase key="Moon year" {
-    definition "a lunar year, consisting of lunar months, being sometimes twelve and sometimes thirteen. Moon \\Moon\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Mooning" {
-    definition "] To expose to the rays of the moon. If they have it to be exceeding white indeed, they seethe it yet once more, after it hath been thus sunned and mooned. --Holland. Moon \\Moon\\, v. i. To act if moonstruck; to wander or gaze about in an abstracted manner. Elsley was mooning down the river by himself. --C. Kingsley"
-  }
-
 }

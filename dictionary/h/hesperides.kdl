@@ -1,17 +1,21 @@
 dictionary-entry headword="Hesperides" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hes*per\"i*des" region="General American"
-
-  etymology "L., fr. Gr. ?."
-
-  part-of-speech pos="adjective" {
-    sense definition="The daughters of Hesperus, or Night (brother of Atlas), and fabled possessors of a garden producing golden apples, in Africa, at the western extremity of the known world. To slay the guarding dragon and get some of these apples was one of the labors of Hercules. Called also" {
-      label type="domain" value="Class. Myth"
-      cross-reference type="related term" target="Atlantides"
+  
+  etymology "[L., fr. Gr. �.]"
+  pronunciation respelling="Hes-per′i-des" language="en" script="Latn"
+  
+  part-of-speech pos="plural noun" {
+    
+    sense definition="The daughters of Hesperus, or Night (brother of Atlas), and fabled possessors of a garden producing golden apples, in Africa, at the western extremity of the known world. To slay the guarding dragon and get some of these apples was one of the labors of Hercules. Called also Atlantides." {
     }
-
-    sense definition="The garden producing the golden apples. It not love a Hercules, Still climbing trees in the Hesperides? --Shak" {
+    
+    sense definition="The garden producing the golden apples." {
+      
+      example sentence="""
+It not love a Hercules,
+ Still climbing trees in the Hesperides?
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

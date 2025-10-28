@@ -1,25 +1,49 @@
 dictionary-entry headword="Sly" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs. or Poetic"
-
-  part-of-speech pos="adverb" {
-    sense definition="Sly , adv. Slyly. --Spenser. Sly \\Sly\\, a. [Compar. or ; superl. or" {
-      cross-reference type="related term" target="Slier"
-      cross-reference type="related term" target="Slyer"
-      cross-reference type="related term" target="Sliest"
+  
+  etymology "[OE. sli, slegh, sleih, Icel. sl�gr, for sl�gr; akin to Sw. slug, Dan. slu, LG. slou, G. schlau; probably to E. slay, v.t.; cf. G. verschlagen sly. See Slay, transitive verb, and cf. Sleight.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Dexterous in performing an action, so as to escape notice; nimble; skillful; cautious; shrewd; knowing; – in a good sense." {
+      
+      example sentence="Be ye sly as serpents, and simple as doves." {
+        citation source="Wyclif (Matt. x. 16)."
+      }
+      
+      example sentence="""
+Whom graver age
+ And long experience hath made wise and sly.
+""" {
+        citation source="Fairfax."
+      }
     }
-
+    
+    sense definition="Artfully cunning; secretly mischievous; wily." {
+      
+      example sentence="""
+For my sly wiles and subtle craftiness,
+ The litle of the kingdom I possess.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Done with, and marked by, artful and dexterous secrecy; subtle; as, a sly trick." {
+      
+      example sentence="Envy works in a sly and imperceptible manner." {
+        citation source="I. Watts."
+      }
+    }
+    
+    sense definition="Light or delicate; slight; thin." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Slyest" {
-    definition "Dexterous in performing an action, so as to escape notice; nimble; skillful; cautious; shrewd; knowing; -- in a good sense. Be ye sly as serpents, and simple as doves. --Wyclif (Matt. x. 16). Whom graver age And long experience hath made wise and sly. --Fairfax"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Slyly." {
+    }
   }
-
-  phrase key="By the sly" {
-    definition "or , in a sly or secret manner. ``Gazed on Hetty's charms by the sly.'' --G. Eliot"
-  }
-
-  phrase key="Sly goose" {
-    definition "the common sheldrake; -- so named from its craftiness. Syn: Cunning; crafty; subtile; wily. See"
-  }
-
 }

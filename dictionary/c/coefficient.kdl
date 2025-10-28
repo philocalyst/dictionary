@@ -1,18 +1,26 @@
 dictionary-entry headword="Coefficient" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Co`ef*fi\"cient" region="General American"
-
+  
+  etymology "[Cf. F. coefficient.]"
+  pronunciation respelling="Coˊef-fi′cient" language="en" script="Latn"
+  pronunciation respelling="Coˊef-fi′cient" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Coefficient , a. Coperating; acting together to produce an effect" {
+    
+    sense definition="Cooperating; acting together to produce an effect." {
     }
-
   }
-
-  phrase key="Co`ef*fi\"cient*ly" {
-    definition "That which unites in action with something else to produce the same effect"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which unites in action with something else to produce the same effect." {
+    }
+    
+    sense definition="A number or letter put before a letter or quantity, known or unknown, to show how many times the latter is to be taken; as, 6x; bx; here 6 and b are coefficients of x." {
+    }
+    
+    sense definition="A number, commonly used in computation as a factor, expressing the amount of some change or effect under certain fixed conditions as to temperature, length, volume, etc.; as, the coefficient of expansion; the coefficient of friction." {
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Arbitrary coefficient" {
-    definition "a literal coefficient placed arbitrarily in an algebraic expression, the value of the coefficient being afterwards determined by the conditions of the problem"
-  }
-
 }

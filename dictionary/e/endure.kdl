@@ -1,33 +1,62 @@
 dictionary-entry headword="Endure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="En*dure\"" region="General American"
-
-  etymology "imp. & p. p. {Endured}; p. pr. & vb. n. {Enduring}."
-
-  part-of-speech pos="noun" {
-    sense definition="To continue in the same state without perishing; to last; to remain. Their verdure still endure. --Shak. He shall hold it [his house] fast, but it shall not endure. --Job viii" {
+  
+  etymology "[F. endurer; pref. en- (L. in) + durer to last. See Dure, intransitive verb, and cf. Indurate.]"
+  pronunciation respelling="En-dure′" language="en" script="Latn"
+  pronunciation respelling="En-dure′" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To continue in the same state without perishing; to last; to remain." {
+      
+      example sentence="Their verdure still endure." {
+        citation source="Shak."
+      }
+      
+      example sentence="He shall hold it [his house] fast, but it shall not endure." {
+        citation source="Job viii. 15."
+      }
     }
-
-    sense definition="2. To remain firm, as under trial or suffering; to suffer patiently or without yielding; to bear up under adversity; to hold out. Can thine heart endure, or can thine hands be strong in the days that I shall deal with thee? --Ezek. xxii. 14. Endure \\En*dure\"\\, v. t" {
+    
+    sense definition="To remain firm, as under trial or suffering; to suffer patiently or without yielding; to bear up under adversity; to hold out." {
+      
+      example sentence="Can thine heart endure, or can thine hands be strong in the days that I shall deal with thee?" {
+        citation source="Ezek. xxii. 14."
+      }
     }
-
-    sense definition="3. To harden; to toughen; to make hardy. [Obs.] Manly limbs endured with little ease. --Spenser. Syn: To last; remain; continue; abide; brook; submit to; suffer" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To remain firm under; to sustain; to undergo; to support without breaking or yielding; as, metals endure a certain degree of heat without melting; to endure wind and weather. Both were of shining steel, and wrought so pure, As might the strokes of two such arms endure. --Dryden" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To remain firm under; to sustain; to undergo; to support without breaking or yielding; as, metals endure a certain degree of heat without melting; to endure wind and weather." {
+      
+      example sentence="""
+Both were of shining steel, and wrought so pure,
+ As might the strokes of two such arms endure.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To bear with patience; to suffer without opposition or without sinking under the pressure or affliction; to bear up under; to put up with; to tolerate." {
+      
+      example sentence="I will no longer endure it." {
+        citation source="Shak."
+      }
+      
+      example sentence="Therefore I endure all things for the elect’s sake." {
+        citation source="2 Tim. ii. 10."
+      }
+      
+      example sentence="How can I endure to see the evil that shall come unto my people?" {
+        citation source="Esther viii. 6."
+      }
+    }
+    
+    sense definition="To harden; to toughen; to make hardy." {
+      
+      example sentence="Manly limbs endured with little ease." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To bear with patience; to suffer without opposition or without sinking under the pressure or affliction; to bear up under; to put up with; to tolerate. I will no longer endure it. --Shak. Therefore I endure all things for the elect's sake. --2 Tim. ii" {
-    }
-
-    sense definition="How can I endure to see the evil that shall come unto my people? --Esther viii" {
-    }
-
-  }
-
 }

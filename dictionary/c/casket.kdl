@@ -1,28 +1,48 @@
 dictionary-entry headword="Casket" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cas\"ket" region="General American"
-
-  etymology "Poetic"
-
-  part-of-speech pos="adjective" {
-    sense definition="A small chest or box, esp. of rich material or ornamental character, as for jewels, etc. The little casket bring me hither. --Shak" {
+  
+  etymology "[Cf. F. casquet, dim. of casque belmet, fr. Sp. casco.]"
+  pronunciation respelling="Cas′ket" language="en" script="Latn"
+  pronunciation respelling="Cas′ket" language="en" script="Latn"
+  pronunciation respelling="Cas′ket" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small chest or box, esp. of rich material or ornamental character, as for jewels, etc." {
+      
+      example sentence="The little casket bring me hither." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A kind of burial case. [U. S.]" {
+    
+    sense definition="A kind of burial case." {
     }
-
-    sense definition="Anything containing or intended to contain something highly esteemed; as: The body. (--Shak.) (b) The tomb. (--Milton). (c) A book of selections. [poetic] They found him dead . . . an empty casket. --Shak" {
+    
+    sense definition="Anything containing or intended to contain something highly esteemed" {
     }
-
-    sense definition="A line or band used to lash a furled sail securely. are common lines; are plaited and decorated lines or bands. Called also" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="Sea gaskets"
-      cross-reference type="related term" target="harbor gaskets"
+    
+    sense definition="The body." {
     }
-
+    
+    sense definition="The tomb." {
+    }
+    
+    sense definition="A book of selections." {
+      
+      example sentence="They found him dead . . . an empty casket." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="casket" {
-    definition "The plaited hemp used for packing a piston, as of the steam engine and its pumps. (b) Any ring or washer of packing"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A gasket. See Gasket." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put into, or preserve in, a casket." {
+    }
+  }
 }

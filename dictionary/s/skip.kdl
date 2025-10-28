@@ -1,51 +1,72 @@
 dictionary-entry headword="Skip" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Colloq."
-
+  
+  etymology "[See Skep.]"
+  
   part-of-speech pos="noun" {
-    sense definition="To leap lightly over; as, to skip the rope" {
+    
+    sense definition="A basket. See Skep." {
     }
-
+    
+    sense definition="A basket on wheels, used in cotton factories." {
+    }
+    
+    sense definition="An iron bucket, which slides between guides, for hoisting mineral and rock." {
+    }
+    
+    sense definition="A charge of sirup in the pans." {
+    }
+    
+    sense definition="A beehive; a skep." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To pass over or by without notice; to omit; to miss; as, to skip a line in reading; to skip a lesson. They who have a mind to see the issue may skip these two chapters. --Bp. Burnet" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To leap lightly; to move in leaps and hounds; – commonly implying a sportive spirit." {
+      
+      example sentence="""
+The lamb thy riot dooms to bleed to-day,
+ Had he thy reason, would he skip and play?
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="So she drew her mother away skipping, dancing, and frisking fantastically." {
+        citation source="Hawthorne."
+      }
     }
-
-    sense definition="To cause to skip; as, to skip a stone. Skip \\Skip\\, n" {
+    
+    sense definition="Fig.: To leave matters unnoticed, as in reading, speaking, or writing; to pass by, or overlook, portions of a thing; – often followed by over." {
     }
-
-    sense definition="A light leap or bound" {
-    }
-
-    sense definition="The act of passing over an interval from one thing to another; an omission of a part" {
-    }
-
-    sense definition="A passage from one sound to another by more than a degree at once. --Busby" {
-      label type="domain" value="Music"
-    }
-
-    sense definition="A leap on one leg, as of a boy; a leap, as of a toad; a jump; a spring" {
-    }
-
-    sense definition="A dance; esp., an informal dance of ball" {
-    }
-
   }
-
-  phrase key="Skip kennel" {
-    definition "a lackey; a footboy. --Swift"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To leap lightly over; as, to skip the rope." {
+    }
+    
+    sense definition="To pass over or by without notice; to omit; to miss; as, to skip a line in reading; to skip a lesson." {
+      
+      example sentence="They who have a mind to see the issue may skip these two chapters." {
+        citation source="Bp. Burnet."
+      }
+    }
+    
+    sense definition="To cause to skip; as, to skip a stone." {
+    }
   }
-
-  phrase key="Skip mackerel" {
-    definition "A basket. See . [Obs. or Prov. Eng. & Scot.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A light leap or bound." {
+    }
+    
+    sense definition="The act of passing over an interval from one thing to another; an omission of a part." {
+    }
+    
+    sense definition="A passage from one sound to another by more than a degree at once." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Skipping" {
-    definition "To leap lightly; to move in leaps and hounds; -- commonly implying a sportive spirit. The lamb thy riot dooms to bleed to-day, Had he thy reason, would he skip and play? --Pope. So she drew her mother away skipping, dancing, and frisking fantastically. --Hawthorne"
-  }
-
-  phrase key="Hop" {
-    definition "(or ), , a game or athletic sport in which the participants cover as much ground as possible by a hop, stride, and jump in succession"
-  }
-
 }

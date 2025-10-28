@@ -1,19 +1,25 @@
 dictionary-entry headword="Betwixt" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Be*twixt\"" region="General American"
-
-  etymology "OE. betwix, bitwix, rarely bitwixt, AS. betweox, betweohs, betweoh, betw[=i"
-
-  part-of-speech pos="noun" {
-    sense definition="In the space which separates; between. From betwixt two aged oaks. --Milton" {
+  
+  etymology "[OE. betwix, bitwix, rarely bitwixt, AS. betweox, betweohs, betweoh, betwīh; pref. be- by + a form fr. AS. twā two. See Between.]"
+  pronunciation respelling="Be-twixt′" language="en" script="Latn"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="In the space which separates; between." {
+      
+      example sentence="From betwixt two aged oaks." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="From one to another of; mutually affecting. There was some speech of marriage Betwixt myself and her. --Shak" {
+    
+    sense definition="From one to another of; mutually affecting." {
+      
+      example sentence="""
+There was some speech of marriage
+ Betwixt myself and her.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Betwixt and between" {
-    definition "in a midway position; so-so; neither one thing nor the other"
-  }
-
 }

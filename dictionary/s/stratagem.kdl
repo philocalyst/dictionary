@@ -1,14 +1,22 @@
 dictionary-entry headword="Stratagem" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Strat\"a*gem" region="General American"
-
-  etymology "F. stratag[`e"
-
+  
+  etymology "[F. stratagème (cf. Sp. estratagema, It. stratagemma), L. strategema, Gr. �, fr. � to be leader of an army, fr. � a general; � an army (probably as being spread out; cf. Stratum) + � to lead. See Agent.]"
+  pronunciation respelling="Strat′a-gem" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Stratagem , n. me (cf. Sp. estratagema, It. stratagemma), L. strategema, Gr. ?, fr. ? to be leader of an army, fr. ? a general; ? an army (probably as being spread out; cf. ) + ? to lead. See .] An artifice or trick in war for deceiving the enemy; hence, in general, artifice; deceptive device; secret plot; evil machination. Fit for treasons, stratagems, and spoils. --Shak. Those oft are stratagems which error seem, Nor is it Homer nods, but we that dream. --Pope" {
-      cross-reference type="related term" target="Stratum"
-      cross-reference type="related term" target="Agent"
+    
+    sense definition="An artifice or trick in war for deceiving the enemy; hence, in general, artifice; deceptive device; secret plot; evil machination." {
+      
+      example sentence="Fit for treasons, stratagems, and spoils." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Those oft are stratagems which error seem,
+ Nor is it Homer nods, but we that dream.
+""" {
+        citation source="Pope."
+      }
     }
-
   }
-
 }

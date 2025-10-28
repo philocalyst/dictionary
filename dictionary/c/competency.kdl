@@ -1,22 +1,40 @@
 dictionary-entry headword="Competency" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"pe*tence" region="General American"
-
-  etymology "Cf. F. comp['e"
-
+  
+  etymology "[Cf. F. compétence, from L. competentia agreement.]"
+  pronunciation respelling="Com′pe-tence" language="en" script="Latn"
+  pronunciation respelling="Com′pe-ten-cy " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The state of being competent; fitness; ability; adequacy; power. The loan demonstrates, in regard to instrumental resources, the competency of this kingdom to the assertion of the common cause. --Burke. To make them act zealously is not in the competence of law. --Burke" {
+    
+    sense definition="The state of being competent; fitness; ability; adequacy; power." {
+      
+      example sentence="The loan demonstrates, in regard to instrumental resources, the competency of this kingdom to the assertion of the common cause." {
+        citation source="Burke."
+      }
+      
+      example sentence="To make them act zealously is not in the competence of law." {
+        citation source="Burke."
+      }
     }
-
-    sense definition="Property or means sufficient for the necessaries and conveniences of life; sufficiency without excess. Reason's whole pleasure, all the joys of sense, Lie in three words -- health, peace, and competence. --Pope. Superfluity comes sooner by white hairs, but competency lives longer. --Shak" {
+    
+    sense definition="Property or means sufficient for the necessaries and conveniences of life; sufficiency without excess." {
+      
+      example sentence="""
+Reason’s whole pleasure, all the joys of sense,
+ Lie in three words – health, peace, and competence.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="Superfluity comes sooner by white hairs, but competency lives longer." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Legal capacity or qualifications; fitness; as, the competency of a witness or of a evidence." {
+    }
+    
+    sense definition="Right or authority; legal power or capacity to take cognizance of a cause; as, the competence of a judge or court." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Legal capacity or qualifications; fitness; as, the competency of a witness or of a evidence. (b) Right or authority; legal power or capacity to take cognizance of a cause; as, the competence of a judge or court. --Kent" {
-      label type="domain" value="Law"
-    }
-
-  }
-
 }

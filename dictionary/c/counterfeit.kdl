@@ -1,19 +1,99 @@
 dictionary-entry headword="Counterfeit" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Coun\"ter*feit" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Counterfeit (koun\"t?r-f?t), a. [F. contrefait, p. p. of contrefaire to counterfeit; contre (L. contra) + faire to make, fr. L. facere. See , adv., and" {
-      cross-reference type="related term" target="Counter"
+  
+  etymology "[F. contrefait, p. p. of contrefaire to counterfeit; contre (L. contra) + faire to make, fr. L. facere. See Counter, adverb, and Fact.]"
+  pronunciation respelling="(koun′t?r-f?t)" language="en" script="Latn"
+  pronunciation respelling="Coun′ter-feit " language="en" script="Latn"
+  pronunciation respelling="Coun′ter-feit" language="en" script="Latn"
+  pronunciation respelling="Coun′ter-feit" language="en" script="Latn"
+  pronunciation respelling="Coun′ter-feit" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Representing by imitation or likeness; having a resemblance to something else; portrayed." {
+      
+      example sentence="""
+Look here upon this picture, and on this-
+ The counterfeit presentment of two brothers.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Fabricated in imitation of something else, with a view to defraud by passing the false copy for genuine or original; as, counterfeit antiques; counterfeit coin." {
+    }
+    
+    sense definition="Assuming the appearance of something; false; spurious; deceitful; hypocritical; as, a counterfeit philanthropist." {
+    }
   }
-
-  phrase key="Fact" {
-    definition "Representing by imitation or likeness; having a resemblance to something else; portrayed. Look here upon this picture, and on this- The counterfeit presentment of two brothers. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which resembles or is like another thing; a likeness; a portrait; a counterpart." {
+      
+      example sentence="""
+Thou drawest a counterfeit
+ Best in all Athens.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Even Nature's self envied the same,
+ And grudged to see the counterfeit should shame
+ The thing itself.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="That which is made in imitation of something, with a view to deceive by passing the false for the true; as, the bank note was a counterfeit." {
+      
+      example sentence="Never call a true piece of gold a counterfeit." {
+        citation source="Shak."
+      }
+      
+      example sentence="Some of these counterfeits are fabricated with such exquisite taste and skill, that it is the achievement of criticism to distinguish them from originals." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="One who pretends to be what he is not; one who personates another; an impostor; a cheat." {
+      
+      example sentence="""
+I fear thou art another counterfeit;
+ And yet, in faith, thou bear'st thee like a king.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Counterfeited" {
-    definition "To imitate, or put on a semblance of; to mimic; as, to counterfeit the voice of another person. Full well they laughed with counterfeited glee At all his jokes, for many a joke had he. --Goldsmith"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To imitate, or put on a semblance of; to mimic; as, to counterfeit the voice of another person." {
+      
+      example sentence="""
+Full well they laughed with counterfeited glee
+ At all his jokes, for many a joke had he.
+""" {
+        citation source="Goldsmith."
+      }
+    }
+    
+    sense definition="To imitate with a view to deceiving, by passing the copy for that which is original or genuine; to forge; as, to counterfeit the signature of another, coins, notes, etc." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To carry on a deception; to dissemble; to feign; to pretend." {
+      
+      example sentence="The knave counterfeits well; a good knave." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To make counterfeits." {
+    }
+  }
 }

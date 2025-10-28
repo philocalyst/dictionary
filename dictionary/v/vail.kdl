@@ -1,48 +1,68 @@
 dictionary-entry headword="Vail" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Aphetic form of avale. See {Avale}, {Vale}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To let fail; to allow or cause to sink. [Obs.] Vail your regard Upon a wronged, I would fain have said, a maid! --Shak" {
+  
+  etymology "[Aphetic form of avail, noun]"
+  pronunciation respelling="(vāl)" language="en" script="Latn"
+  pronunciation respelling="(vāl)" language="en" script="Latn"
+  
+  part-of-speech pos="noun or transitive verb" {
+    
+    sense definition="Same as Veil." {
     }
-
-    sense definition="Something hung up, or spread out, to intercept the view, and hide an object; a cover; a curtain; esp., a screen, usually of gauze, crape, or similar diaphnous material, to hide or protect the face. The veil of the temple was rent in twain. --Matt. xxvii. 51. She, as a veil down to the slender waist, Her unadorn['e]d golden tresses wore. --Milton" {
-    }
-
-    sense definition="A cover; disguise; a mask; a pretense. [I will] pluck the borrowed veil of modesty from the so seeming Mistress Page. --Shak" {
-    }
-
-    sense definition="The calyptra of mosses. (b) A membrane connecting the margin of the pileus of a mushroom with the stalk; -- called also" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="velum"
-    }
-
-    sense definition="A covering for a person or thing; as, a nun's veil; a paten veil; an altar veil" {
-      label type="domain" value="Eccl"
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To lower, or take off, in token of inferiority, reverence, submission, or the like. France must vail her lofty-plumed crest! --Shak. Without vailing his bonnet or testifying any reverence for the alleged sanctity of the relic. --Sir. W. Scott. Vail \\Vail\\, v. i. To yield or recede; to give place; to show respect by yielding, uncovering, or the like. [Written also , and" {
-      cross-reference type="related term" target="vale"
+    
+    sense definition="Avails; profit; return; proceeds." {
+      
+      example sentence="My house is as ’twere the cave where the young outlaw hoards the stolen vails of his occupation." {
+        citation source="Chapman."
+      }
     }
-
-    sense definition="(Zo[\"o]l.) Same as , 3" {
-      cross-reference type="related term" target="Velum"
+    
+    sense definition="An unexpected gain or acquisition; a casual advantage or benefit; a windfall." {
     }
-
+    
+    sense definition="Money given to servants by visitors; a gratuity; – usually in the plural." {
+    }
   }
-
-  phrase key="veil" {
-    definition "Avails; profit; return; proceeds. [Obs.] My house is as were the cave where the young outlaw hoards the stolen vails of his occupation. --Chapman"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To let fall; to allow or cause to sink." {
+      
+      example sentence="""
+Vail your regard
+ Upon a wronged, I would fain have said, a maid!
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To lower, or take off, in token of inferiority, reverence, submission, or the like." {
+      
+      example sentence="France must vail her lofty-plumed crest!" {
+        citation source="Shak."
+      }
+      
+      example sentence="Without vailing his bonnet or testifying any reverence for the alleged sanctity of the relic." {
+        citation source="Sir. W. Scott."
+      }
+    }
   }
-
-  phrase key="To take the veil" {
-    definition "to receive or be covered with, a veil, as a nun, in token of retirement from the world; to become a nun. Veil \\Veil\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To yield or recede; to give place; to show respect by yielding, uncovering, or the like." {
+      
+      example sentence="Thy convenience must vail to thy neighbor's necessity." {
+        citation source="South."
+      }
+    }
   }
-
-  phrase key="Veiling" {
-    definition "To throw a veil over; to cover with a veil. Her face was veiled; yet to my fancied sight, Love, sweetness, goodness, in her person shined. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Submission; decline; descent." {
+    }
   }
-
 }

@@ -1,11 +1,26 @@
 dictionary-entry headword="Lung" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. lunge, AS. lunge, pl. lungen; akin to D. long, G. lunge, Icel. & Sw. lunga, Dan. lunge, all prob. from the root of E. light. ? See {Light} not heavy."
-
+  
+  etymology "[OE. lunge, AS. lunge, pl. lungen; akin to D. long, G. lunge, Icel. & Sw. lunga, Dan. lunge, all prob. from the root of E. light. √125. See Light not heavy.]"
+  pronunciation respelling="(lŭng)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Lung , n. An organ for a[\"e]rial respiration; -- commonly in the plural. My lungs began to crow like chanticleer. --Shak" {
-      label type="domain" value="Anat"
+    
+    sense definition="An organ for aërial respiration; – commonly in the plural." {
+      
+      example sentence="""
+My lungs began to crow
+ like chanticleer.
+""" {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Med."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Zool."
     }
-
   }
-
 }

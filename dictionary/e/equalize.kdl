@@ -1,22 +1,41 @@
 dictionary-entry headword="Equalize" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E\"qual*ize" region="General American"
-
-  etymology "imp. & p. p. {Equalized}; p. pr. & vb. n. {Equalizing}."
-
-  part-of-speech pos="noun" {
-    sense definition="To make equal; to cause to correspond, or be like, in amount or degree as compared; as, to equalize accounts, burdens, or taxes. One poor moment can suffice To equalize the lofty and the low. --Wordsworth. No system of instruction will completely equalize natural powers. --Whately" {
+  
+  etymology "[Cf. F. égaliser.]"
+  pronunciation respelling="E′qual-ize" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make equal; to cause to correspond, or be like, in amount or degree as compared; as, to equalize accounts, burdens, or taxes." {
+      
+      example sentence="""
+One poor moment can suffice
+ To equalize the lofty and the low.
+""" {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="No system of instruction will completely equalize natural powers." {
+        citation source="Whately."
+      }
     }
-
-    sense definition="To pronounce equal; to compare as equal. Which we equalize, and perhaps would willingly prefer to the Iliad. --Orrery" {
+    
+    sense definition="To pronounce equal; to compare as equal." {
+      
+      example sentence="Which we equalize, and perhaps would willingly prefer to the Iliad." {
+        citation source="Orrery."
+      }
     }
-
-    sense definition="To be equal to; equal; to match. [Obs.] It could not equalize the hundredth part Of what her eyes have kindled in my heart. --Waller" {
+    
+    sense definition="To be equal to; equal; to match." {
+      
+      example sentence="""
+It could not equalize the hundredth part
+ Of what her eyes have kindled in my heart.
+""" {
+        citation source="Waller."
+      }
+      
+      label type="domain" value="Railroad Mach."
     }
-
   }
-
-  phrase key="Equalizing bar" {
-    definition "a lever connecting two axle boxes, or two springs in a car truck or locomotive, to equalize the pressure on the axles"
-  }
-
 }

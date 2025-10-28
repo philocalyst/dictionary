@@ -1,24 +1,45 @@
 dictionary-entry headword="Con" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Abbrev. from L. contra against."
-
+  
+  etymology "[Abbrev. from L. contra against.]"
+  
   part-of-speech pos="adverb" {
-    sense definition="Con , adv. Against the affirmative side; in opposition; on the negative side; -- The antithesis of pro, and usually in connection with it. See . Con \\Con\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pro"
-      cross-reference type="related term" target="Conned"
+    
+    sense definition="Against the affirmative side; in opposition; on the negative side; – The antithesis of pro, and usually in connection with it. See Pro." {
     }
-
   }
-
-  phrase key="Conning" {
-    definition "To know; to understand; to acknowledge. [Obs.] Of muses, Hobbinol, I con no skill. --Spenser. They say they con to heaven the highway. --Spenser"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To know; to understand; to acknowledge." {
+      
+      example sentence="Of muses, Hobbinol, I con no skill." {
+        citation source="Spenser."
+      }
+      
+      example sentence="They say they con to heaven the highway." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To study in order to know; to peruse; to learn; to commit to memory; to regard studiously." {
+      
+      example sentence="""
+Fixedly did look
+ Upon the muddy waters which he conned
+ As if he had been reading in a book.
+""" {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="I did not come into Parliament to con my lesson." {
+        citation source="Burke."
+      }
+    }
   }
-
-  phrase key="To con answer" {
-    definition "to be able to answer"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To conduct, or superintend the steering of (a vessel); to watch the course of (a vessel) and direct the helmsman how to steer." {
+    }
   }
-
-  phrase key="To con thanks" {
-    definition "to thank; to acknowledge obligation. --Shak. Con \\Con\\, v. t. [See .] To conduct, or superintend the steering of (a vessel); to watch the course of (a vessel) and direct the helmsman how to steer"
-  }
-
 }

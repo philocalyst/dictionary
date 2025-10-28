@@ -1,29 +1,60 @@
 dictionary-entry headword="Result" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*sult\"" region="General American"
-
-  etymology "imp. & p. p. {Resulted}; p. pr. & vb. n. {Resulting}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To leap back; to rebound. [Obs.] The huge round stone, resulting with a bound. --Pope" {
+  
+  etymology "[F. résulter, fr. L. resultare, resultarum, to spring or leap back, v. intens. fr. resilire. See Resile.]"
+  pronunciation respelling="Re-sult′" language="en" script="Latn"
+  pronunciation respelling="Re-sult′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To leap back; to rebound." {
+      
+      example sentence="The huge round stone, resulting with a bound." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="To proceed, spring, or rise, as a consequence, from facts, arguments, premises, combination of circumstances, consultation, thought, or endeavor. Pleasure and peace do naturally result from a holy and good life. --Tillotson" {
+    
+    sense definition="To come out, or have an issue; to terminate; to have consequences; – followed by in; as, this measure will result in good or in evil." {
     }
-
+    
+    sense definition="To proceed, spring, or rise, as a consequence, from facts, arguments, premises, combination of circumstances, consultation, thought, or endeavor." {
+      
+      example sentence="Pleasure and peace do naturally result from a holy and good life." {
+        citation source="Tillotson."
+      }
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Law"
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To come out, or have an issue; to terminate; to have consequences; -- followed by in; as, this measure will result in good or in evil" {
+    
+    sense definition="A flying back; resilience." {
+      
+      example sentence="Sound is produced between the string and the air by the return or the result of the string." {
+        citation source="Bacon."
+      }
     }
-
+    
+    sense definition="That which results; the conclusion or end to which any course or condition of things leads, or which is obtained by any process or operation; consequence or effect; as, the result of a course of action; the result of a mathematical operation." {
+      
+      example sentence="""
+If our proposals once again were heard,
+ We should compel them to a quick result.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The decision or determination of a council or deliberative assembly; a resolve; a decree." {
+      
+      example sentence="""
+Then of their session ended they bid cry
+ With trumpet’s regal sound the great result.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Resulting trust" {
-    definition "a trust raised by implication for the benefit of a party granting an estate. The phrase is also applied to a trust raised by implication for the benefit of a party who advances the purchase money of an estate, etc. --Bouvier"
-  }
-
-  phrase key="Resulting use" {
-    definition "A flying back; resilience. Sound is produced between the string and the air by the return or the result of the string. --Bacon"
-  }
-
 }

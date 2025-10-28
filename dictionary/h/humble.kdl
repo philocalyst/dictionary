@@ -1,30 +1,70 @@
 dictionary-entry headword="Humble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hum\"ble" region="General American"
-
-  etymology "Scot."
-
-  part-of-speech pos="adjective" {
-    sense definition="Humble , a. Hornless. See . Humble \\Hum\"ble\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Hummel"
-      cross-reference type="related term" target="Humbled"
+  
+  etymology "[F., fr. L. humilis on the ground, low, fr. humus the earth, ground. See Homage, and cf. Chameleon, Humiliate.]"
+  pronunciation respelling="(hŭm′b’l; 277)" language="en" script="Latn"
+  pronunciation respelling="(hŭm′blẽr)" language="en" script="Latn"
+  pronunciation respelling="(hŭm′blĕst)" language="en" script="Latn"
+  pronunciation respelling="Hum′ble " language="en" script="Latn"
+  pronunciation respelling="Hum′ble" language="en" script="Latn"
+  pronunciation respelling="Hum′ble" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Near the ground; not high or lofty." {
+      
+      example sentence="Thy humble nest built on the ground." {
+        citation source="Cowley."
+      }
     }
-
+    
+    sense definition="Not pretentious or magnificent; unpretending; unassuming; modest; as, a humble cottage. Used to describe objects." {
+    }
+    
+    sense definition="Thinking lowly of one’s self; claiming little for one's self; not proud, arrogant, or assuming; thinking one's self ill-deserving or unworthy, when judged by the demands of God; lowly; weak; modest. Used to describe people." {
+      
+      example sentence="God resisteth the proud, but giveth grace unto the humble." {
+        citation source="Jas. iv. 6."
+      }
+      
+      example sentence="She should be humble who would please." {
+        citation source="Prior."
+      }
+      
+      example sentence="Without a humble imitation of the divine Author of our . . . religion we can never hope to be a happy nation." {
+        citation source="Washington."
+      }
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Humbling" {
-    definition "To bring low; to reduce the power, independence, or exaltation of; to lower; to abase; to humilate. Here, take this purse, thou whom the heaven's plagues Have humbled to all strokes. --Shak. The genius which humbled six marshals of France. --Macaulay"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Hornless. See Hummel." {
+    }
   }
-
-  phrase key="Humble plant" {
-    definition "a species of sensitive plant, of the genus ()"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring low; to reduce the power, independence, or exaltation of; to lower; to abase; to humiliate." {
+      
+      example sentence="""
+Here, take this purse, thou whom the heaven's plagues
+ Have humbled to all strokes.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The genius which humbled six marshals of France." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="To make humble or lowly in mind; to abase the pride or arrogance of; to reduce the self-sufficiently of; to make meek and submissive; – often used reflexively." {
+      
+      example sentence="Humble yourselves therefore under the mighty hand of God, that he may exalt you." {
+        citation source="1 Pet. v. 6."
+      }
+    }
   }
-
-  phrase key="To eat humble pie" {
-    definition "to endure mortification; to submit or apologize abjectly; to yield passively to insult or humilitation; -- a phrase derived from a pie made of the entrails or humbles of a deer, which was formerly served to servants and retainers at a hunting feast. See"
-  }
-
-  phrase key="Humbles" {
-    definition "--Halliwell. --Thackeray"
-  }
-
 }

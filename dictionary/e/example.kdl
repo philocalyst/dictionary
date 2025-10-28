@@ -1,15 +1,57 @@
 dictionary-entry headword="Example" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*am\"ple" region="General American"
-
+  
+  etymology "[A later form for ensample, fr. L. exemplum, orig., what is taken out of a larger quantity, as a sample, from eximere to take out. See Exempt, and cf. Ensample, Sample.]"
+  pronunciation respelling="Ex-am′ple" language="en" script="Latn"
+  pronunciation respelling="Ex-am′ple" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Example , n. [A later form for ensample, fr. L. exemplum, orig., what is taken out of a larger quantity, as a sample, from eximere to take out. See , and cf" {
-      cross-reference type="related term" target="Exempt"
+    
+    sense definition="One or a portion taken to show the character or quality of the whole; a sample; a specimen." {
     }
-
+    
+    sense definition="That which is to be followed or imitated as a model; a pattern or copy." {
+      
+      example sentence="For I have given you an example, that ye should do as I have done to you." {
+        citation source="John xiii. 15."
+      }
+      
+      example sentence="I gave, thou sayest, the example; I led the way." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="That which resembles or corresponds with something else; a precedent; a model." {
+      
+      example sentence="""
+Such temperate order in so fierce a cause
+ Doth want example.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="That which is to be avoided; one selected for punishment and to serve as a warning; a warning." {
+      
+      example sentence="Hang him; he’ll be made an example." {
+        citation source="Shak."
+      }
+      
+      example sentence="Now these things were our examples, to the intent that we should not lust after evil things, as they also lusted." {
+        citation source="1 Cor. x. 6."
+      }
+    }
+    
+    sense definition="An instance serving for illustration of a rule or precept, especially a problem to be solved, or a case to be determined, as an exercise in the application of the rules of any study or branch of science; as, in trigonometry and grammar, the principles and rules are illustrated by examples." {
+    }
   }
-
-  phrase key="Ensample" {
-    definition "One or a portion taken to show the character or quality of the whole; a sample; a specimen"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set an example for; to give a precedent for; to exemplify; to give an instance of; to instance." {
+      
+      example sentence="Burke devoted himself to this duty with a fervid assiduity that has not often been exampled, and has never been surpassed." {
+        citation source="J. Morley."
+      }
+    }
   }
-
 }

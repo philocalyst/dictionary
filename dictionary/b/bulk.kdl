@@ -1,46 +1,54 @@
 dictionary-entry headword="Bulk" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. bulke, bolke, heap; cf. Dan. bulk lump, clod, OSw. bolk crowd, mass, Icel. b�lkast to be bulky. Cf. Boll, noun, Bile a boil, Bulge, noun]"
+  pronunciation respelling="(bŭlk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Magnitude of material substance; dimensions; mass; size; as, an ox or ship of great bulk. Against these forces there were prepared near one hundred ships; not so great of bulk indeed, but of a more nimble motion, and more serviceable. --Bacon" {
+    
+    sense definition="Magnitude of material substance; dimensions; mass; size; as, an ox or ship of great bulk." {
+      
+      example sentence="Against these forces there were prepared near one hundred ships; not so great of bulk indeed, but of a more nimble motion, and more serviceable." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="The body. [Obs.] --Shak. My liver leaped within my bulk. --Turbervile" {
+    
+    sense definition="The main mass or body; the largest or principal portion; the majority; as, the bulk of a debt." {
+      
+      example sentence="The bulk of the people must labor, Burke told them, “to obtain what by labor can be obtained.”" {
+        citation source="J. Morley."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The main mass or body; the largest or principal portion; the majority; as, the bulk of a debt. The bulk of the people must labor, Burke told them, --J. Morley" {
-      example "to obtain what by labor can be obtained."
+    
+    sense definition="The cargo of a vessel when stowed." {
     }
-
-    sense definition="The cargo of a vessel when stowed" {
-      label type="domain" value="Nautical"
+    
+    sense definition="The body." {
+      
+      example sentence="My liver leaped within my bulk." {
+        citation source="Turbervile."
+      }
+      
+      label type="domain" value="Naut."
     }
-
   }
-
-  phrase key="Barrel bulk" {
-    definition "See under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To appear or seem to be, as to bulk or extent; to swell." {
+      
+      example sentence="The fame of Warburton possibly bulked larger for the moment." {
+        citation source="Leslie Stephen."
+      }
+    }
   }
-
-  phrase key="To break bulk" {
-    definition "to begin to unload or more the cargo"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A projecting part of a building." {
+      
+      example sentence="Here, stand behind this bulk." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="In bulk" {
-    definition "in a mass; loose; not inclosed in separate packages or divided into separate parts; in such shape that any desired quantity may be taken or sold"
-  }
-
-  phrase key="Laden in bulk" {
-    definition "having the cargo loose in the hold or not inclosed in boxes, bales, or casks"
-  }
-
-  phrase key="Sale by bulk" {
-    definition "a sale of goods as they are, without weight or measure. Syn: Size; magnitude; dimension; volume; bigness; largeness; massiveness. Bulk \\Bulk\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Bulking" {
-    definition "] To appear or seem to be, as to bulk or extent; to swell. The fame of Warburton possibly bulked larger for the moment. --Leslie Stephen. Bulk \\Bulk\\, n. lkr a beam, partition. Cf. , n. & v.] A projecting part of a building. [Obs.] Here, stand behind this bulk. --Shak"
-  }
-
 }

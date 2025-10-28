@@ -1,20 +1,33 @@
 dictionary-entry headword="Cork" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Cf. G., Dan., & Sw. kork, D. kurk; all fr. Sp. corcho, fr. L. cortex, corticis, bark, rind. Cf. Cortex.]"
+  pronunciation respelling="(kôrk)" language="en" script="Latn"
+  pronunciation respelling="(kôrkt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Cork (krk), n. [Cf. G., Dan., & Sw. kork, D. kurk; all fr. Sp. corcho, fr. L. cortex, corticis, bark, rind. Cf" {
+    
+    sense definition="The outer layer of the bark of the cork tree (Quercus Suber), of which stoppers for bottles and casks are made. See Cutose." {
     }
-
+    
+    sense definition="A stopper for a bottle or cask, cut out of cork." {
+    }
+    
+    sense definition="A mass of tabular cells formed in any kind of bark, in greater or less abundance." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Cortex" {
-    definition "The outer layer of the bark of the cork tree (), of which stoppers for bottles and casks are made. See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stop with a cork, as a bottle." {
+    }
+    
+    sense definition="To furnish or fit with cork; to raise on cork." {
+      
+      example sentence="Tread on corked stilts a prisoner’s pace." {
+        citation source="Bp. Hall."
+      }
+    }
   }
-
-  phrase key="Cork jackets" {
-    definition "a jacket having thin pieces of cork inclosed within canvas, and used to aid in swimming"
-  }
-
-  phrase key="Cork tree" {
-    definition "To stop with a cork, as a bottle"
-  }
-
 }

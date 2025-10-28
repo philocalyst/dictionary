@@ -1,24 +1,59 @@
 dictionary-entry headword="Spice" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. spice, spece, spice, species, OF. espice, espece, F. ['e"
-
+  
+  etymology "[OE. spice, spece, spice, species, OF. espice, espece, F. épice spice, espèce species, fr. L. species particular sort or kind, a species, a sight, appearance, show, LL., spices, drugs, etc., of the same sort, fr. L. specere to look. See Spy, and cf. Species.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Species; kind. [Obs.] The spices of penance ben three. --Chaucer. Abstain you from all evil spice. --Wyclif (1. Thess,v. 22). Justice, although it be but one entire virtue, yet is described in two kinds of spices. The one is named justice distributive, the other is called commutative. --Sir T. Elyot" {
+    
+    sense definition="Species; kind." {
+      
+      example sentence="The spices of penance ben three." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Abstain you from all evil spice." {
+        citation source="Wyclif (1. Thess,v. 22)."
+      }
+      
+      example sentence="Justice, although it be but one entire virtue, yet is described in two kinds of spices. The one is named justice distributive, the other is called commutative." {
+        citation source="Sir T. Elyot."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A vegetable production of many kinds, fragrant or aromatic and pungent to the taste, as pepper, cinnamon, nutmeg, mace, allspice, ginger, cloves, etc., which are used in cookery and to flavor sauces, pickles, etc. Hast thou aught in thy purse [bag] any hot spices? --Piers Plowman" {
+    
+    sense definition="A vegetable production of many kinds, fragrant or aromatic and pungent to the taste, as pepper, cinnamon, nutmeg, mace, allspice, ginger, cloves, etc., which are used in cookery and to flavor sauces, pickles, etc." {
+      
+      example sentence="Hast thou aught in thy purse [bag] any hot spices?" {
+        citation source="Piers Plowman."
+      }
     }
-
-    sense definition="Figuratively, that which enriches or alters the quality of a thing in a small degree, as spice alters the taste of food; that which gives zest or pungency; a slight flavoring; a relish; hence, a small quantity or admixture; a sprinkling; as, a spice of mischief. So much of the will, with a spice of the willful. --Coleridge. Spice \\Spice\\, v. t. [imp. & p. p. ; p. p. & vb. n" {
-      cross-reference type="related term" target="Spiced"
+    
+    sense definition="Figuratively, that which enriches or alters the quality of a thing in a small degree, as spice alters the taste of food; that which gives zest or pungency; a slight flavoring; a relish; hence, a small quantity or admixture; a sprinkling; as, a spice of mischief." {
+      
+      example sentence="So much of the will, with a spice of the willful." {
+        citation source="Coleridge."
+      }
     }
-
   }
-
-  phrase key="Spicing" {
-    definition "To season with spice, or as with spice; to mix aromatic or pungent substances with; to flavor; to season; as, to spice wine; to spice one's words with wit. She 'll receive thee, but will spice thy bread With flowery poisons. --Chapman"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To season with spice, or as with spice; to mix aromatic or pungent substances with; to flavor; to season; as, to spice wine; to spice one’s words with wit." {
+      
+      example sentence="""
+She 'll receive thee, but will spice thy bread
+ With flowery poisons.
+""" {
+        citation source="Chapman."
+      }
+    }
+    
+    sense definition="To fill or impregnate with the odor of spices." {
+      
+      example sentence="In the spiced Indian air, by night." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To render nice or dainty; hence, to render scrupulous." {
+    }
   }
-
 }

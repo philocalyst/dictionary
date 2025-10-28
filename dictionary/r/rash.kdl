@@ -1,32 +1,83 @@
 dictionary-entry headword="Rash" language="en" script="Latn" is-multiword-expression=false {
-  etymology "For arace"
-
+  
+  etymology "[For arace.]"
+  pronunciation respelling="(răsh)" language="en" script="Latn"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  pronunciation respelling="(răsh)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pull off or pluck violently." {
+    }
+    
+    sense definition="To slash; to hack; to cut; to slice." {
+      
+      example sentence="Rashing off helms and riving plates asunder." {
+        citation source="Spenser."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To pull off or pluck violently. [Obs.]" {
+    
+    sense definition="A fine eruption or efflorescence on the body, with little or no elevation." {
     }
-
-    sense definition="To slash; to hack; to slice. [Obs.] Rushing of helms and riving plates asunder. --Spenser. Rash \\Rash\\, n. [OF. rashe an eruption, scurf, F. rache; fr. (assumed) LL. rasicare to scratch, fr. L. radere, rasum, to scrape, scratch, shave. See , and cf. .] A fine eruption or efflorescence on the body, with little or no elevation" {
-      cross-reference type="related term" target="Rase"
-      cross-reference type="related term" target="Rascal"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An inferior kind of silk, or mixture of silk and worsted." {
     }
-
   }
-
-  phrase key="Canker rash" {
-    definition "See in the Vocabulary"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Sudden in action; quick; hasty." {
+    }
+    
+    sense definition="Requiring sudden action; pressing; urgent." {
+      
+      example sentence="""
+I scarce have leisure to salute you,
+ My matter is so rash.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Esp., overhasty in counsel or action; precipitate; resolving or entering on a project or measure without due deliberation and caution; opposed to prudent; said of persons; as, a rash statesman or commander." {
+    }
+    
+    sense definition="Uttered or undertaken with too much haste or too little reflection; as, rash words; rash measures." {
+    }
+    
+    sense definition="So dry as to fall out of the ear with handling, as corn." {
+      
+      example sentence="Was never known a more adventurous knight." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Her rash hand in evil hour
+ Forth reaching to the fruit, she plucked, she eat.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+If any yet be so foolhardy
+ To expose themselves to vain jeopardy;
+ If they come wounded off, and lame,
+ No honor’s got by such a maim.
+""" {
+        citation source="Hudibras."
+      }
+    }
   }
-
-  phrase key="Nettle rash" {
-    definition "See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To prepare with haste." {
+    }
   }
-
-  phrase key="Rose rash" {
-    definition "See"
-  }
-
-  phrase key="Tooth rash" {
-    definition "Sudden in action; quick; hasty. [Obs.] --Shak"
-    example "Strong as aconitum or rash gunpowder."
-  }
-
 }

@@ -1,14 +1,25 @@
 dictionary-entry headword="Joust" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. juste, jouste, OF. juste, jouste, joste, F. joute. See {Joust}, v. i."
-
-  part-of-speech pos="noun" {
-    sense definition="Joust , n. A tilting match; a mock combat on horseback between two knights in the lists or inclosed field. [Written also" {
+  
+  etymology "[OE. justen, jousten, OF. jouster, jouster, joster, F. jouter, fr. L. juxta near to, nigh, from the root of jungere to join. See Join, and cf. Jostle.]"
+  pronunciation respelling="(joust or jŭst; 277)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To engage in mock combat on horseback, as two knights in the lists; to tilt." {
+      
+      example sentence="For the whole army to joust and tourney." {
+        citation source="Holland."
+      }
     }
-
   }
-
-  phrase key="just" {
-    definition "] Gorgeous knights at joust and tournament. --Milton. Joust \\Joust\\, v. i. To engage in mock combat on horseback, as two knights in the lists; to tilt. [Written also .] For the whole army to joust and tourney. --Holland"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A tilting match; a mock combat on horseback between two knights in the lists or inclosed field." {
+      
+      example sentence="Gorgeous knights at joust and tournament." {
+        citation source="Milton."
+      }
+    }
   }
-
 }

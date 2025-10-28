@@ -1,16 +1,45 @@
 dictionary-entry headword="Mast" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. m[ae"
-
-  part-of-speech pos="adjective" {
-    sense definition="A pole, or long, strong, round piece of timber, or spar, set upright in a boat or vessel, to sustain the sails, yards, rigging, etc. A mast may also consist of several pieces of timber united by iron bands, or of a hollow pillar of iron or steel. The tallest pine Hewn on Norwegian hills, to be the mast Of some great ammiral. Mast \\Mast\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="Masted"
+  
+  etymology "[AS. maest, fem.; akin to G. mast, and E. meat. See Meat.]"
+  pronunciation respelling="(mȧst)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The fruit of the oak and beech, or other forest trees; nuts; acorns." {
+      
+      example sentence="Oak mast, and beech, . . . they eat." {
+        citation source="Chapman."
+      }
+      
+      example sentence="Swine under an oak filling themselves with the mast." {
+        citation source="South."
+      }
     }
-
   }
-
-  phrase key="Masting" {
-    definition "] To furnish with a mast or masts; to put the masts of in position; as, to mast a ship. Mast \\Mast\\, n. st, fem.; akin to G. mast, and E. meat. See .] The fruit of the oak and beech, or other forest trees; nuts; acorns. Oak mast, and beech, . . . they eat. --Chapman. Swine under an oak filling themselves with the mast. --South. Mast \\Mast\\, n. (A[\"e]ronautics) A spar or strut to which tie wires or guys are attached for stiffening purposes"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pole, or long, strong, round piece of timber, or spar, set upright in a boat or vessel, to sustain the sails, yards, rigging, etc. A mast may also consist of several pieces of timber united by iron bands, or of a hollow pillar of iron or steel." {
+      
+      example sentence="""
+The tallest pine
+ Hewn on Norwegian hills, to be the mast
+ Of some great ammiral.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The vertical post of a derrick or crane." {
+    }
+    
+    sense definition="A spar or strut to which tie wires or guys are attached for stiffening purposes." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish with a mast or masts; to put the masts of in position; as, to mast a ship." {
+    }
+  }
 }

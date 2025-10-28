@@ -1,13 +1,37 @@
 dictionary-entry headword="Though" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="interjection" {
-    sense definition="Not that I so affirm, though so it seem. --Milton. Note: It is compounded with all in although. See" {
-      cross-reference type="related term" target="Although"
+  
+  etymology "[OE. thogh, þah, AS. ðeáh, ðǣh, ðēh; akin to OS. thōh, OFries. thach, D. & G. doch but, yet, OHG. doh but, yet though, Icel. þō yet, nevertheless, Sw. dock, Dan. dog, Goth. þáuh, þáu, than, or, yet; of uncertain origin. √184.]"
+  pronunciation respelling="(thō)" language="en" script="Latn"
+  
+  part-of-speech pos="conjunction" {
+    
+    sense definition="Granting, admitting, or supposing that; notwithstanding that; if." {
+      
+      example sentence="Though he slay me, yet will I trust in him." {
+        citation source="Job xiii. 15."
+      }
+      
+      example sentence="Not that I so affirm, though so it seem." {
+        citation source="Milton."
+      }
+      
+      example sentence="In the vine were three branches; and it was as though it budded." {
+        citation source="Gen. xl. 10."
+      }
     }
-
   }
-
-  phrase key="As though" {
-    definition "as if. In the vine were three branches; and it was as though it budded. --Gen. xl. 10. Though \\Though\\, adv. However; nevertheless; notwithstanding; -- used in familiar language, and in the middle or at the end of a sentence. I would not be as sick though for his place. --Shak. A good cause would do well, though. --Dryden"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="However; nevertheless; notwithstanding; – used in familiar language, and in the middle or at the end of a sentence." {
+      
+      example sentence="I would not be as sick though for his place." {
+        citation source="Shak."
+      }
+      
+      example sentence="A good cause would do well, though." {
+        citation source="Dryden."
+      }
+    }
   }
-
 }

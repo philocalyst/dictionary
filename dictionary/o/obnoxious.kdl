@@ -1,24 +1,41 @@
 dictionary-entry headword="Obnoxious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ob*nox\"ious" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Subject; liable; exposed; answerable; amenable; -- with to. The writings of lawyers, which are tied obnoxious to their particular laws. --Bacon. Esteeming it more honorable to live on the public than to be obnoxious to any private purse. --Milton. Obnoxious, first or last, To basest things --Milton" {
-    }
-
-    sense definition="Liable to censure; exposed to punishment; reprehensible; blameworthy. --Bp. Fell. All are obnoxious, and this faulty land, Like fainting Hester, does before you stand Watching your scepter. --Waller" {
-      example "The contrived and interested schemes of . . . obnoxious authors."
-    }
-
-  }
-
+  
+  etymology "[L. obnoxius; ob (see Ob-) + noxius hurtful. See Noxious.]"
+  pronunciation respelling="(ŏb-nŏk′shŭs)" language="en" script="Latn"
+  pronunciation respelling="Ob-nox′ious " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Offensive; odious; hateful; as, an obnoxious statesman; a minister obnoxious to the Whigs. --Burke. --" {
+    
+    sense definition="Subject; liable; exposed; answerable; amenable; – with to." {
+      
+      example sentence="The writings of lawyers, which are tied obnoxious to their particular laws." {
+        citation source="Bacon."
+      }
+      
+      example sentence="Esteeming it more honorable to live on the public than to be obnoxious to any private purse." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Obnoxious, first or last,
+ To basest things
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Liable to censure; exposed to punishment; reprehensible; blameworthy." {
+      
+      example sentence="""
+All are obnoxious, and this faulty land,
+ Like fainting Hester, does before you stand
+ Watching your scepter.
+""" {
+        citation source="Waller."
+      }
+    }
+    
+    sense definition="Very offensive; odious; hateful; as, an obnoxious statesman; a minister obnoxious to the Whigs." {
+    }
   }
-
-  phrase key="Ob*nox\"ious*ly" {
-    definition "adv. -- , n. --South"
-  }
-
 }

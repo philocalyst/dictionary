@@ -1,22 +1,64 @@
 dictionary-entry headword="Pattern" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pat\"tern" region="General American"
-
-  etymology "imp. & p. p. {Patterned}; p. pr. & vb. n. {Patterning}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To make or design (anything) by, from, or after, something that serves as a pattern; to copy; to model; to imitate. --Milton. [A temple] patterned from that which Adam reared in Paradise. --Sir T. Herbert" {
-    }
-
-  }
-
+  
+  etymology "[OE. patron, F. patron, a patron, also, a pattern. See Patron.]"
+  pronunciation respelling="Pat′tern" language="en" script="Latn"
+  pronunciation respelling="Pat′tern" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To serve as an example for; also, to parallel" {
+    
+    sense definition="Anything proposed for imitation; an archetype; an exemplar; that which is to be, or is worthy to be, copied or imitated; as, a pattern of a machine." {
+      
+      example sentence="I will be the pattern of all patience." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A part showing the figure or quality of the whole; a specimen; a sample; an example; an instance." {
+      
+      example sentence="He compares the pattern with the whole piece." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Stuff sufficient for a garment; as, a dress pattern." {
+    }
+    
+    sense definition="Figure or style of decoration; design; as, wall paper of a beautiful pattern." {
+    }
+    
+    sense definition="Something made after a model; a copy." {
+      
+      example sentence="The patterns of things in the heavens." {
+        citation source="Heb. ix. 23."
+      }
+    }
+    
+    sense definition="Anything cut or formed to serve as a guide to cutting or forming objects; as, a dressmaker’s pattern." {
+    }
+    
+    sense definition="A full-sized model around which a mold of sand is made, to receive the melted metal. It is usually made of wood and in several parts, so as to be removed from the mold without injuring it." {
+    }
+    
+    sense definition="A diagram showing the distribution of the pellets of a shotgun on a vertical target perpendicular to the plane of fire." {
+      
+      label type="domain" value="Figure Weaving"
+      
+      label type="domain" value="Weaving"
+      
+      label type="domain" value="Horology"
+    }
   }
-
-  phrase key="To pattern after" {
-    definition "Anything proposed for imitation; an archetype; an exemplar; that which is to be, or is worthy to be, copied or imitated; as, a pattern of a machine. I will be the pattern of all patience. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make or design (anything) by, from, or after, something that serves as a pattern; to copy; to model; to imitate." {
+      
+      example sentence="[A temple] patterned from that which Adam reared in Paradise." {
+        citation source="Sir T. Herbert."
+      }
+    }
+    
+    sense definition="To serve as an example for; also, to parallel." {
+    }
   }
-
 }

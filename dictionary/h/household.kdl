@@ -1,27 +1,28 @@
 dictionary-entry headword="Household" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="House\"hold`" region="General American"
-
-  etymology "Obs."
-
+  pronunciation respelling="House′holdˊ" language="en" script="Latn"
+  pronunciation respelling="House′holdˊ" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Those who dwell under the same roof and compose a family." {
+      
+      example sentence="""
+And calls, without affecting airs,
+ His household twice a day to prayers.
+""" {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="A line of ancestry; a race or house." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="Those who dwell under the same roof and compose a family. And calls, without affecting airs, His household twice a day to prayers. --Swift" {
+    
+    sense definition="Belonging to the house and family; domestic; as, household furniture; household affairs." {
+      
+      label type="domain" value="Rom. Antiq."
     }
-
-    sense definition="A line of ancestory; a race or house. --Shak. Household \\House\"hold`\\, a. Belonging to the house and family; domestic; as, household furniture; household affairs" {
-    }
-
   }
-
-  phrase key="Household bread" {
-    definition "bread made in the house for common use; hence, bread that is not of the finest quality"
-  }
-
-  phrase key="Household gods" {
-    definition "the gods presiding over the house and family; the Lares and Penates; hence, all objects endeared by association with home"
-  }
-
-  phrase key="Household troops" {
-    definition "troops appointed to attend and guard the sovereign or his residence"
-  }
-
 }

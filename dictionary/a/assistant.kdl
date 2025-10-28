@@ -1,25 +1,36 @@
 dictionary-entry headword="Assistant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="As*sist\"ant" region="General American"
-
-  etymology "Cf. F. assistant, p. pr. of assister."
-
-  part-of-speech pos="noun" {
-    sense definition="Helping; lending aid or support; auxiliary. Genius and learning . . . are mutually and greatly assistant to each other. --Beattie" {
-    }
-
-    sense definition="Of the second grade in the staff of the army; as, an assistant surgeon. [U.S.] Note: In the English army it designates the third grade in any particular branch of the staff. --Farrow. Assistant \\As*sist\"ant\\, n" {
-      label type="domain" value="Military"
-    }
-
-    sense definition="An attendant; one who is present. --Dryden" {
-    }
-
-  }
-
+  
+  etymology "[Cf. F. assistant, p. pr. of assister.]"
+  pronunciation respelling="As-sist′ant" language="en" script="Latn"
+  pronunciation respelling="As-sist′ant" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="One who, or that which, assists; a helper; an auxiliary; a means of help. Four assistants who his labor share. --Pope. Rhymes merely as assistants to memory. --Mrs. Chapone" {
+    
+    sense definition="Helping; lending aid or support; auxiliary." {
+      
+      example sentence="Genius and learning . . . are mutually and greatly assistant to each other." {
+        citation source="Beattie."
+      }
     }
-
+    
+    sense definition="Of the second grade in the staff of the army; as, an assistant surgeon." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who, or that which, assists; a helper; an auxiliary; a means of help." {
+      
+      example sentence="Four assistants who his labor share." {
+        citation source="Pope."
+      }
+      
+      example sentence="Rhymes merely as assistants to memory." {
+        citation source="Mrs. Chapone."
+      }
+    }
+    
+    sense definition="An attendant; one who is present." {
+    }
+  }
 }

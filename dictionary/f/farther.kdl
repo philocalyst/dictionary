@@ -1,29 +1,49 @@
 dictionary-entry headword="Farther" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Far" region="General American"
-
-  etymology "{Farther}and {Farthest}are used as the compar. and superl. of far, although they are corruptions arising from confusion with further and furthest. See {Further}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Far , a. [OE. fer, feor, AS. feor; akin to OS. fer, D. ver, OHG. ferro, adv., G. fern, a., Icel. fjarri, Dan. fjirn, Sw. fjerran, adv., Goth. fa[=i]rra, adv., Gr. ????? beyond, Skr. paras, adv., far, and prob. to L. per through, and E. prefix for-, as in forgive, and also to fare. Cf" {
-      cross-reference type="related term" target="Farther"
+  
+  etymology "[For farrer, OE. ferrer, compar. of far; confused with further. Cf. Farthest.]"
+  pronunciation respelling="(fär′thẽr)" language="en" script="Latn"
+  pronunciation respelling="(-thĕst)" language="en" script="Latn"
+  pronunciation respelling="Far′ther " language="en" script="Latn"
+  pronunciation respelling="Far′ther" language="en" script="Latn"
+  pronunciation respelling="Far′ther" language="en" script="Latn"
+  
+  part-of-speech pos="superlative" {
+    
+    sense definition="More remote; more distant than something else." {
     }
-
+    
+    sense definition="Tending to a greater distance; beyond a certain point; additional; further." {
+      
+      example sentence="Before our farther way the fates allow." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Let me add a farther Truth." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Some farther change awaits us." {
+        citation source="MIlton."
+      }
+    }
   }
-
-  phrase key="Farthest" {
-    definition "Distant in any direction; not near; remote; mutually separated by a wide space or extent. They said, . . . We be come from a far country. --Josh. ix. 6. The nations far and near contend in choice. --Dryden"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="At or to a greater distance; more remotely; beyond; as, let us rest with what we have, without looking farther." {
+    }
+    
+    sense definition="Moreover; by way of progress in treating a subject; as, farther, let us consider the probable event." {
+      
+      example sentence="It will be dangerous to go on. No farther !" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="By far" {
-    definition "by much; by a great difference"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To help onward. [R.] See Further." {
+    }
   }
-
-  phrase key="Far between" {
-    definition "More remote; more distant than something else"
-  }
-
-  phrase key="No farther" {
-    definition "(used elliptically for) go no farther; say no more, etc. It will be dangerous to go on. No farther ! --Shak. Farther \\Far\"ther\\, v. t. To help onward. See"
-  }
-
 }

@@ -1,27 +1,137 @@
 dictionary-entry headword="Ward" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. weard, fem., guard, weard, masc., keeper, guard; akin to OS. ward a watcher, warden, G. wart, OHG. wart, Icel. vörðr a warden, a watch, Goth. -wards in daúrawards a doorkeeper, and E. wary; cf. OF. warde guard, from the German. See Ware, adjective, Wary, and cf. Guard, Wraith.]"
+  
   part-of-speech pos="noun" {
-    sense definition="To be vigilant; to keep guard" {
+    
+    sense definition="One who, or that which, guards; garrison; defender; protector; means of guarding; defense; protection." {
+      
+      example sentence="For the best ward of mine honor." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+The assieged castle’s ward
+ Their steadfast stands did mightily maintain.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+For want of other ward,
+ He lifted up his hand, his front to guard.
+""" {
+        citation source="Dryden."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To act on the defensive with a weapon. She redoubling her blows drove the stranger to no other shift than to ward and go back. --Sir P. Sidney. Ward \\Ward\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Warded"
+    
+    sense definition="The state of being under guard or guardianship; confinement under guard; the condition of a child under a guardian; custody." {
+      
+      example sentence="And he put them in ward in the house of the captain of the guard." {
+        citation source="Gen. xl. 3."
+      }
+      
+      example sentence="I must attend his majesty's command, to whom I am now in ward." {
+        citation source="Shak."
+      }
+      
+      example sentence="It is also inconvenient, in Ireland, that the wards and marriages of gentlemen's children should be in the disposal of any of those lords." {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="A guarding or defensive motion or position, as in fencing; guard." {
+    }
+    
+    sense definition="One who, or that which, is guarded." {
+    }
+    
+    sense definition="A minor or person under the care of a guardian; as, a ward in chancery." {
+    }
+    
+    sense definition="A division of a county." {
+    }
+    
+    sense definition="A division, district, or quarter of a town or city." {
+      
+      example sentence="""
+Throughout the trembling city placed a guard,
+ Dealing an equal share to every ward.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A division of a forest." {
+    }
+    
+    sense definition="A division of a hospital; as, a fever ward." {
+    }
+    
+    sense definition="A projecting ridge of metal in the interior of a lock, to prevent the use of any key which has not a corresponding notch for passing it." {
+    }
+    
+    sense definition="A notch or slit in a key corresponding to a ridge in the lock which it fits; a ward notch." {
+      
+      example sentence="The lock is made . . . more secure by attaching wards to the front, as well as to the back, plate of the lock, in which case the key must be furnished with corresponding notches." {
+        citation source="Tomlinson."
+      }
+      
+      label type="domain" value="O. Eng. Law"
+    }
   }
-
-  phrase key="Warding" {
-    definition "] rda to guard, to watch; cf. OF. warder, of German origin. See , n., and cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To keep in safety; to watch; to guard; formerly, in a specific sense, to guard during the day time." {
+      
+      example sentence="""
+Whose gates he found fast shut, no living wight
+ To ward the same.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To defend; to protect." {
+      
+      example sentence="""
+Tell him it was a hand that warded him
+ From thousand dangers.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To defend by walls, fortifications, etc." {
+    }
+    
+    sense definition="To fend off; to repel; to turn aside, as anything mischievous that approaches; – usually followed by off." {
+      
+      example sentence="Now wards a felling blow, now strikes again." {
+        citation source="Daniel."
+      }
+      
+      example sentence="The pointed javelin warded off his rage." {
+        citation source="Addison."
+      }
+      
+      example sentence="It instructs the scholar in the various methods of warding off the force of objections." {
+        citation source="I. Watts."
+      }
+    }
   }
-
-  phrase key="Guard" {
-    definition "To keep in safety; to watch; to guard; formerly, in a specific sense, to guard during the day time. Whose gates he found fast shut, no living wight To ward the same. --Spenser"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be vigilant; to keep guard." {
+    }
+    
+    sense definition="To act on the defensive with a weapon." {
+      
+      example sentence="She redoubling her blows drove the stranger to no other shift than to ward and go back." {
+        citation source="Sir P. Sidney."
+      }
+    }
   }
-
-  phrase key="Wraith" {
-    definition "The act of guarding; watch; guard; guardianship; specifically, a guarding during the day. See the Note under , n., 1. Still, when she slept, he kept both watch and ward. --Spenser"
-  }
-
 }

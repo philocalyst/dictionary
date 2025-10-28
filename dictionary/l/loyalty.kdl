@@ -1,18 +1,23 @@
 dictionary-entry headword="Loyalty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Loy\"al*ty" region="General American"
-
-  etymology "Cf. F. loyaut['e"
-
+  
+  etymology "[Cf. F. loyauté. See Loyal, and cf. Legality.]"
+  pronunciation respelling="Loy′al-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Loyalty , n. . See , and cf" {
-      cross-reference type="related term" target="Loyal"
+    
+    sense definition="The state or quality of being loyal; fidelity to a superior, or to duty, love, etc." {
+      
+      example sentence="He had such loyalty to the king as the law required." {
+        citation source="Clarendon."
+      }
+      
+      example sentence="""
+Not withstanding all the subtle bait
+ With which those Amazons his love still craved,
+ To his one love his loyalty he saved.
+""" {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="Legality" {
-    definition "] The state or quality of being loyal; fidelity to a superior, or to duty, love, etc. He had such loyalty to the king as the law required. --Clarendon. Not withstanding all the subtle bait With which those Amazons his love still craved, To his one love his loyalty he saved. --Spenser. Note: --Trench. Syn: Allegiance; fealty. See"
-    example "Loyalty . . . expresses, properly, that fidelity which one owes according to law, and does not necessarily include that attachment to the royal person, which, happily, we in England have been able further to throw into the word."
-  }
-
 }

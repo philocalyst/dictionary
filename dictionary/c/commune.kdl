@@ -1,32 +1,57 @@
 dictionary-entry headword="Commune" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*mune\"" region="General American"
-
-  etymology "imp. & p. p. {Communed}; p. pr. & vb. n. {Communing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Commune , v. i. [OF. communier, fr. L. communicare to communicate, fr. communis common. See , and cf" {
-      cross-reference type="related term" target="Common"
+  
+  etymology "[OF. communier, fr. L. communicare to communicate, fr. communis common. See Common, and cf. Communicate.]"
+  pronunciation respelling="(kŏm-mūn′)" language="en" script="Latn"
+  pronunciation respelling="(kŏm-mūnd′)" language="en" script="Latn"
+  pronunciation respelling="(kŏm′mūn)" language="en" script="Latn"
+  pronunciation respelling="(kŏm′mūn)" language="en" script="Latn"
+  pronunciation respelling="Com-mune′ " language="en" script="Latn"
+  pronunciation respelling="Com′mune " language="en" script="Latn"
+  pronunciation respelling="Com′mune " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To converse together with sympathy and confidence; to interchange sentiments or feelings; to take counsel." {
+      
+      example sentence="""
+I would commune with you of such things
+ That want no ear but yours.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To receive the communion; to partake of the Eucharist or Lord’s supper." {
+      
+      example sentence="To commune under both kinds." {
+        citation source="Bp. Burnet."
+      }
+    }
   }
-
-  phrase key="Communicate" {
-    definition "To converse together with sympathy and confidence; to interchange sentiments or feelings; to take counsel. I would commune with you of such things That want no ear but yours. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Communion; sympathetic intercourse or conversation between friends." {
+      
+      example sentence="For days of happy commune dead." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="To commune with one's self" {
-    definition "The commonalty; the common people. [Obs.] --Chaucer. In this struggle -- to use the technical words of the time -- of the , the general mass of the inhabitants, against the or few. --J. R. Green"
-    example "commune"
-    example "prudhommes"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The commonalty; the common people." {
+      
+      example sentence="In this struggle – to use the technical words of the time – of the “commune”, the general mass of the inhabitants, against the “prudhommes” or “wiser” few." {
+        citation source="J. R. Green."
+      }
+    }
+    
+    sense definition="A small territorial district in France under the government of a mayor and municipal council; also, the inhabitants, or the government, of such a district. See Arrondissement." {
+    }
+    
+    sense definition="Absolute municipal self-government." {
+    }
   }
-
-  phrase key="Arrondissement" {
-    definition "Absolute municipal self-government"
-  }
-
-  phrase key="The Commune of Paris" {
-    definition "or The government established in Paris (1792-94) by a usurpation of supreme power on the part of representatives chosen by the communes; the period of its continuance is known as the (b) The revolutionary government, modeled on the commune of 1792, which the communists, so called, attempted to establish in 1871"
-    example "Reign of Terror."
-  }
-
 }

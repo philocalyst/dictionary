@@ -1,13 +1,25 @@
 dictionary-entry headword="Brooch" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="An ornament, in various forms, with a tongue, pin, or loop for attaching it to a garment; now worn at the breast by women; a breastpin. Formerly worn by men on the hat. Honor 's a good brooch to wear in a man's hat. --B. Jonson" {
+  
+  etymology "[See Broach, noun]"
+  pronunciation respelling="(brōch; 277)" language="en" script="Latn"
+  pronunciation respelling="(brōcht)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An ornament, in various forms, with a tongue, pin, or loop for attaching it to a garment; now worn at the breast by women; a breastpin. Formerly worn by men on the hat." {
+      
+      example sentence="Honor ’s a good brooch to wear in a man's hat." {
+        citation source="B. Jonson."
+      }
     }
-
-    sense definition="A painting all of one color, as a sepia painting, or an India painting. Brooch \\Brooch\\, v. t. [imp. & p. p. (br[=o]cht).] To adorn as with a brooch. [R.]" {
-      label type="domain" value="Paint"
-      cross-reference type="related term" target="Brooched"
+    
+    sense definition="A painting all of one color, as a sepia painting, or an India painting." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To adorn as with a brooch." {
+    }
+  }
 }

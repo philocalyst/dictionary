@@ -1,12 +1,30 @@
 dictionary-entry headword="Itinerant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="I*tin\"er*ant" region="General American"
-
-  etymology "LL. itinerans, -antis, p. pr. of itinerare to make a journey, fr. L. iter, itineris, a walk, way, journey. See {Errant}, {Issue}."
-
+  
+  etymology "[LL. itinerans, -antis, p. pr. of itinerare to make a journey, fr. L. iter, itineris, a walk, way, journey. See Errant, Issue.]"
+  pronunciation respelling="(ī̍-tĭn′ẽr-ant)" language="en" script="Latn"
+  pronunciation respelling="I-tin′er-ant " language="en" script="Latn"
+  pronunciation respelling="I-tin′er-ant" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Itinerant , a. Passing or traveling about a country; going or preaching on a circuit; wandering; not settled; as, an itinerant preacher; an itinerant peddler. The king's own courts were then itinerant, being kept in the king's palace, and removing with his household in those royal progresses which he continually made. --Blackstone. Itinerant \\I*tin\"er*ant\\, a. One who travels from place to place, particularly a preacher; one who is unsettled. Glad to turn itinerant, To stroll and teach from town to town. --Hudibras" {
+    
+    sense definition="Passing or traveling about a country; going or preaching on a circuit; wandering; not settled; as, an itinerant preacher; an itinerant peddler." {
+      
+      example sentence="The king’s own courts were then itinerant, being kept in the king's palace, and removing with his household in those royal progresses which he continually made." {
+        citation source="Blackstone."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="One who travels from place to place, particularly a preacher; one who is unsettled." {
+      
+      example sentence="""
+Glad to turn itinerant,
+ To stroll and teach from town to town.
+""" {
+        citation source="Hudibras."
+      }
+    }
+  }
 }

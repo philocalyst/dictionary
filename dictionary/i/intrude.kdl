@@ -1,22 +1,39 @@
 dictionary-entry headword="Intrude" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*trude\"" region="General American"
-
-  etymology "L. intrudere, intrusum; pref. in- in + trudere to thrust, akin to E. threat. See {Threat}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To thrust or force (something) in or upon; especially, to force (one's self) in without leave or welcome; as, to intrude one's presence into a conference; to intrude one's opinions upon another" {
+  
+  etymology "[L. intrudere, intrusum; pref. in- in + trudere to thrust, akin to E. threat. See Threat.]"
+  pronunciation respelling="In-trude′" language="en" script="Latn"
+  pronunciation respelling="In-trude′" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To thrust one’s self in; to come or go in without invitation, permission, or welcome; to encroach; to trespass; as, to intrude on families at unseasonable hours; to intrude on the lands of another." {
+      
+      example sentence="""
+Thy wit wants edge
+ And manners, to intrude where I am graced.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Some thoughts rise and intrude upon us, while we shun them; others fly from us, when we would hold them." {
+        citation source="I. Watts."
+      }
     }
-
-    sense definition="The cause to enter or force a way, as into the crevices of rocks. Syn: To obtrude; encroach; infringe; intrench; trespass. See" {
-      label type="domain" value="Geol"
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To enter by force; to invade. [Obs.] Why should the worm intrude the maiden bud? --Shak" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To thrust or force (something) in or upon; especially, to force (one's self) in without leave or welcome; as, to intrude one's presence into a conference; to intrude one's opinions upon another." {
     }
-
+    
+    sense definition="To enter by force; to invade." {
+      
+      example sentence="Why should the worm intrude the maiden bud?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The cause to enter or force a way, as into the crevices of rocks." {
+    }
   }
-
 }

@@ -1,21 +1,71 @@
 dictionary-entry headword="Fry" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. fri, fry, seed, descendants, cf. OF. froye spawning, spawn of. fishes, little fishes, fr. L. fricare tosub (see {Friction}), but cf. also Icel. fr[ae"
-
+  
+  etymology "[OE. frien, F. frire, fr. L. frigere to roast, parch, fry, cf. Gr. �, Skr. bhrajj. Cf. Fritter.]"
+  pronunciation respelling="(frī)" language="en" script="Latn"
+  pronunciation respelling="(frīd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cook in a pan or on a griddle (esp. with the use of fat, butter, or olive oil) by heating over a fire; to cook in boiling lard or fat; as, to fry fish; to fry doughnuts." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To undergo the process of frying; to be subject to the action of heat in a frying pan, or on a griddle, or in a kettle of hot fat." {
+    }
+    
+    sense definition="To simmer; to boil." {
+      
+      example sentence="With crackling flames a caldron fries." {
+        citation source="Dryden"
+      }
+      
+      example sentence="The frothy billows fry."
+    }
+    
+    sense definition="To undergo or cause a disturbing action accompanied with a sensation of heat." {
+      
+      example sentence="To keep the oil from frying in the stomach." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To be agitated; to be greatly moved." {
+      
+      example sentence="What kindling motions in their breasts do fry." {
+        citation source="Fairfax."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) The young of any fish" {
+    
+    sense definition="A dish of anything fried." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A swarm or crowd, especially of little fishes; young or small things in general. The fry of children young. --Spenser. To sever . . . the good fish from the other fry. --Milton. We have burned two frigates, and a hundred and twenty small fry. --Walpole. Fry \\Fry\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Fried"
+    
+    sense definition="A state of excitement; as, to be in a fry." {
     }
-
   }
-
-  phrase key="Frying" {
-    definition "To undergo the process of frying; to be subject to the action of heat in a frying pan, or on a griddle, or in a kettle of hot fat"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The young of any fish." {
+    }
+    
+    sense definition="A swarm or crowd, especially of little fishes; young or small things in general." {
+      
+      example sentence="The fry of children young." {
+        citation source="Spenser."
+      }
+      
+      example sentence="To sever . . . the good fish from the other fry." {
+        citation source="Milton."
+      }
+      
+      example sentence="We have burned two frigates, and a hundred and twenty small fry." {
+        citation source="Walpole."
+      }
+    }
   }
-
 }

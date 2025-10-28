@@ -1,30 +1,34 @@
 dictionary-entry headword="Mushroom" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mush\"room" region="General American"
-
+  
+  etymology "[OE. muscheron, OF. mouscheron, F. mousseron; perhaps fr. mousse moss, of German origin. See Moss.]"
+  pronunciation respelling="Mush′room" language="en" script="Latn"
+  pronunciation respelling="Mush′room" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Mushroom , n. [OE. muscheron, OF. mouscheron, F. mousseron; perhaps fr. mousse moss, of German origin. See" {
+    
+    sense definition="An edible fungus (Agaricus campestris), having a white stalk which bears a convex or oven flattish expanded portion called the pileus. This is whitish and silky or somewhat scaly above, and bears on the under side radiating gills which are at first flesh-colored, but gradually become brown. The plant grows in rich pastures and is proverbial for rapidity of growth and shortness of duration. It has a pleasant smell, and is largely used as food. It is also cultivated from spawn." {
     }
-
+    
+    sense definition="Any large fungus developing a visible fruiting body with a stem and cap, usu. of the basidiomycetes;" {
+    }
+    
+    sense definition="one of the genus Agaricus; a toadstool. Several species are edible; but many are very poisonous. The term mushroom is used most often for edible varieties, the poisonous ones being termed toadstools or other names. But this distinction is often ignored." {
+    }
+    
+    sense definition="One who rises suddenly from a low condition in life; an upstart." {
+    }
   }
-
-  phrase key="Moss" {
-    definition "An edible fungus (), having a white stalk which bears a convex or oven flattish expanded portion called the pileus. This is whitish and silky or somewhat scaly above, and bears on the under side radiating gills which are at first flesh-colored, but gradually become brown. The plant grows in rich pastures and is proverbial for rapidity of growth and shortness of duration. It has a pleasant smell, and is largely used as food. It is also cultivated from spawn. (b) Any large fungus, especially one of the genus"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to mushrooms; as, mushroom catchup." {
+    }
+    
+    sense definition="Resembling mushrooms in rapidity of growth and shortness of duration; short-lived; ephemerial; as, mushroom cities." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Agaricus" {
-    definition "Of or pertaining to mushrooms; as, mushroom catchup"
-  }
-
-  phrase key="Mushroom anchor" {
-    definition "an anchor shaped like a mushroom, capable of grasping the ground in whatever way it falls"
-  }
-
-  phrase key="Mushroom coral" {
-    definition "any coral of the genus Fungia. See"
-  }
-
-  phrase key="Mushroom spawn" {
-    definition "the mycelium, or primary filamentous growth, of the mushroom; also, cakes of earth and manure containing this growth, which are used for propagation of the mushroom"
-  }
-
 }

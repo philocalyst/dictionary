@@ -1,26 +1,43 @@
 dictionary-entry headword="Homely" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Home\"ly" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="Belonging to, or having the characteristics of, home; domestic; familiar; intimate. [Archaic] With all these men I was right homely, and communed with, them long and oft. --Foxe. Their homely joys, and destiny obscure. --Gray" {
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Plain; unpretending; rude in appearance; unpolished; as, a homely garment; a homely house; homely fare; homely manners. Now Strephon daily entertains His Chloe in the homeliest strains. --Pope" {
-    }
-
-  }
-
+  
+  etymology "[From Home, noun]"
+  pronunciation respelling="Home′ly" language="en" script="Latn"
+  pronunciation respelling="Home′ly" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Of plain or coarse features; uncomely; -- contrary to" {
+    
+    sense definition="Belonging to, or having the characteristics of, home; domestic; familiar; intimate." {
+      
+      example sentence="With all these men I was right homely, and communed with, them long and oft." {
+        citation source="Foxe."
+      }
+      
+      example sentence="Their homely joys, and destiny obscure." {
+        citation source="Gray."
+      }
     }
-
+    
+    sense definition="Plain; unpretending; rude in appearance; unpolished; as, a homely garment; a homely house; homely fare; homely manners." {
+      
+      example sentence="""
+Now Strephon daily entertains
+ His Chloe in the homeliest strains.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Of plain or coarse features; uncomely; ugly; – usually used of people, especially women; – contrary to handsome." {
+      
+      example sentence="None so homely but loves a looking-glass." {
+        citation source="South."
+      }
+    }
   }
-
-  phrase key="handsome" {
-    definition "None so homely but loves a looking-glass. --South"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Plainly; rudely; coarsely; as, homely dressed." {
+    }
   }
-
 }

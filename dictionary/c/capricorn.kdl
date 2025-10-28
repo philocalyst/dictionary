@@ -1,25 +1,20 @@
 dictionary-entry headword="Capricorn" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cap\"ri*corn" region="General American"
-
-  etymology "L. capricornus; caper goat + cornu horn: cf. F. capricorne."
-
+  
+  etymology "[L. capricornus; caper goat + cornu horn: cf. F. capricorne.]"
+  pronunciation respelling="Cap′ri-corn" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The tenth sign of zodiac, into which the sun enters at the winter solstice, about December 21. See" {
-      label type="domain" value="Astron"
+    
+    sense definition="The tenth sign of zodiac, into which the sun enters at the winter solstice, about December 21. See Tropic." {
+      
+      example sentence="The sun was entered into Capricorn." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="A southern constellation, represented on ancient monuments by the figure of a goat, or a figure with its fore part like a fish." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Tropic" {
-    definition "A southern constellation, represented on ancient monuments by the figure of a goat, or a figure with its fore part like a fish"
-  }
-
-  phrase key="Capricorn beetle" {
-    definition "any beetle of the family"
-  }
-
-  phrase key="Carambucid[ae]" {
-    definition "one of the long-horned beetles. The larv usually bore into the wood or bark of trees and shrubs and are often destructive. See"
-  }
-
 }

@@ -1,19 +1,48 @@
 dictionary-entry headword="Young" language="en" script="Latn" is-multiword-expression=false {
-  etymology "The egg"
-
-  part-of-speech pos="noun" {
-    sense definition="Young , n. The offspring of animals, either a single animal or offspring collectively. bursting with kindly rupture, forth disclosed Their callow young. --Milton" {
+  
+  etymology "[OE. yung, yong, ȝong, ȝung, AS. geong; akin to OFries. iung, iong, D. joing, OS., OHG., & G. jung, Icel. ungr, Sw. & Dan. ung, Goth. juggs, Lith. jaunas, Russ. iunuii, L. juvencus, juvenis, Skr. juvaça, juvan. √281. Cf. Junior, Juniper, Juvenile, Younker, Youth.]"
+  pronunciation respelling="(yŭng)" language="en" script="Latn"
+  pronunciation respelling="(yŭṉ′gẽr)" language="en" script="Latn"
+  pronunciation respelling="(-gĕst)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Not long born; still in the first part of life; not yet arrived at adolescence, maturity, or age; not old; juvenile; – said of animals; as, a young child; a young man; a young fawn." {
+      
+      example sentence="For he so young and tender was of age." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="“Whom the gods love, die young,” has been too long carelessly said; . . . whom the gods love, live young forever." {
+        citation source="Mrs. H. H. Jackson."
+      }
     }
-
+    
+    sense definition="Being in the first part, pr period, of growth; as, a young plant; a young tree." {
+      
+      example sentence="While the fears of the people were young." {
+        citation source="De Foe."
+      }
+    }
+    
+    sense definition="Having little experience; inexperienced; unpracticed; ignorant; weak." {
+      
+      example sentence="Come, come, elder brother, you are too young in this." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="With young" {
-    definition "with child; pregnant. Young \\Young\\ (yng), a. [Compar. (y[u^][ng]\"g[~e]r); superl. (-g[e^]st).] [OE. yung, yong, [yogh]ong, [yogh]ung, AS. geong; akin to OFries. iung, iong, D. joing, OS., OHG., & G. jung, Icel. ungr, Sw. & Dan. ung, Goth. juggs, Lith. jaunas, Russ. iunuii, L. juvencus, juvenis, Skr. juva[,c]a, juvan. [root]281. Cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The offspring of animals, either a single animal or offspring collectively." {
+      
+      example sentence="""
+[The egg] bursting with kindly rupture, forth disclosed
+ Their callow young.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Junior" {
-    definition "Not long born; still in the first part of life; not yet arrived at adolescence, maturity, or age; not old; juvenile; -- said of animals; as, a young child; a young man; a young fawn. For he so young and tender was of age. --Chaucer. has been too long carelessly said; . . . whom the gods love, live young forever. --Mrs. H. H. Jackson"
-    example "Whom the gods love, die young,"
-  }
-
 }

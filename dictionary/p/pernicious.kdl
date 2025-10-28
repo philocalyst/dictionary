@@ -1,21 +1,29 @@
 dictionary-entry headword="Pernicious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Per*ni\"cious" region="General American"
-
-  etymology "L. pernix, -icis."
-
+  
+  etymology "[L. pernix, -icis.]"
+  pronunciation respelling="Per-ni′cious" language="en" script="Latn"
+  pronunciation respelling="Per-ni′cious" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Pernicious , a. Quick; swift (to burn). [R.] --Milton. Pernicious \\Per*ni\"cious\\, a. [L. perniciosus, from pernicies destruction, from pernecare to kill or slay outright; per + necare to kill, slay: cf. F. pernicieux. Cf" {
-      cross-reference type="related term" target="Nuisance"
+    
+    sense definition="Quick; swift (to burn)." {
     }
-
   }
-
-  phrase key="Necromancy" {
-    definition "] Having the quality of injuring or killing; destructive; very mischievous; baleful; malicious; wicked. Let this pernicious hour Stand aye accursed in the calendar. --Shak. Pernicious to his health. --Prescott. Syn: Destructive; ruinous; deadly; noxious; injurious; baneful; deleterious; hurtful; mischievous. --"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Having the quality of injuring or killing; destructive; very mischievous; baleful; malicious; wicked." {
+      
+      example sentence="""
+Let this pernicious hour
+ Stand aye accursed in the calendar.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Pernicious to his health." {
+        citation source="Prescott."
+      }
+    }
   }
-
-  phrase key="Per*ni\"cious*ly" {
-    definition "adv., -- , n"
-  }
-
 }

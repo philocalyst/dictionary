@@ -1,42 +1,55 @@
 dictionary-entry headword="Pound" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. pounen, AS. punian to bruise. Cf. Pun a play on words.]"
+  pronunciation respelling="(pound)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strike repeatedly with some heavy instrument; to beat." {
+      
+      example sentence="With cruel blows she pounds her blubbered cheeks." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To comminute and pulverize by beating; to bruise or break into fine particles with a pestle or other heavy instrument; as, to pound spice or salt." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To strike heavy blows; to beat." {
+    }
+    
+    sense definition="To make a jarring noise, as in running; as, the engine pounds." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To strike heavy blows; to beat" {
+    
+    sense definition="An inclosure, maintained by public authority, in which cattle or other animals are confined when taken in trespassing, or when going at large in violation of law; a pinfold." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To make a jarring noise, as in running; as, the engine pounds. Pound \\Pound\\, n. [AS. pund an inclosure: cf. forpyndan to turn away, or to repress, also Icel. pynda to extort, torment, Ir. pont, pond, pound. Cf. , , to inclose" {
-      label type="domain" value="Mach"
-      cross-reference type="related term" target="Pinder"
-      cross-reference type="related term" target="Pinfold"
-      cross-reference type="related term" target="Pin"
+    
+    sense definition="A level stretch in a canal between locks." {
     }
-
+    
+    sense definition="A kind of net, having a large inclosure with a narrow entrance into which fish are directed by wings spreading outward." {
+    }
   }
-
-  phrase key="Pond" {
-    definition "An inclosure, maintained by public authority, in which cattle or other animals are confined when taken in trespassing, or when going at large in violation of law; a pinfold. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To confine in, or as in, a pound; to impound." {
+    }
   }
-
-  phrase key="Pound covert" {
-    definition "a pound that is close or covered over, as a shed"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A certain specified measure of mass or weight; especially, a legal standard consisting of an established number of ounces." {
+    }
+    
+    sense definition="A British denomination of money of account, equivalent to twenty shillings sterling, and equal in value to about $4.86 in 1900 and $1.50 in 2002. The modern pound coin was introduced in 1983. Formerly there was a gold sovereign of the same value." {
+    }
   }
-
-  phrase key="Pound overt" {
-    definition "a pound that is open overhead. Pound \\Pound\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Pounding" {
-    definition "To strike repeatedly with some heavy instrument; to beat. With cruel blows she pounds her blubbered cheeks. --Dryden"
-  }
-
-  phrase key="Pounds" {
-    definition "A certain specified weight; especially, a legal standard consisting of an established number of ounces. Note: The pound in general use in the United States and in England is the pound avoirdupois, which is divided into sixteen ounces, and contains 7,000 grains. The pound troy is divided into twelve ounces, and contains 5,760 grains. 144 pounds avoirdupois are equal to 175 pounds troy weight. See , and"
-  }
-
-  phrase key="Pounds" {
-    definition "A certain specified weight; especially, a legal standard consisting of an established number of ounces. Note: The pound in general use in the United States and in England is the pound avoirdupois, which is divided into sixteen ounces, and contains 7,000 grains. The pound troy is divided into twelve ounces, and contains 5,760 grains. 144 pounds avoirdupois are equal to 175 pounds troy weight. See , and"
-  }
-
 }

@@ -1,17 +1,25 @@
 dictionary-entry headword="Soothfast" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sooth\"fast`" region="General American"
-
-  etymology "Sooth + fast, that is, fast or firm with respect to truth."
-
+  
+  etymology "[Sooth + fast, that is, fast or firm with respect to truth.]"
+  pronunciation respelling="Sooth′fastˊ" language="en" script="Latn"
+  pronunciation respelling="Sooth′fastˊ" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Soothfast , a. Firmly fixed in, or founded upon, the thruth; true; genuine; real; also, truthful; faithful. [Archaic] --" {
+    
+    sense definition="Firmly fixed in, or founded upon, the thruth; true; genuine; real; also, truthful; faithful." {
     }
-
   }
-
-  phrase key="Sooth\"fast`ness" {
-    definition "n. --Chaucer. Why do not you . . . bear leal and soothfast evidence in her behalf, as ye may with a clear conscience! --Sir W. Scott. Soothfast \\Sooth\"fast`\\, adv. Soothly; really; in fact. [Archaic] I care not if the pomps you show Be what they soothfast appear. --Emerson"
-    example "In very soothfastness."
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Soothly; really; in fact." {
+      
+      example sentence="""
+I care not if the pomps you show
+ Be what they soothfast appear.
+""" {
+        citation source="Emerson."
+      }
+    }
   }
-
 }

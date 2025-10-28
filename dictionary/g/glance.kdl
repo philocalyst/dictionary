@@ -1,41 +1,103 @@
 dictionary-entry headword="Glance" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="To shoot or dart suddenly or obliquely; to cast for a moment; as, to glance the eye" {
+  
+  etymology "[Akin to D. glans luster, brightness, G. glanz, Sw. glans, D. glands brightness, glimpse. Cf. Gleen, Glint, Glitter, and Glance a mineral.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sudden flash of light or splendor." {
+      
+      example sentence="Swift as the lightning glance." {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To hint at; to touch lightly or briefly. In company I often glanced it. --Shak. Glance \\Glance\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Glanced"
+    
+    sense definition="A quick cast of the eyes; a quick or a casual look; a swift survey; a glimpse." {
+      
+      example sentence="Dart not scornful glances from those eyes." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="An incidental or passing thought or allusion." {
+      
+      example sentence="How fleet is a glance of the mind." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="A name given to some sulphides, mostly dark-colored, which have a brilliant metallic luster, as the sulphide of copper, called copper glance." {
+    }
   }
-
-  phrase key="Glancing" {
-    definition "To shoot or emit a flash of light; to shine; to flash. From art, from nature, from the schools, Let random influences glance, Like light in many a shivered lance, That breaks about the dappled pools. --Tennyson"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shoot or emit a flash of light; to shine; to flash." {
+      
+      example sentence="""
+From art, from nature, from the schools,
+ Let random influences glance,
+ Like light in many a shivered lance,
+ That breaks about the dappled pools.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To strike and fly off in an oblique direction; to dart aside. ”Your arrow hath glanced”." {
+      
+      example sentence="""
+On me the curse aslope
+ Glanced on the ground.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To look with a sudden, rapid cast of the eye; to snatch a momentary or hasty view." {
+      
+      example sentence="""
+The poet's eye, in a fine frenzy rolling,
+ Doth glance from heaven to earth, from earth to heaven.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To make an incidental or passing reflection; to allude; to hint; – often with at." {
+      
+      example sentence="""
+Wherein obscurely
+ Caesar's ambition shall be glanced at.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="He glanced at a certain reverend doctor." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To move quickly, appearing and disappearing rapidly; to be visible only for an instant at a time; to move interruptedly; to twinkle." {
+      
+      example sentence="""
+And all along the forum and up the sacred seat,
+ His vulture eye pursued the trip of those small glancing feet.
+""" {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Glint" {
-    definition "A sudden flash of light or splendor. Swift as the lightning glance. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To shoot or dart suddenly or obliquely; to cast for a moment; as, to glance the eye." {
+    }
+    
+    sense definition="To hint at; to touch lightly or briefly." {
+      
+      example sentence="In company I often glanced it." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Glance coal" {
-    definition "anthracite; a mineral composed chiefly of carbon"
-  }
-
-  phrase key="Glance cobalt" {
-    definition "cobaltite, or gray cobalt"
-  }
-
-  phrase key="Glance copper" {
-    definition "chalcocite"
-  }
-
-  phrase key="Glance wood" {
-    definition "a hard wood grown in Cuba, and used for gauging instruments, carpenters' rules, etc. --McElrath"
-  }
-
 }

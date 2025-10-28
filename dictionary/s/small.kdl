@@ -1,37 +1,63 @@
 dictionary-entry headword="Small" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="interjection" {
-    sense definition="In or to small extent, quantity, or degree; little; slightly. --Chaucer. --Shak" {
-      example "I wept but small."
-      example "It small avails my mood."
+  
+  etymology "[OE. small, AS. smael; akin to D. smal narrow, OS. & OHG. smal small, G. schmal narrow, Dan. & Sw. smal, Goth. smals small, Icel. smali small cattle, sheep, or goats; cf. Gr. μῆλον a sheep or goat.]"
+  pronunciation respelling="(sma̤l)" language="en" script="Latn"
+  pronunciation respelling="(sma̤l′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having little size, compared with other things of the same kind; little in quantity or degree; diminutive; not large or extended in dimension; not great; not much; inconsiderable; as, a small man; a small river." {
+      
+      example sentence="""
+To compare
+ Great things with small.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Being of slight consequence; feeble in influence or importance; unimportant; trivial; insignificant; as, a small fault; a small business." {
+    }
+    
+    sense definition="Envincing little worth or ability; not large-minded; – sometimes, in reproach, paltry; mean." {
+      
+      example sentence="A true delineation of the smallest man is capable of interesting the greatest man." {
+        citation source="Carlyle."
+      }
+    }
+    
+    sense definition="Not prolonged in duration; not extended in time; short; as, after a small space." {
+    }
+    
+    sense definition="Weak; slender; fine; gentle; soft; not loud." {
+    }
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In or to small extent, quantity, or degree; little; slightly." {
+    }
+    
+    sense definition="Not loudly; faintly; timidly." {
+      
+      example sentence="You may speak as small as you will." {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Not loudly; faintly; timidly. [Obs. or Humorous] You may speak as small as you will. --Shak. Small \\Small\\, n" {
+    
+    sense definition="The small or slender part of a thing; as, the small of the leg or of the back." {
     }
-
-    sense definition="pl. Smallclothes. [Colloq.] --Hood. Dickens" {
+    
+    sense definition="Smallclothes." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The small or slender part of a thing; as, the small of the leg or of the back" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make little or less." {
     }
-
-    sense definition="pl. Same as . See under , a. Small \\Small\\, v. t. To make little or less. [Obs.] Small \\Small\\ (sm[add]l), a. [Compar. ; superl" {
-      cross-reference type="related term" target="Little go"
-      cross-reference type="related term" target="Little"
-      cross-reference type="related term" target="Smaller"
-    }
-
   }
-
-  phrase key="Smallest" {
-    definition "Having little size, compared with other things of the same kind; little in quantity or degree; diminutive; not large or extended in dimension; not great; not much; inconsiderable; as, a small man; a small river. To compare Great things with small. --Milton"
-  }
-
 }

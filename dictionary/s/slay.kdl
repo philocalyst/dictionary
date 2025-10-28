@@ -1,18 +1,22 @@
 dictionary-entry headword="Slay" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Slay , v. t. [imp. ; p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Slew"
-      cross-reference type="related term" target="Slain"
+  
+  etymology "[OE. slan, sl�n, sleen, slee, AS. sleán to strike, beat, slay; akin to OFries. slā, D. slaan, OS. & OHG. slahan, G. schlagen, Icel. slā, Dan. slaae, Sw. sl�, Goth. slahan; perhaps akin to L. lacerare to tear to pieces, Gr. ����, E. lacerate. Cf. Slaughter, Sledge a hammer, Sley.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To put to death with a weapon, or by violence; hence, to kill; to put an end to; to destroy." {
+      
+      example sentence="With this sword then will I slay you both." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="I will slay the last of them with the sword." {
+        citation source="Amos ix. 1."
+      }
+      
+      example sentence="I’ll slay more gazers than the basilisk." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Slaying" {
-    definition "] n to strike, beat, slay; akin to OFries. sl[=a], D. slaan, OS. & OHG. slahan, G. schlagen, Icel. sl[=a], Dan. slaae, Sw. sl?, Goth. slahan; perhaps akin to L. lacerare to tear to pieces, Gr. ????, E. lacerate. Cf. , a hammer"
-  }
-
-  phrase key="Sley" {
-    definition "I'll slay more gazers than the basilisk. --Shak. Syn: To kill; murder; slaughter; butcher"
-  }
-
 }

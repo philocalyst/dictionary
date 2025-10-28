@@ -1,29 +1,68 @@
 dictionary-entry headword="Ceremony" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cer\"e*mo*ny" region="General American"
-
-  etymology "F. c['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="Ar act or series of acts, often of a symbolical character, prescribed by law, custom, or authority, in the conduct of important matters, as in the performance of religious duties, the transaction of affairs of state, and the celebration of notable events; as, the ceremony of crowning a sovereign; the ceremonies observed in consecrating a church; marriage and baptismal ceremonies. According to all the rites of it, and according to all the ceremonies thereof shall ye keep it [the Passover]. --Numb. ix. 3 Bring her up the high altar, that she may The sacred ceremonies there partake. --Spenser. [The heralds] with awful ceremony And trumpet's sound, throughout the host proclaim A solemn council. --Milton" {
+  
+  etymology "[F. cérémonie, L. caerimonia; perh. akin to E. create and from a root signifying to do or make.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Cer′e-mo-ny" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Ar act or series of acts, often of a symbolical character, prescribed by law, custom, or authority, in the conduct of important matters, as in the performance of religious duties, the transaction of affairs of state, and the celebration of notable events; as, the ceremony of crowning a sovereign; the ceremonies observed in consecrating a church; marriage and baptismal ceremonies." {
+      
+      example sentence="According to all the rites of it, and according to all the ceremonies thereof shall ye keep it [the Passover]." {
+        citation source="Numb. ix. 3"
+      }
+      
+      example sentence="""
+Bring her up the high altar, that she may
+ The sacred ceremonies there partake.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+[The heralds] with awful ceremony
+ And trumpet’s sound, throughout the host proclaim
+ A solemn council.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Behavior regulated by strict etiquette; a formal method of performing acts of civility; forms of civility prescribed by custom or authority. Ceremony was but devised at first To set a gloss on . . . hollow welcomes . . . But where there is true friendship there needs none. --Shak. Al ceremonies are in themselves very silly things; but yet a man of the world should know them. --Chesterfield" {
+    
+    sense definition="Behavior regulated by strict etiquette; a formal method of performing acts of civility; forms of civility prescribed by custom or authority." {
+      
+      example sentence="""
+Ceremony was but devised at first
+ To set a gloss on . . . hollow welcomes . . . 
+ But where there is true friendship there needs none.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Al ceremonies are in themselves very silly things; but yet a man of the world should know them." {
+        citation source="Chesterfield."
+      }
     }
-
-    sense definition="A ceremonial symbols; an emblem, as a crown, scepter, garland, etc. [Obs.] Disrobe the images, If you find them decked with ceremonies. . . . Let no images Be hung with C[ae]sar's trophies. --Shak" {
+    
+    sense definition="A ceremonial symbols; an emblem, as a crown, scepter, garland, etc." {
+      
+      example sentence="""
+Disrobe the images,
+ If you find them decked with ceremonies.
+ . . . Let no images
+ Be hung with Cæsar's trophies.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A sign or prodigy; a portent. [Obs.] C[ae]sar, I never stood on ceremonies, Yet, now they fright me. --Shak" {
+    
+    sense definition="A sign or prodigy; a portent." {
+      
+      example sentence="""
+Cæsar, I never stood on ceremonies,
+ Yet, now they fright me.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Master of ceremonies" {
-    definition "an officer who determines the forms to be observed, or superintends their observance, on a public occasion"
-  }
-
-  phrase key="Not to stand on ceremony" {
-    definition "not to be ceremonious; to be familiar, outspoken, or bold"
-  }
-
 }

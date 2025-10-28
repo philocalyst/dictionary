@@ -1,18 +1,82 @@
 dictionary-entry headword="Sigh" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. sigh; cf. OE. sik. See {Sigh}, v. i."
-
-  part-of-speech pos="adjective" {
-    sense definition="A deep and prolonged audible inspiration or respiration of air, as when fatigued or grieved; the act of sighing. I could drive the boat with my sighs. --Shak" {
+  
+  etymology "[OE. sighen, si�en; cf. also OE. siken, AS. sīcan, and OE. sighten, si�ten, sichten, AS. siccettan; all, perhaps, of imitative origin.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To inhale a larger quantity of air than usual, and immediately expel it; to make a deep single audible respiration, especially as the result or involuntary expression of fatigue, exhaustion, grief, sorrow, or the like." {
     }
-
-    sense definition="Figuratively, a manifestation of grief; a lan?ent. With their sighs the air Frequenting, sent from hearts contrite. --Milton. Sigh \\Sigh\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Sighed"
+    
+    sense definition="Hence, to lament; to grieve." {
+      
+      example sentence="He sighed deeply in his spirit." {
+        citation source="Mark viii. 12."
+      }
     }
-
+    
+    sense definition="To make a sound like sighing." {
+      
+      example sentence="""
+And the coming wind did roar more loud,
+ And the sails did sigh like sedge.
+""" {
+        citation source="Coleridge."
+      }
+      
+      example sentence="The winter winds are wearily sighing." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Sighing" {
-    definition "To inhale a larger quantity of air than usual, and immediately expel it; to make a deep single audible respiration, especially as the result or involuntary expression of fatigue, exhaustion, grief, sorrow, or the like"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To exhale (the breath) in sighs." {
+      
+      example sentence="Never man sighed truer breath." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To utter sighs over; to lament or mourn over." {
+      
+      example sentence="""
+Ages to come, and men unborn,
+ Shall bless her name, and sigh her fate.
+""" {
+        citation source="Pior."
+      }
+    }
+    
+    sense definition="To express by sighs; to utter in or with sighs." {
+      
+      example sentence="They . . . sighed forth proverbs." {
+        citation source="Shak."
+      }
+      
+      example sentence="The gentle swain . . . sighs back her grief." {
+        citation source="Hoole."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A deep and prolonged audible inspiration or respiration of air, as when fatigued or grieved; the act of sighing." {
+      
+      example sentence="I could drive the boat with my sighs." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Figuratively, a manifestation of grief; a lament." {
+      
+      example sentence="""
+With their sighs the air
+ Frequenting, sent from hearts contrite.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

@@ -1,32 +1,62 @@
 dictionary-entry headword="Welcome" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wel\"come" region="General American"
-
-  etymology "imp. & p. p. {Welcomed}; p. pr. & vb. n. {Welcoming}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Received with gladness; admitted willingly to the house, entertainment, or company; as, a welcome visitor. When the glad soul is made Heaven's welcome guest. --Cowper" {
-    }
-
-    sense definition="Producing gladness; grateful; as, a welcome present; welcome news. --Milton" {
-      example "O, welcome hour!"
-    }
-
-  }
-
+  
+  etymology "[OE. welcome, welcume, wilcume, AS. wilcuma a welcome guest, from wil-, as a prefix, akin to willa will + cuma a comer, fr. cuman to come; hence, properly, one who comes so as to please another’s will; cf. Icel. velkominn welcome, G. willkommen. See Will, noun, and Come.]"
+  pronunciation respelling="Wel′come" language="en" script="Latn"
+  pronunciation respelling="Wel′come" language="en" script="Latn"
+  pronunciation respelling="Wel′come" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Free to have or enjoy gratuitously; as, you are welcome to the use of my library. Note: Welcome is used elliptically for you are welcome. --Dryden" {
-      example "Welcome, great monarch, to your own."
+    
+    sense definition="Received with gladness; admitted willingly to the house, entertainment, or company; as, a welcome visitor." {
+      
+      example sentence="When the glad soul is made Heaven's welcome guest." {
+        citation source="Cowper."
+      }
     }
-
+    
+    sense definition="Producing gladness; grateful; as, a welcome present; welcome news." {
+    }
+    
+    sense definition="Free to have or enjoy gratuitously; as, you are welcome to the use of my library." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Welcome-to-our-house" {
-    definition "Salutation to a newcomer. --Shak"
-    example "Welcome ever smiles."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Salutation to a newcomer." {
+    }
+    
+    sense definition="Kind reception of a guest or newcomer; as, we entered the house and found a ready welcome." {
+      
+      example sentence="His warmest welcome at an inn." {
+        citation source="Shenstone."
+      }
+      
+      example sentence="Truth finds an entrance and a welcome too." {
+        citation source="South."
+      }
+      
+      example sentence="""
+To thee and thy company I bid
+ A hearty welcome.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To bid welcome" {
-    definition "to receive with professions of kindness. To thee and thy company I bid A hearty welcome. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To salute with kindness, as a newcomer; to receive and entertain hospitably and cheerfully; as, to welcome a visitor; to welcome a new idea." {
+      
+      example sentence="""
+Thus we salute thee with our early song,
+ And welcome thee, and wish thee long.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

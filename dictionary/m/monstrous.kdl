@@ -1,28 +1,50 @@
 dictionary-entry headword="Monstrous" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mon\"strous" region="General American"
-
-  etymology "OE. monstruous, F. monstrueux, fr. L. monstruosus, fr. monstrum. See {Monster}."
-
-  part-of-speech pos="noun" {
-    sense definition="Marvelous; strange. [Obs.]" {
-    }
-
-    sense definition="Abounding in monsters. [R.] Where thou, perhaps, under the whelming tide Visitest the bottom of the monstrous world. --Milton. Monstrous \\Mon\"strous\\, adv. Exceedingly; very; very much. --Bacon. And will be monstrous witty on the poor. --Dryden" {
-      example "A monstrous thick oil on the top."
-    }
-
-  }
-
+  
+  etymology "[OE. monstruous, F. monstrueux, fr. L. monstruosus, fr. monstrum. See Monster.]"
+  pronunciation respelling="(mŏn′strŭs)" language="en" script="Latn"
+  pronunciation respelling="Mon′strous " language="en" script="Latn"
+  pronunciation respelling="Mon′strous" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Having the qualities of a monster; deviating greatly from the natural form or character; abnormal; as, a monstrous birth. --Locke. He, therefore, that refuses to do good to them whom he is bound to love . . . is unnatural and monstrous in his affections. --Jer. Taylor" {
+    
+    sense definition="Marvelous; strange." {
     }
-
-    sense definition="Extraordinary in a way to excite wonder, dislike, apprehension, etc.; -- said of size, appearance, color, sound, etc.; as, a monstrous height; a monstrous ox; a monstrous story" {
+    
+    sense definition="Having the qualities of a monster; deviating greatly from the natural form or character; abnormal; as, a monstrous birth." {
+      
+      example sentence="He, therefore, that refuses to do good to them whom he is bound to love . . . is unnatural and monstrous in his affections." {
+        citation source="Jer. Taylor."
+      }
     }
-
-    sense definition="Extraordinary on account of ugliness, viciousness, or wickedness; hateful; horrible; dreadful. So bad a death argues a monstrous life. --Shak" {
+    
+    sense definition="Extraordinary in a way to excite wonder, dislike, apprehension, etc.; – said of size, appearance, color, sound, etc.; as, a monstrous height; a monstrous ox; a monstrous story." {
     }
-
+    
+    sense definition="Extraordinary on account of ugliness, viciousness, or wickedness; hateful; horrible; dreadful." {
+      
+      example sentence="So bad a death argues a monstrous life." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Abounding in monsters." {
+      
+      example sentence="""
+Where thou, perhaps, under the whelming tide
+ Visitest the bottom of the monstrous world.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Exceedingly; very; very much." {
+      
+      example sentence="And will be monstrous witty on the poor." {
+        citation source="Dryden."
+      }
+    }
+  }
 }

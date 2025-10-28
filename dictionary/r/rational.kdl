@@ -1,26 +1,53 @@
 dictionary-entry headword="Rational" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ra\"tion*al" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Rational , n. A rational being. --Young. Rational \\Ra\"tion*al\\, a. [L. rationalis: cf. F. rationnel. See" {
+  
+  etymology "[L. rationalis: cf. F. rationnel. See Ratio, Reason, and cf. Rationale.]"
+  pronunciation respelling="(răsh′ŭn-al)" language="en" script="Latn"
+  pronunciation respelling="Ra′tion-al " language="en" script="Latn"
+  pronunciation respelling="Ra′tion-al" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Relating to the reason; not physical; mental." {
+      
+      example sentence="Moral philosophy was his chiefest end; for the rational, the natural, and mathematics . . . were but simple pastimes in comparison of the other." {
+        citation source="Sir T. North."
+      }
     }
-
+    
+    sense definition="Having reason, or the faculty of reasoning; endowed with reason or understanding; reasoning." {
+      
+      example sentence="It is our glory and happiness to have a rational nature." {
+        citation source="Law."
+      }
+    }
+    
+    sense definition="Agreeable to reason; not absurd, preposterous, extravagant, foolish, fanciful, or the like; wise; judicious; as, rational conduct; a rational man." {
+    }
+    
+    sense definition="Expressing the type, structure, relations, and reactions of a compound; graphic; – said of formulae. See under Formula." {
+      
+      example sentence="""
+What higher in her society thou find’st
+ Attractive, human, rational, love still.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="A law may be reasonable in itself, although a man does not allow it, or does not know the reason of the lawgivers." {
+        citation source="Swift."
+      }
+      
+      label type="domain" value="Astron."
+      
+      label type="domain" value="Alg."
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Ratio" {
-    definition "Relating to reason; not physical; mental. Moral philosophy was his chiefest end; for the rational, the natural, and mathematics . . . were but simple pastimes in comparison of the other. --Sir T. North"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A rational being." {
+    }
   }
-
-  phrase key="Rational horizon" {
-    definition "See , 2 (b)"
-  }
-
-  phrase key="Rational quantity" {
-    definition "one that can be expressed without the use of a radical sign, or in extract parts of unity; -- opposed to irrational or radical quantity"
-  }
-
-  phrase key="Rational symptom" {
-    definition "one elicited by the statements of the patient himself and not as the result of a physical examination"
-  }
-
 }

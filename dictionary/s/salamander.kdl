@@ -1,40 +1,35 @@
 dictionary-entry headword="Salamander" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sal\"a*man`der" region="General American"
-
-  etymology "F. salamandre, L. salamandra, Gr. ?; cf. Per. samander, samandel."
-
+  
+  etymology "[F. salamandre, L. salamandra, Gr. �; cf. Per. samander, samandel.]"
+  pronunciation respelling="Sal′a-manˊder" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) Any one of numerous species of Urodela, belonging to , , , and various allied genera, especially those that are more or less terrestrial in their habits. Note: The salamanders have, like lizards, an elongated body, four feet, and a long tail, but are destitute of scales. They are true Amphibia, related to the frogs. Formerly, it was a superstition that the salamander could live in fire without harm, and even extinguish it by the natural coldness of its body. I have maintained that salamander of yours with fire any time this two and thirty years. --Shak. Whereas it is commonly said that a salamander extinguisheth fire, we have found by experience that on hot coals, it dieth immediately. --Sir T. Browne" {
-      cross-reference type="related term" target="Salamandra"
-      cross-reference type="related term" target="Amblystoma"
-      cross-reference type="related term" target="Plethodon"
+    
+    sense definition="Any one of numerous species of Urodela, belonging to Salamandra, Amblystoma, Plethodon, and various allied genera, especially those that are more or less terrestrial in their habits." {
+      
+      example sentence="I have maintained that salamander of yours with fire any time this two and thirty years." {
+        citation source="Shak."
+      }
+      
+      example sentence="Whereas it is commonly said that a salamander extinguisheth fire, we have found by experience that on hot coals, it dieth immediately." {
+        citation source="Sir T. Browne."
+      }
     }
-
-    sense definition="(Zo[\"o]l.) The pouched gopher () of the Southern United States" {
-      cross-reference type="related term" target="Geomys tuza"
+    
+    sense definition="The pouched gopher (Geomys tuza) of the Southern United States." {
     }
-
+    
+    sense definition="A culinary utensil of metal with a plate or disk which is heated, and held over pastry, etc., to brown it." {
+    }
+    
+    sense definition="A large poker." {
+    }
+    
+    sense definition="Solidified material in a furnace hearth." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Min."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A culinary utensil of metal with a plate or disk which is heated, and held over pastry, etc., to brown it" {
-    }
-
-    sense definition="A large poker. [Prov. Eng.] --Halliwell" {
-    }
-
-    sense definition="Solidified material in a furnace hearth" {
-      label type="domain" value="Metal"
-    }
-
-  }
-
-  phrase key="Giant salamander" {
-    definition "See under"
-  }
-
-  phrase key="Salamander's" {
-    definition "a species of asbestus or mineral flax. --Bacon"
-  }
-
 }

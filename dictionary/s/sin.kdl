@@ -1,59 +1,100 @@
 dictionary-entry headword="Sin" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs. or Prov. Eng. & Scot."
-
+  
+  etymology "[OE. sinne, AS. synn, syn; akin to D. zonde, OS. sundia, OHG. sunta, G. sünde, Icel., Dan. & Sw. synd, L. sons, sontis, guilty, perhaps originally from the p. pr. of the verb signifying, to be, and meaning, the one who it is. Cf. Authentic, Sooth.]"
+  
+  part-of-speech pos="adverb or preposition or conjunction" {
+    
+    sense definition="Old form of Since." {
+      
+      example sentence="Sin that his lord was twenty year of age." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Transgression of the law of God; disobedience of the divine command; any violation of God's will, either in purpose or conduct; moral deficiency in the character; iniquity; as, sins of omission and sins of commission. Whosoever committeth sin is the servant of sin. --John viii" {
+    
+    sense definition="Transgression of the law of God; disobedience of the divine command; any violation of God’s will, either in purpose or conduct; moral deficiency in the character; iniquity; as, sins of omission and sins of commission." {
+      
+      example sentence="Whosoever committeth sin is the servant of sin." {
+        citation source="John viii. 34."
+      }
+      
+      example sentence="Sin is the transgression of the law." {
+        citation source="1 John iii. 4."
+      }
+      
+      example sentence="""
+I think 't no sin.
+ To cozen him that would unjustly win.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Enthralled
+ By sin to foul, exorbitant desires.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Sin is the transgression of the law. --1 John iii" {
+    
+    sense definition="An offense, in general; a violation of propriety; a misdemeanor; as, a sin against good manners." {
+      
+      example sentence="I grant that poetry's a crying sin." {
+        citation source="Pope."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="I think 't no sin. To cozen him that would unjustly win. --Shak. Enthralled By sin to foul, exorbitant desires. --Milton" {
+    
+    sense definition="A sin offering; a sacrifice for sin." {
+      
+      example sentence="He hath made him to be sin for us, who knew no sin." {
+        citation source="2 Cor. v. 21."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="An offense, in general; a violation of propriety; a misdemeanor; as, a sin against good manners. I grant that poetry's a crying sin. --Pope" {
+    
+    sense definition="An embodiment of sin; a very wicked person." {
+      
+      example sentence="""
+Thy ambition,
+ Thou scarlet sin, robbed this bewailing land
+ Of noble Buckingham.
+""" {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="R. C. Ch."
     }
-
-    sense definition="A sin offering; a sacrifice for sin. He hath made him to be sin for us, who knew no sin. --2 Cor. v" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To depart voluntarily from the path of duty prescribed by God to man; to violate the divine law in any particular, by actual transgression or by the neglect or nonobservance of its injunctions; to violate any known rule of duty; – often followed by against." {
+      
+      example sentence="Against thee, thee only, have I sinned." {
+        citation source="Ps. li. 4."
+      }
+      
+      example sentence="All have sinned, and come short of the glory of God." {
+        citation source="Rom. iii. 23."
+      }
     }
-
-    sense definition="4. An embodiment of sin; a very wicked person. [R.] Thy ambition, Thou scarlet sin, robbed this bewailing land Of noble Buckingham. --Shak. Note: Sin is used in the formation of some compound words of obvious signification; as, sin-born; sin-bred, sin-oppressed, sin-polluted, and the like" {
+    
+    sense definition="To violate human rights, law, or propriety; to commit an offense; to trespass; to transgress." {
+      
+      example sentence="""
+I am a man
+ More sinned against than sinning.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Who but wishes to invert the laws
+ Of order, sins against the eternal cause.
+""" {
+        citation source="Pope."
+      }
     }
-
   }
-
-  phrase key="Venial sin" {
-    definition "See under , , etc"
-  }
-
-  phrase key="Deadly" {
-    definition "or"
-  }
-
-  phrase key="sins" {
-    definition "willful and deliberate transgressions, which take away divine grace; -- in distinction from vental sins. The seven deadly sins are pride, covetousness, lust, wrath, gluttony, envy, and sloth"
-  }
-
-  phrase key="Sin eater" {
-    definition "a man who (according to a former practice in England) for a small gratuity ate a piece of bread laid on the chest of a dead person, whereby he was supposed to have taken the sins of the dead person upon himself"
-  }
-
-  phrase key="Sin offering" {
-    definition "a sacrifice for sin; something offered as an expiation for sin. Syn: Iniquity; wickedness; wrong. See . Sin \\Sin\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Sinning" {
-    definition "] [OE. sinnen, singen, sinegen, AS. syngian. See"
-  }
-
-  phrase key="Sin" {
-    definition "To depart voluntarily from the path of duty prescribed by God to man; to violate the divine law in any particular, by actual transgression or by the neglect or nonobservance of its injunctions; to violate any known rule of duty; -- often followed by against. Against thee, thee only, have I sinned. --Ps. li. 4. All have sinned, and come short of the glory of God. --Rom. iii"
-  }
-
 }

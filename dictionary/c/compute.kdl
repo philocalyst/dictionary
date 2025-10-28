@@ -1,14 +1,30 @@
 dictionary-entry headword="Compute" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*pute\"" region="General American"
-
-  etymology "imp. & p. p. {Computed}; p. pr. & vb. n. {Computing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Compute , v. t. [L. computare. See , v. t.] To determine calculation; to reckon; to count. Two days, as we compute the days of heaven. --Milton. What's done we partly may compute, But know not what's resisted. --Burns. Syn: To calculate; number; count; reckon; estimate; enumerate; rate. See . Compute \\Com*pute\"\\, n. [L. computus: cf. F. comput.] Computation. [R.] --Sir T. Browne" {
-      cross-reference type="related term" target="Count"
-      cross-reference type="related term" target="Calculate"
+  
+  etymology "[L. computare. See Count, transitive verb]"
+  pronunciation respelling="(kŏm-pūt′)" language="en" script="Latn"
+  pronunciation respelling="Com-pute′ " language="en" script="Latn"
+  pronunciation respelling="Com-pute′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To determine by calculation; to reckon; to count." {
+      
+      example sentence="Two days, as we compute the days of heaven." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+What’s done we partly may compute,
+ But know not what's resisted.
+""" {
+        citation source="Burns."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Computation." {
+    }
+  }
 }

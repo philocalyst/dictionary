@@ -1,32 +1,52 @@
-dictionary-entry headword="Pos'e" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Po`s['e]\"" region="General American"
-
-  etymology "F., placed, posed."
-
+dictionary-entry headword="Pose" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F., placed, posed.]"
+  pronunciation respelling="Poˊsé′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Pos'e , a. Standing still, with all the feet on the ground; -- said of the attitude of a lion, horse, or other beast" {
-      label type="domain" value="Heraldry"
+    
+    sense definition="Standing still, with all the feet on the ground; – said of the attitude of a lion, horse, or other beast." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Pose , v. i. To assume and maintain a studied attitude, with studied arrangement of drapery; to strike an attitude; to attitudinize; figuratively, to assume or affect a certain character; as, she poses as a prude. He . . . posed before her as a hero. --Thackeray. Pose \\Pose\\, v. t. [Shortened from appose, for oppose. See 2d" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A cold in the head; catarrh." {
     }
-
   }
-
-  phrase key="Appose" {
-    definition "To interrogate; to question. --Bacon"
-    example "She . . . posed him and sifted him."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The attitude or position of a person; the position of the body or of any member of the body; especially, a position formally assumed for the sake of effect; an artificial position; as, the pose of an actor; the pose of an artist’s model or of a statue." {
+    }
   }
-
-  phrase key="Posing" {
-    definition "] [F. poser to place, to put, L. pausare to pause, in LL. also, to place, put, fr. L. pausa a pause, Gr. ?, fr. ? to make to cease, prob. akin to E. few. In compounds, this word appears corresponding to L. ponere to put, place, the substitution in French having been probably due to confusion of this word with L. positio position, fr. ponere. See , and cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To place in an attitude or fixed position, for the sake of effect; to arrange the posture and drapery of (a person) in a studied manner; as, to pose a model for a picture; to pose a sitter for a portrait." {
+    }
   }
-
-  phrase key="Position" {
-    definition "] To place in an attitude or fixed position, for the sake of effect; to arrange the posture and drapery of (a person) in a studied manner; as, to pose a model for a picture; to pose a sitter for a portrait"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To assume and maintain a studied attitude, with studied arrangement of drapery; to strike an attitude; to attitudinize; figuratively, to assume or affect a certain character; as, she poses as a prude." {
+      
+      example sentence="He . . . posed before her as a hero." {
+        citation source="Thackeray."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To interrogate; to question." {
+    }
+    
+    sense definition="To question with a view to puzzling; to embarrass by questioning or scrutiny; to bring to a stand." {
+      
+      example sentence="A question wherewith a learned Pharisee thought to pose and puzzle him." {
+        citation source="Barrow."
+      }
+    }
+  }
 }

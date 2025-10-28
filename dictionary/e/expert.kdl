@@ -1,19 +1,48 @@
 dictionary-entry headword="Expert" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*pert\"" region="General American"
-
-  etymology "F. expert, L. expertus, p. p. of experiri to try. See {Experience}."
-
-  part-of-speech pos="noun" {
-    sense definition="An expert or experienced person; one instructed by experience; one who has skill, experience, or extensive knowledge in his calling or in any special branch of learning" {
-    }
-
-  }
-
+  
+  etymology "[F. expert, L. expertus, p. p. of experiri to try. See Experience.]"
+  pronunciation respelling="(ĕks-pẽrt′)" language="en" script="Latn"
+  pronunciation respelling="Ex-pert′ " language="en" script="Latn"
+  pronunciation respelling="Ex′pert" language="en" script="Latn"
+  pronunciation respelling="Ex-pert′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A specialist in a particular profession or department of science requiring for its mastery peculiar culture and erudition. Note: Such specialists may be witnesses in matters as to which ordinary observers could not without such aid form just conclusions, and are liable for negligence in case they injure another from want of proper qualifications or proper care in the exercise of their specialty. (b) A sworn appraiser. Expert \\Ex*pert\"\\, v. t. To experience. [Obs.] Die would we daily, once it to expert. --Spencer" {
-      label type="domain" value="Law"
+    
+    sense definition="Taught by use, practice, or experience, experienced; having facility of operation or performance from practice; knowing and ready from much practice; clever; skillful; as, an expert surgeon; expert in chess or archery." {
+      
+      example sentence="A valiant and most expert gentleman." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+What practice, howsoe’er expert
+ In fitting aptest words to things . . . 
+ Hath power to give thee as thou wert?
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An expert or experienced person; one instructed by experience; one who has skill, experience, or extensive knowledge in his calling or in any special branch of learning." {
+    }
+    
+    sense definition="A specialist in a particular profession or department of science requiring for its mastery peculiar culture and erudition." {
+    }
+    
+    sense definition="A sworn appraiser." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To experience." {
+      
+      example sentence="Die would we daily, once it to expert." {
+        citation source="Spencer."
+      }
+    }
+  }
 }

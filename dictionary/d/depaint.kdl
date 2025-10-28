@@ -1,15 +1,36 @@
 dictionary-entry headword="Depaint" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*paint\"" region="General American"
-
-  etymology "F. d['e"
-
-  part-of-speech pos="noun" {
-    sense definition="To paint; to picture; hence, to describe; to delineate in words; to depict. [Obs.] And do unwilling worship to the saint That on his shield depainted he did see. --Spenser. In few words shall see the nature of many memorable persons . . . depainted. --Holland" {
+  
+  etymology "[F. dépeint, p. p. of dépeindre to paint, fr. L. depingere. See Depict, past participle]"
+  pronunciation respelling="De-paint′" language="en" script="Latn"
+  pronunciation respelling="De-paint′" language="en" script="Latn"
+  
+  part-of-speech pos="past participle" {
+    
+    sense definition="Painted." {
     }
-
-    sense definition="To mark with, or as with, color; to color. Silver drops her vermeil cheeks depaint. --Fairfax" {
-    }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To paint; to picture; hence, to describe; to delineate in words; to depict." {
+      
+      example sentence="""
+And do unwilling worship to the saint
+ That on his shield depainted he did see.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="In few words shall see the nature of many memorable persons . . . depainted." {
+        citation source="Holland."
+      }
+    }
+    
+    sense definition="To mark with, or as with, color; to color." {
+      
+      example sentence="Silver drops her vermeil cheeks depaint." {
+        citation source="Fairfax."
+      }
+    }
+  }
 }

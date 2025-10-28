@@ -1,32 +1,36 @@
 dictionary-entry headword="Closure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Clo\"sure" region="General American"
-
-  etymology "Of. closure, L. clausura, fr. clauedere to shut. See {Close}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of shutting; a closing; as, the closure of a chink" {
+  
+  etymology "[Of. closure, L. clausura, fr. clauedere to shut. See Close, transitive verb]"
+  pronunciation respelling="(klō′zhū̍r; 135)" language="en" script="Latn"
+  pronunciation respelling="Clo′sure " language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of shutting; a closing; as, the closure of a chink." {
     }
-
-    sense definition="That which closes or shuts; that by which separate parts are fastened or closed. Without a seal, wafer, or any closure whatever. --Pope" {
+    
+    sense definition="That which closes or shuts; that by which separate parts are fastened or closed." {
+      
+      example sentence="Without a seal, wafer, or any closure whatever." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="A conclusion; an end. [Obs.] --Shak" {
+    
+    sense definition="That which incloses or confines; an inclosure." {
+      
+      example sentence="""
+O thou bloody prison . . . 
+ Within the guilty closure of thy walls
+ Richard the Second here was hacked to death.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A method of putting an end to debate and securing an immediate vote upon a measure before a legislative body. It is similar in effect to the previous question. It was first introduced into the British House of Commons in 1882. The French word" {
-      label type="domain" value="Parliamentary Practice"
+    
+    sense definition="A conclusion; an end." {
     }
-
+    
+    sense definition="A method of putting an end to debate and securing an immediate vote upon a measure before a legislative body. It is similar in effect to the previous question. It was first introduced into the British House of Commons in 1882. The French word clôture was originally applied to this proceeding." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="That which incloses or confines; an inclosure. O thou bloody prison . . . Within the guilty closure of thy walls Richard the Second here was hacked to death. --Shak" {
-    }
-
-  }
-
-  phrase key="cl[^o]ture" {
-    definition "was originally applied to this proceeding"
-  }
-
 }

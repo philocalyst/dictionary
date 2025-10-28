@@ -1,21 +1,28 @@
 dictionary-entry headword="Applicate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ap\"pli*cate" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Applicate , v. i. To apply. The act of faith is applicated to the object. --Bp. Pearson. Applicate \\Ap\"pli*cate\\, a. [L. applicatus, p. p. of applicare. See .] Applied or put to some use. Those applicate sciences which extend the power of man over the elements. --I. Taylor" {
-      cross-reference type="related term" target="Apply"
+  
+  etymology "[L. applicatus, p. p. of applicare. See Apply.]"
+  pronunciation respelling="Ap′pli-cate" language="en" script="Latn"
+  pronunciation respelling="Ap′pli-cate" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Applied or put to some use." {
+      
+      example sentence="Those applicate sciences which extend the power of man over the elements." {
+        citation source="I. Taylor."
+      }
+      
+      label type="domain" value="Math."
     }
-
   }
-
-  phrase key="Applicate number" {
-    definition "one which applied to some concrete case"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To apply." {
+      
+      example sentence="The act of faith is applicated to the object." {
+        citation source="Bp. Pearson."
+      }
+    }
   }
-
-  phrase key="Applicate ordinate" {
-    definition "right line applied at right angles to the axis of any conic section, and bounded by the curve"
-  }
-
 }

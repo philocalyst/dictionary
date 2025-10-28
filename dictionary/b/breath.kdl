@@ -1,21 +1,80 @@
 dictionary-entry headword="Breath" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. breth, breeth, AS. brǣð odor, scent, breath; cf. OHG. brādam steam, vapor, breath, G. brodem, and possibly E. Brawn, and Breed.]"
+  pronunciation respelling="(brĕth)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Breath (brth), n. [OE. breth, breeth, AS. br[=ae][eth] odor, scent, breath; cf. OHG. br[=a]dam steam, vapor, breath, G. brodem, and possibly E. , and" {
-      cross-reference type="related term" target="Brawn"
+    
+    sense definition="The air inhaled and exhaled in respiration; air which, in the process of respiration, has parted with oxygen and has received carbonic acid, aqueous vapor, warmth, etc." {
+      
+      example sentence="Melted as breath into the wind." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The act of breathing naturally or freely; the power or capacity to breathe freely; as, I am out of breath." {
+    }
+    
+    sense definition="The power of respiration, and hence, life." {
+      
+      example sentence="Thou takest away their breath, they die." {
+        citation source="Ps. civ. 29."
+      }
+    }
+    
+    sense definition="Time to breathe; respite; pause." {
+      
+      example sentence="Give me some breath, some little pause." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A single respiration, or the time of making it; a single act; an instant." {
+      
+      example sentence="He smiles and he frowns in a breath." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Fig.: That which gives or strengthens life." {
+      
+      example sentence="""
+The earthquake voice of victory,
+ To thee the breath of life.
+""" {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="A single word; the slightest effort; a trifle." {
+      
+      example sentence="A breath can make them, as a breath has made." {
+        citation source="Goldsmith."
+      }
+    }
+    
+    sense definition="A very slight breeze; air in gentle motion." {
+      
+      example sentence="""
+Calm and unruffled as a summer’s sea,
+ when not a breath of wind flies o'er its surface.
+""" {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Fragrance; exhalation; odor; perfume." {
+      
+      example sentence="The breath of flowers." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="Gentle exercise, causing a quicker respiration." {
+      
+      example sentence="An after dinner's breath." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Breed" {
-    definition "The air inhaled and exhaled in respiration; air which, in the process of respiration, has parted with oxygen and has received carbonic acid, aqueous vapor, warmth, etc. Melted as breath into the wind. --Shak"
-  }
-
-  phrase key="Out of breath" {
-    definition "breathless, exhausted; breathing with difficulty"
-  }
-
-  phrase key="Under one's breath" {
-    definition "in low tones"
-  }
-
 }

@@ -1,64 +1,134 @@
 dictionary-entry headword="Command" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*mand\"" region="General American"
-
-  etymology "imp. & p. p. {Commanded}; p. pr. & vb. n. {Commanding}."
-
+  
+  etymology "[OE. comaunden, commanden, OF. comander, F. commander, fr. L. com- + mandare to commit to, to command. Cf. Commend, Mandate.]"
+  pronunciation respelling="(?; 61)" language="en" script="Latn"
+  pronunciation respelling="Com-mand′ " language="en" script="Latn"
+  pronunciation respelling="Com-mand′" language="en" script="Latn"
+  pronunciation respelling="Com-mand′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To order with authority; to lay injunction upon; to direct; to bid; to charge." {
+      
+      example sentence="We are commanded to forgive our enemies, but you never read that we are commanded to forgive our friends." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+Go to your mistress:
+ Say, I command her come to me.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To exercise direct authority over; to have control of; to have at one’s disposal; to lead." {
+      
+      example sentence="Monmouth commanded the English auxiliaries." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Such aid as I can spare you shall command." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To have within a sphere of control, influence, access, or vision; to dominate by position; to guard; to overlook." {
+      
+      example sentence="Bridges commanded by a fortified house." {
+        citation source="Motley."
+      }
+      
+      example sentence="""
+Up to the eastern tower,
+ Whose height commands as subject all the vale.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="One side commands a view of the finest garden." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To have power or influence of the nature of authority over; to obtain as if by ordering; to receive as a due; to challenge; to claim; as, justice commands the respect and affections of the people; the best goods command the best price." {
+      
+      example sentence="'Tis not in mortals to command success." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To direct to come; to bestow." {
+      
+      example sentence="I will command my blessing upon you." {
+        citation source="Lev. xxv. 21."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have or to exercise direct authority; to govern; to sway; to influence; to give an order or orders." {
+      
+      example sentence="And reigned, commanding in his monarchy." {
+        citation source="Shak."
+      }
+      
+      example sentence="For the king had so commanded concerning [Haman]." {
+        citation source="Esth. iii. 2."
+      }
+    }
+    
+    sense definition="To have a view, as from a superior position." {
+      
+      example sentence="Far and wide his eye commands." {
+        citation source="Milton."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To order with authority; to lay injunction upon; to direct; to bid; to charge. We are commanded to forgive our enemies, but you never read that we are commanded to forgive our friends. --Bacon. Go to your mistress: Say, I command her come to me. --Shak" {
+    
+    sense definition="An authoritative order requiring obedience; a mandate; an injunction." {
+      
+      example sentence="""
+Awaiting what command their mighty chief
+ Had to impose.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To exercise direct authority over; to have control of; to have at one's disposal; to lead. Monmouth commanded the English auxiliaries. --Macaulay. Such aid as I can spare you shall command. --Shak" {
+    
+    sense definition="The possession or exercise of authority." {
+      
+      example sentence="Command and force may often create, but can never cure, an aversion." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="To have or to exercise direct authority; to govern; to sway; to influence; to give an order or orders. And reigned, commanding in his monarchy. --Shak. For the king had so commanded concerning [Haman]. --Esth. iii" {
+    
+    sense definition="Authority; power or right of control; leadership; as, the forces under his command." {
     }
-
-    sense definition="The possession or exercise of authority. Command and force may often create, but can never cure, an aversion. --Locke" {
+    
+    sense definition="Power to dominate, command, or overlook by means of position; scope of vision; survey." {
+      
+      example sentence="""
+The steepy stand
+ Which overlooks the vale with wide command.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Authority; power or right of control; leadership; as, the forces under his command" {
+    
+    sense definition="Control; power over something; sway; influence; as, to have command over one's temper or voice; the fort has command of the bridge." {
+      
+      example sentence="He assumed an absolute command over his readers." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Power to dominate, command, or overlook by means of position; scope of vision; survey. The steepy stand Which overlooks the vale with wide command. --Dryden" {
+    
+    sense definition="A body of troops, or any naval or military force or post, or the whole territory under the authority or control of a particular officer." {
+      
+      label type="domain" value="Mil."
     }
-
-    sense definition="Control; power over something; sway; influence; as, to have command over one's temper or voice; the fort has command of the bridge. He assumed an absolute command over his readers. --Dryden" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To have within a sphere of control, influence, access, or vision; to dominate by position; to guard; to overlook. Bridges commanded by a fortified house. --Motley. Up to the eastern tower, Whose height commands as subject all the vale. --Shak. One side commands a view of the finest garden. --Addison" {
-    }
-
-    sense definition="To have power or influence of the nature of authority over; to obtain as if by ordering; to receive as a due; to challenge; to claim; as, justice commands the respect and affections of the people; the best goods command the best price. 'Tis not in mortals to command success. --Addison" {
-    }
-
-    sense definition="2. To have a view, as from a superior position. Far and wide his eye commands. --Milton. Command \\Com*mand\"\\, n" {
-    }
-
-    sense definition="An authoritative order requiring obedience; a mandate; an injunction. Awaiting what command their mighty chief Had to impose. --Milton" {
-    }
-
-    sense definition="A body of troops, or any naval or military force or post, or the whole territory under the authority or control of a particular officer" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To direct to come; to bestow. [Obs.] I will command my blessing upon you. --Lev. xxv" {
-    }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Syn: To bid; order; direct; dictate; charge; govern; rule; overlook. Command \\Com*mand\"\\, v. i" {
-    }
-
-  }
-
-  phrase key="Word of command" {
-    definition "a word or phrase of definite and established meaning, used in directing the movements of soldiers; as, ; ; , etc. Syn: Control; sway; power; authority; rule; dominion; sovereignty; mandate; order; injunction; charge; behest. See"
-  }
-
 }

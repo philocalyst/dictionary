@@ -1,18 +1,39 @@
 dictionary-entry headword="Officious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Of*fi\"cious" region="General American"
-
+  
+  etymology "[L. officiosus: cf. F. officieux. See Office.]"
+  pronunciation respelling="Of-fi′cious" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Officious , a. [L. officiosus: cf.F. officieux. See" {
+    
+    sense definition="Pertaining to, or being in accordance with, duty." {
+      
+      example sentence="If there were any lie in the case, it could be no more than an officious and venial one." {
+        citation source="Note on Gen. xxvii. (Douay version)."
+      }
     }
-
+    
+    sense definition="Disposed to serve; kind; obliging." {
+      
+      example sentence="""
+Yet not to earth are those bright luminaries
+ Officious.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="They were tolerably well bred, very officious, humane, and hospitable." {
+        citation source="Burke."
+      }
+    }
+    
+    sense definition="Importunately interposing services; intermeddling in affairs in which one has no concern; meddlesome." {
+      
+      example sentence="""
+You are too officious
+ In her behalf that scorns your services.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Office" {
-    definition "Pertaining to, or being in accordance with, duty. If there were any lie in the case, it could be no more than as officious and venial one. --Note on Gen. xxvii. (Douay version)"
-  }
-
-  phrase key="Of*fi\"cious*ly" {
-    definition "adv. -- , n"
-  }
-
 }

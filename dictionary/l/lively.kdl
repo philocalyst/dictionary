@@ -1,43 +1,67 @@
 dictionary-entry headword="Lively" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Live\"ly" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="In a brisk, active, or animated manner; briskly; vigorously. --Hayward" {
+  
+  etymology "[For lifely. Cf. Lifelike.]"
+  pronunciation respelling="Live′ly" language="en" script="Latn"
+  pronunciation respelling="Live′ly" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Endowed with or manifesting life; living." {
+      
+      example sentence="Chaplets of gold and silver resembling lively flowers and leaves." {
+        citation source="Holland."
+      }
     }
-
-    sense definition="With strong resemblance of life. Thou counterfeitest most lively. --Shak. Lively \\Live\"ly\\, a. [Compar. ; superl. .] [For lifely. Cf. .]" {
-      cross-reference type="related term" target="Livelier"
-      cross-reference type="related term" target="Liveliest"
-      cross-reference type="related term" target="Lifelike"
+    
+    sense definition="Brisk; vivacious; active; as, a lively youth." {
+      
+      example sentence="""
+But wherefore comes old Manoa in such haste,
+ With youthful steps ? Much livelier than erewhile
+ He seems.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Brisk; vivacious; active; as, a lively youth. But wherefore comes old Manoa in such haste, With youthful steps ? Much livelier than erewhile He seems. --Milton" {
+    
+    sense definition="Gay; airy; animated; spirited." {
+      
+      example sentence="From grave to gay, from lively to severe." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Representing life; lifelike." {
+      
+      example sentence="I spied the lively picture of my father." {
+        citation source="Massinger."
+      }
+    }
+    
+    sense definition="Bright; vivid; glowing; strong; vigorous." {
+      
+      example sentence="The colors of the prism are manifestly more full, intense, and lively that those of natural bodies." {
+        citation source="Sir I. Newton."
+      }
+      
+      example sentence="His faith must be not only living, but lively too." {
+        citation source="South."
+      }
+      
+      label type="domain" value="Script."
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Endowed with or manifesting life; living. Chaplets of gold and silver resembling lively flowers and leaves. --Holland" {
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a brisk, active, or animated manner; briskly; vigorously." {
     }
-
-    sense definition="Gay; airy; animated; spirited. From grave to gay, from lively to severe. --Pope" {
+    
+    sense definition="With strong resemblance of life." {
+      
+      example sentence="Thou counterfeitest most lively." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Bright; vivid; glowing; strong; vigorous. The colors of the prism are manifestly more full, intense, and lively that those of natural bodies. --Sir I. Newton. His faith must be not only living, but lively too. --South" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Representing life; lifelike. [Obs.] I spied the lively picture of my father. --Massinger" {
-    }
-
-  }
-
-  phrase key="Lively stones" {
-    definition "saints, as being quickened by the Spirit, and active in holiness. Syn: Brisk; vigorous; quick; nimble; smart; active; alert; sprightly; animated; spirited; prompt; earnest; strong; energetic; vivid; vivacious; blithe; gleeful; airy; gay; jocund"
-  }
-
 }

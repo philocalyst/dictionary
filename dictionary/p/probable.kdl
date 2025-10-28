@@ -1,15 +1,27 @@
 dictionary-entry headword="Probable" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Prob\"a*ble" region="General American"
-
+  
+  etymology "[L. probabilis, fr. probare to try, approve, prove: cf. F. probable. See Prove, and cf. Provable.]"
+  pronunciation respelling="Prob′a-ble" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Probable , a. [L. probabilis, fr. probare to try, approve, prove: cf. F. probable. See , and cf" {
-      cross-reference type="related term" target="Prove"
+    
+    sense definition="Capable of being proved." {
     }
-
+    
+    sense definition="Having more evidence for than against; supported by evidence which inclines the mind to believe, but leaves some room for doubt; likely." {
+      
+      example sentence="That is accounted probable which has better arguments producible for it than can be brought against it." {
+        citation source="South."
+      }
+      
+      example sentence="I do not say that the principles of religion are merely probable; I have before asserted them to be morally certain." {
+        citation source="Bp. Wilkins."
+      }
+    }
+    
+    sense definition="Rendering probable; supporting, or giving ground for, belief, but not demonstrating; as, probable evidence; probable presumption." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Provable" {
-    definition "Capable of being proved"
-  }
-
 }

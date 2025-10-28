@@ -1,44 +1,31 @@
 dictionary-entry headword="Hazel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ha\"zel" region="General American"
-
-  etymology "OE. hasel, AS. h[ae"
-
+  
+  etymology "[OE. hasel, AS. hæsel; akin to D. hazelaar, G. hazel, OHG. hasal, hasala, Icel. hasl, Dan & Sw. hassel, L. corylus, for cosylus.]"
+  pronunciation respelling="(hā′z’l)" language="en" script="Latn"
+  pronunciation respelling="Ha′zel " language="en" script="Latn"
+  pronunciation respelling="Ha′zel" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A shrub or small tree of the genus Corylus, as the Corylus avellana, bearing a nut containing a kernel of a mild, farinaceous taste; the filbert. The American species are Corylus Americana, which produces the common hazelnut, and Corylus rostrata. See Filbert." {
+    }
+    
+    sense definition="A miner’s name for freestone." {
+      
+      label type="domain" value="Zool."
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="Consisting of hazels, or of the wood of the hazel; pertaining to, or derived from, the hazel; as, a hazel wand. I sit me down beside the hazel grove. --Keble" {
+    
+    sense definition="Consisting of hazels, or of the wood of the hazel; pertaining to, or derived from, the hazel; as, a hazel wand." {
+      
+      example sentence="I sit me down beside the hazel grove." {
+        citation source="Keble."
+      }
     }
-
-    sense definition="Of a light brown color, like the hazelnut. --Shak. Hazel \\Ha\"zel\\, n. sel; akin to D. hazelaar, G. hazel, OHG. hasal, hasala, Icel. hasl, Dan & Sw. hassel, L. corylus, for cosylus.]" {
-      example "Thou hast hazel eyes."
+    
+    sense definition="Of a light brown color, like the hazelnut." {
     }
-
-    sense definition="A shrub or small tree of the genus , as the , bearing a nut containing a kernel of a mild, farinaceous taste; the filbert. The American species are , which produces the common hazelnut, and . See . --Gray" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Corylus"
-      cross-reference type="related term" target="C. avellana"
-      cross-reference type="related term" target="C. Americana"
-      cross-reference type="related term" target="C. rostrata"
-      cross-reference type="related term" target="Filbert"
-    }
-
-    sense definition="A miner's name for freestone. --Raymond" {
-    }
-
   }
-
-  phrase key="Hazel earth" {
-    definition "soil suitable for the hazel; a fertile loam"
-  }
-
-  phrase key="Hazel grouse" {
-    definition "a European grouse (), allied to the American ruffed grouse"
-  }
-
-  phrase key="Hazel hoe" {
-    definition "a kind of grub hoe"
-  }
-
-  phrase key="Witch hazel" {
-    definition "See , and"
-  }
-
 }

@@ -1,30 +1,37 @@
 dictionary-entry headword="Cavil" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cav\"il" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="Cavil (kv\"[i^]l), v. i. [imp. & p. p. or" {
-      cross-reference type="related term" target="Caviled"
+  
+  etymology "[L. cavillari to practice jesting, to censure, fr. cavilla bantering jests, sophistry: cf. OF. caviller.]"
+  pronunciation respelling="(kăv′ĭl)" language="en" script="Latn"
+  pronunciation respelling="Cav′il " language="en" script="Latn"
+  pronunciation respelling="Cav′il" language="en" script="Latn"
+  pronunciation respelling="Cav′il" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To raise captious and frivolous objections; to find fault without good reason." {
+      
+      example sentence="""
+You do not well in obstinacy
+ To cavil in the course of this contract.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A strong cleat to which large ropes are belayed" {
-      label type="domain" value="Nautical"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cavil at." {
     }
-
-    sense definition="A stone mason's hammer. [Written also .]" {
-      cross-reference type="related term" target="cavil"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A captious or frivolous objection." {
+      
+      example sentence="All the cavils of prejudice and unbelief." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Cavilled" {
-    definition "p. pr. & vb. n. or .] To raise captious and frivolous objections; to find fault without good reason. You do not well in obstinacy To cavil in the course of this contract. --Shak. Cavil \\Cav\"il\\, v. t. To cavil at. [Obs.] --Milton. Cavil \\Cav\"il\\, n. A captious or frivolous objection. All the cavils of prejudice and unbelief. --Shak"
-  }
-
-  phrase key="Kevel head" {
-    definition "a projecting end of a timber, used as a kevel"
-  }
-
 }

@@ -1,28 +1,39 @@
 dictionary-entry headword="Shuttle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Shut\"tle" region="General American"
-
-  etymology "Also shittle, OE. schitel, scytyl, schetyl; cf. OE. schitel a bolt of a door, AS. scyttes; all from AS. sce['o"
-
+  
+  etymology "[Also shittle, OE. schitel, scytyl, schetyl; cf. OE. schitel a bolt of a door, AS. scyttes; all from AS. sceótan to shoot; akin to Dan. skyttel, skytte, shuttle, dial. Sw. skyttel, sköttel. √159. See Shoot, and cf. Shittle, Skittles.]"
+  pronunciation respelling="Shut′tle" language="en" script="Latn"
+  pronunciation respelling="Shut′tle" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Shuttle , n. tan to shoot; akin to Dan. skyttel, skytte, shuttle, dial. Sw. skyttel, sk[\"o]ttel. [root]159. See" {
+    
+    sense definition="An instrument used in weaving for passing or shooting the thread of the woof from one side of the cloth to the other between the threads of the warp." {
+      
+      example sentence="""
+Like shuttles through the loom, so swiftly glide
+ My feathered hours.
+""" {
+        citation source="Sandys."
+      }
     }
-
+    
+    sense definition="The sliding thread holder in a sewing machine, which carries the lower thread through a loop of the upper thread, to make a lock stitch." {
+    }
+    
+    sense definition="A shutter, as for a channel for molten metal." {
+      
+      label type="domain" value="Weaving"
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Shoot" {
-    definition "An instrument used in weaving for passing or shooting the thread of the woof from one side of the cloth to the other between the threads of the warp. Like shuttles through the loom, so swiftly glide My feathered hours. --Sandys"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To move backwards and forwards, like a shuttle." {
+      
+      example sentence="I had to fly far and wide, shutting athwart the big Babel, wherever his calls and pauses had to be." {
+        citation source="Carlyle."
+      }
+    }
   }
-
-  phrase key="Shuttle box" {
-    definition "a case at the end of a shuttle race, to receive the shuttle after it has passed the thread of the warp; also, one of a set of compartments containing shuttles with different colored threads, which are passed back and forth in a certain order, according to the pattern of the cloth woven"
-  }
-
-  phrase key="Shutten race" {
-    definition "a sort of shelf in a loom, beneath the warp, along which the shuttle passes; a channel or guide along which the shuttle passes in a sewing machine"
-  }
-
-  phrase key="Shuttle shell" {
-    definition "any one of numerous species of marine gastropods of the genus , or , having a smooth, spindle-shaped shell prolonged into a channel at each end. Shuttle \\Shut\"tle\\, v. i. To move backwards and forwards, like a shuttle. I had to fly far and wide, shutting athwart the big Babel, wherever his calls and pauses had to be. --Carlyle"
-  }
-
 }

@@ -1,27 +1,45 @@
 dictionary-entry headword="Grumble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Grum\"ble" region="General American"
-
-  etymology "imp. & p. p. {Grunbled}; p. pr. & vb. n. {Grumbling}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To murmur or mutter with discontent; to make ill-natured complaints in a low voice and a surly manner. L'Avare, not using half his store, Still grumbles that he has no more. --Prior" {
+  
+  etymology "[Cf. LG. grummeln, grumen, D. grommelen, grommen, and F. grommeler, of German origin; cf. W. grwm, murmur, grumble, surly. √35. Cf. Grum, Grim.]"
+  pronunciation respelling="Grum′ble" language="en" script="Latn"
+  pronunciation respelling="Grum′ble" language="en" script="Latn"
+  pronunciation respelling="Grum′ble" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To murmur or mutter with discontent; to make ill-natured complaints in a low voice and a surly manner." {
+      
+      example sentence="""
+L’Avare, not using half his store,
+ Still grumbles that he has no more.
+""" {
+        citation source="Prior."
+      }
     }
-
-    sense definition="To growl; to snarl in deep tones; as, a lion grumbling over his prey" {
+    
+    sense definition="To growl; to snarl in deep tones; as, a lion grumbling over his prey." {
     }
-
-    sense definition="To rumble; to make a low, harsh, and heavy sound; to mutter; as, the distant thunder grumbles. Grumble \\Grum\"ble\\, v. t. To express or utter with grumbling. Grumble \\Grum\"ble\\, n" {
+    
+    sense definition="To rumble; to make a low, harsh, and heavy sound; to mutter; as, the distant thunder grumbles." {
     }
-
-    sense definition="A grumbling, discontented disposition. A bad case of grumble. --Mrs. H. H. Jacksn" {
-    }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To express or utter with grumbling." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="The noise of one that grumbles" {
+    
+    sense definition="The noise of one that grumbles." {
     }
-
+    
+    sense definition="A grumbling, discontented disposition." {
+      
+      example sentence="A bad case of grumble." {
+        citation source="Mrs. H. H. Jackson."
+      }
+    }
   }
-
 }

@@ -1,13 +1,61 @@
 dictionary-entry headword="Throne" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Throne , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Throned"
+  
+  etymology "[OE. trone, F. trône, L. thronus, Gr. �; cf. � a bench, � a footstool, � to set one’s self, to sit, Skr. dharaṇa supporting, dhṛ to hold fast, carry, and E. firm, a.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A chair of state, commonly a royal seat, but sometimes the seat of a prince, bishop, or other high dignitary." {
+      
+      example sentence="The noble king is set up in his throne." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="High on a throne of royal state." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Hence, sovereign power and dignity; also, the one who occupies a throne, or is invested with sovereign authority; an exalted or dignified personage." {
+      
+      example sentence="Only in the throne will I be greater than thou." {
+        citation source="Gen. xli. 40."
+      }
+      
+      example sentence="""
+To mold a mighty state's decrees,
+ And shape the whisper of the throne.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="A high order of angels in the celestial hierarchy; – a meaning given by the schoolmen." {
+      
+      example sentence="Great Sire! whom thrones celestial ceaseless sing." {
+        citation source="Young."
+      }
+    }
   }
-
-  phrase key="Throning" {
-    definition "To place on a royal seat; to enthrone. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To place on a royal seat; to enthrone." {
+    }
+    
+    sense definition="To place in an elevated position; to give sovereignty or dominion to; to exalt." {
+      
+      example sentence="""
+True image of the Father, whether throned
+ In the bosom of bliss, and light of light.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be in, or sit upon, a throne; to be placed as if upon a throne." {
+    }
+  }
 }

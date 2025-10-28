@@ -1,24 +1,36 @@
 dictionary-entry headword="Cockatrice" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cock\"a*trice" region="General American"
-
-  etymology "imac"
-
-  part-of-speech pos="adjective" {
-    sense definition="A fabulous serpent whose breath and look were said to be fatal. See . That bare vowel, I, shall poison more Than the death-darting eye of cockatrice. --Shak" {
-      cross-reference type="related term" target="Basilisk"
+  
+  etymology "[OF. cocatrice crocodile, F. cocatrix, cocatrice. The word is a corruption from the same source as E. crocodile, but was confused with cock the bird, F. coq, whence arose the fable that the animal was produced from a cock’s egg. See Crocodile.]"
+  pronunciation respelling="(-trīs; 277)" language="en" script="Latn"
+  pronunciation respelling="Cock′a-trice " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A fabulous serpent whose breath and look were said to be fatal. See Basilisk." {
+      
+      example sentence="""
+That bare vowel, I, shall poison more
+ Than the death-darting eye of cockatrice.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A representation of this serpent. It has the head, wings, and legs of a bird, and tail of a serpent" {
-      label type="domain" value="Heraldry"
+    
+    sense definition="A representation of this serpent. It has the head, wings, and legs of a bird, and tail of a serpent." {
     }
-
-    sense definition="A venomous serpent which which cannot now be identified. The weaned child shall put his hand on the cockatrice's Note: [Rev. Ver. basilisk's] den. --Is. xi. 8" {
-      label type="domain" value="Script"
+    
+    sense definition="A venomous serpent which which cannot now be identified." {
+      
+      example sentence="The weaned child shall put his hand on the cockatrice's [Rev. Ver. basilisk's] den." {
+        citation source="Is. xi. 8."
+      }
     }
-
-    sense definition="Any venomous or deadly thing. This little cockatrice of a king. --Bacon" {
+    
+    sense definition="Any venomous or deadly thing." {
+      
+      example sentence="This little cockatrice of a king." {
+        citation source="Bacon."
+      }
     }
-
   }
-
 }

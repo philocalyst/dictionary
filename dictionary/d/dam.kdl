@@ -1,30 +1,61 @@
 dictionary-entry headword="Dam" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Akin to OLG., D., & Dan. dam, G. & Sw. damm, Icel. dammr, and AS. fordemman to stop up, Goth. Fa['u"
-
-  part-of-speech pos="adjective" {
-    sense definition="A barrier to prevent the flow of a liquid; esp., a bank of earth, or wall of any kind, as of masonry or wood, built across a water course, to confine and keep back flowing water" {
+  
+  etymology "[OE. dame mistress, lady; also, mother, dam. See Dame.]"
+  pronunciation respelling="(dăm)" language="en" script="Latn"
+  pronunciation respelling="(dămd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A female parent; – used of beasts, especially of quadrupeds; sometimes applied in contempt to a human mother." {
+      
+      example sentence="Our sire and dam, now confined to horses, are a relic of this age (13th century) . . . .Dame is used of a hen; we now make a great difference between dame and dam." {
+        citation source="T. L. K. Oliphant."
+      }
+      
+      example sentence="""
+The dam runs lowing up and down,
+ Looking the way her harmless young one went.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A firebrick wall, or a stone, which forms the front of the hearth of a blast furnace" {
-      label type="domain" value="Metal"
+    
+    sense definition="A king or crowned piece in the game of draughts." {
     }
-
   }
-
-  phrase key="Dam plate" {
-    definition "an iron plate in front of the dam, to strengthen it. Dam \\Dam\\, n. [OE. dame mistress, lady; also, mother, dam. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A barrier to prevent the flow of a liquid; esp., a bank of earth, or wall of any kind, as of masonry or wood, built across a water course, to confine and keep back flowing water." {
+    }
+    
+    sense definition="A firebrick wall, or a stone, which forms the front of the hearth of a blast furnace." {
+      
+      label type="domain" value="Blast Furnace"
+    }
   }
-
-  phrase key="Dame" {
-    definition "A female parent; -- used of beasts, especially of quadrupeds; sometimes applied in contempt to a human mother. Our sire and dam, now confined to horses, are a relic of this age (13th century) . . . .Dame is used of a hen; we now make a great difference between dame and dam. --T. L. K. Oliphant. The dam runs lowing up end down, Looking the way her harmless young one went. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To obstruct or restrain the flow of, by a dam; to confine by constructing a dam, as a stream of water; – generally used with in or up." {
+      
+      example sentence="I’ll have the current in this place dammed up." {
+        citation source="Shak."
+      }
+      
+      example sentence="A weight of earth that dams in the water." {
+        citation source="Mortimer."
+      }
+    }
+    
+    sense definition="To shut up; to stop up; to close; to restrain." {
+      
+      example sentence="""
+The strait pass was dammed
+ With dead men hurt behind, and cowards.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Damming" {
-    definition "To obstruct or restrain the flow of, by a dam; to confine by constructing a dam, as a stream of water; -- generally used with in or up. I'll have the current in this place dammed up. --Shak. A weight of earth that dams in the water. --Mortimer"
-  }
-
-  phrase key="To dam out" {
-    definition "to keep out by means of a dam"
-  }
-
 }

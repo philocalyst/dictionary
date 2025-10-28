@@ -1,18 +1,44 @@
 dictionary-entry headword="Seel" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Seel , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Seeled"
+  
+  etymology "[F. siller, ciller, fr. cil an eyelash, L. cilium.]"
+  pronunciation respelling="(sēl)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To close the eyes of (a hawk or other bird) by drawing through the lids threads which were fastened over the head." {
+      
+      example sentence="Fools climb to fall: fond hopes, like seeled doves for want of better light, mount till they end their flight with falling." {
+        citation source="J. Reading."
+      }
     }
-
+    
+    sense definition="Hence, to shut or close, as the eyes; to blind." {
+      
+      example sentence="""
+Come, seeling night,
+ Scarf up the tender eye of pitiful day.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Cold death, with a violent fate, his sable eyes did seel." {
+        citation source="Chapman."
+      }
+    }
   }
-
-  phrase key="Seeling" {
-    definition "To close the eyes of (a hawk or other bird) by drawing through the lids threads which were fastened over the head. --Bacon. Fools climb to fall: fond hopes, like seeled doves for want of better light, mount till they end their flight with falling. --J. Reading"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To incline to one side; to lean; to roll, as a ship at sea." {
+    }
   }
-
-  phrase key="Silly" {
-    definition "Good fortune; favorable opportunity; prosperity. . --Chaucer"
-    example "So have I seel"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Good fortune; favorable opportunity; prosperity. [Obs.] “So have I seel”." {
+    }
+    
+    sense definition="Time; season; as, hay seel." {
+    }
   }
-
 }

@@ -1,18 +1,39 @@
 dictionary-entry headword="Ravage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rav\"age" region="General American"
-
+  
+  etymology "[F., fr. (assumed) L. rapagium, rapaticum, fr. rapere to carry off by force, to ravish. See Rapacious, Ravish.]"
+  pronunciation respelling="(răv′ā̍j; 48)" language="en" script="Latn"
+  pronunciation respelling="(răv′ā̍jd)" language="en" script="Latn"
+  pronunciation respelling="(răv′ā̍-jĭng)" language="en" script="Latn"
+  pronunciation respelling="Rav′age " language="en" script="Latn"
+  pronunciation respelling="Rav′age" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Ravage (?; 48), n. [F., fr. (assumed) L. rapagium, rapaticum, fr. rapere to carry off by force, to ravish. See" {
+    
+    sense definition="Desolation by violence; violent ruin or destruction; devastation; havoc; waste; as, the ravage of a lion; the ravages of fire or tempest; the ravages of an army, or of time." {
+      
+      example sentence="""
+Would one think ’t were possible for love
+ To make such ravage in a noble soul?
+""" {
+        citation source="Addison."
+      }
     }
-
   }
-
-  phrase key="Rapacious" {
-    definition "] Desolation by violence; violent ruin or destruction; devastation; havoc; waste; as, the ravage of a lion; the ravages of fire or tempest; the ravages of an army, or of time. Ravage \\Rav\"age\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To lay waste by force; to desolate by violence; to commit havoc or devastation upon; to spoil; to plunder; to consume." {
+      
+      example sentence="""
+Already Caesar
+ Has ravaged more than half the globe.
+""" {
+        citation source="Addison."
+      }
+      
+      example sentence="His lands were daily ravaged, his cattle driven away." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Ravaging" {
-    definition "] To lay waste by force; to desolate by violence; to commit havoc or devastation upon; to spoil; to plunder; to consume. Already C[ae]sar Has ravaged more than half the globe. --Addison. His lands were daily ravaged, his cattle driven away. --Macaulay. Syn: To despoil; pillage; plunger; sack; spoil; devastate; desolate; destroy; waste; ruin"
-  }
-
 }

@@ -1,28 +1,48 @@
 dictionary-entry headword="Classical" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Clas\"sic" region="General American"
-
-  etymology "L. classicus relating to the classes of the Roman people, and especially to the frist class; hence, of the first rank, superior, from classis class: cf. F. classique. See {Class}, n."
-
+  
+  etymology "[L. classicus relating to the classes of the Roman people, and especially to the frist class; hence, of the first rank, superior, from classis class: cf. F. classique. See Class, noun]"
+  pronunciation respelling="(klăs′sĭk)" language="en" script="Latn"
+  pronunciation respelling="Clas′sic " language="en" script="Latn"
+  pronunciation respelling="Clas′sic-al" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Of or relating to the first class or rank, especially in literature or art. Give, as thy last memorial to the age, One classic drama, and reform the stage. --Byron. Mr. Greaves may justly be reckoned a classical author on this subject [Roman weights and coins]. --Arbuthnot" {
+    
+    sense definition="Of or relating to the first class or rank, especially in literature or art." {
+      
+      example sentence="""
+Give, as thy last memorial to the age,
+ One classic drama, and reform the stage.
+""" {
+        citation source="Byron."
+      }
+      
+      example sentence="Mr. Greaves may justly be reckoned a classical author on this subject [Roman weights and coins]." {
+        citation source="Arbuthnot."
+      }
     }
-
-  }
-
-  part-of-speech pos="pronoun" {
-    sense definition="Of or pertaining to the ancient Greeks and Romans, esp. to Greek or Roman authors of the highest rank, or of the period when their best literature was produced; of or pertaining to places inhabited by the ancient Greeks and Romans, or rendered famous by their deeds. Though throned midst Latium's classic plains. --Mrs. Hemans. The epithet classical, as applied to ancient authors, is determined less by the purity of their style than by the period at which they wrote. --Brande & C. He [Atterbury] directed the classical studies of the undergraduates of his college. --Macaulay" {
+    
+    sense definition="Of or pertaining to the ancient Greeks and Romans, esp. to Greek or Roman authors of the highest rank, or of the period when their best literature was produced; of or pertaining to places inhabited by the ancient Greeks and Romans, or rendered famous by their deeds." {
+      
+      example sentence="Though throned midst Latium’s classic plains." {
+        citation source="Mrs. Hemans."
+      }
+      
+      example sentence="The epithet classical, as applied to ancient authors, is determined less by the purity of their style than by the period at which they wrote." {
+        citation source="Brande & C."
+      }
+      
+      example sentence="He [Atterbury] directed the classical studies of the undergraduates of his college." {
+        citation source="Macaulay."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Conforming to the best authority in literature and art; chaste; pure; refined; as, a classical style. Classical, provincial, and national synods. --Macaulay" {
+    
+    sense definition="Conforming to the best authority in literature and art; chaste; pure; refined; as, a classical style." {
+      
+      example sentence="Classical, provincial, and national synods." {
+        citation source="Macaulay."
+      }
+      
+      label type="domain" value="Arch."
     }
-
   }
-
-  phrase key="Classicals orders" {
-    definition "See under"
-  }
-
 }

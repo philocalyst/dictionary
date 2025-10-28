@@ -1,28 +1,99 @@
 dictionary-entry headword="Tire" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[Aphetic form of attire; OE. tir, a tir. See Attire.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Tire , n. A tier, row, or rank. See . In posture to displode their second tire Of thunder. --Milton. Tire \\Tire\\, n. [Aphetic form of attire; OE. tir, a tir. See" {
-      cross-reference type="related term" target="Tier"
+    
+    sense definition="A tier, row, or rank. See Tier." {
+      
+      example sentence="""
+In posture to displode their second tire
+ Of thunder.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Tier , n. A chold's apron covering the upper part of the body, and tied with tape or cord; a pinafore. [Written also .]" {
-      cross-reference type="related term" target="tire"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Attire; apparel." {
     }
-
+    
+    sense definition="A covering for the head; a headdress." {
+      
+      example sentence="On her head she wore a tire of gold." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A child’s apron, covering the breast and having no sleeves; a pinafore; a tier." {
+    }
+    
+    sense definition="Furniture; apparatus; equipment." {
+    }
+    
+    sense definition="A ring, hoop or band, as of rubber or metal, on the circumference of the wheel of a vehicle, to impart strength and receive the wear. In Britain, spelled tyre." {
+    }
   }
-
-  phrase key="Attire" {
-    definition "Attire; apparel. --Shak"
-    example "Having rich tire about you."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To adorn; to attire; to dress." {
+      
+      example sentence="[Jezebel] painted her face, and tired her head." {
+        citation source="2 Kings ix. 30."
+      }
+    }
   }
-
-  phrase key="To tire out" {
-    definition "To seize, pull, and tear prey, as a hawk does. [Obs.] Even as an empty eagle, sharp by fast, Tires with her beak on feathers, flesh, and bone. --Shak. Ye dregs of baseness, vultures among men, That tire upon the hearts of generous spirits. --B. Jonson"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To seize, pull, and tear prey, as a hawk does." {
+      
+      example sentence="""
+Even as an empty eagle, sharp by fast,
+ Tires with her beak on feathers, flesh, and bone.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Ye dregs of baseness, vultures among men,
+ That tire upon the hearts of generous spirits.
+""" {
+        citation source="B. Jonson."
+      }
+    }
+    
+    sense definition="To seize, rend, or tear something as prey; to be fixed upon, or engaged with, anything." {
+      
+      example sentence="""
+Thus made she her remove,
+ And left wrath tiring on her son.
+""" {
+        citation source="Chapman."
+      }
+      
+      example sentence="Upon that were my thoughts tiring." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Tiring" {
-    definition "] To become weary; to be fatigued; to have the strength fail; to have the patience exhausted; as, a feeble person soon tires"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To become weary; to be fatigued; to have the strength fail; to have the patience exhausted; as, a feeble person soon tires." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To exhaust the strength of, as by toil or labor; to exhaust the patience of; to wear out (one's interest, attention, or the like); to weary; to fatigue; to jade." {
+      
+      example sentence="Tired with toil, all hopes of safety past." {
+        citation source="Dryden."
+      }
+    }
+  }
 }

@@ -1,12 +1,33 @@
 dictionary-entry headword="Simply" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sim\"ply" region="General American"
-
-  etymology "They"
-
-  part-of-speech pos="adjective" {
-    sense definition="In a simple manner or state; considered in or by itself; without addition; along; merely; solely; barely. make that now good or evil, . . . which otherwise of itself were not simply the one or the other. --Hooker. Simply the thing I am Shall make me live. --Shak" {
+  pronunciation respelling="Sim′ply" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a simple manner or state; considered in or by itself; without addition; along; merely; solely; barely." {
+      
+      example sentence="[They] make that now good or evil, . . . which otherwise of itself were not simply the one or the other." {
+        citation source="Hooker."
+      }
+      
+      example sentence="""
+Simply the thing I am
+ Shall make me live.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Plainly; without art or subtlety." {
+      
+      example sentence="""
+Subverting worldly strong and worldly wise
+ By simply meek.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Weakly; foolishly." {
+    }
   }
-
 }

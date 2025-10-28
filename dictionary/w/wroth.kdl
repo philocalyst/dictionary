@@ -1,16 +1,21 @@
 dictionary-entry headword="Wroth" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wroth, wrap, AS. wr[=a"
-
+  
+  etymology "[OE. wroth, wrap, AS. wrāð wroth, crooked, bad; akin to wrīðan to writhe, and to OS. wrēðangry, D. wreed cruel, OHG. reid twisted, Icel. reiðr angry, Dan. & Sw. vred. See Writhe, and cf. Wrath.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="Wroth , a. [eth] wroth, crooked, bad; akin to wr[=i][eth]an to writhe, and to OS. wr[=e][eth]angry, D. wreed cruel, OHG. reid twisted, Icel. rei[eth]r angry, Dan. & Sw. vred. See , and cf" {
-      cross-reference type="related term" target="Writhe"
+    
+    sense definition="Full of wrath; angry; incensed; much exasperated; wrathful." {
+      
+      example sentence="""
+Revel and truth as in a low degree,
+ They be full wroth [*i. e.*, at enmity] all day.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Cain was very wroth, and his countenance fell." {
+        citation source="Gen. iv. 5."
+      }
     }
-
   }
-
-  phrase key="Wrath" {
-    definition "] Full of wrath; angry; incensed; much exasperated; wrathful. --Milton. Revel and truth as in a low degree, They be full wroth all day. --Chaucer. Cain was very wroth, and his countenance fell. --Gen. iv. 5"
-    example "Wroth to see his kingdom fail."
-  }
-
 }

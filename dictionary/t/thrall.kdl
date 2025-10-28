@@ -1,19 +1,43 @@
 dictionary-entry headword="Thrall" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. thral, [thorn"
-
-  part-of-speech pos="adjective" {
-    sense definition="A slave; a bondman. --Chaucer. Gurth, the born thrall of Cedric. --Sir W. Scott" {
-    }
-
-    sense definition="A shelf; a stand for barrels, etc. [Prov. Eng.] Thrall \\Thrall\\, a. Of or pertaining to a thrall; in the condition of a thrall; bond; enslaved. [Obs.] --Spenser. The fiend that would make you thrall and bond. --Chaucer. Thrall \\Thrall\\, v. t. To enslave. [Obs. or Poetic] --Spenser" {
-    }
-
-  }
-
+  
+  etymology "[OE. thral, þral, Icel. þræll, perhaps through AS. þrǣl; akin to Sw. träl, Dan. træl, and probably to AS. þrægian to run, Goth. þragjan, Gr. τρέχειν; cf. OHG. dregil, drigil, a servant.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Slavery; bondage; servitude; thraldom. --Tennyson. He still in thrall Of all-subdoing sleep. --Chapman" {
+    
+    sense definition="A slave; a bondman." {
+      
+      example sentence="Gurth, the born thrall of Cedric." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="Slavery; bondage; servitude; thraldom." {
+      
+      example sentence="""
+He still in thrall
+ Of all-subdoing sleep.
+""" {
+        citation source="Chapman."
+      }
+    }
+    
+    sense definition="A shelf; a stand for barrels, etc." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to a thrall; in the condition of a thrall; bond; enslaved." {
+      
+      example sentence="The fiend that would make you thrall and bond." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To enslave." {
+    }
+  }
 }

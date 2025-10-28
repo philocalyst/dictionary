@@ -1,34 +1,65 @@
 dictionary-entry headword="Squint" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="To turn to an oblique position; to direct obliquely; as, to squint an eye" {
-    }
-
-    sense definition="To cause to look with noncoincident optic axes. He . . . squints the eye, and makes the harelid. --Shak. Squint \\Squint\\, n" {
-    }
-
-    sense definition="The act or habit of squinting" {
-    }
-
-  }
-
+  
+  etymology "[Cf. D. schuinte a slope, schuin, schuinsch, sloping, oblique, schuins slopingly. Cf. Askant, Askance, Asquint.]"
+  pronunciation respelling="(skwĭnt)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A want of coincidence of the axes of the eyes; strabismus" {
-      label type="domain" value="Medicine"
+    
+    sense definition="Looking obliquely." {
     }
-
-    sense definition="Same as . Squint \\Squint\\, a. [Cf. D. schuinte a slope, schuin, schuinisch, sloping, oblique, schuins slopingly. Cf" {
-      label type="domain" value="Arch"
-      cross-reference type="related term" target="Hagioscope"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Looking askance." {
     }
-
   }
-
-  phrase key="Askant" {
-    definition "Looking obliquely. Specifically , not having the optic axes coincident; -- said of the eyes. See , n., 2"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To see or look obliquely, asquint, or awry, or with a furtive glance." {
+      
+      example sentence="Some can squint when they will." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To have the axes of the eyes not coincident; to be cross-eyed." {
+    }
+    
+    sense definition="To deviate from a true line; to run obliquely." {
+    }
+    
+    sense definition="To have an indirect bearing, reference, or implication; to have an allusion to, or inclination towards, something." {
+      
+      example sentence="Yet if the following sentence means anything, it is a squinting toward hypnotism." {
+        citation source="The Forum."
+      }
+    }
   }
-
-  phrase key="Squinting" {
-    definition "To see or look obliquely, asquint, or awry, or with a furtive glance. Some can squint when they will. --Bacon"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To turn to an oblique position; to direct obliquely; as, to squint an eye." {
+    }
+    
+    sense definition="To cause to look with noncoincident optic axes." {
+      
+      example sentence="He . . . squints the eye, and makes the harelid." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act or habit of squinting." {
+    }
+    
+    sense definition="A want of coincidence of the axes of the eyes; strabismus." {
+    }
+    
+    sense definition="Same as Hagioscope." {
+    }
+  }
 }

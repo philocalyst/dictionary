@@ -1,64 +1,75 @@
 dictionary-entry headword="Rush" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. rusche, rische, resche, AS. risce, akin to LG. rusk, risch, D. & G. rusch; all probably fr. L. ruscum butcher's broom; akin to Goth. raus reed, G. rohr."
-
-  part-of-speech pos="adjective" {
-    sense definition="A name given to many aquatic or marsh-growing endogenous plants with soft, slender stems, as the species of and . Note: Some species are used in bottoming chairs and plaiting mats, and the pith is used in some places for wicks to lamps and rushlights" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Juncus"
-      cross-reference type="related term" target="Scirpus"
+  
+  etymology "[OE. rusche, rische, resche, AS. risce, akin to LG. rusk, risch, D. & G. rusch; all probably fr. L. ruscum butcher’s broom; akin to Goth. raus reed, G. rohr.]"
+  pronunciation respelling="(rŭsh)" language="en" script="Latn"
+  pronunciation respelling="(rŭsht)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A name given to many aquatic or marsh-growing endogenous plants with soft, slender stems, as the species of Juncus and Scirpus." {
     }
-
-    sense definition="The merest trifle; a straw. John Bull's friendship is not worth a rush. --Arbuthnot" {
+    
+    sense definition="The merest trifle; a straw." {
+      
+      example sentence="John Bull's friendship is not worth a rush." {
+        citation source="Arbuthnot."
+      }
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Bog rush" {
-    definition "See under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move forward with impetuosity, violence, and tumultuous rapidity or haste; as, armies rush to battle; waters rush down a precipice." {
+      
+      example sentence="Like to an entered tide, they all rush by." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To enter into something with undue haste and eagerness, or without due deliberation and preparation; as, to rush business or speculation." {
+      
+      example sentence="They . . . never think it to be a part of religion to rush into the office of princes and ministers." {
+        citation source="Sprat."
+      }
+    }
   }
-
-  phrase key="Club rush" {
-    definition "any rush of the genus"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To push or urge forward with impetuosity or violence; to hurry forward." {
+    }
+    
+    sense definition="To recite (a lesson) or pass (an examination) without an error." {
+    }
   }
-
-  phrase key="Flowering rush" {
-    definition "See under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A moving forward with rapidity and force or eagerness; a violent motion or course; as, a rush of troops; a rush of winds; a rush of water." {
+      
+      example sentence="A gentleman of his train spurred up his horse, and, with a violent rush, severed him from the duke." {
+        citation source="Sir H. Wotton."
+      }
+    }
+    
+    sense definition="Great activity with pressure; as, a rush of business." {
+    }
+    
+    sense definition="A perfect recitation." {
+    }
+    
+    sense definition="A rusher; as, the center rush, whose place is in the center of the rush line; the end rush." {
+    }
+    
+    sense definition="The act of running with the ball." {
+      
+      label type="domain" value="Football"
+      
+      label type="domain" value="Football"
+    }
   }
-
-  phrase key="Nut rush" {
-    definition "Any plant of the genus , rushlike plants with hard nutlike fruits. (b) A name for several species of having tuberous roots"
-  }
-
-  phrase key="Rush broom" {
-    definition "an Australian leguminous plant (), having long, slender branches. Also, the Spanish broom. See under"
-  }
-
-  phrase key="Rush candle" {
-    definition "See under"
-  }
-
-  phrase key="Rush grass" {
-    definition "any grass of the genus , grasses with wiry stems and one-flowered spikelets"
-  }
-
-  phrase key="Rush toad" {
-    definition "the natterjack"
-  }
-
-  phrase key="Scouring rush" {
-    definition "Same as , under"
-  }
-
-  phrase key="Spike rush" {
-    definition "any rushlike plant of the genus , in which the flowers grow in dense spikes"
-  }
-
-  phrase key="Sweet rush" {
-    definition "a sweet-scented grass of Arabia, etc. (), used in Oriental medical practice"
-  }
-
-  phrase key="Wood rush" {
-    definition "To move forward with impetuosity, violence, and tumultuous rapidity or haste; as, armies rush to battle; waters rush down a precipice. Like to an entered tide, they all rush by. --Shak"
-  }
-
 }

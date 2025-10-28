@@ -1,63 +1,88 @@
 dictionary-entry headword="Sole" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sol" region="General American"
-
-  etymology "From hydrosol an aqueous colloidal solution, confused with G. sole, soole, salt water from which salt is obtained."
-
+  
+  etymology "[From hydrosol an aqueous colloidal solution, confused with G. sole, soole, salt water from which salt is obtained.]"
+  pronunciation respelling="(sōl)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Sol Sole \\Sole\\, n. A fluid mixture of a colloid and a liquid; a liquid colloidal solution or suspension. Sole \\Sole\\, a. [L. solus, or OF. sol, F. seul (fr. L. solus; cf. L. sollus whole, entire. Cf" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="Desolate"
-      cross-reference type="related term" target="Solemn"
+    
+    sense definition="A fluid mixture of a colloid and a liquid; a liquid colloidal solution or suspension." {
     }
-
-    sense definition="Sole , n. (Zo[\"o]l.) Any one of several species of flatfishes of the genus" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any one of several species of flatfishes of the genus Solea and allied genera of the family Soleidae, especially the common European species (Solea vulgaris), which is a valuable food fish." {
     }
-
+    
+    sense definition="Any one of several American flounders somewhat resembling the true sole in form or quality, as the California sole (Lepidopsetta bilineata), the long-finned sole (Glyptocephalus zachirus), and other species." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Solo" {
-    definition "Being or acting without another; single; individual; only. --Shak. He, be sure . . . first and last will reign Sole king. --Milton"
-    example "The sole son of my queen."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The bottom of the foot; hence, also, rarely, the foot itself." {
+      
+      example sentence="The dove found no rest for the sole of her foot." {
+        citation source="Gen. viii. 9."
+      }
+      
+      example sentence="""
+Hast wandered through the world now long a day,
+ Yet ceasest not thy weary soles to lead.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="The bottom of a shoe or boot, or the piece of leather which constitutes the bottom." {
+      
+      example sentence="The “caliga” was a military shoe, with a very thick sole, tied above the instep." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="The bottom or lower part of anything, or that on which anything rests in standing." {
+    }
+    
+    sense definition="The bottom of the body of a plow; – called also slade; also, the bottom of a furrow." {
+    }
+    
+    sense definition="The horny substance under a horse’s foot, which protects the more tender parts." {
+    }
+    
+    sense definition="The bottom of an embrasure." {
+    }
+    
+    sense definition="A piece of timber attached to the lower part of the rudder, to make it even with the false keel." {
+    }
+    
+    sense definition="The seat or bottom of a mine; – applied to horizontal veins or lodes." {
+    }
   }
-
-  phrase key="Corporation sole" {
-    definition "See the Note under . Syn: Single; individual; only; alone; solitary. Sole \\Sole\\, n. [AS. sole, fr. L. soolea (or rather an assumed L. sola), akin to solumround, soil, sole of the foot. Cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish with a sole; as, to sole a shoe." {
+    }
   }
-
-  phrase key="Exile" {
-    definition "The bottom of the foot; hence, also, rarely, the foot itself. The dove found no rest for the sole of her foot. --Gen. viii"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Being or acting without another; single; individual; only." {
+      
+      example sentence="""
+He, be sure . . . first and last will reign
+ Sole king.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Single; unmarried; as, a feme sole." {
+    }
   }
-
-  phrase key="Sole leather" {
-    definition "thick, strong, used for making the soles of boots and shoes, and for other purposes. Sole \\Sole\\, n. (Zo[\"o]l.) Any one of several species of flatfishes of the genus"
-  }
-
-  phrase key="Solea" {
-    definition "and allied genera of the family , especially the common European species (), which is a valuable food fish. (b) Any one of several American flounders somewhat resembling the true sole in form or quality, as the California sole (), the long-finned sole (), and other species"
-  }
-
-  phrase key="Lemon" {
-    definition "or , , a European species of sole ()"
-  }
-
-  phrase key="Smooth sole" {
-    definition "the megrim. Sole \\Sole\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Soling" {
-    definition "] To furnish with a sole; as, to sole a shoe"
-  }
-
-  phrase key="Solea" {
-    definition "and allied genera of the family , especially the common European species (), which is a valuable food fish. (b) Any one of several American flounders somewhat resembling the true sole in form or quality, as the California sole (), the long-finned sole (), and other species"
-  }
-
-  phrase key="Lemon" {
-    definition "or , , a European species of sole ()"
-  }
-
-  phrase key="Smooth sole" {
-    definition "the megrim"
-  }
-
 }

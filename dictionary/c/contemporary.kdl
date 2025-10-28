@@ -1,15 +1,32 @@
 dictionary-entry headword="Contemporary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*tem\"po*ra*ry" region="General American"
-
+  
+  etymology "[Pref. con- + L. temporarius of belonging to time, tempus time. See Temporal, and cf. Contemporaneous.]"
+  pronunciation respelling="Con-tem′po-ra-ry" language="en" script="Latn"
+  pronunciation respelling="Con-tem′po-ra-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Contemporary , a. [Pref. con- + L. temporarius of belonging to time, tempus time. See , and cf" {
-      cross-reference type="related term" target="Temporal"
+    
+    sense definition="Living, occurring, or existing, at the same time; done in, or belonging to, the same times; contemporaneous." {
+      
+      example sentence="This king [Henry VIII.] was contemporary with the greatest monarchs of Europe." {
+        citation source="Strype."
+      }
     }
-
+    
+    sense definition="Of the same age; coeval." {
+      
+      example sentence="""
+A grove born with himself he sees,
+ And loves his old contemporary trees.
+""" {
+        citation source="Cowley."
+      }
+    }
   }
-
-  phrase key="Contemporaneous" {
-    definition "Living, occuring, or existing, at the same time; done in, or belonging to, the same times; contemporaneous. This king was contemporary with the greatest monarchs of Europe. --Strype"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who lives at the same time with another; as, Petrarch and Chaucer were contemporaries." {
+    }
   }
-
 }

@@ -1,10 +1,37 @@
 dictionary-entry headword="Tho" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. [thorn"
-
-  part-of-speech pos="adverb" {
-    sense definition="Tho , adv. [=a].] Then. [Obs.] --Spenser. To do obsequies as was tho the guise. --Chaucer. Tho \\Tho\\, conj. Though. [Reformed spelling.] Tho \\Tho\\, pron. pl. Those. [Obs.] This knowen tho that be to wives bound. --Chaucer. Tho \\Tho\\ ([th][=o]), def. art. The. [Obs.] --Spenser" {
+  
+  etymology "[AS. þā.]"
+  pronunciation respelling="(thō)" language="en" script="Latn"
+  
+  part-of-speech pos="definite article" {
+    
+    sense definition="The." {
     }
-
   }
-
+  
+  part-of-speech pos="plural pronoun" {
+    
+    sense definition="Those." {
+      
+      example sentence="This knowen tho that be to wives bound." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Then." {
+      
+      example sentence="To do obsequies as was tho the guise." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="conjunction" {
+    
+    sense definition="Though." {
+    }
+  }
 }

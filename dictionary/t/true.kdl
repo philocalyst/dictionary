@@ -1,27 +1,55 @@
 dictionary-entry headword="True" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="True (tr), a. Genuine; real; not deviating from the essential characters of a class; as, a lizard is a true reptile; a whale is a true, but not a typical, mammal. True \\True\\, adv. In accordance with truth; truly. --Shak. True \\True\\, a. [Compar. ; superl. .] [OE. trewe, AS. tre['o]we faithful, true, from tre['o]w fidelity, faith, troth; akin to OFries. triuwe, adj., treuwa, n., OS. triuwi, adj., trewa, n., D. trouw, adj. & n., G. treu, adj., treue, n., OHG. gitriuwi, adj., triuwa, n., Icel. tryggr, adj., Dan. tro, adj. & n., Sw. trogen, adj., tro, n., Goth. triggws, adj., triggwa, n., trauan to trust, OPruss druwis faith. Cf" {
-      label type="domain" value="Biol"
-      cross-reference type="related term" target="Truer"
-      cross-reference type="related term" target="Truest"
+  
+  etymology "[OE. trewe, AS. treówe faithful, true, from treów fidelity, faith, troth; akin to OFries. triuwe, adj., treuwa, n., OS. triuwi, adj., trewa, n., D. trouw, adj. & n., G. treu, adj., treue, n., OHG. gitriuwi, adj., triuwa, noun, Icel. tryggr, adj., Dan. tro, adj. & n., Sw. trogen, adj., tro, n., Goth. triggws, adj., triggwa, n., trauan to trust, OPruss druwis faith. Cf. Trow, Trust, Truth.]"
+  pronunciation respelling="(trṳ)" language="en" script="Latn"
+  pronunciation respelling="(trṳ′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Conformable to fact; in accordance with the actual state of things; correct; not false, erroneous, inaccurate, or the like; as, a true relation or narration; a true history; a declaration is true when it states the facts." {
     }
-
+    
+    sense definition="Right to precision; conformable to a rule or pattern; exact; accurate; as, a true copy; a true likeness of the original." {
+      
+      example sentence="Making his eye, foot, and hand keep true time." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="Steady in adhering to friends, to promises, to a prince, or the like; unwavering; faithful; loyal; not false, fickle, or perfidious; as, a true friend; a wife true to her husband; an officer true to his charge." {
+      
+      example sentence="""
+Thy so true,
+ So faithful, love unequaled.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Dare to be true: nothing can need a lie." {
+        citation source="Herbert."
+      }
+    }
+    
+    sense definition="Actual; not counterfeit, adulterated, or pretended; genuine; pure; real; as, true balsam; true love of country; a true Christian." {
+      
+      example sentence="The true light which lighteth every man that cometh into the world." {
+        citation source="John i. 9."
+      }
+      
+      example sentence="True ease in writing comes from art, not chance." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Genuine; real; not deviating from the essential characters of a class; as, a lizard is a true reptile; a whale is a true, but not a typical, mammal." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Trow" {
-    definition "Conformable to fact; in accordance with the actual state of things; correct; not false, erroneous, inaccurate, or the like; as, a true relation or narration; a true history; a declaration is true when it states the facts"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In accordance with truth; truly." {
+    }
   }
-
-  phrase key="Out of true" {
-    definition "varying from correct mechanical form, alignment, adjustment, etc.; -- said of a wall that is not perpendicular, of a wheel whose circumference is not in the same plane, and the like"
-  }
-
-  phrase key="A true bill" {
-    definition "a bill of indictment which is returned by the grand jury so indorsed, signifying that the charges to be true"
-  }
-
-  phrase key="True time" {
-    definition "See under"
-  }
-
 }

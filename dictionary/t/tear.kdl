@@ -1,53 +1,79 @@
 dictionary-entry headword="Tear" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. teár; akin to G. zärhe, OHG. zahar, OFries. & Icel. tār, Sw. tår, Dan. taare, Goth. tagr, OIr. dēr, W. dagr, OW. dacr, L. lacrima, lacruma, for older dacruma, Gr. δάκρυ, δάκρυον, δάκρυμα. √59. Cf. Lachrymose.]"
+  pronunciation respelling="(tēr)" language="en" script="Latn"
+  pronunciation respelling="(târ)" language="en" script="Latn"
+  pronunciation respelling="(tōr)" language="en" script="Latn"
+  pronunciation respelling="(târ)" language="en" script="Latn"
+  pronunciation respelling="(tōrn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Tear , n. A partially vitrified bit of clay in glass" {
-      label type="domain" value="Glass Manuf"
+    
+    sense definition="A drop of the limpid, saline fluid secreted, normally in small amount, by the lachrymal gland, and diffused between the eye and the eyelids to moisten the parts and facilitate their motion. Ordinarily the secretion passes through the lachrymal duct into the nose, but when it is increased by emotion or other causes, it overflows the lids." {
+      
+      example sentence="And yet for thee ne wept she never a tear." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="Something in the form of a transparent drop of fluid matter; also, a solid, transparent, tear-shaped drop, as of some balsams or resins." {
+      
+      example sentence="""
+Let Araby extol her happy coast,
+ Her fragrant flowers, her trees with precious tears.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="That which causes or accompanies tears; a lament; a dirge." {
+    }
+    
+    sense definition="A partially vitrified bit of clay in glass." {
+    }
   }
-
-  phrase key="Tears of St. Lawrence" {
-    definition "the Perseid shower of meteors, seen every year on or about the eve of St. Lawrence, August 9th"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To separate by violence; to pull apart by force; to rend; to lacerate; as, to tear cloth; to tear a garment; to tear the skin or flesh." {
+      
+      example sentence="Tear him to pieces; he’s a conspirator." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Hence, to divide by violent measures; to disrupt; to rend; as, a party or government torn by factions." {
+    }
+    
+    sense definition="To rend away; to force away; to remove by force; to sunder; as, a child torn from its home." {
+      
+      example sentence="""
+The hand of fate
+ Hath torn thee from me.
+""" {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To pull with violence; as, to tear the hair." {
+    }
+    
+    sense definition="To move violently; to agitate." {
+    }
   }
-
-  phrase key="T. of wine" {
-    definition "A drop of the limpid, saline fluid secreted, normally in small amount, by the lachrymal gland, and diffused between the eye and the eyelids to moisten the parts and facilitate their motion. Ordinarily the secretion passes through the lachrymal duct into the nose, but when it is increased by emotion or other causes, it overflows the lids. And yet for thee ne wept she never a tear. --Chaucer"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To divide or separate on being pulled; to be rent; as, this cloth tears easily." {
+    }
+    
+    sense definition="To move and act with turbulent violence; to rush with violence; hence, to rage; to rave." {
+    }
   }
-
-  phrase key="Tare" {
-    definition ") (tr); p. p. (t[=o]rn); p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of tearing, or the state of being torn; a rent; a fissure." {
+    }
   }
-
-  phrase key="Tearing" {
-    definition "] ra, Goth. gata['i]ran to destroy, Lith. dirti to flay, Russ. drate to pull, to tear, Gr. de`rein to flay, Skr. dar to burst. [root]63. Cf"
-  }
-
-  phrase key="Epidermis" {
-    definition "To separate by violence; to pull apart by force; to rend; to lacerate; as, to tear cloth; to tear a garment; to tear the skin or flesh. Tear him to pieces; he's a conspirator. --Shak"
-  }
-
-  phrase key="To tear a cat" {
-    definition "to rant violently; to rave; -- especially applied to theatrical ranting. --Shak"
-  }
-
-  phrase key="To tear down" {
-    definition "to demolish violently; to pull or pluck down"
-  }
-
-  phrase key="To tear off" {
-    definition "to pull off by violence; to strip"
-  }
-
-  phrase key="To tear out" {
-    definition "to pull or draw out by violence; as, to tear out the eyes"
-  }
-
-  phrase key="To tear up" {
-    definition "to rip up; to remove from a fixed state by violence; as, to tear up a floor; to tear up the foundation of government or order. Tear \\Tear\\, n. The act of tearing, or the state of being torn; a rent; a fissure. --Macaulay"
-  }
-
-  phrase key="Wear and tear" {
-    definition "See under , n"
-  }
-
 }

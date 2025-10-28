@@ -1,25 +1,35 @@
 dictionary-entry headword="Strangle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Stran\"gle" region="General American"
-
-  etymology "imp. & p. p. {Strangled}; p. pr. & vb. n. {Strangling}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To compress the windpipe of (a person or animal) until death results from stoppage of respiration; to choke to death by compressing the throat, as with the hand or a rope. Our Saxon ancestors compelled the adulteress to strangle herself. --Ayliffe" {
+  
+  etymology "[OF. estrangler, F. étrangler, L. strangulare, Gr. �, �, fr. � a halter; and perhaps akin to E. string, n. Cf. Strain, String.]"
+  pronunciation respelling="Stran′gle" language="en" script="Latn"
+  pronunciation respelling="Stran′gle" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To compress the windpipe of (a person or animal) until death results from stoppage of respiration; to choke to death by compressing the throat, as with the hand or a rope." {
+      
+      example sentence="Our Saxon ancestors compelled the adulteress to strangle herself." {
+        citation source="Ayliffe."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To stifle, choke, or suffocate in any manner. Shall I not then be stifled in the vault, . . . And there die strangled ere my Romeo comes? --Shak" {
+    
+    sense definition="To stifle, choke, or suffocate in any manner." {
+      
+      example sentence="""
+Shall I not then be stifled in the vault, . . . 
+ And there die strangled ere my Romeo comes?
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To hinder from appearance; to stifle; to suppress. --Shak" {
-      example "Strangle such thoughts."
+    
+    sense definition="To hinder from appearance; to stifle; to suppress." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be strangled, or suffocated." {
+    }
+  }
 }

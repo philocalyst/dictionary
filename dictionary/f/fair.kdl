@@ -1,86 +1,121 @@
 dictionary-entry headword="Fair" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Fairer}; superl. {Fairest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Free from spots, specks, dirt, or imperfection; unblemished; clean; pure. A fair white linen cloth. --Book of Common Prayer" {
+  
+  etymology "[OE. fair, fayer, fager, AS. fæger; akin to OS. & OHG. fagar, Icel. fagr, Sw. fager, Dan. faver, Goth. fagrs fit, also to E. fay, G. fügen, to fit. fegen to sweep, cleanse, and prob. also to E. fang, peace, pact, Cf. Fang, Fain, Fay to fit.]"
+  pronunciation respelling="(fâr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Free from spots, specks, dirt, or imperfection; unblemished; clean; pure." {
+      
+      example sentence="A fair white linen cloth." {
+        citation source="Book of Common Prayer."
+      }
     }
-
-    sense definition="Pleasing to the eye; handsome; beautiful. Who can not see many a fair French city, for one fair French made. --Shak" {
+    
+    sense definition="Pleasing to the eye; handsome; beautiful." {
+      
+      example sentence="Who can not see many a fair French city, for one fair French made." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Without a dark hue; light; clear; as, a fair skin. The northern people large and fair-complexioned. --Sir M. Hale" {
+    
+    sense definition="Without a dark hue; light; clear; as, a fair skin." {
+      
+      example sentence="The northern people large and fair-complexioned." {
+        citation source="Sir M. Hale."
+      }
     }
-
-    sense definition="Not overcast; cloudless; clear; pleasant; propitious; favorable; -- said of the sky, weather, or wind, etc.; as, a fair sky; a fair day. You wish fair winds may waft him over. --Prior" {
+    
+    sense definition="Not overcast; cloudless; clear; pleasant; propitious; favorable; – said of the sky, weather, or wind, etc.; as, a fair sky; a fair day." {
+      
+      example sentence="You wish fair winds may waft him over." {
+        citation source="Prior."
+      }
     }
-
-    sense definition="Free from obstacles or hindrances; unobstructed; unincumbered; open; direct; -- said of a road, passage, etc.; as, a fair mark; in fair sight; a fair view. The caliphs obtained a mighty empire, which was in a fair way to have enlarged. --Sir W. Raleigh" {
+    
+    sense definition="Free from obstacles or hindrances; unobstructed; unincumbered; open; direct; – said of a road, passage, etc.; as, a fair mark; in fair sight; a fair view." {
+      
+      example sentence="The caliphs obtained a mighty empire, which was in a *fair *way to have enlarged." {
+        citation source="Sir W. Raleigh."
+      }
     }
-
-    sense definition="Without sudden change of direction or curvature; smooth; fowing; -- said of the figure of a vessel, and of surfaces, water lines, and other lines" {
-      label type="domain" value="Shipbuilding"
+    
+    sense definition="Without sudden change of direction or curvature; smooth; flowing; – said of the figure of a vessel, and of surfaces, water lines, and other lines." {
     }
-
-    sense definition="Characterized by frankness, honesty, impartiality, or candor; open; upright; free from suspicion or bias; equitable; just; -- said of persons, character, or conduct; as, a fair man; fair dealing; a fair statement. --Shak" {
-      example "I would call it fair play."
+    
+    sense definition="Characterized by frankness, honesty, impartiality, or candor; open; upright; free from suspicion or bias; equitable; just; – said of persons, character, or conduct; as, a fair man; fair dealing; a fair statement." {
     }
-
-    sense definition="Free from any marked characteristic; average; middling; as, a fair specimen. The news is very fair and good, my lord. --Shak" {
+    
+    sense definition="Pleasing; favorable; inspiring hope and confidence; – said of words, promises, etc." {
+      
+      example sentence="When fair words and good counsel will not prevail on us, we must be frighted into our duty." {
+        citation source="L’ Estrange."
+      }
     }
-
+    
+    sense definition="Distinct; legible; as, fair handwriting." {
+    }
+    
+    sense definition="Free from any marked characteristic; average; middling; as, a fair specimen." {
+      
+      example sentence="The news is very fair and good, my lord." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Baseball"
+      
+      label type="domain" value="Zool."
+    }
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Clearly; openly; frankly; civilly; honestly; favorably; auspiciously; agreeably." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Pleasing; favorable; inspiring hope and confidence; -- said of words, promises, etc. When fair words and good counsel will not prevail on us, we must be frighted into our duty. --L' Estrange" {
+    
+    sense definition="Fairness, beauty." {
     }
-
-    sense definition="Distinct; legible; as, fair handwriting" {
+    
+    sense definition="A fair woman; a sweetheart." {
+      
+      example sentence="I have found out a gift for my fair." {
+        citation source="Shenstone."
+      }
     }
-
+    
+    sense definition="Good fortune; good luck." {
+      
+      example sentence="Now fair befall thee !" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Fair ball" {
-    definition "A ball passing over the home base at the height called for by the batsman, and delivered by the pitcher while wholly within the lines of his position and facing the batsman. (b) A batted ball that falls inside the foul lines; -- called also a"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make fair or beautiful." {
+      
+      example sentence="Fairing the foul." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To make smooth and flowing, as a vessel's lines." {
+    }
   }
-
-  phrase key="Fair maid" {
-    definition "The European pilchard () when dried. (b) The southern scup (). [Virginia]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A gathering of buyers and sellers, assembled at a particular place with their merchandise at a stated or regular season, or by special appointment, for trade." {
+    }
+    
+    sense definition="A festival, and sale of fancy articles. erc., usually for some charitable object; as, a Grand Army fair; a church fair." {
+    }
+    
+    sense definition="A competitive exhibition of wares, farm products, etc., not primarily for purposes of sale; as, the Mechanics' fair; an agricultural fair." {
+    }
   }
-
-  phrase key="Fair one" {
-    definition "a handsome woman; a beauty"
-  }
-
-  phrase key="Fair play" {
-    definition "equitable or impartial treatment; a fair or equal chance; justice"
-  }
-
-  phrase key="From fair to middling" {
-    definition "passable; tolerable"
-  }
-
-  phrase key="The fair sex" {
-    definition "To make fair or beautiful. Fairing the foul. --Shak"
-  }
-
-  phrase key="After the fair" {
-    definition "Too late. Fair \\Fair\\, adv. Clearly; openly; frankly; civilly; honestly; favorably; auspiciously; agreeably"
-  }
-
-  phrase key="Fair and square" {
-    definition "justly; honestly; equitably; impartially"
-  }
-
-  phrase key="To bid fair" {
-    definition "See under"
-  }
-
-  phrase key="To speak fair" {
-    definition "Fairness, beauty. [Obs.] --Shak"
-  }
-
-  phrase key="The fair" {
-    definition "anything beautiful; women, collectively. ``For slander's mark was ever yet the fair.'' --Shak"
-  }
-
 }

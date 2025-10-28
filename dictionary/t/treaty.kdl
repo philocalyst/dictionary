@@ -1,25 +1,28 @@
 dictionary-entry headword="Treaty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Trea\"ty" region="General American"
-
-  etymology "OE. tretee, F. trait['e"
-
+  
+  etymology "[OE. tretee, F. traité, LL. tractatus; cf. L. tractatus a handling, treatment, consultation, tractate. See Treat, and cf. Tractate.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Trea′ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of treating for the adjustment of differences, as for forming an agreement; negotiation. --Chaucer. He cast by treaty and by trains Her to persuade. --Spenser" {
-      example "By sly and wise treaty."
+    
+    sense definition="The act of treating for the adjustment of differences, as for forming an agreement; negotiation." {
+      
+      example sentence="""
+He cast by treaty and by trains
+ Her to persuade.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="An agreement so made; specifically, an agreement, league, or contract between two or more nations or sovereigns, formally signed by commissioners properly authorized, and solemnly ratified by the several sovereigns, or the supreme power of each state; an agreement between two or more independent states; as, a treaty of peace; a treaty of alliance" {
+    
+    sense definition="An agreement so made; specifically, an agreement, league, or contract between two or more nations or sovereigns, formally signed by commissioners properly authorized, and solemnly ratified by the several sovereigns, or the supreme power of each state; an agreement between two or more independent states; as, a treaty of peace; a treaty of alliance." {
     }
-
+    
+    sense definition="A proposal tending to an agreement." {
+    }
+    
+    sense definition="A treatise; a tract." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A proposal tending to an agreement. [Obs.] --Shak" {
-    }
-
-    sense definition="A treatise; a tract. [Obs.] --Sir T. Browne" {
-    }
-
-  }
-
 }

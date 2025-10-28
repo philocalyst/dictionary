@@ -1,24 +1,54 @@
 dictionary-entry headword="Trifle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tri\"fle" region="General American"
-
-  etymology "OE. trifle, trufle, OF. trufle mockery, raillery, trifle, probably the same word as F. truffe truffle, the word being applied to any small or worthless object. See {Truffle}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A thing of very little value or importance; a paltry, or trivial, affair. With such poor trifles playing. --Drayton. Trifles light as air Are to the jealous confirmation strong As proofs of holy writ. --Shak. Small sands the mountain, moments make year, And frifles life. --Young" {
+  
+  etymology "[OE. trifle, trufle, OF. trufle mockery, raillery, trifle, probably the same word as F. truffe truffle, the word being applied to any small or worthless object. See Truffle.]"
+  pronunciation respelling="Tri′fle" language="en" script="Latn"
+  pronunciation respelling="Tri′fle" language="en" script="Latn"
+  pronunciation respelling="Tri′fle" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A thing of very little value or importance; a paltry, or trivial, affair." {
+      
+      example sentence="With such poor trifles playing." {
+        citation source="Drayton."
+      }
+      
+      example sentence="""
+Trifles light as air
+ Are to the jealous confirmation strong
+ As proofs of holy writ.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Small sands the mountain, moments make year,
+ And frifles life.
+""" {
+        citation source="Young."
+      }
     }
-
-    sense definition="A dish composed of sweetmeats, fruits, cake, wine, etc., with syllabub poured over it. Trifle \\Tri\"fle\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Trifled"
+    
+    sense definition="A dish composed of sweetmeats, fruits, cake, wine, etc., with syllabub poured over it." {
     }
-
   }
-
-  phrase key="Trifling" {
-    definition "] To act or talk without seriousness, gravity, weight, or dignity; to act or talk with levity; to indulge in light or trivial amusements. They trifle, and they beat the air about nothing which toucheth us. --Hooker"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To act or talk without seriousness, gravity, weight, or dignity; to act or talk with levity; to indulge in light or trivial amusements." {
+      
+      example sentence="They trifle, and they beat the air about nothing which toucheth us." {
+        citation source="Hooker."
+      }
+    }
   }
-
-  phrase key="To trifle with" {
-    definition "To make of no importance; to treat as a trifle. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make of no importance; to treat as a trifle." {
+    }
+    
+    sense definition="To spend in vanity; to fritter away; to waste; as, to trifle away money." {
+    }
   }
-
 }

@@ -1,16 +1,17 @@
 dictionary-entry headword="Wern" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See 1st {Warn}."
-
-  part-of-speech pos="verb" {
-    sense definition="Wern , v. t. To refuse. [Obs.] He is too great a niggard that will wern A man to light a candle at his lantern. --Chaucer" {
+  
+  etymology "[See 1st Warn.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To refuse." {
+      
+      example sentence="""
+He is too great a niggard that will wern
+ A man to light a candle at his lantern.
+""" {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="Warn (wrn), v. t. [OE. wernen, AS. weornan, wyrnan. Cf. to admonish.] To refuse. [Written also , .] [Obs.] --Chaucer" {
-      cross-reference type="related term" target="Warn"
-      cross-reference type="related term" target="wern"
-      cross-reference type="related term" target="worn"
-    }
-
   }
-
 }

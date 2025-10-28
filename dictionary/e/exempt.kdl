@@ -1,34 +1,57 @@
 dictionary-entry headword="Exempt" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*empt\"" region="General American"
-
-  etymology "Eng."
-
-  part-of-speech pos="noun" {
-    sense definition="One exempted or freed from duty; one not subject" {
-    }
-
-    sense definition="To remove; to set apart. [Obs.] --Holland" {
-    }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="One of four officers of the Yeomen of the Royal Guard, having the rank of corporal; an Exon. Exempt \\Ex*empt\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. exempter. See , a.]" {
-      cross-reference type="related term" target="Exempted"
-      cross-reference type="related term" target="Exempting"
-      cross-reference type="related term" target="Exempt"
-    }
-
-  }
-
+  
+  etymology "[F. exempt, L. exemptus, p. p. of eximere to take out, remove, free; ex out + emere to buy, take. Cf. Exon, Redeem.]"
+  pronunciation respelling="Ex-empt′" language="en" script="Latn"
+  pronunciation respelling="Ex-empt′" language="en" script="Latn"
+  pronunciation respelling="Ex-empt′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To release or deliver from some liability which others are subject to; to except or excuse from he operation of a law; to grant immunity to; to free from obligation; to release; as, to exempt from military duty, or from jury service; to exempt from fear or pain. Death So snatched will not exempt us from the pain We are by doom to pay. --Milton. Exempt \\Ex*empt\"\\, a. [F. exempt, L. exemptus, p. p. of eximere to take out, remove, free; ex out + emere to buy, take. Cf" {
+    
+    sense definition="Cut off; set apart." {
+      
+      example sentence="Corrupted, and exempt from ancient gentry." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Extraordinary; exceptional." {
+    }
+    
+    sense definition="Free, or released, from some liability to which others are subject; excepted from the operation or burden of some law; released; free; clear; privileged; – (with from): not subject to; not liable to; as, goods exempt from execution; a person exempt from jury service." {
+      
+      example sentence="True nobility is exempt from fear." {
+        citation source="Shak."
+      }
+      
+      example sentence="T is laid on all, not any one exempt." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Exon" {
-    definition "Cut off; set apart. Corrupted, and exempt from ancient gentry. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One exempted or freed from duty; one not subject." {
+    }
+    
+    sense definition="One of four officers of the Yeomen of the Royal Guard, having the rank of corporal; an Exon." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To remove; to set apart." {
+    }
+    
+    sense definition="To release or deliver from some liability which others are subject to; to except or excuse from he operation of a law; to grant immunity to; to free from obligation; to release; as, to exempt from military duty, or from jury service; to exempt from fear or pain." {
+      
+      example sentence="""
+Death
+ So snatched will not exempt us from the pain
+ We are by doom to pay.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

@@ -1,20 +1,23 @@
 dictionary-entry headword="Adipose" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad\"i*pose`" region="General American"
-
-  etymology "L. adeps, adipis, fat, grease."
-
-  part-of-speech pos="adjective" {
-    sense definition="Adipose (?; 277), a. Of or pertaining to animal fat; fatty" {
+  
+  etymology "[L. adeps, adipis, fat, grease.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Ad′i-poseˊ" language="en" script="Latn"
+  pronunciation respelling="Ad′i-poseˊ " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The fat present in the cells of adipose tissue, composed mainly of varying mixtures of tripalmitin, tristearin, and triolein. It solidifies after death." {
     }
-
   }
-
-  phrase key="Adipose fin" {
-    definition "a soft boneless fin"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to animal fat; fatty." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Anat."
+    }
   }
-
-  phrase key="Adipose tissue" {
-    definition "that form of animal tissue which forms or contains fat. Adipose \\Ad\"i*pose`\\, n. The fat present in the cells of adipose tissue, composed mainly of varying mixtures of tripalmitin, tristearin, and triolein. It solidifies after death"
-  }
-
 }

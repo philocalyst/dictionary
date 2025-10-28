@@ -1,33 +1,58 @@
 dictionary-entry headword="Bribe" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[F. bribe a lump of bread, scraps, leavings of meals (that are generally given to a beggar), LL. briba scrap of bread; cf. OF. briber, brifer, to eat gluttonously, to beg, and OHG. bilibi food.]"
+  pronunciation respelling="(brīb)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To commit robbery or theft" {
+    
+    sense definition="A gift begged; a present." {
     }
-
+    
+    sense definition="A price, reward, gift, or favor bestowed or promised with a view to prevent the judgment or corrupt the conduct of a judge, witness, voter, or other person in a position of trust." {
+      
+      example sentence="Undue reward for anything against justice is a bribe." {
+        citation source="Hobart."
+      }
+    }
+    
+    sense definition="That which seduces; seduction; allurement." {
+      
+      example sentence="Not the bribes of sordid wealth can seduce to leave these ever blooming sweets." {
+        citation source="Akenside."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To give a bribe to a person; to pervert the judgment or corrupt the action of a person in a position of trust, by some gift or promise. An attempt to bribe, though unsuccessful, has been holden to be criminal, and the offender may be indicted. --Bouvier. The bard may supplicate, but cannot bribe. --Goldsmith. Bribe \\Bribe\\, n. [F. bribe a lump of bread, scraps, leavings of meals (that are generally given to a beggar), LL. briba scrap of bread; cf. OF. briber, brifer, to eat gluttonously, to beg, and OHG. bilibi food.]" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To rob or steal." {
     }
-
-    sense definition="A gift begged; a present. [Obs.] --Chaucer" {
+    
+    sense definition="To give or promise a reward or consideration to (a judge, juror, legislator, voter, or other person in a position of trust) with a view to prevent the judgment or corrupt the conduct; to induce or influence by a bribe; to give a bribe to." {
+      
+      example sentence="Neither is he worthy who bribes a man to vote against his conscience." {
+        citation source="F. W. Robertson."
+      }
     }
-
-    sense definition="A price, reward, gift, or favor bestowed or promised with a view to prevent the judgment or corrupt the conduct of a judge, witness, voter, or other person in a position of trust. Undue reward for anything against justice is a bribe. --Hobart" {
+    
+    sense definition="To gain by a bribe; of induce as by a bribe." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="That which seduces; seduction; allurement. Not the bribes of sordid wealth can seduce to leave these ever?blooming sweets. --Akenside. Bribe \\Bribe\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Bribed"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To commit robbery or theft." {
     }
-
+    
+    sense definition="To give a bribe to a person; to pervert the judgment or corrupt the action of a person in a position of trust, by some gift or promise." {
+      
+      example sentence="An attempt to bribe, though unsuccessful, has been holden to be criminal, and the offender may be indicted." {
+        citation source="Bouvier."
+      }
+      
+      example sentence="The bard may supplicate, but cannot bribe." {
+        citation source="Goldsmith."
+      }
+    }
   }
-
-  phrase key="Bribing" {
-    definition "To rob or steal. --Chaucer"
-  }
-
 }

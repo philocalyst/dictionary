@@ -1,16 +1,37 @@
 dictionary-entry headword="Churl" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. ceorl a freeman of the lowest rank, man, husband; akin to D. karel, kerel, G. kerl, Dan. & Sw. karl, Icel. karl, and to the E. proper name Charles (orig., man, male), and perh. to Skr. j[=a"
-
+  
+  etymology "[AS. ceorl a freeman of the lowest rank, man, husband; akin to D. karel, kerel, G. kerl, Dan. & Sw. karl, Icel. karl, and to the E. proper name Charles (orig., man, male), and perh. to Skr. jāra lover. Cf. Carl, Charles’s Wain.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Churl , n. ra lover. Cf" {
-      cross-reference type="related term" target="Carl"
+    
+    sense definition="A rustic; a countryman or laborer." {
+      
+      example sentence="""
+Your rank is all reversed; let men of cloth
+ Bow to the stalwart churls in overalls.
+""" {
+        citation source="Emerson."
+      }
     }
-
+    
+    sense definition="A rough, surly, ill-bred man; a boor." {
+      
+      example sentence="A churl's courtesy rarely comes, but either for gain or falsehood." {
+        citation source="Sir P. Sidney."
+      }
+    }
+    
+    sense definition="A selfish miser; an illiberal person; a niggard." {
+      
+      example sentence="Like to some rich churl hoarding up his pelf." {
+        citation source="Drayton."
+      }
+    }
   }
-
-  phrase key="Charles's Wain" {
-    definition "A rustic; a countryman or laborer. --Spenser. Your rank is all reversed; let men of cloth Bow to the stalwart churls in overalls. --Emerson"
-    example "A peasant or churl."
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Churlish; rough; selfish." {
+    }
   }
-
 }

@@ -1,29 +1,26 @@
 dictionary-entry headword="Hopeless" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hope\"less" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="interjection" {
-    sense definition="Destitute of hope; having no expectation of good; despairing. I am a woman, friendless, hopeless. --Shak" {
-    }
-
-  }
-
+  pronunciation respelling="Hope′less" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Giving no ground of hope; promising nothing desirable; desperate; as, a hopeless cause. The hopelessword of Breathe I against thee, upon pain of life. --Shak" {
-      example "never to return"
+    
+    sense definition="Destitute of hope; having no expectation of good; despairing." {
+      
+      example sentence="I am a woman, friendless, hopeless." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Unhoped for; despaired of. --Marston. --" {
+    
+    sense definition="Giving no ground of hope; promising nothing desirable; desperate; as, a hopeless cause." {
+      
+      example sentence="""
+The hopelessword of “never to return”
+ Breathe I against thee, upon pain of life.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Unhoped for; despaired of." {
+    }
   }
-
-  phrase key="Hope\"less*ly" {
-    definition "adv. -- , n"
-  }
-
 }

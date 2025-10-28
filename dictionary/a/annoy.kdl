@@ -1,15 +1,34 @@
 dictionary-entry headword="Annoy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="An*noy\"" region="General American"
-
+  
+  etymology "[OE. anoien, anuien, OF. anoier, anuier, F. ennuyer, fr. OF. anoi, anui, enui, annoyance, vexation, F. ennui. See Annoy, noun]"
+  pronunciation respelling="(ăn-noi′)" language="en" script="Latn"
+  pronunciation respelling="(ăn-noid′)" language="en" script="Latn"
+  pronunciation respelling="An-noy′ " language="en" script="Latn"
+  pronunciation respelling="An-noy′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Annoy , n. [OE. anoi, anui, OF. anoi, anui, enui, fr. L. in odio hatred (esse alicui in odio, Cic.). See" {
-      cross-reference type="related term" target="Ennui"
+    
+    sense definition="To disturb or irritate, especially by continued or repeated acts; to tease; to ruffle in mind; to vex; as, I was annoyed by his remarks." {
+      
+      example sentence="""
+Say, what can more our tortured souls annoy
+ Than to behold, admire, and lose our joy?
+""" {
+        citation source="Prior."
+      }
     }
-
+    
+    sense definition="To molest, incommode, or harm; as, to annoy an army by impeding its march, or by a cannonade." {
+    }
   }
-
-  phrase key="Odium" {
-    definition "To molest, incommode, or harm; as, to annoy an army by impeding its march, or by a cannonade. Syn: To molest; vex; trouble; pester; embarrass; perplex; tease"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A feeling of discomfort or vexation caused by what one dislikes; also, whatever causes such a feeling; as, to work annoy." {
+      
+      example sentence="Worse than Tantalus’ is her annoy." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

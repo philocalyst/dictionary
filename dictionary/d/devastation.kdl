@@ -1,19 +1,21 @@
 dictionary-entry headword="Devastation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dev`as*ta\"tion" region="General American"
-
-  etymology "Cf. F. d['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of devastating, or the state of being devastated; a laying waste. Even now the devastation is begun, And half the business of destruction done. --Goldsmith" {
-    }
-
-  }
-
+  
+  etymology "[Cf. F. dévastation.]"
+  pronunciation respelling="Devˊas-ta′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Waste of the goods of the deceased by an executor or administrator. --Blackstone. Syn: Desolation; ravage; waste; havoc; destruction; ruin; overthrow" {
-      label type="domain" value="Law"
+    
+    sense definition="The act of devastating, or the state of being devastated; a laying waste." {
+      
+      example sentence="""
+Even now the devastation is begun,
+ And half the business of destruction done.
+""" {
+        citation source="Goldsmith."
+      }
     }
-
+    
+    sense definition="Waste of the goods of the deceased by an executor or administrator." {
+    }
   }
-
 }

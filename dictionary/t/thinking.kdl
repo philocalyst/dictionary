@@ -1,19 +1,23 @@
 dictionary-entry headword="Thinking" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Think" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Think , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Thought"
+  pronunciation respelling="Think′ing" language="en" script="Latn"
+  pronunciation respelling="Think′ing" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Having the faculty of thought; cogitative; capable of a regular train of ideas; as, man is a thinking being." {
     }
-
   }
-
-  phrase key="Thinking" {
-    definition "To seem or appear; -- used chiefly in the expressions methinketh or methinks, and methought. Thinking \\Think\"ing\\, a. Having the faculty of thought; cogitative; capable of a regular train of ideas; as, man is a thinking being. --"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of thinking; mode of thinking; imagination; cogitation; judgment." {
+      
+      example sentence="""
+I heard a bird so sing,
+ Whose music, to my thinking, pleased the king.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Think\"ing*ly" {
-    definition "adv. Thinking \\Think\"ing\\, n. The act of thinking; mode of thinking; imagination; cogitation; judgment. I heard a bird so sing, Whose music, to my thinking, pleased the king. --Shak"
-  }
-
 }

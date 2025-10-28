@@ -1,26 +1,94 @@
 dictionary-entry headword="Study" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Stud\"y" region="General American"
-
-  etymology "OE. studie, L. studium, akin to studere to study; possibly akin to Gr. ? haste, zeal, ? to hasten; cf. OF. estudie, estude, F. ['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Study , n.; pl. . tude. Cf" {
-      cross-reference type="related term" target="Studies"
-      cross-reference type="related term" target="Etude"
+  
+  etymology "[OE. studie, L. studium, akin to studere to study; possibly akin to Gr. � haste, zeal, � to hasten; cf. OF. estudie, estude, F. étude. Cf. Etude, Student, Studio, Study, intransitive verb]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Stud′y" language="en" script="Latn"
+  pronunciation respelling="Stud′y" language="en" script="Latn"
+  pronunciation respelling="Stud′y" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A setting of the mind or thoughts upon a subject; hence, application of mind to books, arts, or science, or to any subject, for the purpose of acquiring knowledge." {
+      
+      example sentence="Hammond . . . spent thirteen hours of the day in study." {
+        citation source="Bp. Fell."
+      }
+      
+      example sentence="Study gives strength to the mind; conversation, grace." {
+        citation source="Sir W. Temple."
+      }
     }
-
+    
+    sense definition="Mental occupation; absorbed or thoughtful attention; meditation; contemplation." {
+      
+      example sentence="""
+Just men they seemed, and all their study bent
+ To worship God aright, and know his works.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Any particular branch of learning that is studied; any object of attentive consideration." {
+      
+      example sentence="The Holy Scriptures, especially the New Testament, are her daily study." {
+        citation source="Law."
+      }
+      
+      example sentence="The proper study of mankind is man." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A building or apartment devoted to study or to literary work." {
+    }
+    
+    sense definition="A representation or rendering of any object or scene intended, not for exhibition as an original work of art, but for the information, instruction, or assistance of the maker; as, a study of heads or of hands for a figure picture." {
+    }
+    
+    sense definition="A piece for special practice. See Etude." {
+    }
   }
-
-  phrase key="Student" {
-    definition "A setting of the mind or thoughts upon a subject; hence, application of mind to books, arts, or science, or to any subject, for the purpose of acquiring knowledge. Hammond . . . spent thirteen hours of the day in study. --Bp. Fell. Study gives strength to the mind; conversation, grace. --Sir W. Temple"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To fix the mind closely upon a subject; to dwell upon anything in thought; to muse; to ponder." {
+      
+      example sentence="I found a moral first, and then studied for a fable." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To apply the mind to books or learning." {
+    }
+    
+    sense definition="To endeavor diligently; to be zealous." {
+    }
   }
-
-  phrase key="Studying" {
-    definition "] tudier. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To apply the mind to; to read and examine for the purpose of learning and understanding; as, to study law or theology; to study languages." {
+    }
+    
+    sense definition="To consider attentively; to examine closely; as, to study the work of nature." {
+      
+      example sentence="""
+Study thyself; what rank or what degree
+ The wise Creator has ordained for thee.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To form or arrange by previous thought; to con over, as in committing to memory; as, to study a speech." {
+    }
+    
+    sense definition="To make an object of study; to aim at sedulously; to devote one’s thoughts to; as, to study the welfare of others; to study variety in composition." {
+      
+      example sentence="For their heart studieth destruction." {
+        citation source="Prov. xxiv. 2."
+      }
+    }
   }
-
-  phrase key="Study" {
-    definition "To fix the mind closely upon a subject; to dwell upon anything in thought; to muse; to ponder. --Chaucer. I found a moral first, and then studied for a fable. --Swift"
-  }
-
 }

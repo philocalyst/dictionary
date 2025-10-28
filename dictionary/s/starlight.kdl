@@ -1,10 +1,28 @@
 dictionary-entry headword="Starlight" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Star\"light`" region="General American"
-
+  pronunciation respelling="(-lītˊ)" language="en" script="Latn"
+  pronunciation respelling="Star′lightˊ " language="en" script="Latn"
+  pronunciation respelling="Star′lightˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Starlight , n. The light given by the stars. Nor walk by moon, Or glittering starlight, without thee is sweet. --Milton. Starlight \\Star\"light`\\, a. Lighted by the stars, or by the stars only; as, a starlight night. A starlight evening and a morning fair. --Dryden" {
+    
+    sense definition="The light given by the stars." {
+      
+      example sentence="""
+Nor walk by moon,
+ Or glittering starlight, without thee is sweet.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Lighted by the stars, or by the stars only; as, a starlight night." {
+      
+      example sentence="A starlight evening and a morning fair." {
+        citation source="Dryden."
+      }
+    }
+  }
 }

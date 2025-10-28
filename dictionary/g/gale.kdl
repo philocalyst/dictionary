@@ -1,25 +1,64 @@
 dictionary-entry headword="Gale" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. gal. See {Gale} wind."
-
+  
+  etymology "[Prob. of Scand. origin; cf. Dan. gal furious, Icel. galinn, cf. Icel. gala to sing, AS. galan to sing, Icel. galdr song, witchcraft, AS. galdor charm, sorcery, E. nightingale; also, Icel. gjōla gust of wind, gola breeze. Cf. Yell.]"
+  pronunciation respelling="(gāl)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Gale , n. A song or story. [Obs.] --Toone. Gale \\Gale\\, v. i. [AS. galan. See 1st .] To sing. [Obs.] --Court of Love. Gale \\Gale\\, n. [AS. gagel, akin to D. gagel.] A plant of the genus , growing in wet places, and strongly resembling the bayberry. The sweet gale () is found both in Europe and in America. Gale \\Gale\\, n. [Cf. .] The payment of a rent or annuity. [Eng.] --Mozley & W" {
-      example "Can he cry and gale."
-      cross-reference type="related term" target="Gale"
-      cross-reference type="related term" target="Myrica"
-      cross-reference type="related term" target="Myrica Gale"
-      cross-reference type="related term" target="Gabel"
+    
+    sense definition="A strong current of air; a wind between a stiff breeze and a hurricane. The most violent gales are called tempests." {
     }
-
+    
+    sense definition="A moderate current of air; a breeze." {
+      
+      example sentence="A little gale will soon disperse that cloud." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+And winds of gentlest gale Arabian odors fanned
+ From their soft wings.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A state of excitement, passion, or hilarity." {
+      
+      example sentence="The ladies, laughing heartily, were fast getting into what, in New England, is sometimes called a gale." {
+        citation source="Brooke (Eastford)."
+      }
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Gale day" {
-    definition "A strong current of air; a wind between a stiff breeze and a hurricane. The most violent gales are called . Note: Gales have a velocity of from about eighteen () to about eighty () miles an our. --Sir. W. S. Harris"
-    example "moderate"
-    example "very heavy"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sale, or sail fast." {
+    }
   }
-
-  phrase key="Topgallant gale" {
-    definition "one in which a ship may carry her topgallant sails. Gale \\Gale\\, v. i. To sale, or sail fast"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A song or story." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sing." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A plant of the genus Myrica, growing in wet places, and strongly resembling the bayberry. The sweet gale (Myrica Gale) is found both in Europe and in America." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The payment of a rent or annuity." {
+    }
+  }
 }

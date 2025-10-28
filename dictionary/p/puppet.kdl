@@ -1,12 +1,27 @@
 dictionary-entry headword="Puppet" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pup\"pet" region="General American"
-
-  etymology "OE. popet, OF. poupette; akin to F. poup['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A small image in the human form; a doll" {
+  
+  etymology "[OE. popet, OF. poupette; akin to F. poupée a doll, probably from L. puppa, pupa, a girl, doll, puppet. Cf. Poupeton, Pupa, Pupil, Puppy.]"
+  pronunciation respelling="Pup′pet" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small image in the human form; a doll." {
     }
-
+    
+    sense definition="A similar figure moved by the hand or by a wire in a mock drama; a marionette; a wooden actor in a play." {
+      
+      example sentence="""
+At the pipes of some carved organ move,
+ The gilded puppets dance.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="One controlled in his action by the will of another; a tool; – so used in contempt." {
+    }
+    
+    sense definition="The upright support for the bearing of the spindle in a lathe." {
+    }
   }
-
 }

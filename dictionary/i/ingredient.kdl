@@ -1,16 +1,30 @@
 dictionary-entry headword="Ingredient" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*gre\"di*ent" region="General American"
-
-  etymology "F. ingr['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="Ingredient , a. Entering as, or forming, an ingredient or component part. Acts where no sin is ingredient. --Jer. Taylor. Ingredient \\In*gre\"di*ent\\, n. dient, L. ingrediens, -entis, entering into, p. pr. of ingredi, p. p. ingressus, to go into, to enter; pref. in- in + gradi to walk, go. See" {
+  
+  etymology "[F. ingrédient, L. ingrediens, -entis, entering into, p. pr. of ingredi, p. p. ingressus, to go into, to enter; pref. in- in + gradi to walk, go. See Grade.]"
+  pronunciation respelling="In-gre′di-ent" language="en" script="Latn"
+  pronunciation respelling="In-gre′di-ent" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which enters into a compound, or is a component part of any combination, recipe, or mixture; an element; a constituent." {
+      
+      example sentence="By way of analysis we may proceed from compounds to ingredients." {
+        citation source="Sir I. Newton."
+      }
+      
+      example sentence="Water is the chief ingredient in all the animal fluids and solids." {
+        citation source="Arbuthnot."
+      }
     }
-
   }
-
-  phrase key="Grade" {
-    definition "] That which enters into a compound, or is a component part of any combination or mixture; an element; a constituent. By way of analysis we may proceed from compounds to ingredients. --Sir I. Newton. Water is the chief ingredient in all the animal fluids and solids. --Arbuthnot"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Entering as, or forming, an ingredient or component part." {
+      
+      example sentence="Acts where no sin is ingredient." {
+        citation source="Jer. Taylor."
+      }
+    }
   }
-
 }

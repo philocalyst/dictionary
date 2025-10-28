@@ -1,13 +1,36 @@
 dictionary-entry headword="Tribe" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A family, race, or series of generations, descending from the same progenitor, and kept distinct, as in the case of the twelve tribes of Israel, descended from the twelve sons of Jacob. --Rev. v. 5. A wealthy Hebrew of my tribe. --Shak" {
-      example "The Lion of the tribe of Juda."
+  
+  etymology "[L. tribus, originally, a third part of the Roman people, afterwards, a division of the people, a tribe; of uncertain origin: cf. F. tribu.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A family, race, or series of generations, descending from the same progenitor, and kept distinct, as in the case of the twelve tribes of Israel, descended from the twelve sons of Jacob." {
+      
+      example sentence="A wealthy Hebrew of my tribe." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A number of species or genera having certain structural characteristics in common; as, a tribe of plants; a tribe of animals. Note: By many recent naturalists, tribe has been used for a group of animals or plants intermediate between order and genus" {
-      label type="domain" value="Botany"
+    
+    sense definition="A number of species or genera having certain structural characteristics in common; as, a tribe of plants; a tribe of animals." {
     }
-
+    
+    sense definition="A nation of savages or uncivilized people; a body of rude people united under one leader or government; as, the tribes of the Six Nations; the Seneca tribe." {
+    }
+    
+    sense definition="A division, class, or distinct portion of a people, from whatever cause that distinction may have originated; as, the city of Athens was divided into ten tribes." {
+    }
+    
+    sense definition="A family of animals descended from some particular female progenitor, through the female line; as, the Duchess tribe of shorthorns." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To distribute into tribes or classes." {
+      
+      example sentence="Our fowl, fish, and quadruped are well tribed." {
+        citation source="Abp. Nicolson."
+      }
+    }
+  }
 }

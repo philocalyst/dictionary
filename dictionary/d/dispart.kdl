@@ -1,27 +1,54 @@
 dictionary-entry headword="Dispart" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*part\"" region="General American"
-
-  etymology "imp. & p. p. {Disparted}; p. pr. & vb. n. {Disparting}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The difference between the thickness of the metal at the mouth and at the breech of a piece of ordnance. On account of the dispart, the line of aim or line of metal, which is in a plane passing through the axis of the gun, always makes a small angle with the axis. --Eng. Cys" {
-      label type="domain" value="Gunnery"
+  
+  etymology "[Pref. dis- + part: cf. OF. despartir.]"
+  pronunciation respelling="Dis-part′" language="en" script="Latn"
+  pronunciation respelling="Dis-part′" language="en" script="Latn"
+  pronunciation respelling="Dis-part′" language="en" script="Latn"
+  pronunciation respelling="Dis-part′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To part asunder; to divide; to separate; to sever; to rend; to rive or split; as, disparted air; disparted towers." {
+      
+      example sentence="Them in twelve troops their captain did dispart." {
+        citation source="Spenser."
+      }
+      
+      example sentence="The world will be whole, and refuses to be disparted." {
+        citation source="Emerson."
+      }
     }
-
-    sense definition="A piece of metal placed on the muzzle, or near the trunnions, on the top of a piece of ordnance, to make the line of sight parallel to the axis of the bore; -- called also , and . Dispart \\Dis*part\"\\, v. t" {
-      label type="domain" value="Gunnery"
-      cross-reference type="related term" target="dispart sight"
-      cross-reference type="related term" target="muzzle sight"
-    }
-
-    sense definition="To make allowance for the dispart in (a gun), when taking aim. Every gunner, before he shoots, must truly dispart his piece. --Lucar" {
-      label type="domain" value="Gunnery"
-    }
-
-    sense definition="To furnish with a dispart sight" {
-      label type="domain" value="Gunnery"
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To separate, to open; to cleave." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The difference between the thickness of the metal at the mouth and at the breech of a piece of ordnance." {
+      
+      example sentence="On account of the dispart, the line of aim or line of metal, which is in a plane passing through the axis of the gun, always makes a small angle with the axis." {
+        citation source="Eng. Cys."
+      }
+    }
+    
+    sense definition="A piece of metal placed on the muzzle, or near the trunnions, on the top of a piece of ordnance, to make the line of sight parallel to the axis of the bore; – called also dispart sight, and muzzle sight." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make allowance for the dispart in (a gun), when taking aim." {
+      
+      example sentence="Every gunner, before he shoots, must truly dispart his piece." {
+        citation source="Lucar."
+      }
+    }
+    
+    sense definition="To furnish with a dispart sight." {
+    }
+  }
 }

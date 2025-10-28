@@ -1,22 +1,39 @@
 dictionary-entry headword="Worldly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="World\"ly" region="General American"
-
-  etymology "AS. woroldlic."
-
-  part-of-speech pos="interjection" {
-    sense definition="Relating to the world; human; common; as, worldly maxims; worldly actions. --Shak. Many years it hath continued, standing by no other worldly mean but that one only hand which erected it. --Hooker" {
-      example "I thus neglecting worldly ends."
+  
+  etymology "[AS. woroldlic.]"
+  pronunciation respelling="World′ly" language="en" script="Latn"
+  pronunciation respelling="World′ly" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Relating to the world; human; common; as, worldly maxims; worldly actions." {
+      
+      example sentence="Many years it hath continued, standing by no other worldly mean but that one only hand which erected it." {
+        citation source="Hooker."
+      }
     }
-
+    
+    sense definition="Pertaining to this world or life, in contradistinction from the life to come; secular; temporal; devoted to this life and its enjoyments; bent on gain; as, worldly pleasures, affections, honor, lusts, men." {
+      
+      example sentence="With his soul fled all my worldly solace." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Lay, as opposed to clerical." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Pertaining to this world or life, in contradistinction from the life to come; secular; temporal; devoted to this life and its enjoyments; bent on gain; as, worldly pleasures, affections, honor, lusts, men. With his soul fled all my worldly solace. --Shak" {
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="With relation to this life; in a worldly manner." {
+      
+      example sentence="""
+Subverting worldly strong and worldly wise
+ By simply meek.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Lay, as opposed to clerical. [Obs.] --Chaucer" {
-    }
-
   }
-
 }

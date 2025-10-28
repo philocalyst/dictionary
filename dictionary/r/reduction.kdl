@@ -1,30 +1,37 @@
 dictionary-entry headword="Reduction" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*duc\"tion" region="General American"
-
-  etymology "F. r['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of reducing, or state of being reduced; conversion to a given state or condition; diminution; conquest; as, the reduction of a body to powder; the reduction of things to order; the reduction of the expenses of government; the reduction of a rebellious province" {
-    }
-
-  }
-
+  
+  etymology "[F. réduction, L. reductio. See Reduce.]"
+  pronunciation respelling="(rē̍-dŭk′shŭn)" language="en" script="Latn"
+  pronunciation respelling="Re-duc′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(Arith. & Alq.) The act or process of reducing. See" {
+    
+    sense definition="The act of reducing, or state of being reduced; conversion to a given state or condition; diminution; conquest; as, the reduction of a body to powder; the reduction of things to order; the reduction of the expenses of government; the reduction of a rebellious province." {
     }
-
   }
-
-  phrase key="Reduce" {
-    definition "The correction of observations for known errors of instruments, etc. (b) The preparation of the facts and measurements of observations in order to deduce a general result"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The correction of observations for known errors of instruments, etc." {
+    }
+    
+    sense definition="The preparation of the facts and measurements of observations in order to deduce a general result." {
+    }
+    
+    sense definition="The process of making a copy of something, as a figure, design, or draught, on a smaller scale, preserving the proper proportions." {
+    }
+    
+    sense definition="The bringing of a syllogism in one of the so-called imperfect modes into a mode in the first figure." {
+    }
+    
+    sense definition="The act, process, or result of reducing{7}; as, the reduction of iron from its ores; the reduction of an aldehyde into an alcohol." {
+    }
+    
+    sense definition="The operation of restoring a dislocated or fractured part to its former place." {
+      
+      label type="domain" value="Arith."
+      
+      label type="domain" value="Arith."
+    }
   }
-
-  phrase key="Reduction ascending" {
-    definition "the operation of changing numbers of a lower into others of a higher denomination, as cents to dollars"
-  }
-
-  phrase key="Reduction descending" {
-    definition "the operation of changing numbers of a higher into others of a lower denomination, as dollars to cents. Syn: Diminution; decrease; abatement; curtailment; subjugation; conquest; subjection"
-  }
-
 }

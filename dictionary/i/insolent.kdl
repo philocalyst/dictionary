@@ -1,26 +1,41 @@
 dictionary-entry headword="Insolent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"so*lent" region="General American"
-
-  etymology "F. insolent, L. insolens, -entis, pref. in- not + solens accustomed, p. pr. of solere to be accustomed."
-
-  part-of-speech pos="noun" {
-    sense definition="Deviating from that which is customary; novel; strange; unusual. [Obs.] If one chance to derive any word from the Latin which is insolent to their ears . . . they forth with make a jest at it. --Pettie. If any should accuse me of being new or insolent. --Milton" {
-    }
-
-    sense definition="Proceeding from or characterized by insolence; insulting; as, insolent words or behavior. Their insolent triumph excited . . . indignation. --Macaulay. Syn: Overbearing; insulting; abusive; offensive; saucy; impudent; audacious; pert; impertinent; rude; reproachful; opprobrious. Usage: , . Insolent, in its primitive sense, simply denoted unusual; and to act insolently was to act in violation of the established rules of social intercourse. He who did this was insolent; and thus the word became one of the most offensive in our language, indicating gross disregard for the feelings of others. Insulting denotes a personal attack, either in words or actions, indicative either of scorn or triumph. Compare" {
-      cross-reference type="related term" target="Insolent"
-      cross-reference type="related term" target="Insulting"
-      cross-reference type="related term" target="Impertinent"
-      cross-reference type="related term" target="Affront"
-    }
-
-  }
-
+  
+  etymology "[F. insolent, L. insolens, -entis, pref. in- not + solens accustomed, p. pr. of solere to be accustomed.]"
+  pronunciation respelling="In′so-lent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Haughty and contemptuous or brutal in behavior or language; overbearing; domineering; grossly rude or disrespectful; saucy; as, an insolent master; an insolent servant. --Shak. Insolent is he that despiseth in his judgment all other folks as in regard of his value, of his cunning, of his speaking, and of his bearing. --Chaucer. Can you not see? or will ye not observe . . . How insolent of late he is become, How proud, how peremptory? --Shak" {
-      example "A paltry, insolent fellow."
+    
+    sense definition="Deviating from that which is customary; novel; strange; unusual." {
+      
+      example sentence="If one chance to derive any word from the Latin which is insolent to their ears . . . they forthwith make a jest at it." {
+        citation source="Pettie."
+      }
+      
+      example sentence="If any should accuse me of being new or insolent." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Haughty and contemptuous or brutal in behavior or language; overbearing; domineering; grossly rude or disrespectful; saucy; as, an insolent master; an insolent servant." {
+      
+      example sentence="Insolent is he that despiseth in his judgment all other folks as in regard of his value, of his cunning, of his speaking, and of his bearing." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+Can you not see? or will ye not observe . . . 
+ How insolent of late he is become,
+ How proud, how peremptory?
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Proceeding from or characterized by insolence; insulting; as, insolent words or behavior." {
+      
+      example sentence="Their insolent triumph excited . . . indignation." {
+        citation source="Macaulay."
+      }
+    }
   }
-
 }

@@ -1,15 +1,31 @@
 dictionary-entry headword="Aghast" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*gast\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="Agast or Aghast \\A*ghast\"\\, v. t. To affright; to terrify. --Chaucer. Spenser. Aghast \\A*ghast\"\\, a & p. p. [OE. agast, agasted, p. p. of agasten to terrify, fr. AS. pref. [=a]- (cf. Goth. us-, G. er-, orig. meaning out) + g?stan to terrify, torment: cf. Goth. usgaisjan to terrify, primitively to fix, to root to the spot with terror; akin to L. haerere to stick fast, cling. See , .] Terrified; struck with amazement; showing signs of terror or horror. Aghast he waked; and, starting from his bed, Cold sweat in clammy drops his limbs o'erspread. --Dryden. The commissioners read and stood aghast. --Macaulay. Aghast \\A*ghast\"\\, v. t. See , v. t. [Obs.]" {
-      cross-reference type="related term" target="Gaze"
-      cross-reference type="related term" target="Hesitate"
-      cross-reference type="related term" target="Agast"
+  
+  etymology "[OE. agast, agasted, p. p. of agasten to terrify, fr. AS. pref. ā- (cf. Goth. us-, G. er-, orig. meaning out) + gæstan to terrify, torment: cf. Goth. usgaisjan to terrify, primitively to fix, to root to the spot with terror; akin to L. haerere to stick fast, cling. See Gaze, Hesitate.]"
+  pronunciation respelling="A-gast′ " language="en" script="Latn"
+  pronunciation respelling="A-ghast′" language="en" script="Latn"
+  pronunciation respelling="A-ghast′" language="en" script="Latn"
+  pronunciation respelling="A-ghast′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To affright; to terrify." {
     }
-
   }
-
+  
+  part-of-speech pos="adjective or past participle" {
+    
+    sense definition="Terrified; struck with amazement; showing signs of terror or horror." {
+      
+      example sentence="""
+Aghast he waked; and, starting from his bed,
+ Cold sweat in clammy drops his limbs o’erspread.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="The commissioners read and stood aghast." {
+        citation source="Macaulay."
+      }
+    }
+  }
 }

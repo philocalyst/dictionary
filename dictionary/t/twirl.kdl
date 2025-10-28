@@ -1,13 +1,41 @@
 dictionary-entry headword="Twirl" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Twirl , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Twirled"
+  
+  etymology "[Cf. AS. þwiril a churn staff, a stirrer, flail, þweran, āþweran, to agitate, twirl, G. zwirlen, quirlen, querlen to twirl, to turn round or about, quirl a twirling stick, OHG. dweran to twirl, stir. Cf. Trowel.]"
+  pronunciation respelling="(twẽrl)" language="en" script="Latn"
+  pronunciation respelling="(twẽrld)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move or turn round rapidly; to whirl round; to move and turn rapidly with the fingers." {
+      
+      example sentence="""
+See ruddy maids,
+ Some taught with dexterous hand to twirl the wheel.
+""" {
+        citation source="Dodsley."
+      }
+      
+      example sentence="""
+No more beneath soft eve’s consenting star
+ Fandango twirls his jocund castanet.
+""" {
+        citation source="Byron."
+      }
     }
-
   }
-
-  phrase key="Twirling" {
-    definition "The act of twirling; a rapid circular motion; a whirl or whirling; quick rotation"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To revolve with velocity; to be whirled round rapidly." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of twirling; a rapid circular motion; a whirl or whirling; quick rotation." {
+    }
+    
+    sense definition="A twist; a convolution." {
+    }
+  }
 }

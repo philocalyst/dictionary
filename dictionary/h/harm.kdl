@@ -1,13 +1,39 @@
 dictionary-entry headword="Harm" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Harm , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Harmed"
+  
+  etymology "[OE. harm, hearm, AS. hearm; akin to OS. harm, G. harm grief, Icel. harmr, Dan. harme, Sw. harm; cf. OSlav. & Russ. sram’ shame, Skr. çrama toil, fatigue.]"
+  pronunciation respelling="(härm)" language="en" script="Latn"
+  pronunciation respelling="(härmd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Injury; hurt; damage; detriment; misfortune." {
     }
-
+    
+    sense definition="That which causes injury, damage, or loss." {
+      
+      example sentence="""
+We, ignorant of ourselves,
+ Beg often our own harms.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Harming" {
-    definition "Injury; hurt; damage; detriment; misfortune"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To hurt; to injure; to damage; to wrong." {
+      
+      example sentence="Though yet he never harmed me." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+No ground of enmity between us known
+ Why he should mean me ill or seek to harm.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

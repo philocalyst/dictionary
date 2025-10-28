@@ -1,32 +1,28 @@
 dictionary-entry headword="Lymphatic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lym*phat\"ic" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="One of the lymphatic or absorbent vessels, which carry lymph and discharge it into the veins; lymph duct; lymphatic duct" {
-      label type="domain" value="Anat"
-    }
-
-    sense definition="Madly enthusiastic; frantic. [Obs.] --Sir T. Herbert. [See .]" {
-      example "Lymphatic rapture."
-      cross-reference type="related term" target="Lymphate"
-    }
-
-  }
-
+  
+  etymology "[L. lymphaticus distracted, frantic: cf. F. lymphatique]"
+  pronunciation respelling="Lym-phat′ic" language="en" script="Latn"
+  pronunciation respelling="Lym-phat′ic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A mad enthusiast; a lunatic. Lymphatic \\Lym*phat\"ic\\, a. [L. lymphaticus distracted, frantic: cf. F. lymphatique] pertaining to, containing, or conveying lymph" {
+    
+    sense definition="pertaining to, containing, or conveying lymph." {
     }
-
+    
+    sense definition="Madly enthusiastic; frantic." {
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Old Physiol."
+    }
   }
-
-  phrase key="Lymphatic gland" {
-    definition "one of the solid glandlike bodies connected with the lymphatics or the lacteals; -- called also , and"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One of the lymphatic or absorbent vessels, which carry lymph and discharge it into the veins; lymph duct; lymphatic duct." {
+    }
+    
+    sense definition="A mad enthusiast; a lunatic." {
+    }
   }
-
-  phrase key="Lymphatic temperament" {
-    definition "a temperament in which the lymphatic system seems to predominate, that is, a system in which the complexion lacks color and the tissues seem to be of loose texture; hence, a temperament lacking energy, inactive, indisposed to exertion or excitement. See"
-  }
-
 }

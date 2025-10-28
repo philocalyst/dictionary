@@ -1,16 +1,20 @@
 dictionary-entry headword="Code" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A body of law, sanctioned by legislation, in which the rules of law to be specifically applied by the courts are set forth in systematic form; a compilation of laws by public authority; a digest. Note: The collection of laws made by the order of Justinian is sometimes called, by way of eminence. --Wharton" {
-      example "The Code"
+  
+  etymology "[F., fr. L. codex, caudex, the stock or stem of a tree, a board or tablet of wood smeared over with wax, on which the ancients originally wrote; hence, a book, a writing.]"
+  pronunciation respelling="(kōd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A body of law, sanctioned by legislation, in which the rules of law to be specifically applied by the courts are set forth in systematic form; a compilation of laws by public authority; a digest." {
     }
-
-    sense definition="Any system of rules or regulations relating to one subject; as, the medical code, a system of rules for the regulation of the professional conduct of physicians; the naval code, a system of rules for making communications at sea means of signals" {
+    
+    sense definition="Any system of rules or regulations relating to one subject; as, the medical code, a system of rules for the regulation of the professional conduct of physicians." {
+      
+      label type="domain" value="Computers"
+      
+      label type="domain" value="Computers"
+      
+      label type="domain" value="Biochemistry, genetics"
     }
-
   }
-
-  phrase key="Code civil" {
-    definition "or , a code enacted in France in 1803 and 1804, embodying the law of rights of persons and of property generally. --Abbot"
-  }
-
 }

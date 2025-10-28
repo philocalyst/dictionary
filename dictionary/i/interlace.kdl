@@ -1,18 +1,24 @@
 dictionary-entry headword="Interlace" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In`ter*lace\"" region="General American"
-
-  etymology "imp. & p. p. {Interlaced}; p. pr. & vb. n. {Interlacing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Interlace , v. t. & i. [OE. entrelacen, F. entrelacer. See , and .] To unite, as by lacing together; to insert or interpose one thing within another; to intertwine; to interweave. Severed into stripes That interlaced each other. --Cowper. The epic way is every where interlaced with dialogue. --Dryden" {
-      cross-reference type="related term" target="Inter-"
-      cross-reference type="related term" target="Lace"
+  
+  etymology "[OE. entrelacen, F. entrelacer. See Inter-, and Lace.]"
+  pronunciation respelling="Inˊter-lace′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To unite, as by lacing together; to insert or interpose one thing within another; to intertwine; to interweave." {
+      
+      example sentence="""
+Severed into stripes
+ That interlaced each other.
+""" {
+        citation source="Cowper."
+      }
+      
+      example sentence="The epic way is everywhere interlaced with dialogue." {
+        citation source="Dryden."
+      }
+      
+      label type="domain" value="Arch."
     }
-
   }
-
-  phrase key="Interlacing arches" {
-    definition "arches, usually circular, so constructed that their archivolts intersect and seem to be interlaced"
-  }
-
 }

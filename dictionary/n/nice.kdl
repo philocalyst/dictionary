@@ -1,18 +1,70 @@
 dictionary-entry headword="Nice" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Nicer}; superl. {Nicest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Nice , a. [OE., foolish, fr. OF. nice ignorant, fool, fr. L. nescius ignorant; ne not + scius knowing, scire to know. perhaps influenced by E. nesh delicate, soft. See , and" {
+  
+  etymology "[OE., foolish, fr. OF. nice ignorant, fool, fr. L. nescius ignorant; ne not + scius knowing, scire to know. Perhaps influenced by E. nesh delicate, soft. See No, and Science.]"
+  pronunciation respelling="(nīs)" language="en" script="Latn"
+  pronunciation respelling="(nī′sẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Foolish; silly; simple; ignorant; also, weak; effeminate." {
+      
+      example sentence="But say that we ben wise and nothing nice." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="Of trifling moment; unimportant; trivial." {
+      
+      example sentence="""
+The letter was not nice, but full of charge
+ Of dear import.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Overscrupulous or exacting; hard to please or satisfy; fastidious in small matters." {
+      
+      example sentence="Curious not knowing, not exact but nice." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+And to taste
+ Think not I shall be nice.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Delicate; refined; dainty; pure; – of people." {
+      
+      example sentence="Dear love, continue nice and chaste." {
+        citation source="Donne."
+      }
+      
+      example sentence="A nice and subtile happiness." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Apprehending slight differences or delicate distinctions; distinguishing accurately or minutely; carefully discriminating; as, a nice taste or judgment; – of people." {
+    }
+    
+    sense definition="Done or made with careful labor; suited to excite admiration on account of exactness; evidencing great skill; exact; fine; finished; as, nice proportions, nice workmanship, a nice application." {
+    }
+    
+    sense definition="Exactly or fastidiously discriminated; requiring close discrimination; fine; subtle; as, a nice point of law, a nice distinction in philosophy." {
+      
+      example sentence="""
+The difference is too nice
+ Where ends the virtue, or begins the vice.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Pleasing; agreeable; gratifying; delightful; good; as, a nice party; a nice excursion; a nice day; a nice sauce, etc.; – of events, actions, experiences." {
+    }
   }
-
-  phrase key="Science" {
-    definition "Foolish; silly; simple; ignorant; also, weak; effeminate. --Gower. But say that we ben wise and nothing nice. --Chaucer"
-  }
-
-  phrase key="To make nice of" {
-    definition "to be scrupulous about. --Shak. Syn: Dainty; delicate; exquisite; fine; accurate; exact; correct; precise; particular; scrupulous; punctilious; fastidious; squeamish; finical; effeminate; silly"
-  }
-
 }

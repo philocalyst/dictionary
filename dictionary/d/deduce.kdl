@@ -1,16 +1,36 @@
 dictionary-entry headword="Deduce" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*duce\"" region="General American"
-
-  etymology "imp. & p. p. {Deduced}; p. pr. & vb. n. {Deducing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Deduce , v. t. [L. deducere; de- + ducere to lead, draw. See" {
+  
+  etymology "[L. deducere; de- + ducere to lead, draw. See Duke, and cf. Deduct.]"
+  pronunciation respelling="De-duce′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lead forth." {
+      
+      example sentence="He should hither deduce a colony." {
+        citation source="Selden."
+      }
     }
-
+    
+    sense definition="To take away; to deduct; to subtract; as, to deduce a part from the whole." {
+    }
+    
+    sense definition="To derive or draw; to derive by logical process; to obtain or arrive at as the result of reasoning; to gather, as a truth or opinion, from what precedes or from premises; to infer; – with from or out of." {
+      
+      example sentence="""
+O goddess, say, shall I deduce my rhymes
+ From the dire nation in its early times?
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="Reasoning is nothing but the faculty of deducing unknown truths from principles already known." {
+        citation source="Locke."
+      }
+      
+      example sentence="See what regard will be paid to the pedigree which deduces your descent from kings and conquerors." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  phrase key="Duke" {
-    definition "To lead forth. He should hither deduce a colony. --Selden"
-  }
-
 }

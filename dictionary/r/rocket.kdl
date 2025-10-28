@@ -1,37 +1,46 @@
 dictionary-entry headword="Rocket" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rock\"et" region="General American"
-
-  etymology "F. roquette (cf. Sp. ruqueta, It ruchetta), fr. L. eruca."
-
+  
+  etymology "[F. roquette (cf. Sp. ruqueta, It ruchetta), fr. L. eruca.]"
+  pronunciation respelling="Rock′et" language="en" script="Latn"
+  pronunciation respelling="Rock′et" language="en" script="Latn"
+  pronunciation respelling="Rock′et" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Rocket , n. A cruciferous plant () sometimes eaten in Europe as a salad. (b) Damewort. (c) Rocket larkspur. See below" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Eruca sativa"
+    
+    sense definition="A cruciferous plant (Eruca sativa) sometimes eaten in Europe as a salad." {
     }
-
-    sense definition="Damewort , n. A cruciferrous plant (), remarkable for its fragrance, especially toward the close of the day; -- called also and . --Loudon" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Hesperis matronalis"
-      cross-reference type="related term" target="rocket"
-      cross-reference type="related term" target="dame's violet"
+    
+    sense definition="Damewort." {
     }
-
+    
+    sense definition="Rocket larkspur. See below." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Dyer's Rocket" {
-    definition "See , under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An artificial firework consisting of a cylindrical case of paper or metal filled with a composition of combustible ingredients, as niter, charcoal, and sulphur, and fastened to a guiding stick. The rocket is projected through the air by the force arising from the expansion of the gases liberated by combustion of the composition. Rockets are used as projectiles for various purposes, for signals, and also for pyrotechnic display." {
+    }
+    
+    sense definition="A blunt lance head used in the joust." {
+    }
   }
-
-  phrase key="Rocket larkspur" {
-    definition "an annual plant with showy flowers in long racemes ()"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To rise straight up; said of birds; usually in the present participle or as an adjective." {
+      
+      example sentence="An old cock pheasant came rocketing over me." {
+        citation source="H. R. Haggard."
+      }
+    }
   }
-
-  phrase key="Sea rocket" {
-    definition "either of two fleshy cruciferous plants ( and ) found on the seashore of Europe and America"
-  }
-
-  phrase key="Yellow rocket" {
-    definition "An artificial firework consisting of a cylindrical case of paper or metal filled with a composition of combustible ingredients, as niter, charcoal, and sulphur, and fastened to a guiding stick. The rocket is projected through the air by the force arising from the expansion of the gases liberated by combustion of the composition. Rockets are used as projectiles for various purposes, for signals, and also for pyrotechnic display"
-  }
-
 }

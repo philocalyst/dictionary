@@ -1,14 +1,20 @@
 dictionary-entry headword="Thar" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. thar, þarf, AS. þearf, infin. þurfan to need; akin to OHG. durfan, G. dürfen to be allowed, Icel. þurfa to need, Goth. þaúrban.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Thar , n. A goatlike animal () native of the Himalayas. It has small, flattened horns, curved directly backward. The hair of the neck, shoulders, and chest of the male is very long, reaching to the knees. Called also , and . [Written also , and .] Thar \\Thar\\, v. impersonal, pres. [OE. thar, [thorn]arf, AS. [thorn]earf, infin. [thorn]urfan to need; akin to OHG. durfan, G. d[\"u]rfen to be allowed, Icel. [thorn]urfa to need, Goth. [thorn]a['u]rban.] It needs; need. [Obs.] --Piers Plowman. What thar thee reck or care? --Chaucer" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="Capra Jemlaica"
-      cross-reference type="related term" target="serow"
-      cross-reference type="related term" target="imo"
-      cross-reference type="related term" target="thaar"
-      cross-reference type="related term" target="tahr"
+    
+    sense definition="A goatlike animal (Capra Jemlaica) native of the Himalayas. It has small, flattened horns, curved directly backward. The hair of the neck, shoulders, and chest of the male is very long, reaching to the knees. Called also serow, and imo." {
     }
-
   }
-
+  
+  part-of-speech pos="impersonal verb or present" {
+    
+    sense definition="It needs; need." {
+      
+      example sentence="What thar thee reck or care?" {
+        citation source="Chaucer."
+      }
+    }
+  }
 }

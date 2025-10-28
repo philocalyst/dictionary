@@ -1,32 +1,54 @@
 dictionary-entry headword="Beetle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bee\"tle" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A heavy mallet, used to drive wedges, beat pavements, etc" {
+  
+  etymology "[OE. betel, AS. bītl, mallet, hammer, fr. beátan to beat. See Beat, transitive verb]"
+  pronunciation respelling="(bē′t’l)" language="en" script="Latn"
+  pronunciation respelling="(bē′t’l)" language="en" script="Latn"
+  pronunciation respelling="(-t’ld)" language="en" script="Latn"
+  pronunciation respelling="Bee′tle " language="en" script="Latn"
+  pronunciation respelling="Bee′tle " language="en" script="Latn"
+  pronunciation respelling="Bee′tle" language="en" script="Latn"
+  pronunciation respelling="Bee′tle" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A heavy mallet, used to drive wedges, beat pavements, etc." {
     }
-
-    sense definition="A machine in which fabrics are subjected to a hammering process while passing over rollers, as in cotton mills; -- called also . --Knight. Beetle \\Bee\"tle\\ (b[=e]\"t'l), v. t. [imp. & p. p. (-t'ld); p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="beetling machine"
-      cross-reference type="related term" target="Beetled"
-      cross-reference type="related term" target="Beetling"
+    
+    sense definition="A machine in which fabrics are subjected to a hammering process while passing over rollers, as in cotton mills; – called also beetling machine." {
     }
-
-    sense definition="To beat with a heavy mallet" {
-    }
-
-    sense definition="To finish by subjecting to a hammering process in a beetle or beetling machine; as, to beetle cotton goods. Beetle \\Bee\"tle\\, n. [OE. bityl, bittle, AS. b[imac]tel, fr. b[imac]tan to bite. See , v. t.] Any insect of the order Coleoptera, having four wings, the outer pair being stiff cases for covering the others when they are folded up. See" {
-      cross-reference type="related term" target="Bite"
-      cross-reference type="related term" target="Coleoptera"
-    }
-
   }
-
-  phrase key="Beetle mite" {
-    definition "one of many species of mites, of the family , parasitic on beetles"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To beat with a heavy mallet." {
+    }
+    
+    sense definition="To finish by subjecting to a hammering process in a beetle or beetling machine; as, to beetle cotton goods." {
+    }
   }
-
-  phrase key="Black beetle" {
-    definition "the common large black cockroach (). Beetle \\Bee\"tle\\, v. i. To extend over and beyond the base or support; to overhang; to jut. To the dreadful summit of the cliff That beetles o'er his base into the sea. --Shak. Each beetling rampart, and each tower sublime. --Wordsworth"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Any insect of the order Coleoptera, having four wings, the outer pair being stiff cases for covering the others when they are folded up. See Coleoptera." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To extend over and beyond the base or support; to overhang; to jut." {
+      
+      example sentence="""
+To the dreadful summit of the cliff
+ That beetles o’er his base into the sea.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Each beetling rampart, and each tower sublime." {
+        citation source="Wordsworth."
+      }
+    }
+  }
 }

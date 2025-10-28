@@ -1,36 +1,67 @@
 dictionary-entry headword="Wrinkle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wrin\"kle" region="General American"
-
-  etymology "Local, U. S."
-
-  part-of-speech pos="adjective" {
-    sense definition="A small ridge, prominence, or furrow formed by the shrinking or contraction of any smooth substance; a corrugation; a crease; a slight fold; as, wrinkle in the skin; a wrinkle in cloth. --Shak. Within I do not find wrinkles and used heart, but unspent youth. --Emerson" {
-      example "The wrinkles in my brows."
-    }
-
-    sense definition="[Perhaps a different word, and a dim. AS. wrenc a twisting, deceit. Cf. , n.] A notion or fancy; a whim; as, to have a new wrinkle. [Colloq.] Wrinkle \\Wrin\"kle\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="Wrench"
-      cross-reference type="related term" target="Wrinkled"
-      cross-reference type="related term" target="Wrinkling"
-    }
-
-    sense definition="To contract into furrows and prominences; to make a wrinkle or wrinkles in; to corrugate; as, wrinkle the skin or the brow. --Milton. Her wrinkled form in black and white arrayed. --Pope" {
-      example "Sport that wrinkled Care derides."
-    }
-
-    sense definition="Hence, to make rough or uneven in any way. A keen north wind that, blowing dry, Wrinkled the face of deluge, as decayed. --Milton. Then danced we on the wrinkled sand. --Bryant" {
-    }
-
-  }
-
+  
+  etymology "[OE. wrinkil, AS. wrincle; akin to OD. wrinckel, and prob. to Dan. rynke, Sw. rynka, Icel. hrukka, OHG. runza, G. runzel, L. ruga. ����.]"
+  pronunciation respelling="Wrin′kle" language="en" script="Latn"
+  pronunciation respelling="Wrin′kle" language="en" script="Latn"
+  pronunciation respelling="Wrin′kle" language="en" script="Latn"
+  pronunciation respelling="Wrin′kle" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="hence, any roughness; unevenness. Not the least wrinkle to deform the sky. --Dryden" {
+    
+    sense definition="A winkle." {
     }
-
   }
-
-  phrase key="To wrinkle at" {
-    definition "to sneer at. --Marston"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small ridge, prominence, or furrow formed by the shrinking or contraction of any smooth substance; a corrugation; a crease; a slight fold; as, wrinkle in the skin; a wrinkle in cloth." {
+      
+      example sentence="Within I do not find wrinkles and used heart, but unspent youth." {
+        citation source="Emerson."
+      }
+    }
+    
+    sense definition="hence, any roughness; unevenness." {
+      
+      example sentence="Not the least wrinkle to deform the sky." {
+        citation source="Dryden."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A notion or fancy; a whim; as, to have a new wrinkle." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To contract into furrows and prominences; to make a wrinkle or wrinkles in; to corrugate; as, wrinkle the skin or the brow." {
+      
+      example sentence="Her wrinkled form in black and white arrayed." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Hence, to make rough or uneven in any way." {
+      
+      example sentence="""
+A keen north wind that, blowing dry,
+ Wrinkled the face of deluge, as decayed.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Then danced we on the wrinkled sand." {
+        citation source="Bryant."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To shrink into furrows and ridges." {
+    }
+  }
 }

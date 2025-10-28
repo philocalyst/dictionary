@@ -1,18 +1,29 @@
 dictionary-entry headword="Epithet" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ep\"i*thet" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="An adjective expressing some quality, attribute, or relation, that is properly or specially appropriate to a person or thing; as, a just man; a verdant lawn. A prince [Henry III.] to whom the epithet seems best applicable. --Hallam" {
-      example "worthless"
+  
+  etymology "[L. epitheton, Gr. �, fr. � added, fr. � to add; ἐπί upon, to + � to put, place: cf. F. épithète. See Do.]"
+  pronunciation respelling="Ep′i-thet" language="en" script="Latn"
+  pronunciation respelling="Ep′i-thet" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An adjective expressing some quality, attribute, or relation, that is properly or specially appropriate to a person or thing; as, a just man; a verdant lawn." {
+      
+      example sentence="A prince [Henry III.] to whom the epithet “worthless” seems best applicable." {
+        citation source="Hallam."
+      }
     }
-
-    sense definition="Term; expression; phrase. --Shak. Syn: , . Usage: The name epithet was formerly extended to nouns which give a title or describe character (as the ), but is now confined wholly to adjectives. Some rhetoricians, as Whately, restrict it still further, considering the term epithet as belonging only to a limited class of adjectives, viz., those which add nothing to the sense of their noun, but simply hold forth some quality necessarily implied therein; as, the bright sun, the lofty heavens, etc. But this restriction does not prevail in general literature. Epithet is sometimes confounded with application, which is always a noun or its equivalent" {
-      example "Stiffed with epithets of war."
-      example "epithet of liar"
-      cross-reference type="related term" target="Epithet"
-      cross-reference type="related term" target="Title"
+    
+    sense definition="Term; expression; phrase." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To describe by an epithet." {
+      
+      example sentence="Never was a town better epitheted." {
+        citation source="Sir H. Wotton."
+      }
+    }
+  }
 }

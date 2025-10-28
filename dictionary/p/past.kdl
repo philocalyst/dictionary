@@ -1,17 +1,63 @@
 dictionary-entry headword="Past" language="en" script="Latn" is-multiword-expression=false {
-  etymology "From {Pass}, v."
-
-  part-of-speech pos="adverb" {
-    sense definition="Past , adv. By; beyond; as, he ran past. The alarum of drums swept past. --Longfellow. Past \\Past\\, a. Of or pertaining to a former time or state; neither present nor future; gone by; elapsed; ended; spent; as, past troubles; past offences. --Milton" {
-      example "Past ages."
+  
+  etymology "[From Pass, verb]"
+  pronunciation respelling="(pȧst)" language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Of or pertaining to a former time or state; neither present nor future; gone by; elapsed; ended; spent; as, past troubles; past offences." {
     }
-
   }
-
-  phrase key="Past master" {
-    definition "Beyond, in position, or degree; further than; beyond the reach or influence of. --Eph. iv. 19. --Macaulay. Until we be past thy borders. --Num. xxi"
-    example "Who being past feeling."
-    example "Galled past endurance."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A former time or state; a state of things gone by." {
+      
+      example sentence="The present is only intelligible in the light of the past, often a very remote past indeed." {
+        citation source="Trench."
+      }
+    }
   }
-
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="Beyond, in position, or degree; further than; beyond the reach or influence of." {
+      
+      example sentence="Until we be past thy borders." {
+        citation source="Num. xxi. 22."
+      }
+      
+      example sentence="Love, when once past government, is consequently past shame." {
+        citation source="L’Estrange."
+      }
+    }
+    
+    sense definition="Beyond, in time; after; as, past the hour." {
+      
+      example sentence="Is it not past two o'clock?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Above; exceeding; more than." {
+      
+      example sentence="Not past three quarters of a mile." {
+        citation source="Shak."
+      }
+      
+      example sentence="Bows not past three quarters of a yard long." {
+        citation source="Spenser."
+      }
+    }
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="By; beyond; as, he ran past." {
+      
+      example sentence="The alarum of drums swept past." {
+        citation source="Longfellow."
+      }
+    }
+  }
 }

@@ -1,32 +1,25 @@
 dictionary-entry headword="Imitation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im\"i*ta\"tion" region="General American"
-
-  etymology "L. imitatio: cf. F. imitation."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of imitating. Poesy is an art of imitation, . . . that is to say, a representing, counterfeiting, or figuring forth. --Sir P. Sidney" {
-    }
-
-    sense definition="That which is made or produced as a copy; that which is made to resemble something else, whether for laudable or for fraudulent purposes; likeness; resemblance. Both these arts are not only true imitations of nature, but of the best nature. --Dryden" {
-    }
-
-    sense definition="The act of condition of imitating another species of animal, or a plant, or unanimate object. See , v. t., 3. Note: Imitation is often used adjectively to characterize things which have a deceptive appearance, simulating the qualities of a superior article; -- opposed to" {
-      label type="domain" value="Biol"
-      cross-reference type="related term" target="Imitate"
-    }
-
-  }
-
+  
+  etymology "[L. imitatio: cf. F. imitation.]"
+  pronunciation respelling="Im′i-ta′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One of the principal means of securing unity and consistency in polyphonic composition; the repetition of essentially the same melodic theme, phrase, or motive, on different degrees of pitch, by one or more of the other parts of voises. Cf" {
-      label type="domain" value="Music"
-      cross-reference type="related term" target="Canon"
+    
+    sense definition="The act of imitating." {
+      
+      example sentence="Poesy is an art of imitation, . . . that is to say, a representing, counterfeiting, or figuring forth." {
+        citation source="Sir P. Sidney."
+      }
     }
-
+    
+    sense definition="That which is made or produced as a copy; that which is made to resemble something else, whether for laudable or for fraudulent purposes; likeness; resemblance." {
+      
+      example sentence="Both these arts are not only true imitations of nature, but of the best nature." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="One of the principal means of securing unity and consistency in polyphonic composition; the repetition of essentially the same melodic theme, phrase, or motive, on different degrees of pitch, by one or more of the other parts of voices. Cf. Canon." {
+    }
   }
-
-  phrase key="real" {
-    definition "or ; as, imitation lace; imitation bronze; imitation modesty, etc"
-  }
-
 }

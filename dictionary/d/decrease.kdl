@@ -1,25 +1,50 @@
 dictionary-entry headword="Decrease" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*crease\"" region="General American"
-
-  etymology "OE. decrees, OF. decreis, fr. decreistre. See {Decrease}, v."
-
-  part-of-speech pos="adjective" {
-    sense definition="A becoming less; gradual diminution; decay; as, a decrease of revenue or of strength" {
+  
+  etymology "[OE. decrecen, fr. OF. decreistre, F. décroître, or from the OF. noun (see Decrease, noun), fr. L. decrescere to grow less; de + crescere to grow. See Crescent, and cf. Increase.]"
+  pronunciation respelling="De-crease′" language="en" script="Latn"
+  pronunciation respelling="De-crease′" language="en" script="Latn"
+  pronunciation respelling="De-crease′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To grow less, – opposed to increase; to be diminished gradually, in size, degree, number, duration, etc., or in strength, quality, or excellence; as, they days decrease in length from June to December." {
+      
+      example sentence="He must increase, but I must decrease." {
+        citation source="John iii. 30."
+      }
+      
+      example sentence="""
+The olive leaf, which certainly them told
+ The flood decreased.
+""" {
+        citation source="Drayton."
+      }
+      
+      example sentence="""
+Crete’s ample fields diminish to our eye;
+ Before the Boreal blasts the vessels fly.
+""" {
+        citation source="Pope."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to grow less; to diminish gradually; as, extravagance decreases one's means." {
+      
+      example sentence="That might decrease their present store." {
+        citation source="Prior."
+      }
+    }
+  }
+  
   part-of-speech pos="verb" {
-    sense definition="The wane of the moon. --Bacon. Decrease \\De*crease\"\\, v. i. [imp. & p. p. ; p. pr. & vb. n. .] [OE. decrecen, fr. OF. decreistre, F. d['e]cro[^i]tre, or from the OF. noun (see , n.), fr. L. decrescere to grow less; de + crescere to grow. See" {
-      cross-reference type="related term" target="Decreased"
-      cross-reference type="related term" target="Decreasing"
-      cross-reference type="related term" target="Decrease"
+    
+    sense definition="A becoming less; gradual diminution; decay; as, a decrease of revenue or of strength." {
     }
-
+    
+    sense definition="The wane of the moon." {
+    }
   }
-
-  phrase key="Crescent" {
-    definition "Syn: To , . Usage: Things usually decrease or fall off by degrees, and from within, or through some cause which is imperceptible; as, the flood decreases; the cold decreases; their affection has decreased. Things commonly diminish by an influence from without, or one which is apparent; as, the army was diminished by disease; his property is diminishing through extravagance; their affection has diminished since their separation their separation. The turn of thought, however, is often such that these words may be interchanged. The olive leaf, which certainly them told The flood decreased. --Drayton. Crete's ample fields diminish to our eye; Before the Boreal blasts the vessels fly. --Pope"
-  }
-
 }

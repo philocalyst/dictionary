@@ -1,54 +1,75 @@
 dictionary-entry headword="Support" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sup*port\"" region="General American"
-
-  etymology "imp. & p. p. {Supported}; p. pr. & vb. n. {Supporting}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To bear by being under; to keep from falling; to uphold; to sustain, in a literal or physical sense; to prop up; to bear the weight of; as, a pillar supports a structure; an abutment supports an arch; the trunk of a tree supports the branches" {
+  
+  etymology "[F. supporter, L. supportare to carry on, to convey, in LL., to support, sustain; sub under + portare to carry. See Port demeanor.]"
+  pronunciation respelling="Sup-port′" language="en" script="Latn"
+  pronunciation respelling="Sup-port′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bear by being under; to keep from falling; to uphold; to sustain, in a literal or physical sense; to prop up; to bear the weight of; as, a pillar supports a structure; an abutment supports an arch; the trunk of a tree supports the branches." {
     }
-
-    sense definition="To furnish with the means of sustenance or livelihood; to maintain; to provide for; as, to support a family; to support the ministers of the gospel" {
+    
+    sense definition="To endure without being overcome, exhausted, or changed in character; to sustain; as, to support pain, distress, or misfortunes." {
+      
+      example sentence="""
+This fierce demeanor and his insolence
+ The patience of a god could not support.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To carry on; to enable to continue; to maintain; as, to support a war or a contest; to support an argument or a debate" {
+    
+    sense definition="To keep from failing or sinking; to solace under affictive circumstances; to assist; to encourage; to defend; as, to support the courage or spirits." {
     }
-
-    sense definition="To uphold by aid or countenance; to aid; to help; to back up; as, to support a friend or a party; to support the present administration. Wherefore, bold pleasant, Darest thou support a published traitor? --Shak" {
+    
+    sense definition="To assume and carry successfully, as the part of an actor; to represent or act; to sustain; as, to support the character of King Lear." {
     }
-
-    sense definition="A attend as an honorary assistant; as, a chairman supported by a vice chairman; O'Connell left the prison, supported by his two sons" {
+    
+    sense definition="To furnish with the means of sustenance or livelihood; to maintain; to provide for; as, to support a family; to support the ministers of the gospel." {
     }
-
+    
+    sense definition="To carry on; to enable to continue; to maintain; as, to support a war or a contest; to support an argument or a debate." {
+    }
+    
+    sense definition="To verify; to make good; to substantiate; to establish; to sustain; as, the testimony is not sufficient to support the charges; the evidence will not support the statements or allegations." {
+      
+      example sentence="To urge such arguments, as though they were sufficient to support and demonstrate a whole scheme of moral philosophy." {
+        citation source="J. Edwards."
+      }
+    }
+    
+    sense definition="To vindicate; to maintain; to defend successfully; as, to be able to support one’s own cause." {
+    }
+    
+    sense definition="To uphold by aid or countenance; to aid; to help; to back up; as, to support a friend or a party; to support the present administration." {
+      
+      example sentence="""
+Wherefore, bold pleasant,
+ Darest thou support a published traitor?
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A attend as an honorary assistant; as, a chairman supported by a vice chairman; O'Connell left the prison, supported by his two sons." {
+      
+      label type="domain" value="Mil."
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To endure without being overcome, exhausted, or changed in character; to sustain; as, to support pain, distress, or misfortunes. This fierce demeanor and his insolence The patience of a god could not support. --Dryden" {
+    
+    sense definition="The act, state, or operation of supporting, upholding, or sustaining." {
     }
-
-    sense definition="To keep from failing or sinking; to solace under affictive circumstances; to assist; to encourage; to defend; as, to support the courage or spirits" {
+    
+    sense definition="That which upholds, sustains, or keeps from falling, as a prop, a pillar, or a foundation of any kind." {
     }
-
-    sense definition="To assume and carry successfully, as the part of an actor; to represent or act; to sustain; as, to support the character of King Lear" {
+    
+    sense definition="That which maintains or preserves from being overcome, falling, yielding, sinking, giving way, or the like; subsistence; maintenance; assistance; reenforcement; as, he gave his family a good support, the support of national credit; the assaulting column had the support of a battery." {
+      
+      label type="domain" value="Arch."
+      
+      label type="domain" value="Law"
     }
-
-    sense definition="To verify; to make good; to substantiate; to establish; to sustain; as, the testimony is not sufficient to support the charges; the evidence will not support the statements or allegations. To urge such arguments, as though they were sufficient to support and demonstrate a whole scheme of moral philosophy. --J. Edwards" {
-    }
-
-    sense definition="To vindicate; to maintain; to defend successfully; as, to be able to support one's own cause" {
-    }
-
   }
-
-  phrase key="Support arms" {
-    definition "The act, state, or operation of supporting, upholding, or sustaining"
-  }
-
-  phrase key="Points of support" {
-    definition "the horizontal area of the solids of a building, walls, piers, and the like, as compared with the open or vacant spaces"
-  }
-
-  phrase key="Right of support" {
-    definition "an easement or servitude by which the owner of a house has a right to rest his timber on the walls of his neighbor's house. --Kent. Syn: Stay; prop; maintenance; subsistence; assistance; favor; countenance; encouragement; patronage; aid; help; succor; nutriment; sustenance; food"
-  }
-
 }

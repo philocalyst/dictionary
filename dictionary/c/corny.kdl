@@ -1,20 +1,33 @@
 dictionary-entry headword="Corny" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Corn\"y" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Producing corn or grain; furnished with grains of corn. --Prior" {
-      example "The corny ear."
-    }
-
-    sense definition="Tipsy. [Vulgar, Eng.] --Forby. Corny \\Cor\"ny\\ (k?r\"n?), a. [L. cornu horn.] Strong, stiff, or hard, like a horn; resembling horn. Up stood the cornu reed. --Milton" {
-    }
-
-  }
-
+  
+  etymology "[L. cornu horn.]"
+  pronunciation respelling="(k?r′n?)" language="en" script="Latn"
+  pronunciation respelling="Cor′ny " language="en" script="Latn"
+  pronunciation respelling="Corn′y" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Containing corn; tasting well of malt. [R.] A draught of moist and corny ale. --Chaucer" {
+    
+    sense definition="Strong, stiff, or hard, like a horn; resembling horn." {
+      
+      example sentence="Up stood the cornu reed." {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Producing corn or grain; furnished with grains of corn." {
+    }
+    
+    sense definition="Containing corn; tasting well of malt." {
+      
+      example sentence="A draught of moist and corny ale." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="Tipsy." {
+    }
+  }
 }

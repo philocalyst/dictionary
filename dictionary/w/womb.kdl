@@ -1,21 +1,45 @@
 dictionary-entry headword="Womb" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OE. wombe, wambe, AS. wamb, womb; akin to D. wam belly, OS. & OHG. wamba, G. wamme, wampe, Icel. vömb, Sw. våmb, Dan. vom, Goth. wamba.]"
+  pronunciation respelling="(woo͞m)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The belly; the abdomen. [Obs.] --Chaucer. And he coveted to fill his woman of the cods that the hogs eat, and no man gave him. --Wyclif (Luke xv. 16). An I had but a belly of any indifferency, I were simply the most active fellow in Europe. My womb, my womb, my womb undoes me. --Shak" {
+    
+    sense definition="The belly; the abdomen." {
+      
+      example sentence="And he coveted to fill his woman of the cods that the hogs eat, and no man gave him." {
+        citation source="Wyclif (Luke xv. 16)."
+      }
+      
+      example sentence="An I had but a belly of any indifferency, I were simply the most active fellow in Europe. My womb, my womb, my womb undoes me." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The uterus. See" {
-      label type="domain" value="Anat"
-      cross-reference type="related term" target="Uterus"
+    
+    sense definition="The uterus. See Uterus." {
     }
-
-    sense definition="The place where anything is generated or produced. The womb of earth the genial seed receives. --Dryden" {
+    
+    sense definition="The place where anything is generated or produced." {
+      
+      example sentence="The womb of earth the genial seed receives." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Any cavity containing and enveloping anything. The center spike of gold Which burns deep in the bluebell's womb. --R. Browning" {
+    
+    sense definition="Any cavity containing and enveloping anything." {
+      
+      example sentence="""
+The center spike of gold
+ Which burns deep in the bluebell’s womb.
+""" {
+        citation source="R. Browning."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To inclose in a womb, or as in a womb; to breed or hold in secret." {
+    }
+  }
 }

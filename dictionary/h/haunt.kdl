@@ -1,14 +1,85 @@
 dictionary-entry headword="Haunt" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Haunted}; p. pr. & vb. n. {Haunting}."
-
-  part-of-speech pos="verb" {
-    sense definition="Haunt (?; 277), v. t. [F. hanter; of uncertain origin, perh. from an assumed LL. ambitare to go about, fr. L. ambire (see" {
+  
+  etymology "[F. hanter; of uncertain origin, perh. from an assumed LL. ambitare to go about, fr. L. ambire (see Ambition); or cf. Icel. heimta to demand, regain, akin to heim home (see Home). √36.]"
+  pronunciation respelling="(hänt; 277)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To frequent; to resort to frequently; to visit pertinaciously or intrusively; to intrude upon." {
+      
+      example sentence="You wrong me, sir, thus still to haunt my house." {
+        citation source="Shak."
+      }
+      
+      example sentence="Those cares that haunt the court and town." {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="To inhabit or frequent as a specter; to visit as a ghost or apparition; – said of spirits or ghosts, especially of dead people; as, the murdered man haunts the house where he died." {
+      
+      example sentence="Foul spirits haunt my resting place." {
+        citation source="Fairfax."
+      }
+    }
+    
+    sense definition="To practice; to devote one’s self to." {
+      
+      example sentence="That other merchandise that men haunt with fraud . . . is cursed." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Leave honest pleasure, and haunt no good pastime." {
+        citation source="Ascham."
+      }
+    }
+    
+    sense definition="To accustom; to habituate." {
+      
+      example sentence="Haunt thyself to pity." {
+        citation source="Wyclif."
+      }
+    }
   }
-
-  phrase key="Ambition" {
-    definition "To frequent; to resort to frequently; to visit pertinaciously or intrusively; to intrude upon. You wrong me, sir, thus still to haunt my house. --Shak. Those cares that haunt the court and town. --Swift"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To persist in staying or visiting." {
+      
+      example sentence="I've charged thee not to haunt about my doors." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A place to which one frequently resorts; as, drinking saloons are the haunts of tipplers; a den is the haunt of wild beasts." {
+      
+      example sentence="""
+The household nook,
+ The haunt of all affections pure.
+""" {
+        citation source="Keble."
+      }
+      
+      example sentence="The feeble soul, a haunt of fears." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="The habit of resorting to a place." {
+      
+      example sentence="The haunt you have got about the courts." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="Practice; skill." {
+      
+      example sentence="Of clothmaking she hadde such an haunt." {
+        citation source="Chaucer."
+      }
+    }
+  }
 }

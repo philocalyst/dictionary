@@ -1,24 +1,44 @@
 dictionary-entry headword="Literal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lit\"er*al" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Literal , n. Literal meaning. --Sir T. Browne. Literal \\Lit\"er*al\\, a. [F. lit['e]ral, litt['e]ral, L. litteralis, literalis, fr. littera, litera, a letter. See" {
+  
+  etymology "[F. litéral, littéral, L. litteralis, literalis, fr. littera, litera, a letter. See Letter.]"
+  pronunciation respelling="(lĭt′ẽr-al)" language="en" script="Latn"
+  pronunciation respelling="Lit′er-al " language="en" script="Latn"
+  pronunciation respelling="Lit′er-al" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="According to the letter or verbal expression; real; not figurative or metaphorical; as, the literal meaning of a phrase." {
+      
+      example sentence="It hath but one simple literal sense whose light the owls can not abide." {
+        citation source="Tyndale."
+      }
     }
-
+    
+    sense definition="Following the letter or exact words; not free." {
+      
+      example sentence="A middle course between the rigor of literal translations and the liberty of paraphrasts." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="Consisting of, or expressed by, letters." {
+      
+      example sentence="The literal notation of numbers was known to Europeans before the ciphers." {
+        citation source="Johnson."
+      }
+    }
+    
+    sense definition="Giving a strict or literal construction; unimaginative; matter-of-fact; – applied to persons." {
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Letter" {
-    definition "According to the letter or verbal expression; real; not figurative or metaphorical; as, the literal meaning of a phrase. It hath but one simple literal sense whose light the owls can not abide. --Tyndale"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Literal meaning." {
+    }
   }
-
-  phrase key="Literal contract" {
-    definition "contract of which the whole evidence is given in writing. --Bouvier"
-  }
-
-  phrase key="Literal equation" {
-    definition "an equation in which known quantities are expressed either wholly or in part by means of letters; -- distinguished from a numerical equation"
-  }
-
 }

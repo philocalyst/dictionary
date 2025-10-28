@@ -1,16 +1,34 @@
 dictionary-entry headword="Witchery" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Witch\"er*y" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Sorcery; enchantment; witchcraft. Great Comus, Deep skilled in all his mother's witcheries. --Milton. A woman infamous . . . for witcheries. --Sir W. Scott" {
-    }
-
-  }
-
+  pronunciation respelling="Witch′er-y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fascination; irresistible influence; enchantment. He never felt The witchery of the soft blue sky. --Wordsworth. The dear, dear witchery of song. --Bryant" {
+    
+    sense definition="Sorcery; enchantment; witchcraft." {
+      
+      example sentence="""
+Great Comus,
+ Deep skilled in all his mother’s witcheries.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="A woman infamous . . . for witcheries." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="Fascination; irresistible influence; enchantment." {
+      
+      example sentence="""
+He never felt
+ The witchery of the soft blue sky.
+""" {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="The dear, dear witchery of song." {
+        citation source="Bryant."
+      }
+    }
   }
-
 }

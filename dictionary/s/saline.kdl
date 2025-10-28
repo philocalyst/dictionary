@@ -1,25 +1,33 @@
 dictionary-entry headword="Saline" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sa\"line" region="General American"
-
-  etymology "F. salin, fr. L. sal salt: cf. L. salinae salt works, salinum saltcellar. See {Salt}."
-
+  
+  etymology "[F. salin, fr. L. sal salt: cf. L. salinae salt works, salinum saltcellar. See Salt.]"
+  pronunciation respelling="(? or ?; 277)" language="en" script="Latn"
+  pronunciation respelling="(? or ?; 277)" language="en" script="Latn"
+  pronunciation respelling="Sa′line " language="en" script="Latn"
+  pronunciation respelling="Sa′line " language="en" script="Latn"
+  pronunciation respelling="Sal′ine" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Consisting of salt, or containing salt; as, saline particles; saline substances; a saline cathartic" {
+    
+    sense definition="Consisting of salt, or containing salt; as, saline particles; saline substances; a saline cathartic." {
     }
-
-    sense definition="Of the quality of salt; salty; as, a saline taste. Saline \\Sa\"line\\ (? or ?; 277), n. [Cf. F. saline. See , a.] A salt spring; a place where salt water is collected in the earth. Saline \\Sal\"ine\\, n" {
-      cross-reference type="related term" target="Saline"
+    
+    sense definition="Of the quality of salt; salty; as, a saline taste." {
     }
-
-    sense definition="A crude potash obtained from beet-root residues and other similar sources. [Written also .]" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="salin"
-    }
-
-    sense definition="A metallic salt; esp., a salt of potassium, sodium, lithium, or magnesium, used in medicine" {
-      label type="domain" value="Med. Chem"
-    }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A salt spring; a place where salt water is collected in the earth." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A crude potash obtained from beet-root residues and other similar sources." {
+    }
+    
+    sense definition="A metallic salt; esp., a salt of potassium, sodium, lithium, or magnesium, used in medicine." {
+    }
+  }
 }

@@ -1,30 +1,49 @@
 dictionary-entry headword="Respite" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Res\"pite" region="General American"
-
-  etymology "OF. respit, F. r['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A putting off of that which was appointed; a postponement or delay. I crave but four day's respite. --Shak" {
+  
+  etymology "[OF. respit, F. répit, from L. respectus respect, regard, delay, in LL., the deferring of a day. See Respect.]"
+  pronunciation respelling="(r?s′p?t)" language="en" script="Latn"
+  pronunciation respelling="Res′pite " language="en" script="Latn"
+  pronunciation respelling="Res′pite" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A putting off of that which was appointed; a postponement or delay." {
+      
+      example sentence="I crave but four day’s respite." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Temporary suspension of the execution of a capital offender; reprieve. (b) The delay of appearance at court granted to a jury beyond the proper term. Syn: Pause; interval; stop; cessation; delay; postponement; stay; reprieve. Respite \\Res\"pite\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [OF. respiter, LL. respectare. See" {
-      label type="domain" value="Law"
-      cross-reference type="related term" target="Respited"
-      cross-reference type="related term" target="Respiting"
+    
+    sense definition="Temporary intermission of labor, or of any process or operation; interval of rest; pause; delay." {
+      
+      example sentence="Some pause and respite only I require." {
+        citation source="Denham."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Temporary intermission of labor, or of any process or operation; interval of rest; pause; delay. --Chaucer. Some pause and respite only I require. --Denham" {
-      example "Without more respite."
+    
+    sense definition="Temporary suspension of the execution of a capital offender; reprieve." {
     }
-
+    
+    sense definition="The delay of appearance at court granted to a jury beyond the proper term." {
+    }
   }
-
-  phrase key="Respite" {
-    definition "n.] To give or grant a respite to. Specifically: To delay or postpone; to put off. (b) To keep back from execution; to reprieve. Forty days longer we do respite you. --Shak. (c) To relieve by a pause or interval of rest. --Milton"
-    example "To respite his day labor with repast."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To give or grant a respite to." {
+    }
+    
+    sense definition="To delay or postpone; to put off." {
+    }
+    
+    sense definition="To keep back from execution; to reprieve." {
+      
+      example sentence="Forty days longer we do respite you." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To relieve by a pause or interval of rest." {
+    }
   }
-
 }

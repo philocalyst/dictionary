@@ -1,10 +1,24 @@
 dictionary-entry headword="Gurge" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L. gurges."
-
+  
+  etymology "[L. gurges.]"
+  pronunciation respelling="(gûrj)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Gurge , n. A whirlpool. [Obs.] The plain, wherein a black bituminous gurge Boils out from under ground. --Milton. Gurge \\Gurge\\, v. t. [See Gorge.] To swallow up. [Obs.]" {
+    
+    sense definition="A whirlpool." {
+      
+      example sentence="""
+The plain, wherein a black bituminous gurge
+ Boils out from under ground.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To swallow up." {
+    }
+  }
 }

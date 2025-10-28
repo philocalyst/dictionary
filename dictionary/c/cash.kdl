@@ -1,29 +1,45 @@
 dictionary-entry headword="Cash" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Cash , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Cashed"
+  
+  etymology "[F. caisse case, box, cash box, cash. See Case a box.]"
+  pronunciation respelling="(kăsh)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A place where money is kept, or where it is deposited and paid out; a money box." {
+      
+      example sentence="This bank is properly a general cash, where every man lodges his money." {
+        citation source="Sir W. Temple."
+      }
+      
+      example sentence="£20,000 are known to be in her cash." {
+        citation source="Sir R. Winwood."
+      }
     }
-
+    
+    sense definition="Ready money; especially, coin or specie; but also applied to bank notes, drafts, bonds, or any paper easily convertible into money" {
+    }
+    
+    sense definition="Immediate or prompt payment in current funds; as, to sell goods for cash; to make a reduction in price for cash." {
+      
+      label type="domain" value="Bookkeeping"
+    }
   }
-
-  phrase key="Casing" {
-    definition "Ready money; especially, coin or specie; but also applied to bank notes, drafts, bonds, or any paper easily convertible into money. (b) Immediate or prompt payment in current funds; as, to sell goods for cash; to make a reduction in price for cash"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pay, or to receive, cash for; to exchange for money; as, cash a note or an order." {
+    }
   }
-
-  phrase key="Cash account" {
-    definition "an account of money received, disbursed, and on hand"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To disband." {
+    }
   }
-
-  phrase key="Cash boy" {
-    definition "in large retail stores, a messenger who carries the money received by the salesman from customers to a cashier, and returns the proper change"
+  
+  part-of-speech pos="singular or plural noun" {
+    
+    sense definition="A Chinese coin." {
+    }
   }
-
-  phrase key="Cash credit" {
-    definition "an account with a bank by which a person or house, having given security for repayment, draws at pleasure upon the bank to the extent of an amount agreed upon; -- called also and"
-  }
-
-  phrase key="Cash sales" {
-    definition "sales made for ready, money, in distinction from those on which credit is given; stocks sold, to be delivered on the day of transaction. Cash \\Cash\\, v. t. To disband. [Obs.] --Garges. Cash \\Cash\\, n.sing & pl. A Chinese coin. Note: The cash (Chinese tsien) is the only current coin made by the chinese government. It is a thin circular disk of a very base alloy of copper, with a square hole in the center. 1,000 to 1,400 cash are equivalent to a dollar"
-  }
-
 }

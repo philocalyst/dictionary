@@ -1,45 +1,77 @@
 dictionary-entry headword="Damp" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Damper}; superl. {Dampest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Being in a state between dry and wet; moderately wet; moist; humid. O'erspread with a damp sweat and holy fear. --Dryden" {
-    }
-
-    sense definition="Dejected; depressed; sunk. [R.] All these and more came flocking, but with looks Downcast and damp. --Milton. Damp \\Damp\\ (d[a^]mp), n. [Akin to LG., D., & Dan. damp vapor, steam, fog, G. dampf, Icel. dampi, Sw. damb dust, and to MNG. dimpfen to smoke, imp. dampf.]" {
-    }
-
-    sense definition="A gaseous product, formed in coal mines, old wells, pints, etc" {
-      label type="domain" value="Mining"
-    }
-
-  }
-
+  
+  etymology "[Akin to LG., D., & Dan. damp vapor, steam, fog, G. dampf, Icel. dampi, Sw. damb dust, and to MNG. dimpfen to smoke, imp. dampf.]"
+  pronunciation respelling="(dămp)" language="en" script="Latn"
+  pronunciation respelling="(dămp)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Moisture; humidity; fog; fogginess; vapor. Night . . . with black air Accompanied, with damps and dreadful gloom. --Milton" {
+    
+    sense definition="Moisture; humidity; fog; fogginess; vapor." {
+      
+      example sentence="""
+Night . . . with black air
+ Accompanied, with damps and dreadful gloom.
+""" {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Dejection; depression; cloud of the mind. Even now, while thus I stand blest in thy presence, A secret damp of grief comes o'er my soul. --Addison. It must have thrown a damp over your autumn excursion. --J. D. Forbes" {
+    
+    sense definition="Dejection; depression; cloud of the mind." {
+      
+      example sentence="""
+Even now, while thus I stand blest in thy presence,
+ A secret damp of grief comes o’er my soul.
+""" {
+        citation source="Addison."
+      }
+      
+      example sentence="It must have thrown a damp over your autumn excursion." {
+        citation source="J. D. Forbes."
+      }
     }
-
+    
+    sense definition="A gaseous product, formed in coal mines, old wells, pints, etc." {
+    }
   }
-
-  phrase key="Choke damp" {
-    definition "a damp consisting principally of carbonic acid gas; -- so called from its extinguishing flame and animal life. See , under"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Being in a state between dry and wet; moderately wet; moist; humid." {
+      
+      example sentence="O'erspread with a damp sweat and holy fear." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Dejected; depressed; sunk." {
+      
+      example sentence="""
+All these and more came flocking, but with looks
+ Downcast and damp.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Damp sheet" {
-    definition "a curtain in a mine gallery to direct air currents and prevent accumulation of gas"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To render damp; to moisten; to make humid, or moderately wet; to dampen; as, to damp cloth." {
+    }
+    
+    sense definition="To put out, as fire; to depress or deject; to deaden; to cloud; to check or restrain, as action or vigor; to make dull; to weaken; to discourage." {
+      
+      example sentence="Usury dulls and damps all industries, improvements, and new inventions, wherein money would be stirring if it were not for this slug." {
+        citation source="Bacon."
+      }
+      
+      example sentence="How many a day has been damped and darkened by an angry word!" {
+        citation source="Sir J. Lubbock."
+      }
+      
+      example sentence="The failure of his enterprise damped the spirit of the soldiers." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Fire damp" {
-    definition "a damp consisting chiefly of light carbureted hydrogen; -- so called from its tendence to explode when mixed with atmospheric air and brought into contact with flame. Damp \\Damp\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Damping" {
-    definition "To render damp; to moisten; to make humid, or moderately wet; to dampen; as, to damp cloth"
-  }
-
 }

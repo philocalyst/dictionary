@@ -1,19 +1,34 @@
 dictionary-entry headword="Dent" language="en" script="Latn" is-multiword-expression=false {
-  etymology "A variant of {Dint}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A stroke; a blow. [Obs.] --Chaucer" {
-      example "That dent of thunder."
+  
+  etymology "[A variant of Dint.]"
+  pronunciation respelling="(dĕnt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A stroke; a blow." {
     }
-
-    sense definition="A slight depression, or small notch or hollow, made by a blow or by pressure; an indentation. A blow that would have made a dent in a pound of butter. --De Quincey. Dent \\Dent\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Dented"
+    
+    sense definition="A slight depression, or small notch or hollow, made by a blow or by pressure; an indentation." {
+      
+      example sentence="A blow that would have made a dent in a pound of butter." {
+        citation source="De Quincey."
+      }
     }
-
   }
-
-  phrase key="Denting" {
-    definition "] To make a dent upon; to indent. The houses dented with bullets. --Macaulay. Dent \\Dent\\, n. A tooth, as of a card, a gear wheel, etc. --Knight"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a dent upon; to indent." {
+      
+      example sentence="The houses dented with bullets." {
+        citation source="Macaulay."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tooth, as of a card, a gear wheel, etc." {
+    }
+  }
 }

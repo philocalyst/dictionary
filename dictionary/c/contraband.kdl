@@ -1,32 +1,49 @@
 dictionary-entry headword="Contraband" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con\"tra*band" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[It. contrabando; contra + bando ban, proclamation: cf. F. contrebande. See Ban an edict.]"
+  pronunciation respelling="Con′tra-band" language="en" script="Latn"
+  pronunciation respelling="Con′tra-band" language="en" script="Latn"
+  pronunciation respelling="Con′tra-band" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To import illegally, as prohibited goods; to smuggle. --Johnson" {
+    
+    sense definition="Illegal or prohibited traffic." {
+      
+      example sentence="Persons the most bound in duty to prevent contraband, and the most interested in the seizures." {
+        citation source="Burke."
+      }
     }
-
-    sense definition="To declare prohibited; to forbid. [Obs.] The law severly contrabands Our taking business of men's hands. --Hudibras. Contraband \\Con\"tra*band\\, n. [It. contrabando; contra + bando ban, proclamation: cf. F. contrebande. See an edict.]" {
-      cross-reference type="related term" target="Ban"
+    
+    sense definition="Goods or merchandise the importation or exportation of which is forbidden." {
     }
-
-    sense definition="Illegal or prohibited traffic. Persons the most bound in duty to prevent contraband, and the most interested in the seizures. --Burke" {
+    
+    sense definition="A negro slave, during the Civil War, escaped to, or was brought within, the Union lines. Such slave was considered contraband of war." {
     }
-
-    sense definition="Goods or merchandise the importation or exportation of which is forbidden" {
-    }
-
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="A negro slave, during the Civil War, escaped to, or was brought within, the Union lines. Such slave was considered contraband of war. [U.S.]" {
+    
+    sense definition="Prohibited or excluded by law or treaty; forbidden; as, contraband goods, or trade." {
+      
+      example sentence="The contraband will always keep pace, in some measure, with the fair trade." {
+        citation source="Burke."
+      }
     }
-
   }
-
-  phrase key="Contraband of war" {
-    definition "that which, according to international law, cannot be supplied to a hostile belligerent except at the risk of seizure and condemnation by the aggrieved belligerent. --Wharton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To import illegally, as prohibited goods; to smuggle." {
+    }
+    
+    sense definition="To declare prohibited; to forbid." {
+      
+      example sentence="""
+The law severly contrabands
+ Our taking business of men’s hands.
+""" {
+        citation source="Hudibras."
+      }
+    }
   }
-
 }

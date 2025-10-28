@@ -1,29 +1,63 @@
 dictionary-entry headword="Harrow" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Har\"row" region="General American"
-
-  etymology "imp. & p. p. {Harrowed}; p. pr. & vb. n. {Harrowing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Harrow , v. t. [OE. harowen, harwen; cf. Dan. harve. See" {
+  
+  etymology "[OE. harowe, harwe, AS. hearge; cf. D. hark rake, G. harke, Icel. herfi harrow, Dan. harve, Sw. harf. √16.]"
+  pronunciation respelling="(hăr′rō̍)" language="en" script="Latn"
+  pronunciation respelling="(hăr′rō̍d)" language="en" script="Latn"
+  pronunciation respelling="Har′row " language="en" script="Latn"
+  pronunciation respelling="Har′row" language="en" script="Latn"
+  pronunciation respelling="Har′row" language="en" script="Latn"
+  pronunciation respelling="Har′row" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An implement of agriculture, usually formed of pieces of timber or metal crossing each other, and set with iron or wooden teeth. It is drawn over plowed land to level it and break the clods, to stir the soil and make it fine, or to cover seed when sown." {
     }
-
+    
+    sense definition="An obstacle formed by turning an ordinary harrow upside down, the frame being buried." {
+    }
   }
-
-  phrase key="Harrow" {
-    definition "To draw a harrow over, as for the purpose of breaking clods and leveling the surface, or for covering seed; as, to harrow land. Will he harrow the valleys after thee? --Job xxxix"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To draw a harrow over, as for the purpose of breaking clods and leveling the surface, or for covering seed; as, to harrow land." {
+      
+      example sentence="Will he harrow the valleys after thee?" {
+        citation source="Job xxxix. 10."
+      }
+    }
+    
+    sense definition="To break or tear, as with a harrow; to wound; to lacerate; to torment or distress; to vex." {
+      
+      example sentence="My aged muscles harrowed up with whips." {
+        citation source="Rowe."
+      }
+      
+      example sentence="""
+I could a tale unfold, whose lightest word
+ Would harrow up thy soul.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Bush harrow" {
-    definition "a kind of light harrow made of bushes, for harrowing grass lands and covering seeds, or to finish the work of a toothed harrow"
+  
+  part-of-speech pos="interjection" {
+    
+    sense definition="Help! Halloo! An exclamation of distress; a call for succor; – the ancient Norman hue and cry." {
+      
+      example sentence="Harrow! alas! here lies my fellow slain." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Drill harrow" {
-    definition "See under 6th"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pillage; to harry; to oppress." {
+      
+      example sentence="Meaning thereby to harrow his people." {
+        citation source="Bacon"
+      }
+    }
   }
-
-  phrase key="Under the harrow" {
-    definition "subjected to actual torture with a toothed instrument, or to great affliction or oppression. Harrow \\Har\"row\\, interj. Help! Halloo! An exclamation of distress; a call for succor;-the ancient Norman hue and cry. --Spenser. Harrow! alas! here lies my fellow slain. --Chaucer. Harrow \\Har\"row\\, v. t. [See .] To pillage; to harry; to oppress. [Obs.] --Spenser. Meaning thereby to harrow his people. --Bacon"
-    example "Harrow and well away!"
-  }
-
 }

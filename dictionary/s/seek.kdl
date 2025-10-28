@@ -1,34 +1,58 @@
 dictionary-entry headword="Seek" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Seek , v. i. To make search or inquiry: to endeavor to make discovery. Seek ye out of the book of the Lord, and read. --Isa. xxxiv. 16" {
+  
+  etymology "[OE. seken, AS. sēcan, sēcean; akin to OS. sōkian, LG. söken, D. zoeken, OHG. suohhan, G. suchen, Icel. saekja, Sw. söka, Dan. söge, Goth. sōkjan, and E. sake. Cf. Beseech, Ransack, Sagacious, Sake, Soc.]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Sick." {
     }
-
   }
-
-  phrase key="To seek" {
-    definition "needing to seek or search; hence, unpreparated. --Milton"
-    example "Unpracticed, unpreparated, and still to seek."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To go in search of; to look for; to search for; to try to find." {
+      
+      example sentence="The man saked him, saying, What seekest thou? And he said, I seek my brethren." {
+        citation source="Gen. xxxvii. 15, 16."
+      }
+    }
+    
+    sense definition="To inquire for; to ask for; to solicit; to beseech." {
+      
+      example sentence="Others, tempting him, sought of him a sign." {
+        citation source="Luke xi. 16."
+      }
+    }
+    
+    sense definition="To try to acquire or gain; to strive after; to aim at; as, to seek wealth or fame; to seek one’s life." {
+    }
+    
+    sense definition="To try to reach or come to; to go to; to resort to." {
+      
+      example sentence="Seek not Bethel, nor enter into Gilgal." {
+        citation source="Amos v. 5."
+      }
+      
+      example sentence="Since great Ulysses sought the Phrygian plains." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="To seek after" {
-    definition "to make pursuit of; to attempt to find or take"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make search or inquiry; to endeavor to make discovery." {
+      
+      example sentence="Seek ye out of the book of the Lord, and read." {
+        citation source="Isa. xxxiv. 16."
+      }
+      
+      example sentence="""
+To seek
+ Upon a man and do his soul unrest.
+""" {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="To seek for" {
-    definition "to endeavor to find"
-  }
-
-  phrase key="To seek to" {
-    definition "to apply to; to resort to; to court. --1. Kings x. 24"
-    example "All the earth sought to Solomon, to hear his wisdom."
-  }
-
-  phrase key="To seek upon" {
-    definition "to make strict inquiry after; to follow up; to persecute. To seek Upon a man and do his soul unrest. --Chaucer. Seek \\Seek\\, a. Sick. [Obs.] --Chaucer. Seek \\Seek\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Seeking" {
-    definition "To go in search of; to look for; to search for; to try to find. The man saked him, saying, What seekest thou? And he said, I seek my brethren. --Gen. xxxvii. 15,16"
-  }
-
 }

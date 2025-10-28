@@ -1,27 +1,35 @@
 dictionary-entry headword="Rede" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Read}, n."
-
+  
+  etymology "[See Read, transitive verb]"
+  pronunciation respelling="(r?d)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To advise or counsel." {
+      
+      example sentence="I rede that our host here shall begin." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="To interpret; to explain." {
+      
+      example sentence="My sweven [dream] rede aright." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Advice; counsel; suggestion. [Obs. or Scot.] --Burns. There was none other remedy ne reed. --Chaucer" {
+    
+    sense definition="Advice; counsel; suggestion." {
+      
+      example sentence="There was none other remedy ne reed." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="To interpret; to explain. [Obs.] My sweven [dream] rede aright. --Chaucer" {
+    
+    sense definition="A word or phrase; a motto; a proverb; a wise saw." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A word or phrase; a motto; a proverb; a wise saw. [Obs.] --Spenser. Rede \\Rede\\ (r?d), v. t. [See , v. t.]" {
-      example "This rede is rife."
-      cross-reference type="related term" target="Read"
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To advise or counsel. [Obs. or Scot.] I rede that our host here shall begin. --Chaucer" {
-    }
-
-  }
-
 }

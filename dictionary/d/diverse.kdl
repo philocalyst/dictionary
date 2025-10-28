@@ -1,14 +1,45 @@
 dictionary-entry headword="Diverse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di\"verse" region="General American"
-
+  
+  etymology "[The same word as divers. See Divers.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Di′verse " language="en" script="Latn"
+  pronunciation respelling="Di-verse′" language="en" script="Latn"
+  pronunciation respelling="Di-verse′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Diverse (?; 277), a. [The same word as divers. See" {
+    
+    sense definition="Different; unlike; dissimilar; distinct; separate." {
+      
+      example sentence="The word . . . is used in a sense very diverse from its original import." {
+        citation source="J. Edwards."
+      }
+      
+      example sentence="Our roads are diverse: farewell, love! said she." {
+        citation source="R. Browning."
+      }
     }
-
+    
+    sense definition="Capable of various forms; multiform." {
+      
+      example sentence="Eloquence is a great and diverse thing." {
+        citation source="B. Jonson."
+      }
+    }
   }
-
-  phrase key="Divers" {
-    definition "Different; unlike; dissimilar; distinct; separate. The word . . . is used in a sense very diverse from its original import. --J. Edwards. Our roads are diverse: farewell, love! said she. --R. Browning"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In different directions; diversely." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To turn aside." {
+      
+      example sentence="The redcross knight diverst, but forth rode Britomart." {
+        citation source="Spenser."
+      }
+    }
+  }
 }

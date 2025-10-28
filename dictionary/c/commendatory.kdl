@@ -1,25 +1,23 @@
 dictionary-entry headword="Commendatory" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*mend\"a*to*ry" region="General American"
-
-  etymology "L. commendatorius."
-
-  part-of-speech pos="noun" {
-    sense definition="Serving to commend; containing praise or commendation; commending; praising. --Pope" {
-      example "Commendatory verses."
-    }
-
-  }
-
+  
+  etymology "[L. commendatorius.]"
+  pronunciation respelling="Com-mend′a-to-ry" language="en" script="Latn"
+  pronunciation respelling="Com-mend′a-to-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Holding a benefice in commendam; as, a commendatory bishop. --Burke" {
+    
+    sense definition="Serving to commend; containing praise or commendation; commending; praising." {
     }
-
+    
+    sense definition="Holding a benefice in commendam; as, a commendatory bishop." {
+      
+      label type="domain" value="Book of Common Prayer"
+    }
   }
-
-  phrase key="Commendatory prayer" {
-    definition "(Book of Common Prayer), a prayer read over the dying. --Bp. Burnet. Commendatory \\Com*mend\"a*to*ry\\, n. A commendation; eulogy. [R.] --Sharp"
-    example "The commendatory prayer was said for him, and, as it ended, he died."
-    example "Commendatories to our affection."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A commendation; eulogy." {
+    }
   }
-
 }

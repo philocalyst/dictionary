@@ -1,22 +1,25 @@
 dictionary-entry headword="Perfection" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Per*fec\"tion" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[F. perfection, L. perfectio.]"
+  pronunciation respelling="Per-fec′tion" language="en" script="Latn"
+  pronunciation respelling="Per-fec′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The quality or state of being perfect or complete, so that nothing requisite is wanting; entire development; consummate culture, skill, or moral excellence; the highest attainable state or degree of excellence; maturity; as, perfection in an art, in a science, or in a system; perfection in form or degree; fruits in perfection" {
+    
+    sense definition="The quality or state of being perfect or complete, so that nothing requisite is wanting; entire development; consummate culture, skill, or moral excellence; the highest attainable state or degree of excellence; maturity; as, perfection in an art, in a science, or in a system; perfection in form or degree; fruits in perfection." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A quality, endowment, or acquirement completely excellent; an ideal faultlessness; especially, the divine attribute of complete excellence. --Shak. What tongue can her perfections tell? --Sir P. Sidney" {
+    
+    sense definition="A quality, endowment, or acquirement completely excellent; an ideal faultlessness; especially, the divine attribute of complete excellence." {
+      
+      example sentence="What tongue can her perfections tell?" {
+        citation source="Sir P. Sidney."
+      }
     }
-
   }
-
-  phrase key="To perfection" {
-    definition "in the highest degree of excellence; perfectly; as, to imitate a model to perfection"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To perfect." {
+    }
   }
-
 }

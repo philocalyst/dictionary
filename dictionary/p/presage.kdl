@@ -1,28 +1,40 @@
 dictionary-entry headword="Presage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pre*sage\"" region="General American"
-
-  etymology "F. pr['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="Something which foreshows or portends a future event; a prognostic; an omen; an augury. --Milton" {
-      example "Joy and shout -- presage of victory."
+  
+  etymology "[F. présage, L. praesagium, from praesagire. See Presage, transitive verb ]"
+  pronunciation respelling="(-sājd′)" language="en" script="Latn"
+  pronunciation respelling="Pre′sage" language="en" script="Latn"
+  pronunciation respelling="Pre-sage′" language="en" script="Latn"
+  pronunciation respelling="Pre-sage′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Something which foreshows or portends a future event; a prognostic; an omen; an augury." {
     }
-
-    sense definition="To have a presentiment of; to feel beforehand; to foreknow" {
+    
+    sense definition="Power to look the future, or the exercise of that power; foreknowledge; presentiment." {
+      
+      example sentence="If there be aught of presage in the mind." {
+        citation source="Milton."
+      }
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Power to look the future, or the exercise of that power; foreknowledge; presentiment. If there be aught of presage in the mind. --Milton. Syn: Prognostic; omen; token; sign; presentiment. Presage \\Pre*sage\"\\, v. t. [imp. & p. p. (-s[=a]jd\"); p. pr. & vb. n. . ] [F. pr['e]sager, L. praesagire: prae before + sagire to perceive acutely or sharply. See .]" {
-      cross-reference type="related term" target="Presaged"
-      cross-reference type="related term" target="Presaging"
-      cross-reference type="related term" target="Sagacious"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To have a presentiment of; to feel beforehand; to foreknow." {
     }
-
-    sense definition="To foretell; to predict; to foreshow; to indicate. My dreams presage some joyful news at hand. --Shak" {
+    
+    sense definition="To foretell; to predict; to foreshow; to indicate." {
+      
+      example sentence="My dreams presage some joyful news at hand." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form or utter a prediction; – sometimes used with of." {
+    }
+  }
 }

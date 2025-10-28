@@ -1,12 +1,27 @@
 dictionary-entry headword="Font" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. fonte, fr. fondre to melt or cast. See Found to cast, and cf. Fount a font.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Font , n. [F. fonte, fr. fondre to melt or cast. See" {
+    
+    sense definition="A complete assortment of printing type of one size, including a due proportion of all the letters in the alphabet, large and small, points, accents, and whatever else is necessary for printing with that variety of types; a fount." {
     }
-
   }
-
-  phrase key="Found" {
-    definition "A fountain; a spring; a source. Bathing forever in the font of bliss. --Young"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A fountain; a spring; a source." {
+      
+      example sentence="Bathing forever in the font of bliss." {
+        citation source="Young."
+      }
+    }
+    
+    sense definition="A basin or stone vessel in which water is contained for baptizing." {
+      
+      example sentence="That name was given me at the font." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

@@ -1,23 +1,79 @@
 dictionary-entry headword="Steep" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. stepen, probably fr. Icel. steypa to cause to stoop, cast down, pour out, to cast metals, causative of stūpa to stoop; cf. Sw. stöpa to cast, to steep, Dan. stöbe, D. & G. stippen to steep, to dip. Cf. Stoop, intransitive verb]"
+  pronunciation respelling="(stēp)" language="en" script="Latn"
+  pronunciation respelling="(stēpt)" language="en" script="Latn"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Steep (stp), a. Bright; glittering; fiery. [Obs.] His eyen steep, and rolling in his head. --Chaucer. Steep \\Steep\\, v. t. [imp. & p. p. (st[=e]pt); p. pr. & vb. n. .] [OE. stepen, probably fr. Icel. steypa to cause to stoop, cast down, pour out, to cast metals, causative of st[=u]pa to stoop; cf. Sw. st[\"o]pa to cast, to steep, Dan. st[\"o]be, D. & G. stippen to steep, to dip. Cf" {
-      cross-reference type="related term" target="Steeped"
-      cross-reference type="related term" target="Steeping"
+    
+    sense definition="Bright; glittering; fiery." {
+      
+      example sentence="His eyen steep, and rolling in his head." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To soak in a liquid; to macerate; to extract the essence of by soaking; as, to soften seed by steeping it in water. Often used figuratively." {
+      
+      example sentence="Let fancy still my sense in Lethe steep." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+In refreshing dew to steep
+ The little, trembling flowers.
+""" {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="The learned of the nation were steeped in Latin." {
+        citation source="Earle."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To undergo the process of soaking in a liquid; as, the tea is steeping." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="brasilein , , to which brazilwood owes its dyeing properties. Brasque \\Brasque\\, n. A paste made by mixing powdered charcoal, coal, or coke with clay, molasses, tar, or other suitable substance. It is used for lining hearths, crucibles, etc. Called also" {
-      label type="domain" value="Metal"
-      cross-reference type="related term" target="C16H12O5"
-      cross-reference type="related term" target="steep"
+    
+    sense definition="Something steeped, or used in steeping; a fertilizing liquid to hasten the germination of seeds." {
     }
-
+    
+    sense definition="A rennet bag." {
+    }
   }
-
-  phrase key="Stoop" {
-    definition "Something steeped, or used in steeping; a fertilizing liquid to hasten the germination of seeds"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Making a large angle with the plane of the horizon; ascending or descending rapidly with respect to a horizontal line or a level; precipitous; as, a steep hill or mountain; a steep roof; a steep ascent; a steep declivity; a steep barometric gradient." {
+    }
+    
+    sense definition="Difficult of access; not easily reached; lofty; elevated; high." {
+    }
+    
+    sense definition="Excessive; as, a steep price." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A precipitous place, hill, mountain, rock, or ascent; any elevated object sloping with a large angle to the plane of the horizon; a precipice." {
+      
+      example sentence="We had on each side naked rocks and mountains broken into a thousand irregular steeps and precipices." {
+        citation source="Addison."
+      }
+      
+      example sentence="Bare steeps, where desolation stalks." {
+        citation source="Wordsworth."
+      }
+    }
+  }
 }

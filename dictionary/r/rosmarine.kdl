@@ -1,16 +1,32 @@
 dictionary-entry headword="Rosmarine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ros\"ma*rine" region="General American"
-
-  etymology "Norw. rosmar a walrus; ros a horse (akin to E. horse) + (probably) mar the sea."
-
+  
+  etymology "[OE. See Rosemary.]"
+  pronunciation respelling="Ros′ma-rineˊ" language="en" script="Latn"
+  pronunciation respelling="Ros′ma-rine" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dew from the sea; sea dew. [Obs.] That purer brine And wholesome dew called rosmarine. --B. Jonson" {
+    
+    sense definition="Dew from the sea; sea dew." {
+      
+      example sentence="""
+That purer brine
+ And wholesome dew called rosmarine.
+""" {
+        citation source="B. Jonson."
+      }
     }
-
-    sense definition="Rosemary. [Obs.] --Spenser. --Bp. Hall" {
-      example "Biting on anise seed and rosmarine."
+    
+    sense definition="Rosemary." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A fabulous sea animal which was reported to climb by means of its teeth to the tops of rocks to feed upon the dew." {
+      
+      example sentence="And greedly rosmarines with visages deforme." {
+        citation source="Spenser."
+      }
+    }
+  }
 }

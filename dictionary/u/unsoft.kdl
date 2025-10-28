@@ -1,18 +1,23 @@
 dictionary-entry headword="Unsoft" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un*soft\"" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[AS. uns�fte. See Un- not, and Soft.]"
+  pronunciation respelling="(?; 115)" language="en" script="Latn"
+  pronunciation respelling="Un-soft′ " language="en" script="Latn"
+  pronunciation respelling="Un-soft′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Unsoft (?; 115), a. Not soft; hard; coarse; rough. --Chaucer. Unsoft \\Un*soft\"\\, adv. [AS. uns?fte. See not, and" {
-      example "Bristles of his beard unsoft."
-      cross-reference type="related term" target="Un-"
+    
+    sense definition="Not soft; hard; coarse; rough." {
     }
-
   }
-
-  phrase key="Soft" {
-    definition "] Not softly. Great climbers fall unsoft. --Spenser"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Not softly." {
+      
+      example sentence="Great climbers fall unsoft." {
+        citation source="Spenser."
+      }
+    }
   }
-
 }

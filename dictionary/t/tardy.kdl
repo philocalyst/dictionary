@@ -1,28 +1,39 @@
 dictionary-entry headword="Tardy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tar\"dy" region="General American"
-
-  etymology "Compar. {Tardier}; superl. {Tardiest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Moving with a slow pace or motion; slow; not swift. And check the tardy flight of time. --Sandys. Tardy to vengeance, and with mercy brave. --Prior" {
+  
+  etymology "[F. tardif, fr. (assumed) LL. tardivus, fr. L. tardus slow.]"
+  pronunciation respelling="Tar′dy" language="en" script="Latn"
+  pronunciation respelling="Tar′dy" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Moving with a slow pace or motion; slow; not swift." {
+      
+      example sentence="And check the tardy flight of time." {
+        citation source="Sandys."
+      }
+      
+      example sentence="Tardy to vengeance, and with mercy brave." {
+        citation source="Prior."
+      }
     }
-
+    
+    sense definition="Not being in season; late; dilatory; – opposed to prompt; as, to be tardy in one’s payments." {
+      
+      example sentence="The tardy plants in our cold orchards placed." {
+        citation source="Waller."
+      }
+    }
+    
+    sense definition="Unwary; unready." {
+    }
+    
+    sense definition="Criminal; guilty." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Not being inseason; late; dilatory; -- opposed to prompt; as, to be tardy in one's payments. --Arbuthnot. The tardy plants in our cold orchards placed. --Waller" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make tardy." {
     }
-
-    sense definition="Unwary; unready. [Obs.] --Hudibras" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Criminal; guilty. [Obs.] --Collier. Syn: Slow; dilatory; tedious; reluctant. See . Tardy \\Tar\"dy\\, v. t. To make tardy. [Obs.] --Shak" {
-      cross-reference type="related term" target="Slow"
-    }
-
-  }
-
 }

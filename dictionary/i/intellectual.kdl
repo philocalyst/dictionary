@@ -1,22 +1,51 @@
 dictionary-entry headword="Intellectual" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In`tel*lec\"tu*al" region="General American"
-
-  etymology "L. intellectualis: cf. F. intellectuel."
-
-  part-of-speech pos="noun" {
-    sense definition="Belonging to, or performed by, the intellect; mental; as, intellectual powers, activities, etc. Logic is to teach us the right use of our reason or intellectual powers. --I. Watts" {
+  
+  etymology "[L. intellectualis: cf. F. intellectuel.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Inˊtel-lec′tu-al " language="en" script="Latn"
+  pronunciation respelling="Inˊtel-lec′tu-al" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Belonging to, or performed by, the intellect; mental; as, intellectual powers, activities, etc." {
+      
+      example sentence="Logic is to teach us the right use of our reason or intellectual powers." {
+        citation source="I. Watts."
+      }
     }
-
-    sense definition="Endowed with intellect; having the power of understanding; having capacity for the higher forms of knowledge or thought; characterized by intelligence or mental capacity; as, an intellectual person. Who would lose, Though full of pain, this intellectual being, Those thoughts that wander through eternity? --Milton" {
+    
+    sense definition="Endowed with intellect; having the power of understanding; having capacity for the higher forms of knowledge or thought; characterized by intelligence or mental capacity; as, an intellectual person." {
+      
+      example sentence="""
+Who would lose,
+ Though full of pain, this intellectual being,
+ Those thoughts that wander through eternity?
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Suitable for exercising the intellect; formed by, and existing for, the intellect alone; perceived by the intellect; as, intellectual employments" {
+    
+    sense definition="Suitable for exercising the intellect; formed by, and existing for, the intellect alone; perceived by the intellect; as, intellectual employments." {
     }
-
-    sense definition="Relating to the understanding; treating of the mind; as, intellectual philosophy, sometimes called philosophy" {
-      example "mental"
+    
+    sense definition="Relating to the understanding; treating of the mind; as, intellectual philosophy, sometimes called “mental” philosophy." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The intellect or understanding; mental powers or faculties." {
+      
+      example sentence="""
+Her husband, for I view far round, not nigh,
+ Whose higher intellectual more I shun.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="I kept her intellectuals in a state of exercise." {
+        citation source="De Quincey."
+      }
+    }
+  }
 }

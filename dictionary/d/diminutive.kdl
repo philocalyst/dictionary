@@ -1,28 +1,39 @@
 dictionary-entry headword="Diminutive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di*min\"u*tive" region="General American"
-
-  etymology "Cf. L. deminutivus, F. diminutif."
-
-  part-of-speech pos="noun" {
-    sense definition="Below the average size; very small; little" {
-    }
-
-    sense definition="Tending to diminish. [R.] Diminutive of liberty. --Shaftesbury. Diminutive \\Di*min\"u*tive\\, n" {
-    }
-
-    sense definition="Something of very small size or value; an insignificant thing. Such water flies, diminutives of nature. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[Cf. L. deminutivus, F. diminutif.]"
+  pronunciation respelling="Di-min′u-tive" language="en" script="Latn"
+  pronunciation respelling="Di-min′u-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Expressing diminution; as, a diminutive word" {
+    
+    sense definition="Below the average size; very small; little." {
     }
-
-    sense definition="A derivative from a noun, denoting a small or a young object of the same kind with that denoted by the primitive; as, gosling, eaglet, lambkin. Babyisms and dear diminutives. --Tennyson. Note: The word sometimes denotes a derivative verb which expresses a diminutive or petty form of the action, as scribble" {
-      label type="domain" value="Gram"
+    
+    sense definition="Expressing diminution; as, a diminutive word." {
     }
-
+    
+    sense definition="Tending to diminish." {
+      
+      example sentence="Diminutive of liberty." {
+        citation source="Shaftesbury."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something of very small size or value; an insignificant thing." {
+      
+      example sentence="Such water flies, diminutives of nature." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A derivative from a noun, denoting a small or a young object of the same kind with that denoted by the primitive; as, gosling, eaglet, lambkin." {
+      
+      example sentence="Babyisms and dear diminutives." {
+        citation source="Tennyson."
+      }
+    }
+  }
 }

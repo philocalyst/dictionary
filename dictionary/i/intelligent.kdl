@@ -1,19 +1,28 @@
 dictionary-entry headword="Intelligent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*tel\"li*gent" region="General American"
-
-  etymology "L. intelligens, intellegens, -entis, p. pr. of intelligere, intellegere, to perceive; inter between + legere to gather, collect, choose: cf. F. intelligent. See {Legend}."
-
-  part-of-speech pos="noun" {
-    sense definition="Endowed with the faculty of understanding or reason; as, man is an intelligent being" {
+  
+  etymology "[L. intelligens, intellegens, -entis, p. pr. of intelligere, intellegere, to perceive; inter between + legere to gather, collect, choose: cf. F. intelligent. See Legend.]"
+  pronunciation respelling="In-tel′li-gent" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Endowed with the faculty of understanding or reason; as, man is an intelligent being." {
     }
-
-    sense definition="Possessed of intelligence, education, or judgment; knowing; sensible; skilled; marked by intelligence; as, an intelligent young man; an intelligent architect; an intelligent answer" {
+    
+    sense definition="Possessed of a high level of intelligence, education, or judgment; knowing; sensible; skilled; exhibiting high intelligence; as, an intelligent young man; an intelligent architect; an intelligent answer." {
     }
-
-    sense definition="Gognizant; aware; communicate. [Obs.] Intelligent of seasons. --Milton. Which are to France the spies and speculations Intelligent of our state. --Shak. Syn: Sensible; understanding. See" {
-      cross-reference type="related term" target="Sensible"
+    
+    sense definition="Cognizant; aware; communicative." {
+      
+      example sentence="Intelligent of seasons." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Which are to France the spies and speculations
+ Intelligent of our state.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

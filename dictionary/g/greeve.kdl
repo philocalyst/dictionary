@@ -1,10 +1,21 @@
 dictionary-entry headword="Greeve" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. gerēfa. Cf. Reeve an officer.]"
+  pronunciation respelling="(grēv)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Greeve , n. See , an overseer. Grieve \\Grieve\\ (grv), Greeve \\Greeve\\, n. [AS. ger[=e]fa. Cf. an officer.] A manager of a farm, or overseer of any work; a reeve; a manorial bailiff. [Scot.] Their children were horsewhipped by the grieve. --Sir W. Scott" {
-      cross-reference type="related term" target="Grieve"
-      cross-reference type="related term" target="Reeve"
+    
+    sense definition="See Grieve, an overseer." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A manager of a farm, or overseer of any work; a reeve; a manorial bailiff." {
+      
+      example sentence="Their children were horsewhipped by the grieve." {
+        citation source="Sir W. Scott."
+      }
+    }
+  }
 }

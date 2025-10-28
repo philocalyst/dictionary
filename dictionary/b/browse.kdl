@@ -1,22 +1,49 @@
 dictionary-entry headword="Browse" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OF. brost, broust, sprout, shoot, F. brout browse, browsewood, prob. fr. OHG. burst, G. borste, bristle; cf. also Armor. brousta to browse. See {Bristle}, n., {Brush}, n."
-
+  
+  etymology "[OF. brost, broust, sprout, shoot, F. brout browse, browsewood, prob. fr. OHG. burst, G. borste, bristle; cf. also Armor. brousta to browse. See Bristle, noun, Brush, noun]"
+  pronunciation respelling="(brouz)" language="en" script="Latn"
+  pronunciation respelling="(brouzd)" language="en" script="Latn"
+  pronunciation respelling="(brouz)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To eat or nibble off, as the tender branches of trees, shrubs, etc.; -- said of cattle, sheep, deer, and some other animals. Yes, like the stag, when snow the plasture sheets, The barks of trees thou browsedst. --Shak" {
+    
+    sense definition="The tender branches or twigs of trees and shrubs, fit for the food of cattle and other animals; green food." {
+      
+      example sentence="""
+Sheep, goats, and oxen, and the nobler steed,
+ On browse, and corn, and flowery meadows feed.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To feed on the tender branches or shoots of shrubs or trees, as do cattle, sheep, and deer" {
-    }
-
-    sense definition="To pasture; to feed; to nibble. --Shak" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To feed on, as pasture; to pasture on; to graze. Fields . . . browsed by deep-uddered kine. --Tennyson. Browse \\Browse\\ (brouz), v. i" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To eat or nibble off, as the tender branches of trees, shrubs, etc.; – said of cattle, sheep, deer, and some other animals." {
+      
+      example sentence="""
+Yes, like the stag, when snow the plasture sheets,
+ The barks of trees thou browsedst.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To feed on, as pasture; to pasture on; to graze." {
+      
+      example sentence="Fields . . . browsed by deep-uddered kine." {
+        citation source="Tennyson."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To feed on the tender branches or shoots of shrubs or trees, as do cattle, sheep, and deer." {
+    }
+    
+    sense definition="To pasture; to feed; to nibble; to graze." {
+    }
+  }
 }

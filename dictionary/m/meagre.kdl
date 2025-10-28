@@ -1,20 +1,48 @@
 dictionary-entry headword="Meagre" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mea\"ger" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Destitue of, or having little, flesh; lean. Meager were his looks; Sharp misery had worn him to the bones. --Shak" {
+  
+  etymology "[OE. merge, F. maigre, L. macer; akin to D. & G. mager, Icel. magr, and prob. to Gr. μακρόσ long. Cf. Emaciate, Maigre.]"
+  pronunciation respelling="Mea′ger" language="en" script="Latn"
+  pronunciation respelling="Mea′gre " language="en" script="Latn"
+  pronunciation respelling="Mea′ger" language="en" script="Latn"
+  pronunciation respelling="Mea′gre " language="en" script="Latn"
+  pronunciation respelling="Mea′gre" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Destitute of, or having little, flesh; lean." {
+      
+      example sentence="""
+Meager were his looks;
+ Sharp misery had worn him to the bones.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Destitute of richness, fertility, strength, or the like; defective in quantity, or poor in quality; poor; barren; scanty in ideas; wanting strength of diction or affluence of imagery. --Dryden. Of secular habits and meager religious belief. --I. Taylor. His education had been but meager. --Motley" {
-      example "Meager soil."
+    
+    sense definition="Destitute of richness, fertility, strength, or the like; defective in quantity, or poor in quality; poor; barren; scanty in ideas; wanting strength of diction or affluence of imagery; as, meager resources; meager fare. Opposite of ample." {
+      
+      example sentence="Of secular habits and meager religious belief." {
+        citation source="I. Taylor."
+      }
+      
+      example sentence="His education had been but meager." {
+        citation source="Motley."
+      }
     }
-
-    sense definition="Dry and harsh to the touch, as chalk. Syn: Thin; lean; lank; gaunt; starved; hungry; poor; emaciated; scanty; barren" {
-      label type="domain" value="Min"
+    
+    sense definition="Dry and harsh to the touch, as chalk." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make lean." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A large European sciaenoid fish (Sciaena umbra or Sciaena aquila), having white bloodless flesh. It is valued as a food fish." {
+    }
+  }
 }

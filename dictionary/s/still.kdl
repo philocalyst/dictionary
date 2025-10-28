@@ -1,85 +1,156 @@
 dictionary-entry headword="Still" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Abbreviated fr. distill."
-
+  
+  etymology "[OE. stille, AS. stille; akin to D. stil, OS. & OHG. stilli, G. still, Dan. stille, Sw. stilla, and to E. stall; from the idea of coming to a stand, or halt. Cf. Still, adverb]"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Motionless; at rest; quiet; as, to stand still; to lie or sit still." {
+    }
+    
+    sense definition="Uttering no sound; silent; as, the audience is still; the animals are still." {
+      
+      example sentence="""
+The sea that roared at thy command,
+ At thy command was still.
+""" {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Not disturbed by noise or agitation; quiet; calm; as, a still evening; a still atmosphere." {
+    }
+    
+    sense definition="Comparatively quiet or silent; soft; gentle; low." {
+    }
+    
+    sense definition="Constant; continual." {
+      
+      example sentence="By still practice learn to know thy meaning." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Not effervescing; not sparkling; as, still wines." {
+      
+      label type="domain" value="Fine Arts"
+      
+      label type="domain" value="Painting"
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To cause to fall by drops" {
+    
+    sense definition="Freedom from noise; calm; silence; as, the still of midnight." {
     }
-
-    sense definition="To this time; until and during the time now present; now no less than before; yet. It hath been anciently reported, and is still received. --Bacon" {
+    
+    sense definition="A steep hill or ascent." {
     }
-
-    sense definition="In the future as now and before. Hourly joys be still upon you! --Shak" {
-    }
-
-    sense definition="In continuation by successive or repeated acts; always; ever; constantly; uniformly. The desire of fame betrays an ambitious man into indecencies that lessen his reputation; he is still afraid lest any of his actions should be thrown away in private. --Addison. Chemists would be rich if they could still do in great quantities what they have sometimes done in little. --Boyle" {
-    }
-
-    sense definition="In an increasing or additional degree; even more; -- much used with comparatives. The guilt being great, the fear doth still exceed. --Shak" {
-    }
-
-    sense definition="After that; after what is stated. In the primitive church, such as by fear being compelled to sacrifice to strange gods, after repented, and kept still the office of preaching the gospel. --Whitgift" {
-    }
-
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="To expel spirit from by heat, or to evaporate and condense in a refrigeratory; to distill. --Tusser. Still \\Still\\, v. i. [L. stillare. Cf. .] To drop, or flow in drops; to distill. [Obs.] --Spenser. Still \\Still\\, adv. [AS. stille quietly. See , a. The modern senses come from the idea of stopping and staying still, or motionless.]" {
-      cross-reference type="related term" target="Distill"
-      cross-reference type="related term" target="Still"
+    
+    sense definition="To this time; until and during the time now present; now no less than before; yet." {
+      
+      example sentence="It hath been anciently reported, and is still received." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Notwithstanding what has been said or done; in spite of what has occured; nevertheless; -- sometimes used as a conjunction. See Synonym of . As sunshine, broken in the rill, Though turned astray, is sunshine still. --Moore" {
-      cross-reference type="related term" target="But"
+    
+    sense definition="In the future as now and before." {
+      
+      example sentence="Hourly joys be still upon you!" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The expressed juice of grapes, esp. when fermented; a beverage or liquor prepared from grapes by squeezing out their juice, and (usually) allowing it to ferment. --Piers Plowman. Wine is a mocker, strong drink is raging, and whosoever is deceived thereby is not wise. --Prov. xx. 1. Bacchus, that first from out the purple grape Crushed the sweet poison of misused wine. --Milton. Note: Wine is essentially a dilute solution of ethyl alcohol, containing also certain small quantities of ethers and ethereal salts which give character and bouquet. According to their color, strength, taste, etc., wines are called" {
-      example "Red wine of Gascoigne."
-      cross-reference type="related term" target="red"
-      cross-reference type="related term" target="white"
-      cross-reference type="related term" target="spirituous"
-      cross-reference type="related term" target="dry"
+    
+    sense definition="In continuation by successive or repeated acts; always; ever; constantly; uniformly." {
+      
+      example sentence="The desire of fame betrays an ambitious man into indecencies that lessen his reputation; he is still afraid lest any of his actions should be thrown away in private." {
+        citation source="Addison."
+      }
+      
+      example sentence="Chemists would be rich if they could still do in great quantities what they have sometimes done in little." {
+        citation source="Boyle."
+      }
     }
-
+    
+    sense definition="In an increasing or additional degree; even more; – much used with comparatives." {
+      
+      example sentence="The guilt being great, the fear doth still exceed." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Notwithstanding what has been said or done; in spite of what has occured; nevertheless; – sometimes used as a conjunction. See Synonym of But." {
+      
+      example sentence="""
+As sunshine, broken in the rill,
+ Though turned astray, is sunshine still.
+""" {
+        citation source="Moore."
+      }
+    }
+    
+    sense definition="After that; after what is stated." {
+      
+      example sentence="In the primitive church, such as by fear being compelled to sacrifice to strange gods, after repented, and kept still the office of preaching the gospel." {
+        citation source="Whitgift."
+      }
+      
+      example sentence="""
+And like the watchful minutes to the hour,
+ Still and anon cheered up the heavy time.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Still and anon" {
-    definition "at intervals and repeatedly; continually; ever and anon; now and then. And like the watchful minutes to the hour, Still and anon cheered up the heavy time. --Shak. Still \\Still\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To stop, as motion or agitation; to cause to become quiet, or comparatively quiet; to check the agitation of; as, to still the raging sea." {
+      
+      example sentence="He having a full sway over the water, had power to still and compose it, as well as to move and disturb it." {
+        citation source="Woodward."
+      }
+    }
+    
+    sense definition="To stop, as noise; to silence." {
+      
+      example sentence="With his name the mothers still their babies." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To appease; to calm; to quiet, as tumult, agitation, or excitement; as, to still the passions." {
+      
+      example sentence="Toil that would, at least, have stilled an unquiet impulse in me." {
+        citation source="Hawthorne."
+      }
+    }
   }
-
-  phrase key="Stilling" {
-    definition "To stop, as motion or agitation; to cause to become quiet, or comparatively quiet; to check the agitation of; as, to still the raging sea. He having a full sway over the water, had power to still and compose it, as well as to move and disturb it. --Woodward"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A vessel, boiler, or copper used in the distillation of liquids; specifically, one used for the distillation of alcoholic liquors; a retort. The name is sometimes applied to the whole apparatus used in in vaporization and condensation." {
+    }
+    
+    sense definition="A house where liquors are distilled; a distillery." {
+    }
   }
-
-  phrase key="Still watcher" {
-    definition "Freedom from noise; calm; silence; as, the still of midnight. [Poetic] Still \\Still\\, a. [Compar. ; superl. .] [OE. stille, AS. stille; akin to D. stil, OS. & OHG. stilli, G. still, Dan. stille, Sw. stilla, and to E. stall; from the idea of coming to a stand, or halt. Cf. , adv.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to fall by drops." {
+    }
+    
+    sense definition="To expel spirit from by heat, or to evaporate and condense in a refrigeratory; to distill." {
+    }
   }
-
-  phrase key="Still life" {
-    definition "Inanimate objects. (b) The class or style of painting which represents inanimate objects, as fruit, flowers, dead game, etc. Syn: Quiet; calm; noiseless; serene; motionless; inert; stagnant"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To drop, or flow in drops; to distill." {
+    }
   }
-
-  phrase key="light" {
-    definition "A liquor or beverage prepared from the juice of any fruit or plant by a process similar to that for grape wine; as, currant wine; gooseberry wine; palm wine"
-  }
-
-  phrase key="Birch wine" {
-    definition "etc. See under , , etc"
-  }
-
-  phrase key="Spirit of wine" {
-    definition "See under"
-  }
-
-  phrase key="To have drunk wine of ape" {
-    definition "or , to be so drunk as to be foolish. --Chaucer"
-  }
-
-  phrase key="Wine acid" {
-    definition "See , under"
-  }
-
-  phrase key="Wine apple" {
-    definition "a large red apple, with firm flesh and a rich, vinous flavor"
-  }
-
 }

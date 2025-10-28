@@ -1,21 +1,35 @@
 dictionary-entry headword="Tint" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Tint , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tinted"
+  
+  etymology "[For older tinct, fr. L. tinctus, p. p. of tingere to dye: cf. F. teinte, teint, It. tinta, tinto. See Tinge, and cf. Taint to stain, a stain, Tent a kind of wine, Tinto.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A slight coloring." {
     }
-
+    
+    sense definition="A pale or faint tinge of any color." {
+      
+      example sentence="Or blend in beauteous tints the colored mass." {
+        citation source="Pope."
+      }
+      
+      example sentence="Their vigor sickens, and their tints decline." {
+        citation source="Harte."
+      }
+    }
+    
+    sense definition="A color considered with reference to other very similar colors; as, red and blue are different colors, but two shades of scarlet are different tints." {
+    }
+    
+    sense definition="A shaded effect produced by the juxtaposition of many fine parallel lines." {
+      
+      label type="domain" value="Eng."
+    }
   }
-
-  phrase key="Tinting" {
-    definition "] To give a slight coloring to; to tinge. Tint \\Tint\\, n. [For older tinct, fr. L. tinctus, p. p. of tingere to dye: cf. F. teinte, teint, It. tinta, tinto. See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give a slight coloring to; to tinge." {
+    }
   }
-
-  phrase key="Tinge" {
-    definition "and cf. to stain, a stain, a kind of wine, .] A slight coloring. Specifically: A pale or faint tinge of any color. Or blend in beauteous tints the colored mass. --Pope. Their vigor sickens, and their tints decline. --Harte. (b) A color considered with reference to other very similar colors; as, red and blue are different colors, but two shades of scarlet are different tints. (c) A shaded effect produced by the juxtaposition of many fine parallel lines"
-  }
-
-  phrase key="Tint tool" {
-    definition "a species of graver used for cutting the parallel lines which produce tints in engraving"
-  }
-
 }

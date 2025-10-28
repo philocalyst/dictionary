@@ -1,14 +1,25 @@
 dictionary-entry headword="Bravo" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bra\"vo" region="General American"
-
-  etymology "I. See {Brave}, a."
-
-  part-of-speech pos="noun" {
-    sense definition="Bravo , n.; pl. . A daring villain; a bandit; one who sets law at defiance; a professional assassin or murderer. Safe from detection, seize the unwary prey. And stab, like bravoes, all who come this way. --Churchill. Bravo \\Bra\"vo\\, interj. [It. See .] Well done! excellent! an exclamation expressive of applause" {
-      cross-reference type="related term" target="Bravoes"
-      cross-reference type="related term" target="Brave"
+  
+  etymology "[I. See Brave, adjective]"
+  pronunciation respelling="Bra′vo" language="en" script="Latn"
+  pronunciation respelling="Bra′vo" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A daring villain; a bandit; one who sets law at defiance; a professional assassin or murderer." {
+      
+      example sentence="""
+Safe from detection, seize the unwary prey.
+ And stab, like bravoes, all who come this way.
+""" {
+        citation source="Churchill."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="interjection" {
+    
+    sense definition="Well done! excellent! an exclamation expressive of applause." {
+    }
+  }
 }

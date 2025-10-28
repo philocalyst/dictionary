@@ -1,17 +1,38 @@
 dictionary-entry headword="Lave" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Lave , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Laved"
+  
+  etymology "[F. laver, L. lavare, akin to luere to wash, Gr. �. Cf. Ablution, Deluge, Lavender, Lava, Lotion.]"
+  pronunciation respelling="(lāv)" language="en" script="Latn"
+  pronunciation respelling="(lāvd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To wash; to bathe; as, to lave a bruise." {
+      
+      example sentence="His feet the foremost breakers lave." {
+        citation source="Byron."
+      }
     }
-
   }
-
-  phrase key="Laving" {
-    definition "] To wash; to bathe; as, to lave a bruise. His feet the foremost breakers lave. --Byron. Lave \\Lave\\, v. i. To bathe; to wash one's self. In her chaste current oft the goddess laves. --Pope. Lave \\Lave\\, v. t. [OE. laven. See .] To lade, dip, or pour out. [Obs.] --Dryden. Lave \\Lave\\, n. [AS. l[=a]f the remainder, what is left. ?. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bathe; to wash one’s self." {
+      
+      example sentence="In her chaste current oft the goddess laves." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Leave" {
-    definition "] The remainder; others. --Bp. Hall"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To lade, dip, or pour out." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The remainder; others." {
+    }
+  }
 }

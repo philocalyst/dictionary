@@ -1,21 +1,39 @@
 dictionary-entry headword="Disarray" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis`ar*ray\"" region="General American"
-
-  etymology "imp. & p. p. {Disarrayed}; p. pr. & vb. n. {Disarraying}."
-
-  part-of-speech pos="noun" {
-    sense definition="To throw into disorder; to break the array of. Who with fiery steeds Oft disarrayed the foes in battle ranged. --Fenton" {
+  
+  etymology "[Pref. dis- + array, v.: cf. OF. desarroyer, desarreier.]"
+  pronunciation respelling="Disˊar-ray′" language="en" script="Latn"
+  pronunciation respelling="Disˊar-ray′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To throw into disorder; to break the array of." {
+      
+      example sentence="""
+Who with fiery steeds
+ Oft disarrayed the foes in battle ranged.
+""" {
+        citation source="Fenton."
+      }
     }
-
-    sense definition="To take off the dress of; to unrobe. So, as she bade, the witch they disarrayed. --Spenser. Disarray \\Dis`ar*ray\"\\, n. [Cf. F. d['e]sarroi.]" {
+    
+    sense definition="To take off the dress of; to unrobe." {
+      
+      example sentence="So, as she bade, the witch they disarrayed." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Want of array or regular order; disorder; confusion. Disrank the troops, set all in disarray. --Daniel" {
-    }
-
-    sense definition="Confused attire; undress. --Spenser" {
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Want of array or regular order; disorder; confusion." {
+      
+      example sentence="Disrank the troops, set all in disarray." {
+        citation source="Daniel."
+      }
+    }
+    
+    sense definition="Confused attire; undress." {
+    }
+  }
 }

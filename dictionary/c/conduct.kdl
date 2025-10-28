@@ -1,49 +1,114 @@
 dictionary-entry headword="Conduct" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*duct\"" region="General American"
-
-  etymology "U. S."
-
-  part-of-speech pos="adjective" {
-    sense definition="To act as a conductor (as of heat, electricity, etc.); to carry" {
-    }
-
-    sense definition="Skillful guidance or management; generalship. Conduct of armies is a prince's art. --Waller. Attacked the Spaniards . . . with great impetuosity, but with so little conduct, that his forces were totally routed. --Robertson" {
-    }
-
-    sense definition="That which carries or conveys anything; a channel; a conduit; an instrument. [Obs.] Although thou hast been conduct of my shame. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[LL. conductus defense, escort, fr. L. conductus, p. p. of conducere. See Conduce, and cf. Conduit.]"
+  pronunciation respelling="(kŏn′dŭkt)" language="en" script="Latn"
+  pronunciation respelling="(kŏn-dŭkt′)" language="en" script="Latn"
+  pronunciation respelling="Con′duct " language="en" script="Latn"
+  pronunciation respelling="Con-duct′ " language="en" script="Latn"
+  pronunciation respelling="Con-duct′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To conduct one's self; to behave. Conduct \\Con\"duct\\ (k[o^]n\"d[u^]kt), n. [LL. conductus defense, escort, fr. L. conductus, p. p. of conducere. See , and cf. .]" {
-      cross-reference type="related term" target="Conduce"
-      cross-reference type="related term" target="Conduit"
+    
+    sense definition="The act or method of conducting; guidance; management." {
+      
+      example sentence="Christianity has humanized the conduct of war." {
+        citation source="Paley."
+      }
+      
+      example sentence="The conduct of the state, the administration of its affairs." {
+        citation source="Ld. Brougham."
+      }
     }
-
-    sense definition="The act or method of conducting; guidance; management. Christianity has humanized the conduct of war. --Paley. The conduct of the state, the administration of its affairs. --Ld. Brougham" {
+    
+    sense definition="Skillful guidance or management; generalship." {
+      
+      example sentence="Conduct of armies is a prince’s art." {
+        citation source="Waller."
+      }
+      
+      example sentence="Attacked the Spaniards . . . with great impetuosity, but with so little conduct, that his forces were totally routed." {
+        citation source="Robertson."
+      }
     }
-
-    sense definition="The manner of guiding or carrying one's self; personal deportment; mode of action; behavior. All these difficulties were increased by the conduct of Shrewsbury. --Macaulay. What in the conduct of our life appears So well designed, so luckily begun, But when we have our wish, we wish undone? --Dryden" {
+    
+    sense definition="Convoy; escort; guard; guide." {
+      
+      example sentence="I will be your conduct." {
+        citation source="B. Jonson."
+      }
+      
+      example sentence="In my conduct shall your ladies come." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Plot; action; construction; manner of development. The book of Job, in conduct and diction. --Macaulay" {
+    
+    sense definition="That which carries or conveys anything; a channel; a conduit; an instrument." {
+      
+      example sentence="Although thou hast been conduct of my shame." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The manner of guiding or carrying one's self; personal deportment; mode of action; behavior." {
+      
+      example sentence="All these difficulties were increased by the conduct of Shrewsbury." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="""
+What in the conduct of our life appears
+ So well designed, so luckily begun,
+ But when we have our wish, we wish undone?
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Plot; action; construction; manner of development." {
+      
+      example sentence="The book of Job, in conduct and diction." {
+        citation source="Macaulay."
+      }
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Convoy; escort; guard; guide. [Archaic] I will be your conduct. --B. Jonson. In my conduct shall your ladies come. --Shak" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To lead, or guide; to escort; to attend." {
+      
+      example sentence="""
+I can conduct you, lady, to a low
+ But loyal cottage, where you may be safe.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To lead, as a commander; to direct; to manage; to carry on; as, to conduct the affairs of a kingdom." {
+      
+      example sentence="Little skilled in the art of conducting a siege." {
+        citation source="Prescott."
+      }
+    }
+    
+    sense definition="To behave; – with the reflexive; as, he conducted himself well." {
+    }
+    
+    sense definition="To serve as a medium for conveying; to transmit, as heat, light, electricity, etc." {
+    }
+    
+    sense definition="To direct, as the leader in the performance of a musical composition." {
+    }
   }
-
-  phrase key="Conduct money" {
-    definition "a portion of a seaman's wages retained till the end of his engagement, and paid over only if his conduct has been satisfactory. Syn: Behavior; carriage; deportment; demeanor; bearing; management; guidance. See . Conduct \\Con*duct\"\\ (kn*d[u^]kt\"), v. t. [imp. & p. p"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To act as a conductor (as of heat, electricity, etc.); to carry." {
+    }
+    
+    sense definition="To conduct one's self; to behave." {
+    }
   }
-
-  phrase key="Conducted" {
-    definition "To lead, or guide; to escort; to attend. I can conduct you, lady, to a low But loyal cottage, where you may be safe. --Milton"
-  }
-
 }

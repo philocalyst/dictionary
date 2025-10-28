@@ -1,23 +1,29 @@
 dictionary-entry headword="Infernal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*fer\"nal" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[F. infernal, L. infernalis, fr. infernus that which lies beneath, the lower. See Inferior.]"
+  pronunciation respelling="In-fer′nal" language="en" script="Latn"
+  pronunciation respelling="In-fer′nal" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to or suitable for the lower regions, inhabited, according to the ancients, by the dead; pertaining to Pluto’s realm of the dead, the Tartarus of the ancients." {
+      
+      example sentence="The Elysian fields, the infernal monarchy." {
+        citation source="Garth."
+      }
+    }
+    
+    sense definition="Of or pertaining to, resembling, or inhabiting, hell; suitable for hell, or to the character of the inhabitants of hell; hellish; diabolical; as, infernal spirits, or conduct." {
+      
+      example sentence="The instruments or abettors in such infernal dealings." {
+        citation source="Addison."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to or suitable for the lower regions, inhabited, according to the ancients, by the dead; pertaining to Pluto's realm of the dead, the Tartarus of the ancients. The Elysian fields, the infernal monarchy. --Garth" {
+    
+    sense definition="An inhabitant of the infernal regions; also, the place itself." {
     }
-
-    sense definition="Of or pertaining to, resembling, or inhabiting, hell; suitable for hell, or to the character of the inhabitants of hell; hellish; diabolical; as, infernal spirits, or conduct. The instruments or abettors in such infernal dealings. --Addison" {
-    }
-
   }
-
-  phrase key="Infernal machine" {
-    definition "a machine or apparatus maliciously designed to explode, and destroy life or property"
-  }
-
-  phrase key="Infernal stone" {
-    definition "(lapis infernalis), lunar caustic; formerly so called. The name was also applied to caustic potash. Syn: Tartarean; Stygian; hellish; devilish; diabolical; satanic; fiendish; malicious"
-  }
-
 }

@@ -1,20 +1,37 @@
 dictionary-entry headword="Corporate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cor\"po*rate" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Corporate (-r?t), v. t. To incorporate. -- Stow. Corporate \\Cor\"po*rate\\, v. i. To become incorporated. [Obs.] Corporate \\Cor\"po*rate\\ (k?r\"p?-r?t), a. [L. corporatus, p. p. of corporare to shape into a body, fr. corpus body. See" {
+  
+  etymology "[L. corporatus, p. p. of corporare to shape into a body, fr. corpus body. See Corpse.]"
+  pronunciation respelling="(k?r′p?-r?t)" language="en" script="Latn"
+  pronunciation respelling="(-r?t)" language="en" script="Latn"
+  pronunciation respelling="Cor′po-rate " language="en" script="Latn"
+  pronunciation respelling="Cor′po-rate " language="en" script="Latn"
+  pronunciation respelling="Cor′po-rate" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Formed into a body by legal enactment; united in an association, and endowed by law with the rights and liabilities of an individual; incorporated; as, a corporate town." {
     }
-
+    
+    sense definition="Belonging to a corporation or incorporated body." {
+    }
+    
+    sense definition="United; general; collectively one." {
+      
+      example sentence="They answer in a joint and corporate voice." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Corpse" {
-    definition "Formed into a body by legal enactment; united in an association, and endowed by law with the rights and liabilities of an individual; incorporated; as, a corporate town"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To incorporate." {
+    }
   }
-
-  phrase key="Corporate member" {
-    definition "an actual or voting member of a corporation, as distinguished from an associate or an honorary member; as, a corporate member of the American Board"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become incorporated." {
+    }
   }
-
 }

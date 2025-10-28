@@ -1,22 +1,57 @@
 dictionary-entry headword="Grapple" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Grap\"ple" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Grapple , v. i. To use a grapple; to contend in close fight; to attach one's self as if by a grapple, as in wrestling; to close; to seize one another" {
+  
+  etymology "[F. grappiller, OF. graypil the grapple of a ship, fr. graper to pluck, prop., to seize, clutch; of German origin. See Grape.]"
+  pronunciation respelling="Grap′ple" language="en" script="Latn"
+  pronunciation respelling="Grap′ple" language="en" script="Latn"
+  pronunciation respelling="Grap′ple" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To seize; to lay fast hold of; to attack at close quarters: as, to grapple an antagonist." {
     }
-
+    
+    sense definition="To fasten, as with a grapple; to fix; to join indissolubly." {
+      
+      example sentence="The gallies were grappled to the Centurion." {
+        citation source="Hakluyt."
+      }
+      
+      example sentence="Grapple them to thy soul with hoops of steel." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To grapple with" {
-    definition "To seize; to lay fast hold of; to attack at close quarters: as, to grapple an antagonist"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To use a grapple; to contend in close fight; to attach one’s self as if by a grapple, as in wrestling; to close; to seize one another." {
+      
+      example sentence="""
+And in my standard bear the arms of York,
+ To grapple with the house of Lancaster.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Grapple plant" {
-    definition "a South African herb () having the woody fruits armed with long hooked or barbed thorns by which they adhere to cattle, causing intense annoyance"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A seizing or seizure; close hug in contest; the wrestler's hold." {
+    }
+    
+    sense definition="An instrument, usually with hinged claws, for seizing and holding fast to an object; a grab." {
+    }
+    
+    sense definition="A grappling iron." {
+      
+      example sentence="The iron hooks and grapples keen." {
+        citation source="Spenser."
+      }
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Life-saving Service"
+    }
   }
-
-  phrase key="Grapple shot" {
-    definition "(Life-saving Service), a projectile, to which are attached hinged claws to catch in a ship's rigging or to hold in the ground; -- called also"
-  }
-
 }

@@ -1,25 +1,82 @@
 dictionary-entry headword="Confine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con\"fine" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[F. confiner to border upon, LL. confinare to set bounds to; con- + finis boundary, end. See Final, Finish.]"
+  pronunciation respelling="(kŏn-fīn′)" language="en" script="Latn"
+  pronunciation respelling="(? or �); 277)" language="en" script="Latn"
+  pronunciation respelling="Con-fine′ " language="en" script="Latn"
+  pronunciation respelling="Con′fine " language="en" script="Latn"
+  pronunciation respelling="Con′fine" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To restrain within limits; to restrict; to limit; to bound; to shut up; to inclose; to keep close." {
+      
+      example sentence="""
+Now let not nature’s hand
+ Keep the wild flood confined! let order die!
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="He is to confine himself to the compass of numbers and the slavery of rhyme." {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have a common boundary; to border; to lie contiguous; to touch; – followed by on or with." {
+      
+      example sentence="""
+Where your gloomy bounds
+ Confine with heaven.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Bewixt heaven and earth and skies there stands a place.
+ Confining on all three.
+""" {
+        citation source="Dryden."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Common boundary; border; limit; -- used chiefly in the plural. Events that came to pass within the confines of Judea. --Locke. And now in little space The confines met of empyrean heaven, And of this world. --Milton. On the confines of the city and the Temple. --Macaulay" {
+    
+    sense definition="Common boundary; border; limit; – used chiefly in the plural." {
+      
+      example sentence="Events that came to pass within the confines of Judea." {
+        citation source="Locke."
+      }
+      
+      example sentence="""
+And now in little space
+ The confines met of empyrean heaven,
+ And of this world.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="On the confines of the city and the Temple." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="Apartment; place of restraint; prison. [Obs.] Confines, wards, and dungeons. --Shak. The extravagant and erring spirit hies To his confine. --Shak. Confine \\Con*fine\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. confiner to border upon, LL. confinare to set bounds to; con- + finis boundary, end. See" {
-      cross-reference type="related term" target="Confined"
-      cross-reference type="related term" target="Confining"
+    
+    sense definition="Apartment; place of restraint; prison." {
+      
+      example sentence="Confines, wards, and dungeons." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+The extravagant and erring spirit hies
+ To his confine.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Final" {
-    definition "] To restrain within limits; to restrict; to limit; to bound; to shut up; to inclose; to keep close. Now let not nature's hand Keep the wild flood confined! let order die! --Shak. He is to confine himself to the compass of numbers and the slavery of rhyme. --Dryden"
-  }
-
-  phrase key="To be confined" {
-    definition "to be in childbed. Syn: To bound; limit; restrain; imprison; immure; inclose; circumscribe; restrict"
-  }
-
 }

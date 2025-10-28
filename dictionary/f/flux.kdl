@@ -1,20 +1,75 @@
 dictionary-entry headword="Flux" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L. fluxus, p. p. of fluere. See {Flux}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="Flux , a. Flowing; unstable; inconstant; variable. The flux nature of all things here. --Barrow. Flux \\Flux\\ (fl[u^]ks), n. [L. fluxus, fr. fluere, fluxum, to flow: cf.F. flux. See , and cf. 1st & 2d" {
-      cross-reference type="related term" target="Fluent"
-      cross-reference type="related term" target="Floss"
+  
+  etymology "[L. fluxus, fr. fluere, fluxum, to flow: cf.F. flux. See Fluent, and cf. 1st & 2d Floss, Flush, noun, 6.]"
+  pronunciation respelling="(flŭks)" language="en" script="Latn"
+  pronunciation respelling="(flŭkst)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of flowing; a continuous moving on or passing by, as of a flowing stream; constant succession; change." {
+      
+      example sentence="By the perpetual flux of the liquids, a great part of them is thrown out of the body." {
+        citation source="Arbuthnot."
+      }
+      
+      example sentence="""
+Her image has escaped the flux of things,
+ And that same infant beauty that she wore
+ Is fixed upon her now forevermore.
+""" {
+        citation source="Trench."
+      }
+      
+      example sentence="Languages, like our bodies, are in a continual flux." {
+        citation source="Felton."
+      }
     }
-
+    
+    sense definition="The setting in of the tide toward the shore, – the ebb being called the reflux." {
+    }
+    
+    sense definition="The state of being liquid through heat; fusion." {
+    }
+    
+    sense definition="Any substance or mixture used to promote the fusion of metals or minerals, as alkalies, borax, lime, fluorite." {
+    }
+    
+    sense definition="A fluid discharge from the bowels or other part; especially, an excessive and morbid discharge; as, the bloody flux or dysentery. See Bloody flux." {
+    }
+    
+    sense definition="The matter thus discharged." {
+    }
+    
+    sense definition="The quantity of a fluid that crosses a unit area of a given surface in a unit of time." {
+    }
   }
-
-  phrase key="Flush" {
-    definition "The act of flowing; a continuous moving on or passing by, as of a flowing stream; constant succession; change. By the perpetual flux of the liquids, a great part of them is thrown out of the body. --Arbuthnot. Her image has escaped the flux of things, And that same infant beauty that she wore Is fixed upon her now forevermore. --Trench. Languages, like our bodies, are in a continual flux. --Felton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Flowing; unstable; inconstant; variable." {
+      
+      example sentence="The flux nature of all things here." {
+        citation source="Barrow."
+      }
+    }
   }
-
-  phrase key="Black flux" {
-    definition "A fluid discharge from the bowels or other part; especially, an excessive and morbid discharge; as, the bloody flux or dysentery. See . (b) The matter thus discharged"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To affect, or bring to a certain state, by flux." {
+      
+      example sentence="""
+He might fashionably and genteelly . . . have been dueled or
+ fluxed into another world.
+""" {
+        citation source="South."
+      }
+    }
+    
+    sense definition="To cause to become fluid; to fuse." {
+    }
+    
+    sense definition="To cause a discharge from; to purge." {
+    }
   }
-
 }

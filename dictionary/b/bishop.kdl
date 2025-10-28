@@ -1,36 +1,59 @@
 dictionary-entry headword="Bishop" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bish\"op" region="General American"
-
+  
+  etymology "[OE. bischop, biscop, bisceop, AS. bisceop, biscop, L. episcopus overseer, superintendent, bishop, fr. Gr. �, � over + � inspector, fr. root of �, �, to look to, perh. akin to L. specere to look at. See Spy, and cf. Episcopal.]"
+  pronunciation respelling="Bish′op" language="en" script="Latn"
+  pronunciation respelling="Bish′op" language="en" script="Latn"
+  pronunciation respelling="Bish′op" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Bishop , n. [OE. bischop, biscop, bisceop, AS. bisceop, biscop, L. episcopus overseer, superintendent, bishop, fr. Gr. ?, ? over + ? inspector, fr. root of ?, ?, to look to, perh. akin to L. specere to look at. See , and cf" {
-      cross-reference type="related term" target="Spy"
+    
+    sense definition="A spiritual overseer, superintendent, or director." {
+      
+      example sentence="Ye were as sheep going astray; but are now returned unto the Shepherd and Bishop of your souls." {
+        citation source="1 Pet. ii. 25."
+      }
+      
+      example sentence="It is a fact now generally recognized by theologians of all shades of opinion, that in the language of the New Testament the same officer in the church is called indifferently “bishop” ( � ) and “elder” or “presbyter.”" {
+        citation source="J. B. Lightfoot."
+      }
     }
-
-    sense definition="Bustle , n. A kind of pad or cushion worn on the back below the waist, by women, to give fullness to the skirts; -- called also" {
+    
+    sense definition="In the Roman Catholic, Greek, and Anglican or Protestant Episcopal churches, one ordained to the highest order of the ministry, superior to the priesthood, and generally claiming to be a successor of the Apostles. The bishop is usually the spiritual head or ruler of a diocese, bishopric, or see." {
+      
+      label type="domain" value="R. C. Ch."
+      
+      label type="domain" value="R. C. Ch."
     }
-
+    
+    sense definition="In the Methodist Episcopal and some other churches, one of the highest church officers or superintendents." {
+    }
+    
+    sense definition="A piece used in the game of chess, bearing a representation of a bishop’s miter; – formerly called archer." {
+    }
+    
+    sense definition="A beverage, being a mixture of wine, oranges or lemons, and sugar." {
+    }
+    
+    sense definition="An old name for a woman's bustle." {
+      
+      example sentence="""
+If, by her bishop, or her “grace” alone,
+ A genuine lady, or a church, is known.
+""" {
+        citation source="Saxe."
+      }
+    }
   }
-
-  phrase key="Episcopal" {
-    definition "A spiritual overseer, superintendent, or director. Ye were as sheep going astray; but are now returned unto the Shepherd and Bishop of your souls. --1 Pet. ii. 25. It is a fact now generally recognized by theologians of all shades of opinion, that in the language of the New Testament the same officer in the church is called indifferently ( ? ) and or --J. B. Lightfoot"
-    example "bishop"
-    example "presbyter."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To admit into the church by confirmation; to confirm; hence, to receive formally to favor." {
+    }
   }
-
-  phrase key="Bishop in partibus" {
-    definition "a bishop of a see which does not actually exist; one who has the office of bishop, without especial jurisdiction. --Shipley"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make seem younger, by operating on the teeth; as, to bishop an old horse or his teeth." {
+    }
   }
-
-  phrase key="Titular bishop" {
-    definition "a term officially substituted in 1882 for bishop in partibus"
-  }
-
-  phrase key="Bench of Bishops" {
-    definition "In the Methodist Episcopal and some other churches, one of the highest church officers or superintendents"
-  }
-
-  phrase key="bishop" {
-    definition "and"
-  }
-
 }

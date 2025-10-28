@@ -1,15 +1,37 @@
 dictionary-entry headword="Sojourn" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="So\"journ" region="General American"
-
-  etymology "imp. & p. p. {Sojourned}; p. pr. & vb. n. {Sojourning}."
-
-  part-of-speech pos="verb" {
-    sense definition="Sojourn , v. i. [OE. sojornen, sojournen, OF. sojorner, sejorner, F. s['e]journer, fr. L. sub under, about + diurnus belonging to the day. See , .] To dwell for a time; to dwell or live in a place as a temporary resident or as a stranger, not considering the place as a permanent habitation; to delay; to tarry. Abram went down into Egypt to sojourn there. --Gen. xii. 30. Home he goeth, he might not longer sojourn. --Chaucer. The soldiers first assembled at Newcastle, and there sojourned three days. --Hayward. Sojourn \\So\"journ\\, n. [Cf. OF. sujurn, sujur, sejor, F. s['e]jour. See , v. i.] A temporary residence, as that of a traveler in a foreign land. Though long detained In that obscure sojourn. --Milton" {
-      cross-reference type="related term" target="Journal"
-      cross-reference type="related term" target="Diurnal"
-      cross-reference type="related term" target="Sojourn"
+  
+  etymology "[OE. sojornen, sojournen, OF. sojorner, sejorner, F. séjourner, fr. L. sub under, about + diurnus belonging to the day. See Journal, Diurnal.]"
+  pronunciation respelling="So′journ" language="en" script="Latn"
+  pronunciation respelling="So′journ" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To dwell for a time; to dwell or live in a place as a temporary resident or as a stranger, not considering the place as a permanent habitation; to delay; to tarry." {
+      
+      example sentence="Abram went down into Egypt to sojourn there." {
+        citation source="Gen. xii. 30."
+      }
+      
+      example sentence="Home he goeth, he might not longer sojourn." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="The soldiers first assembled at Newcastle, and there sojourned three days." {
+        citation source="Hayward."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A temporary residence, as that of a traveler in a foreign land." {
+      
+      example sentence="""
+Though long detained
+ In that obscure sojourn.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

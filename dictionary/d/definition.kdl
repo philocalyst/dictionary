@@ -1,35 +1,27 @@
 dictionary-entry headword="Definition" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Def`i*ni\"tion" region="General American"
-
-  etymology "L. definitio: cf. F. d['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of defining; determination of the limits; as, a telescope accurate in definition" {
-    }
-
-    sense definition="Act of ascertaining and explaining the signification; a description of a thing by its properties; an explanation of the meaning of a word or term; as, the definition of the definition of an exact definition; a loose definition. Definition being nothing but making another understand by words what the term defined stands for. --Locke" {
-      example "circle;"
-    }
-
-    sense definition="Description; sort. [R.] --Jer. Taylor" {
-      example "A new creature of another definition."
-    }
-
-    sense definition="Distinctness or clearness, as of an image formed by an optical instrument; precision in detail. Syn: , , . Usage: A definition is designed to settle a thing in its compass and extent; an explanation is intended to remove some obscurity or misunderstanding, and is therefore more extended and minute; a description enters into striking particulars with a view to interest or impress by graphic effect. It is not therefore true, though often said, that description is only an extended definition. --Whately" {
-      label type="domain" value="Opt"
-      example "Logicians distinguish definitions into essential and accidental. An essential definition states what are regarded as the constituent parts of the essence of that which is to be defined; and an accidental definition lays down what are regarded as circumstances belonging to it, viz., properties or accidents, such as causes, effects, etc."
-      cross-reference type="related term" target="Definition"
-      cross-reference type="related term" target="Explanation"
-      cross-reference type="related term" target="Description"
-    }
-
-  }
-
+  
+  etymology "[L. definitio: cf. F. définition.]"
+  pronunciation respelling="Defˊi-ni′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An exact enunciation of the constituents which make up the logical essence" {
-      label type="domain" value="Logic"
+    
+    sense definition="The act of defining; determination of the limits; as, a telescope accurate in definition." {
     }
-
+    
+    sense definition="Act of ascertaining and explaining the signification; a description of a thing by its properties; an explanation of the meaning of a word or term; as, the definition of “circle;” the definition of “wit;” an exact definition; a loose definition." {
+      
+      example sentence="Definition being nothing but making another understand by words what the term defined stands for." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="Description; sort." {
+    }
+    
+    sense definition="An exact enunciation of the constituents which make up the logical essence." {
+    }
+    
+    sense definition="Distinctness or clearness, as of an image formed by an optical instrument; precision in detail." {
+    }
   }
-
 }

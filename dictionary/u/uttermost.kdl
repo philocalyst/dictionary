@@ -1,17 +1,26 @@
 dictionary-entry headword="Uttermost" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ut\"ter*most`" region="General American"
-
+  
+  etymology "[From Utter, adjective; cf. Utmost, and Outermost.]"
+  pronunciation respelling="Ut′ter-most" language="en" script="Latn"
+  pronunciation respelling="Ut′ter-mostˊ" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="He cannot have sufficient honor done unto him; but the uttermost we can do, we must. --Hooker. Uttermost \\Ut\"ter*most\\, a. [From , a.; cf. , and" {
-      cross-reference type="related term" target="Utter"
-      cross-reference type="related term" target="Utmost"
+    
+    sense definition="Extreme; utmost; being; in the farthest, greatest, or highest degree; as, the uttermost extent or end." {
     }
-
   }
-
-  phrase key="Outermost" {
-    definition "] Extreme; utmost; being; in the farthest, greatest, or highest degree; as, the uttermost extent or end. --Milton"
-    example "In this uttermost distress."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The utmost; the highest or greatest degree; the farthest extent." {
+      
+      example sentence="Wherefore he is able also to save them to the uttermost that come unto God by him." {
+        citation source="Heb. vii. 25."
+      }
+      
+      example sentence="He cannot have sufficient honor done unto him; but the uttermost we can do, we must." {
+        citation source="Hooker."
+      }
+    }
   }
-
 }

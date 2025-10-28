@@ -1,16 +1,73 @@
 dictionary-entry headword="Toil" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. toiles, pl., toils, nets, fr. toile cloth, canvas, spider web, fr. L. tela any woven stuff, a web, fr. texere to weave. See {Text}, and cf. {Toilet}."
-
+  
+  etymology "[F. toiles, pl., toils, nets, fr. toile cloth, canvas, spider web, fr. L. tela any woven stuff, a web, fr. texere to weave. See Text, and cf. Toilet.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Toil , n. A net or snare; any thread, web, or string spread for taking prey; -- usually in the plural. As a Numidian lion, when first caught, Endures the toil that holds him. --Denham. Then toils for beasts, and lime for birds, were found. --Dryden. Toil \\Toil\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Toiled"
+    
+    sense definition="A net or snare; any thread, web, or string spread for taking prey; – usually in the plural." {
+      
+      example sentence="""
+As a Numidian lion, when first caught,
+ Endures the toil that holds him.
+""" {
+        citation source="Denham."
+      }
+      
+      example sentence="Then toils for beasts, and lime for birds, were found." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Toiling" {
-    definition "To weary; to overlabor. [Obs.] --Shak"
-    example "Toiled with works of war."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To exert strength with pain and fatigue of body or mind, especially of the body, with efforts of some continuance or duration; to labor; to work." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To weary; to overlabor." {
+    }
+    
+    sense definition="To labor; to work; – often with out." {
+      
+      example sentence="Places well toiled and husbanded." {
+        citation source="Holland."
+      }
+      
+      example sentence="[I] toiled out my uncouth passage." {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Labor with pain and fatigue; labor that oppresses the body or mind, esp. the body." {
+      
+      example sentence="My task of servile toil." {
+        citation source="Milton."
+      }
+      
+      example sentence="After such bloody toil, we bid good night." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+You do not know the heavy grievances,
+ The toils, the labors, weary drudgeries,
+ Which they impose.
+""" {
+        citation source="Southern."
+      }
+      
+      example sentence="""
+How often have I blessed the coming day,
+ When toil remitting lent its turn to play.
+""" {
+        citation source="Goldsmith."
+      }
+    }
+  }
 }

@@ -1,31 +1,36 @@
 dictionary-entry headword="Brash" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Brash} brittle."
-
+  
+  etymology "[Cf. Gael. bras or G. barsch harsh, sharp, tart, impetuous, D. barsch, Sw. & Dan. barsk.]"
+  pronunciation respelling="(brăsh)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A rash or eruption; a sudden or transient fit of sickness" {
+    
+    sense definition="Hasty in temper; impetuous." {
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Brittle, as wood or vegetables." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Refuse boughs of trees; also, the clippings of hedges. [Prov. Eng.] --Wright" {
+    
+    sense definition="A rash or eruption; a sudden or transient fit of sickness." {
     }
-
-    sense definition="Broken and angular fragments of rocks underlying alluvial deposits. --Lyell" {
-      label type="domain" value="Geol"
+    
+    sense definition="Refuse boughs of trees; also, the clippings of hedges." {
     }
-
-    sense definition="Broken fragments of ice. --Kane" {
+    
+    sense definition="Broken and angular fragments of rocks underlying alluvial deposits." {
     }
-
+    
+    sense definition="Broken fragments of ice." {
+      
+      label type="domain" value="Med."
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Water brash" {
-    definition "an affection characterized by a spasmodic pain or hot sensation in the stomach with a rising of watery liquid into the mouth; pyrosis"
-  }
-
-  phrase key="Weaning brash" {
-    definition "a severe form of diarrhea which sometimes attacks children just weaned. Brash \\Brash\\, a. Hasty in temper; impetuous. --Grose. Brash \\Brash\\, a. [Cf. Amer. bresk, brusk, fragile, brittle.] Brittle, as wood or vegetables. [Colloq., U. S.] --Bartlett"
-  }
-
 }

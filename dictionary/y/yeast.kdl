@@ -1,13 +1,22 @@
 dictionary-entry headword="Yeast" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. [yogh"
-
+  
+  etymology "[OE. ȝeest, ȝest, AS. gist; akin to D. gest, gist, G. gischt, gäscht, OHG. jesan, jerian, to ferment, G. gischen, gäschen, gähren, Gr. � boiled, ζεῖν to boil, Skr. yas. √111.]"
+  
   part-of-speech pos="noun" {
-    sense definition="The foam, or troth (top yeast), or the sediment (bottom yeast), of beer or other in fermentation, which contains the yeast plant or its spores, and under certain conditions produces fermentation in saccharine or farinaceous substances; a preparation used for raising dough for bread or cakes, and making it light and puffy; barm; ferment" {
+    
+    sense definition="The foam, or troth (top yeast), or the sediment (bottom yeast), of beer or other in fermentation, which contains the yeast plant or its spores, and under certain conditions produces fermentation in saccharine or farinaceous substances; a preparation used for raising dough for bread or cakes, and making it light and puffy; barm; ferment." {
     }
-
-    sense definition="Spume, or foam, of water. They melt thy yeast of waves, which mar Alike the Armada's pride, or spoils of Trafalgar. --Byron" {
+    
+    sense definition="Spume, or foam, of water." {
+      
+      example sentence="""
+They melt thy yeast of waves, which mar
+ Alike the Armada’s pride, or spoils of Trafalgar.
+""" {
+        citation source="Byron."
+      }
+      
+      label type="domain" value="Bot."
     }
-
   }
-
 }

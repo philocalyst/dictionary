@@ -1,16 +1,30 @@
 dictionary-entry headword="Reprimand" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rep\"ri*mand" region="General American"
-
-  etymology "imp. & p. p. {Reprimanded}; p. pr. & vb. n. {Reprimanding}."
-
-  part-of-speech pos="verb" {
-    sense definition="Reprimand , v. t. [Cf. F. r['e]primander. See" {
+  
+  etymology "[F. réprimande, fr. L. reprimendus, reprimenda, that is to be checked or suppressed, fr. reprimere to check, repress; pref. re- re + premere to press. See Press, and cf. Repress.]"
+  pronunciation respelling="(r?p′r?-m?nd)" language="en" script="Latn"
+  pronunciation respelling="Rep′ri-mand " language="en" script="Latn"
+  pronunciation respelling="Rep′ri-mand" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Severe or formal reproof; reprehension, private or public." {
+      
+      example sentence="Goldsmith gave his landlady a sharp reprimand for her treatment of him." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
-  phrase key="Reprimand" {
-    definition "To reprove severely; to reprehend; to chide for a fault; to consure formally. Germanicus was severely reprimanded by Tiberius for traveling into Egypt without his permission. --Arbuthnot"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To reprove severely; to reprehend; to chide for a fault; to consure formally." {
+      
+      example sentence="Germanicus was severely reprimanded by Tiberius for traveling into Egypt without his permission." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="To reprove publicly and officially, in execution of a sentence; as, the court ordered him to be reprimanded." {
+    }
   }
-
 }

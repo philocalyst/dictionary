@@ -1,18 +1,41 @@
 dictionary-entry headword="Official" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Of*fi\"cial" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Official , a. [L. officialis: cf. F. officiel. See" {
+  
+  etymology "[L. officialis: cf. F. officiel. See Office, and cf. Official, noun]"
+  pronunciation respelling="Of-fi′cial" language="en" script="Latn"
+  pronunciation respelling="Of-fi′cial" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Of or pertaining to an office or public trust; as, official duties, or routine." {
+      
+      example sentence="""
+That, in the official marks invested, you
+ Anon do meet the senate.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Derived from the proper office or officer, or from the proper authority; made or communicated by virtue of authority; as, an official statement or report." {
+    }
+    
+    sense definition="Approved by authority; sanctioned by the pharmacopoeia; appointed to be used in medicine; as, an official drug or preparation. Cf. Officinal." {
+    }
+    
+    sense definition="Discharging an office or function." {
+      
+      example sentence="The stomach and other parts official unto nutrition." {
+        citation source="Sir T. Browne."
+      }
+    }
   }
-
-  phrase key="Office" {
-    definition "Of or pertaining to an office or public trust; as, official duties, or routine. That, in the official marks invested, you Anon do meet the senate. --Shak"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="One who holds an office; esp., a subordinate executive officer or attendant." {
+    }
+    
+    sense definition="An ecclesiastical judge appointed by a bishop, chapter, archdeacon, etc., with charge of the spiritual jurisdiction." {
+    }
   }
-
-  phrase key="Officer" {
-    definition "One who holds an office; esp., a subordinate executive officer or attendant"
-  }
-
 }

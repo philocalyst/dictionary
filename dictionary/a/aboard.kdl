@@ -1,28 +1,33 @@
 dictionary-entry headword="Aboard" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*board\"" region="General American"
-
-  etymology "Pref. a- on, in + board."
-
-  part-of-speech pos="noun" {
-    sense definition="Alongside; as, close aboard. Naut.:" {
+  
+  etymology "[Pref. a- on, in + board.]"
+  pronunciation respelling="A-board′" language="en" script="Latn"
+  pronunciation respelling="A-board′" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="On board; into or within a ship or boat; hence, into or within a railway car." {
     }
-
+    
+    sense definition="Alongside; as, close aboard." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="To fall aboard of" {
-    definition "to strike a ship's side; to fall foul of"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="On board of; as, to go aboard a ship." {
+    }
+    
+    sense definition="Across; athwart." {
+      
+      example sentence="""
+Nor iron bands aboard
+ The Pontic Sea by their huge navy cast.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="To haul the tacks aboard" {
-    definition "to set the courses"
-  }
-
-  phrase key="To keep the land aboard" {
-    definition "to hug the shore"
-  }
-
-  phrase key="To lay (a ship) aboard" {
-    definition "On board of; as, to go aboard a ship"
-  }
-
 }

@@ -1,19 +1,51 @@
 dictionary-entry headword="Chide" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imac"
-
-  part-of-speech pos="verb" {
-    sense definition="Chide (chd), v. t. [imp. (ch[i^]d), or" {
-      cross-reference type="related term" target="Chid"
+  
+  etymology "[imperfect Chid (chĭd), or Chode (chīd Obs.); past participle Chidden, Chid; present participle or verbal noun Chiding.]"
+  pronunciation respelling="(chīd)" language="en" script="Latn"
+  pronunciation respelling="(chĭd)" language="en" script="Latn"
+  pronunciation respelling="(chīd Obs.)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To rebuke; to reprove; to scold; to find fault with." {
+      
+      example sentence="Upbraided, chid, and rated at." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Fig.: To be noisy about; to chafe against." {
+      
+      example sentence="The sea that chides the banks of England." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Chode" {
-    definition "To rebuke; to reprove; to scold; to find fault with. Upbraided, chid, and rated at. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To utter words of disapprobation and displeasure; to find fault; to contend angrily." {
+      
+      example sentence="Wherefore the people did chide with Moses." {
+        citation source="Ex. xvii. 2."
+      }
+    }
+    
+    sense definition="To make a clamorous noise; to chafe." {
+      
+      example sentence="As doth a rock againts the chiding flood." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To" {
-    definition "To utter words of disapprobation and displeasure; to find fault; to contend angrily. Wherefore the people did chide with Moses. --Ex. xvii. 2"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A continuous noise or murmur." {
+      
+      example sentence="The chide of streams." {
+        citation source="Thomson."
+      }
+    }
   }
-
 }

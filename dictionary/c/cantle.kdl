@@ -1,24 +1,28 @@
 dictionary-entry headword="Cantle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Can\"tle" region="General American"
-
-  etymology "OF. cantel, chantel, corner, side, piece, F. chanteau a piece cut from a larger piece, dim. of OF. cant edge, corner. See 1st {Cant}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A corner or edge of anything; a piece; a fragment; a part. --Milton. Cuts me from the best of all my land A huge half moon, a monstrous cantle out. --Shak" {
-      example "In one cantle of his law."
+  
+  etymology "[OF. cantel, chantel, corner, side, piece, F. chanteau a piece cut from a larger piece, dim. of OF. cant edge, corner. See 1st Cant.]"
+  pronunciation respelling="Can′tle" language="en" script="Latn"
+  pronunciation respelling="Can′tle" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A corner or edge of anything; a piece; a fragment; a part." {
+      
+      example sentence="""
+Cuts me from the best of all my land
+ A huge half moon, a monstrous cantle out.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="The upwardly projecting rear part of saddle, opposite to the pommel. [Written also .] Cantle \\Can\"tle\\, v. t. To cut in pieces; to cut out from. [Obs.] [Written also" {
-      cross-reference type="related term" target="cante"
+    
+    sense definition="The upwardly projecting rear part of saddle, opposite to the pommel." {
     }
-
   }
-
-  phrase key="cantile" {
-    definition "]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cut in pieces; to cut out from." {
+    }
   }
-
 }

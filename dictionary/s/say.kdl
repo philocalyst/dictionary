@@ -1,29 +1,133 @@
 dictionary-entry headword="Say" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Aphetic form of assay.]"
+  pronunciation respelling="(sā)" language="en" script="Latn"
+  pronunciation respelling="(sā)" language="en" script="Latn"
+  pronunciation respelling="(sĕd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="Saw." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Trial by sample; assay; sample; specimen; smack. [Obs.] If those principal works of God . . . be but certain tastes and says, as it were, of that final benefit. --Hooker. Thy tongue some say of breeding breathes. --Shak" {
+    
+    sense definition="Trial by sample; assay; sample; specimen; smack." {
+      
+      example sentence="If those principal works of God . . . be but certain tastes and says, as it were, of that final benefit." {
+        citation source="Hooker."
+      }
+      
+      example sentence="Thy tongue some say of breeding breathes." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Essay; trial; attempt. [Obs.]" {
+    
+    sense definition="Tried quality; temper; proof." {
+      
+      example sentence="He found a sword of better say." {
+        citation source="Spenser."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Tried quality; temper; proof. [Obs.] He found a sword of better say. --Spenser" {
+    
+    sense definition="Essay; trial; attempt." {
     }
-
   }
-
-  phrase key="To give a say at" {
-    definition "A kind of silk or satin. [Obs.] Thou say, thou serge, nay, thou buckram lord! --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To try; to assay." {
+    }
   }
-
-  phrase key="It is said" {
-    definition "or , it is commonly reported; it is rumored; people assert or maintain"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A kind of silk or satin." {
+      
+      example sentence="Thou say, thou serge, nay, thou buckram lord!" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A delicate kind of serge, or woolen cloth." {
+      
+      example sentence="His garment neither was of silk nor say." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="That is to say" {
-    definition "that is; in other words; otherwise. Say \\Say\\, v. i. To speak; to express an opinion; to make answer; to reply. You have said; but whether wisely or no, let the forest judge. --Shak. To this argument we shall soon have said; for what concerns it us to hear a husband divulge his household privacies? --Milton. Say \\Say\\, n. A speech; something said; an expression of opinion; a current story; a maxim or proverb. [Archaic or Colloq.] He no sooner said out his say, but up rises a cunning snap. --L'Estrange. That strange palmer's boding say, That fell so ominous and drear Full on the object of his fear. --Sir W. Scott"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To utter or express in words; to tell; to speak; to declare; as, he said many wise things." {
+      
+      example sentence="Arise, and say how thou camest here." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To repeat; to rehearse; to recite; to pronounce; as, to say a lesson." {
+      
+      example sentence="""
+Of my instruction hast thou nothing bated
+ In what thou hadst to say?
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="After which shall be said or sung the following hymn." {
+        citation source="Bk. of Com. Prayer."
+      }
+    }
+    
+    sense definition="To announce as a decision or opinion; to state positively; to assert; hence, to form an opinion upon; to be sure about; to be determined in mind as to." {
+      
+      example sentence="But what it is, hard is to say." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To mention or suggest as an estimate, hypothesis, or approximation; hence, to suppose; – in the imperative, followed sometimes by the subjunctive; as, he had, say fifty thousand dollars; the fox had run, say ten miles." {
+      
+      example sentence="""
+Say, for nonpayment that the debt should double,
+ Is twenty hundred kisses such a trouble?
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To speak; to express an opinion; to make answer; to reply." {
+      
+      example sentence="You have said; but whether wisely or no, let the forest judge." {
+        citation source="Shak."
+      }
+      
+      example sentence="To this argument we shall soon have said; for what concerns it us to hear a husband divulge his household privacies?" {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A speech; something said; an expression of opinion; a current story; a maxim or proverb." {
+      
+      example sentence="He no sooner said out his say, but up rises a cunning snap." {
+        citation source="L’Estrange."
+      }
+      
+      example sentence="""
+That strange palmer's boding say,
+ That fell so ominous and drear
+ Full on the object of his fear.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
+  }
 }

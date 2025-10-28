@@ -1,21 +1,54 @@
 dictionary-entry headword="Necessity" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ne*ces\"si*ty" region="General American"
-
-  etymology "OE. necessite, F. n['e"
-
+  
+  etymology "[OE. necessite, F. nécessité, L. necessitas, fr. necesse. See Necessary.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Ne-ces′si-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Necessity , n.; pl. . cessit['e], L. necessitas, fr. necesse. See" {
-      cross-reference type="related term" target="Necessities"
+    
+    sense definition="The quality or state of being necessary, unavoidable, or absolutely requisite; inevitableness; indispensableness." {
     }
-
+    
+    sense definition="The condition of being needy or necessitous; pressing need; indigence; want." {
+      
+      example sentence="Urge the necessity and state of times." {
+        citation source="Shak."
+      }
+      
+      example sentence="The extreme poverty and necessity his majesty was in." {
+        citation source="Clarendon."
+      }
+    }
+    
+    sense definition="That which is necessary; a necessary; a requisite; something indispensable; – often in the plural." {
+      
+      example sentence="""
+These should be hours for necessities,
+ Not for delights.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+What was once to me
+ Mere matter of the fancy, now has grown
+ The vast necessity of heart and life.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="That which makes an act or an event unavoidable; irresistible force; overruling power; compulsion, physical or moral; fate; fatality." {
+      
+      example sentence="""
+So spake the fiend, and with necessity,
+ The tyrant’s plea, excused his devilish deeds.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The negation of freedom in voluntary action; the subjection of all phenomena, whether material or spiritual, to inevitable causation; necessitarianism." {
+    }
   }
-
-  phrase key="Necessary" {
-    definition "The quality or state of being necessary, unavoidable, or absolutely requisite; inevitableness; indispensableness"
-  }
-
-  phrase key="Of necessity" {
-    definition "by necessary consequence; by compulsion, or irresistible power; perforce. Syn: See"
-  }
-
 }

@@ -1,28 +1,22 @@
 dictionary-entry headword="Spiritless" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Spir\"it*less" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Destitute of spirit; wanting animation; wanting cheerfulness; dejected; depressed" {
-    }
-
-  }
-
+  pronunciation respelling="Spir′it-less" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Destitute of vigor; wanting life, courage, or fire. A men so faint, so spiritless, So dull, so dead in lock, so woebegone. --Shak" {
+    
+    sense definition="Destitute of spirit; wanting animation; wanting cheerfulness; dejected; depressed." {
     }
-
-  }
-
-  part-of-speech pos="adverb" {
-    sense definition="Having no breath; extinct; dead. --Greenhill. -- , adv. --" {
-      example "The spiritless body."
-      cross-reference type="related term" target="Spir\"it*less*ly"
+    
+    sense definition="Destitute of vigor; wanting life, courage, or fire." {
+      
+      example sentence="""
+A men so faint, so spiritless,
+ So dull, so dead in lock, so woebegone.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Having no breath; extinct; dead." {
+    }
   }
-
-  phrase key="Spir\"it*less*ness" {
-    definition "n"
-  }
-
 }

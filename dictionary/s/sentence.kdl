@@ -1,35 +1,71 @@
 dictionary-entry headword="Sentence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sen\"tence" region="General American"
-
-  etymology "F., from L. sententia, for sentientia, from sentire to discern by the senses and the mind, to feel, to think. See {Sense}, n., and cf. {Sentiensi}."
-
+  
+  etymology "[F., from L. sententia, for sentientia, from sentire to discern by the senses and the mind, to feel, to think. See Sense, noun, and cf. Sentiensi.]"
+  pronunciation respelling="Sen′tence" language="en" script="Latn"
+  pronunciation respelling="Sen′tence" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Sense; meaning; significance. [Obs.] Tales of best sentence and most solace. --Chaucer. The discourse itself, voluble enough, and full of sentence. --Milton" {
+    
+    sense definition="Sense; meaning; significance." {
+      
+      example sentence="Tales of best sentence and most solace." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="The discourse itself, voluble enough, and full of sentence." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="An opinion; a decision; a determination; a judgment, especially one of an unfavorable nature." {
+      
+      example sentence="My sentence is for open war." {
+        citation source="Milton."
+      }
+      
+      example sentence="That by them [Luther’s works] we may pass sentence upon his doctrines." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="A philosophical or theological opinion; a dogma; as, Summary of the Sentences; Book of the Sentences." {
+    }
+    
+    sense definition="In civil and admiralty law, the judgment of a court pronounced in a cause; in criminal and ecclesiastical courts, a judgment passed on a criminal by a court or judge; condemnation pronounced by a judicial tribunal; doom. In common law, the term is exclusively used to denote the judgment in criminal cases." {
+      
+      example sentence="Received the sentence of the law." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A short saying, usually containing moral instruction; a maxim; an axiom; a saw." {
+    }
+    
+    sense definition="A combination of words which is complete as expressing a thought, and in writing is marked at the close by a period, or full point. See Proposition, 4." {
+      
+      example sentence="He fills, he bounds, connects, and equals all." {
+        citation source="Pope."
+      }
+      
+      example sentence="A king . . . understanding dark sentences." {
+        citation source="Dan. vii. 23."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="An opinion; a decision; a determination; a judgment, especially one of an unfavorable nature. My sentence is for open war. --Milton. That by them [Luther's works] we may pass sentence upon his doctrines. --Atterbury. (b) A philosophical or theological opinion; a dogma; as, Summary of the Sentences; Book of the Sentences" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pass or pronounce judgment upon; to doom; to condemn to punishment; to prescribe the punishment of." {
+      
+      example sentence="Nature herself is sentenced in your doom." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="In civil and admiralty law, the judgment of a court pronounced in a cause; in criminal and ecclesiastical courts, a judgment passed on a criminal by a court or judge; condemnation pronounced by a judgical tribunal; doom. In common law, the term is exclusively used to denote the judgment in criminal cases. Received the sentence of the law. --Shak" {
-      label type="domain" value="Law"
+    
+    sense definition="To decree or announce as a sentence." {
     }
-
-    sense definition="A short saying, usually containing moral instruction; a maxim; an axiom; a saw. --Broome" {
+    
+    sense definition="To utter sententiously." {
     }
-
-    sense definition="A combination of words which is complete as expressing a thought, and in writing is marked at the close by a period, or full point. See , 4. Note: Sentences are simple or compound. A simple sentence consists of one subject and one finite verb; as, A compound sentence contains two or more subjects and finite verbs, as in this verse: He fills, he bounds, connects, and equals all. --Pope" {
-      label type="domain" value="Gram"
-      example "The Lord reigns."
-      cross-reference type="related term" target="Proposition"
-    }
-
   }
-
-  phrase key="Dark sentence" {
-    definition "To pass or pronounce judgment upon; to doom; to condemn to punishment; to prescribe the punishment of. Nature herself is sentenced in your doom. --Dryden"
-  }
-
 }

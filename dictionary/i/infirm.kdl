@@ -1,22 +1,37 @@
 dictionary-entry headword="Infirm" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*firm\"" region="General American"
-
-  etymology "L. infirmare : cf. F. infirmer."
-
+  
+  etymology "[L. infirmus: cf. F. infirme. See In- not, and Firm, adjective]"
+  pronunciation respelling="(ĭn-fẽrm′)" language="en" script="Latn"
+  pronunciation respelling="In-firm′ " language="en" script="Latn"
+  pronunciation respelling="In-firm′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Not firm or sound; weak; feeble; as, an infirm body; an infirm constitution. A poor, infirm, weak, and despised old man. --Shak" {
+    
+    sense definition="Not firm or sound; weak; feeble; as, an infirm body; an infirm constitution." {
+      
+      example sentence="A poor, infirm, weak, and despised old man." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Weak of mind or will; irresolute; vacillating." {
+      
+      example sentence="Infirm of purpose!" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Not solid or stable; insecure; precarious." {
+      
+      example sentence="He who fixes on false principles treads or infirm ground." {
+        citation source="South."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Weak of mind or will; irresolute; vacillating. --Burke. Infirm of purpose! --Shak" {
-      example "An infirm judgment."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To weaken; to enfeeble." {
     }
-
-    sense definition="Not solid or stable; insecure; precarious. He who fixes on false principles treads or infirm ground. --South. Syn: Debilitated; sickly; feeble; decrepit; weak; enfeebled; irresolute; vacillating; imbecile" {
-    }
-
   }
-
 }

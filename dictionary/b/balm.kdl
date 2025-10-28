@@ -1,38 +1,33 @@
 dictionary-entry headword="Balm" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Archaic"
-
+  
+  etymology "[OE. baume, OF. bausme, basme, F. baume, L. balsamum balsam, from Gr. βάλσαμον; perhaps of Semitic origin; cf. Heb. bāsām. Cf. Balsam.]"
+  pronunciation respelling="(bäm)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An aromatic plant of the genus" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Melissa"
+    
+    sense definition="An aromatic plant of the genus Melissa." {
     }
-
-    sense definition="The resinous and aromatic exudation of certain trees or shrubs. --Dryden" {
+    
+    sense definition="The resinous and aromatic exudation of certain trees or shrubs." {
     }
-
-    sense definition="Any fragrant ointment. --Shak" {
+    
+    sense definition="Any fragrant ointment." {
     }
-
-    sense definition="Anything that heals or that mitigates pain. --Mrs. Hemans" {
-      example "Balm for each ill."
+    
+    sense definition="Anything that heals or that mitigates pain." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Balm cricket" {
-    definition "the European cicada. --Tennyson"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To anoint with balm, or with anything medicinal." {
+    }
+    
+    sense definition="To soothe; to mitigate." {
+    }
   }
-
-  phrase key="Balm of Gilead" {
-    definition "a small evergreen African and Asiatic tree of the terebinthine family (). Its leaves yield, when bruised, a strong aromatic scent; and from this tree is obtained the balm of Gilead of the shops, or balsam of Mecca. This has a yellowish or greenish color, a warm, bitterish, aromatic taste, and a fragrant smell. It is valued as an unguent and cosmetic by the Turks. The fragrant herb"
-  }
-
-  phrase key="Dracocephalum Canariense" {
-    definition "is familiarly called balm of Gilead, and so are the American trees, , variety candicans (balsam poplar), and"
-  }
-
-  phrase key="Abies balsamea" {
-    definition "(balsam fir)"
-  }
-
 }

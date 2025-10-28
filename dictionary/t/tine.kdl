@@ -1,19 +1,45 @@
 dictionary-entry headword="Tine" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Teen} affliction."
-
+  
+  etymology "[See Teen affliction.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Tine , n. Trouble; distress; teen. [Obs.] ``Cruel winter's tine.'' --Spenser. Tine \\Tine\\, v. t. [See .] To kindle; to set on fire. [Obs.] See . --Dryden. Coals of contention and hot vengeance tind. --Spenser. Tine \\Tine\\, v. i. [Cf. distress, or to kindle.] To kindle; to rage; to smart. [Obs.] Ne was there slave, ne was there medicine That mote recure their wounds; so inly they did tine. --Spenser. Tine \\Tine\\, v. t. [AS. t?nan, from t?n an inclosure. See" {
-      example "To tine the cloven wood."
-      cross-reference type="related term" target="Tind"
-      cross-reference type="related term" target="Tind"
-      cross-reference type="related term" target="Tine"
-      cross-reference type="related term" target="Tine"
+    
+    sense definition="Trouble; distress; teen." {
     }
-
   }
-
-  phrase key="Town" {
-    definition "] To shut in, or inclose. --Halliwell. Tine \\Tine\\, n. [OE. tind, AS. tind; akin to MHG. zint, Icel. tindr, Sw. tinne, and probably to G. zinne a pinnacle, OHG. zinna, and E. tooth. See .] A tooth, or spike, as of a fork; a prong, as of an antler"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To kindle; to set on fire." {
+      
+      example sentence="Coals of contention and hot vengeance tind." {
+        citation source="Spenser."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To kindle; to rage; to smart." {
+      
+      example sentence="""
+Ne was there slave, ne was there medicine
+ That mote recure their wounds; so inly they did tine.
+""" {
+        citation source="Spenser."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To shut in, or inclose." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tooth, or spike, as of a fork; a prong, as of an antler." {
+    }
+  }
 }

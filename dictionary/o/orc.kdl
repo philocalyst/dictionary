@@ -1,12 +1,18 @@
-dictionary-entry headword="Orc" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L. orca: cf. F. orque."
-
+dictionary-entry headword="orc" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. orca, a kind of whale: cf. F. orque.]"
+  pronunciation respelling="(ôrk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Orc , n. (Zo[\"o]l.) The grampus. [Written also and .] --Milton" {
-      cross-reference type="related term" target="ork"
-      cross-reference type="related term" target="orch"
+    
+    sense definition="Any of several cetaceans, especially the grampus (Grampus griseus) of the dolphin family." {
+      
+      example sentence="""
+An island salt and bare,
+ The haunt of seals, and orcs, and sea-mews’ clang.
+""" {
+        citation source="Milton (Par. Lost xi. 835)."
+      }
     }
-
   }
-
 }

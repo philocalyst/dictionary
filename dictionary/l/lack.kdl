@@ -1,25 +1,70 @@
 dictionary-entry headword="Lack" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. lak; cf. D. lak slander, laken to blame, OHG. lahan, AS. le['a"
-
+  
+  etymology "[OE. lak; cf. D. lak slander, laken to blame, OHG. lahan, AS. leán.]"
+  pronunciation respelling="(lăk)" language="en" script="Latn"
+  pronunciation respelling="(lăkt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Blame; cause of blame; fault; crime; offense. [Obs.] --Chaucer" {
+    
+    sense definition="Blame; cause of blame; fault; crime; offense." {
     }
-
-    sense definition="Lac , Lakh \\Lakh\\, n. kh, l[=a]ksh, Skr. laksha a mark, sign, lakh.] One hundred thousand; also, a vaguely great number; as, a lac of rupees. [Written also .] [East Indies]" {
-      cross-reference type="related term" target="lack"
+    
+    sense definition="Deficiency; want; need; destitution; failure; as, a lack of sufficient food." {
+      
+      example sentence="She swooneth now and now for lakke of blood." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Let his lack of years be no impediment." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Deficiency; want; need; destitution; failure; as, a lack of sufficient food. She swooneth now and now for lakke of blood. --Chaucer. Let his lack of years be no impediment. --Shak. Lack \\Lack\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Lacked"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To blame; to find fault with." {
+      
+      example sentence="Love them and lakke them not." {
+        citation source="Piers Plowman."
+      }
     }
-
+    
+    sense definition="To be without or destitute of; to want; to need." {
+      
+      example sentence="If any of you lack wisdom, let him ask of God." {
+        citation source="James i. 5."
+      }
+    }
   }
-
-  phrase key="Lacking" {
-    definition "To blame; to find fault with. Love them and lakke them not. --Piers Plowman"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be wanting; often, impersonally, with of, meaning, to be less than, short, not quite, etc." {
+      
+      example sentence="""
+What hour now?
+ I think it lacks of twelve.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Peradventure there shall lack five of the fifty." {
+        citation source="Gen. xvii. 28."
+      }
+    }
+    
+    sense definition="To be in want." {
+      
+      example sentence="The young lions do lack, and suffer hunger." {
+        citation source="Ps. xxxiv. 10."
+      }
+    }
   }
-
+  
+  part-of-speech pos="interjection" {
+    
+    sense definition="Exclamation of regret or surprise." {
+    }
+  }
 }

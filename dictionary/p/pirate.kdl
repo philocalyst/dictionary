@@ -1,22 +1,37 @@
 dictionary-entry headword="Pirate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pi\"rate" region="General American"
-
+  
+  etymology "[L. pirata, Gr. �, fr. � to attempt, undertake, from making attempts or attacks on ships, � an attempt, trial; akin to E. peril: cf. F. pirate. See Peril.]"
+  pronunciation respelling="Pi′rate" language="en" script="Latn"
+  pronunciation respelling="Pi′rate" language="en" script="Latn"
+  pronunciation respelling="Pi′rate" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pirate , n. [L. pirata, Gr. ?, fr. ? to attempt, undertake, from making attempts or attacks on ships, ? an attempt, trial; akin to E. peril: cf. F. pirate. See" {
+    
+    sense definition="A robber on the high seas; one who by open violence takes the property of another on the high seas; especially, one who makes it his business to cruise for robbery or plunder; a freebooter on the seas; also, one who steals in a harbor." {
     }
-
+    
+    sense definition="An armed ship or vessel which sails without a legal commission, for the purpose of plundering other vessels on the high seas." {
+    }
+    
+    sense definition="One who infringes the law of copyright, or publishes the work of an author without permission." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Peril" {
-    definition "A robber on the high seas; one who by open violence takes the property of another on the high seas; especially, one who makes it his business to cruise for robbery or plunder; a freebooter on the seas; also, one who steals in a harbor"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To play the pirate; to practice robbery on the high seas." {
+    }
   }
-
-  phrase key="Pirate perch" {
-    definition "a fresh-water percoid fish of the United States (). It is of a dark olive color, speckled with blackish spots. Pirate \\Pi\"rate\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To publish, as books or writings, without the permission of the author." {
+      
+      example sentence="They advertised they would pirate his edition." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Pirating" {
-    definition "] To play the pirate; to practice robbery on the high seas. Pirate \\Pi\"rate\\, v. t. To publish, as books or writings, without the permission of the author"
-  }
-
 }

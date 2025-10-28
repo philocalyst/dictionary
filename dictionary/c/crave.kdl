@@ -1,14 +1,37 @@
 dictionary-entry headword="Crave" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="interjection" {
-    sense definition="To ask with earnestness or importunity; to ask with submission or humility; to beg; to entreat; to beseech; to implore. I crave your honor's pardon. --Shak. Joseph . . . went in boldly unto Pilate, and craved the body of Jesus. --Mark xv. 43" {
+  
+  etymology "[AS. crafian; akin to Icel. krefja, Sw. kräfva, Dan. kræve.]"
+  pronunciation respelling="(krāv)" language="en" script="Latn"
+  pronunciation respelling="(krāvd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To ask with earnestness or importunity; to ask with submission or humility; to beg; to entreat; to beseech; to implore." {
+      
+      example sentence="I crave your honor’s pardon." {
+        citation source="Shak."
+      }
+      
+      example sentence="Joseph . . . went in boldly unto Pilate, and craved the body of Jesus." {
+        citation source="Mark xv. 43."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To call for, as a gratification; to long for; hence, to require or demand; as, the stomach craves food. His path is one that eminently craves weary walking. --Edmund Gurney. Syn: To ask; seek; beg; beseech; implore; entreat; solicit; request; supplicate; adjure. Crave \\Crave\\, v. i. To desire strongly; to feel an insatiable longing; as, a craving appetite. Once one may crave for love. --Suckling" {
+    
+    sense definition="To call for, as a gratification; to long for; hence, to require or demand; as, the stomach craves food." {
+      
+      example sentence="His path is one that eminently craves weary walking." {
+        citation source="Edmund Gurney."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To desire strongly; to feel an insatiable longing; as, a craving appetite." {
+      
+      example sentence="Once one may crave for love." {
+        citation source="Suckling."
+      }
+    }
+  }
 }

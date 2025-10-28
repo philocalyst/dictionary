@@ -1,16 +1,37 @@
 dictionary-entry headword="Darkling" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dark\"ling" region="General American"
-
-  etymology "Dark + the adverbial suffix -ling."
-
-  part-of-speech pos="noun" {
-    sense definition="Becoming dark or gloomy; frowing. His honest brows darkling as he looked towards me. --Thackeray" {
+  
+  etymology "[Dark + the adverbial suffix -ling.]"
+  pronunciation respelling="(därk′lĭng)" language="en" script="Latn"
+  pronunciation respelling="Dark′ling " language="en" script="Latn"
+  pronunciation respelling="Dark′ling" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In the dark." {
+      
+      example sentence="So, out went the candle, and we were left darkling." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+As the wakeful bird
+ Sings darkling.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Dark; gloomy. --Moore" {
-      example "The darkling precipice."
-    }
-
   }
-
+  
+  part-of-speech pos="present participle or adjective" {
+    
+    sense definition="Becoming dark or gloomy; frowing." {
+      
+      example sentence="His honest brows darkling as he looked towards me." {
+        citation source="Thackeray."
+      }
+    }
+    
+    sense definition="Dark; gloomy." {
+    }
+  }
 }

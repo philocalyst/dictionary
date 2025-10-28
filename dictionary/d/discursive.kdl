@@ -1,15 +1,29 @@
 dictionary-entry headword="Discursive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*cur\"sive" region="General American"
-
+  
+  etymology "[Cf. F. discursif. See Discourse, and cf. Discoursive.]"
+  pronunciation respelling="Dis-cur′sive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Discursive , a. [Cf. F. discursif. See" {
+    
+    sense definition="Passing from one thing to another; ranging over a wide field; roving; digressive; desultory." {
+      
+      example sentence="The power he [Shakespeare] delights to show is not intense, but discursive." {
+        citation source="Hazlitt."
+      }
+      
+      example sentence="A man rather tacit than discursive." {
+        citation source="Carlyle."
+      }
     }
-
+    
+    sense definition="Reasoning; proceeding from one ground to another, as in reasoning; argumentative." {
+      
+      example sentence="""
+Reason is her being,
+ Discursive or intuitive.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Discourse" {
-    definition "Passing from one thing to another; ranging over a wide field; roving; digressive; desultory. --De Quincey. The power he delights to show is not intense, but discursive. --Hazlitt. A man rather tacit than discursive. --Carlyle"
-    example "Discursive notices."
-  }
-
 }

@@ -1,22 +1,28 @@
 dictionary-entry headword="Vegetate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Veg\"e*tate" region="General American"
-
-  etymology "imp. & p. p. {Vegetated}; p. pr. & vb. n. {Vegetating}."
-
-  part-of-speech pos="noun" {
-    sense definition="To grow, as plants, by nutriment imbibed by means of roots and leaves; to start into growth; to sprout; to germinate. See dying vegetables life sustain, See life dissolving vegetate again. --Pope" {
+  
+  etymology "[L. vegetatus, p. p. of vegetare to enliven. See Vegetable.]"
+  pronunciation respelling="Veg′e-tate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To grow, as plants, by nutriment imbibed by means of roots and leaves; to start into growth; to sprout; to germinate." {
+      
+      example sentence="""
+See dying vegetables life sustain,
+ See life dissolving vegetate again.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Fig.: To lead a life too low for an animate creature; to do nothing but eat and grow." {
+      
+      example sentence="Persons who . . . would have vegetated stupidly in the places where fortune had fixed them." {
+        citation source="Jeffrey."
+      }
+    }
+    
+    sense definition="To grow exuberantly; to produce fleshy or warty outgrowths; as, a vegetating papule." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Fig.: To lead a live too low for an animate creature; to do nothing but eat and grow. --Cowper. Persons who . . . would have vegetated stupidly in the places where fortune had fixed them. --Jeffrey" {
-    }
-
-    sense definition="To grow exuberantly; to produce fleshy or warty outgrowths; as, a vegetating papule" {
-      label type="domain" value="Medicine"
-    }
-
-  }
-
 }

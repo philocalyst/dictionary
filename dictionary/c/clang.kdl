@@ -1,13 +1,38 @@
 dictionary-entry headword="Clang" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Clang , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Clanged"
+  
+  etymology "[L. clangere; akin to Gr. κλάζειν to clash, scream; or perh. to E. clank.]"
+  pronunciation respelling="(klăng)" language="en" script="Latn"
+  pronunciation respelling="(klăngd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strike together so as to produce a ringing metallic sound." {
+      
+      example sentence="The fierce Caretes . . . clanged their sounding arms." {
+        citation source="Prior."
+      }
     }
-
   }
-
-  phrase key="Clanging" {
-    definition "A loud, ringing sound, like that made by metallic substances when clanged or struck together. The broadsword's deadly clang, As if a thousand anvils rang. --Sir W. Scott"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To give out a clang; to resound." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A loud, ringing sound, like that made by metallic substances when clanged or struck together." {
+      
+      example sentence="""
+The broadsword’s deadly clang,
+ As if a thousand anvils rang.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="Quality of tone." {
+    }
+  }
 }

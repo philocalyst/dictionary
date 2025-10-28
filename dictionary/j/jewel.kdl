@@ -1,26 +1,41 @@
 dictionary-entry headword="Jewel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Jew\"el" region="General American"
-
-  etymology "OE. juel, jowel, OF. jouel, juel, joiel, F. joyau, dim. of OF. joie joy, jewel, F. joie joy. See {Joy}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An ornament of dress usually made of a precious metal, and having enamel or precious stones as a part of its design. Plate of rare device, and jewels Of rich and exquisite form. --Shak" {
+  
+  etymology "[OE. juel, jowel, OF. jouel, juel, joiel, F. joyau, dim. of OF. joie joy, jewel, F. joie joy. See Joy.]"
+  pronunciation respelling="(jū′ĕl or jṳ′ĕl)" language="en" script="Latn"
+  pronunciation respelling="Jew′el " language="en" script="Latn"
+  pronunciation respelling="Jew′el" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An ornament of dress usually made of a precious metal, and having enamel or precious stones as a part of its design." {
+      
+      example sentence="""
+Plate of rare device, and jewels
+ Of rich and exquisite form.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A precious stone; a gem. --Shak" {
+    
+    sense definition="A precious stone; a gem." {
     }
-
-    sense definition="An object regarded with special affection; a precious thing. --Shak" {
-      example "Our prince (jewel of children)."
+    
+    sense definition="An object regarded with special affection; a precious thing." {
     }
-
-    sense definition="A bearing for a pivot a pivot in a watch, formed of a crystal or precious stone, as a ruby" {
+    
+    sense definition="A bearing for a pivot a pivot in a watch, formed of a crystal or precious stone, as a ruby." {
+      
+      label type="domain" value="Naut."
     }
-
   }
-
-  phrase key="Jewel block" {
-    definition "block at the extremity of a yard, through which the halyard of a studding sail is rove. Jewel \\Jew\"el\\, v. t. To dress, adorn, deck, or supply with jewels, as a dress, a sword hilt, or a watch; to bespangle, as with jewels"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To dress, adorn, deck, or supply with jewels, as a dress, a sword hilt, or a watch; to bespangle, as with jewels; to bejewel." {
+      
+      example sentence="The long gray tufts . . . are jeweled thick with dew." {
+        citation source="M. Arnold."
+      }
+    }
   }
-
 }

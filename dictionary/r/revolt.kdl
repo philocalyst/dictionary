@@ -1,34 +1,69 @@
 dictionary-entry headword="Revolt" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*volt\"" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[Cf. F. révoller, It. rivoltare. See Revolt, noun]"
+  pronunciation respelling="Re-volt′" language="en" script="Latn"
+  pronunciation respelling="Re-volt′" language="en" script="Latn"
+  pronunciation respelling="Re-volt′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To cause to turn back; to roll or drive back; to put to flight. --Spenser" {
+    
+    sense definition="To turn away; to abandon or reject something; specifically, to turn away, or shrink, with abhorrence." {
+      
+      example sentence="""
+But this got by casting pearl to hogs,
+ That bawl for freedom in their senseless mood,
+ And still revolt when trith would set them free.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="His clear intelligence revolted from the dominant sophisms of that time." {
+        citation source="J. Morley."
+      }
     }
-
-    sense definition="To do violence to; to cause to turn away or shrink with abhorrence; to shock; as, to revolt the feelings. This abominable medley is made rather to revolt young and ingenuous minds. --Burke. To derive delight from what inflicts pain on any sentient creatuure revolted his conscience and offended his reason. --J. Morley. Revolt \\Re*volt\"\\, n. [F. r['e]volte, It. rivolta, fr. rivolto, p. p. fr. L. revolvere, revolutum. See .]" {
-      cross-reference type="related term" target="Revolve"
+    
+    sense definition="Hence, to be faithless; to desert one party or leader for another; especially, to renounce allegiance or subjection; to rise against a government; to rebel." {
+      
+      example sentence="Our discontented counties do revolt." {
+        citation source="Shak."
+      }
+      
+      example sentence="Plant those that have revolted in the van." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of revolting; an uprising against legitimate authority; especially, a renunciation of allegiance and subjection to a government; rebellion; as, the revolt of a province of the Roman empire. Who first seduced them to that foul revolt? --Milton" {
+    
+    sense definition="To be disgusted, shocked, or grossly offended; hence, to feel nausea; – with at; as, the stomach revolts at such food; his nature revolts at cruelty." {
     }
-
-    sense definition="A revolter. [Obs.] --Shak. Syn: Insurrection; sedition; rebellion; mutiny. See" {
-      example "Ingrate revolts."
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to turn back; to roll or drive back; to put to flight." {
     }
-
+    
+    sense definition="To do violence to; to cause to turn away or shrink with abhorrence; to shock; as, to revolt the feelings." {
+      
+      example sentence="This abominable medley is made rather to revolt young and ingenuous minds." {
+        citation source="Burke."
+      }
+      
+      example sentence="To derive delight from what inflicts pain on any sentient creatuure revolted his conscience and offended his reason." {
+        citation source="J. Morley."
+      }
+    }
   }
-
-  phrase key="Insurrection" {
-    definition "Revolt \\Re*volt\"\\, v. i. [Cf. F. r['e]voller, It. rivoltare. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of revolting; an uprising against legitimate authority; especially, a renunciation of allegiance and subjection to a government; rebellion; as, the revolt of a province of the Roman empire." {
+      
+      example sentence="Who first seduced them to that foul revolt?" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A revolter." {
+    }
   }
-
-  phrase key="Revolt" {
-    definition "To turn away; to abandon or reject something; specifically, to turn away, or shrink, with abhorrence. But this got by casting pearl to hogs, That bawl for freedom in their senseless mood, And still revolt when trith would set them free. --Milton. HIs clear intelligence revolted from the dominant sophisms of that time. --J. Morley"
-  }
-
 }

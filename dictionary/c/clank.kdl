@@ -1,13 +1,30 @@
 dictionary-entry headword="Clank" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Clank , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Clanked"
+  
+  etymology "[Akin to clink, and of imitative origin; cf. G. klang sound, D. klank. Cf. Clang.]"
+  pronunciation respelling="(klăṉk)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sharp, brief, ringing sound, made by a collision of metallic or other sonorous bodies; – usually expressing a duller or less resounding sound than clang, and a deeper and stronger sound than clink." {
+      
+      example sentence="""
+But not in chains to pine,
+ His spirit withered with tyeur clank.
+""" {
+        citation source="Byron."
+      }
     }
-
   }
-
-  phrase key="Clanking" {
-    definition "] To cause to sound with a clank; as, the prisoners clank their chains. Clank \\Clank\\, v. i. To sound with a clank. Clank \\Clank\\, n. A sharp, brief, ringing sound, made by a collision of metallic or other sonorous bodies; -- usually expressing a duller or less resounding sound than clang, and a deeper and stronger sound than clink. But not in chains to pine, His spirit withered with tyeur clank. --Byron"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause to sound with a clank; as, the prisoners clank their chains." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sound with a clank." {
+    }
+  }
 }

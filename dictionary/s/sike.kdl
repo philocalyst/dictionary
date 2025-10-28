@@ -1,16 +1,38 @@
 dictionary-entry headword="Sike" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sik" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[AS. sīc. Cf. Sig.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="Sik , Sike \\Sike\\, a. Such. See . --Spenser. Sike \\Sike\\, n. [AS. s[=i]c. Cf. .] A gutter; a stream, such as is usually dry in summer. [Prov. Eng. & Scot.] Sike \\Sike\\, n. [See .] A sick person. [Prov. Eng.] Sike \\Sike\\, v. i. To sigh. [Obs.] That for his wife weepeth and siketh sore. --Chaucer. Sike \\Sike\\, n. A sigh. [Obs.] --Chaucer" {
-      example "Sike fancies weren foolerie."
-      cross-reference type="related term" target="Such"
-      cross-reference type="related term" target="Sig"
-      cross-reference type="related term" target="Sick"
+    
+    sense definition="Such. See Such." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A gutter; a stream, such as is usually dry in summer." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sick person." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sigh." {
+      
+      example sentence="That for his wife weepeth and siketh sore." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sigh." {
+    }
+  }
 }

@@ -1,21 +1,36 @@
 dictionary-entry headword="Consistent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*sist\"ent" region="General American"
-
-  etymology "L. consistens, p. pr.: cf. F. consistant."
-
-  part-of-speech pos="noun" {
-    sense definition="Possessing firmness or fixedness; firm; hard; solid. The humoral and consistent parts of the body. --Harvey" {
-    }
-
-    sense definition="Having agreement with itself or with something else; having harmony among its parts; possesing unity; accordant; harmonious; congruous; compatible; uniform; not contradictory. Show me one that has it in his power To act consistent with himself an hour. --Pope. With reference to such a lord, to serve and to be free are terms not consistent only, but equivalent. --South" {
-    }
-
-  }
-
+  
+  etymology "[L. consistens, p. pr.: cf. F. consistant.]"
+  pronunciation respelling="Con-sist′ent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Living or acting in conformity with one's belief or professions. It was utterly to be at once a consistent Quaker and a conspirator. --Macaulay" {
+    
+    sense definition="Possessing firmness or fixedness; firm; hard; solid." {
+      
+      example sentence="The humoral and consistent parts of the body." {
+        citation source="Harvey."
+      }
     }
-
+    
+    sense definition="Having agreement with itself or with something else; having harmony among its parts; possessing unity; accordant; harmonious; congruous; compatible; uniform; not contradictory." {
+      
+      example sentence="""
+Show me one that has it in his power
+ To act consistent with himself an hour.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="With reference to such a lord, to serve and to be free are terms not consistent only, but equivalent." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="Living or acting in conformity with one’s belief or professions." {
+      
+      example sentence="It was utterly to be at once a consistent Quaker and a conspirator." {
+        citation source="Macaulay."
+      }
+    }
   }
-
 }

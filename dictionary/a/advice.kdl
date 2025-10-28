@@ -1,23 +1,31 @@
 dictionary-entry headword="Advice" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad*vice\"" region="General American"
-
+  
+  etymology "[OE. avis, F. avis; � + OF. vis, fr. L. visum seemed, seen; really p. p. of videre to see, so that vis meant that which has seemed best. See Vision, and cf. Avise, Advise.]"
+  pronunciation respelling="Ad-vice′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Advice , n. [OE. avis, F. avis; ? + OF. vis, fr. L. visum seemed, seen; really p. p. of videre to see, so that vis meant that which has seemed best. See , and cf" {
-      cross-reference type="related term" target="Vision"
+    
+    sense definition="An opinion recommended or offered, as worthy to be followed; counsel." {
+      
+      example sentence="We may give advice, but we can not give conduct." {
+        citation source="Franklin."
+      }
     }
-
+    
+    sense definition="Deliberate consideration; knowledge." {
+      
+      example sentence="""
+How shall I dote on her with more advice,
+ That thus without advice begin to love her?
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Information or notice given; intelligence; as, late advices from France; – commonly in the plural." {
+    }
+    
+    sense definition="Counseling to perform a specific illegal act." {
+    }
   }
-
-  phrase key="Avise" {
-    definition "An opinion recommended or offered, as worthy to be followed; counsel. We may give advice, but we can not give conduct. --Franklin"
-  }
-
-  phrase key="Advice boat" {
-    definition "a vessel employed to carry dispatches or to reconnoiter; a dispatch boat"
-  }
-
-  phrase key="To take advice" {
-    definition "To accept advice. (b) To consult with another or others. Syn: Counsel; suggestion; recommendation; admonition; exhortation; information; notice"
-  }
-
 }

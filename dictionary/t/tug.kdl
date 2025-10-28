@@ -1,21 +1,70 @@
 dictionary-entry headword="Tug" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Tug , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tugged"
+  
+  etymology "[OE. toggen; akin to OD. tocken to entice, G. zucken to jerk, draw, Icel. toga to draw, AS. téon, p. p. togen, to draw, G. ziehen, OHG. ziohan, Goth. tiuhan, L. ducere to lead, draw. Cf. Duke, Team, Tie, transitive verb, Touch, Tow, transitive verb, Tuck to press in, Toy a plaything.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pull or draw with great effort; to draw along with continued exertion; to haul along; to tow; as, to tug a loaded cart; to tug a ship into port." {
+      
+      example sentence="There sweat, there strain, tug the laborious oar." {
+        citation source="Roscommon."
+      }
     }
-
+    
+    sense definition="To pull; to pluck." {
+      
+      example sentence="""
+To ease the pain,
+ His tugged cars suffered with a strain.
+""" {
+        citation source="Hudibras."
+      }
+    }
   }
-
-  phrase key="Tugging" {
-    definition "] on, p. p. togen, to draw, G. ziehen, OHG. ziohan, Goth. tiuhan, L. ducere to lead, draw. Cf. , , , v. t"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pull with great effort; to strain in labor; as, to tug at the oar; to tug against the stream." {
+      
+      example sentence="He tugged, he shook, till down they came." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To labor; to strive; to struggle." {
+      
+      example sentence="""
+England now is left
+ To tug and scamble and to part by the teeth
+ The unowed interest of proud-swelling state.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Touch" {
-    definition "To pull or draw with great effort; to draw along with continued exertion; to haul along; to tow; as, to tug a loaded cart; to tug a ship into port. There sweat, there strain, tug the laborious oar. --Roscommon"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pull with the utmost effort, as in the athletic contest called tug of war; a supreme effort." {
+      
+      example sentence="""
+At the tug he falls,
+ Vast ruins come along, rent from the smoking walls.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A sort of vehicle, used for conveying timber and heavy articles." {
+    }
+    
+    sense definition="A small, powerful steamboat used to tow vessels; – called also steam tug, tugboat, and towboat." {
+    }
+    
+    sense definition="A trace, or drawing strap, of a harness." {
+    }
+    
+    sense definition="An iron hook of a hoisting tub, to which a tackle is affixed." {
+    }
   }
-
-  phrase key="Tug iron" {
-    definition "an iron hook or button to which a tug or trace may be attached, as on the shaft of a wagon"
-  }
-
 }

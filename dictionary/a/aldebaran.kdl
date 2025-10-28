@@ -1,13 +1,19 @@
 dictionary-entry headword="Aldebaran" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al*deb\"a*ran" region="General American"
-
-  etymology "Ar. al-debar[=a"
-
-  part-of-speech pos="noun" {
-    sense definition="Aldebaran , n. n, fr. dabar to follow; so called because this star follows upon the Pleiades.] A red star of the first magnitude, situated in the eye of Taurus; the Bull's Eye. It is the bright star in the group called the Hyades. Now when Aldebaran was mounted high Above the shiny Cassiopeia's chair. --Spenser" {
-      label type="domain" value="Astron"
+  
+  etymology "[Ar. al-debarān, fr. dabar to follow; so called because this star follows upon the Pleiades.]"
+  pronunciation respelling="(ăl-dĕb′ȧ-răn)" language="en" script="Latn"
+  pronunciation respelling="Al-deb′a-ran " language="en" script="Latn"
+  
+  part-of-speech pos="proper noun" {
+    
+    sense definition="A red star of the first magnitude, situated in the eye of Taurus; the Bull’s Eye. It is the bright star in the group called the Hyades." {
+      
+      example sentence="""
+Now when Aldebaran was mounted high
+ Above the shiny Cassiopeia's chair.
+""" {
+        citation source="Spenser."
+      }
     }
-
   }
-
 }

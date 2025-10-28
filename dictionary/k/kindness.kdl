@@ -1,18 +1,29 @@
 dictionary-entry headword="Kindness" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Kind\"ness" region="General American"
-
-  etymology "From {Kind}. a."
-
-  part-of-speech pos="interjection" {
-    sense definition="The state or quality of being kind, in any of its various senses; manifestation of kind feeling or disposition beneficence. I do fear thy nature; It is too full o' the milk of human kindness To catch the nearest way. --Shak. Unremembered acts Of kindness and of love. --Wordsworth" {
-    }
-
-  }
-
+  
+  etymology "[From Kind. adjective]"
+  pronunciation respelling="Kind′ness" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A kind act; an act of good will; as, to do a great kindness. Syn: Good will; benignity; grace; tenderness; compassion; humanity; clemency; mildness; gentleness; goodness; generosity; beneficence; favor" {
+    
+    sense definition="The state or quality of being kind, in any of its various senses; manifestation of kind feeling or disposition beneficence." {
+      
+      example sentence="""
+I do fear thy nature;
+ It is too full o’ the milk of human kindness
+ To catch the nearest way.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Unremembered acts
+ Of kindness and of love.
+""" {
+        citation source="Wordsworth."
+      }
     }
-
+    
+    sense definition="A kind act; an act of good will; as, to do a great kindness." {
+    }
   }
-
 }

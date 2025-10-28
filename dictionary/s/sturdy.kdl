@@ -1,24 +1,53 @@
 dictionary-entry headword="Sturdy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Stur\"dy" region="General American"
-
-  etymology "OF. estourdi giddiness, stupefaction."
-
+  
+  etymology "[OE. sturdi inconsiderable, OF. estourdi stunned, giddy, thoughtless, rash, F. étourdi, p. p. of OF. estourdir to stun, to render giddy, to amaze, F. étourdir; of uncertain origin. The sense has probably been influenced by E. stout.]"
+  pronunciation respelling="Stur′dy" language="en" script="Latn"
+  pronunciation respelling="Stur′dy" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Foolishly obstinate or resolute; stubborn; unrelenting; unfeeling; stern." {
+      
+      example sentence="""
+This sturdy marquis gan his hearte dress
+ To rue upon her wifely steadfastness.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+This must be done, and I would fain see
+ Mortal so sturdy as to gainsay.
+""" {
+        citation source="Hudibras."
+      }
+      
+      example sentence="A sturdy, hardened sinner shall advance to the utmost pitch of impiety with less reluctance than he took the first steps." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="Resolute, in a good sense; or firm, unyielding quality; as, a man of sturdy piety or patriotism." {
+    }
+    
+    sense definition="Characterized by physical strength or force; strong; lusty; violent; as, a sturdy lout." {
+      
+      example sentence="How bowed the woods beneath their sturdy stroke!" {
+        citation source="Gray."
+      }
+    }
+    
+    sense definition="Stiff; stout; strong; as, a sturdy oak." {
+      
+      example sentence="He was not of any delicate contexture; his limbs rather sturdy than dainty." {
+        citation source="Sir H. Wotton."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Foolishly obstinate or resolute; stubborn; unrelenting; unfeeling; stern. This sturdy marquis gan his hearte dress To rue upon her wifely steadfastness. --Chaucer. This must be done, and I would fain see Mortal so sturdy as to gainsay. --Hudibras. A sturdy, hardened sinner shall advance to the utmost pitch of impiety with less reluctance than he took the first steps. --Atterbury" {
+    
+    sense definition="A disease in sheep and cattle, marked by great nervousness, or by dullness and stupor." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Resolute, in a good sense; or firm, unyielding quality; as, a man of sturdy piety or patriotism" {
-    }
-
-    sense definition="Characterized by physical strength or force; strong; lusty; violent; as, a sturdy lout. How bowed the woods beneath their sturdy stroke! --Gray" {
-    }
-
-    sense definition="Stiff; stout; strong; as, a sturdy oak. --Milton. He was not of any delicate contexture; his limbs rather sturdy than dainty. --Sir H. Wotton. Syn: Hardy; stout; strong; firm; robust; stiff" {
-    }
-
-  }
-
 }

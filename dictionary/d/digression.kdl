@@ -1,22 +1,28 @@
 dictionary-entry headword="Digression" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di*gres\"sion" region="General American"
-
-  etymology "L. digressio: cf. F. digression."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of digressing or deviating, esp. from the main subject of a discourse; hence, a part of a discourse deviating from its main design or subject. The digressions I can not excuse otherwise, than by the confidence that no man will read them. --Sir W. Temple" {
-    }
-
-    sense definition="A turning aside from the right path; transgression; offense. [R.] Then my digression is so vile, so base, That it will live engraven in my face. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[L. digressio: cf. F. digression.]"
+  pronunciation respelling="Di-gres′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The elongation, or angular distance from the sun; -- said chiefly of the inferior planets. [R.]" {
-      label type="domain" value="Anat"
+    
+    sense definition="The act of digressing or deviating, esp. from the main subject of a discourse; hence, a part of a discourse deviating from its main design or subject." {
+      
+      example sentence="The digressions I can not excuse otherwise, than by the confidence that no man will read them." {
+        citation source="Sir W. Temple."
+      }
     }
-
+    
+    sense definition="A turning aside from the right path; transgression; offense." {
+      
+      example sentence="""
+Then my digression is so vile, so base,
+ That it will live engraven in my face.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The elongation, or angular distance from the sun; – said chiefly of the inferior planets." {
+    }
   }
-
 }

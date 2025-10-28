@@ -1,20 +1,44 @@
 dictionary-entry headword="Surmise" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sur*mise\"" region="General American"
-
-  etymology "OF. surmise accusation, fr. surmettre, p. p. surmis, to impose, accuse; sur (see {Sur-}) + mettre to put, set, L. mittere to send. See {Mission}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A thought, imagination, or conjecture, which is based upon feeble or scanty evidence; suspicion; guess; as, the surmisses of jealousy or of envy. [We] double honor gain From his surmise proved false. --Milton. No man ought to be charged with principles he actually disowns, unless his practicies contradict his profession; not upon small surmises. --Swift" {
+  
+  etymology "[OF. surmise accusation, fr. surmettre, p. p. surmis, to impose, accuse; sur (see Sur-) + mettre to put, set, L. mittere to send. See Mission.]"
+  pronunciation respelling="(sûr-mīz′)" language="en" script="Latn"
+  pronunciation respelling="Sur-mise′ " language="en" script="Latn"
+  pronunciation respelling="Sur-mise′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A thought, imagination, or conjecture, which is based upon feeble or scanty evidence; suspicion; guess; as, the surmises of jealousy or of envy." {
+      
+      example sentence="""
+[We] double honor gain
+ From his surmise proved false.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="No man ought to be charged with principles he actually disowns, unless his practicies contradict his profession; not upon small surmises." {
+        citation source="Swift."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Reflection; thought. [Obs.] --Shak. Syn: Conjecture; supposition; suspicion; doubt. Surmise \\Sur*mise\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To imagine without certain knowledge; to infer on slight grounds; to suppose, conjecture, or suspect; to guess. It wafted nearer yet, and then she knew That what before she but surmised, was true. --Dryden. This change was not wrought by altering the form or position of the earth, as was surmised by a very learned man, but by dissolving it. --Woodward" {
-      cross-reference type="related term" target="Surmised"
-      cross-reference type="related term" target="Surmising"
+    
+    sense definition="Reflection; thought." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To imagine without certain knowledge; to infer on slight grounds; to suppose, conjecture, or suspect; to guess." {
+      
+      example sentence="""
+It wafted nearer yet, and then she knew
+ That what before she but surmised, was true.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="This change was not wrought by altering the form or position of the earth, as was surmised by a very learned man, but by dissolving it." {
+        citation source="Woodward."
+      }
+    }
+  }
 }

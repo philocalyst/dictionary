@@ -1,29 +1,39 @@
 dictionary-entry headword="Roost" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="The pole or other support on which fowls rest at night; a perch. He clapped his wings upon his roost. --Dryden" {
-    }
-
-    sense definition="A collection of fowls roosting together" {
-    }
-
-  }
-
+  
+  etymology "[AS. hrōst; akin to OD. roest roost, roesten to roost, and probably to E. roof. Cf. Roof.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Roust , n. st an estuary.] A strong tide or current, especially in a narrow channel. [Written also , and .] --Jamieson" {
-      cross-reference type="related term" target="rost"
-      cross-reference type="related term" target="roost"
+    
+    sense definition="Roast." {
     }
-
   }
-
-  phrase key="At roost" {
-    definition "on a perch or roost; hence, retired to rest. Roost \\Roost\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The pole or other support on which fowls rest at night; a perch." {
+      
+      example sentence="He clapped his wings upon his roost." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A collection of fowls roosting together." {
+    }
   }
-
-  phrase key="Roosting" {
-    definition "To sit, rest, or sleep, as fowls on a pole, limb of a tree, etc.; to perch. --Wordsworth"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To sit, rest, or sleep, as fowls on a pole, limb of a tree, etc.; to perch." {
+    }
+    
+    sense definition="Fig.; To lodge; to rest; to sleep." {
+      
+      example sentence="""
+O, let me where thy roof my soul hath hid,
+ O, let me roost and nestle there.
+""" {
+        citation source="Herbert."
+      }
+    }
   }
-
 }

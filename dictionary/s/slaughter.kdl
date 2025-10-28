@@ -1,15 +1,38 @@
 dictionary-entry headword="Slaughter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Slaugh\"ter" region="General American"
-
-  etymology "OE. slautir, slaughter, slaghter, Icel. sl[=a"
-
-  part-of-speech pos="noun" {
-    sense definition="To visit with great destruction of life; to kill; to slay in battle. Your castle is surprised; your wife and babes Savagely slaughtered. --Shak" {
+  
+  etymology "[OE. slautir, slaughter, slaghter, Icel. slātr slain flesh, modified by OE. slaught, slaht, slaughter, fr. AS. sleaht a stroke, blow; both from the root of E. slay. See Slay, transitive verb, and cf. Onslaught.]"
+  pronunciation respelling="Slaugh′ter" language="en" script="Latn"
+  pronunciation respelling="Slaugh′ter" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of killing." {
     }
-
-    sense definition="To butcher; to kill for the market, as beasts" {
+    
+    sense definition="The extensive, violent, bloody, or wanton destruction of life; carnage." {
+      
+      example sentence="On war and mutual slaughter bent." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="The act of killing cattle or other beasts for market." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To visit with great destruction of life; to kill; to slay in battle." {
+      
+      example sentence="""
+Your castle is surprised; your wife and babes
+ Savagely slaughtered.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To butcher; to kill for the market, as beasts." {
+    }
+  }
 }

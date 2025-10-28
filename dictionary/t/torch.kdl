@@ -1,14 +1,17 @@
 dictionary-entry headword="Torch" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. torche, F. torche a torch, rag, wisp, pad; probably from a derivative of L. torquere, tortum, to twist, because twisted like a rope; cf. F. torcher to rub, wipe, It. topcia a torch, torciare to wrap, twist, OF. torse a torse. Cf. Torture.]"
+  pronunciation respelling="(tôrch)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Torch (trch), n. [OE. torche, F. torche a torch, rag, wisp, pad; probably from a derivative of L. torquere, tortum, to twist, because twisted like a rope; cf. F. torcher to rub, wipe, It. topcia a torch, torciare to wrap, twist, OF. torse a torse. Cf. .] A light or luminary formed of some combustible substance, as of resinous wood; a large candle or flambeau, or a lamp giving a large, flaring flame. They light the nuptial torch. --Milton" {
-      cross-reference type="related term" target="Torture"
+    
+    sense definition="A light or luminary formed of some combustible substance, as of resinous wood; a large candle or flambeau, or a lamp giving a large, flaring flame." {
+      
+      example sentence="They light the nuptial torch." {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Bot."
     }
-
-    sense definition="Torchwort , n. The common mullein, the stalks of which, dipped in suet, anciently served for torches. Called also , and" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="torch"
-    }
-
   }
-
 }

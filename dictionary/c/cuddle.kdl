@@ -1,17 +1,35 @@
 dictionary-entry headword="Cuddle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cud\"dle" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Cuddle (kd\"d'l), v. i. [imp. & p. p. (-d'ld); p. pr. & vb. n. (-dl[i^]ng).] [Prob. for couthle, fr. couth known; cf. OE. ku[thorn][thorn]en to cuddle, or cu[eth]lechen to make friends with. See" {
-      cross-reference type="related term" target="Cuddled"
-      cross-reference type="related term" target="Cuddling"
-      cross-reference type="related term" target="Couth"
+  
+  etymology "[Prob. for couthle, fr. couth known; cf. OE. kuþþen to cuddle, or cuðlechen to make friends with. SeeCouth, Uncouth, Can.]"
+  pronunciation respelling="(kŭd′d’l)" language="en" script="Latn"
+  pronunciation respelling="(-d’ld)" language="en" script="Latn"
+  pronunciation respelling="(-dlĭng)" language="en" script="Latn"
+  pronunciation respelling="Cud′dle " language="en" script="Latn"
+  pronunciation respelling="Cud′dle" language="en" script="Latn"
+  pronunciation respelling="Cud′dle" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lie close or snug; to crouch; to nestle." {
+      
+      example sentence="""
+She cuddles low beneath the brake;
+ Nor would she stay, nor dares she fly.
+""" {
+        citation source="Prior."
+      }
     }
-
   }
-
-  phrase key="Uncouth" {
-    definition "] To lie close or snug; to crouch; to nestle. She cuddles low beneath the brake; Nor would she stay, nor dares she fly. --Prior. Cuddle \\Cud\"dle\\, v. t. To embrace closely; to fondle. --Forby. Cuddle \\Cud\"dle\\, n. A close embrace"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To embrace closely; to fondle." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A close embrace." {
+    }
+  }
 }

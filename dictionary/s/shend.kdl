@@ -1,14 +1,28 @@
 dictionary-entry headword="Shend" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Shend , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Shent"
+  
+  etymology "[AS. scendan to disgrace, bring to shame, from sceand, sceond, disgrace, dishonor, shame; akin to G. schande, Goth. skanda. See Shame, noun]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To injure, mar, spoil, or harm." {
+      
+      example sentence="I fear my body will be shent." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To blame, reproach, or revile; to degrade, disgrace, or put to shame." {
+      
+      example sentence="The famous name of knighthood foully shend." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+She passed the rest as Cynthia doth shend
+ The lesser stars.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Shending" {
-    definition "To injure, mar, spoil, or harm. [Obs.] --Chaucer. I fear my body will be shent. --Dryden"
-    example "Loss of time shendeth us."
-  }
-
 }

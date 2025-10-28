@@ -1,27 +1,23 @@
 dictionary-entry headword="Cinder" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cin\"der" region="General American"
-
+  
+  etymology "[AS. sinder slag, dross; akin to Icel. sindr dross, Sw. sinder, G. sinter, D. sintel; perh. influenced by F. cendre ashes, fr. L. cinis. Cf. Sinter.]"
+  pronunciation respelling="(sĭn′dẽr)" language="en" script="Latn"
+  pronunciation respelling="Cin′der " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Cinder (sn\"d[~e]r), n. [AS. sinder slag, dross; akin to Icel. sindr dross, Sw. sinder, G. sinter, D. sintel; perh. influenced by F. cendre ashes, fr. L. cinis. Cf" {
+    
+    sense definition="Partly burned or vitrified coal, or other combustible, in which fire is extinct." {
     }
-
-    sense definition="Slag , n. A product of smelting, containing, mostly as silicates, the substances not sought to be produced as matte or metal, and having a lower specific gravity than the latter; -- called also, esp. in iron smelting, . The slag of iron blast furnaces is essentially silicate of calcium, magnesium, and aluminium; that of lead and copper smelting furnaces contains iron" {
-      label type="domain" value="Metal"
-      cross-reference type="related term" target="cinder"
+    
+    sense definition="A hot coal without flame; an ember." {
     }
-
+    
+    sense definition="A scale thrown off in forging metal." {
+    }
+    
+    sense definition="The slag of a furnace, or scoriaceous lava from a volcano." {
+      
+      label type="domain" value="Metal."
+    }
   }
-
-  phrase key="Sinter" {
-    definition "Partly burned or vitrified coal, or other combustible, in which fire is extinct"
-  }
-
-  phrase key="Cinder frame" {
-    definition "a framework of wire in front of the tubes of a locomotive, to arrest the escape of cinders"
-  }
-
-  phrase key="Cinder notch" {
-    definition "the opening in a blast furnace, through which melted cinder flows out"
-  }
-
 }

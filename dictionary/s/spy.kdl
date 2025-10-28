@@ -1,25 +1,55 @@
 dictionary-entry headword="Spy" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Spy , v. i. To search narrowly; to scrutinize. It is my nature's plague To spy into abuses. --Shak. Spy \\Spy\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Spied"
+  
+  etymology "[OE. spien, espien, OF. espier, F. épier, OHG. spehōn, G. spähen; akin to L. specere to see, Skr. spaç. √ 169. Cf. Espy, transitive verb, Aspect, Auspice, Circumspect, Conspicuous, Despise, Frontispiece, Inspect, Prospect, Respite, Scope, Specimen, Spectacle, Specter, Speculate, Spice, Spite, Suspicion.]"
+  pronunciation respelling="(spī)" language="en" script="Latn"
+  pronunciation respelling="(spīd)" language="en" script="Latn"
+  pronunciation respelling="(spīz)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To gain sight of; to discover at a distance, or in a state of concealment; to espy; to see." {
+      
+      example sentence="One, in reading, skipped over all sentences where he spied a note of admiration." {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="To discover by close search or examination." {
+      
+      example sentence="Look about with your eyes; spy what things are to be reformed in the church of England." {
+        citation source="Latimer."
+      }
+    }
+    
+    sense definition="To explore; to view, inspect, and examine secretly, as a country; – usually with out." {
+      
+      example sentence="Moses sent to spy out Jaazer, and they took the villages thereof." {
+        citation source="Num. xxi. 32."
+      }
+    }
   }
-
-  phrase key="Spying" {
-    definition "] pier, OHG. speh?n, G. sp[\"a]hen; akin to L. specere to see, Skr. spa(?). ? 169. Cf. , v.t"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To search narrowly; to scrutinize." {
+      
+      example sentence="""
+It is my nature’s plague
+ To spy into abuses.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Specter" {
-    definition "To discover by close search or examination. Look about with yout eyes; spy what things are to be reformed in the church of England. --Latimer"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="One who keeps a constant watch of the conduct of others." {
+    }
+    
+    sense definition="A person sent secretly into an enemy's camp, territory, or fortifications, to inspect his works, ascertain his strength, movements, or designs, and to communicate such intelligence to the proper officer." {
+      
+      label type="domain" value="Eccl."
+    }
   }
-
-  phrase key="Spy money" {
-    definition "money paid to a spy; the reward for private or secret intelligence regarding the enemy"
-  }
-
-  phrase key="Spy Wednesday" {
-    definition "the Wednesday immediately preceding the festival of Easter; -- so called in allusion to the betrayal of Christ by Judas Iscariot. Syn: See , and"
-  }
-
 }

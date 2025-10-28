@@ -1,18 +1,33 @@
 dictionary-entry headword="Precedent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pre*ced\"ent" region="General American"
-
-  etymology "L. praecedens, -entis, p. pr. of praecedere: cf. F. pr['e"
-
+  
+  etymology "[L. praecedens, -entis, p. pr. of praecedere: cf. F. précédent. See Precede.]"
+  pronunciation respelling="Pre-ced′ent" language="en" script="Latn"
+  pronunciation respelling="Prec′e-dent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Precedent , a. c['e]dent. See .] Going before; anterior; preceding; antecedent; as, precedent services. --Shak. --Bacon" {
-      example "A precedent injury."
-      cross-reference type="related term" target="Precede"
+    
+    sense definition="Going before; anterior; preceding; antecedent; as, precedent services." {
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Condition precedent" {
-    definition "Something done or said that may serve as an example to authorize a subsequent act of the same kind; an authoritative example. Examples for cases can but direct as precedents only. --Hooker"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something done or said that may serve as an example to authorize a subsequent act of the same kind; an authoritative example." {
+      
+      example sentence="Examples for cases can but direct as precedents only." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="A preceding circumstance or condition; an antecedent; hence, a prognostic; a token; a sign." {
+    }
+    
+    sense definition="A rough draught of a writing which precedes a finished copy." {
+    }
+    
+    sense definition="A judicial decision which serves as a rule for future determinations in similar or analogous cases; an authority to be followed in courts of justice; forms of proceeding to be followed in similar cases." {
+    }
   }
-
 }

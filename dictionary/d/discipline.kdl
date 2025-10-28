@@ -1,56 +1,90 @@
 dictionary-entry headword="Discipline" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis`ci*pline" region="General American"
-
-  etymology "F. discipline, L. disciplina, from discipulus. See {Disciple}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The treatment suited to a disciple or learner; education; development of the faculties by instruction and exercise; training, whether physical, mental, or moral. Wife and children are a kind of discipline of humanity. --Bacon. Discipline aims at the removal of bad habits and the substitution of good ones, especially those of order, regularity, and obedience. --C. J. Smith" {
-    }
-
-    sense definition="Severe training, corrective of faults; instruction by means of misfortune, suffering, punishment, etc. A sharp discipline of half a century had sufficed to educate ?s. --Macaulay" {
-    }
-
-    sense definition="The subject matter of instruction; a branch of knowledge. --Bp. Wilkins" {
-    }
-
-    sense definition="The enforcement of methods of correction against one guilty of ecclesiastical offenses; reformatory or penal action toward a church member" {
-      label type="domain" value="Eccl"
-    }
-
-    sense definition="Self-inflicted and voluntary corporal punishment, as penance, or otherwise; specifically, a penitential scourge" {
-      label type="domain" value="R. C. Ch"
-    }
-
-    sense definition="A system of essential rules and duties; as, the Romish or Anglican discipline. Syn: Education; instruction; training; culture; correction; chastisement; punishment. Discipline \\Dis\"ci*pline\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [Cf. LL. disciplinarian to flog, fr. L. disciplina discipline, and F. discipliner to discipline.]" {
-      label type="domain" value="Eccl"
-      cross-reference type="related term" target="Disciplined"
-      cross-reference type="related term" target="Disciplining"
-    }
-
-    sense definition="To accustom to regular and systematic action; to bring under control so as to act systematically; to train to act together under orders; to teach subordination to; to form a habit of obedience in; to drill. Ill armed, and worse disciplined. --Clarendon. His mind . . . imperfectly disciplined by nature. --Macaulay" {
-    }
-
-  }
-
+  
+  etymology "[F. discipline, L. disciplina, from discipulus. See Disciple.]"
+  pronunciation respelling="Disˊci-pline" language="en" script="Latn"
+  pronunciation respelling="Dis′ci-pline" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Training to act in accordance with established rules; accustoming to systematic and regular action; drill. Their wildness lose, and, quitting nature's part, Obey the rules and discipline of art. --Dryden" {
+    
+    sense definition="The treatment suited to a disciple or learner; education; development of the faculties by instruction and exercise; training, whether physical, mental, or moral." {
+      
+      example sentence="Wife and children are a kind of discipline of humanity." {
+        citation source="Bacon."
+      }
+      
+      example sentence="Discipline aims at the removal of bad habits and the substitution of good ones, especially those of order, regularity, and obedience." {
+        citation source="C. J. Smith."
+      }
     }
-
-    sense definition="Subjection to rule; submissiveness to order and control; habit of obedience. The most perfect, who have their passions in the best discipline, are yet obliged to be constantly on their guard. --Rogers" {
+    
+    sense definition="Training to act in accordance with established rules; accustoming to systematic and regular action; drill." {
+      
+      example sentence="""
+Their wildness lose, and, quitting nature’s part,
+ Obey the rules and discipline of art.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Correction; chastisement; punishment inflicted by way of correction and training. Giving her the discipline of the strap. --Addison" {
+    
+    sense definition="Subjection to rule; submissiveness to order and control; habit of obedience." {
+      
+      example sentence="The most perfect, who have their passions in the best discipline, are yet obliged to be constantly on their guard." {
+        citation source="Rogers."
+      }
     }
-
-    sense definition="To educate; to develop by instruction and exercise; to train" {
+    
+    sense definition="Severe training, corrective of faults; instruction by means of misfortune, suffering, punishment, etc." {
+      
+      example sentence="A sharp discipline of half a century had sufficed to educate us." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="To improve by corrective and penal methods; to chastise; to correct. Has he disciplined Aufidius soundly? --Shak" {
+    
+    sense definition="Correction; chastisement; punishment inflicted by way of correction and training." {
+      
+      example sentence="Giving her the discipline of the strap." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="To inflict ecclesiastical censures and penalties upon. Syn: To train; form; teach; instruct; bring up; regulate; correct; chasten; chastise; punish" {
+    
+    sense definition="The subject matter of instruction; a branch of knowledge." {
     }
-
+    
+    sense definition="The enforcement of methods of correction against one guilty of ecclesiastical offenses; reformatory or penal action toward a church member." {
+    }
+    
+    sense definition="Self-inflicted and voluntary corporal punishment, as penance, or otherwise; specifically, a penitential scourge." {
+    }
+    
+    sense definition="A system of essential rules and duties; as, the Romish or Anglican discipline." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To educate; to develop by instruction and exercise; to train." {
+    }
+    
+    sense definition="To accustom to regular and systematic action; to bring under control so as to act systematically; to train to act together under orders; to teach subordination to; to form a habit of obedience in; to drill." {
+      
+      example sentence="Ill armed, and worse disciplined." {
+        citation source="Clarendon."
+      }
+      
+      example sentence="His mind . . . imperfectly disciplined by nature." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="To improve by corrective and penal methods; to chastise; to correct." {
+      
+      example sentence="Has he disciplined Aufidius soundly?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To inflict ecclesiastical censures and penalties upon." {
+    }
+  }
 }

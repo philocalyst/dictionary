@@ -1,18 +1,78 @@
 dictionary-entry headword="Renounce" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*nounce\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Renounce (r*nouns\"), v. t. [imp. & p. p" {
+  
+  etymology "[F. renoncer, L. renuntiare to bring back word, announce, revoke, retract, renounce; pref. re- re- + nuntiare to announce, fr. nuncius, a messenger. See Nuncio, and cf. Renunciation.]"
+  pronunciation respelling="(rē̍-nouns′)" language="en" script="Latn"
+  pronunciation respelling="(-nounst′)" language="en" script="Latn"
+  pronunciation respelling="(-noun′s?ng)" language="en" script="Latn"
+  pronunciation respelling="Re-nounce′ " language="en" script="Latn"
+  pronunciation respelling="Re-nounce′" language="en" script="Latn"
+  pronunciation respelling="Re-nounce′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To declare against; to reject or decline formally; to refuse to own or acknowledge as belonging to one; to disclaim; as, to renounce a title to land or to a throne." {
     }
-
+    
+    sense definition="To cast off or reject deliberately; to disown; to dismiss; to forswear." {
+      
+      example sentence="""
+This world I do renounce, and in your sights
+ Shake patiently my great affliction off.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To disclaim having a card of (the suit led) by playing a card of another suit." {
+      
+      example sentence="""
+From Thebes my birth I own; . . . since no disgrace
+ Can force me to renounce the honor of my race.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Either to die the death, or to abjure
+ Forever the society of man.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Ease would recant
+ Vows made in pain, as violent and void.
+""" {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Renounced" {
-    definition "To declare against; to reject or decline formally; to refuse to own or acknowledge as belonging to one; to disclaim; as, to renounce a title to land or to a throne"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make renunciation." {
+      
+      example sentence="""
+He of my sons who fails to make it good,
+ By one rebellious act renounces to my blood.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To decline formally, as an executor or a person entitled to letters of administration, to take out probate or letters." {
+      
+      example sentence="Dryden died without a will, and his widow having renounced, his son Charles administered on June 10." {
+        citation source="W. D. Christie."
+      }
+    }
   }
-
-  phrase key="To renounce probate" {
-    definition "To make renunciation. He of my sons who fails to make it good, By one rebellious act renounces to my blood. --Dryden"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Act of renouncing." {
+    }
   }
-
 }

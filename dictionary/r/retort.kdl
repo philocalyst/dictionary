@@ -1,31 +1,59 @@
 dictionary-entry headword="Retort" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*tort\"" region="General American"
-
-  etymology "imp. & p. p. {Retorted}; p. pr. & vb. n. {Retorting}."
-
-  part-of-speech pos="verb" {
-    sense definition="Retort , v. i. To return an argument or a charge; to make a severe reply. --Pope. Retort \\Re*tort\"\\, v. t. [L. retortus, p. p. of retorquere; pref. re- re- + torquere to turn twist. See , and cf" {
-      cross-reference type="related term" target="Torsion"
+  
+  etymology "[L. retortus, p. p. of retorquere; pref. re- re- + torquere to turn twist. See Torsion, and cf. Retort, noun, 2.]"
+  pronunciation respelling="Re-tort′" language="en" script="Latn"
+  pronunciation respelling="Re-tort′" language="en" script="Latn"
+  pronunciation respelling="Re-tort′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To bend or curve back; as, a retorted line." {
+      
+      example sentence="With retorted head, pruned themselves as they floated." {
+        citation source="Southey."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Tubulated , a. Made in the form of a small tube; provided with a tube, or elongated opening" {
+    
+    sense definition="To throw back; to reverberate; to reflect." {
+      
+      example sentence="""
+As when his virtues, shining upon others,
+ Heat them and they retort that heat again
+ To the first giver.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To return, as an argument, accusation, censure, or incivility; as, to retort the charge of vanity." {
+      
+      example sentence="And with retorted scorn his back he turned." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Retort" {
-    definition "To bend or curve back; as, a retorted line. With retorted head, pruned themselves as they floated. --Southey"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To return an argument or a charge; to make a severe reply." {
+    }
   }
-
-  phrase key="Tubulated retort" {
-    definition "a retort having a tubulure for the introduction or removal of the substances which are to be acted upon. Syn: Repartee; answer. Usage: , . A retort is a short and pointed reply, turning back on an assailant the arguments, censure, or derision he had thrown out. A repartee is usually a good-natured return to some witty or sportive remark"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The return of, or reply to, an argument, charge, censure, incivility, taunt, or witticism; a quick and witty or severe response." {
+      
+      example sentence="This is called the retort courteous." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Tubulated bottle" {
-    definition "or , a bottle or retort having a stoppered opening for the introduction or removal of materials"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A vessel in which substances are subjected to distillation or decomposition by heat. It is made of different forms and materials for different uses, as a bulb of glass with a curved beak to enter a receiver for general chemical operations, or a cylinder or semicylinder of cast iron for the manufacture of gas in gas works." {
+      
+      label type="domain" value="Chem."
+    }
   }
-
 }

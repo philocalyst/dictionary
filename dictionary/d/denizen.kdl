@@ -1,26 +1,47 @@
 dictionary-entry headword="Denizen" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Den\"i*zen" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A dweller; an inhabitant. --Pope. Denizens of their own free, independent state. --Sir W. Scott" {
-      example "Denizens of air."
-    }
-
-    sense definition="One who is admitted by favor to all or a part of the rights of citizenship, where he did not possess them by birth; an adopted or naturalized citizen" {
-    }
-
-    sense definition="One admitted to residence in a foreign country. Ye gods, Natives, or denizens, of blest abodes. --Dryden. Denizen \\Den\"i*zen\\, v. t" {
-    }
-
-    sense definition="To constitute (one) a denizen; to admit to residence, with certain rights and privileges. As soon as denizened, they domineer. --Dryden" {
-    }
-
-  }
-
+  
+  etymology "[OF. denzein, deinzein, prop., one living (a city or country); opposed to forain foreign, and fr. denz within, F. dans, fr. L. de intus, prop., from within, intus being from in in. See In, and cf. Foreign.]"
+  pronunciation respelling="(dĕn′ĭ-z’n)" language="en" script="Latn"
+  pronunciation respelling="Den′i-zen " language="en" script="Latn"
+  pronunciation respelling="Den′i-zen" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To provide with denizens; to populate with adopted or naturalized occupants. There [islets] were at once denizened by various weeds. --J. D. Hooker" {
+    
+    sense definition="A dweller; an inhabitant." {
+      
+      example sentence="Denizens of their own free, independent state." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="One who is admitted by favor to all or a part of the rights of citizenship, where he did not possess them by birth; an adopted or naturalized citizen." {
+    }
+    
+    sense definition="One admitted to residence in a foreign country." {
+      
+      example sentence="""
+Ye gods,
+ Natives, or denizens, of blest abodes.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To constitute (one) a denizen; to admit to residence, with certain rights and privileges." {
+      
+      example sentence="As soon as denizened, they domineer." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To provide with denizens; to populate with adopted or naturalized occupants." {
+      
+      example sentence="There [islets] were at once denizened by various weeds." {
+        citation source="J. D. Hooker."
+      }
+    }
+  }
 }

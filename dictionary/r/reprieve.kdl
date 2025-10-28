@@ -1,24 +1,43 @@
 dictionary-entry headword="Reprieve" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*prieve" region="General American"
-
-  etymology "imp. & p. p. {Reprieved} (-pr?vd\"); p. pr. & vb. n. {Reprieving}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To delay the punishment of; to suspend the execution of sentence on; to give a respite to; to respite; as, to reprieve a criminal for thirty days. He reprieves the sinnner from time to time. --Rogers" {
+  
+  etymology "[OE. repreven to reject, disallow, OF. reprover to blame, reproach, condemn (pres. il reprueve), F. réprouver to disapprove, fr. L. reprobare to reject, condemn; pref. re- re- + probare to try, prove. See Prove, and cf. Reprove, Reprobate.]"
+  pronunciation respelling="(r?-pr?v′)" language="en" script="Latn"
+  pronunciation respelling="(-pr?vd′)" language="en" script="Latn"
+  pronunciation respelling="(r?-pr?v′)" language="en" script="Latn"
+  pronunciation respelling="Re-prieve′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To delay the punishment of; to suspend the execution of sentence on; to give a respite to; to respite; as, to reprieve a criminal for thirty days." {
+      
+      example sentence="He reprieves the sinnner from time to time." {
+        citation source="Rogers."
+      }
     }
-
-    sense definition="To relieve for a time, or temporarily. Company, thought it may reprieve a man from his melaneholy yet can not secure him from his conscience. --South. Reprieve \\Re*prieve\"\\ (r?-pr?v\"), n" {
+    
+    sense definition="To relieve for a time, or temporarily." {
+      
+      example sentence="Company, thought it may reprieve a man from his melaneholy yet can not secure him from his conscience." {
+        citation source="South."
+      }
     }
-
-    sense definition="A temporary suspension of the execution of a sentence, especially of a sentence of death. The morning Sir John Hotham was to die, a reprieve was sent to suspend the execution for three days. --Clarendon" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Interval of ease or relief; respite. All that I ask is but a short reprieve, ll I forget to love, and learn to grieve. --Denham" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A temporary suspension of the execution of a sentence, especially of a sentence of death." {
+      
+      example sentence="The morning Sir John Hotham was to die, a reprieve was sent to suspend the execution for three days."
     }
-
+    
+    sense definition="Interval of ease or relief; respite." {
+      
+      example sentence="""
+All that I ask is but a short reprieve,
+ ll I forget to love, and learn to grieve.
+""" {
+        citation source="Denham."
+      }
+    }
   }
-
 }

@@ -1,23 +1,21 @@
 dictionary-entry headword="Laborious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="La*bo\"ri*ous" region="General American"
-
-  etymology "L. laboriosus,fr. labor labor: cf. F. laborieux."
-
-  part-of-speech pos="noun" {
-    sense definition="Requiring labor, perseverance, or sacrifices; toilsome; tiresome. Dost thou love watchings, abstinence, or toil, Laborious virtues all ? Learn these from Cato. --Addison" {
-    }
-
-  }
-
+  
+  etymology "[L. laboriosus, fr. labor labor: cf. F. laborieux.]"
+  pronunciation respelling="La-bo′ri-ous" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Devoted to labor; diligent; industrious; as, a laborious mechanic. -- , adv. --" {
-      cross-reference type="related term" target="La*bo\"ri*ous*ly"
+    
+    sense definition="Requiring labor, perseverance, or sacrifices; toilsome; tiresome." {
+      
+      example sentence="""
+Dost thou love watchings, abstinence, or toil,
+ Laborious virtues all? Learn these from Cato.
+""" {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="Devoted to labor; diligent; industrious; as, a laborious mechanic." {
+    }
   }
-
-  phrase key="La*bo\"ri*ous*ness" {
-    definition "n"
-  }
-
 }

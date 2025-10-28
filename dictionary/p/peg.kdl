@@ -1,36 +1,61 @@
 dictionary-entry headword="Peg" language="en" script="Latn" is-multiword-expression=false {
-  etymology "India"
-
+  
+  etymology "[OE. pegge; cf. Sw. pigg, Dan. pig a point, prickle, and E. peak.]"
+  pronunciation respelling="(pĕg)" language="en" script="Latn"
+  pronunciation respelling="(pĕg)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Peg , n. A drink of spirits, usually whisky or brandy diluted with soda water. This over, the club will be visted for a Anglice drink. --Harper's Mag. Peg \\Peg\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pegged"
+    
+    sense definition="A small, pointed piece of wood, used in fastening boards together, in attaching the soles of boots or shoes, etc.; as, a shoe peg." {
     }
-
+    
+    sense definition="A wooden pin, or nail, on which to hang things, as coats, etc. Hence, colloquially and figuratively: A support; a reason; a pretext; as, a peg to hang a claim upon." {
+    }
+    
+    sense definition="One of the pins of a musical instrument, on which the strings are strained." {
+    }
+    
+    sense definition="One of the pins used for marking points on a cribbage board." {
+    }
+    
+    sense definition="A step; a degree; esp. in the slang phrase “To take one down a peg.”" {
+      
+      example sentence="To screw papal authority to the highest peg." {
+        citation source="Barrow."
+      }
+      
+      example sentence="And took your grandees down a peg." {
+        citation source="Hudibras."
+      }
+    }
+    
+    sense definition="A drink of spirits, usually whisky or brandy diluted with soda water." {
+      
+      example sentence="This over, the club will be visited for a “peg,” Anglice drink." {
+        citation source="Harper’s Mag."
+      }
+    }
   }
-
-  phrase key="Pegging" {
-    definition "To put pegs into; to fasten the parts of with pegs; as, to peg shoes; to confine with pegs; to restrict or limit closely. I will rend an oak And peg thee in his knotty entrails. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put pegs into; to fasten the parts of with pegs; as, to peg shoes; to confine with pegs; to restrict or limit closely." {
+      
+      example sentence="""
+I will rend an oak
+ And peg thee in his knotty entrails.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To score with a peg, as points in the game; as, she pegged twelve points." {
+    }
   }
-
-  phrase key="Peg ladder" {
-    definition "a ladder with but one standard, into which cross pieces are inserted"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To work diligently, as one who pegs shoes; – usually with on, at, or away; as, to peg away at a task." {
+    }
   }
-
-  phrase key="Peg tankard" {
-    definition "an ancient tankard marked with pegs, so as divide the liquor into equal portions. --Longfellow"
-    example "Drink down to your peg."
-  }
-
-  phrase key="Peg tooth" {
-    definition "See under"
-  }
-
-  phrase key="Peg top" {
-    definition "a boy's top which is spun by throwing it"
-  }
-
-  phrase key="Screw peg" {
-    definition "a small screw without a head, for fastening soles"
-  }
-
 }

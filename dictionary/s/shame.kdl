@@ -1,27 +1,91 @@
 dictionary-entry headword="Shame" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. scamian, sceamian. See {Shame}, n."
-
-  part-of-speech pos="verb" {
-    sense definition="Shame , v. i. To be ashamed; to feel shame. [R.] I do shame To think of what a noble strain you are. --Shak. Shame \\Shame\\, n. [OE. shame, schame, AS. scamu, sceamu; akin to OS. & OHG. scama, G. scham, Icel. sk[\"o]mm, shkamm, Sw. & Dan. skam, D. & G. schande, Goth. skanda shame, skaman sik to be ashamed; perhaps from a root skam meaning to cover, and akin to the root (kam) of G. hemd shirt, E. chemise. Cf" {
+  
+  etymology "[OE. shame, schame, AS. scamu, sceamu; akin to OS. & OHG. scama, G. scham, Icel. skömm, shkamm, Sw. & Dan. skam, D. & G. schande, Goth. skanda shame, skaman sik to be ashamed; perhaps from a root skam meaning to cover, and akin to the root (kam) of G. hemd shirt, E. chemise. Cf. Sham.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A painful sensation excited by a consciousness of guilt or impropriety, or of having done something which injures reputation, or of the exposure of that which nature or modesty prompts us to conceal." {
+      
+      example sentence="""
+HIde, for shame,
+ Romans, your grandsires’ images,
+ That blush at their degenerate progeny.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="Have you no modesty, no maiden shame?" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Reproach incurred or suffered; dishonor; ignominy; derision; contempt." {
+      
+      example sentence="Ye have borne the shame of the heathen." {
+        citation source="Ezek. xxxvi. 6."
+      }
+      
+      example sentence="Honor and shame from no condition rise." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+And every woe a tear can claim
+ Except an erring sister's shame.
+""" {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="The cause or reason of shame; that which brings reproach, and degrades a person in the estimation of others; disgrace." {
+      
+      example sentence="O C�sar, what a wounding shame is this!" {
+        citation source="Shak."
+      }
+      
+      example sentence="Guides who are the shame of religion." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The parts which modesty requires to be covered; the private parts." {
+    }
   }
-
-  phrase key="Sham" {
-    definition "A painful sensation excited by a consciousness of guilt or impropriety, or of having done something which injures reputation, or of the exposure of that which nature or modesty prompts us to conceal. HIde, for shame, Romans, your grandsires' images, That blush at their degenerate progeny. --Dryden. Have you no modesty, no maiden shame? --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make ashamed; to excite in (a person) a comsciousness of guilt or impropriety, or of conduct derogatory to reputation; to put to shame." {
+      
+      example sentence="Were there but one righteous in the world, he would . . . shame the world, and not the world him." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="To cover with reproach or ignominy; to dishonor; to disgrace." {
+      
+      example sentence="And with foul cowardice his carcass shame." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To mock at; to deride." {
+      
+      example sentence="Ye have shamed the counsel of the poor." {
+        citation source="Ps. xiv. 6."
+      }
+    }
   }
-
-  phrase key="For shame!" {
-    definition "you should be ashamed; shame on you!"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To be ashamed; to feel shame." {
+      
+      example sentence="""
+I do shame
+ To think of what a noble strain you are.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To put to shame" {
-    definition "to cause to feel shame; to humiliate; to disgrace. --Ps. xl. 14. Shame \\Shame\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-    example "Let them be driven backward and put to shame that wish me evil."
-  }
-
-  phrase key="Shaming" {
-    definition "To make ashamed; to excite in (a person) a comsciousness of guilt or impropriety, or of conduct derogatory to reputation; to put to shame. Were there but one righteous in the world, he would . . . shame the world, and not the world him. --South"
-  }
-
 }

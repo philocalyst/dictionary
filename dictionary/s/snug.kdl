@@ -1,24 +1,35 @@
 dictionary-entry headword="Snug" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Snugger}; superl. {Snuggest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Close and warm; as, an infant lies snug" {
+  
+  etymology "[Prov. E. snug tight, handsome; cf. Icel. snöggr smooth, ODan. snög neat, Sw. snugg.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Close and warm; as, an infant lies snug." {
     }
-
-    sense definition="Close; concealed; not exposed to notice. Lie snug, and hear what critics say. --Swift" {
+    
+    sense definition="Close; concealed; not exposed to notice." {
+      
+      example sentence="Lie snug, and hear what critics say." {
+        citation source="Swift."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Compact, convenient, and comfortable; as, a snug farm, house, or property. Snug \\Snug\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Snugged"
+    
+    sense definition="Compact, convenient, and comfortable; as, a snug farm, house, or property." {
     }
-
   }
-
-  phrase key="Snugging" {
-    definition "To place snugly. --Goldsmith"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lie close; to snuggle; to snudge; – often with up, or together; as, a child snugs up to its mother." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To place snugly." {
+    }
+    
+    sense definition="To rub, as twine or rope, so as to make it smooth and improve the finish." {
+    }
+  }
 }

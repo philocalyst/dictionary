@@ -1,25 +1,24 @@
 dictionary-entry headword="Candid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Can*did" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="White. [Obs.] The box receives all black; but poured from thence, The stones came candid forth, the hue of innocence. --Dryden" {
-    }
-
-  }
-
+  
+  etymology "[F. candide (cf. It. candido), L. candidus white, fr. candēre to be of a glowing white; akin to accendĕre, incendĕre, to set on fire, Skr. chand to shine. Cf. Candle, Incense.]"
+  pronunciation respelling="(kăn′dĭd)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Free from undue bias; disposed to think and judge according to truth and justice, or without partiality or prejudice; fair; just; impartial; as, a candid opinion. --W. Irving" {
-      example "Candid and dispassionate men."
+    
+    sense definition="White." {
+      
+      example sentence="""
+The box receives all black; but poured from thence,
+ The stones came candid forth, the hue of innocence.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Open; frank; ingenuous; outspoken. Syn: Fair; open; ingenuous; impartial; just; frank; artless; unbiased; equitable. Usage: , , , , . A man is fair when he puts things on a just or equitable footing; he is candid when be looks impartially on both sides of a subject, doing justice especially to the motives and conduct of an opponent; he is open and frank when he declares his sentiments without reserve; he is ingenuous when he does this from a noble regard for truth. Fair dealing; candid investigation; an open temper; a frank disposition; an ingenuous answer or declaration" {
-      cross-reference type="related term" target="Candid"
-      cross-reference type="related term" target="Fair"
-      cross-reference type="related term" target="Open"
-      cross-reference type="related term" target="Frank"
-      cross-reference type="related term" target="Ingenuous"
+    
+    sense definition="Free from undue bias; disposed to think and judge according to truth and justice, or without partiality or prejudice; fair; just; impartial; as, a candid opinion." {
     }
-
+    
+    sense definition="Open; frank; ingenuous; outspoken." {
+    }
   }
-
 }

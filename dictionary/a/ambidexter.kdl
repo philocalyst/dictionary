@@ -1,19 +1,28 @@
 dictionary-entry headword="Ambidexter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Am`bi*dex\"ter" region="General American"
-
-  etymology "LL., fr. L. ambo both + dexter right, dextra (sc. manus) the right hand."
-
+  
+  etymology "[LL., fr. L. ambo both + dexter right, dextra (sc. manus) the right hand.]"
+  pronunciation respelling="Am′bi-dex′ter" language="en" script="Latn"
+  pronunciation respelling="Amˊbi-dex′ter" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A person who uses both hands with equal facility" {
+    
+    sense definition="Using both hands with equal ease." {
     }
-
-    sense definition="Hence: A double-dealer; one equally ready to act on either side in party disputes. The rest are hypocrites, ambidexters, so many turning pictures -- a lion on one side, a lamb on the other. --Burton" {
-    }
-
-    sense definition="A juror who takes money from both parties for giving his verdict. --Cowell. Ambidexter \\Am\"bi*dex\"ter\\, a. Using both hands with equal ease. --Smollett" {
-      label type="domain" value="Law"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A person who uses both hands with equal facility." {
+    }
+    
+    sense definition="A double-dealer; one equally ready to act on either side in party disputes." {
+      
+      example sentence="The rest are hypocrites, ambidexters, so many turning pictures – a lion on one side, a lamb on the other." {
+        citation source="Burton."
+      }
+    }
+    
+    sense definition="A juror who takes money from both parties for giving his verdict." {
+    }
+  }
 }

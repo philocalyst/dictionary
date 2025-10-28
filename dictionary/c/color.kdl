@@ -1,68 +1,91 @@
 dictionary-entry headword="Color" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Col\"or" region="General American"
-
-  etymology "Written also {colour}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A property depending on the relations of light to the eye, by which individual and specific differences in the hues and tints of objects are apprehended in vision; as, gay colors; sad colors, etc. Note: The sensation of color depends upon a peculiar function of the retina or optic nerve, in consequence of which rays of light produce different effects according to the length of their waves or undulations, waves of a certain length producing the sensation of red, shorter waves green, and those still shorter blue, etc. White, or ordinary, light consists of waves of various lengths so blended as to produce no effect of color, and the color of objects depends upon their power to absorb or reflect a greater or less proportion of the rays which fall upon them" {
-    }
-
-    sense definition="That which is used to give color; a paint; a pigment; as, oil colors or water colors" {
-    }
-
-    sense definition="That he should die is worthy policy; But yet we want a color for his death. --Shak" {
-    }
-
-    sense definition="A distinguishing badge, as a flag or similar symbol (usually in the plural); as, the colors or color of a ship or regiment; the colors of a race horse (that is, of the cap and jacket worn by the jockey). In the United States each regiment of infantry and artillery has two colors, one national and one regimental. --Farrow" {
-    }
-
-  }
-
+  
+  etymology "[OF. color, colur, colour, F. couleur, L. color; prob. akin to celare to conceal (the color taken as that which covers). See Helmet.]"
+  pronunciation respelling="(kŭl′ẽr)" language="en" script="Latn"
+  pronunciation respelling="Col′or " language="en" script="Latn"
+  pronunciation respelling="Col′or" language="en" script="Latn"
+  pronunciation respelling="Col′or" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Any hue distinguished from white or black" {
+    
+    sense definition="A property depending on the relations of light to the eye, by which individual and specific differences in the hues and tints of objects are apprehended in vision; as, gay colors; sad colors, etc." {
     }
-
-    sense definition="The hue or color characteristic of good health and spirits; ruddy complexion. Give color to my pale cheek. --Shak" {
+    
+    sense definition="Any hue distinguished from white or black." {
     }
-
-    sense definition="That which covers or hides the real character of anything; semblance; excuse; disguise; appearance. They had let down the boat into the sea, under color as though they would have cast anchors out of the foreship. --Acts xxvii" {
+    
+    sense definition="The hue or color characteristic of good health and spirits; ruddy complexion." {
+      
+      example sentence="Give color to my pale cheek." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Shade or variety of character; kind; species. Boys and women are for the most part cattle of this color. --Shak" {
+    
+    sense definition="That which is used to give color; a paint; a pigment; as, oil colors or water colors." {
     }
-
-    sense definition="An apparent right; as where the defendant in trespass gave to the plaintiff an appearance of title, by stating his title specially, thus removing the cause from the jury to the court. --Blackstone. Note: Color is express when it is averred in the pleading, and implied when it is implied in the pleading" {
-      label type="domain" value="Law"
+    
+    sense definition="That which covers or hides the real character of anything; semblance; excuse; disguise; appearance." {
+      
+      example sentence="They had let down the boat into the sea, under color as though they would have cast anchors out of the foreship." {
+        citation source="Acts xxvii. 30."
+      }
+      
+      example sentence="""
+That he should die is worthy policy;
+ But yet we want a color for his death.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Shade or variety of character; kind; species." {
+      
+      example sentence="Boys and women are for the most part cattle of this color." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A distinguishing badge, as a flag or similar symbol (usually in the plural); as, the colors or color of a ship or regiment; the colors of a race horse (that is, of the cap and jacket worn by the jockey)." {
+      
+      example sentence="In the United States each regiment of infantry and artillery has two colors, one national and one regimental." {
+        citation source="Farrow."
+      }
+    }
+    
+    sense definition="An apparent right; as where the defendant in trespass gave to the plaintiff an appearance of title, by stating his title specially, thus removing the cause from the jury to the court." {
+    }
   }
-
-  phrase key="Body color" {
-    definition "See under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To change or alter the hue or tint of, by dyeing, staining, painting, etc.; to dye; to tinge; to paint; to stain." {
+      
+      example sentence="The rays, to speak properly, are not colored; in them there is nothing else than a certain power and disposition to stir up a sensation of this or that color." {
+        citation source="Sir I. Newton."
+      }
+    }
+    
+    sense definition="To change or alter, as if by dyeing or painting; to give a false appearance to; usually, to give a specious appearance to; to cause to appear attractive; to make plausible; to palliate or excuse; as, the facts were colored by his prejudices." {
+      
+      example sentence="He colors the falsehood of Æneas by an express command from Jupiter to forsake the queen." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To hide." {
+      
+      example sentence="""
+That by his fellowship he color might
+ Both his estate and love from skill of any wight.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Color blindness" {
-    definition "total or partial inability to distinguish or recognize colors. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To acquire color; to turn red, especially in the face; to blush." {
+    }
   }
-
-  phrase key="Complementary color" {
-    definition "one of two colors so related to each other that when blended together they produce white light; -- so called because each color makes up to the other what it lacks to make it white. Artificial or pigment colors, when mixed, produce effects differing from those of the primary colors, in consequence of partial absorption"
-  }
-
-  phrase key="Of color" {
-    definition "(as persons, races, etc.), not of the white race; -- commonly meaning, esp. in the United States, of negro blood, pure or mixed"
-  }
-
-  phrase key="Primary colors" {
-    definition "those developed from the solar beam by the prism, viz., red, orange, yellow, green, blue, indigo, and violet, which are reduced by some authors to three, -- red, green, and violet-blue. These three are sometimes called"
-  }
-
-  phrase key="Subjective" {
-    definition "or , a false or spurious color seen in some instances, owing to the persistence of the luminous impression upon the retina, and a gradual change of its character, as where a wheel perfectly white, and with a circumference regularly subdivided, is made to revolve rapidly over a dark object, the teeth of the wheel appear to the eye of different shades of color varying with the rapidity of rotation. See , under . Color \\Col\"or\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Coloring" {
-    definition "To change or alter the hue or tint of, by dyeing, staining, painting, etc.; to dye; to tinge; to paint; to stain. The rays, to speak properly, are not colored; in them there is nothing else than a certain power and disposition to stir up a sensation of this or that color. --Sir I. Newton"
-  }
-
 }

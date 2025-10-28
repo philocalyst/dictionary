@@ -1,28 +1,47 @@
 dictionary-entry headword="Confusion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*fu\"sion" region="General American"
-
-  etymology "F. confusion, L. confusio."
-
+  
+  etymology "[F. confusion, L. confusio.]"
+  pronunciation respelling="Con-fu′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The state of being mixed or blended so as to produce indistinctness or error; indistinct combination; disorder; tumult. The confusion of thought to which the Aristotelians were liable. --Whewell. Moody beggars starving for a time Of pellmell havoc and confusion. --Shak" {
+    
+    sense definition="The state of being mixed or blended so as to produce indistinctness or error; indistinct combination; disorder; tumult." {
+      
+      example sentence="The confusion of thought to which the Aristotelians were liable." {
+        citation source="Whewell."
+      }
+      
+      example sentence="""
+Moody beggars starving for a time
+ Of pellmell havoc and confusion.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The state of being abashed or disconcerted; loss self-possession; perturbation; shame. Confusion dwelt in every face And fear in every heart. --Spectator" {
+    
+    sense definition="The state of being abashed or disconcerted; loss self-possession; perturbation; shame." {
+      
+      example sentence="""
+Confusion dwelt in every face
+ And fear in every heart.
+""" {
+        citation source="Spectator."
+      }
     }
-
-    sense definition="Overthrow; defeat; ruin. Ruin seize thee, ruthless king, Confusion on thy banners wait. --Gray" {
+    
+    sense definition="Overthrow; defeat; ruin." {
+      
+      example sentence="""
+Ruin seize thee, ruthless king,
+ Confusion on thy banners wait.
+""" {
+        citation source="Gray."
+      }
     }
-
+    
+    sense definition="One who confuses; a confounder." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="One who confuses; a confounder. [Obs.] --Chapmen" {
-    }
-
-  }
-
-  phrase key="Confusion of goods" {
-    definition "the intermixture of the goods of two or more persons, so that their respective portions can no longer be distinguished. --Blackstone. --Bouvier"
-  }
-
 }

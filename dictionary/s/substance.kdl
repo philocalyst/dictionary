@@ -1,32 +1,67 @@
 dictionary-entry headword="Substance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sub\"stance" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="interjection" {
-    sense definition="That which underlies all outward manifestations; substratum; the permanent subject or cause of phenomena, whether material or spiritual; that in which properties inhere; that which is real, in distinction from that which is apparent; the abiding part of any existence, in distinction from any accident; that which constitutes anything what it is; real or existing essence. These cooks, how they stamp, and strain, and grind, And turn substance into accident! --Chaucer. Heroic virtue did his actions guide, And he the substance, not the appearance, chose. --Dryden" {
-    }
-
-  }
-
+  
+  etymology "[F., fr. L. substantia, fr. substare to be under or present, to stand firm; sub under + stare to stand. See Stand.]"
+  pronunciation respelling="Sub′stance" language="en" script="Latn"
+  pronunciation respelling="Sub′stance" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The most important element in any existence; the characteristic and essential components of anything; the main part; essential import; purport. This edition is the same in substance with the Latin. --Bp. Burnet. It is insolent in words, in manner; but in substance it is not only insulting, but alarming. --Burke" {
+    
+    sense definition="That which underlies all outward manifestations; substratum; the permanent subject or cause of phenomena, whether material or spiritual; that in which properties inhere; that which is real, in distinction from that which is apparent; the abiding part of any existence, in distinction from any accident; that which constitutes anything what it is; real or existing essence." {
+      
+      example sentence="""
+These cooks, how they stamp, and strain, and grind,
+ And turn substance into accident!
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+Heroic virtue did his actions guide,
+ And he the substance, not the appearance, chose.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Material possessions; estate; property; resources. And there wasted his substance with riotous living. --Luke xv. 13. Thy substance, valued at the highest rate, Can not amount unto a hundred marks. --Shak. We are destroying many thousand lives, and exhausting our substance, but not for our own interest. --Swift" {
+    
+    sense definition="The most important element in any existence; the characteristic and essential components of anything; the main part; essential import; purport." {
+      
+      example sentence="This edition is the same in substance with the Latin." {
+        citation source="Bp. Burnet."
+      }
+      
+      example sentence="It is insolent in words, in manner; but in substance it is not only insulting, but alarming." {
+        citation source="Burke."
+      }
     }
-
-    sense definition="Same as , 2" {
-      label type="domain" value="Theol"
-      cross-reference type="related term" target="Hypostasis"
+    
+    sense definition="Body; matter; material of which a thing is made; hence, substantiality; solidity; firmness; as, the substance of which a garment is made; some textile fabrics have little substance." {
     }
-
+    
+    sense definition="Material possessions; estate; property; resources." {
+      
+      example sentence="And there wasted his substance with riotous living." {
+        citation source="Luke xv. 13."
+      }
+      
+      example sentence="""
+Thy substance, valued at the highest rate,
+ Can not amount unto a hundred marks.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="We are destroying many thousand lives, and exhausting our substance, but not for our own interest." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Same as Hypostasis, 2." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Body; matter; material of which a thing is made; hence, substantiality; solidity; firmness; as, the substance of which a garment is made; some textile fabrics have little substance" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To furnish or endow with substance; to supply property to; to make rich." {
     }
-
   }
-
 }

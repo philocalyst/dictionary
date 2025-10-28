@@ -1,21 +1,27 @@
 dictionary-entry headword="Trek" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Trek , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Trekked"
+  
+  etymology "[D. trekken. See Track, noun]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To draw or haul a load, as oxen." {
     }
-
+    
+    sense definition="To travel, esp. by ox wagon; to go from place to place; to migrate." {
+      
+      example sentence="One of the motives which induced the Boers of 1836 to trek out of the Colony." {
+        citation source="James Bryce."
+      }
+    }
   }
-
-  phrase key="Trekking" {
-    definition "] [D. trekken. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of trekking; a drawing or a traveling; a journey; a migration." {
+      
+      example sentence="To the north a trek was projected, and some years later was nearly carried out, for the occupation of the Mashonaland." {
+        citation source="James Bryce."
+      }
+    }
   }
-
-  phrase key="Track" {
-    definition "To draw or haul a load, as oxen"
-  }
-
-  phrase key="Great Trek" {
-    definition "the great emigration of Boers from Cape Colony which began in 1836, and resulted in the founding of the South African Republic and Orange Free State"
-  }
-
 }

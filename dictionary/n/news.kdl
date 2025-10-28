@@ -1,16 +1,29 @@
 dictionary-entry headword="News" language="en" script="Latn" is-multiword-expression=false {
-  etymology "From New; cf. F. nounelles. News ?s plural in form, but is commonly used with a singular verb."
-
-  part-of-speech pos="adjective" {
-    sense definition="A report of recent occurences; information of something that has lately taken place, or of something before unknown; fresh tindings; recent intelligence. Evil news rides post, while good news baits. --Milton" {
+  
+  etymology "[From New; cf. F. nounelles. News is plural in form, but is commonly used with a singular verb.]"
+  pronunciation respelling="(nūz)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A report of recent occurrences; information of something that has lately taken place, or of something before unknown; fresh tidings; recent intelligence." {
+      
+      example sentence="Evil news rides post, while good news baits." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Something strange or newly happened. It is no news for the weak and poor to be a prey to the strong and rich. --L'Estrange" {
+    
+    sense definition="Something strange or newly happened." {
+      
+      example sentence="It is no news for the weak and poor to be a prey to the strong and rich." {
+        citation source="L’Estrange."
+      }
     }
-
-    sense definition="A bearer of news; a courier; a newspaper. [Obs.] There cometh a news thither with his horse. --Pepys" {
+    
+    sense definition="A bearer of news; a courier; a newspaper." {
+      
+      example sentence="There cometh a news thither with his horse." {
+        citation source="Pepys."
+      }
     }
-
   }
-
 }

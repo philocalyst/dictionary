@@ -1,40 +1,38 @@
-dictionary-entry headword="Capital" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cap\"i*tal" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Capital , a. [F. capital, L. capitalis capital (in senses 1 & 2), fr. caput head. See , and cf" {
-      cross-reference type="related term" target="Chief"
+dictionary-entry headword="capital" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Cf. L. capitellum and capitulum, a small head, the head, top, or capital of a column, dim. of caput head; F. chapiteau, OF. capitel. See chief, and cf. cattle, chattel, chapiter, chapter.]"
+  pronunciation respelling="(kăp′ĭ-tal)" language="en" script="Latn"
+  pronunciation respelling="cap′i-tal " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The head or uppermost member of a column, pilaster, etc. It consists generally of three parts, abacus, bell (or vase), and necking. See these terms, and Column." {
     }
-
+    
+    sense definition="The seat of government; the chief city or town in a country; a metropolis." {
+    }
   }
-
-  phrase key="Capital" {
-    definition "Of or pertaining to the head. Needs must the Serpent now his capital bruise Expect with mortal pain. --Milton"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That portion of the produce of industry, which may be directly employed either to support human beings or to assist in production." {
+    }
+    
+    sense definition="Anything which can be used to increase one's power or influence." {
+      
+      example sentence="He tried to make capital out of his rival's discomfiture." {
+        citation source="London Times."
+      }
+    }
+    
+    sense definition="An imaginary line dividing a bastion, ravelin, or other work, into two equal parts." {
+    }
+    
+    sense definition="A chapter, or section, of a book." {
+      
+      example sentence="Holy St. Bernard hath said in the 59th capital." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  phrase key="Cattle" {
-    definition "The head or uppermost member of a column, pilaster, etc. It consists generally of three parts, abacus, bell (or vase), and necking. See these terms, and"
-  }
-
-  phrase key="Column" {
-    definition "The seat of government; the chief city or town in a country; a metropolis. --Macauly"
-    example "A busy and splendid capital"
-  }
-
-  phrase key="Active capital" {
-    definition "See under"
-  }
-
-  phrase key="Small capital" {
-    definition "a small capital letter. See under"
-  }
-
-  phrase key="Capital" {
-    definition "a"
-  }
-
-  phrase key="To live on one's capital" {
-    definition "to consume one's capital without producing or accumulating anything to replace it"
-  }
-
 }

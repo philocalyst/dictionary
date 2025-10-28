@@ -1,21 +1,39 @@
 dictionary-entry headword="Collective" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Col*lect\"ive" region="General American"
-
-  etymology "L. collectivus: cf. F. collectif."
-
+  
+  etymology "[L. collectivus: cf. F. collectif.]"
+  pronunciation respelling="Col-lect′ive" language="en" script="Latn"
+  pronunciation respelling="Col-lect′ive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Formed by gathering or collecting; gathered into a mass, sum, or body; congregated or aggregated; as, the" {
+    
+    sense definition="Formed by gathering or collecting; gathered into a mass, sum, or body; congregated or aggregated; as, the collective body of a nation." {
     }
-
+    
+    sense definition="Deducing consequences; reasoning; inferring." {
+    }
+    
+    sense definition="Expressing a collection or aggregate of individuals, by a singular form; as, a collective name or noun, like assembly, army, jury, etc." {
+    }
+    
+    sense definition="Tending to collect; forming a collection." {
+      
+      example sentence="""
+Local is his throne . . . to fix a point,
+ A central point, collective of his sons.
+""" {
+        citation source="Young."
+      }
+    }
+    
+    sense definition="Having plurality of origin or authority; as, in diplomacy, a note signed by the representatives of several governments is called a collective note." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="collective" {
-    definition "Deducing consequences; reasoning; inferring. --Sir T. Browne"
-    example "Critical and collective reason."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A collective noun or name." {
+    }
   }
-
-  phrase key="Collective fruit" {
-    definition "that which is formed from a mass of flowers, as the mulberry, pineapple, and the like; -- called also . --Gray"
-  }
-
 }

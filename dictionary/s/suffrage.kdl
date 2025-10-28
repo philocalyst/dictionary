@@ -1,25 +1,46 @@
 dictionary-entry headword="Suffrage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Suf\"frage" region="General American"
-
-  etymology "F., fr. L. suffragium; perhaps originally, a broken piece, a potsherd, used in voting, and fr. sub under + the root of frangere to break. See {Break}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A vote given in deciding a controverted question, or in the choice of a man for an office or trust; the formal expression of an opinion; assent; vote. I ask your voices and your suffrages. --Shak" {
-    }
-
-    sense definition="A short petition, as those after the creed in matins and evensong. (b) A prayer in general, as one offered for the faithful departed. --Shipley. I firmly believe that there is a purgatory, and that the souls therein detained are helped by the suffrages of the faithful. --Creed of Pope Pius IV" {
-      label type="domain" value="Eccl"
-    }
-
-    sense definition="Aid; assistance. [A Latinism] [Obs.] Suffrage \\Suf\"frage\\, v. t. To vote for; to elect. [Obs.] --Milton" {
-    }
-
-  }
-
+  
+  etymology "[F., fr. L. suffragium; perhaps originally, a broken piece, a potsherd, used in voting, and fr. sub under + the root of frangere to break. See Break.]"
+  pronunciation respelling="Suf′frage" language="en" script="Latn"
+  pronunciation respelling="Suf′frage" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Testimony; attestation; witness; approval. Lactantius and St. Austin confirm by their suffrage the observation made by heathen writers. --Atterbury. Every miracle is the suffrage of Heaven to the truth of a doctrine. --South" {
+    
+    sense definition="A vote given in deciding a controverted question, or in the choice of a man for an office or trust; the formal expression of an opinion; assent; vote." {
+      
+      example sentence="I ask your voices and your suffrages." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Testimony; attestation; witness; approval." {
+      
+      example sentence="Lactantius and St. Austin confirm by their suffrage the observation made by heathen writers." {
+        citation source="Atterbury."
+      }
+      
+      example sentence="Every miracle is the suffrage of Heaven to the truth of a doctrine." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="A short petition, as those after the creed in matins and evensong." {
+    }
+    
+    sense definition="A prayer in general, as one offered for the faithful departed." {
+      
+      example sentence="I firmly believe that there is a purgatory, and that the souls therein detained are helped by the suffrages of the faithful." {
+        citation source="Creed of Pope Pius IV."
+      }
+    }
+    
+    sense definition="Aid; assistance." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To vote for; to elect." {
+    }
+  }
 }

@@ -1,22 +1,45 @@
 dictionary-entry headword="Reasonable" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rea\"son*a*ble" region="General American"
-
-  etymology "OE. resonable, F. raisonnable, fr. L. rationabilis. See {Reason}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="Having the faculty of reason; endued with reason; rational; as, a reasonable being" {
-    }
-
-    sense definition="Not excessive or immoderate; within due limits; proper; as, a reasonable demand, amount, price. Let . . . all things be thought upon That may, with reasonable swiftness, add More feathers to you wings. --Shak. Syn: Rational; just; honest; equitable; fair; suitable; moderate; tolerable. See . Reasonable \\Rea\"son*a*ble\\, adv. Reasonable; tolerably. [Obs.] I have a reasonable good ear in music. --Shak" {
-      cross-reference type="related term" target="Rational"
-    }
-
-  }
-
+  
+  etymology "[OE. resonable, F. raisonnable, fr. L. rationabilis. See Reason, noun]"
+  pronunciation respelling="(rē′z’n-ȧ-b’l)" language="en" script="Latn"
+  pronunciation respelling="Rea′son-a-ble " language="en" script="Latn"
+  pronunciation respelling="Rea′son-a-ble" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Governed by reason; being under influence of reason; thinking, speaking or acting rationally, or according to the dictates of reason; agreeable to reason; just; rational; as, the measure must satisfy all reasonable men. By indubitable certainty, I mean that which doth not admit of any reasonable cause of doubting. --Bp. Wilkins. Men have no right to what is not reasonable. --Burke" {
+    
+    sense definition="Having the faculty of reason; endued with reason; rational; as, a reasonable being." {
     }
-
+    
+    sense definition="Governed by reason; being under the influence of reason; thinking, speaking or acting rationally, or according to the dictates of reason; agreeable to reason; just; rational; as, the measure must satisfy all reasonable men." {
+      
+      example sentence="By indubitable certainty, I mean that which doth not admit of any reasonable cause of doubting." {
+        citation source="Bp. Wilkins."
+      }
+      
+      example sentence="Men have no right to what is not reasonable." {
+        citation source="Burke."
+      }
+    }
+    
+    sense definition="Not excessive or immoderate; within due limits; proper; as, a reasonable demand, amount, price." {
+      
+      example sentence="""
+Let . . . all things be thought upon
+ That may, with reasonable swiftness, add
+ More feathers to our wings.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Reasonably; tolerably." {
+      
+      example sentence="I have a reasonable good ear in music." {
+        citation source="Shak."
+      }
+    }
+  }
 }

@@ -1,17 +1,49 @@
 dictionary-entry headword="Quiver" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Quiv\"er" region="General American"
-
-  etymology "Akin to AS. cwiferlice anxiously; cf. OD. kuiven, kuiveren. Cf. {Quaver}."
-
+  
+  etymology "[Akin to AS. cwiferlice anxiously; cf. OD. kuiven, kuiveren. Cf. Quaver.]"
+  pronunciation respelling="(kwĭv′ẽr)" language="en" script="Latn"
+  pronunciation respelling="(kwĭv′ẽrd)" language="en" script="Latn"
+  pronunciation respelling="Quiv′er " language="en" script="Latn"
+  pronunciation respelling="Quiv′er" language="en" script="Latn"
+  pronunciation respelling="Quiv′er" language="en" script="Latn"
+  pronunciation respelling="Quiv′er" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Quiver , a. Nimble; active. [Obs.] --Shak. Quiver \\Quiv\"er\\, v. i. [imp. & p. p. ; p. pr. & vb. n. .] [Cf. .] To shake or move with slight and tremulous motion; to tremble; to quake; to shudder; to shiver. The green leaves quiver with the cooling wind. --Shak. And left the limbs still quivering on the ground. --Addison. Quiver \\Quiv\"er\\, n. The act or state of quivering; a tremor. Quiver \\Quiv\"er\\, n. [OF. cuivre, cuevre, coivre, LL. cucurum, fr. OHG. chohh[=a]ri quiver, receptacle, G. k[\"o]cher quiver; akin to AS. color, cocur, cocer, D. koker. Cf. a high shoe.] A case or sheath for arrows to be carried on the person. Reside him hung his bow And quiver, with three-bolted thunder stored. --Milton" {
-      example "A little quiver fellow."
-      cross-reference type="related term" target="Quivered"
-      cross-reference type="related term" target="Quivering"
-      cross-reference type="related term" target="Quaver"
-      cross-reference type="related term" target="Cocker"
+    
+    sense definition="Nimble; active." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shake or move with slight and tremulous motion; to tremble; to quake; to shudder; to shiver." {
+      
+      example sentence="The green leaves quiver with the cooling wind." {
+        citation source="Shak."
+      }
+      
+      example sentence="And left the limbs still quivering on the ground." {
+        citation source="Addison."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act or state of quivering; a tremor." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A case or sheath for arrows to be carried on the person." {
+      
+      example sentence="""
+Beside him hung his bow
+ And quiver, with three-bolted thunder stored.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

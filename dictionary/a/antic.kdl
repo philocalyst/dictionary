@@ -1,48 +1,74 @@
 dictionary-entry headword="Antic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="An\"tic" region="General American"
-
-  etymology "The same word as antique; cf. It. antico ancient. See {Antique}."
-
-  part-of-speech pos="noun" {
-    sense definition="Old; antique. (Zo[\"o]l.) --Phaer" {
-      example "Lords of antic fame."
-    }
-
-    sense definition="Made in imitation of antiquity; as, the antique style of Thomson's" {
-      example "Castle of Indolence."
-    }
-
-    sense definition="Odd; fantastic. Syn: Ancient; antiquated; obsolete; antic; old-fashioned; old. See" {
-      cross-reference type="related term" target="Ancient"
-    }
-
-  }
-
+  
+  etymology "[The same word as antique; cf. It. antico ancient. See Antique.]"
+  pronunciation respelling="(ăn′tĭk)" language="en" script="Latn"
+  pronunciation respelling="An′tic " language="en" script="Latn"
+  pronunciation respelling="An′tic" language="en" script="Latn"
+  pronunciation respelling="An′tic" language="en" script="Latn"
+  pronunciation respelling="An′tic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Odd; fantastic; fanciful; grotesque; ludicrous. The antic postures of a merry-andrew. --Addison. The Saxons . . . worshiped many idols, barbarous in name, some monstrous, all antic for shape. --Fuller. Antic \\An\"tic\\, n" {
+    
+    sense definition="Old; antique." {
     }
-
-    sense definition="A buffoon or merry-andrew; one that practices odd gesticulations; the Fool of the old play" {
+    
+    sense definition="Odd; fantastic; fanciful; grotesque; ludicrous." {
+      
+      example sentence="The antic postures of a merry-andrew." {
+        citation source="Addison."
+      }
+      
+      example sentence="The Saxons . . . worshiped many idols, barbarous in name, some monstrous, all antic for shape." {
+        citation source="Fuller."
+      }
     }
-
-    sense definition="An odd imagery, device, or tracery; a fantastic figure. Woven with antics and wild imagery. --Spenser" {
-    }
-
-    sense definition="A grotesque trick; a piece of buffoonery; a caper. And fraught with antics as the Indian bird That writhes and chatters in her wiry cage. --Wordsworth" {
-    }
-
-    sense definition="A grotesque representation. [Obs.]" {
-      label type="domain" value="Arch"
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="An antimask. [Obs. or R.] Performed by knights and ladies of his court In nature of an antic. --Ford. Antic \\An\"tic\\, v. t. [imp. & p. p. , .] To make appear like a buffoon. [Obs.] --Shak. Antic \\An\"tic\\, v. i. To perform antics" {
-      cross-reference type="related term" target="Anticked"
-      cross-reference type="related term" target="Antickt"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A buffoon or merry-andrew; one that practices odd gesticulations; the Fool of the old play." {
     }
-
+    
+    sense definition="An odd imagery, device, or tracery; a fantastic figure." {
+      
+      example sentence="Woven with antics and wild imagery." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A grotesque trick; a piece of buffoonery; a caper." {
+      
+      example sentence="""
+And fraught with antics as the Indian bird
+ That writhes and chatters in her wiry cage.
+""" {
+        citation source="Wordsworth."
+      }
+    }
+    
+    sense definition="A grotesque representation." {
+    }
+    
+    sense definition="An antimask." {
+      
+      example sentence="""
+Performed by knights and ladies of his court
+ In nature of an antic.
+""" {
+        citation source="Ford."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make appear like a buffoon." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To perform antics." {
+    }
+  }
 }

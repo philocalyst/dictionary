@@ -1,17 +1,50 @@
 dictionary-entry headword="Worry" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wor\"ry" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Worry , v. i. To feel or express undue care and anxiety; to manifest disquietude or pain; to be fretful; to chafe; as, the child worries; the horse worries. Worry \\Wor\"ry\\, n.; pl. . A state of undue solicitude; a state of disturbance from care and anxiety; vexation; anxiety; fret; as, to be in a worry. --Sir T. Browne. Worry \\Wor\"ry\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      example "The whir and worry of spindle and of loom."
-      cross-reference type="related term" target="Worries"
-      cross-reference type="related term" target="Worried"
+  
+  etymology "[OE. worowen, wirien, to strangle, AS. wyrgan in āwyrgan; akin to D. worgen, wurgen, to strangle, OHG. wurgen, G. würgen, Lith. verszti, and perhaps to E. wring.]"
+  pronunciation respelling="Wor′ry" language="en" script="Latn"
+  pronunciation respelling="Wor′ry" language="en" script="Latn"
+  pronunciation respelling="Wor′ry" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To harass by pursuit and barking; to attack repeatedly; also, to tear or mangle with the teeth." {
+      
+      example sentence="""
+A hellhound that doth hunt us all to death;
+ That dog that had his teeth before his eyes,
+ To worry lambs and lap their gentle blood.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To harass or beset with importunity, or with care an anxiety; to vex; to annoy; to torment; to tease; to fret; to trouble; to plague." {
+      
+      example sentence="""
+Let them rail,
+ And worry one another at their pleasure.
+""" {
+        citation source="Rowe."
+      }
+      
+      example sentence="Worry him out till he gives consent." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To harass with labor; to fatigue." {
+    }
   }
-
-  phrase key="Worrying" {
-    definition "To harass by pursuit and barking; to attack repeatedly; also, to tear or mangle with the teeth. A hellhound that doth hunt us all to death; That dog that had his teeth before his eyes, To worry lambs and lap their gentle blood. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To feel or express undue care and anxiety; to manifest disquietude or pain; to be fretful; to chafe; as, the child worries; the horse worries." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A state of undue solicitude; a state of disturbance from care and anxiety; vexation; anxiety; fret; as, to be in a worry." {
+    }
+  }
 }

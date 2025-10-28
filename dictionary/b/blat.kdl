@@ -1,8 +1,18 @@
 dictionary-entry headword="Blat" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Blat , v. i. To cry, as a calf or sheep; to bleat; to make a senseless noise; to talk inconsiderately. Blat \\Blat\\, v. t. To utter inconsiderately. [Low] If I have anything on my mind, I have to blat it right out. --W. D. Howells" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To cry, as a calf or sheep; to bleat; to make a senseless noise; to talk inconsiderately." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter inconsiderately." {
+      
+      example sentence="If I have anything on my mind, I have to blat it right out." {
+        citation source="W. D. Howells."
+      }
+    }
+  }
 }

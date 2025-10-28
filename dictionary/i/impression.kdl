@@ -1,45 +1,75 @@
 dictionary-entry headword="Impression" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*pres\"sion" region="General American"
-
-  etymology "F. impression, L. impressio."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of impressing, or the state of being impressed; the communication of a stamp, mold, style, or character, by external force or by influence" {
-    }
-
-    sense definition="The pressure of the type on the paper, or the result of such pressure, as regards its appearance; as, a heavy impression; a clear, or a poor, impression; also, a single copy as the result of printing, or the whole edition printed at a given time. Ten impressions which his books have had. --Dryden" {
-      label type="domain" value="Print"
-    }
-
-    sense definition="A print on paper from a wood block, metal plate, or the like" {
-      label type="domain" value="Engraving"
-    }
-
-  }
-
+  
+  etymology "[F. impression, L. impressio.]"
+  pronunciation respelling="Im-pres′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is impressed; stamp; mark; indentation; sensible result of an influence exerted from without. The stamp and clear impression of good sense. --Cowper. To shelter us from impressions of weather, we must spin, we must weave, we must build. --Barrow" {
+    
+    sense definition="The act of impressing, or the state of being impressed; the communication of a stamp, mold, style, or character, by external force or by influence." {
     }
-
-    sense definition="That which impresses, or exercises an effect, action, or agency; appearance; phenomenon. [Obs.] Portentous blaze of comets and impressions in the air. --Milton. A fiery impression falling from out of Heaven. --Holland" {
+    
+    sense definition="That which is impressed; stamp; mark; indentation; sensible result of an influence exerted from without." {
+      
+      example sentence="The stamp and clear impression of good sense." {
+        citation source="Cowper."
+      }
+      
+      example sentence="To shelter us from impressions of weather, we must spin, we must weave, we must build." {
+        citation source="Barrow."
+      }
     }
-
-    sense definition="Influence or effect on the senses or the intellect hence, interest, concern. --Reid. His words impression left. --Milton. Such terrible impression made the dream. --Shak. I have a father's dear impression, And wish, before I fall into my grave, That I might see her married. --Ford" {
+    
+    sense definition="That which impresses, or exercises an effect, action, or agency; appearance; phenomenon." {
+      
+      example sentence="Portentous blaze of comets and impressions in the air." {
+        citation source="Milton."
+      }
+      
+      example sentence="A fiery impression falling from out of Heaven." {
+        citation source="Holland."
+      }
     }
-
-    sense definition="An indistinct notion, remembrance, or belief" {
+    
+    sense definition="Influence or effect on the senses or the intellect hence, interest, concern." {
+      
+      example sentence="His words impression left." {
+        citation source="Milton."
+      }
+      
+      example sentence="Such terrible impression made the dream." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+I have a father’s dear impression,
+ And wish, before I fall into my grave,
+ That I might see her married.
+""" {
+        citation source="Ford."
+      }
     }
-
-    sense definition="Impressiveness; emphasis of delivery. Which must be read with an impression. --Milton" {
+    
+    sense definition="An indistinct notion, remembrance, or belief." {
     }
-
-    sense definition="In painting, the first coat of color, as the priming in house painting and the like. [R.]" {
+    
+    sense definition="Impressiveness; emphasis of delivery." {
+      
+      example sentence="Which must be read with an impression." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="The pressure of the type on the paper, or the result of such pressure, as regards its appearance; as, a heavy impression; a clear, or a poor, impression; also, a single copy as the result of printing, or the whole edition printed at a given time; as, a copy from the fifth impression." {
+      
+      example sentence="Ten impressions which his books have had." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="In painting, the first coat of color, as the priming in house painting and the like." {
+    }
+    
+    sense definition="A print on paper from a wood block, metal plate, or the like." {
+    }
   }
-
-  phrase key="Proof impression" {
-    definition "one of the early impressions taken from an engraving, before the plate or block is worn"
-  }
-
 }

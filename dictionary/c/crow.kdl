@@ -1,53 +1,63 @@
 dictionary-entry headword="Crow" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Crow (kr?), v. i. [imp. (kr?) or (kr?d); p. p. ( (kr?n), Obs.); p. pr. & vb. n" {
-      cross-reference type="related term" target="Crew"
-      cross-reference type="related term" target="Crowed"
-      cross-reference type="related term" target="Crowed"
-      cross-reference type="related term" target="Crown"
+  
+  etymology "[AS. crāwan; akin to D. kraijen, G. krähen, cf. Lith. groti to croak. √24. Cf. Crake.]"
+  pronunciation respelling="(krō)" language="en" script="Latn"
+  pronunciation respelling="(krṳ)" language="en" script="Latn"
+  pronunciation respelling="(krōd)" language="en" script="Latn"
+  pronunciation respelling="(krōn)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To make the shrill sound characteristic of a cock, either in joy, gayety, or defiance." {
+      
+      example sentence="The morning cock crew loud." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To shout in exultation or defiance; to brag." {
+    }
+    
+    sense definition="To utter a sound expressive of joy or pleasure." {
+      
+      example sentence="""
+The sweetest little maid,
+ That ever crowed for kisses.
+""" {
+        citation source="Tennyson."
+      }
+      
+      example sentence="Sennacherib crowing over poor Jerusalem." {
+        citation source="Bp. Hall."
+      }
+    }
   }
-
-  phrase key="Crowing" {
-    definition "To make the shrill sound characteristic of a cock, either in joy, gayety, or defiance. --Bayron. The morning cock crew loud. --Shak"
-    example "The cock had crown."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A bird, usually black, of the genus Corvus, having a strong conical beak, with projecting bristles. It has a harsh, croaking note. See Caw." {
+    }
+    
+    sense definition="A bar of iron with a beak, crook, or claw; a bar of iron used as a lever; a crowbar." {
+      
+      example sentence="""
+Get me an iron crow, and bring it straight
+ Unto my cell.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To crow over" {
-    definition "(Zo[\"o]l.) A bird, usually black, of the genus , having a strong conical beak, with projecting bristles. It has a harsh, croaking note. See . Note: The common crow of Europe, or carrion crow, is . The common American crow is . See , and Illustr., under"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="The mesentery of a beast; – so called by butchers." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Carrion crow" {
-    definition "See under"
-  }
-
-  phrase key="Crow blackbird" {
-    definition "an American bird (); -- called also"
-  }
-
-  phrase key="Crow pheasant" {
-    definition "an Indian cuckoo; the common coucal. It is believed by the natives to give omens. See"
-  }
-
-  phrase key="Crow shrike" {
-    definition "any bird of the genera"
-  }
-
-  phrase key="Gymnorhina" {
-    definition "or , mostly from Australia"
-  }
-
-  phrase key="Red-legged crow" {
-    definition "See"
-  }
-
-  phrase key="As the crow flies" {
-    definition "in a direct line"
-  }
-
-  phrase key="To pick a crow" {
-    definition "to state and adjust a difference or grievance (with any one). Crows \\Crows\\ (kr?z), n. pl.; sing. . A tribe of Indians of the Dakota stock, living in Montana; -- also called"
-  }
-
 }

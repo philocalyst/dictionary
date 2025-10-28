@@ -1,22 +1,19 @@
 dictionary-entry headword="Powerful" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pow\"er*ful" region="General American"
-
+  pronunciation respelling="Pow′er-ful" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Full of power; capable of producing great effects of any kind; potent; mighty; efficacious; intense; as, a powerful man or beast; a powerful engine; a powerful argument; a powerful light; a powerful vessel. The powerful grace that lies In herbs, plants, stones, and their true qualities. --Shak" {
+    
+    sense definition="Full of power; capable of producing great effects of any kind; potent; mighty; efficacious; intense; as, a powerful man or beast; a powerful engine; a powerful argument; a powerful light; a powerful vessel." {
+      
+      example sentence="""
+The powerful grace that lies
+ In herbs, plants, stones, and their true qualities.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="adverb" {
-    sense definition="Large; capacious; -- said of veins of ore. Syn: Mighty; strong; potent; forcible; efficacious; energetic; intense. -- , adv. --" {
-      label type="domain" value="Mining"
-      cross-reference type="related term" target="Pow\"er*ful*ly"
+    
+    sense definition="Large; capacious; – said of veins of ore." {
     }
-
   }
-
-  phrase key="Pow\"er*ful*ness" {
-    definition "n"
-  }
-
 }

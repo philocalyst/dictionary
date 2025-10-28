@@ -1,24 +1,32 @@
 dictionary-entry headword="Phantom" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Phan\"tom" region="General American"
-
-  etymology "OE. fantome, fantosme, fantesme, OF. fant[^o"
-
-  part-of-speech pos="adjective" {
-    sense definition="Phantom , a. Being, or of the nature of, a phantom. Phantom isles are floating in the skies. --B. Taylor. Phantom \\Phan\"tom\\, n. me, fr. L. phantasma, Gr. ?, fr. ? to show. See" {
+  
+  etymology "[OE. fantome, fantosme, fantesme, OF. fantôme, fr. L. phantasma, Gr. φάντασμα, fr. φαίνειν to show. See Fancy, and cf. Phaëton, Phantasm, Phase.]"
+  pronunciation respelling="Phan′tom" language="en" script="Latn"
+  pronunciation respelling="Phan′tom" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which has only an apparent existence; an apparition; a specter; a phantasm; a sprite; an airy spirit; an ideal image." {
+      
+      example sentence="Strange phantoms rising as the mists arise." {
+        citation source="Pope."
+      }
+      
+      example sentence="She was a phantom of delight." {
+        citation source="Wordsworth."
+      }
+      
+      label type="domain" value="Med."
     }
-
   }
-
-  phrase key="Fancy" {
-    definition "and cf. , , .] That which has only an apparent existence; an apparition; a specter; a phantasm; a sprite; an airy spirit; an ideal image. Strange phantoms rising as the mists arise. --Pope. She was a phantom of delight. --Wordsworth"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Being, or of the nature of, a phantom." {
+      
+      example sentence="Phantom isles are floating in the skies." {
+        citation source="B. Taylor."
+      }
+    }
   }
-
-  phrase key="Phantom ship" {
-    definition "See , under"
-  }
-
-  phrase key="Phantom tumor" {
-    definition "a swelling, especially of the abdomen, due to muscular spasm, accumulation of flatus, etc., simulating an actual tumor in appearance, but disappearing upon the administration of an ansthetic"
-  }
-
 }

@@ -1,11 +1,38 @@
 dictionary-entry headword="Bruise" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To injure, as by a blow or collision, without laceration; to contuse; as, to bruise one's finger with a hammer; to bruise the bark of a tree with a stone; to bruise an apple by letting it fall" {
+  
+  etymology "[OE. brusen, brisen, brosen, bresen, AS. br�san or fr. OF. bruiser, bruisier, bruser, to break, shiver, perh. from OHG. brochisōn. Cf. Break, transitive verb]"
+  pronunciation respelling="(brṳz)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To injure, as by a blow or collision, without laceration; to contuse; as, to bruise one’s finger with a hammer; to bruise the bark of a tree with a stone; to bruise an apple by letting it fall." {
     }
-
-    sense definition="To break; as in a mortar; to bray, as minerals, roots, etc.; to crush. Nor bruise her flowerets with the armed hoofs. --Shak. Syn: To pulverize; bray; triturate; pound; contuse. Bruise \\Bruise\\, v. i. To fight with the fists; to box. Bruising was considered a fine, manly, old English custom. --Thackeray. Bruise \\Bruise\\, n. An injury to the flesh of animals, or to plants, fruit, etc., with a blunt or heavy instrument, or by collision with some other body; a contusion; as, a bruise on the head; bruises on fruit. From the sole of the foot even unto the head there is no soundness in it; but wounds, and bruises. --Isa. i. 6" {
+    
+    sense definition="To break; as in a mortar; to bray, as minerals, roots, etc.; to crush." {
+      
+      example sentence="Nor bruise her flowerets with the armed hoofs." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fight with the fists; to box." {
+      
+      example sentence="Bruising was considered a fine, manly, old English custom." {
+        citation source="Thackeray."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An injury to the flesh of animals, or to plants, fruit, etc., with a blunt or heavy instrument, or by collision with some other body; a contusion; as, a bruise on the head; bruises on fruit." {
+      
+      example sentence="From the sole of the foot even unto the head there is no soundness in it; but wounds, and bruises." {
+        citation source="Isa. i. 6."
+      }
+    }
+  }
 }

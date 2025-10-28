@@ -1,21 +1,25 @@
 dictionary-entry headword="Prescription" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pre*scrip\"tion" region="General American"
-
-  etymology "L. usucapere, usucaptum, to acquire by long use; usu (ablative of usus use) + capere to take: cf. usucapio usucaption."
-
+  
+  etymology "[F. prescription, L. praescriptio, an inscription, preface, precept, demurrer, prescription (in sense 3), fr. praescribere. See Prescribe.]"
+  pronunciation respelling="(prē̍-skrĭp′shŭn)" language="en" script="Latn"
+  pronunciation respelling="Pre-scrip′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Prescription , n. [F. prescription, L. praescriptio, an inscription, preface, precept, demurrer, prescription (in sense 3), fr. praescribere. See" {
+    
+    sense definition="The act of prescribing, directing, or dictating; direction; precept; also, that which is prescribed." {
     }
-
-    sense definition="Usucaption (?; 277), n. The acquisition of the title or right to property by the uninterrupted possession of it for a certain term prescribed by law; -- the same as in common law" {
-      label type="domain" value="Roman Law"
-      cross-reference type="related term" target="prescription"
+    
+    sense definition="A direction of a remedy or of remedies for a disease, and the manner of using them; a medical recipe; also, a prescribed remedy." {
     }
-
+    
+    sense definition="a written order from a physician for a medication, which allows a patient to legally obtain medication which is required by law to be dispensed only on authorization from a physician or other qualified medical practitioner." {
+    }
+    
+    sense definition="A prescribing for title; the claim of title to a thing by virtue of immemorial use and enjoyment; the right or title acquired by possession had during the time and in the manner fixed by law." {
+      
+      example sentence="That profound reverence for law and prescription which has long been characteristic of Englishmen." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Prescribe" {
-    definition "The act of prescribing, directing, or dictating; direction; precept; also, that which is prescribed"
-  }
-
 }

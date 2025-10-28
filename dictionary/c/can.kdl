@@ -1,27 +1,85 @@
 dictionary-entry headword="Can" language="en" script="Latn" is-multiword-expression=false {
-  etymology "The transitive use is obsolete."
-
-  part-of-speech pos="verb" {
-    sense definition="Can , v. t. & i. Note: [imp. .] [OE. cunnen, cannen (1st sing. pres. I can), to know, know how, be able, AS. cunnan, 1st sing. pres. ic cann or can, pl. cunnon, 1st sing. imp. c[=u][eth]e (for cun[eth]e); p. p. c[=u][eth] (for cun[eth]); akin to OS. Kunnan, D. Kunnen, OHG. chunnan, G. k[\"o]nnen, Icel. kunna, Goth. Kunnan, and E. ken to know. The present tense I can (AS. ic cann) was originally a preterit, meaning I have known or Learned, and hence I know, know how. [root]45. See , ; cf" {
-      cross-reference type="related term" target="Could"
-      cross-reference type="related term" target="Ken"
-      cross-reference type="related term" target="Know"
-      cross-reference type="related term" target="Con"
+  
+  etymology "[OE. & AS. canne; akin to D. Kan, G. Kanne, OHG. channa, Sw. Kanna, Dan. kande.]"
+  pronunciation respelling="(kăn)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  
+  part-of-speech pos="unknown" {
+    
+    sense definition="an obs. form of began, imp. & p. p. of Begin, sometimes used in old poetry. [See Gan.]" {
+      
+      example sentence="With gentle words he can faile gree." {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="Cunning" {
-    definition "To know; to understand. I can rimes of Rodin Hood. --Piers Plowman. I can no Latin, quod she. --Piers Plowman. Let the priest in surplice white, That defunctive music can. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A drinking cup; a vessel for holding liquids." {
+      
+      example sentence="""
+Fill the cup and fill can,
+ Have a rouse before the morn.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="A vessel or case of tinned iron or of sheet metal, of various forms, but usually cylindrical; as, a can of tomatoes; an oil can; a milk can." {
+    }
   }
-
-  phrase key="Canning" {
-    definition "] To preserve by putting in sealed cans --W. D. Howells"
-    example "Canned meats"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To preserve by putting in sealed cans" {
+    }
   }
-
-  phrase key="Canned goods" {
-    definition "a general name for fruit, vegetables, meat, or fish, preserved in hermetically sealed cans"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To know; to understand." {
+      
+      example sentence="I can rimes of Robin Hood." {
+        citation source="Piers Plowman."
+      }
+      
+      example sentence="I can no Latin, quod she." {
+        citation source="Piers Plowman."
+      }
+      
+      example sentence="""
+Let the priest in surplice white,
+ That defunctive music can.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To be able to do; to have power or influence." {
+      
+      example sentence="The will of Him who all things can." {
+        citation source="Milton."
+      }
+      
+      example sentence="For what, alas, can these my single arms?" {
+        citation source="Shak."
+      }
+      
+      example sentence="Mæcænas and Agrippa, who can most with Cæsar." {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="To be able; – followed by an infinitive without to; as, I can go, but do not wish to." {
+      
+      example sentence="Yet he could not but acknowledge to himself that there was something calculated to impress awe, . . . in the sudden appearances and vanishings . . . of the masque" {
+        citation source="De Quincey."
+      }
+      
+      example sentence="Tom felt that this was a rebuff for him, and could not but understand it as a left-handed hit at his employer." {
+        citation source="Dickens."
+      }
+    }
   }
-
 }

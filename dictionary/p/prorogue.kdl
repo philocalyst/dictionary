@@ -1,22 +1,29 @@
 dictionary-entry headword="Prorogue" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pro*rogue\"" region="General American"
-
-  etymology "imp. & p. p. {Prorogued}; p. pr. & vb. n. {Proroguing}."
-
-  part-of-speech pos="noun" {
-    sense definition="To protract; to prolong; to extend. [Obs.] He prorogued his government. --Dryden" {
+  
+  etymology "[F. proroger, L. prorogare, prorogatum; pro forward + rogare to ask, to ask one for his opinion or vote, or about a law. See Rogation.]"
+  pronunciation respelling="Pro-rogue′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To protract; to prolong; to extend." {
+      
+      example sentence="He prorogued his government." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To defer; to delay; to postpone; as, to proroguedeath; to prorogue a marriage." {
+    }
+    
+    sense definition="To end the session of a parliament by an order of the sovereign, thus deferring its business." {
+      
+      example sentence="Parliament was prorogued to [meet at] Westminster." {
+        citation source="Bp. Hall."
+      }
+      
+      example sentence="The Parliament was again prorogued to a distant day." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To defer; to delay; to postpone; as, to proroguedeath; to prorogue a marriage. --Shak" {
-    }
-
-    sense definition="To end the session of a parliament by an order of the sovereign, thus deferring its business. Parliament was prorogued to [meet at] Westminster. --Bp. Hall. The Parliament was again prorogued to a distant day. --Macaulay. Syn: To adjourn; postpone; defer. See" {
-      cross-reference type="related term" target="Adjourn"
-    }
-
-  }
-
 }

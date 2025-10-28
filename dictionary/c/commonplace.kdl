@@ -1,17 +1,37 @@
 dictionary-entry headword="Commonplace" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"mon*place`" region="General American"
-
+  pronunciation respelling="Com′mon-placeˊ" language="en" script="Latn"
+  pronunciation respelling="Com′mon-placeˊ" language="en" script="Latn"
+  pronunciation respelling="Com′mon-placeˊ" language="en" script="Latn"
+  pronunciation respelling="Com′mon-placeˊ" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="An idea or expression wanting originality or interest; a trite or customary remark; a platitude" {
+    
+    sense definition="Common; ordinary; trite; as, a commonplace person, or observation." {
     }
-
-    sense definition="A memorandum; something to be frequently consulted or referred to. Whatever, in my reading, occurs concerning this our fellow creature, I do never fail to set it down by way of commonplace. --Swift" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An idea or expression wanting originality or interest; a trite or customary remark; a platitude." {
     }
-
+    
+    sense definition="A memorandum; something to be frequently consulted or referred to." {
+      
+      example sentence="Whatever, in my reading, occurs concerning this our fellow creature, I do never fail to set it down by way of commonplace." {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="Commonplace book" {
-    definition "a book in which records are made of things to be remembered. Commonplace \\Com\"mon*place`\\, v. i. To utter commonplaces; to indulge in platitudes. --Bacon"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To enter in a commonplace book, or to reduce to general heads." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To utter commonplaces; to indulge in platitudes." {
+    }
+  }
 }

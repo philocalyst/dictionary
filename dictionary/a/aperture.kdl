@@ -1,22 +1,26 @@
 dictionary-entry headword="Aperture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ap\"er*ture" region="General American"
-
-  etymology "L. apertura, fr. aperire. See {Aperient}."
-
+  
+  etymology "[L. apertura, fr. aperire. See Aperient.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Ap′er-ture " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of opening. [Obs.]" {
+    
+    sense definition="The act of opening." {
     }
-
+    
+    sense definition="An opening; an open space; a gap, cleft, or chasm; a passage perforated; a hole; as, an aperture in a wall." {
+      
+      example sentence="An aperture between the mountains." {
+        citation source="Gilpin."
+      }
+      
+      example sentence="The back aperture of the nostrils." {
+        citation source="Owen."
+      }
+    }
+    
+    sense definition="The diameter of the exposed part of the object glass of a telescope or other optical instrument; as, a telescope of four-inch aperture." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="An opening; an open space; a gap, cleft, or chasm; a passage perforated; a hole; as, an aperture in a wall. An aperture between the mountains. --Gilpin. The back aperture of the nostrils. --Owen" {
-    }
-
-    sense definition="The diameter of the exposed part of the object glass of a telescope or other optical instrument; as, a telescope of four-inch aperture. Note: The aperture of microscopes is often expressed in degrees, called also the angular aperture, which signifies the angular breadth of the pencil of light which the instrument transmits from the object or point viewed; as, a microscope of 100[deg] aperture" {
-      label type="domain" value="Opt"
-    }
-
-  }
-
 }

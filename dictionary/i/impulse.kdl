@@ -1,14 +1,35 @@
 dictionary-entry headword="Impulse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im\"pulse" region="General American"
-
+  
+  etymology "[L. impulsus, fr. impellere. See Impel.]"
+  pronunciation respelling="Im′pulse" language="en" script="Latn"
+  pronunciation respelling="Im-pulse′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Impulse , n. [L. impulsus, fr. impellere. See" {
+    
+    sense definition="The act of impelling, or driving onward with sudden force; impulsion; especially, force so communicated as to produced motion suddenly, or immediately." {
+      
+      example sentence="All spontaneous animal motion is performed by mechanical impulse." {
+        citation source="S. Clarke."
+      }
     }
-
+    
+    sense definition="The effect of an impelling force; motion produced by a sudden or momentary force." {
+    }
+    
+    sense definition="The action of a force during a very small interval of time; the effect of such action; as, the impulse of a sudden blow upon a hard elastic body." {
+    }
+    
+    sense definition="A mental force which simply and directly urges to action; hasty inclination; sudden motive; momentary or transient influence of appetite or passion; propension; incitement; as, a man of good impulses; passion often gives a violent impulse to the will; to buy something on impulse." {
+      
+      example sentence="These were my natural impulses for the undertaking." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Impel" {
-    definition "The act of impelling, or driving onward with sudden force; impulsion; especially, force so communicated as to produced motion suddenly, or immediately. All spontaneous animal motion is performed by mechanical impulse. --S. Clarke"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To impel; to incite." {
+    }
   }
-
 }

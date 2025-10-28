@@ -1,30 +1,27 @@
 dictionary-entry headword="Messenger" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mes\"sen*ger" region="General American"
-
-  etymology "OE. messager, OF. messagier, F. messager. See {Message}."
-
-  part-of-speech pos="adjective" {
-    sense definition="One who bears a message; the bearer of a verbal or written communication, notice, or invitation, from one person to another, or to a public body; specifically, an office servant who bears messages" {
-    }
-
-    sense definition="A hawser passed round the capstan, and having its two ends lashed together to form an endless rope or chain; -- formerly used for heaving in the cable" {
-      label type="domain" value="Nautical"
-    }
-
-    sense definition="A person appointed to perform certain ministerial duties under bankrupt and insolvent laws, such as to take charge og the estate of the bankrupt or insolvent. --Bouvier. Tomlins. Syn: Carrier; intelligencer; courier; harbinger; forerunner; precursor; herald" {
-      label type="domain" value="Law"
-    }
-
-  }
-
+  
+  etymology "[OE. messager, OF. messagier, F. messager. See Message.]"
+  pronunciation respelling="Mes′sen-ger" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One who, or that which, foreshows, or foretells. Yon gray lines That fret the clouds are messengers of day. --Shak" {
+    
+    sense definition="One who bears a message; the bearer of a verbal or written communication, notice, or invitation, from one person to another, or to a public body; specifically, an office servant who bears messages." {
     }
-
+    
+    sense definition="One who, or that which, foreshows, or foretells." {
+      
+      example sentence="""
+Yon gray lines
+ That fret the clouds are messengers of day.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A hawser passed round the capstan, and having its two ends lashed together to form an endless rope or chain; – formerly used for heaving in the cable." {
+    }
+    
+    sense definition="A person appointed to perform certain ministerial duties under bankrupt and insolvent laws, such as to take charge of the estate of the bankrupt or insolvent." {
+    }
   }
-
-  phrase key="Messenger bird" {
-    definition "the secretary bird, from its swiftness"
-  }
-
 }

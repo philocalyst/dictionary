@@ -1,14 +1,27 @@
 dictionary-entry headword="Neap" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. {Neb}, {Nape}."
-
+  
+  etymology "[Cf. Neb, Nape.]"
+  pronunciation respelling="(nēp)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Neap , n. The tongue or pole of a cart or other vehicle drawn by two animals. [U.S.] Neap \\Neap\\, a. [As. n[=e]pfl[=o]d neap flood; cf. hnipian to bend, incline.] Low" {
+    
+    sense definition="The tongue or pole of a cart or other vehicle drawn by two animals." {
     }
-
   }
-
-  phrase key="Neap tides" {
-    definition "the lowest tides of the lunar month, which occur in the second and fourth quarters of the moon; -- opposed to . Neap \\Neap\\, n. A neap tide. High springs and dead neaps. --Harkwill"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Low." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A neap tide." {
+      
+      example sentence="High springs and dead neaps." {
+        citation source="Harkwill."
+      }
+    }
+  }
 }

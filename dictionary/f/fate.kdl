@@ -1,20 +1,60 @@
 dictionary-entry headword="Fate" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. fatum a prophetic declaration, oracle, what is ordained by the gods, destiny, fate, fr. fari to speak: cf. OF. fat. See Fame, Fable, Ban, and cf. 1st Fay, Fairy.]"
+  pronunciation respelling="(fāt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fate , n. [L. fatum a prophetic declaration, oracle, what is ordained by the gods, destiny, fate, fr. fari to speak: cf. OF. fat. See , , , and cf. 1st" {
-      cross-reference type="related term" target="Fame"
-      cross-reference type="related term" target="Fable"
-      cross-reference type="related term" target="Ban"
-      cross-reference type="related term" target="Fay"
+    
+    sense definition="A fixed decree by which the order of things is prescribed; the immutable law of the universe; inevitable necessity; the force by which all existence is determined and conditioned." {
+      
+      example sentence="""
+Necessity and chance
+ Approach not me; and what I will is fate.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Beyond and above the Olympian gods lay the silent, brooding, everlasting fate of which victim and tyrant were alike the instruments." {
+        citation source="Froude."
+      }
     }
-
+    
+    sense definition="Appointed lot; allotted life; arranged or predetermined event; destiny; especially, the final lot; doom; ruin; death." {
+      
+      example sentence="""
+The great, th’important day, big with the fate
+ Of Cato and of Rome.
+""" {
+        citation source="Addison."
+      }
+      
+      example sentence="""
+Our wills and fates do so contrary run
+ That our devices still are overthrown.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+The whizzing arrow sings,
+ And bears thy fate, Antinous, on its wings.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="The element of chance in the affairs of life; the unforeseen and unestimated conitions considered as a force shaping events; fortune; esp., opposing circumstances against which it is useless to struggle; as, fate was, or the fates were, against him." {
+      
+      example sentence="A brave man struggling in the storms of fate." {
+        citation source="Pope."
+      }
+      
+      example sentence="Sometimes an hour of Fate's serenest weather strikes through our changeful sky its coming beams." {
+        citation source="B. Taylor."
+      }
+    }
+    
+    sense definition="The three goddesses, Clotho, Lachesis, and Atropos, sometimes called the Destinies, or Parcæwho were supposed to determine the course of human life. They are represented, one as holding the distaff, a second as spinning, and the third as cutting off the thread." {
+    }
   }
-
-  phrase key="Fairy" {
-    definition "A fixed decree by which the order of things is prescribed; the immutable law of the universe; inevitable necessity; the force by which all existence is determined and conditioned. Necessity and chance Approach not me; and what I will is fate. --Milton. Beyond and above the Olympian gods lay the silent, brooding, everlasting fate of which victim and tyrant were alike the instruments. --Froude"
-  }
-
-  phrase key="Destinies" {
-    definition "or who were supposed to determine the course of human life. They are represented, one as holding the distaff, a second as spinning, and the third as cutting off the thread. Note: Among all nations it has been common to speak of fate or destiny as a power superior to gods and men -- swaying all things irresistibly. This may be called the fate of poets and mythologists. Philosophical fate is the sum of the laws of the universe, the product of eternal intelligence and the blind properties of matter. Theological fate represents Deity as above the laws of nature, and ordaining all things according to his will -- the expression of that will being the law. --Krauth-Fleming. Syn: Destiny; lot; doom; fortune; chance"
-  }
-
 }

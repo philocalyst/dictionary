@@ -1,19 +1,26 @@
 dictionary-entry headword="Depositary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*pos\"i*ta*ry" region="General American"
-
-  etymology "L. depositarius, fr. deponere. See {Deposit}."
-
-  part-of-speech pos="adjective" {
-    sense definition="One with whom anything is lodged in the trust; one who receives a deposit; -- the correlative of depositor. I . . . made you my guardians, my depositaries. --Shak. The depositaries of power, who are mere delegates of the people. --J. S. Mill" {
+  
+  etymology "[L. depositarius, fr. deponere. See Deposit.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="De-pos′i-ta-ry" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One with whom anything is lodged in the trust; one who receives a deposit; – the correlative of depositor." {
+      
+      example sentence="I . . . made you my guardians, my depositaries." {
+        citation source="Shak."
+      }
+      
+      example sentence="The depositaries of power, who are mere delegates of the people." {
+        citation source="J. S. Mill."
+      }
     }
-
-    sense definition="A storehouse; a depository. --Bp. Hurd" {
+    
+    sense definition="A storehouse; a depository." {
     }
-
-    sense definition="One to whom goods are bailed, to be kept for the bailor without a recompense. --Kent" {
-      label type="domain" value="Law"
+    
+    sense definition="One to whom goods are bailed, to be kept for the bailor without a recompense." {
     }
-
   }
-
 }

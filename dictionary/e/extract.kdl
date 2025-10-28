@@ -1,50 +1,57 @@
 dictionary-entry headword="Extract" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"tract`" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[L. extractus, p. p. of extrahere to extract; ex out + trahere to draw. See Trace, and cf. Estreat.]"
+  pronunciation respelling="Ex-tract′" language="en" script="Latn"
+  pronunciation respelling="Ex′tractˊ" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To draw out or forth; to pull out; to remove forcibly from a fixed position, as by traction or suction, etc.; as, to extract a tooth from its socket, a stump from the earth, a splinter from the finger." {
+      
+      example sentence="""
+The bee
+ Sits on the bloom extracting liquid sweet.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To take by selection; to choose out; to cite or quote, as a passage from a book." {
+      
+      example sentence="I have extracted out of that pamphlet a few notorious falsehoods." {
+        citation source="Swift."
+      }
+      
+      label type="domain" value="Math."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="That which is extracted or drawn out" {
+    
+    sense definition="That which is extracted or drawn out." {
     }
-
-    sense definition="Extraction; descent. [Obs.] --South" {
+    
+    sense definition="A portion of a book or document, separately transcribed; a citation; a quotation." {
     }
-
+    
+    sense definition="A decoction, solution, or infusion made by dissolving out from any substance that which gives it its essential and characteristic virtue; essence; as, extract of beef; extract of dandelion; also, any substance so extracted, and characteristic of that from which it is obtained; as, quinine is the most important extract of Peruvian bark." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A portion of a book or document, separately transcribed; a citation; a quotation" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A peculiar principle once erroneously supposed to form the basis of all vegetable extracts; – called also the extractive principle." {
     }
-
-    sense definition="A decoction, solution, or infusion made by drawing out from any substance that which gives it its essential and characteristic virtue; essence; as, extract of beef; extract of dandelion; also, any substance so extracted, and characteristic of that from which it is obtained; as, quinine is the most important extract of Peruvian bark" {
+    
+    sense definition="Extraction; descent." {
     }
-
-    sense definition="A solid preparation obtained by evaporating a solution of a drug, etc., or the fresh juice of a plant; -- distinguished from an abstract. See , n., 4" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Abstract"
+    
+    sense definition="A draught or copy of writing; certified copy of the proceedings in an action and the judgement therein, with an order for execution." {
+      
+      label type="domain" value="Med."
     }
-
-    sense definition="A peculiar principle once erroneously supposed to form the basis of all vegetable extracts; -- called also the" {
-      label type="domain" value="Old Chem"
-      cross-reference type="related term" target="extractive principle"
-    }
-
-    sense definition="A draught or copy of writing; certified copy of the proceedings in an action and the judgement therein, with an order for execution. --Tomlins" {
-      label type="domain" value="Scots Law"
-    }
-
   }
-
-  phrase key="Fluid extract" {
-    definition "a concentrated liquid preparation, containing a definite proportion of the active principles of a medicinal substance. At present a fluid gram of extract should represent a gram of the crude drug. Extract \\Ex*tract\"\\, v. t. [L. extractus, p. p. of extrahere to extract; ex out + trahere to draw. See , and cf"
-  }
-
-  phrase key="Estreat" {
-    definition "To draw out or forth; to pull out; to remove forcibly from a fixed position, as by traction or suction, etc.; as, to extract a tooth from its socket, a stump from the earth, a splinter from the finger. The bee Sits on the bloom extracting liquid sweet. --Milton"
-  }
-
-  phrase key="To extract the root" {
-    definition "to ascertain the root of a number or quantity"
-  }
-
 }

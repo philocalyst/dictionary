@@ -1,33 +1,64 @@
 dictionary-entry headword="Bench" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Bench , v. i. To sit on a seat of justice. --Shak. Bench \\Bench\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Benched"
+  
+  etymology "[OE. bench, benk, AS. benc; akin to Sw. bänk, Dan bænk, Icel. bekkr, OS., D., & G. bank. Cf. Bank, Beach.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A long seat, differing from a stool in its greater length." {
+      
+      example sentence="Mossy benches supplied the place of chairs." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="A long table at which mechanics and other work; as, a carpenter’s bench." {
+    }
+    
+    sense definition="The seat where judges sit in court." {
+      
+      example sentence="To pluck down justice from your awful bench." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The persons who sit as judges; the court; as, the opinion of the full bench. See King's Bench." {
+    }
+    
+    sense definition="A collection or group of dogs exhibited to the public; – so named because the animals are usually placed on benches or raised platforms." {
+    }
+    
+    sense definition="A conformation like a bench; a long stretch of flat ground, or a kind of natural terrace, near a lake or river." {
+      
+      label type="domain" value="Leveling"
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Benching" {
-    definition "To furnish with benches. 'T was benched with turf. --Dryden. Stately theaters benched crescentwise. --Tennyson"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish with benches." {
+      
+      example sentence="'T was benched with turf." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Stately theaters benched crescentwise." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To place on a bench or seat of honor." {
+      
+      example sentence="Whom I . . . have benched and reared to worship." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Bench mark" {
-    definition "one of a number of marks along a line of survey, affixed to permanent objects, to show where leveling staffs were placed"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sit on a seat of justice." {
+    }
   }
-
-  phrase key="Bench of bishops" {
-    definition "the whole body of English prelates assembled in council"
-  }
-
-  phrase key="Bench plane" {
-    definition "any plane used by carpenters and joiners for working a flat surface, as jack planes, long planes"
-  }
-
-  phrase key="Bench show" {
-    definition "an exhibition of dogs"
-  }
-
-  phrase key="Bench table" {
-    definition "a projecting course at the base of a building, or round a pillar, sufficient to form a seat"
-  }
-
 }

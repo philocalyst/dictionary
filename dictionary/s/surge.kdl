@@ -1,24 +1,49 @@
 dictionary-entry headword="Surge" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. surgere, surrectum, to raise, to rise; sub under + regere to direct: cf. OF. surgeon, sourgeon, fountain. See Regent, and cf. Insurrection, Sortie, Source.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Surge , n. [L. surgere, surrectum, to raise, to rise; sub under + regere to direct: cf. OF. surgeon, sourgeon, fountain. See , and cf" {
-      cross-reference type="related term" target="Regent"
-      cross-reference type="related term" target="Insurrection"
-      cross-reference type="related term" target="Sortie"
+    
+    sense definition="A spring; a fountain." {
     }
-
+    
+    sense definition="A large wave or billow; a great, rolling swell of water, produced generally by a high wind." {
+      
+      example sentence="He that doubteth is like the surge of the sea driven by the wind and tossed." {
+        citation source="James i. 6 (Rev. Ver.)"
+      }
+      
+      example sentence="""
+He flies aloft, and, with impetuous roar,
+ Pursues the foaming surges to the shore.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="The motion of, or produced by, a great wave." {
+    }
+    
+    sense definition="The tapered part of a windlass barrel or a capstan, upon which the cable surges, or slips." {
+    }
   }
-
-  phrase key="Source" {
-    definition "A spring; a fountain. --Ld. Berners"
-    example "Divers surges and springs of water."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To swell; to rise hifg and roll." {
+      
+      example sentence="The surging waters like a mountain rise." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To slip along a windlass." {
+    }
   }
-
-  phrase key="Surging" {
-    definition "] [Cf. F. surgir to cast anchor, to land. Cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To let go or slacken suddenly, as a rope; as, to surge a hawser or messenger; also, to slacken the rope about (a capstan)." {
+    }
   }
-
-  phrase key="Surge" {
-    definition "n.] To let go or slacken suddenly, as a rope; as, to surge a hawser or messenger; also, to slacken the rope about (a capstan)"
-  }
-
 }

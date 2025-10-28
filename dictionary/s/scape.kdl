@@ -1,42 +1,55 @@
 dictionary-entry headword="Scape" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Scaped}; p. pr. & vb. n. {Scaping}."
-
-  part-of-speech pos="interjection" {
-    sense definition="An escape. [Obs.] I spake of most disastrous chances, . . . Of hairbreadth scapes in the imminent, deadly breach. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[L. scapus shaft, stem, stalk; cf. Gr. � a staff: cf. F. scape. Cf. Scepter.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Means of escape; evasion. [Obs.] --Donne" {
+    
+    sense definition="A peduncle rising from the ground or from a subterranean stem, as in the stemless violets, the bloodroot, and the like." {
     }
-
-    sense definition="Loose act of vice or lewdness. [Obs.] --Shak. Scape \\Scape\\, n. [L. scapus shaft, stem, stalk; cf. Gr. ? a staff: cf. F. scape. Cf. .]" {
-      cross-reference type="related term" target="Scepter"
+    
+    sense definition="The long basal joint of the antennae of an insect." {
     }
-
-    sense definition="(Zo[\"o]l.) The long basal joint of the antenn[ae] of an insect" {
+    
+    sense definition="The shaft of a column." {
     }
-
-    sense definition="Apophyge , n. The small hollow curvature given to the top or bottom of the shaft of a column where it expands to meet the edge of the fillet; -- called also the . --Parker" {
-      label type="domain" value="Arch"
-      cross-reference type="related term" target="scape"
+    
+    sense definition="The apophyge of a shaft." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A freak; a slip; a fault; an escapade. [Obs.] Not pardoning so much as the scapes of error and ignorance. --Milton" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To escape." {
+      
+      example sentence="Out of this prison help that we may scape." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="A peduncle rising from the ground or from a subterranean stem, as in the stemless violets, the bloodroot, and the like" {
-      label type="domain" value="Botany"
-    }
-
-    sense definition="The shaft of a column. (b) The apophyge of a shaft" {
-      label type="domain" value="Arch"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An escape." {
+      
+      example sentence="""
+I spake of most disastrous chances, . . .
+ Of hairbreadth scapes in the imminent, deadly breach.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Means of escape; evasion." {
+    }
+    
+    sense definition="A freak; a slip; a fault; an escapade." {
+      
+      example sentence="Not pardoning so much as the scapes of error and ignorance." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Loose act of vice or lewdness." {
+    }
+  }
 }

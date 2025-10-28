@@ -1,16 +1,31 @@
 dictionary-entry headword="Cockney" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cock\"ney" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Cockney , a. Of or relating to, or like, cockneys. Cockney \\Cock\"ney\\ (kk\"n[y^]), n.; pl. (-n[i^]z). [OE. cocknay, cokenay, a spoiled child, effeminate person, an egg; prob. orig. a cock's egg, a small imperfect egg; OE. cok cock + nay, neye, for ey egg (cf. ), AS. [ae]g. See 1st" {
-      cross-reference type="related term" target="Cockneys"
-      cross-reference type="related term" target="Newt"
+  
+  etymology "[OE. cocknay, cokenay, a spoiled child, effeminate person, an egg; prob. orig. a cock’s egg, a small imperfect egg; OE. cok cock + nay, neye, for ey egg (cf. Newt), AS. æg. See 1st Cock, Egg, noun]"
+  pronunciation respelling="(kŏk′ny̆)" language="en" script="Latn"
+  pronunciation respelling="(-nĭz)" language="en" script="Latn"
+  pronunciation respelling="Cock′ney " language="en" script="Latn"
+  pronunciation respelling="Cock′ney" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An effeminate person; a spoilt child." {
+      
+      example sentence="This great lubber, the world, will prove a cockney." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A native or resident of the city of London, especially one living in the East End district; – sometimes used contemptuously." {
+      
+      example sentence="A cockney in a rural village was stared at as much as if he had entered a kraal of Hottentots." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Cock" {
-    definition "An effeminate person; a spoilt child. ``A young heir or cockney, that is his mother's darling.'' --Nash (1592). This great lubber, the world, will prove a cockney. --Shak"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or relating to, or like, cockneys." {
+    }
   }
-
 }

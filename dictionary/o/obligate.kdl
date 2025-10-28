@@ -1,17 +1,25 @@
 dictionary-entry headword="Obligate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ob\"li*gate" region="General American"
-
-  etymology "imp. & p. p. {Obligated}; p. pr. & vb. n. {Obligating}."
-
-  part-of-speech pos="verb" {
-    sense definition="Obligate , v. t. [L. obligatus, p. p. of obligare. See" {
+  
+  etymology "[L. obligatus, p. p. of obligare. See Oblige.]"
+  pronunciation respelling="Ob′li-gate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring or place under obligation, moral or legal; to hold by a constraining motive." {
+      
+      example sentence="""
+That’s your true plan – to obligate
+ The present ministers of state.
+""" {
+        citation source="Churchill."
+      }
     }
-
+    
+    sense definition="To bind or firmly hold to an act; to compel; to constrain; to bind to any act of duty or courtesy by a formal pledge." {
+      
+      example sentence="That they may not incline or be obligated to any vile or lowly occupations." {
+        citation source="Landor."
+      }
+    }
   }
-
-  phrase key="Oblige" {
-    definition "To bring or place under obligation, moral or legal; to hold by a constraining motive. --Proudfit. That's your true plan -- to obligate The present ministers of state. --Churchill"
-    example "Obligated by a sense of duty."
-  }
-
 }

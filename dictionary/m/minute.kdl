@@ -1,46 +1,74 @@
 dictionary-entry headword="Minute" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mi*nute\"" region="General American"
-
-  etymology "L. minutus, p. p. of minuere to lessen. See {Minish}, {Minor}, and cf. {Menu}, {Minuet}."
-
+  
+  etymology "[LL. minuta a small portion, small coin, fr. L. minutus small: cf. F. minute. See 4th Minute.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="(mī-nūt′ or mĭ-nūt′)" language="en" script="Latn"
+  pronunciation respelling="Min′ute " language="en" script="Latn"
+  pronunciation respelling="Min′ute" language="en" script="Latn"
+  pronunciation respelling="Min′ute" language="en" script="Latn"
+  pronunciation respelling="Mi-nute′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Very small; little; tiny; fine; slight; slender; inconsiderable. --Milton" {
-      example "Minute drops."
+    
+    sense definition="The sixtieth part of an hour; sixty seconds. (Abbrev. m. or min.; as, 4 h. 30 m.)" {
+      
+      example sentence="Four minutes, that is to say, minutes of an hour." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="The sixtieth part of a degree; sixty seconds (Marked thus (´); as, 10° 20´)." {
+    }
+    
+    sense definition="A nautical or a geographic mile." {
+    }
+    
+    sense definition="A coin; a half farthing." {
+    }
+    
+    sense definition="A very small part of anything, or anything very small; a jot; a tittle." {
+      
+      example sentence="Minutes and circumstances of his passion." {
+        citation source="Jer. Taylor."
+      }
+    }
+    
+    sense definition="A point of time; a moment." {
+      
+      example sentence="I go this minute to attend the king." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="The memorandum; a record; a note to preserve the memory of anything; as, to take minutes of a contract; to take minutes of a conversation or debate; to read the minutes of the last meeting." {
+    }
+    
+    sense definition="A fixed part of a module. See Module." {
+    }
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="Attentive to small things; paying attention to details; critical; particular; precise; as, a minute observer; minute observation. Syn: Little; diminutive; fine; critical; exact; circumstantial; particular; detailed. Usage: , , . A circumstantial account embraces all the leading events; a particular account includes each event and movement, though of but little importance; a minute account goes further still, and omits nothing as to person, time, place, adjuncts, etc. Minute \\Min\"ute\\, a. Of or pertaining to a minute or minutes; occurring at or marking successive minutes" {
-      cross-reference type="related term" target="Minute"
-      cross-reference type="related term" target="Circumstantial"
-      cross-reference type="related term" target="Particular"
+    
+    sense definition="Of or pertaining to a minute or minutes; occurring at or marking successive minutes." {
     }
-
   }
-
-  phrase key="Minute bell" {
-    definition "a bell tolled at intervals of a minute, as to give notice of a death or a funeral"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set down a short sketch or note of; to jot down; to make a minute or a brief summary of." {
+      
+      example sentence="The Empress of Russia, with her own hand, minuted an edict for universal tolerance." {
+        citation source="Bancroft."
+      }
+    }
   }
-
-  phrase key="Minute book" {
-    definition "a book in which written minutes are entered"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Very small; little; tiny; fine; slight; slender; inconsiderable; as, minute details." {
+    }
+    
+    sense definition="Attentive to small things; paying attention to details; critical; particular; precise; as, a minute observer; minute observation." {
+    }
   }
-
-  phrase key="Minute glass" {
-    definition "a glass measuring a minute or minutes by the running of sand"
-  }
-
-  phrase key="Minute gun" {
-    definition "a discharge of a cannon repeated every minute as a sign of distress or mourning"
-  }
-
-  phrase key="Minute hand" {
-    definition "The sixtieth part of an hour; sixty seconds. (Abbrev. m.; as, 4 h. 30 m.) Four minutes, that is to say, minutes of an hour. --Chaucer"
-  }
-
-  phrase key="Minuting" {
-    definition "] To set down a short sketch or note of; to jot down; to make a minute or a brief summary of. The Empress of Russia, with her own hand, minuted an edict for universal tolerance. --Bancroft"
-  }
-
 }

@@ -1,46 +1,52 @@
 dictionary-entry headword="Noble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="No\"ble" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A person of rank above a commoner; a nobleman; a peer" {
+  
+  etymology "[F. noble, fr. L. nobilis that can be or is known, well known, famous, highborn, noble, fr. noscere to know. See know.]"
+  pronunciation respelling="No′ble" language="en" script="Latn"
+  pronunciation respelling="No′ble" language="en" script="Latn"
+  pronunciation respelling="No′ble" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Possessing eminence, elevation, dignity, etc.; above whatever is low, mean, degrading, or dishonorable; magnanimous; as, a noble nature or action; a noble heart." {
+      
+      example sentence="""
+Statues, with winding ivy crowned, belong
+ To nobler poets for a nobler song.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="An English money of account, and, formerly, a gold coin, of the value of 6 s. 8 d. sterling, or about $1.61" {
+    
+    sense definition="Grand; stately; magnificent; splendid; as, a noble edifice." {
     }
-
-    sense definition="A European fish; the lyrie. Noble \\No\"ble\\, v. t. To make noble; to ennoble. [Obs.] Thou nobledest so far forth our nature. --Chaucer. Noble \\No\"ble\\, a. [Compar. ; superl. .] [F. noble, fr. L. nobilis that can be or is known, well known, famous, highborn, noble, fr. noscere to know. See .]" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="Nobler"
-      cross-reference type="related term" target="Noblest"
-      cross-reference type="related term" target="know"
+    
+    sense definition="Of exalted rank; of or pertaining to the nobility; distinguished from the masses by birth, station, or title; highborn; as, noble blood; a noble personage." {
+      
+      label type="domain" value="Chem."
+      
+      label type="domain" value="Chem."
     }
-
-    sense definition="Possessing eminence, elevation, dignity, etc.; above whatever is low, mean, degrading, or dishonorable; magnanimous; as, a noble nature or action; a noble heart. Statues, with winding ivy crowned, belong To nobler poets for a nobler song. --Dryden" {
-    }
-
-    sense definition="Grand; stately; magnificent; splendid; as, a noble edifice" {
-    }
-
-    sense definition="Of exalted rank; of or pertaining to the nobility; distinguished from the masses by birth, station, or title; highborn; as, noble blood; a noble personage. Note: Noble is used in the formation of self-explaining compounds; as, noble-born, noble-hearted, noble-minded" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Lyrie (l\"r[i^]), n. [Icel. hl[=y]ri a sort of fish.] (Zo[\"o]l.) A European fish (), having the body covered with bony plates, and having three spines projecting in front of the nose; -- called also" {
-      cross-reference type="related term" target="Peristethus cataphractum"
-      cross-reference type="related term" target="noble"
-      cross-reference type="related term" target="pluck"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A person of rank above a commoner; a nobleman; a peer." {
     }
-
+    
+    sense definition="An English money of account, and, formerly, a gold coin, of the value of 6 s. 8 d. sterling, or about $1.61 (in 1913)." {
+    }
+    
+    sense definition="A European fish; the lyrie." {
+    }
   }
-
-  phrase key="Noble metals" {
-    definition "silver, gold, and platinum; -- so called from their freedom from oxidation and permanence in air. Copper, mercury, aluminium, palladium, rhodium, iridium, and osmium are sometimes included. Syn: Honorable; worthy; dignified; elevated; exalted; superior; sublime; great; eminent; illustrious; renowned; stately; splendid; magnificent; grand; magnanimous; generous; liberal; free"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make noble; to ennoble." {
+      
+      example sentence="Thou nobledest so far forth our nature." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="pogge" {
-    definition "and"
-  }
-
 }

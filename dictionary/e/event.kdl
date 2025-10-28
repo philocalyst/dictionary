@@ -1,26 +1,36 @@
 dictionary-entry headword="Event" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*vent\"" region="General American"
-
-  etymology "L. eventus, fr. evenire to happen, come out; e out + venire to come. See {Come}."
-
+  
+  etymology "[L. eventus, fr. evenire to happen, come out; e out + venire to come. See Come.]"
+  pronunciation respelling="E-vent′" language="en" script="Latn"
+  pronunciation respelling="E-vent′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which comes, arrives, or happens; that which falls out; any incident, good or bad. --Macaulay. To watch quietly the course of events. --Jowett (Thucyd. ) There is one event to the righteous, and to the wicked. --Eccl. ix. 2" {
-      example "The events of his early years."
+    
+    sense definition="That which comes, arrives, or happens; that which falls out; any incident, good or bad." {
+      
+      example sentence="To watch quietly the course of events." {
+        citation source="Jowett (Thucyd. )"
+      }
+      
+      example sentence="There is one event to the righteous, and to the wicked." {
+        citation source="Eccl. ix. 2."
+      }
     }
-
-    sense definition="An affair in hand; business; enterprise. [Obs.] --Shak" {
-      example "Leave we him to his events."
+    
+    sense definition="An affair in hand; business; enterprise." {
     }
-
-    sense definition="The consequence of anything; the issue; conclusion; result; that in which an action, operation, or series of operations, terminates. Dark doubts between the promise and event. --Young. Syn: Incident; occurrence; adventure; issue; result; termination; consequence; conclusion. Usage: , , , . An event denotes that which arises from a preceding state of things. Hence we speak or watching the event; of tracing the progress of events. An occurrence has no reference to any antecedents, but simply marks that which meets us in our progress through life, as if by chance, or in the course of divine providence. The things which thus meet us, if important, are usually connected with antecedents; and hence event is the leading term. In the it is said, etc. Here, occurrences would be out of place. An incident is that which falls into a state of things to which is does not primarily belong; as, the incidents of a journey. The term is usually applied to things of secondary importance. A circumstance is one of the things surrounding us in our path of life. These may differ greatly in importance; but they are always outsiders, which operate upon us from without, exerting greater or less influence according to their intrinsic importance. A person giving an account of a campaign might dwell on the leading events which it produced; might mention some of its striking occurrences; might allude to some remarkable incidents which attended it; and might give the details of the favorable or adverse circumstances which marked its progress. Event \\E*vent\"\\, v. t. [F. ['e]venter to fan, divulge, LL. eventare to fan, fr., L. e out + ventus wind.] To break forth. [Obs.] --B. Jonson" {
-      example "Declaration of Independence"
-      example "When, in the cource of human events, it becomes necessary."
-      cross-reference type="related term" target="Event"
-      cross-reference type="related term" target="Occurrence"
-      cross-reference type="related term" target="Incident"
-      cross-reference type="related term" target="Circumstance"
+    
+    sense definition="The consequence of anything; the issue; conclusion; result; that in which an action, operation, or series of operations, terminates." {
+      
+      example sentence="Dark doubts between the promise and event." {
+        citation source="Young."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To break forth." {
+    }
+  }
 }

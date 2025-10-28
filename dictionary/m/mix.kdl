@@ -1,35 +1,50 @@
 dictionary-entry headword="Mix" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Mixed}(less properly {Mixt}); p. pr. & vb. n. {Mixing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To become united into a compound; to be blended promiscuously together" {
+  
+  etymology "[AS. miscan; akin to OHG. misken, G. mischen, Russ. mieshate, W. mysgu, Gael. measg, L. miscere, mixtum, Gr. μίσγειν, μιγνύναι, Skr. miçra mixed. The English word has been influenced by L. miscere, mixtum (cf. Mixture), and even the AS. miscan may have been borrowed fr. L. miscere. Cf. Admix, Mash to bruise, Meddle.]"
+  pronunciation respelling="(mĭks)" language="en" script="Latn"
+  pronunciation respelling="(mĭkst)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause a promiscuous interpenetration of the parts of, as of two or more substances with each other, or of one substance with others; to unite or blend into one mass or compound, as by stirring together; to mingle; to blend; as, to mix flour and salt; to mix wines." {
+      
+      example sentence="Fair persuasions mixed with sugared words." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To cause a promiscuous interpenetration of the parts of, as of two or more substances with each other, or of one substance with others; to unite or blend into one mass or compound, as by stirring together; to mingle; to blend; as, to mix flour and salt; to mix wines. Fair persuasions mixed with sugared words. --Shak" {
+    
+    sense definition="To unite with in company; to join; to associate." {
+      
+      example sentence="Ephraim, he hath mixed himself among the people." {
+        citation source="Hos. vii. 8."
+      }
     }
-
+    
+    sense definition="To form by mingling; to produce by the stirring together of ingredients; to compound of different parts." {
+      
+      example sentence="Hast thou no poison mixed?" {
+        citation source="Shak."
+      }
+      
+      example sentence="I have chosen an argument mixed of religious and civil considerations." {
+        citation source="Bacon."
+      }
+    }
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To associate; to mingle. He had mixed Again in fancied safety with his kind. --Byron. Mix \\Mix\\, v. t. [AS. miscan; akin to OHG. misken, G. mischen, Russ. mieshate, W. mysgu, Gael. measg, L. miscere, mixtum, Gr. ?, ?, Skr. mi[,c]ra mixed. The English word has been influenced by L. miscere, mixtum (cf. ), and even the AS. miscan may have been borrowed fr. L. miscere. Cf. , to bruise, .]" {
-      cross-reference type="related term" target="Mixture"
-      cross-reference type="related term" target="Admix"
-      cross-reference type="related term" target="Mash"
-      cross-reference type="related term" target="Meddle"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become united into a compound; to be blended promiscuously together." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To unite with in company; to join; to associate. Ephraim, he hath mixed himself among the people. --Hos. vii. 8" {
+    
+    sense definition="To associate; to mingle; as, Democrats and Republicans mixed freely at the party." {
+      
+      example sentence="""
+He had mixed
+ Again in fancied safety with his kind.
+""" {
+        citation source="Byron."
+      }
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To form by mingling; to produce by the stirring together of ingredients; to compound of different parts. Hast thou no poison mixed? --Shak. I have chosen an argument mixed of religious and civil considerations. --Bacon" {
-    }
-
-  }
-
 }

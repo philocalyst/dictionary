@@ -1,38 +1,96 @@
 dictionary-entry headword="Content" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*tent\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Rest or quietness of the mind in one's present condition; freedom from discontent; satisfaction; contentment; moderate happiness. Such is the fullness of my heart's content. --Shak" {
-    }
-
-    sense definition="Acquiescence without examination. The sense they humbly take upon content. --Pope" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="That which contents or satisfies; that which if attained would make one happy. So will I in England work your grace's full content. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[F. content, fr. L. contentus, p. p. of contenire to hold together, restrain. See Contain.]"
+  pronunciation respelling="(kŏn-tĕnt′)" language="en" script="Latn"
+  pronunciation respelling="(kŏn′tĕnt or kŏn-tĕnt′; 277)" language="en" script="Latn"
+  pronunciation respelling="Con-tent′ " language="en" script="Latn"
+  pronunciation respelling="Con′tent " language="en" script="Latn"
+  pronunciation respelling="Con-tent′" language="en" script="Latn"
+  pronunciation respelling="Con-tent′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="(Eng. House of Lords) An expression of assent to a bill or motion; an affirmative vote; also, a member who votes . Supposing the number of and strictly equal in number and consequence. --Burke. Content \\Con*tent\"\\ (k[o^]n*t[e^]nt\"), a. [F. content, fr. L. contentus, p. p. of contenire to hold together, restrain. See" {
-      example "Content."
-      example "Contents"
-      example "Not contents"
+    
+    sense definition="Contained within limits; hence, having the desires limited by that which one has; not disposed to repine or grumble; satisfied; contented; at rest." {
+      
+      example sentence="Having food and rai ment, let us be therewith content." {
+        citation source="1 Tim. vi. 8."
+      }
     }
-
   }
-
-  phrase key="Contain" {
-    definition "Content \\Con\"tent\\ (kn\"t[e^]nt or k[o^]n*t[e^]nt\"; 277), n.; usually in pl"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is contained; the thing or things held by a receptacle or included within specified limits; as, the contents of a cask or bale or of a room; the contents of a book." {
+      
+      example sentence="I shall prove these writings . . . authentic, and the contents true, and worthy of a divine original." {
+        citation source="Grew."
+      }
+    }
+    
+    sense definition="Power of containing; capacity; extent; size." {
+      
+      example sentence="Strong ship’s, of great content." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="Area or quantity of space or matter contained within certain limits; as, solid contents; superficial contents." {
+      
+      example sentence="The geometrical content, figure, and situation of all the lands of a kingdom." {
+        citation source="Graunt."
+      }
+    }
   }
-
-  phrase key="Table of contents" {
-    definition "To satisfy the desires of; to make easy in any situation; to appease or quiet; to gratify; to please. Do not content yourselves with obscure and confused ideas, where clearer are to be attained. --I. Watts. Pilate, willing to content the people, released Barabbas unto them. --Mark xv. 15"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To satisfy the desires of; to make easy in any situation; to appease or quiet; to gratify; to please." {
+      
+      example sentence="Do not content yourselves with obscure and confused ideas, where clearer are to be attained." {
+        citation source="I. Watts."
+      }
+      
+      example sentence="Pilate, willing to content the people, released Barabbas unto them." {
+        citation source="Mark xv. 15."
+      }
+    }
+    
+    sense definition="To satisfy the expectations of; to pay; to requite." {
+      
+      example sentence="Come the next Sabbath, and I will content you." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Rest or quietness of the mind in one's present condition; freedom from discontent; satisfaction; contentment; moderate happiness." {
+      
+      example sentence="Such is the fullness of my heart's content." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Acquiescence without examination." {
+      
+      example sentence="The sense they humbly take upon content." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="That which contents or satisfies; that which if attained would make one happy." {
+      
+      example sentence="So will I in England work your grace's full content." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="An expression of assent to a bill or motion; an affirmative vote; also, a member who votes “Content.”." {
+      
+      example sentence="Supposing the number of “Contents” and “Not contents” strictly equal in number and consequence." {
+        citation source="Burke."
+      }
+    }
+  }
 }

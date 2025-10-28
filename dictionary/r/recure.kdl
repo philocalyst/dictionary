@@ -1,24 +1,50 @@
 dictionary-entry headword="Recure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*cure\"" region="General American"
-
-  etymology "Cf. {Recover}."
-
+  
+  etymology "[Cf. Recover.]"
+  pronunciation respelling="(r?-k?r′)" language="en" script="Latn"
+  pronunciation respelling="Re-cure′ " language="en" script="Latn"
+  pronunciation respelling="Re-cure′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To arrive at; to reach; to attain." {
+    }
+    
+    sense definition="To recover; to regain; to repossess." {
+      
+      example sentence="""
+When their powers, impaired through labor long,
+ With due repast, they had recured well.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To restore, as from weariness, sickness; or the like; to repair." {
+      
+      example sentence="In western waves his weary wagon did recure." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To be a cure for; to remedy." {
+      
+      example sentence="""
+No medicine
+ Might avail his sickness to recure.
+""" {
+        citation source="Lydgate."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To arrive at; to reach; to attain. [Obs.] --Lydgate" {
+    
+    sense definition="Cure; remedy; recovery." {
+      
+      example sentence="But whom he hite, without recure he dies." {
+        citation source="Fairfax."
+      }
     }
-
-    sense definition="To recover; to regain; to repossess. [Obs.] When their powers, impaired through labor long, With due repast, they had recured well. --Spenser" {
-    }
-
-    sense definition="To restore, as from weariness, sickness; or the like; to repair. In western waves his weary wagon did recure. --Spenser" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To be a cure for; to remedy. [Obs.] No medicine Might avail his sickness to recure. --Lydgate. Recure \\Re*cure\"\\, n. Cure; remedy; recovery. [Obs.] But whom he hite, without recure he dies. --Fairfax" {
-    }
-
-  }
-
 }

@@ -1,49 +1,34 @@
-dictionary-entry headword="Bosom" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bos\"om" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the bosom" {
-    }
-
-    sense definition="3. Embrace; loving or affectionate inclosure; fold. Within the bosom of that church. --Hooker" {
-    }
-
-    sense definition="6. Inclination; desire. [Obs.] --Shak" {
-    }
-
-    sense definition="To inclose or carry in the bosom; to keep with care; to take to heart; to cherish. Bosom up my counsel, You'll find it wholesome. --Shak" {
-    }
-
-    sense definition="To conceal; to hide from view; to embosom. To happy convents bosomed deep in vines. --Pope" {
-    }
-
-  }
-
+dictionary-entry headword="bosom" language="en" script="Latn" is-multiword-expression=false {
+  pronunciation respelling="(-ŭmd)" language="en" script="Latn"
+  pronunciation respelling="bos′om" language="en" script="Latn"
+  pronunciation respelling="bos′om" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Intimate; confidential; familiar; trusted; cherished; beloved; as, a bosom friend. Bosom \\Bos\"om\\ (bz\"[u^]m), n. [AS. b?sm; akin to D. bozem, Fries. b?sm, OHG. puosum, G. busen, and prob. E. bough.]" {
+    
+    sense definition="Of or pertaining to the bosom." {
     }
-
-    sense definition="The breast of a human being; the part, between the arms, to which anything is pressed when embraced by them. You must prepare your bosom for his knife. --Shak" {
+    
+    sense definition="Intimate; confidential; familiar; trusted; cherished; beloved; as, a bosom friend." {
     }
-
-    sense definition="Any thing or place resembling the breast; a supporting surface; an inner recess; the interior; as, the bosom of the earth. --Addison" {
-      example "The bosom of the ocean."
-    }
-
-    sense definition="The part of the dress worn upon the breast; an article, or a portion of an article, of dress to be worn upon the breast; as, the bosom of a shirt; a linen bosom. He put his hand into his bosom: and when he took it out, behold, his hand was leprous as snow. --Ex. iv" {
-    }
-
-    sense definition="A depression round the eye of a millstone. --Knight. Bosom \\Bos\"om\\, v. t. [imp. & p. p. (-[u^]md); p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="Bosomed"
-      cross-reference type="related term" target="Bosoming"
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="The breast, considered as the seat of the passions, affections, and operations of the mind; consciousness; secret thoughts. Tut, I am in their bosoms, and I know Wherefore they do it. --Shak. If I covered my transgressions as Adam, by hiding my iniquity in my bosom. --Job xxxi" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To inclose or carry in the bosom; to keep with care; to take to heart; to cherish." {
+      
+      example sentence="""
+Bosom up my counsel,
+ You’ll find it wholesome.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To conceal; to hide from view; to embosom." {
+      
+      example sentence="To happy convents bosomed deep in vines." {
+        citation source="Pope."
+      }
+    }
   }
-
 }

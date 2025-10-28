@@ -1,15 +1,33 @@
 dictionary-entry headword="Guarantee" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Guar`an*tee\"" region="General American"
-
+  
+  etymology "[For guaranty, prob. influenced by words like assignee, lessee, etc. See Guaranty, and cf. Warrantee.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Guarˊan-tee′" language="en" script="Latn"
+  pronunciation respelling="Guar′an-teeˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Guarantee , n.; pl. . [For guaranty, prob. influenced by words like assignee, lessee, etc. See" {
-      cross-reference type="related term" target="Guarantees"
+    
+    sense definition="In law and common usage: A promise to answer for the payment of some debt, or the performance of some duty, in case of the failure of another person, who is, in the first instance, liable to such payment or performance; an engagement which secures or insures another against a contingency; a warranty; a security. Same as Guaranty." {
+      
+      example sentence="His interest seemed to be a guarantee for his zeal." {
+        citation source="Macaulay."
+      }
     }
-
+    
+    sense definition="One who binds himself to see an undertaking of another performed; a guarantor." {
+    }
+    
+    sense definition="The person to whom a guaranty is made; – the correlative of guarantor." {
+    }
   }
-
-  phrase key="Guaranty" {
-    definition "In law and common usage: A promise to answer for the payment of some debt, or the performance of some duty, in case of the failure of another person, who is, in the first instance, liable to such payment or performance; an engagement which secures or insures another against a contingency; a warranty; a security. Same as Guaranty. His interest seemed to be a guarantee for his zeal. --Macaulay"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="In law and common usage: to undertake or engage for the payment of (a debt) or the performance of (a duty) by another person; to undertake to secure (a possession, right, claim, etc.) to another against a specified contingency, or in all events; to give a guarantee concerning; to engage, assure, or secure as a thing that may be depended on; to warrant; as, to guarantee the execution of a treaty." {
+      
+      example sentence="The United States shall guarantee to every State in this Union a republican form of government." {
+        citation source="Constitution of the U. S."
+      }
+    }
   }
-
 }

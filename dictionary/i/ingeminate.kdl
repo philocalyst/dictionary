@@ -1,18 +1,25 @@
 dictionary-entry headword="Ingeminate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*gem\"i*nate" region="General American"
-
-  etymology "L. ingeminatus, p. p."
-
+  
+  etymology "[L. ingeminatus, p. p.]"
+  pronunciation respelling="In-gem′i-nate" language="en" script="Latn"
+  pronunciation respelling="In-gem′i-nate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Ingeminate , a. Redoubled; repeated. --Jer. Taylor. Ingeminate \\In*gem\"i*nate\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. ingeminatus, p. p. of ingeminare to double; pref. in- in + geminare. See" {
-      cross-reference type="related term" target="Ingeminated"
-      cross-reference type="related term" target="Ingeminating"
+    
+    sense definition="Redoubled; repeated." {
     }
-
   }
-
-  phrase key="Geminate" {
-    definition "] To redouble or repeat; to reiterate. --Clarendon. . . . She yet ingeminates The last of sounds, and what she hears relates. --Sandys"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To redouble or repeat; to reiterate." {
+      
+      example sentence="""
+. . . She yet ingeminates
+ The last of sounds, and what she hears relates.
+""" {
+        citation source="Sandys."
+      }
+    }
   }
-
 }

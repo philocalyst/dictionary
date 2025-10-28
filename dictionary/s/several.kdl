@@ -1,25 +1,75 @@
 dictionary-entry headword="Several" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sev\"er*al" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[OF., fr. LL. separalis, fr. L. separ separate, different. See Sever, Separate.]"
+  pronunciation respelling="Sev′er-al" language="en" script="Latn"
+  pronunciation respelling="Sev′er-al" language="en" script="Latn"
+  pronunciation respelling="Sev′er-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Each particular taken singly; an item; a detail; an individual. [Obs.] There was not time enough to hear . . . The severals. --Shak" {
+    
+    sense definition="Separate; distinct; particular; single." {
+      
+      example sentence="Each several ship a victory did gain." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Each might his several province well command,
+ Would all but stoop to what they understand.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Diverse; different; various." {
+      
+      example sentence="Habits and faculties, several, and to be distinguished." {
+        citation source="Bacon."
+      }
+      
+      example sentence="Four several armies to the field are led." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Consisting of a number more than two, but not very many; divers; sundry; as, several persons were present when the event took place." {
+    }
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="By itself; severally." {
+      
+      example sentence="Every kind of thing is laid up several in barns or storehoudses." {
+        citation source="Robynson (More’s Utopia)."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Persons oe objects, more than two, but not very many. Several of them neither rose from any conspicuous family, nor left any behind them. --Addison" {
+    
+    sense definition="Each particular taken singly; an item; a detail; an individual." {
+      
+      example sentence="""
+There was not time enough to hear . . . 
+ The severals.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="An inclosed or separate place; inclosure. [Obs.] They had their several for heathen nations, their several for the people of their own nation. --Hooker" {
+    
+    sense definition="Persons oe objects, more than two, but not very many." {
+      
+      example sentence="Several of them neither rose from any conspicuous family, nor left any behind them." {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="An inclosed or separate place; inclosure." {
+      
+      example sentence="They had their several for heathen nations, their several for the people of their own nation." {
+        citation source="Hooker."
+      }
+    }
   }
-
-  phrase key="In several" {
-    definition "Separate; distinct; particular; single. Each several ship a victory did gain. --Dryden. Each might his several province well command, Would all but stoop to what they understand. --Pope"
-  }
-
 }

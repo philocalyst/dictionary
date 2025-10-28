@@ -1,20 +1,34 @@
 dictionary-entry headword="Imply" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*ply\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Imply , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Implied"
+  
+  etymology "[From the same source as employ. See Employ, Ply, and cf. Implicate, Apply.]"
+  pronunciation respelling="Im-ply′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To infold or involve; to wrap up." {
     }
-
+    
+    sense definition="To involve in substance or essence, or by fair inference, or by construction of law, when not include virtually; as, war implies fighting." {
+      
+      example sentence="Where a malicious act is proved, a malicious intention is implied." {
+        citation source="Bp. Sherlock."
+      }
+      
+      example sentence="When a man employs a laborer to work for him, . . . the act of hiring implies an obligation and a promise that he shall pay him a reasonable reward for his services." {
+        citation source="Blackstone."
+      }
+    }
+    
+    sense definition="To refer, ascribe, or attribute." {
+      
+      example sentence="Whence might this distaste arise?"
+      
+      example sentence="""
+If [from] neither your perverse and peevish will.
+ To which I most imply it.
+""" {
+        citation source="J. Webster."
+      }
+    }
   }
-
-  phrase key="Implying" {
-    definition "] [From the same source as employ. See"
-  }
-
-  phrase key="Ply" {
-    definition "To infold or involve; to wrap up. --Chapman"
-    example "His head in curls implied."
-  }
-
 }

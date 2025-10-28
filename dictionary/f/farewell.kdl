@@ -1,19 +1,53 @@
 dictionary-entry headword="Farewell" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fare`well\"" region="General American"
-
-  etymology "Fare (thou, you) + well."
-
+  
+  etymology "[Fare (thou, you) + well.]"
+  pronunciation respelling="Fareˊwell′" language="en" script="Latn"
+  pronunciation respelling="Fareˊwell′" language="en" script="Latn"
+  pronunciation respelling="Fare′wellˊ" language="en" script="Latn"
+  
+  part-of-speech pos="interjection" {
+    
+    sense definition="Go well; good-by; adieu; – originally applied to a person departing, but by custom now applied both to those who depart and those who remain. It is often separated by the pronoun; as, fare you well; and is sometimes used as an expression of separation only; as, farewell the year; farewell, ye sweet groves; that is, I bid you farewell." {
+      
+      example sentence="So farewell hope, and with hope, farewell fear." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Fare thee well! and if forever,
+ Still forever fare thee well.
+""" {
+        citation source="Byron."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wish of happiness or welfare at parting; the parting compliment; a good-by; adieu." {
+    }
+    
+    sense definition="Act of departure; leave-taking; a last look at, or reference to something." {
+      
+      example sentence="And takes her farewell of the glorious sun." {
+        citation source="Shak."
+      }
+      
+      example sentence="Before I take my farewell of the subject." {
+        citation source="Addison."
+      }
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A wish of happiness or welfare at parting; the parting compliment; a good-by; adieu" {
+    
+    sense definition="Parting; valedictory; final; as, a farewell discourse; his farewell bow." {
+      
+      example sentence="Leans in his spear to take his farewell view." {
+        citation source="Tickell."
+      }
+      
+      label type="domain" value="Mining"
     }
-
-    sense definition="Act of departure; leave-taking; a last look at, or reference to something. And takes her farewell of the glorious sun. --Shak. Before I take my farewell of the subject. --Addison. Farewell \\Fare\"well`\\, a. Parting; valedictory; final; as, a farewell discourse; his farewell bow. Leans in his spear to take his farewell view. --Tickell" {
-    }
-
   }
-
-  phrase key="Farewell rock" {
-    definition "the Millstone grit; -- so called because no coal is found worth working below this stratum. It is used for hearths of furnaces, having power to resist intense heat. --Ure"
-  }
-
 }

@@ -1,20 +1,25 @@
 dictionary-entry headword="Deputation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dep`u*ta\"tion" region="General American"
-
-  etymology "Cf. F. d['e"
-
+  
+  etymology "[Cf. F. députation. See Depute.]"
+  pronunciation respelling="Depˊu-ta′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Deputation , n. putation. See" {
+    
+    sense definition="The act of deputing, or of appointing or commissioning a deputy or representative; office of a deputy or delegate; vicegerency." {
+      
+      example sentence="The authority of conscience stands founded upon its vicegerency and deputation under God." {
+        citation source="South."
+      }
     }
-
+    
+    sense definition="The person or persons deputed or commissioned by another person, party, or public body to act in his or its behalf; delegation; as, the general sent a deputation to the enemy to propose a truce." {
+      
+      example sentence="""
+Say to great Cæsar this: In deputation
+ I kiss his conquering hand.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Depute" {
-    definition "The act of deputing, or of appointing or commissioning a deputy or representative; office of a deputy or delegate; vicegerency. The authority of conscience stands founded upon its vicegerency and deputation under God. --South"
-  }
-
-  phrase key="By deputation" {
-    definition "or , by delegated authority; as substitute; through the medium of a deputy. Say to great C[ae]sar this: In deputation I kiss his conquering hand. --Shak"
-  }
-
 }

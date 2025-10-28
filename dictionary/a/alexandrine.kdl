@@ -1,12 +1,26 @@
 dictionary-entry headword="Alexandrine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al`ex*an\"drine" region="General American"
-
-  etymology "F. alexandrin."
-
+  
+  etymology "[F. alexandrin.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Alˊex-an′drine " language="en" script="Latn"
+  pronunciation respelling="Alˊex-an′drine" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Alexandrine (?; 277), a. Belonging to Alexandria; Alexandrian. --Bancroft. Alexandrine \\Al`ex*an\"drine\\, n. A kind of verse consisting in English of twelve syllables. The needless Alexandrine ends the song, That, like a wounded snake, drags its slow length along. --Pope" {
+    
+    sense definition="Belonging to Alexandria; Alexandrian." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A kind of verse consisting in English of twelve syllables." {
+      
+      example sentence="""
+The needless Alexandrine ends the song,
+ That, like a wounded snake, drags its slow length along.
+""" {
+        citation source="Pope."
+      }
+    }
+  }
 }

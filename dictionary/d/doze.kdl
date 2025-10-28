@@ -1,13 +1,39 @@
 dictionary-entry headword="Doze" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Doze , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Dozed"
+  
+  etymology "[Prob. akin to daze, dizzy: cf. Icel. dūsa to doze, Dan. döse to make dull, heavy, or drowsy, dös dullness, drowsiness, dösig drowsy, AS. dwǣs dull, stupid, foolish. √71. Cf. Dizzy.]"
+  pronunciation respelling="(dōz)" language="en" script="Latn"
+  pronunciation respelling="(dōzd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To slumber; to sleep lightly; to be in a dull or stupefied condition, as if half asleep; to be drowsy." {
+      
+      example sentence="If he happened to doze a little, the jolly cobbler waked him." {
+        citation source="L’Estrange."
+      }
     }
-
   }
-
-  phrase key="Dozing" {
-    definition "To pass or spend in drowsiness; as, to doze away one's time"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pass or spend in drowsiness; as, to doze away one's time." {
+    }
+    
+    sense definition="To make dull; to stupefy." {
+      
+      example sentence="I was an hour . . . in casting up about twenty sums, being dozed with much work." {
+        citation source="Pepys."
+      }
+      
+      example sentence="They left for a long time dozed and benumbed." {
+        citation source="South."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A light sleep; a drowse." {
+    }
+  }
 }

@@ -1,20 +1,24 @@
 dictionary-entry headword="Incisive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*ci\"sive" region="General American"
-
-  etymology "Cf. F. incisif."
-
+  
+  etymology "[Cf. F. incisif.]"
+  pronunciation respelling="In-ci′sive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Having the quality of incising, cutting, or penetrating, as with a sharp instrument; cutting; hence, sharp; acute; sarcastic; biting. --G. Eliot. And her incisive smile accrediting That treason of false witness in my blush. --Mrs. Browning" {
-      example "An incisive, high voice."
+    
+    sense definition="Having the quality of incising, cutting, or penetrating, as with a sharp instrument; cutting;" {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the incisors; incisor; as, the incisive bones, the premaxillaries" {
-      label type="domain" value="Anat"
+    
+    sense definition="sharp; acute; sarcastic; biting; trenchant." {
+      
+      example sentence="""
+And her incisive smile accrediting
+ That treason of false witness in my blush.
+""" {
+        citation source="Mrs. Browning."
+      }
     }
-
+    
+    sense definition="Of or pertaining to the incisors; incisor; as, the incisive bones, the premaxillaries." {
+    }
   }
-
 }

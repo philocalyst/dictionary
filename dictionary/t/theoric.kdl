@@ -1,18 +1,30 @@
 dictionary-entry headword="Theoric" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="The\"o*ric" region="General American"
-
-  etymology "OF. theorique; cf. L. theorice."
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the theorica" {
-    }
-
-  }
-
+  
+  etymology "[Cf. F. théorique. See Theory.]"
+  pronunciation respelling="(pron. �)" language="en" script="Latn"
+  pronunciation respelling="The-or′ic" language="en" script="Latn"
+  pronunciation respelling="The′o-ric" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="(pron. ?) Relating to, or skilled in, theory; theoretically skilled. [Obs.] A man but young, Yet old in judgment, theoric and practic In all humanity. --Massinger" {
+    
+    sense definition="Of or pertaining to the theorica." {
     }
-
+    
+    sense definition="Relating to, or skilled in, theory; theoretically skilled." {
+      
+      example sentence="""
+A man but young,
+ Yet old in judgment, theoric and practic
+ In all humanity.
+""" {
+        citation source="Massinger."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Speculation; theory." {
+    }
+  }
 }

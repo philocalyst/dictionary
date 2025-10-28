@@ -1,24 +1,44 @@
 dictionary-entry headword="Weird" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Fate; destiny; one of the Fates, or Norns; also, a prediction. [Obs. or Scot.]" {
-    }
-
-    sense definition="A spell or charm. [Obs. or Scot.] --Sir W. Scott. Weird \\Weird\\, a" {
-    }
-
-    sense definition="Of or pertaining to witchcraft; caused by, or suggesting, magical influence; supernatural; unearthly; wild; as, a weird appearance, look, sound, etc. Myself too had weird seizures. --Tennyson. Those sweet, low tones, that seemed like a weird incantation. --Longfellow" {
-    }
-
-  }
-
+  
+  etymology "[OE. wirde, werde, AS. wyrd fate, fortune, one of the Fates, fr. weorðan to be, to become; akin to OS. wurd fate, OHG. wurt, Icel. urðr. √143. See Worth to become.]"
+  pronunciation respelling="(wērd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to fate; concerned with destiny" {
+    
+    sense definition="Fate; destiny; one of the Fates, or Norns; also, a prediction." {
     }
-
+    
+    sense definition="A spell or charm." {
+    }
   }
-
-  phrase key="Weird sisters" {
-    definition "the Fates. --G. Douglas. Note: Shakespeare uses the term for the three witches in Macbeth. The weird sisters, hand in hand, Posters of the sea and land. --Shak. Weird \\Weird\\, v. t. To foretell the fate of; to predict; to destine to. [Scot.] --Jamieson"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to fate; concerned with destiny." {
+    }
+    
+    sense definition="Of or pertaining to witchcraft; caused by, or suggesting, magical influence; supernatural; unearthly; wild; as, a weird appearance, look, sound, etc." {
+      
+      example sentence="Myself too had weird seizures." {
+        citation source="Tennyson."
+      }
+      
+      example sentence="Those sweet, low tones, that seemed like a weird incantation." {
+        citation source="Longfellow."
+      }
+      
+      example sentence="""
+The weird sisters, hand in hand,
+ Posters of the sea and land.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To foretell the fate of; to predict; to destine to." {
+    }
+  }
 }

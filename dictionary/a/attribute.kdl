@@ -1,16 +1,43 @@
 dictionary-entry headword="Attribute" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="At*trib\"ute" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="Attribute (t\"tr[i^]*b[=u]t), v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. attributus, p. p. of attribuere; ad + tribuere to bestow. See" {
-      cross-reference type="related term" target="Attributed"
-      cross-reference type="related term" target="Attributing"
+  
+  etymology "[L. attributus, p. p. of attribuere; ad + tribuere to bestow. See Tribute.]"
+  pronunciation respelling="(ăt′trĭ-būt)" language="en" script="Latn"
+  pronunciation respelling="At-trib′ute " language="en" script="Latn"
+  pronunciation respelling="At′tri-bute" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To ascribe; to consider (something) as due or appropriate (to); to refer, as an effect to a cause; to impute; to assign; to consider as belonging (to)." {
+      
+      example sentence="We attribute nothing to God that hath any repugnancy or contradiction in it." {
+        citation source="Abp. Tillotson."
+      }
+      
+      example sentence="The merit of service is seldom attributed to the true and exact performer." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Tribute" {
-    definition "That which is attributed; a quality which is considered as belonging to, or inherent in, a person or thing; an essential or necessary property or characteristic. But mercy is above this sceptered away; . . . It is an attribute to God himself. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is attributed; a quality which is considered as belonging to, or inherent in, a person or thing; an essential or necessary property or characteristic." {
+      
+      example sentence="""
+But mercy is above this sceptered away; . . .
+ It is an attribute to God himself.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Reputation." {
+    }
+    
+    sense definition="A conventional symbol of office, character, or identity, added to any particular figure; as, a club is the attribute of Hercules." {
+    }
+    
+    sense definition="Quality, etc., denoted by an attributive; an attributive adjunct or adjective." {
+    }
   }
-
 }

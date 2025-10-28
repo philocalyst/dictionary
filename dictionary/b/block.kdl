@@ -1,43 +1,113 @@
 dictionary-entry headword="Block" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. blok; cf. F. bloc (fr. OHG.), D. & Dan. blok, Sw. & G. block, OHG. bloch. There is also an OHG. bloch, biloh; bi by + the same root as that of E. lock. Cf. Block, transitive verb, Blockade, and see Lock.]"
+  pronunciation respelling="(blŏk)" language="en" script="Latn"
+  pronunciation respelling="(blŏk)" language="en" script="Latn"
+  pronunciation respelling="(blŏkt)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A piece of wood more or less bulky; a solid mass of wood, stone, etc., usually with one or more plane, or approximately plane, faces; as, a block on which a butcher chops his meat; a block by which to mount a horse; children’s playing blocks, etc." {
+      
+      example sentence="""
+Now all our neighbors' chimneys smoke,
+ And Christmas blocks are burning.
+""" {
+        citation source="Wither."
+      }
+      
+      example sentence="""
+All her labor was but as a block
+ Left in the quarry.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="The solid piece of wood on which condemned persons lay their necks when they are beheaded." {
+      
+      example sentence="Noble heads which have been brought to the block." {
+        citation source="E. Everett."
+      }
+    }
+    
+    sense definition="The wooden mold on which hats, bonnets, etc., are shaped." {
+    }
+    
+    sense definition="The pattern or shape of a hat." {
+      
+      example sentence="He wears his faith but as the fashion of his hat; it ever changes with the next block." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A large or long building divided into separate houses or shops, or a number of houses or shops built in contact with each other so as to form one building; a row of houses or shops." {
+    }
+    
+    sense definition="A square, or portion of a city inclosed by streets, whether occupied by buildings or not." {
+      
+      example sentence="The new city was laid out in rectangular blocks, each block containing thirty building lots. Such an average block, comprising 282 houses and covering nine acres of ground, exists in Oxford Street." {
+        citation source="Lond. Quart. Rev."
+      }
+    }
+    
+    sense definition="A grooved pulley or sheave incased in a frame or shell which is provided with a hook, eye, or strap, by which it may be attached to an object. It is used to change the direction of motion, as in raising a heavy object that can not be conveniently reached, and also, when two or more such sheaves are compounded, to change the rate of motion, or to exert increased force; – used especially in the rigging of ships, and in tackles." {
+    }
+    
+    sense definition="The perch on which a bird of prey is kept." {
+    }
+    
+    sense definition="Any obstruction, or cause of obstruction; a stop; a hindrance; an obstacle; – also called blockage; as, a block in the way; a block in an artery; a block in a nerve; a block in a biochemical pathway." {
+    }
+    
+    sense definition="A piece of box or other wood for engravers' work." {
+    }
+    
+    sense definition="A piece of hard wood (as mahogany or cherry) on which a stereotype or electrotype plate is mounted to make it type high." {
+    }
+    
+    sense definition="A blockhead; a stupid fellow; a dolt." {
+      
+      example sentence="What a block art thou !" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A section of a railroad where the block system is used. See Block system, below." {
+    }
+    
+    sense definition="In Australia, one of the large lots into which public land, when opened to settlers, is divided by the government surveyors." {
+    }
+    
+    sense definition="The position of a player or bat when guarding the wicket." {
+    }
+    
+    sense definition="A block hole." {
+    }
+    
+    sense definition="The popping crease." {
+      
+      label type="domain" value="Stock Exchange"
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="In Australia, one of the large lots into which public land, when opened to settlers, is divided by the government surveyors" {
+    
+    sense definition="To obstruct so as to prevent passage or progress; to prevent passage from, through, or into, by obstructing the way; – used both of persons and things; – often followed by up; as, to block up a road or harbor; to block an entrance." {
+      
+      example sentence="With moles . . . would block the port." {
+        citation source="Rowe."
+      }
+      
+      example sentence="A city . . . besieged and blocked about." {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The position of a player or bat when guarding the wicket. (b) A block hole. (c) The popping crease" {
-      label type="domain" value="Cricket"
+    
+    sense definition="To secure or support by means of blocks; to secure, as two boards at their angles of intersection, by pieces of wood glued to each." {
     }
-
+    
+    sense definition="To shape on, or stamp with, a block; as, to block a hat." {
+    }
   }
-
-  phrase key="Back blocks" {
-    definition "Australian pastoral country which is remote from the seacoast or from a river. Block \\Block\\, n. [OE. blok; cf. F. bloc (fr. OHG.), D. & Dan. blok, Sw. & G. block, OHG. bloch. There is also an OHG. bloch, biloh; bi by + the same root as that of E. lock. Cf"
-  }
-
-  phrase key="Block" {
-    definition "A piece of wood more or less bulky; a solid mass of wood, stone, etc., usually with one or more plane, or approximately plane, faces; as, a block on which a butcher chops his meat; a block by which to mount a horse; children's playing blocks, etc. Now all our neighbors' chimneys smoke, And Christmas blocks are burning. --Wither. All her labor was but as a block Left in the quarry. --Tennyson"
-  }
-
-  phrase key="A block of shares" {
-    definition "a large number of shares in a stock company, sold in a lump. --Bartlett"
-  }
-
-  phrase key="Block printing" {
-    definition "A mode of printing (common in China and Japan) from engraved boards by means of a sheet of paper laid on the linked surface and rubbed with a brush. --S. W. Williams. (b) A method of printing cotton cloth and paper hangings with colors, by pressing them upon an engraved surface coated with coloring matter"
-  }
-
-  phrase key="Block system" {
-    definition "on railways, a system by which the track is divided into sections of three or four miles, and trains are so run by the guidance of electric signals that no train enters a section or block before the preceding train has left it. Block \\Block\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Blocking" {
-    definition "To obstruct so as to prevent passage or progress; to prevent passage from, through, or into, by obstructing the way; -- used both of persons and things; -- often followed by up; as, to block up a road or harbor. With moles . . . would block the port. --Rowe. A city . . . besieged and blocked about. --Milton"
-  }
-
-  phrase key="To block out" {
-    definition "to begin to reduce to shape; to mark out roughly; to lay out; as, to block out a plan"
-  }
-
 }

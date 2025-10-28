@@ -1,33 +1,55 @@
 dictionary-entry headword="Familiar" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fa*mil`iar" region="General American"
-
-  etymology "OE. familer, familier, F. familier, fr. L. familiaris, fr. familia family. See {Family}."
-
+  
+  etymology "[OE. familer, familier, F. familier, fr. L. familiaris, fr. familia family. See Family.]"
+  pronunciation respelling="Fa-milˊiar" language="en" script="Latn"
+  pronunciation respelling="Fa-mil′iar" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to a family; domestic. --Byron" {
-      example "Familiar feuds."
+    
+    sense definition="Of or pertaining to a family; domestic." {
     }
-
-    sense definition="Closely acquainted or intimate, as a friend or companion; well versed in, as any subject of study; as, familiar with the Scriptures" {
+    
+    sense definition="Closely acquainted or intimate, as a friend or companion; well versed in, as any subject of study; as, familiar with the Scriptures." {
     }
-
-    sense definition="Well known; well understood; common; frequent; as, a familiar illustration. That war, or peace, or both at once, may be As things acquainted and familiar to us. --Shak. There is nothing more familiar than this. --Locke" {
+    
+    sense definition="Characterized by, or exhibiting, the manner of an intimate friend; not formal; unconstrained; easy; accessible." {
+      
+      example sentence="Be thou familiar, but by no means vulgar." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Well known; well understood; common; frequent; as, a familiar illustration." {
+      
+      example sentence="""
+That war, or peace, or both at once, may be
+ As things acquainted and familiar to us.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="There is nothing more familiar than this." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="Improperly acquainted; wrongly intimate." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Characterized by, or exhibiting, the manner of an intimate friend; not formal; unconstrained; easy; accessible. --Addison. Be thou familiar, but by no means vulgar. --Shak" {
-      example "In loose, familiar strains."
+    
+    sense definition="An intimate; a companion." {
+      
+      example sentence="All my familiars watched for my halting." {
+        citation source="Jer. xx. 10."
+      }
     }
-
-    sense definition="Improperly acquainted; wrongly intimate. --Camden" {
+    
+    sense definition="An attendant demon or evil spirit." {
     }
-
+    
+    sense definition="A confidential officer employed in the service of the tribunal, especially in apprehending and imprisoning the accused." {
+    }
   }
-
-  phrase key="Familiar spirit" {
-    definition "An intimate; a companion. All my familiars watched for my halting. --Jer. xx"
-  }
-
 }

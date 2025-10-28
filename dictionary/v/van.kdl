@@ -1,34 +1,63 @@
 dictionary-entry headword="Van" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cornish."
-
-  part-of-speech pos="adjective" {
-    sense definition="A light wagon, either covered or open, used by tradesmen and others fore the transportation of goods. [Eng.]" {
-    }
-
-    sense definition="A large covered wagon for moving furniture, etc., also for conveying wild beasts, etc., for exhibition" {
-    }
-
-    sense definition="A close railway car for baggage. See the Note under" {
-      cross-reference type="related term" target="Car"
-    }
-
-    sense definition="A fan or other contrivance, as a sieve, for winnowing grain" {
-    }
-
-    sense definition="[OF. vanne, F. vanneau beam feather (cf. It. vanno a wing) fr. L. vannus. See Etymology above.] A wing with which the air is beaten. [Archaic] --Milton. He wheeled in air, and stretched his vans in vain; His vans no longer could his flight sustain. --Dryden. Van \\Van\\, v. t. [Cf. F. vanner to winnow, to fan. See a winnowing machine.] To fan, or to cleanse by fanning; to winnow. [Obs.] --Bacon. Van \\Van\\, n. [Abbrev. fr. vanguard.] The front of an army; the first line or leading column; also, the front line or foremost division of a fleet, either in sailing or in battle. Standards and gonfalons, twixt van and rear, Stream in the air. --Milton" {
-      example "[/Angels] on the air plumy vans received him."
-      cross-reference type="related term" target="Van"
-    }
-
-  }
-
+  
+  etymology "[Abbrev. fr. vanguard.]"
+  
   part-of-speech pos="noun" {
-    sense definition="[Eng.] Van \\Van\\, n. [L. vannus a van, or fan for winnowing grain: cf. F. van. Cf. , a wing .]" {
-      cross-reference type="related term" target="Fan"
-      cross-reference type="related term" target="Van"
-      cross-reference type="related term" target="Winnow"
+    
+    sense definition="The front of an army; the first line or leading column; also, the front line or foremost division of a fleet, either in sailing or in battle." {
+      
+      example sentence="""
+Standards and gonfalons, twixt van and rear,
+ Stream in the air.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A shovel used in cleansing ore." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To wash or cleanse, as a small portion of ore, on a shovel." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A light wagon, either covered or open, used by tradesmen and others for the transportation of goods." {
+    }
+    
+    sense definition="A large covered wagon for moving furniture, etc., also for conveying wild beasts, etc., for exhibition." {
+    }
+    
+    sense definition="A closed railway car for baggage. See the Note under Car, 2." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A fan or other contrivance, as a sieve, for winnowing grain." {
+    }
+    
+    sense definition="A wing with which the air is beaten." {
+      
+      example sentence="""
+He wheeled in air, and stretched his vans in vain;
+ His vans no longer could his flight sustain.
+""" {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To fan, or to cleanse by fanning; to winnow." {
+    }
+  }
 }

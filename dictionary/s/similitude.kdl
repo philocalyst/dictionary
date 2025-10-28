@@ -1,21 +1,39 @@
 dictionary-entry headword="Similitude" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Si*mil\"i*tude" region="General American"
-
-  etymology "F. similitude, L. similitudo, from similis similar. See {Similar}."
-
+  
+  etymology "[F. similitude, L. similitudo, from similis similar. See Similar.]"
+  pronunciation respelling="Si-mil′i-tude" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The quality or state of being similar or like; resemblance; likeness; similarity; as, similitude of substance. --Chaucer. Let us make now man in our image, man In our similitude. --Milton. If fate some future bard shall join In sad similitude of griefs to mine. --Pope" {
+    
+    sense definition="The quality or state of being similar or like; resemblance; likeness; similarity; as, similitude of substance." {
+      
+      example sentence="""
+Let us make now man in our image, man
+ In our similitude.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+If fate some future bard shall join
+ In sad similitude of griefs to mine.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="The act of likening, or that which likens, one thing to another; fanciful or imaginative comparison; a simile." {
+      
+      example sentence="Tasso, in his similitudes, never departed from the woods; that is, all his comparisons were taken from the country." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="That which is like or similar; a representation, semblance, or copy; a facsimile." {
+      
+      example sentence="Man should wed his similitude." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of likening, or that which likens, one thing to another; fanciful or imaginative comparison; a simile. Tasso, in his similitudes, never departed from the woods; that is, all his comparisons were taken from the country. --Dryden" {
-    }
-
-    sense definition="That which is like or similar; a representation, semblance, or copy; a facsimile. Man should wed his similitude. --Chaucer" {
-    }
-
-  }
-
 }

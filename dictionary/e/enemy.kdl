@@ -1,18 +1,35 @@
 dictionary-entry headword="Enemy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="En\"e*my" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="Enemy , a. Hostile; inimical. They . . . every day grow more enemy to God. --Jer. Taylor. Enemy \\En\"e*my\\, n.; pl. . [OF. enemi, F. ennemi, from L. inimicus; in- (negative) + amicus friend. See .] One hostile to another; one who hates, and desires or attempts the injury of, another; a foe; an adversary; as, an enemy of or to a person; an enemy to truth, or to falsehood. To all good he enemy was still. --Spenser. I say unto you, Love your enemies. --Matt. v. 44" {
-      cross-reference type="related term" target="Enemies"
-      cross-reference type="related term" target="Amicable"
+  
+  etymology "[OF. enemi, F. ennemi, from L. inimicus; in- (negative) + amicus friend. See Amicable.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="En′e-my" language="en" script="Latn"
+  pronunciation respelling="En′e-my" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One hostile to another; one who hates, and desires or attempts the injury of, another; a foe; an adversary; as, an enemy of or to a person; an enemy to truth, or to falsehood." {
+      
+      example sentence="To all good he enemy was still." {
+        citation source="Spenser."
+      }
+      
+      example sentence="I say unto you, Love your enemies." {
+        citation source="Matt. v. 44."
+      }
+      
+      example sentence="It was difficult in such a country to track the enemy. It was impossible to drive him to bay." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
-  phrase key="The enemy" {
-    definition "the hostile force. In this sense it is construed with the verb and pronoun either in the singular or the plural, but more commonly in the singular; as, we have met the enemy and he is ours or they are ours. It was difficult in such a country to track the enemy. It was impossible to drive him to bay. --Macaulay. Syn: Foe; antagonist; opponent. See"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Hostile; inimical." {
+      
+      example sentence="They . . . every day grow more enemy to God." {
+        citation source="Jer. Taylor."
+      }
+    }
   }
-
 }

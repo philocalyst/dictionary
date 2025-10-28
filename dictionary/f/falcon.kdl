@@ -1,18 +1,23 @@
 dictionary-entry headword="Falcon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fal\"con" region="General American"
-
+  
+  etymology "[OE. faucon, faucoun, OF. faucon, falcon, �. faucon, fr. LL. falco, perh. from L. falx, falcis, a sickle or scythe, and named from its curving talons. Cf. Falchion.]"
+  pronunciation respelling="Fal′con" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Falcon , n. [OE. faucon, faucoun, OF. faucon, falcon, ?. faucon, fr. LL. falco, perh. from L. falx, falcis, a sickle or scythe, and named from its curving talons. Cf" {
+    
+    sense definition="One of a family (Falconidæ) of raptorial birds, characterized by a short, hooked beak, strong claws, and powerful flight." {
     }
-
+    
+    sense definition="Any species of the genus Falco, distinguished by having a toothlike lobe on the upper mandible; especially, one of this genus trained to the pursuit of other birds, or game." {
+      
+      example sentence="In the language of falconry, the female peregrine (Falco peregrinus) is exclusively called the falcon." {
+        citation source="Yarrell."
+      }
+    }
+    
+    sense definition="An ancient form of cannon." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Falchion" {
-    definition "One of a family () of raptorial birds, characterized by a short, hooked beak, strong claws, and powerful flight. (b) Any species of the genus , distinguished by having a toothlike lobe on the upper mandible; especially, one of this genus trained to the pursuit of other birds, or game. In the language of falconry, the female peregrine () is exclusively called the falcon. --Yarrell"
-  }
-
-  phrase key="Chanting falcon" {
-    definition "See under"
-  }
-
 }

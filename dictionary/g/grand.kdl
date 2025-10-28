@@ -1,33 +1,58 @@
 dictionary-entry headword="Grand" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mo*gul\"" region="General American"
-
-  etymology "From the Mongolian."
-
-  part-of-speech pos="adjective" {
-    sense definition="A person of the Mongolian race" {
+  
+  etymology "[OE. grant, grount, OF. grant, F. grand, fr. L. grandis; perh. akin to gravis heavy, E. grave, a. Cf. Grandee.]"
+  pronunciation respelling="(grănd)" language="en" script="Latn"
+  pronunciation respelling="(grănd′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Of large size or extent; great; extensive; hence, relatively great; greatest; chief; principal; as, a grand mountain; a grand army; a grand mistake." {
+      
+      example sentence="""
+Making so bold . . . to unseal
+ Their grand commission.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A heavy locomotive for freight traffic, having three pairs of connected driving wheels and a two-wheeled truck" {
-      label type="domain" value="Railroad"
+    
+    sense definition="Great in size, and fine or imposing in appearance or impression; illustrious, dignified, or noble (said of persons); majestic, splendid, magnificent, or sublime (said of things); as, a grand monarch; a grand lord; a grand general; a grand view; a grand conception." {
+      
+      example sentence="""
+They are the highest models of expression, the unapproached
+ masters of the grand style.
+""" {
+        citation source="M. Arnold."
+      }
     }
-
+    
+    sense definition="Having higher rank or more dignity, size, or importance than other persons or things of the same name; as, a grand lodge; a grand vizier; a grand piano, etc." {
+    }
+    
+    sense definition="Standing in the second or some more remote degree of parentage or descent; – generally used in composition; as, grandfather, grandson, grandchild, etc." {
+      
+      example sentence="""
+What cause
+ Mov’d our grand parents, in that happy state,
+ Favor'd of Heaven so highly, to fall off
+ From their Creator.
+""" {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Eng. Law"
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Sculp."
+      
+      label type="domain" value="Eccl."
+    }
   }
-
-  phrase key="Great" {
-    definition "A period in human life in which some great change is supposed to take place in the constitution. The critical periods are thought by some to be the years produced by multiplying 7 into the odd numbers 3, 5, 7, and 9; to which others add the 81st year"
-  }
-
-  phrase key="Grand" {
-    definition "Of large size or extent; great; extensive; hence, relatively great; greatest; chief; principal; as, a grand mountain; a grand army; a grand mistake. --Milton. Making so bold . . . to unseal Their grand commission. --Shak"
-    example "Our grand foe, Satan."
-  }
-
-  phrase key="Grand action" {
-    definition "a pianoforte action, used in grand pianos, in which special devices are employed to obtain perfect action of the hammer in striking and leaving the string"
-  }
-
-  phrase key="Grand Army of the Republic" {
-    definition "an organized voluntary association of men who served in the Union army or navy during the civil war in the United States. The order has chapters, called Posts, throughout the country"
-  }
-
 }

@@ -1,19 +1,59 @@
 dictionary-entry headword="Tool" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Tool (tl), v. i. [Cf. , v. t., 2.] To travel in a vehicle; to ride or drive. [Colloq.] Boys on their bicycles tooling along the well-kept roads. --Illust. American. Tool \\Tool\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tool"
-      cross-reference type="related term" target="tooled"
+  
+  etymology "[OE. tol,tool. AS. tōl; akin to Icel. tōl, Goth. taijan to do, to make, taui deed, work, and perhaps to E. taw to dress leather. √64.]"
+  pronunciation respelling="(too͞l)" language="en" script="Latn"
+  pronunciation respelling="(too͞l)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An instrument such as a hammer, saw, plane, file, and the like, used in the manual arts, to facilitate mechanical operations; any instrument used by a craftsman or laborer at his work; an implement; as, the tools of a joiner, smith, shoe-maker, etc.; also, a cutter, chisel, or other part of an instrument or machine that dresses work." {
     }
-
+    
+    sense definition="A machine for cutting or shaping materials; – also called machine tool." {
+    }
+    
+    sense definition="Hence, any instrument of use or service." {
+      
+      example sentence="""
+That angry fool . . . 
+ Whipping her horse, did with his smarting tool
+ Oft whip her dainty self.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A weapon." {
+      
+      example sentence="Him that is aghast of every tool." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="A person used as an instrument by another person; – a word of reproach; as, men of intrigue have their tools, by whose agency they accomplish their purposes." {
+      
+      example sentence="I was not made for a minion or a tool." {
+        citation source="Burks."
+      }
+    }
   }
-
-  phrase key="tooling" {
-    definition "To shape, form, or finish with a tool. --Ld. Lytton"
-    example "Elaborately tooled."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shape, form, or finish with a tool." {
+    }
+    
+    sense definition="To drive, as a coach." {
+    }
   }
-
-  phrase key="machine tool" {
-    definition "Hence, any instrument of use or service. That angry fool . . . Whipping her horse, did with his smarting tool Oft whip her dainty self. --Spenser"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To travel in a vehicle; to ride or drive." {
+      
+      example sentence="Boys on their bicycles tooling along the well-kept roads." {
+        citation source="Illust. American."
+      }
+    }
   }
-
 }

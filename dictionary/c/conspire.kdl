@@ -1,18 +1,45 @@
 dictionary-entry headword="Conspire" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*spire\"" region="General American"
-
-  etymology "imp. & p. p. {Conspired}; p. pr. & vb. n. {Conspiring}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To make an agreement, esp. a secret agreement, to do some act, as to commit treason or a crime, or to do some unlawful deed; to plot together. They conspired against [Joseph] to slay him. --Gen. xxxvii. 18. You have conspired against our royal person, Joined with an enemy proclaimed. --Shak" {
+  
+  etymology "[F. conspirer, L. conspirare to blow together, harmonize, agree, plot; con- + spirare to breathe, blow. See Spirit.]"
+  pronunciation respelling="(kŏn-spīr′)" language="en" script="Latn"
+  pronunciation respelling="(kŏn-spīrd′)" language="en" script="Latn"
+  pronunciation respelling="Con-spire′ " language="en" script="Latn"
+  pronunciation respelling="Con-spire′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make an agreement, esp. a secret agreement, to do some act, as to commit treason or a crime, or to do some unlawful deed; to plot together." {
+      
+      example sentence="They conspired against [Joseph] to slay him." {
+        citation source="Gen. xxxvii. 18."
+      }
+      
+      example sentence="""
+You have conspired against our royal person,
+ Joined with an enemy proclaimed.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To concur to one end; to agree. The press, the pulpit, and the stage Conspire to censure and expose our age. --Roscommon. Syn: To unite; concur; complot; confederate; league. Conspire \\Con*spire\"\\, v. t. To plot; to plan; to combine for. Angry clouds conspire your overthrow. --Bp. Hall" {
+    
+    sense definition="To concur to one end; to agree." {
+      
+      example sentence="""
+The press, the pulpit, and the stage
+ Conspire to censure and expose our age.
+""" {
+        citation source="Roscommon."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To plot; to plan; to combine for." {
+      
+      example sentence="Angry clouds conspire your overthrow." {
+        citation source="Bp. Hall."
+      }
+    }
+  }
 }

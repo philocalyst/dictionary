@@ -1,14 +1,42 @@
 dictionary-entry headword="Cease" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="To come to an end; to stop; to leave off or give over; to desist; as, the noise ceased. --Prov. xx. 3" {
-      example "To cease from strife."
+  
+  etymology "[OE. cessen, cesen, F. cesser, fr. L. cessare, v. intensive fr. cedere to withdraw. See Cede , and cf. Cessation.]"
+  pronunciation respelling="(sēs)" language="en" script="Latn"
+  pronunciation respelling="(sēst)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To come to an end; to stop; to leave off or give over; to desist; as, the noise ceased." {
     }
-
-    sense definition="To be wanting; to fail; to pass away. The poor shall never cease out of the land. --Deut. xv. 11. Syn: To intermit; desist; stop; abstain; quit; discontinue; refrain; leave off; pause; end" {
+    
+    sense definition="To be wanting; to fail; to pass away." {
+      
+      example sentence="The poor shall never cease out of the land." {
+        citation source="Deut. xv. 11."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put a stop to; to bring to an end." {
+      
+      example sentence="""
+But he, her fears to cease
+ Sent down the meek-eyed peace.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Cease, then, this impious rage." {
+        citation source="Milton"
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Extinction." {
+    }
+  }
 }

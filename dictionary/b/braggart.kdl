@@ -1,13 +1,25 @@
 dictionary-entry headword="Braggart" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Brag\"gart" region="General American"
-
-  etymology "OF. bragard flaunting, vain, bragging. See {Brag}, v. i."
-
-  part-of-speech pos="noun" {
-    sense definition="Braggart , n. A boaster. O, I could play the woman with mine eyes, And braggart with my tongue. --Shak. Braggart \\Brag\"gart\\, a. Boastful. -- , adv" {
-      cross-reference type="related term" target="Brag\"gart*ly"
+  
+  etymology "[OF. bragard flaunting, vain, bragging. See Brag, intransitive verb]"
+  pronunciation respelling="Brag′gart" language="en" script="Latn"
+  pronunciation respelling="Brag′gart" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A boaster." {
+      
+      example sentence="""
+O, I could play the woman with mine eyes,
+ And braggart with my tongue.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Boastful." {
+    }
+  }
 }

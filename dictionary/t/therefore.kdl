@@ -1,22 +1,26 @@
 dictionary-entry headword="Therefore" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="There\"fore" region="General American"
-
-  etymology "OE. therfore. See {There}, and {Fore}, adv., {For}, and cf. {Therefor}."
-
-  part-of-speech pos="interjection" {
-    sense definition="For that or this reason, referring to something previously stated; for that. I have married a wife, and therefore I can not come. --Luke xiv" {
+  
+  etymology "[OE. therfore. See There, and Fore, adverb, For, and cf. Therefor.]"
+  pronunciation respelling="There′fore" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="For that or this reason, referring to something previously stated; for that." {
+      
+      example sentence="I have married a wife, and therefore I can not come." {
+        citation source="Luke xiv. 20."
+      }
+      
+      example sentence="Behold, we have forsaken all, and followed thee; what shall we have therefore?" {
+        citation source="Matt. xix. 27."
+      }
     }
-
+    
+    sense definition="Consequently; by consequence." {
+      
+      example sentence="He blushes; therefore he is guilty." {
+        citation source="Spectator."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Behold, we have forsaken all, and followed thee; what shall we have therefore? --Matt. xix" {
-    }
-
-    sense definition="2. Consequently; by consequence. He blushes; therefore he is guilty. --Spectator. Syn: See" {
-      cross-reference type="related term" target="Then"
-    }
-
-  }
-
 }

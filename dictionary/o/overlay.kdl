@@ -1,38 +1,52 @@
 dictionary-entry headword="Overlay" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="O\"ver*lay`" region="General American"
-
-  etymology "imp. & p. p. {Overlaid}; p. pr. & vb. n. {Overlaying}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A covering. --Sir W. Scott" {
+  pronunciation respelling="Oˊver-lay′" language="en" script="Latn"
+  pronunciation respelling="O′ver-layˊ" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lay, or spread, something over or across; hence, to cover; to overwhelm; to press excessively upon." {
+      
+      example sentence="When any country is overlaid by the multitude which live upon it." {
+        citation source="Sir W. Raleigh."
+      }
+      
+      example sentence="As when a cloud his beams doth overlay." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Framed of cedar overlaid with gold." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+And overlay
+ With this portentous bridge the dark abyss.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A piece of paper pasted upon the tympan sheet to improve the impression by making it stronger at a particular place. Overlay \\O`ver*lay\"\\, v. t" {
-      label type="domain" value="Printing"
+    
+    sense definition="To smother with a close covering, or by lying upon." {
+      
+      example sentence="This woman’s child died in the night; because she overlaid it." {
+        citation source="1 Kings iii. 19."
+      }
+      
+      example sentence="A heap of ashes that o'erlays your fire." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To smother with a close covering, or by lying upon. This woman's child died in the night; because she overlaid it. --1 Kings iii" {
+    
+    sense definition="To put an overlay on." {
     }
-
-    sense definition="A heap of ashes that o'erlays your fire. --Dryden" {
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To lay, or spread, something over or across; hence, to cover; to overwhelm; to press excessively upon. When any country is overlaid by the multitude which live upon it. --Sir W. Raleigh. As when a cloud his beams doth overlay. --Spenser. Framed of cedar overlaid with gold. --Milton. And overlay With this portentous bridge the dark abyss. --Milton" {
+    
+    sense definition="A covering." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To put an overlay on. Overlie \\O`ver*lie\"\\, v. t. [imp. ; p. p. ; p. pr. & vb. n. .] To lie over or upon; specifically, to suffocate by lying upon; as, to overlie an infant. --Quain. A woman by negligence overlieth her child in her sleeping. --Chaucer" {
-      label type="domain" value="Printing"
-      cross-reference type="related term" target="Overlay"
-      cross-reference type="related term" target="Overlain"
-      cross-reference type="related term" target="Overlying"
+    
+    sense definition="A piece of paper pasted upon the tympan sheet to improve the impression by making it stronger at a particular place." {
     }
-
   }
-
 }

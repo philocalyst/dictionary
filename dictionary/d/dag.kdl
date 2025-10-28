@@ -1,27 +1,56 @@
 dictionary-entry headword="Dag" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A dagger; a poniard. [Obs.] --Johnson" {
-    }
-
-    sense definition="A large pistol formerly used. [Obs.] The Spaniards discharged their dags, and hurt some. --Foxe. A sort of pistol, called dag, was used about the same time as hand guns and harquebuts. --Grose" {
-    }
-
-    sense definition="(Zo[\"o]l.) The unbranched antler of a young deer. Dag \\Dag\\, n. [Of Scand. origin; cf. Sw. dagg, Icel. d[\"o]gg. [root]71. See .] A misty shower; dew. [Obs.] Dag \\Dag\\, n. [OE. dagge (cf. ); or cf. AS. d[=a]g what is dangling.] A loose end; a dangling shred. Daglocks, clotted locks hanging in dags or jags at a sheep's tail. --Wedgwood. Dag \\Dag\\, v. t. [1, from dew. 2, from a loose end.]" {
-      cross-reference type="related term" target="Dew"
-      cross-reference type="related term" target="Dagger"
-      cross-reference type="related term" target="Dag"
-      cross-reference type="related term" target="Dag"
-    }
-
-    sense definition="To cut into jags or points; to slash; as, to dag a garment. [Obs.] --Wright. Dag \\Dag\\, v. i. To be misty; to drizzle. [Prov. Eng.]" {
-    }
-
-  }
-
+  
+  etymology "[Cf. F. dague, LL. daga, D. dagge (fr. French); all prob. fr. Celtic; Cf. Gael. dag a pistol, Armor. dag dagger, W. dager, dagr, Ir. daigear. Cf. Dagger.]"
+  pronunciation respelling="(dăg)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To daggle or bemire. [Prov. Eng.] --Johnson" {
+    
+    sense definition="A dagger; a poniard." {
     }
-
+    
+    sense definition="A large pistol formerly used." {
+      
+      example sentence="The Spaniards discharged their dags, and hurt some." {
+        citation source="Foxe."
+      }
+      
+      example sentence="A sort of pistol, called dag, was used about the same time as hand guns and harquebuts." {
+        citation source="Grose."
+      }
+    }
+    
+    sense definition="The unbranched antler of a young deer." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A misty shower; dew." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A loose end; a dangling shred." {
+      
+      example sentence="Daglocks, clotted locks hanging in dags or jags at a sheep’s tail." {
+        citation source="Wedgwood."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To daggle or bemire." {
+    }
+    
+    sense definition="To cut into jags or points; to slash; as, to dag a garment." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be misty; to drizzle." {
+    }
+  }
 }

@@ -1,42 +1,86 @@
 dictionary-entry headword="Rag" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Colloq."
-
-  part-of-speech pos="adjective" {
-    sense definition="To play or compose (a piece, melody, etc.) in syncopated time" {
-      label type="domain" value="Music"
+  
+  etymology "[Cf. Icel. rægja to calumniate, OHG. ruogen to accuse, G. rügen to censure, AS. wrēgan, Goth. wrōhjan to accuse.]"
+  pronunciation respelling="(răg)" language="en" script="Latn"
+  pronunciation respelling="(răg)" language="en" script="Latn"
+  pronunciation respelling="(răgd)" language="en" script="Latn"
+  pronunciation respelling="(răg′gĭng)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To scold or rail at; to rate; to tease; to torment; to banter." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To dance to ragtime music, esp. in some manner considered indecorous. [Colloq. or Slang] Rag \\Rag\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Ragged"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A piece of cloth torn off; a tattered piece of cloth; a shred; a tatter; a fragment." {
+      
+      example sentence="""
+Cowls, hoods, and habits, with their wearers, tossed,
+ And fluttered into rags.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Not having otherwise any rag of legality to cover the shame of their cruelty." {
+        citation source="Fuller."
+      }
     }
-
+    
+    sense definition="Hence, mean or tattered attire; worn-out dress." {
+      
+      example sentence="And virtue, though in rags, will keep me warm." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A shabby, beggarly fellow; a ragamuffin." {
+      
+      example sentence="The other zealous rag is the compositor." {
+        citation source="B. Jonson."
+      }
+      
+      example sentence="Upon the proclamation, they all came in, both tag and rag." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A coarse kind of rock, somewhat cellular in texture." {
+    }
+    
+    sense definition="A ragged edge." {
+    }
+    
+    sense definition="A sail, or any piece of canvas." {
+      
+      example sentence="Our ship was a clipper with every rag set." {
+        citation source="Lowell."
+      }
+    }
   }
-
-  phrase key="Ragging" {
-    definition "A piece of cloth torn off; a tattered piece of cloth; a shred; a tatter; a fragment. Cowls, hoods, and habits, with their wearers, tossed, And fluttered into rags. --Milton. Not having otherwise any rag of legality to cover the shame of their cruelty. --Fuller"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To become tattered." {
+    }
   }
-
-  phrase key="Rag bolt" {
-    definition "an iron pin with barbs on its shank to retain it in place"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To break (ore) into lumps for sorting." {
+    }
+    
+    sense definition="To cut or dress roughly, as a grindstone." {
+    }
   }
-
-  phrase key="Rag carpet" {
-    definition "a carpet of which the weft consists of narrow of cloth sewed together, end to end"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To play or compose (a piece, melody, etc.) in syncopated time." {
+    }
+    
+    sense definition="To dance to ragtime music, esp. in some manner considered indecorous." {
+    }
   }
-
-  phrase key="Rag dust" {
-    definition "fine particles of ground-up rags, used in making papier-mach and wall papers"
-  }
-
-  phrase key="Rag wheel" {
-    definition "A chain wheel; a sprocket wheel. (b) A polishing wheel made of disks of cloth clamped together on a mandrel"
-  }
-
-  phrase key="Rag wool" {
-    definition "To break (ore) into lumps for sorting"
-  }
-
 }

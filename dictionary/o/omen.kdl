@@ -1,17 +1,29 @@
 dictionary-entry headword="Omen" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="O\"men" region="General American"
-
-  etymology "L. omen, the original form being osmen, according to Varro."
-
+  
+  etymology "[L. omen, the original form being osmen, according to Varro.]"
+  pronunciation respelling="O′men" language="en" script="Latn"
+  pronunciation respelling="O′men" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Omen , n. An occurrence supposed to portend, or show the character of, some future event; any indication or action regarded as a foreshowing; a foreboding; a presage; an augury. Bid go with evil omen, and the brand Of infamy upon my name. --Milton. Omen \\O\"men\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Omened"
+    
+    sense definition="An occurrence supposed to portend, or show the character of, some future event; any indication or action regarded as a foreshowing; a foreboding; a presage; an augury." {
+      
+      example sentence="""
+Bid go with evil omen, and the brand
+ Of infamy upon my name.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Omening" {
-    definition "] To divine or to foreshow by signs or portents; to have omens or premonitions regarding; to predict; to augur; as, to omen ill of an enterprise. The yet unknown verdict, of which, however, all omened the tragical contents. --Sir W. Scott"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To divine or to foreshow by signs or portents; to have omens or premonitions regarding; to predict; to augur; as, to omen ill of an enterprise." {
+      
+      example sentence="The yet unknown verdict, of which, however, all omened the tragical contents." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
 }

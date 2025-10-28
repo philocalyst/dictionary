@@ -1,16 +1,30 @@
 dictionary-entry headword="Salary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sal\"a*ry" region="General American"
-
-  etymology "L. salarius."
-
+  
+  etymology "[L. salarius.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Sal′a-ry" language="en" script="Latn"
+  pronunciation respelling="Sal′a-ry" language="en" script="Latn"
+  pronunciation respelling="Sal′a-ry " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Salary , a. Saline [Obs.] Salary \\Sal\"a*ry\\, n.; pl. . [F. salaire, L. salarium, originally, salt money, the money given to the Roman soldiers for salt, which was a part of their pay, fr. salarius belonging to salt, fr. sal salt. See .] The recompense or consideration paid, or stipulated to be paid, to a person at regular intervals for services; fixed wages, as by the year, quarter, or month; stipend; hire. This is hire and salary, not revenge. --Shak. Note: Recompense for services paid at, or reckoned by, short intervals, as a day or week, is usually called wages. Syn: Stipend; pay; wages; hire; allowance. Salary \\Sal\"a*ry\\ v. t. [imp. & p. p. ; p. pr. & vb. n. .] To pay, or agree to pay, a salary to; to attach salary to; as, to salary a clerk; to salary a position" {
-      cross-reference type="related term" target="Salaries"
-      cross-reference type="related term" target="Salt"
-      cross-reference type="related term" target="Salaried"
-      cross-reference type="related term" target="Salarying"
+    
+    sense definition="Saline" {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The recompense or consideration paid, or stipulated to be paid, to a person at regular intervals for services; fixed wages, as by the year, quarter, or month; stipend; hire." {
+      
+      example sentence="This is hire and salary, not revenge." {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pay, or agree to pay, a salary to; to attach salary to; as, to salary a clerk; to salary a position." {
+    }
+  }
 }

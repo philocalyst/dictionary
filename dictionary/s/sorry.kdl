@@ -1,23 +1,41 @@
 dictionary-entry headword="Sorry" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sor\"ry" region="General American"
-
-  etymology "Compar. {Sorrier}; superl. {Sorriest}."
-
+  
+  etymology "[OE. sory, sary, AS. sārig, fr. sār, noun, sore. See Sore, noun & adjective The original sense was, painful; hence, miserable, sad.]"
+  pronunciation respelling="Sor′ry" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Grieved for the loss of some good; pained for some evil; feeling regret; -- now generally used to express light grief or affliction, but formerly often used to express deeper feeling. --Piers Plowman. Ye were made sorry after a godly manner. --2 Cor. vii. 9. I am sorry for thee, friend; 't is the duke's pleasure. --Shak. She entered, were he lief or sorry. --Spenser" {
-      example "I am sorry for my sins."
+    
+    sense definition="Grieved for the loss of some good; pained for some evil; feeling regret; – now generally used to express light grief or affliction, but formerly often used to express deeper feeling." {
+      
+      example sentence="Ye were made sorry after a godly manner." {
+        citation source="2 Cor. vii. 9."
+      }
+      
+      example sentence="I am sorry for thee, friend; ’t is the duke's pleasure." {
+        citation source="Shak."
+      }
+      
+      example sentence="She entered, were he lief or sorry." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Melancholy; dismal; gloomy; mournful. --Spenser. All full of chirking was this sorry place. --Chaucer" {
+    
+    sense definition="Melancholy; dismal; gloomy; mournful." {
+      
+      example sentence="All full of chirking was this sorry place." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="Poor; mean; worthless; as, a sorry excuse." {
+      
+      example sentence="Cheeks of sorry grain will serve." {
+        citation source="Milton."
+      }
+      
+      example sentence="Good fruit will sometimes grow on a sorry tree." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Poor; mean; worthless; as, a sorry excuse. --Chaucer. Cheeks of sorry grain will serve. --Milton. Good fruit will sometimes grow on a sorry tree. --Sir W. Scott. Syn: Hurt; afflicted; mortified; vexed; chagrined; melancholy; dismal; poor; mean; pitiful" {
-      example "With sorry grace."
-    }
-
-  }
-
 }

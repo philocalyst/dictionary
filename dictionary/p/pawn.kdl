@@ -1,26 +1,57 @@
 dictionary-entry headword="Pawn" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Pawn , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pawned"
+  
+  etymology "[OE. paune, poun, OF. peon, poon, F. pion, LL. pedo a foot soldier, fr. L. pes, pedis, foot. See Foot, and cf. Pioneer, Peon.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="See Pan, the masticatory." {
     }
-
   }
-
-  phrase key="Pawning" {
-    definition "To give or deposit in pledge, or as security for the payment of money borrowed; to put in pawn; to pledge; as, to pawn one's watch. Pawn \\Pawn\\, n. See , the masticatory. Pawn \\Pawn\\, n. A man or piece of the lowest rank. Pawn \\Pawn\\, n. [OF. pan pledge, assurance, skirt, piece, F. pan skirt, lappet, piece, from L. pannus. See .]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A man or piece of the lowest rank." {
+    }
   }
-
-  phrase key="Pledge" {
-    definition "State of being pledged; a pledge for the fulfillment of a promise. [R.] Redeem from broking pawn the blemish'd crown. --Shak. As the morning dew is a pawn of the evening fatness. --Donne"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="State of being pledged; a pledge for the fulfillment of a promise." {
+      
+      example sentence="Redeem from broking pawn the blemish’d crown." {
+        citation source="Shak."
+      }
+      
+      example sentence="As the morning dew is a pawn of the evening fatness." {
+        citation source="Donne."
+      }
+    }
+    
+    sense definition="A stake hazarded in a wager." {
+      
+      example sentence="""
+My life I never held but as a pawn
+ To wage against thy enemies.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="In pawn" {
-    definition "in the state of being pledged. --Shak"
-    example "Sweet wife, my honor is at pawn."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give or deposit in pledge, or as security for the payment of money borrowed; to put in pawn; to pledge; as, to pawn one's watch." {
+      
+      example sentence="And pawned the last remaining piece of plate." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To pledge for the fulfillment of a promise; to stake; to risk; to wager; to hazard." {
+      
+      example sentence="Pawning his honor to obtain his lust." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Pawn ticket" {
-    definition "a receipt given by the pawnbroker for an article pledged"
-  }
-
 }

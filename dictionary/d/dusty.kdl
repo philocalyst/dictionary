@@ -1,19 +1,26 @@
-dictionary-entry headword="Dusty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dust\"y" region="General American"
-
-  etymology "Compar. {Dustier}; superl. {Dustiest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Filled, covered, or sprinkled with dust; clouded with dust; as, a dusty table; also, reducing to dust. And all our yesterdays have lighted fools The way to dusty death. --Shak" {
+dictionary-entry headword="dusty" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. dystig. See Dust.]"
+  pronunciation respelling="(dŭst′y̆)" language="en" script="Latn"
+  pronunciation respelling="(dŭst′ĭ-ẽr)" language="en" script="Latn"
+  pronunciation respelling="(dŭst′ĭ-ĕst)" language="en" script="Latn"
+  pronunciation respelling="dust′y " language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Filled, covered, or sprinkled with dust; clouded with dust; as, a dusty table; a dusty attic; also, reducing to dust." {
+      
+      example sentence="""
+And all our yesterdays have lighted fools
+ The way to dusty death.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Like dust; of the color of dust; as a dusty white" {
+    
+    sense definition="Like dust; of the color of dust; as, a dusty white." {
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Dusty miller" {
-    definition "a plant (); -- so called because of the ashy-white coating of its leaves"
-  }
-
 }

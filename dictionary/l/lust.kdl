@@ -1,35 +1,60 @@
 dictionary-entry headword="Lust" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. lust, lust, pleasure, longing; akin to OS., D., G., & Sw. lust, Dan. & Icel. lyst, Goth lustus, and perh. tom Skr. lush to desire, or to E. loose. Cf. {List} to please, {Listless}."
-
+  
+  etymology "[AS. lust, lust, pleasure, longing; akin to OS., D., G., & Sw. lust, Dan. & Icel. lyst, Goth lustus, and perh. tom Skr. lush to desire, or to E. loose. Cf. List to please, Listless.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Pleasure. [Obs.] --Chaucer" {
-      example "Lust and jollity."
+    
+    sense definition="Pleasure." {
     }
-
-    sense definition="Inclination; desire. [Obs.] For little lust had she to talk of aught. --Spenser. My lust to devotion is little. --Bp. Hall" {
+    
+    sense definition="Inclination; desire." {
+      
+      example sentence="For little lust had she to talk of aught." {
+        citation source="Spenser."
+      }
+      
+      example sentence="My lust to devotion is little." {
+        citation source="Bp. Hall."
+      }
     }
-
-    sense definition="Licentious craving; sexual appetite. --Milton" {
+    
+    sense definition="Longing desire; eagerness to possess or enjoy; – in a had sense; as, the lust of gain." {
+      
+      example sentence="The lust of reigning."
     }
-
+    
+    sense definition="Licentious craving; a strong sexual appetite." {
+    }
+    
+    sense definition="Hence: Virility; vigor; active power." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Longing desire; eagerness to possess or enjoy; -- in a had sense; as, the lust of gain. The lust of reigning. --Milton" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To list; to like." {
+      
+      example sentence="""
+In the water vessel he it cast
+ When that him luste.
+""" {
+        citation source="Chaucer."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Hence: Virility; vigor; active power. [Obs.] --Bacon. Lust \\Lust\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Lusted"
+    
+    sense definition="To have an eager, passionate, and especially an inordinate or sinful desire, as for the gratification of the sexual appetite or of covetousness; – often with after." {
+      
+      example sentence="Whatsoever thy soul lusteth after." {
+        citation source="Deut. xii. 15."
+      }
+      
+      example sentence="Whosoever looketh on a woman to lust after her, hath committed adultery with her already in his heart." {
+        citation source="Matt. v. 28."
+      }
+      
+      example sentence="The spirit that dwelleth in us lusteth to envy." {
+        citation source="James iv. 5."
+      }
     }
-
   }
-
-  phrase key="Lusting" {
-    definition "To list; to like. [Obs.] --Chaucer. --Latimer. Note: In earlier usage lust was impersonal. In the water vessel he it cast When that him luste. --Chaucer"
-    example "Do so if thou lust."
-  }
-
 }

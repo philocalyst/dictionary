@@ -1,29 +1,40 @@
 dictionary-entry headword="Fleece" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. flees, AS. fle['o"
-
-  part-of-speech pos="adjective" {
-    sense definition="The entire coat of wood that covers a sheep or other similar animal; also, the quantity shorn from a sheep, or animal, at one time. Who shore me Like a tame wether, all my precious fleece. --Milton" {
+  
+  etymology "[OE. flees, AS. fleós; akin to D. flies, vlies.]"
+  pronunciation respelling="(flēs)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The entire coat of wool that covers a sheep or other similar animal; also, the quantity shorn from a sheep, or animal, at one time." {
+      
+      example sentence="""
+Who shore me
+ Like a tame wether, all my precious fleece.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Any soft woolly covering resembling a fleece" {
+    
+    sense definition="Any soft woolly covering resembling a fleece." {
     }
-
-    sense definition="The fine web of cotton or wool removed by the doffing knife from the cylinder of a carding machine" {
-      label type="domain" value="Manuf"
+    
+    sense definition="The fine web of cotton or wool removed by the doffing knife from the cylinder of a carding machine." {
     }
-
   }
-
-  phrase key="Fleece wool" {
-    definition "wool shorn from the sheep"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To deprive of a fleece, or natural covering of wool." {
+    }
+    
+    sense definition="To strip of money or other property unjustly, especially by trickery or fraud; to bring to straits by oppressions and exactions." {
+      
+      example sentence="Whilst pope and prince shared the wool betwixt them, the people were finely fleeced." {
+        citation source="Fuller."
+      }
+    }
+    
+    sense definition="To spread over as with wool." {
+    }
   }
-
-  phrase key="Golden fleece" {
-    definition "See under . Fleece \\Fleece\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Fleecing" {
-    definition "To deprive of a fleece, or natural covering of wool"
-  }
-
 }

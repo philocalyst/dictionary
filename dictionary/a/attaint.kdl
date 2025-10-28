@@ -1,51 +1,78 @@
 dictionary-entry headword="Attaint" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="At*taint\"" region="General American"
-
-  etymology "imp. & p. p. {Attainted}; p. pr. & vb. n. {Attainting}."
-
-  part-of-speech pos="noun" {
-    sense definition="To attain; to get act; to hit. [Obs.]" {
+  
+  etymology "[OE. atteynten to convict, fr. atteynt, OF. ateint, p. p. of ateindre, ataindre. The meanings 3, 4, 5, and 6 were influenced by a supposed connection with taint. See Attain, Attainder.]"
+  pronunciation respelling="At-taint′" language="en" script="Latn"
+  pronunciation respelling="At-taint′" language="en" script="Latn"
+  pronunciation respelling="At-taint′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To attain; to get act; to hit." {
     }
-
-    sense definition="To affect or infect, as with physical or mental disease or with moral contagion; to taint or corrupt. My tender youth was never yet attaint With any passion of inflaming love. --Shak" {
+    
+    sense definition="To find guilty; to convict; – said esp. of a jury on trial for giving a false verdict." {
+      
+      example sentence="Upon sufficient proof attainted of some open act by men of his own condition." {
+        citation source="Blackstone."
+      }
     }
-
-    sense definition="To stain; to obscure; to sully; to disgrace; to cloud with infamy. For so exceeding shone his glistring ray, That Ph?bus' golden face it did attaint. --Spenser. Lest she with blame her honor should attaint. --Spenser. Attaint \\At*taint\"\\, p. p. Attainted; corrupted. [Obs.] --Shak. Attaint \\At*taint\"\\, n. [OF. attainte. See , v.]" {
-      cross-reference type="related term" target="Attaint"
+    
+    sense definition="To subject (a person) to the legal condition formerly resulting from a sentence of death or outlawry, pronounced in respect of treason or felony; to affect by attainder." {
+      
+      example sentence="No person shall be attainted of high treason where corruption of blood is incurred, but by the oath of two witnesses." {
+        citation source="Stat. 7 & 8 Wm. III."
+      }
     }
-
-    sense definition="An infecting influence. [R.] --Shak" {
+    
+    sense definition="To accuse; to charge with a crime or a dishonorable act." {
     }
-
+    
+    sense definition="To affect or infect, as with physical or mental disease or with moral contagion; to taint or corrupt." {
+      
+      example sentence="""
+My tender youth was never yet attaint
+ With any passion of inflaming love.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To stain; to obscure; to sully; to disgrace; to cloud with infamy." {
+      
+      example sentence="""
+For so exceeding shone his glistring ray,
+ That Phœbus’ golden face it did attaint.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Lest she with blame her honor should attaint." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To find guilty; to convict; -- said esp. of a jury on trial for giving a false verdict. [Obs.] Upon sufficient proof attainted of some open act by men of his own condition. --Blackstone" {
-      label type="domain" value="Old Law"
+  
+  part-of-speech pos="past participle" {
+    
+    sense definition="Attainted; corrupted." {
     }
-
-    sense definition="To subject (a person) to the legal condition formerly resulting from a sentence of death or outlawry, pronounced in respect of treason or felony; to affect by attainder. No person shall be attainted of high treason where corruption of blood is incurred, but by the oath of two witnesses. --Stat. 7 & 8 Wm. III" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="To accuse; to charge with a crime or a dishonorable act. [Archaic]" {
-    }
-
-    sense definition="A touch or hit. --Sir W. Scott" {
-    }
-
-    sense definition="A blow or wound on the leg of a horse, made by overreaching. --White" {
-      label type="domain" value="Far"
-    }
-
-    sense definition="A writ which lies after judgment, to inquire whether a jury has given a false verdict in any court of record; also, the convicting of the jury so tried. --Bouvier" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="A stain or taint; disgrace. See . --Shak" {
-      cross-reference type="related term" target="Taint"
-    }
-
   }
-
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A touch or hit." {
+    }
+    
+    sense definition="A blow or wound on the leg of a horse, made by overreaching." {
+    }
+    
+    sense definition="A writ which lies after judgment, to inquire whether a jury has given a false verdict in any court of record; also, the convicting of the jury so tried." {
+    }
+    
+    sense definition="A stain or taint; disgrace. See Taint." {
+    }
+    
+    sense definition="An infecting influence." {
+    }
+  }
 }

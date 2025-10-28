@@ -1,18 +1,30 @@
 dictionary-entry headword="Pursuit" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pur*suit\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Pursuit , n. [F. poursuite, fr. poursuivre. See" {
+  
+  etymology "[F. poursuite, fr. poursuivre. See Pursue, transitive verb]"
+  pronunciation respelling="Pur-suit′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of following or going after; esp., a following with haste, either for sport or in hostility; chase; prosecution; as, the pursuit of game; the pursuit of an enemy." {
+      
+      example sentence="Weak we are, and can not shun pursuit." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A following with a view to reach, accomplish, or obtain; endeavor to attain to or gain; as, the pursuit of knowledge; the pursuit of happiness or pleasure." {
+    }
+    
+    sense definition="Course of business or occupation; continued employment with a view to same end; as, mercantile pursuits; a literary pursuit." {
+    }
+    
+    sense definition="Prosecution." {
+      
+      example sentence="That pursuit for tithes ought, and of ancient time did pertain to the spiritual court." {
+        citation source="Fuller."
+      }
+      
+      label type="domain" value="Geom."
+    }
   }
-
-  phrase key="Pursue" {
-    definition "The act of following or going after; esp., a following with haste, either for sport or in hostility; chase; prosecution; as, the pursuit of game; the pursuit of an enemy. --Clarendon. Weak we are, and can not shun pursuit. --Shak"
-  }
-
-  phrase key="Curve of pursuit" {
-    definition "a curve described by a point which is at each instant moving towards a second point, which is itself moving according to some specified law"
-  }
-
 }

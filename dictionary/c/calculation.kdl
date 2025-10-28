@@ -1,17 +1,27 @@
 dictionary-entry headword="Calculation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cal`cu*la\"tion" region="General American"
-
+  
+  etymology "[OE. calculation, fr. L. calculatio; cf. OF. calcucation.]"
+  pronunciation respelling="(-lā′shŭn)" language="en" script="Latn"
+  pronunciation respelling="Calˊcu-la′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act or process, or the result, of calculating; computation; reckoning, estimate. --Nichol. The mountain is not so his calculation makes it. --Boyle" {
-      example "The calculation of eclipses."
+    
+    sense definition="The act or process, or the result, of calculating; computation; reckoning, estimate." {
+      
+      example sentence="The mountain is not so his calculation makes it." {
+        citation source="Boyle."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="An expectation based on circumstances. The lazy gossips of the port, Abhorrent of a calculation crost, Began to chafe as at a personal wrong. --Tennyson" {
+    
+    sense definition="An expectation based on circumstances." {
+      
+      example sentence="""
+The lazy gossips of the port,
+ Abhorrent of a calculation crost,
+ Began to chafe as at a personal wrong.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
 }

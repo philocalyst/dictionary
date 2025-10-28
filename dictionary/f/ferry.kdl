@@ -1,27 +1,49 @@
 dictionary-entry headword="Ferry" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fer\"ry" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Ferry , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Ferried"
+  
+  etymology "[OE. ferien to convey, AS. ferian, from faran to go; akin to Icel. ferja to ferry, Goth. farjan to sail. See Fare.]"
+  pronunciation respelling="(fĕr′ry̆)" language="en" script="Latn"
+  pronunciation respelling="(-rĭd)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Fer′ry " language="en" script="Latn"
+  pronunciation respelling="Fer′ry" language="en" script="Latn"
+  pronunciation respelling="Fer′ry" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To carry or transport over a river, strait, or other narrow water, in a boat." {
     }
-
   }
-
-  phrase key="Ferrying" {
-    definition "] [OE. ferien to convey, AS. ferian, from faran to go; akin to Icel. ferja to ferry, Goth. farjan to sail. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pass over water in a boat or by a ferry." {
+      
+      example sentence="""
+They ferry over this Lethean sound
+ Both to and fro.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Fare" {
-    definition "A place where persons or things are carried across a river, arm of the sea, etc., in a ferryboat. It can pass the ferry backward into light. --Milton. To row me o'er the ferry. --Campbell"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A place where persons or things are carried across a river, arm of the sea, etc., in a ferryboat." {
+      
+      example sentence="It can pass the ferry backward into light." {
+        citation source="Milton."
+      }
+      
+      example sentence="To row me o’er the ferry." {
+        citation source="Campbell."
+      }
+    }
+    
+    sense definition="A vessel in which passengers and goods are conveyed over narrow waters; a ferryboat; a wherry." {
+    }
+    
+    sense definition="A franchise or right to maintain a vessel for carrying passengers and freight across a river, bay, etc., charging tolls." {
+    }
   }
-
-  phrase key="Ferry bridge" {
-    definition "a ferryboat adapted in its structure for the transfer of railroad trains across a river or bay"
-  }
-
-  phrase key="Ferry railway" {
-    definition "See under"
-  }
-
 }

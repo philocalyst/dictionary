@@ -1,55 +1,102 @@
 dictionary-entry headword="Clap" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="To knock, as at a door. --Chaucer" {
+  
+  etymology "[AS. clappan; akin to Icel. & Sw. klappa, D, klappen, to clap, prate, G. klaffen, v. i., to split open, yelp, klopfen, v. t. & i., to knock.]"
+  pronunciation respelling="(klăp)" language="en" script="Latn"
+  pronunciation respelling="(klăpt)" language="en" script="Latn"
+  pronunciation respelling="(klăp)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strike; to slap; to strike, or strike together, with a quick motion, so, as to make a sharp noise; as, to clap one’s hands; a clapping of wings." {
+      
+      example sentence="""
+Then like a bird it sits and sings,
+ And whets and claps its silver wings.
+""" {
+        citation source="Marvell."
+      }
     }
-
+    
+    sense definition="To thrust, drive, put, or close, in a hasty or abrupt manner; – often followed by to, into, on, or upon." {
+      
+      example sentence="He had just time to get in and clap to the door." {
+        citation source="Locke"
+      }
+      
+      example sentence="Clap an extinguisher upon your irony." {
+        citation source="Lamb."
+      }
+    }
+    
+    sense definition="To manifest approbation of, by striking the hands together; to applaud; as, to clap a performance." {
+    }
+    
+    sense definition="To express contempt or derision." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To knock, as at a door." {
+    }
+    
+    sense definition="To strike the hands together in applause." {
+      
+      example sentence="Their ladies bid them clap." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To come together suddenly with noise." {
+      
+      example sentence="The doors around me clapped." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To enter with alacrity and briskness; – with to or into." {
+    }
+    
+    sense definition="To talk noisily; to chatter loudly." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To strike the hands together in applause. Their ladies bid them clap. --Shak" {
+    
+    sense definition="A loud noise made by sudden collision; a bang." {
     }
-
-    sense definition="To come together suddenly with noise. The doors around me clapped. --Dryden" {
+    
+    sense definition="A burst of sound; a sudden explosion." {
+      
+      example sentence="Horrible claps of thunder." {
+        citation source="Hakewill."
+      }
     }
-
-    sense definition="To enter with alacrity and briskness; -- with to or into. [Obs.] --Shak" {
-      example "Shall we clap into it roundly, without . . . saying we are hoarse?"
+    
+    sense definition="A single, sudden act or motion; a stroke; a blow." {
+      
+      example sentence="What, fifty of my followers at a clap!" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To talk noisily; to chatter loudly. [Obs.] --Chaucer. Clap \\Clap\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Clapped"
+    
+    sense definition="A striking of hands to express approbation." {
+      
+      example sentence="Unextrected claps or hisses." {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="Noisy talk; chatter." {
+    }
+    
+    sense definition="The nether part of the beak of a hawk." {
+    }
   }
-
-  phrase key="Clapping" {
-    definition "To strike; to slap; to strike, or strike together, with a quick motion, so, as to make a sharp noise; as, to clap one's hands; a clapping of wings. Then like a bird it sits and sings, And whets and claps its silver wings. --Marvell"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Gonorrhea." {
+    }
   }
-
-  phrase key="To clap hands" {
-    definition "To pledge faith by joining hands. --Shak. (b) To express contempt or derision. [Obs.] --Lam. ii. 15"
-  }
-
-  phrase key="To clap hold of" {
-    definition "to seize roughly or quickly"
-  }
-
-  phrase key="To clap up" {
-    definition "A loud noise made by sudden collision; a bang. --Swift"
-    example "Give the door such a clap, as you go out, as will shake the whole room."
-  }
-
-  phrase key="Clap dish" {
-    definition "See , under , n"
-  }
-
-  phrase key="Clap net" {
-    definition "a net for taking birds, made to close or clap together. Clap \\Clap\\, n. Gonorrhea"
-  }
-
 }

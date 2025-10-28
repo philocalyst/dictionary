@@ -1,30 +1,36 @@
 dictionary-entry headword="Snuffle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Snuf\"fle" region="General American"
-
-  etymology "Colloq."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of snuffing; a sound made by the air passing through the nose when obstructed. This dread sovereign, Breath, in its passage, gave a snort or snuffle. --Coleridge" {
+  
+  etymology "[Freq. of snuff, v.i.; akin to LG. snuffeln, G. schnüffeln, D. snuffeln, Dan. snövle. Cf. Sniffle.]"
+  pronunciation respelling="Snuf′fle" language="en" script="Latn"
+  pronunciation respelling="Snuf′fle" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To speak through the nose; to breathe through the nose when it is obstructed, so as to make a broken sound." {
+      
+      example sentence="""
+One clad in purple
+ Eats, and recites some lamentable rhyme . . . 
+ Snuffling at nose, and croaking in his throat.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="An affected nasal twang; hence, cant; hypocrisy" {
+    
+    sense definition="The act of snuffing; a sound made by the air passing through the nose when obstructed." {
+      
+      example sentence="This dread sovereign, Breath, in its passage, gave a snort or snuffle." {
+        citation source="Coleridge."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="pl. Obstruction of the nose by mucus; nasal catarrh of infants or children. Snuffle \\Snuf\"fle\\, v. i. [imp. & p. p. ; p. pr. & vb. n. .] [Freq. of snuff, v.i.; akin to LG. snuffeln, G. schn[\"u]ffeln, D. snuffeln, Dan. sn[\"o]vle. Cf" {
-      cross-reference type="related term" target="Snuffled"
-      cross-reference type="related term" target="Snuffling"
+    
+    sense definition="An affected nasal twang; hence, cant; hypocrisy." {
     }
-
+    
+    sense definition="Obstruction of the nose by mucus; nasal catarrh of infants or children." {
+    }
   }
-
-  phrase key="Sniffle" {
-    definition "] To speak through the nose; to breathe through the nose when it is obstructed, so as to make a broken sound. One clad in purple Eats, and recites some lamentable rhyme . . . Snuffling at nose, and croaking in his throat. --Dryden"
-  }
-
 }

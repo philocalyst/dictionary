@@ -1,56 +1,94 @@
 dictionary-entry headword="Ease" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. ese, eise, F. aise; akin to Pr. ais, aise, OIt. asio, It. agio; of uncertain origin; cf. L. ansa handle, occasion, opportunity. Cf. {Agio}, {Disease}."
-
+  
+  etymology "[OE. ese, eise, F. aise; akin to Pr. ais, aise, OIt. asio, It. agio; of uncertain origin; cf. L. ansa handle, occasion, opportunity. Cf. Agio, Disease.]"
+  pronunciation respelling="(ēz)" language="en" script="Latn"
+  pronunciation respelling="(ēz)" language="en" script="Latn"
+  pronunciation respelling="(ēzd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Satisfaction; pleasure; hence, accommodation; entertainment. [Obs.] They him besought Of harbor and or ease as for hire penny. --Chaucer" {
+    
+    sense definition="Satisfaction; pleasure; hence, accommodation; entertainment." {
+      
+      example sentence="""
+They him besought
+ Of harbor and or ease as for hire penny.
+""" {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="(c) Freedom from constraint, formality, difficulty, embarrassment, etc.; facility; liberty; naturalness; -- said of manner, style, etc.; as, ease of style, of behavior, of address. True ease in writing comes from art, not chance. --Pope. Whate'er he did was done with so much ease, In him alone 't was natural to please. --Dryden" {
+    
+    sense definition="Freedom from anything that pains or troubles; as: (a) Relief from labor or effort; rest; quiet; relaxation; as, ease of body." {
+      
+      example sentence="Usefulness comes by labor, wit by ease." {
+        citation source="Herbert."
+      }
+      
+      example sentence="Give yourself ease from the fatigue of watching." {
+        citation source="Swift."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Freedom from anything that pains or troubles; as: Relief from labor or effort; rest; quiet; relaxation; as, ease of body. Usefulness comes by labor, wit by ease. --Herbert. Give yourself ease from the fatigue of watching. --Swift. (b) Freedom from care, solicitude, or anything that annoys or disquiets; tranquillity; peace; comfort; security; as, ease of mind. Among these nations shalt thou find no ease. --Deut. xxviii. 65. Take thine ease, eat, drink, and be merry. --Luke xii" {
+    
+    sense definition="Freedom from care, solicitude, or anything that annoys or disquiets; tranquillity; peace; comfort; security; as, ease of mind." {
+      
+      example sentence="Among these nations shalt thou find no ease." {
+        citation source="Deut. xxviii. 65."
+      }
+      
+      example sentence="Take thine ease, eat, drink, and be merry." {
+        citation source="Luke xii. 19."
+      }
     }
-
+    
+    sense definition="Freedom from constraint, formality, difficulty, embarrassment, etc.; facility; liberty; naturalness; – said of manner, style, etc.; as, ease of style, of behavior, of address." {
+      
+      example sentence="True ease in writing comes from art, not chance." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Whate’er he did was done with so much ease,
+ In him alone 't was natural to please.
+""" {
+        citation source="Dryden."
+      }
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="At ease" {
-    definition "free from pain, trouble, or anxiety. --Ps. xxv. 12"
-    example "His soul shall dwell at ease."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To free from anything that pains, disquiets, or oppresses; to relieve from toil or care; to give rest, repose, or tranquillity to; – often with of; as, to ease of pain; to ease the body or mind." {
+      
+      example sentence="""
+Eased [from] the putting off
+ These troublesome disguises which we wear.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Sing, and I 'll ease thy shoulders of thy load." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To render less painful or oppressive; to mitigate; to alleviate." {
+      
+      example sentence="My couch shall ease my complaint." {
+        citation source="Job vii. 13."
+      }
+    }
+    
+    sense definition="To release from pressure or restraint; to move gently; to lift slightly; to shift a little; as, to ease a bar or nut in machinery." {
+    }
+    
+    sense definition="To entertain; to furnish with accommodations." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Chapel of ease" {
-    definition "See under"
-  }
-
-  phrase key="Ill at ease" {
-    definition "not at ease, disquieted; suffering; anxious"
-  }
-
-  phrase key="To stand at ease" {
-    definition "to stand in a comfortable attitude in one's place in the ranks"
-  }
-
-  phrase key="With ease" {
-    definition "easily; without much effort. Syn: Rest; quiet; repose; comfortableness; tranquility; facility; easiness; readiness. Ease \\Ease\\, v. t. & i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Easing" {
-    definition "To free from anything that pains, disquiets, or oppresses; to relieve from toil or care; to give rest, repose, or tranquility to; -- often with of; as, to ease of pain; ease the body or mind. Eased [from] the putting off These troublesome disguises which we wear. --Milton. Sing, and I 'll ease thy shoulders of thy load. --Dryden"
-  }
-
-  phrase key="To ease off" {
-    definition "to slacken a rope gradually"
-  }
-
-  phrase key="To ease a ship" {
-    definition "to put the helm hard, or regulate the sail, to prevent pitching when closehauled"
-  }
-
-  phrase key="To ease the helm" {
-    definition "to put the helm more nearly amidships, to lessen the effect on the ship, or the strain on the wheel rope. --Ham. Nav. Encyc. Syn: To relieve; disburden; quiet; calm; tranquilize; assuage; alleviate; allay; mitigate; appease; pacify"
-  }
-
 }

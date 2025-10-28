@@ -1,27 +1,29 @@
 dictionary-entry headword="Conventional" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*ven\"tion*al" region="General American"
-
-  etymology "L. conventionalis: cf. F. conventionnel."
-
-  part-of-speech pos="noun" {
-    sense definition="Formed by agreement or compact; stipulated. Conventional services reserved by tenures upon grants, made out of the crown or knights' service. --Sir M. Hale" {
-    }
-
-    sense definition="Growing out of, or depending on, custom or tacit agreement; sanctioned by general concurrence or usage; formal. --Whewell. The conventional language appropriated to monarchs. --Motley. The ordinary salutations, and other points of social behavior, are conventional. --Latham" {
-      example "Conventional decorum."
-    }
-
-  }
-
+  
+  etymology "[L. conventionalis: cf. F. conventionnel.]"
+  pronunciation respelling="Con-ven′tion-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Based upon tradition, whether religious and historical or of artistic rules. (b) Abstracted; removed from close representation of nature by the deliberate selection of what is to be represented and what is to be rejected; as, a conventional flower; a conventional shell. Cf" {
-      label type="domain" value="Fine Arts"
+    
+    sense definition="Formed by agreement or compact; stipulated." {
+      
+      example sentence="Conventional services reserved by tenures upon grants, made out of the crown or knights’ service." {
+        citation source="Sir M. Hale."
+      }
     }
-
+    
+    sense definition="Growing out of, or depending on, custom or tacit agreement; sanctioned by general concurrence or usage; formal." {
+      
+      example sentence="The conventional language appropriated to monarchs." {
+        citation source="Motley."
+      }
+      
+      example sentence="The ordinary salutations, and other points of social behavior, are conventional." {
+        citation source="Latham."
+      }
+    }
+    
+    sense definition="Based upon tradition, whether religious and historical or of artistic rules." {
+    }
   }
-
-  phrase key="Conventionalize" {
-    definition "v. t"
-  }
-
 }

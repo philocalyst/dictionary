@@ -1,30 +1,38 @@
 dictionary-entry headword="Spectre" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Spec\"tre" region="General American"
-
-  etymology "F. spectre, fr. L. spectrum an appearance, image, specter, fr. specere to look. See {Spy}, and cf. {Spectrum}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Something preternaturally visible; an apparition; a ghost; a phantom. The ghosts of traitors from the bridge descend, With bold fanatic specters to rejoice. --Dryden" {
+  
+  etymology "[F. spectre, fr. L. spectrum an appearance, image, specter, fr. specere to look. See Spy, and cf. Spectrum.]"
+  pronunciation respelling="Spec′ter" language="en" script="Latn"
+  pronunciation respelling="Spec′tre " language="en" script="Latn"
+  pronunciation respelling="Spec′tre" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something preternaturally visible; an apparition; a ghost; a phantom." {
+      
+      example sentence="""
+The ghosts of traitors from the bridge descend,
+ With bold fanatic specters to rejoice.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="(Zo[\"o]l.) The tarsius. (b) A stick insect" {
+    
+    sense definition="The tarsius." {
     }
-
-    sense definition="Brocken specter or spectre \\spec\"tre\\ A mountain specter (which see), esp. that observed on the Brocken, in the Harz Mountains" {
+    
+    sense definition="A stick insect." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Specter bat" {
-    definition "any phyllostome bat"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="See Specter." {
+    }
   }
-
-  phrase key="Specter candle" {
-    definition "a belemnite"
-  }
-
-  phrase key="Specter shrimp" {
-    definition "a skeleton shrimp. See under"
-  }
-
 }

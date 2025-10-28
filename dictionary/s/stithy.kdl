@@ -1,18 +1,25 @@
 dictionary-entry headword="Stithy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Stith\"y" region="General American"
-
-  etymology "See {Stith}, and cf. {Stiddy}."
-
+  
+  etymology "[See Stith, and cf. Stiddy.]"
+  pronunciation respelling="Stith′y" language="en" script="Latn"
+  pronunciation respelling="Stith′y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An anvil. --Sir W. Scott" {
+    
+    sense definition="An anvil." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A smith's shop; a smithy; a smithery; a forge. ``As foul as Vulcan's stithy.'' --Shak. Stithy \\Stith\"y\\, v. t. To forge on an anvil. The forge that stithied Mars his helm. --Shak" {
+    
+    sense definition="A smith’s shop; a smithy; a smithery; a forge." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To forge on an anvil." {
+      
+      example sentence="The forge that stithied Mars his helm." {
+        citation source="Shak."
+      }
+    }
+  }
 }

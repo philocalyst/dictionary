@@ -1,18 +1,29 @@
 dictionary-entry headword="Dismal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis\"mal" region="General American"
-
-  etymology "Formerly a noun; e. g., ``I trow it was in the dismalle.'' Chaucer. Of uncertain origin; but perh. (as suggested by Skeat) from OF. disme, F. d[^i"
-
-  part-of-speech pos="noun" {
-    sense definition="Fatal; ill-omened; unlucky. [Obs.] An ugly fiend more foul than dismal day. --Spenser" {
-    }
-
-  }
-
+  
+  etymology "[Formerly a noun; e. g., “I trow it was in the dismalle.” Chaucer. Of uncertain origin; but perh. (as suggested by Skeat) from OF. disme, F. dîme, tithe, the phrase dismal day properly meaning, the day when tithes must be paid. See Dime.]"
+  pronunciation respelling="Dis′mal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Gloomy to the eye or ear; sorrowful and depressing to the feelings; foreboding; cheerless; dull; dreary; as, a dismal outlook; dismal stories; a dismal place. Full well the busy whisper, circling round, Convey'd the dismal tidings when he frowned. --Goldsmith. A dismal description of an English November. --Southey. Syn: Dreary; lonesome; gloomy; dark; ominous; ill-boding; fatal; doleful; lugubrious; funereal; dolorous; calamitous; sorrowful; sad; joyless; melancholy; unfortunate; unhappy" {
+    
+    sense definition="Fatal; ill-omened; unlucky." {
+      
+      example sentence="An ugly fiend more foul than dismal day." {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="Gloomy to the eye or ear; sorrowful and depressing to the feelings; foreboding; cheerless; dull; dreary; as, a dismal outlook; dismal stories; a dismal place." {
+      
+      example sentence="""
+Full well the busy whisper, circling round,
+ Convey’d the dismal tidings when he frowned.
+""" {
+        citation source="Goldsmith."
+      }
+      
+      example sentence="A dismal description of an English November." {
+        citation source="Southey."
+      }
+    }
   }
-
 }

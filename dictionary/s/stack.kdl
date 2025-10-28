@@ -1,17 +1,42 @@
 dictionary-entry headword="Stack" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Stack , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Stacked"
+  
+  etymology "[Icel. stakkr; akin to Sw. stack, Dan. stak. Cf. Stake.]"
+  pronunciation respelling="(stăk)" language="en" script="Latn"
+  pronunciation respelling="(stăkt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A large and to some degree orderly pile of hay, grain, straw, or the like, usually of a nearly conical form, but sometimes rectangular or oblong, contracted at the top to a point or ridge, and sometimes covered with thatch." {
+      
+      example sentence="But corn was housed, and beans were in the stack." {
+        citation source="Cowper."
+      }
     }
-
+    
+    sense definition="An orderly pile of any type of object, indefinite in quantity; – used especially of piles of wood. A stack is usually more orderly than a pile" {
+      
+      example sentence="Against every pillar was a stack of billets above a man’s height." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="A pile of wood containing 108 cubic feet." {
+    }
+    
+    sense definition="A number of flues embodied in one structure, rising above the roof." {
+    }
+    
+    sense definition="Any single insulated and prominent structure, or upright pipe, which affords a conduit for smoke; as, the brick smokestack of a factory; the smokestack of a steam vessel." {
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Stacking" {
-    definition "] To lay in a conical or other pile; to make into a large pile; as, to stack hay, cornstalks, or grain; to stack or place wood"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To lay in a conical or other pile; to make into a large pile; as, to stack hay, cornstalks, or grain; to stack or place wood." {
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="To stack arms" {
-    definition "A large pile of hay, grain, straw, or the like, usually of a nearly conical form, but sometimes rectangular or oblong, contracted at the top to a point or ridge, and sometimes covered with thatch. But corn was housed, and beans were in the stack. --Cowper"
-  }
-
 }

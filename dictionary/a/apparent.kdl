@@ -1,30 +1,46 @@
 dictionary-entry headword="Apparent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ap*par\"ent" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[F. apparent, L. apparens, -entis, p. pr. of apparere. See Appear.]"
+  pronunciation respelling="Ap-par′ent" language="en" script="Latn"
+  pronunciation respelling="Ap-par′ent" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Capable of being seen, or easily seen; open to view; visible to the eye; within sight or view." {
+      
+      example sentence="The moon . . . apparent queen." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Clear or manifest to the understanding; plain; evident; obvious; known; palpable; indubitable." {
+      
+      example sentence="It is apparent foul play." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Appearing to the eye or mind (distinguished from, but not necessarily opposed to, true or real); seeming; as the apparent motion or diameter of the sun." {
+      
+      example sentence="To live on terms of civility, and even of apparent friendship." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="What Berkeley calls visible magnitude was by astronomers called apparent magnitude." {
+        citation source="Reid."
+      }
+      
+      label type="domain" value="Law"
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Capable of being seen, or easily seen; open to view; visible to the eye; within sight or view. The moon . . . apparent queen. --Milton" {
+    
+    sense definition="An heir apparent." {
+      
+      example sentence="I’ll draw it [the sword] as apparent to the crown." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Clear or manifest to the understanding; plain; evident; obvious; known; palpable; indubitable. It is apparent foul play. --Shak" {
-    }
-
-    sense definition="Appearing to the eye or mind (distinguished from, but not necessarily opposed to, true or real); seeming; as the apparent motion or diameter of the sun. To live on terms of civility, and even of apparent friendship. --Macaulay. What Berkeley calls visible magnitude was by astronomers called apparent magnitude. --Reid" {
-    }
-
   }
-
-  phrase key="Apparent horizon" {
-    definition "the circle which in a level plain bounds our view, and is formed by the apparent meeting of the earth and heavens, as distinguished from the rational horizon"
-  }
-
-  phrase key="Apparent time" {
-    definition "See"
-  }
-
-  phrase key="Heir apparent" {
-    definition "one whose to an estate is indefeasible if he survives the ancestor; -- in distinction from presumptive heir. See . Syn: Visible; distinct; plain; obvious; clear; certain; evident; manifest; indubitable; notorious"
-  }
-
 }

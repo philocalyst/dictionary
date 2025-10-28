@@ -1,15 +1,45 @@
 dictionary-entry headword="Thrid" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Archaic"
-
-  part-of-speech pos="noun" {
-    sense definition="Thrid , n. Thread; continuous line. I resume the thrid of my discourse. --Dryden. Thrid \\Thrid\\, a. Third. [Obs.] --Chaucer. Thrid \\Thrid\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Thridded"
+  
+  etymology "[A variant of thread.]"
+  pronunciation respelling="(thrĭd)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Third." {
     }
-
   }
-
-  phrase key="Thridding" {
-    definition "To pass through in the manner of a thread or a needle; to make or find a course through; to thread. Some thrid the mazy ringlets of her hair. --Pope. And now he thrids the bramble bush. --J. R. Drake. I began To thrid the musky-circled mazes. --Tennyson"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pass through in the manner of a thread or a needle; to make or find a course through; to thread." {
+      
+      example sentence="Some thrid the mazy ringlets of her hair." {
+        citation source="Pope."
+      }
+      
+      example sentence="And now he thrids the bramble bush." {
+        citation source="J. R. Drake."
+      }
+      
+      example sentence="""
+I began
+ To thrid the musky-circled mazes.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To make or effect (a way or course) through something; as, to thrid one’s way through a wood." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Thread; continuous line." {
+      
+      example sentence="I resume the thrid of my discourse." {
+        citation source="Dryden."
+      }
+    }
+  }
 }

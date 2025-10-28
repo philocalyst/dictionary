@@ -1,22 +1,27 @@
 dictionary-entry headword="Ounce" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. once, fr. L. uncia a twelfth, the twelfth part of a pound or of a foot: cf. Gr. ? bulk, mass, atom. Cf. 2d {Inch}, {Oke}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A weight, the sixteenth part of a pound avoirdupois, and containing 437? grains" {
+  
+  etymology "[F. once, fr. L. uncia a twelfth, the twelfth part of a pound or of a foot: cf. Gr. ὄγκοσ bulk, mass, atom. Cf. 2d Inch, Oke.]"
+  pronunciation respelling="(ouns)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A unit of mass or weight, the sixteenth part of a pound avoirdupois, and containing 28.35 grams or 437½ grains." {
     }
-
-    sense definition="The twelfth part of a troy pound. Note: The troy ounce contains twenty pennyweights, each of twenty-four grains, or, in all, 480 grains, and is the twelfth part of the troy pound. The troy ounce is also a weight in apothecaries' weight. [Troy ounce is sometimes written as one word, .]" {
-      label type="domain" value="Troy Weight"
-      cross-reference type="related term" target="troyounce"
+    
+    sense definition="The twelfth part of a troy pound; one troy ounce weighs 31.103486 grams, 8 drams, or 480 grains." {
     }
-
-    sense definition="Fig.: A small portion; a bit. [Obs.] By ounces hung his locks that he had. --Chaucer" {
+    
+    sense definition="Fig.: A small portion; a bit." {
+      
+      example sentence="By ounces hung his locks that he had." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  phrase key="Fluid ounce" {
-    definition "See under , n. Ounce \\Ounce\\, n. (Zo[\"o]l.) A feline quadruped () resembling the leopard in size, and somewhat in color, but it has longer and thicker fur, which forms a short mane on the back. The ounce is pale yellowish gray, with irregular dark spots on the neck and limbs, and dark rings on the body. It inhabits the lofty mountain ranges of Asia. Called also"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A feline quadruped (Felis irbis syn. Felis uncia) resembling the leopard in size, and somewhat in color, but it has longer and thicker fur, which forms a short mane on the back. The ounce is pale yellowish gray, with irregular dark spots on the neck and limbs, and dark rings on the body. It inhabits the lofty mountain ranges of Asia. Called also once." {
+    }
   }
-
 }

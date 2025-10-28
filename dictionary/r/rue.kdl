@@ -1,30 +1,80 @@
 dictionary-entry headword="Rue" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. rue, L. ruta, akin to Gr. ?; cf. AS. r?de."
-
-  part-of-speech pos="adjective" {
-    sense definition="A perennial suffrutescent plant (), having a strong, heavy odor and a bitter taste; herb of grace. It is used in medicine. Then purged with euphrasy and rue The visual nerve, for he had much to see. --Milton. They [the exorcists] are to try the devil by holy water, incense, sulphur, rue, which from thence, as we suppose, came to be called herb of grace. --Jer. Taylor" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Ruta graveolens"
-    }
-
-  }
-
+  
+  etymology "[F. rue, L. ruta, akin to Gr. ῥυτή; cf. AS. rūde.]"
+  pronunciation respelling="(rṳ)" language="en" script="Latn"
+  pronunciation respelling="(rṳd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fig.: Bitterness; disappointment; grief; regret" {
+    
+    sense definition="A perennial suffrutescent plant (Ruta graveolens), having a strong, heavy odor and a bitter taste; herb of grace. It is used in medicine." {
+      
+      example sentence="""
+Then purged with euphrasy and rue
+ The visual nerve, for he had much to see.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="They [the exorcists] are to try the devil by holy water, incense, sulphur, rue, which from thence, as we suppose, came to be called herb of grace." {
+        citation source="Jer. Taylor."
+      }
     }
-
+    
+    sense definition="Fig.: Bitterness; disappointment; grief; regret." {
+    }
   }
-
-  phrase key="Goat's rue" {
-    definition "See under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lament; to regret extremely; to grieve for or over." {
+      
+      example sentence="I wept to see, and rued it from my heart." {
+        citation source="Chapmen."
+      }
+      
+      example sentence="""
+Thy will
+ Chose freely what it now so justly rues.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To cause to grieve; to afflict." {
+    }
+    
+    sense definition="To repent of, and withdraw from, as a bargain; to get released from." {
+    }
   }
-
-  phrase key="Rue anemone" {
-    definition "a pretty springtime flower () common in the United States"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have compassion." {
+      
+      example sentence="God so wisly [*i. e.*, truly] on my soul rue." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Which stirred men's hearts to rue upon them." {
+        citation source="Ridley."
+      }
+    }
+    
+    sense definition="To feel sorrow and regret; to repent." {
+      
+      example sentence="Work by counsel and thou shalt not rue." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Old year, we'll dearly rue for you." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Wall rue" {
-    definition "To lament; to regret extremely; to grieve for or over. --Chaucer. I wept to see, and rued it from my heart. --Chapmen. Thy will Chose freely what it now so justly rues. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Sorrow; repetance." {
+    }
   }
-
 }

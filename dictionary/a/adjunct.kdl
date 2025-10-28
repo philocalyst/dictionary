@@ -1,22 +1,37 @@
 dictionary-entry headword="Adjunct" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad\"junct`" region="General American"
-
+  
+  etymology "[L. adjunctus, p. p. of adjungere. See Adjoin.]"
+  pronunciation respelling="Ad′junctˊ" language="en" script="Latn"
+  pronunciation respelling="Ad′junctˊ" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Adjunct , a. [L. adjunctus, p. p. of adjungere. See" {
+    
+    sense definition="Conjoined; attending; consequent." {
+      
+      example sentence="Though that my death were adjunct to my act." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Mus."
     }
-
   }
-
-  phrase key="Adjoin" {
-    definition "] Conjoined; attending; consequent. Though that my death were adjunct to my act. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something joined or added to another thing, but not essentially a part of it." {
+      
+      example sentence="Learning is but an adjunct to our self." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A person joined to another in some duty or service; a colleague; an associate." {
+    }
+    
+    sense definition="A word or words added to quality or amplify the force of other words; as, the History of the American Revolution, where the words in italics are the adjunct or adjuncts of “History.”" {
+    }
+    
+    sense definition="A quality or property of the body or the mind, whether natural or acquired; as, color, in the body, judgment in the mind." {
+    }
   }
-
-  phrase key="Adjunct notes" {
-    definition "Something joined or added to another thing, but not essentially a part of it. Learning is but an adjunct to our self. --Shak"
-  }
-
-  phrase key="Attendant keys" {
-    definition "under , a"
-  }
-
 }

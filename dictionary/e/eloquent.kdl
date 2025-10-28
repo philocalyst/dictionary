@@ -1,18 +1,21 @@
 dictionary-entry headword="Eloquent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="El\"o*quent" region="General American"
-
-  etymology "F. ['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Having the power of expressing strong emotions or forcible arguments in an elevated, impassioned, and effective manner; as, an eloquent orator or preacher. O Death, all-eloquent! You only prove What dust we dote on when 't is man we love. --Pope" {
-    }
-
-  }
-
+  
+  etymology "[F. éloquent, L. eloquens, -entis, p. pr. of eloqui to speak out, declaim; e + loqui to speak. See Loquacious.]"
+  pronunciation respelling="El′o-quent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Adapted to express strong emotion or to state facts arguments with fluency and power; as, an eloquent address or statement; an eloquent appeal to a jury" {
+    
+    sense definition="Having the power of expressing strong emotions or forcible arguments in an elevated, impassioned, and effective manner; as, an eloquent orator or preacher." {
+      
+      example sentence="""
+O Death, all-eloquent! You only prove
+ What dust we dote on when ’t is man we love.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Adapted to express strong emotion or to state facts arguments with fluency and power; as, an eloquent address or statement; an eloquent appeal to a jury." {
+    }
   }
-
 }

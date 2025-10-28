@@ -1,26 +1,51 @@
 dictionary-entry headword="Dote" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Dot} dowry."
-
-  part-of-speech pos="adjective" {
-    sense definition="A marriage portion. [Obs.] See 1st , n. --Wyatt" {
-      cross-reference type="related term" target="Dot"
+  
+  etymology "[See Dot dowry.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Natural endowments." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="pl. Natural endowments. [Obs.] --B. Jonson. Dote \\Dote\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Doted"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To act foolishly." {
+      
+      example sentence="He wol make him doten anon right." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="To be weak-minded, silly, or idiotic; to have the intellect impaired, especially by age, so that the mind wanders or wavers; to drivel." {
+      
+      example sentence="""
+Time has made you dote, and vainly tell
+ Of arms imagined in your lonely cell.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="He survived the use of his reason, grew infatuated, and doted long before he died." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="To be excessively or foolishly fond; to love to excess; to be weakly affectionate; – with on or upon; as, the mother dotes on her child." {
+      
+      example sentence="Sing, siren, for thyself, and I will dote." {
+        citation source="Shak."
+      }
+      
+      example sentence="What dust we dote on, when ’t is man we love." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Doting" {
-    definition "] [Written also"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An imbecile; a dotard." {
+    }
   }
-
-  phrase key="doat" {
-    definition "To act foolishly. He wol make him doten anon right. --Chaucer"
-  }
-
 }

@@ -1,47 +1,24 @@
 dictionary-entry headword="Pony" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Po\"ny" region="General American"
-
-  etymology "Written also {poney}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A small horse" {
-    }
-
-    sense definition="A translation or a key used to avoid study in getting lessons; a crib. [College Cant]" {
-    }
-
-    sense definition="A small glass of beer. [Slang]" {
-    }
-
-  }
-
+  
+  etymology "[Gael. ponaidh.]"
+  pronunciation respelling="Po′ny" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Twenty-five pounds sterling. [Slang, Eng.]" {
+    
+    sense definition="A small horse." {
     }
-
-    sense definition="Horse , n. A translation or other illegitimate aid in study or examination; -- called also , , . (b) Horseplay; tomfoolery" {
-      label type="domain" value="Student Slang"
-      cross-reference type="related term" target="trot"
-      cross-reference type="related term" target="pony"
-      cross-reference type="related term" target="Dobbin"
+    
+    sense definition="Twenty-five pounds sterling." {
     }
-
+    
+    sense definition="A translation or a key used to avoid study in getting lessons; a crib; a trot." {
+    }
+    
+    sense definition="A small glass of beer." {
+      
+      label type="domain" value="Locomotive Engine"
+      
+      label type="domain" value="Bridge Building"
+    }
   }
-
-  phrase key="Pony chaise" {
-    definition "a light, low chaise, drawn by a pony or a pair of ponies"
-  }
-
-  phrase key="Pony engine" {
-    definition "a small locomotive for switching cars from one track to another"
-  }
-
-  phrase key="Pony truck" {
-    definition "a truck which has only two wheels"
-  }
-
-  phrase key="Pony truss" {
-    definition "a truss which has so little height that overhead bracing can not be used"
-  }
-
 }

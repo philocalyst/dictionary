@@ -1,33 +1,49 @@
 dictionary-entry headword="Whiff" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. weffe vapor, whiff, probably of imitative origin; cf. Dan. vift a puff, gust, W. chwiff a whiff, puff."
-
-  part-of-speech pos="adjective" {
-    sense definition="A sudden expulsion of air from the mouth; a quick puff or slight gust, as of air or smoke. But with the whiff and wind of his fell sword The unnerved father falls. --Shak. The skipper, he blew a whiff from his pipe, And a scornful laugh laughed he. --Longfellow" {
-    }
-
-    sense definition="A glimpse; a hasty view. [Prov. Eng.]" {
-    }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="(Zo[\"o]l.) The marysole, or sail fluke. Whiff \\Whiff\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Whiffed"
-    }
-
-  }
-
+  
+  etymology "[OE. weffe vapor, whiff, probably of imitative origin; cf. Dan. vift a puff, gust, W. chwiff a whiff, puff.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Marysole , n. (Zo[\"o]l.) A large British fluke, or flounder (); -- called also , and" {
-      cross-reference type="related term" target="Rhombus megastoma"
-      cross-reference type="related term" target="carter"
-      cross-reference type="related term" target="whiff"
+    
+    sense definition="A sudden expulsion of air from the mouth; a quick puff or slight gust, as of air or smoke." {
+      
+      example sentence="""
+But with the whiff and wind of his fell sword
+ The unnerved father falls.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+The skipper, he blew a whiff from his pipe,
+ And a scornful laugh laughed he.
+""" {
+        citation source="Longfellow."
+      }
     }
-
+    
+    sense definition="A glimpse; a hasty view." {
+    }
+    
+    sense definition="The marysole, or sail fluke." {
+    }
   }
-
-  phrase key="Whiffing" {
-    definition "To throw out in whiffs; to consume in whiffs; to puff"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To throw out in whiffs; to consume in whiffs; to puff." {
+    }
+    
+    sense definition="To carry or convey by a whiff, or as by a whiff; to puff or blow away." {
+      
+      example sentence="Old Empedocles, . . . who, when he leaped into Etna, having a dry, sear body, and light, the smoke took him, and whiffed him up into the moon." {
+        citation source="B. Jonson."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To emit whiffs, as of smoke; to puff." {
+    }
+  }
 }

@@ -1,14 +1,29 @@
 dictionary-entry headword="Antidote" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="An\"ti*dote" region="General American"
-
+  
+  etymology "[L. antidotum, Gr. ἀντίδοτον (sc. φάρμακον), fr. ἀντίδοτοσ given against; ἀντί against + διδόναι to give: cf. F. antidote. See Dose, noun]"
+  pronunciation respelling="(ăn′tĭ-dōt)" language="en" script="Latn"
+  pronunciation respelling="An′ti-dote " language="en" script="Latn"
+  pronunciation respelling="An′ti-dote" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Antidote , n. [L. antidotum, Gr. ? (sc. ?), fr. ? given against; ? against + ? to give: cf. F. antidote. See" {
+    
+    sense definition="A remedy to counteract the effects of poison, or of anything noxious taken into the stomach; – used with against, for, or to; as, an antidote against, for, or to, poison." {
     }
-
+    
+    sense definition="Whatever tends to prevent mischievous effects, or to counteract evil which something else might produce." {
+    }
   }
-
-  phrase key="Dose" {
-    definition "A remedy to counteract the effects of poison, or of anything noxious taken into the stomach; -- used with against, for, or to; as, an antidote against, for, or to, poison"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To counteract or prevent the effects of, by giving or taking an antidote." {
+      
+      example sentence="Nor could Alexander himself . . . antidote . . . the poisonous draught, when it had once got into his veins." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="To fortify or preserve by an antidote." {
+    }
   }
-
 }

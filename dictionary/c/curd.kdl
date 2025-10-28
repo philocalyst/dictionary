@@ -1,12 +1,49 @@
 dictionary-entry headword="Curd" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Curd , v. i. To become coagulated or thickened; to separate into curds and whey --Shak. Curd \\Curd\\ (krd), n. [Of Celtic origin; cf. Gael. gruth, Ir, gruth, cruth, curd, cruthaim I milk.] [Sometimes written" {
+  
+  etymology "[Of Celtic origin; cf. Gael. gruth, Ir, gruth, cruth, curd, cruthaim I milk.]"
+  pronunciation respelling="(kûrd)" language="en" script="Latn"
+  pronunciation respelling="(kûrd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The coagulated or thickened part of milk, as distinguished from the whey, or watery part. It is eaten as food, especially when made into cheese." {
+      
+      example sentence="Curds and cream, the flower of country fare." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="The coagulated part of any liquid." {
+    }
+    
+    sense definition="The edible flower head of certain brassicaceous plants, as the broccoli and cauliflower." {
+      
+      example sentence="Broccoli should be cut while the curd, as the flowering mass is termed, is entire." {
+        citation source="R. Thompson."
+      }
+      
+      example sentence="Cauliflowers should be cut for use while the head, or curd, is still close and compact." {
+        citation source="F. Burr."
+      }
+    }
   }
-
-  phrase key="crud" {
-    definition "The coagulated or thickened part of milk, as distinguished from the whey, or watery part. It is eaten as food, especially when made into cheese. Curds and cream, the flower of country fare. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause to coagulate or thicken; to cause to congeal; to curdle." {
+      
+      example sentence="""
+Does it curd thy blood
+ To say I am thy mother?
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become coagulated or thickened; to separate into curds and whey" {
+    }
+  }
 }

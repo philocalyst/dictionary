@@ -1,27 +1,36 @@
 dictionary-entry headword="Attendance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="At*tend\"ance" region="General American"
-
-  etymology "OE. attendance, OF. atendance, fr. atendre, F. attendre. See {Attend}, v. t."
-
-  part-of-speech pos="interjection" {
-    sense definition="Attention; regard; careful application. [Obs.] Till I come, give attendance to reading. --1 Tim. iv. 13" {
+  
+  etymology "[OE. attendance, OF. atendance, fr. atendre, F. attendre. See Attend, transitive verb]"
+  pronunciation respelling="At-tend′ance" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Attention; regard; careful application." {
+      
+      example sentence="Till I come, give attendance to reading." {
+        citation source="1 Tim. iv. 13."
+      }
     }
-
+    
+    sense definition="The act of attending; state of being in waiting; service; ministry; the fact of being present; presence." {
+      
+      example sentence="Constant attendance at church three times a day." {
+        citation source="Fielding."
+      }
+    }
+    
+    sense definition="Waiting for; expectation." {
+      
+      example sentence="Languishing attendance and expectation of death." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="The persons attending; a retinue; attendants." {
+      
+      example sentence="If your stray attendance by yet lodged." {
+        citation source="Milton."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of attending; state of being in waiting; service; ministry; the fact of being present; presence. Constant attendance at church three times a day. --Fielding" {
-    }
-
-    sense definition="The persons attending; a retinue; attendants. If your stray attendance by yet lodged. --Milton" {
-    }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Waiting for; expectation. [Obs.] Languishing attendance and expectation of death. --Hooker" {
-    }
-
-  }
-
 }

@@ -1,21 +1,69 @@
 dictionary-entry headword="Herd" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OE. herd, heord, AS. heord; akin to OHG. herta, G. herde, Icel. hjörð, Sw. hjord, Dan. hiord, Goth. haírda; cf. Skr. çardha troop, host.]"
+  pronunciation respelling="(hẽrd)" language="en" script="Latn"
+  pronunciation respelling="(hẽrd)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A number of beasts assembled together; as, a herd of horses, oxen, cattle, camels, elephants, deer, or swine; a particular stock or family of cattle. The lowing herd wind slowly o'er the lea. --Gray. Note: Herd is distinguished from flock, as being chiefly applied to the larger animals. A number of cattle, when driven to market, is called a drove" {
+    
+    sense definition="Haired." {
     }
-
-    sense definition="A crowd of low people; a rabble. But far more numerous was the herd of such Who think too little and who talk too much. --Dryden. You can never interest the common herd in the abstract question. --Coleridge" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A number of beasts assembled together; as, a herd of horses, oxen, cattle, camels, elephants, deer, or swine; a particular stock or family of cattle." {
+      
+      example sentence="The lowing herd wind slowly o’er the lea." {
+        citation source="Gray."
+      }
     }
-
+    
+    sense definition="A crowd of low people; a rabble." {
+      
+      example sentence="""
+But far more numerous was the herd of such
+ Who think too little and who talk too much.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="You can never interest the common herd in the abstract question." {
+        citation source="Coleridge."
+      }
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Herd's grass" {
-    definition "one of several species of grass, highly esteemed for hay. See under . Herd \\Herd\\, n. rdeis. See 2d .] One who herds or assembles domestic animals; a herdsman; -- much used in composition; as, a shepherd; a goatherd, and the like. --Chaucer. Herd \\Herd\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who herds or assembles domestic animals; a herdsman; – much used in composition; as, a shepherd; a goatherd, and the like." {
+    }
   }
-
-  phrase key="Herding" {
-    definition "To unite or associate in a herd; to feed or run together, or in company; as, sheep herd on many hills"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To unite or associate in a herd; to feed or run together, or in company; as, sheep herd on many hills." {
+    }
+    
+    sense definition="To associate; to ally one's self with, or place one's self among, a group or company." {
+      
+      example sentence="""
+I'll herd among his friends, and seem
+ One of the number.
+""" {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To act as a herdsman or a shepherd." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To form or put into a herd." {
+    }
+  }
 }

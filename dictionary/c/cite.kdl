@@ -1,13 +1,49 @@
 dictionary-entry headword="Cite" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Cite , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Cited"
+  
+  etymology "[F. citer, fr. L. citare, intens. of cire, ciēre, to put in motion, to excite; akin to Gr.� to go, Skr. � to sharpen.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To call upon officially or authoritatively to appear, as before a court; to summon." {
+      
+      example sentence="""
+The cited dead,
+ Of all past ages, to the general doom
+ Shall hasten.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Cited by finger of God." {
+        citation source="De Quincey."
+      }
     }
-
+    
+    sense definition="To urge; to enjoin." {
+    }
+    
+    sense definition="To quote; to repeat, as a passage from a book, or the words of another." {
+      
+      example sentence="The devil can cite Scripture for his purpose." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To refer to or specify, as for support, proof, illustration, or confirmation." {
+      
+      example sentence="The imperfections which you have cited." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To bespeak; to indicate." {
+      
+      example sentence="Aged honor cites a virtuous youth." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To notify of a proceeding in court." {
+    }
   }
-
-  phrase key="Citing" {
-    definition "To call upon officially or authoritatively to appear, as before a court; to summon. The cited dead, Of all past ages, to the general doom Shall hasten. --Milton. Cited by finger of God. --De Quincey"
-  }
-
 }

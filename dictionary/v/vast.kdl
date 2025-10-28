@@ -1,14 +1,46 @@
 dictionary-entry headword="Vast" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Vaster}; superl. {Vastest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Vast , a. [L. vastus empty, waste, enormous, immense: cf. F. vaste. See" {
+  
+  etymology "[L. vastus empty, waste, enormous, immense: cf. F. vaste. See Waste, and cf. Devastate.]"
+  pronunciation respelling="(vȧst)" language="en" script="Latn"
+  pronunciation respelling="(vȧst′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Waste; desert; desolate; lonely." {
+      
+      example sentence="The empty, vast, and wandering air." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Of great extent; very spacious or large; also, huge in bulk; immense; enormous; as, the vast ocean; vast mountains; the vast empire of Russia." {
+      
+      example sentence="Through the vast and boundless deep." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Very great in numbers, quantity, or amount; as, a vast army; a vast sum of money." {
+    }
+    
+    sense definition="Very great in force; mighty; as, vast labor." {
+    }
+    
+    sense definition="Very great in importance; as, a subject of vast concern." {
+    }
   }
-
-  phrase key="Waste" {
-    definition "Waste; desert; desolate; lonely. The empty, vast, and wandering air. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A waste region; boundless space; immensity." {
+      
+      example sentence="""
+Michael bid sound
+ The archangel trumpet. Through the vast of heaven
+ It sounded.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

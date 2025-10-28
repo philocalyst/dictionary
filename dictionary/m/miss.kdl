@@ -1,31 +1,132 @@
 dictionary-entry headword="Miss" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Contr. fr. mistress."
-
-  part-of-speech pos="adjective" {
-    sense definition="A title of courtesy prefixed to the name of a girl or a woman who has not been married. See , 5. Note: There is diversity of usage in the application of this title to two or more persons of the same name. We may write either the Miss Browns or the Misses Brown" {
-      cross-reference type="related term" target="Mistress"
+  
+  etymology "[Contr. fr. mistress.]"
+  pronunciation respelling="(mĭs)" language="en" script="Latn"
+  pronunciation respelling="(mĭs′sĕz)" language="en" script="Latn"
+  pronunciation respelling="(mĭst)" language="en" script="Latn"
+  pronunciation respelling="(mĭs)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A title of courtesy prefixed to the name of a girl or a woman who has not been married. See Mistress, 5." {
     }
-
-    sense definition="A young unmarried woman or a girl; as, she is a miss of sixteen. Gay vanity, with smiles and kisses, Was busy 'mongst the maids and misses. --Cawthorn" {
+    
+    sense definition="A young unmarried woman or a girl; as, she is a miss of sixteen." {
+      
+      example sentence="""
+Gay vanity, with smiles and kisses,
+ Was busy ’mongst the maids and misses.
+""" {
+        citation source="Cawthorn."
+      }
     }
-
-    sense definition="A kept mistress. See , 4. [Obs.] --Evelyn" {
-      cross-reference type="related term" target="Mistress"
+    
+    sense definition="A kept mistress. See Mistress, 4." {
     }
-
-    sense definition="In the game of three-card loo, an extra hand, dealt on the table, which may be substituted for the hand dealt to a player. Miss \\Miss\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Card Playing"
-      cross-reference type="related term" target="Missed"
+    
+    sense definition="In the game of three-card loo, an extra hand, dealt on the table, which may be substituted for the hand dealt to a player." {
     }
-
   }
-
-  phrase key="Missing" {
-    definition "To fail of hitting, reaching, getting, finding, seeing, hearing, etc.; as, to miss the mark one shoots at; to miss the train by being late; to miss opportunites of getting knowledge; to miss the point or meaning of something said. When a man misses his great end, happiness, he will acknowledge he judged not right. --Locke"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fail of hitting, reaching, getting, finding, seeing, hearing, etc.; as, to miss the mark one shoots at; to miss the train by being late; to miss opportunites of getting knowledge; to miss the point or meaning of something said." {
+      
+      example sentence="When a man misses his great end, happiness, he will acknowledge he judged not right." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="To omit; to fail to have or to do; to get without; to dispense with; – now seldom applied to persons." {
+      
+      example sentence="""
+She would never miss, one day,
+ A walk so fine, a sight so gay.
+""" {
+        citation source="Prior."
+      }
+      
+      example sentence="""
+We cannot miss him; he does make our fire,
+ Fetch in our wood.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To discover the absence or omission of; to feel the want of; to mourn the loss of; to want; as, to miss an absent loved one." {
+      
+      example sentence="Neither missed we anything . . . Nothing was missed of all that pertained unto him." {
+        citation source="1 Sam. xxv. 15, 21."
+      }
+      
+      example sentence="What by me thou hast lost, thou least shalt miss." {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="To miss stays" {
-    definition "To fail to hit; to fly wide; to deviate from the true direction. Men observe when things hit, and not when they miss. --Bacon. Flying bullets now, To execute his rage, appear too slow; They miss, or sweep but common souls away. --Waller"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fail to hit; to fly wide; to deviate from the true direction." {
+      
+      example sentence="Men observe when things hit, and not when they miss." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+Flying bullets now,
+ To execute his rage, appear too slow;
+ They miss, or sweep but common souls away.
+""" {
+        citation source="Waller."
+      }
+    }
+    
+    sense definition="To fail to obtain, learn, or find; – with of." {
+      
+      example sentence="Upon the least reflection, we can not miss of them." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="To go wrong; to err." {
+      
+      example sentence="""
+Amongst the angels, a whole legion
+ Of wicked sprites did fall from happy bliss;
+ What wonder then if one, of women all, did miss?
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To be absent, deficient, or wanting." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of missing; failure to hit, reach, find, obtain, etc." {
+    }
+    
+    sense definition="Loss; want; felt absence." {
+      
+      example sentence="There will be no great miss of those which are lost." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="Mistake; error; fault." {
+      
+      example sentence="He did without any great miss in the hardest points of grammar." {
+        citation source="Ascham."
+      }
+    }
+    
+    sense definition="Harm from mistake." {
+    }
+  }
 }

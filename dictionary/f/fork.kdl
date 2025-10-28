@@ -1,50 +1,63 @@
 dictionary-entry headword="Fork" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Fork , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Forked"
-    }
-
-  }
-
+  
+  etymology "[AS. forc, fr. L. furca. Cf. Fourché, Furcate.]"
+  pronunciation respelling="(fôrk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Bracket , n. A figure determined by firing a projectile beyond a target and another short of it, as a basis for ascertaining the proper elevation of the piece; -- only used in the phrase, to establish a bracket. After the bracket is established shots are fired with intermediate elevations until the exact range is obtained. In the United States navy it is called" {
-      label type="domain" value="Gunnery"
-      cross-reference type="related term" target="fork"
+    
+    sense definition="An instrument consisting of a handle with a shank terminating in two or more prongs or tines, which are usually of metal, parallel and slightly curved; – used for piercing, holding, taking up, or pitching anything." {
     }
-
+    
+    sense definition="Anything furcate or like a fork in shape, or furcate at the extremity; as, a tuning fork." {
+    }
+    
+    sense definition="One of the parts into which anything is furcated or divided; a prong; a branch of a stream, a road, etc.; a barbed point, as of an arrow." {
+      
+      example sentence="""
+Let it fall . . . though the fork invade
+ The region of my heart.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="A thunderbolt with three forks." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="The place where a division or a union occurs; the angle or opening between two branches or limbs; as, the fork of a river, a tree, or a road." {
+    }
+    
+    sense definition="The gibbet." {
+      
+      label type="domain" value="Shipbuilding"
+      
+      label type="domain" value="Wood Turning"
+      
+      label type="domain" value="Mining"
+    }
   }
-
-  phrase key="Forking" {
-    definition "To shoot into blades, as corn. The corn beginneth to fork. --Mortimer"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shoot into blades, as corn." {
+      
+      example sentence="The corn beginneth to fork." {
+        citation source="Mortimer."
+      }
+    }
+    
+    sense definition="To divide into two or more branches; as, a road, a tree, or a stream forks." {
+    }
   }
-
-  phrase key="To fork" {
-    definition "to hand or pay over, as money. --G. Eliot. Fork \\Fork\\ (f[^o]rj), n. [AS. forc, fr. L. furca. Cf"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To raise, or pitch with a fork, as hay; to dig or turn over with a fork, as the soil." {
+      
+      example sentence="Forking the sheaves on the high-laden cart." {
+        citation source="Prof. Wilson."
+      }
+    }
   }
-
-  phrase key="Fourch['e]" {
-    definition "An instrument consisting of a handle with a shank terminating in two or more prongs or tines, which are usually of metal, parallel and slightly curved; -- used from piercing, holding, taking up, or pitching anything"
-  }
-
-  phrase key="Fork beam" {
-    definition "a half beam to support a deck, where hatchways occur"
-  }
-
-  phrase key="Fork chuck" {
-    definition "a lathe center having two prongs for driving the work"
-  }
-
-  phrase key="Fork head" {
-    definition "The barbed head of an arrow. (b) The forked end of a rod which forms part of a knuckle joint"
-  }
-
-  phrase key="In fork" {
-    definition "A mine is said to be in fork, or an engine to when all the water is drawn out of the mine. --Ure"
-    example "have the water in fork,"
-  }
-
-  phrase key="The forks of a river" {
-    definition "or , the branches into which it divides, or which come together to form it; the place where separation or union takes place"
-  }
-
 }

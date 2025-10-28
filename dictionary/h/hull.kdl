@@ -1,21 +1,32 @@
 dictionary-entry headword="Hull" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Hull , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Hulled"
+  
+  etymology "[OE. hul, hol, shell, husk, AS. hulu; akin to G. hülle covering, husk, case, hüllen to cover, Goth. huljan to cover, AS. helan to hele, conceal. √17. See Hele, transitive verb, Hell.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The outer covering of anything, particularly of a nut or of grain; the outer skin of a kernel; the husk." {
     }
-
+    
+    sense definition="The frame or body of a vessel, exclusive of her masts, yards, sails, and rigging." {
+      
+      example sentence="Deep in their hulls our deadly bullets light." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Hulling" {
-    definition "To strip off or separate the hull or hulls of; to free from integument; as, to hull corn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strip off or separate the hull or hulls of; to free from integument; as, to hull corn." {
+    }
+    
+    sense definition="To pierce the hull of, as a ship, with a cannon ball." {
+    }
   }
-
-  phrase key="Hele" {
-    definition "The outer covering of anything, particularly of a nut or of grain; the outer skin of a kernel; the husk"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To toss or drive on the water, like the hull of a ship without sails." {
+    }
   }
-
-  phrase key="Hull down" {
-    definition "said of a ship so distant that her hull is concealed by the convexity of the sea"
-  }
-
 }

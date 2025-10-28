@@ -1,19 +1,69 @@
 dictionary-entry headword="Sue" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Sued}; p. pr. & vb. n. {Suing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Sue , v. t. [OE. suen, sewen, siwen, OF. sivre (pres.ind. 3d sing. il siut, suit, he follows, nous sevons we follow), LL. sequere, for L. sequi, secutus; akin to Gr. ?, Skr. sac to accompany, and probably to E. see, v.t. See , v. t., and cf" {
-      cross-reference type="related term" target="See"
+  
+  etymology "[OE. suen, sewen, siwen, OF. sivre (pres.ind. 3d sing. il siut, suit, he follows, nous sevons we follow), LL. sequere, for L. sequi, secutus; akin to Gr. �, Skr. sac to accompany, and probably to E. see, v.t. See See, transitive verb, and cf. Consequence, Ensue, Execute, Obsequious, Pursue, Second, Sect in religion, Sequence, Suit.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To follow up; to chase; to seek after; to endeavor to win; to woo." {
+      
+      example sentence="For yet there was no man that haddle him sued." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+I was beloved of many a gentle knight,
+ And sued and sought with all the service due.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Sue me, and woo me, and flatter me." {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="To seek justice or right from, by legal process; to institute process in law against; to bring an action against; to prosecute judicially." {
+    }
+    
+    sense definition="To proceed with, as an action, and follow it up to its proper termination; to gain by legal process." {
+    }
+    
+    sense definition="To clean, as the beak; – said of a hawk." {
+    }
+    
+    sense definition="To leave high and dry on shore; as, to sue a ship." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Second" {
-    definition "To follow up; to chase; to seek after; to endeavor to win; to woo. For yet there was no man that haddle him sued. --Chaucer. I was beloved of many a gentle knight, And sued and sought with all the service due. --Spenser. Sue me, and woo me, and flatter me. --Tennyson"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To seek by request; to make application; to petition; to entreat; to plead." {
+      
+      example sentence="""
+By adverse destiny constrained to sue
+ For counsel and redress, he sues to you.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="Caesar came to Rome to sue for the double honor of a triumph and the consulship." {
+        citation source="C. Middleton."
+      }
+      
+      example sentence="The Indians were defeated and sued for peace." {
+        citation source="Jefferson."
+      }
+    }
+    
+    sense definition="To prosecute; to make legal claim; to seek (for something) in law; as, to sue for damages." {
+    }
+    
+    sense definition="To woo; to pay addresses as a lover." {
+    }
+    
+    sense definition="To be left high and dry on the shore, as a ship." {
+    }
   }
-
-  phrase key="To sue out" {
-    definition "To seek by request; to make application; to petition; to entreat; to plead. By adverse destiny constrained to sue For counsel and redress, he sues to you. --Pope. Csar came to Rome to sue for the double honor of a triumph and the consulship. --C. Middleton. The Indians were defeated and sued for peace. --Jefferson"
-  }
-
 }

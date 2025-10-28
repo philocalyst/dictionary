@@ -1,17 +1,48 @@
 dictionary-entry headword="Convince" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*vince\"" region="General American"
-
-  etymology "imp. & p. p. {Convinced}; p. pr. & vb. n. {Convincing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Convince , v. t. [L. convincere, -victum, to refute, prove; con- + vincere to conquer. See , and cf" {
-      cross-reference type="related term" target="Victor"
+  
+  etymology "[L. convincere, -victum, to refute, prove; con- + vincere to conquer. See Victor, and cf. Convict.]"
+  pronunciation respelling="Con-vince′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To overpower; to overcome; to subdue or master." {
+      
+      example sentence="""
+His two chamberlains
+ Will I with wine and wassail so convince
+ That memory, the warder of the brain,
+ Shall be a fume.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To overcome by argument; to force to yield assent to truth; to satisfy by proof." {
+      
+      example sentence="Such convincing proofs and assurances of it as might enable them to convince others." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="To confute; to prove the fallacy of." {
+      
+      example sentence="God never wrought miracle to convince atheism, because his ordinary works convince it." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To prove guilty; to convict." {
+      
+      example sentence="Which of you convinceth me of sin?" {
+        citation source="John viii. 46."
+      }
+      
+      example sentence="""
+Seek not to convince me of a crime
+ Which I can ne’er repent, nor you can pardon.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Convict" {
-    definition "To overpower; to overcome; to subdue or master. His two chamberlains Will I with wine and wassail so convince That memory, the warder of the brain, Shall be a fume. --Shak"
-  }
-
 }

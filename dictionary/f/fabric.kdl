@@ -1,30 +1,49 @@
 dictionary-entry headword="Fabric" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fab\"ric" region="General American"
-
-  etymology "L. fabrica fabric, workshop: cf. F. fabrique fabric. See {Forge}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The structure of anything; the manner in which the parts of a thing are united; workmanship; texture; make; as cloth of a beautiful fabric" {
-    }
-
-    sense definition="That which is fabricated; as: Framework; structure; edifice; building. Anon out of the earth a fabric huge Rose like an exhalation. --Milton. (b) Cloth of any kind that is woven or knit from fibers, either vegetable or animal; manufactured cloth; as, silks or other fabrics" {
-    }
-
-  }
-
+  
+  etymology "[L. fabrica fabric, workshop: cf. F. fabrique fabric. See Forge.]"
+  pronunciation respelling="(făb′rĭk)" language="en" script="Latn"
+  pronunciation respelling="Fab′ric " language="en" script="Latn"
+  pronunciation respelling="Fab′ric" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of constructing; construction. [R.] Tithe was received by the bishop, . . . for the fabric of the churches for the poor. --Milman" {
+    
+    sense definition="The structure of anything; the manner in which the parts of a thing are united; workmanship; texture; make; as cloth of a beautiful fabric." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Any system or structure consisting of connected parts; as, the fabric of the universe. The whole vast fabric of society. --Macaulay. Fabric \\Fab\"ric\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To frame; to build; to construct. [Obs.] --J. Philips" {
-      example "Fabric their mansions."
-      cross-reference type="related term" target="Fabricked"
-      cross-reference type="related term" target="Fabricking"
+    
+    sense definition="That which is fabricated" {
     }
-
+    
+    sense definition="Framework; structure; edifice; building." {
+      
+      example sentence="""
+Anon out of the earth a fabric huge
+ Rose like an exhalation.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Cloth of any kind that is woven or knit from fibers, whether vegetable, animal, or synthetic; manufactured cloth; as, silks or other fabrics; made of a fabric that is 50% cotton and 50% polyester." {
+    }
+    
+    sense definition="The act of constructing; construction." {
+      
+      example sentence="Tithe was received by the bishop, . . . for the fabric of the churches for the poor." {
+        citation source="Milman."
+      }
+    }
+    
+    sense definition="Any system or structure consisting of connected parts; as, the fabric of the universe." {
+      
+      example sentence="The whole vast fabric of society." {
+        citation source="Macaulay."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To frame; to build; to construct." {
+    }
+  }
 }

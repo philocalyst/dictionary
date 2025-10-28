@@ -1,21 +1,39 @@
 dictionary-entry headword="Whet" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Whet , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Whetted"
+  
+  etymology "[AS. hwettan; akin to D. wetten, G. wetzen, OHG. wezzen, Icel. hvetja, Sw. vättja, and AS. hwæt vigorous, brave, OS. hwat, OHG. waz, was, sharp, Icel. hvatr, bold, active, Sw. hvass sharp, Dan. hvas, Goth. hwassaba sharply, and probably to Skr. cud to impel, urge on.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To rub or on with some substance, as a piece of stone, for the purpose of sharpening; to sharpen by attrition; as, to whet a knife." {
+      
+      example sentence="The mower whets his scythe." {
+        citation source="Milton."
+      }
+      
+      example sentence="Here roams the wolf, the eagle whets his beak." {
+        citation source="Byron."
+      }
     }
-
+    
+    sense definition="To make sharp, keen, or eager; to excite; to stimulate; as, to whet the appetite or the courage." {
+      
+      example sentence="""
+Since Cassius first did whet me against Caesar,
+ I have not slept.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Whetting" {
-    definition "To rub or on with some substance, as a piece of stone, for the purpose of sharpening; to sharpen by attrition; as, to whet a knife. The mower whets his scythe. --Milton. Here roams the wolf, the eagle whets his beak. --Byron"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of whetting." {
+    }
+    
+    sense definition="That which whets or sharpens; esp., an appetizer." {
+      
+      label type="domain" value="Min."
+    }
   }
-
-  phrase key="To whet on" {
-    definition "The act of whetting"
-  }
-
-  phrase key="Whet slate" {
-    definition "a variety of slate used for sharpening cutting instruments; novaculite; -- called also , and"
-  }
-
 }

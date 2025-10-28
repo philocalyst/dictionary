@@ -1,37 +1,71 @@
 dictionary-entry headword="Shackle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Shac\"kle" region="General American"
-
-  etymology "Prov. Eng."
-
+  
+  etymology "[Generally used in the plural.]"
+  pronunciation respelling="Shac′kle" language="en" script="Latn"
+  pronunciation respelling="Shac′kle" language="en" script="Latn"
+  pronunciation respelling="Shac′kle" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To tie or confine the limbs of, so as to prevent free motion; to bind with shackles; to fetter; to chain. To lead him shackled, and exposed to scorn Of gathering crowds, the Britons' boasted chief. --J. Philips" {
+    
+    sense definition="Stubble." {
     }
-
-    sense definition="Figuratively: To bind or confine so as to prevent or embarrass action; to impede; to cumber. Shackled by her devotion to the king, she seldom could pursue that object. --Walpole" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something which confines the legs or arms so as to prevent their free motion; specifically, a ring or band inclosing the ankle or wrist, and fastened to a similar shackle on the other leg or arm, or to something else, by a chain or a strap; a gyve; a fetter." {
+      
+      example sentence="His shackles empty left; himself escaped clean." {
+        citation source="Spenser."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To join by a link or chain, as railroad cars. [U. S.]" {
+    
+    sense definition="Hence, that which checks or prevents free action." {
+      
+      example sentence="His very will seems to be in bonds and shackles." {
+        citation source="South."
+      }
     }
-
+    
+    sense definition="A fetterlike band worn as an ornament." {
+      
+      example sentence="Most of the men and women . . . had all earrings made of gold, and gold shackles about their legs and arms." {
+        citation source="Dampier."
+      }
+    }
+    
+    sense definition="A link or loop, as in a chain, fitted with a movable bolt, so that the parts can be separated, or the loop removed; a clevis." {
+    }
+    
+    sense definition="A link for connecting railroad cars; – called also drawlink, draglink, etc." {
+    }
+    
+    sense definition="The hinged and curved bar of a padlock, by which it is hung to the staple." {
+      
+      label type="domain" value="Anat."
+    }
   }
-
-  phrase key="Shackle bar" {
-    definition "the coupling between a locomotive and its tender"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To tie or confine the limbs of, so as to prevent free motion; to bind with shackles; to fetter; to chain." {
+      
+      example sentence="""
+To lead him shackled, and exposed to scorn
+ Of gathering crowds, the Britons’ boasted chief.
+""" {
+        citation source="J. Philips."
+      }
+    }
+    
+    sense definition="Figuratively: To bind or confine so as to prevent or embarrass action; to impede; to cumber." {
+      
+      example sentence="Shackled by her devotion to the king, she seldom could pursue that object." {
+        citation source="Walpole."
+      }
+    }
+    
+    sense definition="To join by a link or chain, as railroad cars." {
+    }
   }
-
-  phrase key="Shackle bolt" {
-    definition "Something which confines the legs or arms so as to prevent their free motion; specifically, a ring or band inclosing the ankle or wrist, and fastened to a similar shackle on the other leg or arm, or to something else, by a chain or a strap; a gyve; a fetter. His shackles empty left; himself escaped clean. --Spenser"
-  }
-
-  phrase key="drawlink" {
-    definition "The hinged and curved bar of a padlock, by which it is hung to the staple. --Knight"
-  }
-
-  phrase key="Shackle joint" {
-    definition "a joint formed by a bony ring passing through a hole in a bone, as at the bases of spines in some fishes"
-  }
-
 }

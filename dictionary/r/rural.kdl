@@ -1,26 +1,39 @@
 dictionary-entry headword="Rural" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ru\"ral" region="General American"
-
-  etymology "F., fr. L. ruralis, fr. rus, ruris, the country. Cf. {Room} space, {Rustic}."
-
+  
+  etymology "[F., fr. L. ruralis, fr. rus, ruris, the country. Cf. Room space, Rustic.]"
+  pronunciation respelling="Ru′ral" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to the country, as distinguished from a city or town; living in the country; suitable for, or resembling, the country; rustic; as, rural scenes; a rural prospect. Here is a rural fellow; . . . He brings you figs. --Shak" {
+    
+    sense definition="Of or pertaining to the country, as distinguished from a city or town; living in the country; suitable for, or resembling, the country; rustic; as, rural scenes; a rural prospect." {
+      
+      example sentence="""
+Here is a rural fellow; . . . 
+ He brings you figs.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to agriculture; as, rural economy" {
+    
+    sense definition="Of or pertaining to agriculture; as, rural economy." {
+      
+      example sentence="""
+We turn
+ To where the silver Thames first rural grows.
+""" {
+        citation source="Thomson."
+      }
+      
+      example sentence="""
+Lay bashfulness, that rustic virtue, by;
+ To manly confidence thy throughts apply.
+""" {
+        citation source="Dryden."
+      }
+      
+      label type="domain" value="Eccl."
+      
+      label type="domain" value="Eccl."
     }
-
   }
-
-  phrase key="Rural dean" {
-    definition "See under"
-  }
-
-  phrase key="Rural deanery" {
-    definition "the state, office, or residence, of a rural dean. Syn: Rustic. Usage: , . Rural refers to the country itself; as, rural scenes, prospects, delights, etc. Rustic refers to the character, condition, taste, etc., of the original inhabitants of the country, who were generally uncultivated and rude; as, rustic manners; a rustic dress; a rustic bridge; rustic architecture, etc. We turn To where the silver Thames first rural grows. --Thomson. Lay bashfulness, that rustic virtue, by; To manly confidence thy throughts apply. --Dryden"
-  }
-
 }

@@ -1,28 +1,55 @@
 dictionary-entry headword="Constituent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*stit\"u*ent" region="General American"
-
-  etymology "L. constituens, -entis, p. pr. See {Constitute}."
-
+  
+  etymology "[L. constituens, -entis, p. pr. See Constitute.]"
+  pronunciation respelling="(kŏn-stĭt′ū̍-ē̍nt)" language="en" script="Latn"
+  pronunciation respelling="Con-stit′u-ent " language="en" script="Latn"
+  pronunciation respelling="Con-stit′u-ent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Serving to form, compose, or make up; elemental; component. Body, soul, and reason are the three parts necessarily constituent of a man. --Dryden" {
+    
+    sense definition="Serving to form, compose, or make up; elemental; component." {
+      
+      example sentence="Body, soul, and reason are the three parts necessarily constituent of a man." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Having the power of electing or appointing. A question of right arises between the constituent and representative body. --Junius. Constituent \\Con*stit\"u*ent\\, n" {
+    
+    sense definition="Having the power of electing or appointing." {
+      
+      example sentence="A question of right arises between the constituent and representative body." {
+        citation source="Junius."
+      }
     }
-
-    sense definition="The person or thing which constitutes, determines, or constructs. Their first composure and origination require a higher and nobler constituent than chance. --Sir M. Hale" {
-    }
-
-    sense definition="That which constitutes or composes, as a part, or an essential part; a component; an element. We know how to bring these constituents together, and to cause them to form water. --Tyndall" {
-    }
-
-    sense definition="One for whom another acts; especially, one who is represented by another in a legislative assembly; -- correlative to representative. The electors in the district of a representative in Congress, or in the legislature of a State, are termed his constituents. --Abbot. To appeal from the representatives to the constituents. --Macaulay" {
-    }
-
-    sense definition="A person who appoints another to act for him as attorney in fact. --Burrill" {
-      label type="domain" value="Law"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The person or thing which constitutes, determines, or constructs." {
+      
+      example sentence="Their first composure and origination require a higher and nobler constituent than chance." {
+        citation source="Sir M. Hale"
+      }
+    }
+    
+    sense definition="That which constitutes or composes, as a part, or an essential part; a component; an element." {
+      
+      example sentence="We know how to bring these constituents together, and to cause them to form water." {
+        citation source="Tyndall."
+      }
+    }
+    
+    sense definition="One for whom another acts; especially, one who is represented by another in a legislative assembly; – correlative to representative." {
+      
+      example sentence="The electors in the district of a representative in Congress, or in the legislature of a State, are termed his constituents." {
+        citation source="Abbot."
+      }
+      
+      example sentence="To appeal from the representatives to the constituents." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="A person who appoints another to act for him as attorney in fact." {
+    }
+  }
 }

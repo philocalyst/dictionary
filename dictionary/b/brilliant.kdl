@@ -1,30 +1,36 @@
 dictionary-entry headword="Brilliant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bril\"liant" region="General American"
-
-  etymology "F. brillant. See {Brilliant}, a."
-
+  
+  etymology "[F. brillant, present participle of briller to shine or sparkle (cf. Pr. & Sp. brillar, It. brillare), fr. L. beryllus a precious stone of sea-green color, Prov. It. brill. See Beryl.]"
+  pronunciation respelling="(brĭl′yant)" language="en" script="Latn"
+  pronunciation respelling="Bril′liant " language="en" script="Latn"
+  pronunciation respelling="Bril′liant" language="en" script="Latn"
+  
+  part-of-speech pos="present participle" {
+    
+    sense definition="Sparkling with luster; glittering; very bright; as, a brilliant star." {
+    }
+    
+    sense definition="Distinguished by qualities which excite admiration; splendid; shining; as, brilliant talents." {
+      
+      example sentence="Washington was more solicitous to avoid fatal mistakes than to perform brilliant exploits." {
+        citation source="Fisher Ames."
+      }
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A diamond or other gem of the finest cut, formed into faces and facets, so as to reflect and refract the light, by which it is rendered more brilliant. It has at the middle, or top, a principal face, called the table, which is surrounded by a number of sloping facets forming a bizet; below, it has a small face or collet, parallel to the table, connected with the girdle by a pavilion of elongated facets. It is thus distinguished from the rose diamond, which is entirely covered with facets on the surface, and is flat below. This snuffbox -- on the hinge see brilliants shine. --Pope" {
+    
+    sense definition="A diamond or other gem of the finest cut, formed into faces and facets, so as to reflect and refract the light, by which it is rendered more brilliant. It has at the middle, or top, a principal face, called the table, which is surrounded by a number of sloping facets forming a bizet; below, it has a small face or collet, parallel to the table, connected with the girdle by a pavilion of elongated facets. It is thus distinguished from the rose diamond, which is entirely covered with facets on the surface, and is flat below." {
+      
+      example sentence="This snuffbox – on the hinge see brilliants shine." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="A kind of cotton goods, figured on the weaving. Brilliant \\Bril\"liant\\ (br[i^]l\"yant), a. [F. brillant, p. pr. of briller to shine or sparkle (cf. Pr. & Sp. brillar, It. brillare), fr. L. beryllus a precious stone of sea-green color, Prov. It. brill. See .]" {
-      cross-reference type="related term" target="Beryl"
+    
+    sense definition="The smallest size of type used in England printing." {
     }
-
-    sense definition="Sparkling with luster; glittering; very bright; as, a brilliant star" {
+    
+    sense definition="A kind of cotton goods, figured on the weaving." {
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="The smallest size of type used in England printing. Note: This line is printed in the type called Brilliant" {
-      label type="domain" value="Print"
-    }
-
-    sense definition="Distinguished by qualities which excite admiration; splendid; shining; as, brilliant talents. Washington was more solicitous to avoid fatal mistakes than to perform brilliant exploits. --Fisher Ames. Syn: See" {
-      cross-reference type="related term" target="Shining"
-    }
-
-  }
-
 }

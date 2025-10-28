@@ -1,22 +1,58 @@
 dictionary-entry headword="Random" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ran\"dom" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Random , a. Going at random or by chance; done or made at hazard, or without settled direction, aim, or purpose; hazarded without previous calculation; left to chance; haphazard; as, a random guess. Some random truths he can impart. --Wordsworth. So sharp a spur to the lazy, and so strong a bridle to the random. --H. Spencer" {
+  
+  etymology "[OE. randon, OF. randon force, violence, rapidity, à randon, de randon, violently, suddenly, rapidly, prob. of German origin; cf. G. rand edge, border, OHG. rant shield, edge of a shield, akin to E. rand, n. See Rand, noun]"
+  pronunciation respelling="(răn′dŭm)" language="en" script="Latn"
+  pronunciation respelling="Ran′dom " language="en" script="Latn"
+  pronunciation respelling="Ran′dom" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Force; violence." {
+      
+      example sentence="For courageously the two kings newly fought with great random and force." {
+        citation source="E. Hall."
+      }
     }
-
+    
+    sense definition="A roving motion; course without definite direction; want of direction, rule, or method; hazard; chance; – commonly used in the phrase at random, that is, without a settled point of direction; at hazard." {
+      
+      example sentence="""
+Counsels, when they fly
+ At random, sometimes hit most happily.
+""" {
+        citation source="Herrick."
+      }
+      
+      example sentence="""
+O, many a shaft, at random sent,
+ Finds mark the archer little meant!
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="Distance to which a missile is cast; range; reach; as, the random of a rifle ball." {
+    }
+    
+    sense definition="The direction of a rake-vein." {
+    }
   }
-
-  phrase key="Random courses" {
-    definition "courses of unequal thickness"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Going at random or by chance; done or made at hazard, or without settled direction, aim, or purpose; hazarded without previous calculation; left to chance; haphazard; as, a random guess." {
+      
+      example sentence="Some random truths he can impart." {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="So sharp a spur to the lazy, and so strong a bridle to the random." {
+        citation source="H. Spencer."
+      }
+      
+      label type="domain" value="Masonry"
+      
+      label type="domain" value="Masonry"
+    }
   }
-
-  phrase key="Random shot" {
-    definition "a shot not directed or aimed toward any particular object, or a shot with the muzzle of the gun much elevated"
-  }
-
-  phrase key="Random work" {
-    definition "Force; violence. [Obs.] For courageously the two kings newly fought with great random and force. --E. Hall"
-  }
-
 }

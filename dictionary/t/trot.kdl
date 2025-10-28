@@ -1,27 +1,36 @@
 dictionary-entry headword="Trot" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Trot , v. t. To cause to move, as a horse or other animal, in the pace called a trot; to cause to run without galloping or cantering" {
-    }
-
-  }
-
+  
+  etymology "[OE. trotten, OF. troter, F. trotter; probably of Teutonic origin, and akin to E. tread; cf. OHG. trott�n to tread. See Tread.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Horse , n. A translation or other illegitimate aid in study or examination; -- called also , , . (b) Horseplay; tomfoolery" {
-      label type="domain" value="Student Slang"
-      cross-reference type="related term" target="trot"
-      cross-reference type="related term" target="pony"
-      cross-reference type="related term" target="Dobbin"
+    
+    sense definition="Fig.: To run; to jog; to hurry." {
+      
+      example sentence="He that rises late must trot all day, and will scarcely overtake his business at night." {
+        citation source="Franklin."
+      }
     }
-
   }
-
-  phrase key="To trot out" {
-    definition "The pace of a horse or other quadruped, more rapid than a walk, but of various degrees of swiftness, in which one fore foot and the hind foot of the opposite side are lifted at the same time. --Stillman (The Horse in Motion)"
-    example "The limbs move diagonally in pairs in the trot."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to move, as a horse or other animal, in the pace called a trot; to cause to run without galloping or cantering." {
+    }
   }
-
-  phrase key="Trotting" {
-    definition "To proceed by a certain gait peculiar to quadrupeds; to ride or drive at a trot. See , n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="The pace of a horse or other quadruped, more rapid than a walk, but of various degrees of swiftness, in which one fore foot and the hind foot of the opposite side are lifted at the same time." {
+    }
+    
+    sense definition="Fig.: A jogging pace, as of a person hurrying." {
+    }
+    
+    sense definition="One who trots; a child; a woman." {
+      
+      example sentence="An old trot with ne’er a tooth." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

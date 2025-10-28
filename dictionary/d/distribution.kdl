@@ -1,38 +1,30 @@
 dictionary-entry headword="Distribution" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis`tri*bu\"tion" region="General American"
-
-  etymology "L. distributio: cf. F. distribution."
-
+  
+  etymology "[L. distributio: cf. F. distribution.]"
+  pronunciation respelling="Disˊtri-bu′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of distributing or dispensing; the act of dividing or apportioning among several or many; apportionment; as, the distribution of an estate among heirs or children. The phenomena of geological distribution are exactly analogous to those of geography. --A. R. Wallace" {
+    
+    sense definition="The act of distributing or dispensing; the act of dividing or apportioning among several or many; apportionment; as, the distribution of an estate among heirs or children." {
+      
+      example sentence="The phenomena of geological distribution are exactly analogous to those of geography." {
+        citation source="A. R. Wallace."
+      }
     }
-
-    sense definition="Separation into parts or classes; arrangement of anything into parts; disposition; classification" {
+    
+    sense definition="Separation into parts or classes; arrangement of anything into parts; disposition; classification." {
     }
-
-    sense definition="That which is distributed. --Atterbury" {
-      example "Our charitable distributions."
+    
+    sense definition="That which is distributed." {
     }
-
-    sense definition="The sorting of types and placing them in their proper boxes in the cases" {
-      label type="domain" value="Print"
+    
+    sense definition="A resolving a whole into its parts." {
     }
-
-    sense definition="The steps or operations by which steam is supplied to and withdrawn from the cylinder at each stroke of the piston; viz., admission, suppression or cutting off, release or exhaust, and compression of exhaust steam prior to the next admission" {
-      label type="domain" value="Steam Engine"
+    
+    sense definition="The sorting of types and placing them in their proper boxes in the cases." {
     }
-
+    
+    sense definition="The steps or operations by which steam is supplied to and withdrawn from the cylinder at each stroke of the piston; viz., admission, suppression or cutting off, release or exhaust, and compression of exhaust steam prior to the next admission." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A resolving a whole into its parts" {
-      label type="domain" value="Logic"
-    }
-
-  }
-
-  phrase key="Geographical distribution" {
-    definition "the natural arrangements of animals and plants in particular regions or districts. Syn: Apportionments; allotment; dispensation; disposal; dispersion; classification; arrangement"
-  }
-
 }

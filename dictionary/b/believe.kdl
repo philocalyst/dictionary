@@ -1,41 +1,51 @@
 dictionary-entry headword="Believe" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Be*lieve\"" region="General American"
-
-  etymology "imp. & p. p. {Believed}; p. pr. & vb. n. {Believing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Syn: See . Believe \\Be*lieve\"\\, v. i" {
-      cross-reference type="related term" target="Expect"
-    }
-
-  }
-
+  
+  etymology "[OE. bileven (with pref. be- for AS. ge-), fr. AS. gelīfan, gelīfan; akin to D. gelooven, OHG. gilouban, G. glauben, OS. gilībian, Goth. galaubjan, and Goth. liubs dear. See Lief, adjective, Leave, noun]"
+  pronunciation respelling="Be-lieve′" language="en" script="Latn"
+  pronunciation respelling="Be-lieve′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To have a firm persuasion, esp. of the truths of religion; to have a persuasion approaching to certainty; to exercise belief or faith. Lord, I believe; help thou mine unbelief. --Mark ix" {
+    
+    sense definition="To exercise belief in; to credit upon the authority or testimony of another; to be persuaded of the truth of, upon evidence furnished by reasons, arguments, and deductions of the mind, or by circumstances other than personal knowledge; to regard or accept as true; to place confidence in; to think; to consider; as, to believe a person, a statement, or a doctrine." {
+      
+      example sentence="""
+Our conqueror (whom I now
+ Of force believe almighty).
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="King Agrippa, believest thou the prophets ?" {
+        citation source="Acts xxvi. 27."
+      }
+      
+      example sentence="""
+Often followed by a dependent clause.
+ I believe that Jesus Christ is the Son of God.
+""" {
+        citation source="Acts viii. 37."
+      }
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="With the heart man believeth unto righteousness. --Rom. x. 10" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have a firm persuasion, esp. of the truths of religion; to have a persuasion approaching to certainty; to exercise belief or faith." {
+      
+      example sentence="Lord, I believe; help thou mine unbelief." {
+        citation source="Mark ix. 24."
+      }
+      
+      example sentence="With the heart man believeth unto righteousness." {
+        citation source="Rom. x. 10."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To think; to suppose. I will not believe so meanly of you. --Fielding" {
+    
+    sense definition="To think; to suppose." {
+      
+      example sentence="I will not believe so meanly of you." {
+        citation source="Fielding."
+      }
     }
-
   }
-
-  phrase key="To believe in" {
-    definition "To believe that the subject of the thought (if a person or thing) exists, or (if an event) that it has occurred, or will occur; -- as, to believe in the resurrection of the dead. --J. H. Newman. (b) To believe that the character, abilities, and purposes of a person are worthy of entire confidence; -- especially that his promises are wholly trustworthy. --John xiv. 1. (c) To believe that the qualities or effects of an action or state are beneficial: as, to believe in sea bathing, or in abstinence from alcoholic beverages"
-    example "She does not believe in Jupiter."
-    example "Let not your heart be troubled: ye believe in God, believe also in me."
-  }
-
-  phrase key="To believe on" {
-    definition "to accept implicitly as an object of religious trust or obedience; to have faith in"
-  }
-
 }

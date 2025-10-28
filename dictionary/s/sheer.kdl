@@ -1,57 +1,85 @@
 dictionary-entry headword="Sheer" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adverb" {
-    sense definition="Sheer , adv. Clean; quite; at once. --Milton. Sheer \\Sheer\\, v. t. [See .] To shear. [Obs.] --Dryden. Sheer \\Sheer\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Shear"
-      cross-reference type="related term" target="Sheered"
+  
+  etymology "[OE. shere, skere, pure, bright, Icel. sk�rr; akin to skīrr, AS. scīr, OS. skīri, MHG. schīr, G. schier, Dan. sk�r, Sw. skär, Goth. skeirs clear, and E. shine. √157. See Shine, intransitive verb]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Bright; clear; pure; unmixed." {
+      
+      example sentence="Thou sheer, immaculate, and silver fountain." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Very thin or transparent; – applied to fabrics; as, sheer muslin." {
+    }
+    
+    sense definition="Being only what it seems to be; obvious; simple; mere; downright; as, sheer folly; sheer nonsense." {
+      
+      example sentence="It is not a sheer advantage to have several strings to one’s bow." {
+        citation source="M. Arnold."
+      }
+    }
+    
+    sense definition="Stright up and down; vertical; prpendicular." {
+      
+      example sentence="A sheer precipice of a thousand feet." {
+        citation source="J. D. Hooker."
+      }
+      
+      example sentence="""
+It was at least
+ Nine roods of sheer ascent.
+""" {
+        citation source="Wordsworth."
+      }
+    }
   }
-
-  phrase key="Sheering" {
-    definition "] [D. sheren to shear, cut, withdraw, warp. See"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Clean; quite; at once." {
+    }
   }
-
-  phrase key="Shear" {
-    definition "] To decline or deviate from the line of the proper course; to turn aside; to swerve; as, a ship sheers from her course; a horse sheers at a bicycle"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To shear." {
+    }
   }
-
-  phrase key="To sheer off" {
-    definition "to turn or move aside to a distance; to move away"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To decline or deviate from the line of the proper course; to turn aside; to swerve; as, a ship sheers from her course; a horse sheers at a bicycle." {
+    }
   }
-
-  phrase key="To sheer up" {
-    definition "The longitudinal upward curvature of the deck, gunwale, and lines of a vessel, as when viewed from the side. (b) The position of a vessel riding at single anchor and swinging clear of it"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The longitudinal upward curvature of the deck, gunwale, and lines of a vessel, as when viewed from the side." {
+    }
+    
+    sense definition="The position of a vessel riding at single anchor and swinging clear of it." {
+    }
+    
+    sense definition="A turn or change in a course." {
+      
+      example sentence="Give the canoe a sheer and get nearer to the shore." {
+        citation source="Cooper."
+      }
+    }
+    
+    sense definition="Shears See Shear." {
+      
+      label type="domain" value="Shipbuilding"
+      
+      label type="domain" value="Shipbuilding"
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Shipbuilding"
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Sheer batten" {
-    definition "a long strip of wood to guide the carpenters in following the sheer plan"
-  }
-
-  phrase key="Sheer boom" {
-    definition "a boom slanting across a stream to direct floating logs to one side"
-  }
-
-  phrase key="Sheer hulk" {
-    definition "See , under"
-  }
-
-  phrase key="Sheer plan" {
-    definition "or , a projection of the lines of a vessel on a vertical longitudinal plane passing through the middle line of the vessel"
-  }
-
-  phrase key="Sheer pole" {
-    definition "an iron rod lashed to the shrouds just above the dead-eyes and parallel to the ratlines"
-  }
-
-  phrase key="Sheer strake" {
-    definition "the strake under the gunwale on the top side. --Totten"
-  }
-
-  phrase key="To break sheer" {
-    definition "Bright; clear; pure; unmixed. --Shak. Thou sheer, immaculate, and silver fountain. --Shak"
-    example "Sheer ale."
-  }
-
 }

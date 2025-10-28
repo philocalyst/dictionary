@@ -1,15 +1,21 @@
 dictionary-entry headword="Chandler" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Chan\"dler" region="General American"
-
-  etymology "F. chandelier a candlestick, a maker or seller of candles, LL. candelarius chandler, fr. L. candela candle. See {Candle}, and cf. Chandelier."
-
-  part-of-speech pos="adjective" {
-    sense definition="A maker or seller of candles. The chandler's basket, on his shoulder borne, With tallow spots thy coat. --Gay" {
+  
+  etymology "[F. chandelier a candlestick, a maker or seller of candles, LL. candelarius chandler, fr. L. candela candle. See Candle, and cf. Chandelier.]"
+  pronunciation respelling="Chan′dler" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A maker or seller of candles." {
+      
+      example sentence="""
+The chandler’s basket, on his shoulder borne,
+ With tallow spots thy coat.
+""" {
+        citation source="Gay."
+      }
     }
-
-    sense definition="A dealer in other commodities, which are indicated by a word prefixed; as, ship chandler, corn chandler" {
+    
+    sense definition="A dealer in other commodities, which are indicated by a word prefixed; as, ship chandler, corn chandler." {
     }
-
   }
-
 }

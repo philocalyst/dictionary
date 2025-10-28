@@ -1,16 +1,29 @@
 dictionary-entry headword="Cresset" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cres\"set" region="General American"
-
-  etymology "OF. crasset, cresset, sort of lamp or torch; perh. of Dutch or German origin, and akin to E. cruse, F. creuset crucible, E. crucible."
-
-  part-of-speech pos="adjective" {
-    sense definition="An open frame or basket of iron, filled with combustible material, to be burned as a beacon; an open lamp or firrepan carried on a pole in nocturnal processions. Starry lamps and blazing cressets, fed With naphtha and asphaltus. --Milton. As a cresset true that darts its length Of beamy luster from a tower of strength. --Wordsworth" {
+  
+  etymology "[OF. crasset, cresset, sort of lamp or torch; perh. of Dutch or German origin, and akin to E. cruse, F. creuset crucible, E. crucible.]"
+  pronunciation respelling="(kr?s′s?t)" language="en" script="Latn"
+  pronunciation respelling="Cres′set " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An open frame or basket of iron, filled with combustible material, to be burned as a beacon; an open lamp or firepan carried on a pole in nocturnal processions." {
+      
+      example sentence="""
+Starry lamps and blazing cressets, fed
+ With naphtha and asphaltus.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+As a cresset true that darts its length
+ Of beamy luster from a tower of strength.
+""" {
+        citation source="Wordsworth."
+      }
     }
-
-    sense definition="A small furnace or iron cage to hold fire for charring the inside of a cask, and making the staves flexible. --Knight" {
-      label type="domain" value="Coopering"
+    
+    sense definition="A small furnace or iron cage to hold fire for charring the inside of a cask, and making the staves flexible." {
     }
-
   }
-
 }

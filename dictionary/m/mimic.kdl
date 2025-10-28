@@ -1,19 +1,26 @@
 dictionary-entry headword="Mimic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mim\"ic" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Mimic , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Mimicked"
+  pronunciation respelling="Mim′ic" language="en" script="Latn"
+  pronunciation respelling="Mim′ic" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who imitates or mimics, especially one who does so for sport; a copyist; a buffoon." {
     }
-
   }
-
-  phrase key="Mimicking" {
-    definition "To imitate or ape for sport; to ridicule by imitation. The walk, the words, the gesture, could supply, The habit mimic, and the mien belie. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To imitate or ape for sport; to ridicule by imitation." {
+      
+      example sentence="""
+The walk, the words, the gesture, could supply,
+ The habit mimic, and the mien belie.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To assume a resemblance to (some other organism of a totally different nature, or some surrounding object), as a means of protection or advantage." {
+    }
   }
-
-  phrase key="Mimic beetle" {
-    definition "a beetle that feigns death when disturbed, esp. the species of and allied genera. Mimic \\Mim\"ic\\, n. One who imitates or mimics, especially one who does so for sport; a copyist; a buffoon. --Burke"
-  }
-
 }

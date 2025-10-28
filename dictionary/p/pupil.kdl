@@ -1,23 +1,34 @@
 dictionary-entry headword="Pupil" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pu\"pil" region="General American"
-
-  etymology "F. pupille, n. fem., L. pupilla the pupil of the eye, originally dim. of pupa a girl. See {Puppet}, and cf. {Pupil} a scholar."
-
+  
+  etymology "[F. pupille, n. fem., L. pupilla the pupil of the eye, originally dim. of pupa a girl. See Puppet, and cf. Pupil a scholar.]"
+  pronunciation respelling="Pu′pil" language="en" script="Latn"
+  pronunciation respelling="Pu′pil" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pupil , n. The aperture in the iris; the sight, apple, or black of the eye. See the Note under , and" {
-      label type="domain" value="Anat"
-      cross-reference type="related term" target="Eye"
-      cross-reference type="related term" target="Iris"
+    
+    sense definition="The aperture in the iris; the sight, apple, or black of the eye. See the Note under Eye, and Iris." {
+      
+      label type="domain" value="Med."
     }
-
   }
-
-  phrase key="Pin-hole pupil" {
-    definition "the pupil of the eye when so contracted (as it sometimes is in typhus, or opium poisoning) as to resemble a pin hole. --Dunglison. Pupil \\Pu\"pil\\, n. [F. pupille, n. masc. & fem., L. pupillus, pupilla, dim. of pupus boy, pupa girl. See , and cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A youth or scholar of either sex under the care of an instructor or tutor." {
+      
+      example sentence="Too far in years to be a pupil now." {
+        citation source="Shak."
+      }
+      
+      example sentence="Tutors should behave reverently before their pupils." {
+        citation source="L’Estrange."
+      }
+    }
+    
+    sense definition="A person under a guardian; a ward." {
+    }
+    
+    sense definition="A boy or a girl under the age of puberty, that is, under fourteen if a male, and under twelve if a female." {
+    }
   }
-
-  phrase key="Pupil" {
-    definition "A youth or scholar of either sex under the care of an instructor or tutor. Too far in years to be a pupil now. --Shak. Tutors should behave reverently before their pupils. --L'Estrange"
-  }
-
 }

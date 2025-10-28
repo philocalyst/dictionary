@@ -1,22 +1,45 @@
 dictionary-entry headword="Scramble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Scram\"ble" region="General American"
-
-  etymology "imp. & p. p. {Scrambled}; p. pr. & vb. n. {Scrambling}."
-
+  
+  etymology "[Freq. of Prov. E. scramb to rake together with the hands, or of scramp to snatch at. cf. Scrabble.]"
+  pronunciation respelling="Scram′ble" language="en" script="Latn"
+  pronunciation respelling="Scram′ble" language="en" script="Latn"
+  pronunciation respelling="Scram′ble" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To clamber with hands and knees; to scrabble; as, to scramble up a cliff; to scramble over the rocks." {
+    }
+    
+    sense definition="To struggle eagerly with others for something thrown upon the ground; to go down upon all fours to seize something; to catch rudely at what is desired." {
+      
+      example sentence="""
+Of other care they little reckoning make,
+ Than how to scramble at the shearer’s feast.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To collect by scrambling; as, to scramble up wealth." {
+    }
+    
+    sense definition="To prepare (eggs) as a dish for the table, by stirring the yolks and whites together while cooking." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To collect by scrambling; as, to scramble up wealth. --Marlowe" {
+    
+    sense definition="The act of scrambling, climbing on all fours, or clambering." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To prepare (eggs) as a dish for the table, by stirring the yolks and whites together while cooking. Scramble \\Scram\"ble\\, v. i. [Freq. of Prov. E. scramb to rake together with the hands, or of scramp to snatch at. cf" {
+    
+    sense definition="The act of jostling and pushing for something desired; eager and unceremonious struggle for what is thrown or held out; as, a scramble for office." {
+      
+      example sentence="Scarcity [of money] enhances its price, and increases the scramble." {
+        citation source="Locke."
+      }
     }
-
   }
-
-  phrase key="Scrabble" {
-    definition "To clamber with hands and knees; to scrabble; as, to scramble up a cliff; to scramble over the rocks"
-  }
-
 }

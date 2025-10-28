@@ -1,44 +1,125 @@
 dictionary-entry headword="One" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. one, on, an, AS. [\"a"
-
+  
+  etymology "[OE. one, on, an, AS. ān; akin to D. een, OS. ēn, OFries. ēn, ān, G. ein, Dan. een, Sw. en, Icel. einn, Goth. ains, W. un, Ir. & Gael. aon, L. unus, earlier oinos, oenos, Gr. οἴνη the ace on dice; cf. Skr. ēka. The same word as the indefinite article a, an. √ 299. Cf. 2d A, 1st An, Alone, Anon, Any, None, Nonce, Only, Onion, Unit.]"
+  pronunciation respelling="(wŭn)" language="en" script="Latn"
+  pronunciation respelling="(wŭn)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="One , a. n; akin to D. een, OS. [\"e]n, OFries. [\"e]n, [\"a]n, G. ein, Dan. een, Sw. en, Icel. einn, Goth. ains, W. un, Ir. & Gael. aon, L. unus, earlier oinos, oenos, Gr. ? the ace on dice; cf. Skr. [\"e]ka. The same word as the indefinite article a, an. [root] 299. Cf. 2d A, 1st" {
-      cross-reference type="related term" target="Alone"
-      cross-reference type="related term" target="Anon"
-      cross-reference type="related term" target="Any"
-      cross-reference type="related term" target="None"
-      cross-reference type="related term" target="Nonce"
-      cross-reference type="related term" target="Only"
+    
+    sense definition="Being a single unit, or entire being or thing, and no more; not multifold; single; individual." {
+      
+      example sentence="The dream of Pharaoh is one." {
+        citation source="Gen. xli. 25."
+      }
+      
+      example sentence="""
+O that we now had here
+ But one ten thousand of those men in England.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Denoting a person or thing conceived or spoken of indefinitely; a certain. “I am the sister of one Claudio” [Shak.], that is, of a certain man named Claudio." {
+    }
+    
+    sense definition="Pointing out a contrast, or denoting a particular thing or person different from some other specified; – used as a correlative adjective, with or without the." {
+      
+      example sentence="From the one side of heaven unto the other." {
+        citation source="Deut. iv. 32."
+      }
+    }
+    
+    sense definition="Closely bound together; undivided; united; constituting a whole." {
+      
+      example sentence="The church is therefore one, though the members may be many." {
+        citation source="Bp. Pearson"
+      }
+    }
+    
+    sense definition="Single in kind; the same; a common." {
+      
+      example sentence="One plague was on you all, and on your lords." {
+        citation source="1 Sam. vi. 4."
+      }
+    }
+    
+    sense definition="Single; unmarried." {
+      
+      example sentence="Men may counsel a woman to be one." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+One day when Phoebe fair,
+ With all her band, was following the chase.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Well, I will marry one day." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Onion" {
-    definition "Being a single unit, or entire being or thing, and no more; not multifold; single; individual. The dream of Pharaoh is one. --Gen. xli"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A single unit; as, one is the base of all numbers." {
+    }
+    
+    sense definition="A symbol representing a unit, as 1, or i." {
+    }
+    
+    sense definition="A single person or thing." {
+      
+      example sentence="He will hate the one, and love the other." {
+        citation source="Matt. vi. 24."
+      }
+      
+      example sentence="That we may sit, one on thy right hand, and the other on thy left hand, in thy glory." {
+        citation source="Mark x. 37."
+      }
+    }
   }
-
-  phrase key="All one" {
-    definition "A single unit; as, one is the base of all numbers"
+  
+  part-of-speech pos="indefinite pronoun" {
+    
+    sense definition="Any person, indefinitely; a person or body; as, what one would have well done, one should do one’s self." {
+      
+      example sentence="It was well worth one's while." {
+        citation source="Hawthorne."
+      }
+      
+      example sentence="Against this sort of condemnation one must steel one's self as one best can." {
+        citation source="G. Eliot."
+      }
+      
+      example sentence="When any one heareth the word." {
+        citation source="Matt. xiii. 19."
+      }
+      
+      example sentence="She knew every one who was any one in the land of Bohemia." {
+        citation source="Compton Reade."
+      }
+      
+      example sentence="The Peloponnesians and the Athenians fought against one another." {
+        citation source="Jowett (Thucyd. )."
+      }
+      
+      example sentence="The gentry received one another." {
+        citation source="Thackeray."
+      }
+    }
   }
-
-  phrase key="After one" {
-    definition "after one fashion; alike. --Chaucer"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to become one; to gather into a single whole; to unite; to assimilate." {
+      
+      example sentence="The rich folk that embraced and oned all their heart to treasure of the world." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="At one" {
-    definition "in agreement or concord. See , in the Vocab"
-  }
-
-  phrase key="Ever in one" {
-    definition "continually; perpetually; always. --Chaucer"
-  }
-
-  phrase key="In one" {
-    definition "in union; in a single whole"
-  }
-
-  phrase key="One and one" {
-    definition "She knew every one who was any one in the land of Bohemia. --Compton Reade. The Peloponnesians and the Athenians fought against one another. --Jowett (Thucyd. ). The gentry received one another. --Thackeray"
-  }
-
 }

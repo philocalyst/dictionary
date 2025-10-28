@@ -1,26 +1,35 @@
 dictionary-entry headword="Origin" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Or\"i*gin" region="General American"
-
-  etymology "F. origine, L. origo, -iginis, fr. oriri to rise, become visible; akin to Gr. 'orny`nai to stir up, rouse, Skr. [.r"
-
+  
+  etymology "[F. origine, L. origo, -iginis, fr. oriri to rise, become visible; akin to Gr. ὀρνύναι to stir up, rouse, Skr. ṛ, and perh. to E. run.]"
+  pronunciation respelling="Or′i-gin" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The first existence or beginning of anything; the birth. This mixed system of opinion and sentiment had its origin in the ancient chivalry. --Burke" {
+    
+    sense definition="The first existence or beginning of anything; the birth." {
+      
+      example sentence="This mixed system of opinion and sentiment had its origin in the ancient chivalry." {
+        citation source="Burke."
+      }
     }
-
-    sense definition="That from which anything primarily proceeds; the fountain; the spring; the cause; the occasion" {
+    
+    sense definition="That from which anything primarily proceeds; the fountain; the spring; the cause; the occasion." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The point of attachment or end of a muscle which is fixed during contraction; -- in contradistinction to" {
-      label type="domain" value="Anat"
+    
+    sense definition="The point of attachment or end of a muscle which is fixed during contraction; – in contradistinction to insertion." {
+      
+      example sentence="I think he would have set out just as he did, with the origin of ideas – the proper starting point of a grammarian, who is to treat of their signs." {
+        citation source="Tooke."
+      }
+      
+      example sentence="""
+Famous Greece,
+ That source of art and cultivated thought
+ Which they to Rome, and Romans hither, brought.
+""" {
+        citation source="Waller."
+      }
+      
+      label type="domain" value="Math."
     }
-
   }
-
-  phrase key="Origin of co[\"o]rdinate axes" {
-    definition "the point where the axes intersect. See Note under . Syn: Commencement; rise; source; spring; fountain; derivation; cause; root; foundation. Usage: , . Origin denotes the rise or commencement of a thing; source presents itself under the image of a fountain flowing forth in a continuous stream of influences. The origin of moral evil has been much disputed, but no one can doubt that it is the source of most of the calamities of our race. I think he would have set out just as he did, with the origin of ideas -- the proper starting point of a grammarian, who is to treat of their signs. --Tooke. Famous Greece, That source of art and cultivated thought Which they to Rome, and Romans hither, brought. --Waller"
-  }
-
 }

@@ -1,15 +1,36 @@
 dictionary-entry headword="Incur" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*cur\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Incur , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Incurred"
+  
+  etymology "[L. incurrere to run into or toward; pref. in- in + currere to run. See Current.]"
+  pronunciation respelling="In-cur′" language="en" script="Latn"
+  pronunciation respelling="In-cur′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To meet or fall in with, as something inconvenient, harmful, or onerous; to put one’s self in the way of; to expose one's self to; to become liable or subject to; to bring down upon one's self; to encounter; to contract; as, to incur debt, danger, displeasure, penalty, responsibility, etc." {
+      
+      example sentence="""
+I know not what I shall incur to pass it,
+ Having no warrant.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To render liable or subject to; to occasion." {
+      
+      example sentence="Lest you incur me much more damage in my fame than you have done me pleasure in preserving my life." {
+        citation source="Chapman."
+      }
+    }
   }
-
-  phrase key="Incurring" {
-    definition "To meet or fall in with, as something inconvenient, harmful, or onerous; to put one's self in the way of; to expose one's self to; to become liable or subject to; to bring down upon one's self; to encounter; to contract; as, to incur debt, danger, displeasure? penalty, responsibility, etc. I know not what I shall incur to pass it, Having no warrant. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pass; to enter." {
+      
+      example sentence="Light is discerned by itself because by itself it incurs into the eye." {
+        citation source="South."
+      }
+    }
   }
-
 }

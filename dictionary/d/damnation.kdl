@@ -1,22 +1,29 @@
 dictionary-entry headword="Damnation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dam*na\"tion" region="General American"
-
-  etymology "F. damnation, L. damnatio, fr. damnare. See {Damn}."
-
+  
+  etymology "[F. damnation, L. damnatio, fr. damnare. See Damn.]"
+  pronunciation respelling="Dam-na′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The state of being damned; condemnation; openly expressed disapprobation" {
+    
+    sense definition="The state of being damned; condemnation; openly expressed disapprobation." {
     }
-
-    sense definition="Condemnation to everlasting punishment in the future state, or the punishment itself. How can ye escape the damnation of hell? --Matt. xxiii. 33. Wickedness is sin, and sin is damnation. --Shak" {
-      label type="domain" value="Theol"
+    
+    sense definition="Condemnation to everlasting punishment in the future state, or the punishment itself." {
+      
+      example sentence="How can ye escape the damnation of hell?" {
+        citation source="Matt. xxiii. 33."
+      }
+      
+      example sentence="Wickedness is sin, and sin is damnation." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A sin deserving of everlasting punishment." {
+      
+      example sentence="The deep damnation of his taking-off." {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A sin deserving of everlasting punishment. [R.] The deep damnation of his taking-off. --Shak" {
-    }
-
-  }
-
 }

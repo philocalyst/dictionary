@@ -1,16 +1,18 @@
-dictionary-entry headword="Dinner" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Din\"ner" region="General American"
-
-  etymology "F. d[^i"
-
+dictionary-entry headword="dinner" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. dîner, fr. dîner to dine. See Dine.]"
+  pronunciation respelling="din′ner" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dinner , n. ner, fr. d[^i]ner to dine. See" {
+    
+    sense definition="The principal meal of the day, eaten in some countries about midday, but in others (especially in the U. S. and in large cities) at a later hour." {
     }
-
+    
+    sense definition="An entertainment; a feast." {
+      
+      example sentence="A grand political dinner." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Dine" {
-    definition "The principal meal of the day, eaten by most people about midday, but by many (especially in cities) at a later hour"
-  }
-
 }

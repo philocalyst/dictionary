@@ -1,32 +1,74 @@
 dictionary-entry headword="Being" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Be" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Be , v. i. [imp. ; p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Was"
-      cross-reference type="related term" target="Been"
+  pronunciation respelling="Be′ing" language="en" script="Latn"
+  pronunciation respelling="Be′ing" language="en" script="Latn"
+  pronunciation respelling="Be′ing" language="en" script="Latn"
+  
+  part-of-speech pos="present participle" {
+    
+    sense definition="Existing." {
+      
+      example sentence="A man who is being strangled." {
+        citation source="Lamb."
+      }
+      
+      example sentence="While the article on Burns was being written." {
+        citation source="Froude."
+      }
+      
+      example sentence="Fresh experience is always being gained." {
+        citation source="Jowett (Thucyd. )"
+      }
     }
-
   }
-
-  phrase key="Being" {
-    definition "To exist actually, or in the world of fact; to have ex?stence. To be contents his natural desire. --Pope. To be, or not to be: that is the question. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Existence, as opposed to nonexistence; state or sphere of existence." {
+      
+      example sentence="In Him we live, and move, and have our being." {
+        citation source="Acts xvii. 28."
+      }
+    }
+    
+    sense definition="That which exists in any form, whether it be material or spiritual, actual or ideal; living existence, as distinguished from a thing without life; as, a human being; spiritual beings." {
+      
+      example sentence="What a sweet being is an honest mind !" {
+        citation source="Beau. & Fl."
+      }
+      
+      example sentence="A Being of infinite benevolence and power." {
+        citation source="Wordsworth."
+      }
+    }
+    
+    sense definition="Lifetime; mortal existence." {
+      
+      example sentence="""
+Claudius, thou
+ Wast follower of his fortunes in his being.
+""" {
+        citation source="Webster (1654)."
+      }
+    }
+    
+    sense definition="An abode; a cottage." {
+      
+      example sentence="It was a relief to dismiss them [Sir Roger’s servants] into little beings within my manor." {
+        citation source="Steele."
+      }
+    }
   }
-
-  phrase key="Be it so" {
-    definition "a phrase of supposition, equivalent to suppose it to be so; or of permission, signifying let it be so. --Shak"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Since; inasmuch as." {
+      
+      example sentence="""
+And being you have
+ Declined his means, you have increased his malice.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  phrase key="If so be" {
-    definition "in case"
-  }
-
-  phrase key="To be from" {
-    definition "to have come from; as, from what place are you ? I am from Chicago"
-  }
-
-  phrase key="To let be" {
-    definition "Existence, as opposed to nonexistence; state or sphere of existence. In Him we live, and move, and have our being. --Acts xvii. 28"
-  }
-
 }

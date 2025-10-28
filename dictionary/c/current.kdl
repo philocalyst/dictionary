@@ -1,42 +1,78 @@
 dictionary-entry headword="Current" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cur\"rent" region="General American"
-
-  etymology "Cf. F. courant. See {Current}, a."
-
+  
+  etymology "[OE. currant, OF. curant, corant, p. pr. of curre, corre, F. courre, courir, to run, from L. currere; perh. akin to E. horse. Cf. Course, Concur, Courant, Coranto.]"
+  pronunciation respelling="(k?r′rent)" language="en" script="Latn"
+  pronunciation respelling="Cur′rent " language="en" script="Latn"
+  pronunciation respelling="Cur′rent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A flowing or passing; onward motion. Hence: A body of fluid moving continuously in a certain direction; a stream; esp., the swiftest part of it; as, a current of water or of air; that which resembles a stream in motion; as, a current of electricity. Two such silver currents, when they join, Do glorify the banks that bound them in. --Shak. The surface of the ocean is furrowed by currents, whose direction . . . the navigator should know. --Nichol" {
+    
+    sense definition="Running or moving rapidly." {
+      
+      example sentence="""
+Like the current fire, that renneth
+ Upon a cord.
+""" {
+        citation source="Gower."
+      }
+      
+      example sentence="""
+To chase a creature that was current then
+ In these wild woods, the hart with golden horns.
+""" {
+        citation source="Tennyson."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="General course; ordinary procedure; progressive and connected movement; as, the current of time, of events, of opinion, etc" {
+    
+    sense definition="Now passing, as time; as, the current month." {
     }
-
+    
+    sense definition="Passing from person to person, or from hand to hand; circulating through the community; generally received; common; as, a current coin; a current report; current history." {
+      
+      example sentence="That there was current money in Abraham’s time is past doubt." {
+        citation source="Arbuthnot."
+      }
+      
+      example sentence="Your fire-new stamp of honor is scarce current." {
+        citation source="Shak."
+      }
+      
+      example sentence="His current value, which is less or more as men have occasion for him." {
+        citation source="Grew."
+      }
+    }
+    
+    sense definition="Commonly estimated or acknowledged." {
+    }
+    
+    sense definition="Fitted for general acceptance or circulation; authentic; passable." {
+      
+      example sentence="""
+O Buckingham, now do I play the touch
+ To try if thou be current gold indeed.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Current meter" {
-    definition "an instrument for measuring the velocity, force, etc., of currents"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A flowing or passing; onward motion. Hence: A body of fluid moving continuously in a certain direction; a stream; esp., the swiftest part of it; as, a current of water or of air; that which resembles a stream in motion; as, a current of electricity." {
+      
+      example sentence="""
+Two such silver currents, when they join,
+ Do glorify the banks that bound them in.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The surface of the ocean is furrowed by currents, whose direction . . . the navigator should know." {
+        citation source="Nichol."
+      }
+    }
+    
+    sense definition="General course; ordinary procedure; progressive and connected movement; as, the current of time, of events, of opinion, etc." {
+    }
   }
-
-  phrase key="Current mill" {
-    definition "a mill driven by a current wheel"
-  }
-
-  phrase key="Current wheel" {
-    definition "a wheel dipping into the water and driven by the current of a stream or by the ebb and flow of the tide. Syn: Stream; course. See . Current \\Cur\"rent\\ (k?r\"rent), a. [OE. currant, OF. curant, corant, p. pr. of curre, corre, F. courre, courir, to run, from L. currere; perh. akin to E. horse. Cf"
-  }
-
-  phrase key="Concur" {
-    definition "Running or moving rapidly. Like the current fire, that renneth Upon a cord. --Gower. To chase a creature that was current then In these wild woods, the hart with golden horns. --Tennyson"
-  }
-
-  phrase key="Account current" {
-    definition "See under"
-  }
-
-  phrase key="Current money" {
-    definition "lawful money. --Abbott"
-  }
-
 }

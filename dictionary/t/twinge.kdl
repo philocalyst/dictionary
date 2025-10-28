@@ -1,13 +1,50 @@
 dictionary-entry headword="Twinge" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Twinge , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Twinged"
+  
+  etymology "[OE. twengen, AS. twengan; akin to OE. twingen to pain, afflict, OFries. thwinga, twinga, dwinga, to constrain, D. dwingen, OS. thwingan, G. zwingen, OHG. dwingan, thwingan, to press, oppress, overcome, Icel. þvinga, Sw. tvinga to subdue, constrain, Dan. tvinge, and AS. þün to press, OHG. dūhen, and probably to E. thong. Perhaps influenced by twitch. Cf. Thong.]"
+  pronunciation respelling="(twĭnj)" language="en" script="Latn"
+  pronunciation respelling="(twĭnjd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pull with a twitch; to pinch; to tweak." {
+      
+      example sentence="""
+When a man is past his sense,
+ There’s no way to reduce him thence,
+ But twinging him by the ears or nose,
+ Or laying on of heavy blows.
+""" {
+        citation source="Hudibras."
+      }
     }
-
+    
+    sense definition="To affect with a sharp, sudden pain; to torment with pinching or sharp pains." {
+      
+      example sentence="""
+The gnat . . . twinged him [the lion] till he made him tear
+ himself, and so mastered him.
+""" {
+        citation source="L'Estrange."
+      }
+    }
   }
-
-  phrase key="Twinging" {
-    definition "To pull with a twitch; to pinch; to tweak. When a man is past his sense, There's no way to reduce him thence, But twinging him by the ears or nose, Or laying on of heavy blows. --Hudibras"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have a sudden, sharp, local pain, like a twitch; to suffer a keen, darting, or shooting pain; as, the side twinges." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pinch; a tweak; a twitch." {
+      
+      example sentence="A master that gives you . . . twinges by the ears." {
+        citation source="L' Estrange."
+      }
+    }
+    
+    sense definition="A sudden sharp pain; a darting local pain of momentary continuance; as, a twinge in the arm or side." {
+    }
+  }
 }

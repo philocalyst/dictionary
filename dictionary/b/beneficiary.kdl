@@ -1,22 +1,32 @@
 dictionary-entry headword="Beneficiary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ben`e*fi\"ci*a*ry" region="General American"
-
-  etymology "Cf. F. b['e"
-
+  
+  etymology "[Cf. F. bénéficiaire, LL. beneficiarius.]"
+  pronunciation respelling="Benˊe-fi′ci-a-ry" language="en" script="Latn"
+  pronunciation respelling="Benˊe-fi′ci-a-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Holding some office or valuable possession, in subordination to another; holding under a feudal or other superior; having a dependent and secondary possession. A feudatory or beneficiary king of England. --Bacon" {
+    
+    sense definition="Holding some office or valuable possession, in subordination to another; holding under a feudal or other superior; having a dependent and secondary possession." {
+      
+      example sentence="A feudatory or beneficiary king of England." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Bestowed as a gratuity; as, beneficiary gifts. Beneficiary \\Ben`e*fi\"ci*a*ry\\, n.; pl" {
-      cross-reference type="related term" target="Beneficiaries"
+    
+    sense definition="Bestowed as a gratuity; as, beneficiary gifts." {
     }
-
-    sense definition="A feudatory or vassal; hence, one who holds a benefice and uses its proceeds. --Ayliffe" {
-    }
-
-    sense definition="One who receives anything as a gift; one who receives a benefit or advantage; esp. one who receives help or income from an educational fund or a trust estate. The rich men will be offering sacrifice to their Deity whose beneficiaries they are. --Jer. Taylor" {
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A feudatory or vassal; hence, one who holds a benefice and uses its proceeds." {
+    }
+    
+    sense definition="One who receives anything as a gift; one who receives a benefit or advantage; esp. one who receives help or income from an educational fund or a trust estate." {
+      
+      example sentence="The rich men will be offering sacrifice to their Deity whose beneficiaries they are." {
+        citation source="Jer. Taylor."
+      }
+    }
+  }
 }

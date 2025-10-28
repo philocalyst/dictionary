@@ -1,27 +1,74 @@
 dictionary-entry headword="Search" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. OF. cerche. See {Search}, v. t."
-
-  part-of-speech pos="verb" {
-    sense definition="Search , v. i. To seek; to look for something; to make inquiry, exploration, or examination; to hunt. Once more search with me. --Shak. It sufficeth that they have once with care sifted the matter, and searched into all the particulars. --Locke. Search \\Search\\, n. The act of seeking or looking for something; quest; inquiry; pursuit for finding something; examination. Thus the orb he roamed With narrow search, and with inspection deep Considered every creature. --Milton. Nor did my search of liberty begin Till my black hairs were changed upon my chin. --Dryden" {
+  
+  etymology "[OE. serchen, cerchen, OF. cerchier, F. chercher, L. circare to go about, fr. L. circum, circa, around. See Circle.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To look over or through, for the purpose of finding something; to examine; to explore; as, to search the city." {
+      
+      example sentence="They are come to search the house." {
+        citation source="Shak."
+      }
+      
+      example sentence="Search me, O God, and know my heart." {
+        citation source="Ps. cxxxix. 23."
+      }
     }
-
+    
+    sense definition="To inquire after; to look for; to seek." {
+      
+      example sentence="I will both search my sheep, and seek them out." {
+        citation source="Ezek. xxxiv. 11."
+      }
+      
+      example sentence="Enough is left besides to search and know." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To examine or explore by feeling with an instrument; to probe; as, to search a wound." {
+    }
+    
+    sense definition="To examine; to try; to put to the test." {
+    }
   }
-
-  phrase key="Right of search" {
-    definition "the right of the lawfully commissioned cruisers of belligerent nations to examine and search private merchant vessels on the high seas, for the enemy's property or for articles contraband of war"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To seek; to look for something; to make inquiry, exploration, or examination; to hunt." {
+      
+      example sentence="Once more search with me." {
+        citation source="Shak."
+      }
+      
+      example sentence="It sufficeth that they have once with care sifted the matter, and searched into all the particulars." {
+        citation source="Locke."
+      }
+    }
   }
-
-  phrase key="Search warrant" {
-    definition "a warrant legally issued, authorizing an examination or search of a house, or other place, for goods stolen, secreted, or concealed. Syn: Scrutiny; examination; exploration; investigation; research; inquiry; quest; pursuit. Search \\Search\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of seeking or looking for something; quest; inquiry; pursuit for finding something; examination." {
+      
+      example sentence="""
+Thus the orb he roamed
+ With narrow search, and with inspection deep
+ Considered every creature.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Nor did my search of liberty begin
+ Till my black hairs were changed upon my chin.
+""" {
+        citation source="Dryden."
+      }
+      
+      label type="domain" value="Mar. Law"
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Searching" {
-    definition "To look over or through, for the purpose of finding something; to examine; to explore; as, to search the city. --John v. 39. They are come to search the house. --Shak. Search me, O God, and know my heart. --Ps. cxxxix"
-    example "Search the Scriptures."
-  }
-
-  phrase key="To search out" {
-    definition "to seek till found; to find by seeking; as, to search out truth. Syn: To explore; examine; scrutinize; seek; investigate; pry into; inquire"
-  }
-
 }

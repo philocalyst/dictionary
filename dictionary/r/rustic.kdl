@@ -1,41 +1,51 @@
 dictionary-entry headword="Rustic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rus\"tic" region="General American"
-
-  etymology "Poetic"
-
+  
+  etymology "[L. rusticus, fr. rus, ruris, the country: cf. F. rustique. See Rural.]"
+  pronunciation respelling="Rus′tic" language="en" script="Latn"
+  pronunciation respelling="Rus′tic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="An inhabitant of the country, especially one who is rude, coarse, or dull; a clown. Hence to your fields, you rustics! hence, away. --Pope" {
+    
+    sense definition="Of or pertaining to the country; rural; as, the rustic gods of antiquity." {
+      
+      example sentence="""
+And many a holy text around she strews,
+ That teach the rustic moralist to die.
+""" {
+        citation source="Gray."
+      }
+      
+      example sentence="She had a rustic, woodland air." {
+        citation source="Wordsworth."
+      }
     }
-
-    sense definition="A rural person having a natural simplicity of character or manners; an artless, unaffected person. Rustic \\Rus\"tic\\, a. [L. rusticus, fr. rus, ruris, the country: cf. F. rustique. See .]" {
-      cross-reference type="related term" target="Rural"
+    
+    sense definition="Rude; awkward; rough; unpolished; as, rustic manners." {
     }
-
-    sense definition="Of or pertaining to the country; rural; as, the rustic gods of antiquity. --Milton. And many a holy text around she strews, That teach the rustic moralist to die. --Gray. She had a rustic, woodland air. --Wordsworth" {
-      example "Rustic lays."
+    
+    sense definition="Coarse; plain; simple; as, a rustic entertainment; rustic dress." {
     }
-
-    sense definition="Rude; awkward; rough; unpolished; as, rustic manners. --Spenser" {
-      example "A rustic muse."
+    
+    sense definition="Simple; artless; unadorned; unaffected." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Arch."
+      
+      label type="domain" value="Arch. & Woodwork"
     }
-
-    sense definition="Coarse; plain; simple; as, a rustic entertainment; rustic dress" {
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Simple; artless; unadorned; unaffected. --Pope" {
+    
+    sense definition="An inhabitant of the country, especially one who is rude, coarse, or dull; a clown." {
+      
+      example sentence="Hence to your fields, you rustics! hence, away." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="A rural person having a natural simplicity of character or manners; an artless, unaffected person." {
+    }
   }
-
-  phrase key="Rustic moth" {
-    definition "any moth belonging to and allied genera. Their larv[ae] are called cutworms. See"
-  }
-
-  phrase key="Rustic work" {
-    definition "Cut stone facing which has the joints worked with grooves or channels, the face of each block projecting beyond the joint, so that the joints are very conspicuous. (b) (Arch. & Woodwork) Summer houses, or furniture for summer houses, etc., made of rough limbs of trees fancifully arranged. Syn: Rural; rude; unpolished; inelegant; untaught; awkward; rough; coarse; plain; unadorned; simple; artless; honest. See"
-  }
-
 }

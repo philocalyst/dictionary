@@ -1,30 +1,33 @@
 dictionary-entry headword="Pudder" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pud\"der" region="General American"
-
-  etymology "imp. & p. p. {Puddered}; p. pr. & vb. n. {Puddering}."
-
-  part-of-speech pos="verb" {
-    sense definition="Pudder , v. i. [Cf. .] To make a tumult or bustle; to splash; to make a pother or fuss; to potter; to meddle. Puddering in the designs or doings of others. --Barrow. Others pudder into their food with their broad nebs. --Holland. Pudder \\Pud\"der\\, v. t. To perplex; to embarrass; to confuse; to bother; as, to pudder a man. --Locke. Pudder \\Pud\"der\\, n. A pother; a tumult; a confused noise; turmoil; bustle. --Milton" {
-      example "All in a pudder."
-      cross-reference type="related term" target="Pother"
+  
+  etymology "[Cf. Pother.]"
+  pronunciation respelling="Pud′der" language="en" script="Latn"
+  pronunciation respelling="Pud′der" language="en" script="Latn"
+  pronunciation respelling="Pud′der" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a tumult or bustle; to splash; to make a pother or fuss; to potter; to meddle." {
+      
+      example sentence="Puddering in the designs or doings of others." {
+        citation source="Barrow."
+      }
+      
+      example sentence="Others pudder into their food with their broad nebs." {
+        citation source="Holland."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To perplex; to embarrass; to confuse; to bother; as, to pudder a man." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Pother , n. [Cf. D. peuteren to rummage, poke. Cf" {
+    
+    sense definition="A pother; a tumult; a confused noise; turmoil; bustle." {
     }
-
   }
-
-  phrase key="Potter" {
-    definition "] Bustle; confusion; tumult; flutter; bother. [Written also"
-  }
-
-  phrase key="potter" {
-    definition "and .] --Oldham. --Wordsworth"
-    example "What a pother and stir!"
-    example "Coming on with a terrible pother."
-  }
-
 }

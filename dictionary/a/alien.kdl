@@ -1,19 +1,45 @@
 dictionary-entry headword="Alien" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al\"ien" region="General American"
-
-  etymology "F. ali['e"
-
+  
+  etymology "[OF. alien, L. alienus, fr. alius another; properly, therefore, belonging to another. See Else.]"
+  pronunciation respelling="Al′ien" language="en" script="Latn"
+  pronunciation respelling="Al′ien" language="en" script="Latn"
+  pronunciation respelling="Al′ien" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Not belonging to the same country, land, or government, or to the citizens or subjects thereof; foreign; as, alien subjects, enemies, property, shores." {
+    }
+    
+    sense definition="Wholly different in nature; foreign; adverse; inconsistent (with); incongruous; – followed by from or sometimes by to; as, principles alien from our religion." {
+      
+      example sentence="An alien sound of melancholy." {
+        citation source="Wordsworth."
+      }
+      
+      label type="domain" value="Law"
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Not belonging to the same country, land, or government, or to the citizens or subjects thereof; foreign; as, alien subjects, enemies, property, shores" {
+    
+    sense definition="A foreigner; one owing allegiance, or belonging, to another country; a foreign-born resident of a country in which he does not possess the privileges of a citizen. Hence, a stranger. See Alienage." {
     }
-
-    sense definition="Wholly different in nature; foreign; adverse; inconsistent (with); incongruous; -- followed by from or sometimes by to; as, principles alien from our religion. An alien sound of melancholy. --Wordsworth" {
+    
+    sense definition="One excluded from certain privileges; one alienated or estranged; as, aliens from God’s mercies." {
+      
+      example sentence="Aliens from the common wealth of Israel." {
+        citation source="Ephes. ii. 12."
+      }
     }
-
   }
-
-  phrase key="Alien enemy" {
-    definition "A foreigner; one owing allegiance, or belonging, to another country; a foreign-born resident of a country in which he does not possess the privileges of a citizen. Hence, a stranger. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To alienate; to estrange; to transfer, as property or ownership." {
+      
+      example sentence="The prince was totally aliened from all thoughts of . . . the marriage." {
+        citation source="Clarendon."
+      }
+    }
   }
-
 }

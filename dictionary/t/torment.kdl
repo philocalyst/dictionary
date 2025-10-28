@@ -1,37 +1,49 @@
 dictionary-entry headword="Torment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tor*ment\"" region="General American"
-
-  etymology "imp. & p. p. {tormented}; p. pr. & vb. n. {tormenting}."
-
+  
+  etymology "[OF. torment, F. tourment, fr. L. tormentum an engine for hurling missiles, an instrument of torture, a rack, torture, fr. torquere to turn, to twist, hurl. See Turture.]"
+  pronunciation respelling="Tor′ment" language="en" script="Latn"
+  pronunciation respelling="Tor-ment′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To put to extreme pain or anguish; to inflict excruciating misery upon, either of body or mind; to torture. --Matt. viii. 29" {
-      example "Art thou come hither to torment us before our time?"
+    
+    sense definition="An engine for casting stones." {
     }
-
-    sense definition="To pain; to distress; to afflict. Lord, my servant lieth at home sick of the palsy, grievously tormented. --Matt. viii" {
+    
+    sense definition="Extreme pain; anguish; torture; the utmost degree of misery, either of body or mind." {
+      
+      example sentence="""
+The more I see
+ Pleasures about me, so much more I feel
+ Torment within me.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="3. To tease; to vex; to harass; as, to be tormented with importunities, or with petty annoyances. [Colloq.]" {
+    
+    sense definition="That which gives pain, vexation, or misery." {
+      
+      example sentence="They brought unto him all sick people that were taken with divers diseases and torments." {
+        citation source="Matt. iv. 24."
+      }
     }
-
-    sense definition="To put into great agitation. [R.] --Milton. Torment \\Tor\"ment\\, n. [OF. torment, F. tourment, fr. L. tormentum an engine for hurling missiles, an instrument of torture, a rack, torture, fr. torquere to turn, to twist, hurl. See .]" {
-      example "[They], soaring on main wing, tormented all the air."
-      cross-reference type="related term" target="Turture"
-    }
-
-    sense definition="An engine for casting stones. [Obs.] --Sir T. Elyot" {
-      label type="domain" value="Mil. Antiq"
-    }
-
-    sense definition="That which gives pain, vexation, or misery. They brought unto him all sick people that were taken with divers diseases and torments. --Matt. iv. 24" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Extreme pain; anguish; torture; the utmost degree of misery, either of body or mind. --Chaucer. The more I see Pleasures about me, so much more I feel Torment within me. --Milton" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put to extreme pain or anguish; to inflict excruciating misery upon, either of body or mind; to torture." {
     }
-
+    
+    sense definition="To pain; to distress; to afflict." {
+      
+      example sentence="Lord, my servant lieth at home sick of the palsy, grievously tormented." {
+        citation source="Matt. viii. 6."
+      }
+    }
+    
+    sense definition="To tease; to vex; to harass; as, to be tormented with importunities, or with petty annoyances." {
+    }
+    
+    sense definition="To put into great agitation." {
+    }
   }
-
 }

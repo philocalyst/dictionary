@@ -1,17 +1,83 @@
 dictionary-entry headword="Coy" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Coy , v. t. [imp. & p. p. (koid); p. pr. & vb. n" {
-      cross-reference type="related term" target="Coyed"
+  
+  etymology "[OE. coi quiet, still, OF. coi, coit, fr.L. quietus quiet, p. p. of quiescere to rest, quie rest; prob. akin to E. while. See While, and cf. Quiet, Quit, Quite.]"
+  pronunciation respelling="(koi)" language="en" script="Latn"
+  pronunciation respelling="(koid)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Quiet; still." {
     }
-
+    
+    sense definition="Shrinking from approach or familiarity; reserved; bashful; shy; modest; – usually applied to women, sometimes with an implication of coquetry." {
+      
+      example sentence="Coy, and difficult to win." {
+        citation source="Cowper."
+      }
+      
+      example sentence="Coy and furtive graces." {
+        citation source="W. Irving."
+      }
+      
+      example sentence="""
+Nor the coy maid, half willings to be pressed,
+ Shall kiss the cup, to pass it to the rest.
+""" {
+        citation source="Goldsmith."
+      }
+    }
+    
+    sense definition="Soft; gentle; hesitating." {
+      
+      example sentence="""
+Enforced hate,
+ Instead of love’s coy touch, shall rudely tear thee.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Coying" {
-    definition "To allure; to entice; to decoy. A wiser generation, who have the art to coy the fonder sort into their nets. --Bp. Rainbow"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To allure; to entice; to decoy." {
+      
+      example sentence="A wiser generation, who have the art to coy the fonder sort into their nets." {
+        citation source="Bp. Rainbow."
+      }
+    }
+    
+    sense definition="To caress with the hand; to stroke." {
+      
+      example sentence="""
+Come sit thee down upon this flowery bed,
+ While I thy amiable cheeks do coy.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Quite" {
-    definition "Quiet; still. --Chaucer"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To behave with reserve or coyness; to shrink from approach or familiarity." {
+      
+      example sentence="""
+Thus to coy it,
+ With one who knows you too!
+""" {
+        citation source="Rowe."
+      }
+    }
+    
+    sense definition="To make difficulty; to be unwilling." {
+      
+      example sentence="""
+If he coyed
+ To hear Cominius speak, I 'll keep at home.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

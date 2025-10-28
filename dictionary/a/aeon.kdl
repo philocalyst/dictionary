@@ -1,17 +1,30 @@
-dictionary-entry headword="AEon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="[AE]\"on" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="An immeasurable or infinite space of time; eternity; a long space of time; an age. The eons of geological time. --Huxley" {
-    }
-
-  }
-
+dictionary-entry headword="aeon" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. aeon, fr. Gr. αἰων space or period of time, lifetime, age; akin to L. aevum. See Age.]"
+  pronunciation respelling="Æ′on" language="en" script="Latn"
+  pronunciation respelling="E′on" language="en" script="Latn"
+  pronunciation respelling="æ′on" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One of the embodiments of the divine attributes of the Eternal Being. Among the higher [AE]ons are Mind, Reason, Power, Truth, and Life. --Am. Cyc. Note: Eons were considered to be emanations sent forth by God from the depths of His grand solitude to fulfill various functions in the material and spiritual universe" {
-      label type="domain" value="Gnostic Philos"
+    
+    sense definition="A period of immeasurable duration. See Eon." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An immeasurable or infinite space of time; eternity; a long space of time; an age." {
+      
+      example sentence="The eons of geological time." {
+        citation source="Huxley."
+      }
+    }
+    
+    sense definition="One of the embodiments of the divine attributes of the Eternal Being." {
+      
+      example sentence="Among the higher æons are Mind, Reason, Power, Truth, and Life." {
+        citation source="Am. Cyc."
+      }
+    }
+  }
 }

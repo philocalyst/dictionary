@@ -1,26 +1,25 @@
 dictionary-entry headword="Abort" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*bort\"" region="General American"
-
-  etymology "L. abortus, fr. aboriri."
-
+  
+  etymology "[L. abortare, fr. abortus, p. p. of aboriri; ab + oriri to rise, to be born. See Orient.]"
+  pronunciation respelling="(ȧ-bôrt′)" language="en" script="Latn"
+  pronunciation respelling="A-bort′ " language="en" script="Latn"
+  pronunciation respelling="A-bort′" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To miscarry; to bring forth young prematurely." {
+    }
+    
+    sense definition="To become checked in normal development, so as either to remain rudimentary or shrink away wholly; to become sterile." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="An untimely birth. [Obs.] --Sir H. Wotton" {
+    
+    sense definition="An untimely birth." {
     }
-
-    sense definition="To miscarry; to bring forth young prematurely" {
+    
+    sense definition="An aborted offspring." {
     }
-
-    sense definition="To become checked in normal development, so as either to remain rudimentary or shrink away wholly; to become sterile" {
-      label type="domain" value="Biol"
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="An aborted offspring. [Obs.] --Holland. Abort \\A*bort\"\\ ([.a]*b[^o]rt\"), v. i. [L. abortare, fr. abortus, p. p. of aboriri; ab + oriri to rise, to be born. See .]" {
-      cross-reference type="related term" target="Orient"
-    }
-
-  }
-
 }

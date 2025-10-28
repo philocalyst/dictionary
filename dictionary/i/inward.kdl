@@ -1,20 +1,43 @@
 dictionary-entry headword="Inward" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"ward" region="General American"
-
-  part-of-speech pos="adverb" {
-    sense definition="Inward , Inwards \\In\"wards\\, adv. [AS. inweard. The ending -s is prop. a genitive ending. See , a" {
-      cross-reference type="related term" target="Inward"
+  
+  etymology "[AS. inweard, inneweard, innanweard, fr. innan, inne, within (fr. in in; see In) + the suffix -weard, E. -ward.]"
+  pronunciation respelling="(ĭn-wẽrd)" language="en" script="Latn"
+  pronunciation respelling="In′ward " language="en" script="Latn"
+  pronunciation respelling="In′ward" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Being or placed within; inner; interior; – opposed to outward." {
     }
-
+    
+    sense definition="Seated in the mind, heart, spirit, or soul." {
+    }
+    
+    sense definition="Intimate; domestic; private." {
+      
+      example sentence="All my inward friends abhorred me." {
+        citation source="Job xix. 19."
+      }
+      
+      example sentence="He had had occasion, by one very inward with him, to know in part the discourse of his life." {
+        citation source="Sir P. Sidney."
+      }
+    }
   }
-
-  phrase key="-wards" {
-    definition "Toward the inside; toward the center or interior; as, to bend a thing inward"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is inward or within; especially, in the plural, the inner parts or organs of the body; the viscera." {
+      
+      example sentence="Then sacrificing, laid the inwards and their fat." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The mental faculties; – usually pl." {
+    }
+    
+    sense definition="An intimate or familiar friend or acquaintance." {
+    }
   }
-
-  phrase key="outward" {
-    definition "Seated in the mind, heart, spirit, or soul. --Shak"
-    example "Inward beauty."
-  }
-
 }

@@ -1,24 +1,38 @@
 dictionary-entry headword="Jetty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Jet\"ty" region="General American"
-
-  etymology "F. jet['e"
-
+  
+  etymology "[F. jetée a pier, a jetty, a causeway. See Jet a shooting forth, and cf. Jutty.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Jet′ty" language="en" script="Latn"
+  pronunciation respelling="Jet′ty" language="en" script="Latn"
+  pronunciation respelling="Jet′ty" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A part of a building that jets or projects beyond the rest, and overhangs the wall below" {
-      label type="domain" value="Arch"
+    
+    sense definition="Made of jet, or like jet in color." {
+      
+      example sentence="The people . . . are of a jetty." {
+        citation source="Sir T. Browne."
+      }
     }
-
-    sense definition="A wharf or pier extending from the shore" {
-    }
-
-    sense definition="A structure of wood or stone extended into the sea to influence the current or tide, or to protect a harbor; a mole; as, the Eads system of jetties at the mouth of the Mississippi River" {
-      label type="domain" value="Hydraul. Engin"
-    }
-
   }
-
-  phrase key="Jetty ad" {
-    definition "a projecting part at the end of a wharf; the front of a wharf whose side forms one of the cheeks of a dock. Jetty \\Jet\"ty\\, v. i. To jut out; to project. --Florio"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A part of a building that jets or projects beyond the rest, and overhangs the wall below." {
+    }
+    
+    sense definition="A wharf or pier extending from the shore." {
+    }
+    
+    sense definition="A structure of wood or stone extended into the sea to influence the current or tide, or to protect a harbor; a mole; as, the Eads system of jetties at the mouth of the Mississippi River." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To jut out; to project." {
+    }
+  }
 }

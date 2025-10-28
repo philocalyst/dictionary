@@ -1,30 +1,29 @@
 dictionary-entry headword="Weapon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Weap\"on" region="General American"
-
-  etymology "OE. wepen, AS. w?pen; akin to OS. w?pan, OFries. w?pin, w?pen, D. wapen, G. waffe, OHG. waffan, w[=a"
-
-  part-of-speech pos="adjective" {
-    sense definition="An instrument of offensive of defensive combat; something to fight with; anything used, or designed to be used, in destroying, defeating, or injuring an enemy, as a gun, a sword, etc. The weapons of our warfare are not carnal. --2 Cor. x. 4. They, astonished, all resistance lost, All courage; down their idle weapons dropped. --Milton" {
-    }
-
-    sense definition="A thorn, prickle, or sting with which many plants are furnished" {
-      label type="domain" value="Botany"
-    }
-
-  }
-
+  
+  etymology "[OE. wepen, AS. wǣpen; akin to OS. wāpan, OFries. wēpin, wēpen, D. wapen, G. waffe, OHG. waffan, wāfan, Icel. vāpn, Dan. vaaben, Sw. vapen, Goth. wēpna, pl.; of uncertain origin. Cf. Wapentake.]"
+  pronunciation respelling="(wĕp′ŭn; 277)" language="en" script="Latn"
+  pronunciation respelling="Weap′on " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fig.: The means or instrument with which one contends against another; as, argument was his only weapon. ``Woman's weapons, water drops.'' --Shak" {
+    
+    sense definition="An instrument of offensive of defensive combat; something to fight with; anything used, or designed to be used, in destroying, defeating, or injuring an enemy, as a gun, a sword, etc." {
+      
+      example sentence="The weapons of our warfare are not carnal." {
+        citation source="2 Cor. x. 4."
+      }
+      
+      example sentence="""
+They, astonished, all resistance lost,
+ All courage; down their idle weapons dropped.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Fig.: The means or instrument with which one contends against another; as, argument was his only weapon." {
+    }
+    
+    sense definition="A thorn, prickle, or sting with which many plants are furnished." {
+    }
   }
-
-  phrase key="Concealed weapons" {
-    definition "See under"
-  }
-
-  phrase key="Weapon salve" {
-    definition "a salve which was supposed to cure a wound by being applied to the weapon that made it. --Boyle"
-  }
-
 }

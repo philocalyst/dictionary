@@ -1,14 +1,28 @@
 dictionary-entry headword="Acquittance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*quit\"tance" region="General American"
-
+  
+  etymology "[OF. aquitance, fr. aquiter. See Acquit.]"
+  pronunciation respelling="Ac-quit′tance" language="en" script="Latn"
+  pronunciation respelling="Ac-quit′tance" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Acquittance , n. [OF. aquitance, fr. aquiter. See" {
+    
+    sense definition="The clearing off of debt or obligation; a release or discharge from debt or other liability." {
     }
-
+    
+    sense definition="A writing which is evidence of a discharge; a receipt in full, which bars a further demand." {
+      
+      example sentence="""
+You can produce acquittances
+ For such a sum, from special officers.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Acquit" {
-    definition "The clearing off of debt or obligation; a release or discharge from debt or other liability"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To acquit." {
+    }
   }
-
 }

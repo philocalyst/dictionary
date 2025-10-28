@@ -1,15 +1,49 @@
 dictionary-entry headword="Sot" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F., fr. LL. sottus; of unknown origin, cf. Ir. sotal pride, soithir proud, or Chald. & NHeb. shoten foolish."
-
-  part-of-speech pos="adjective" {
-    sense definition="A stupid person; a blockhead; a dull fellow; a dolt. [Obs.] --outh. In Egypt oft has seen the sot bow down, And reverence some d?ified baboon. --Oldham" {
+  
+  etymology "[F., fr. LL. sottus; of unknown origin, cf. Ir. sotal pride, soithir proud, or Chald. & NHeb. shoten foolish.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A stupid person; a blockhead; a dull fellow; a dolt." {
+      
+      example sentence="""
+In Egypt oft has seen the sot bow down,
+ And reverence some d�ified baboon.
+""" {
+        citation source="Oldham."
+      }
     }
-
-    sense definition="A person stupefied by excessive drinking; an habitual drunkard. --Granville. Every sign That calls the staring sots to nasty wine. --Roscommon. Sot \\Sot\\, a. Sottish; foolish; stupid; dull. [Obs.] --Marston. Sot \\Sot\\, v. t. To stupefy; to infatuate; to besot. [R.] I hate to see a brave, bold fellow sotted. --Dryden. Sot \\Sot\\, v. i. To tipple to stupidity. [R.] --Goldsmith" {
-      example "A brutal sot."
-      example "Rich, but sot."
+    
+    sense definition="A person stupefied by excessive drinking; an habitual drunkard." {
+      
+      example sentence="""
+Every sign
+ That calls the staring sots to nasty wine.
+""" {
+        citation source="Roscommon."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Sottish; foolish; stupid; dull." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To stupefy; to infatuate; to besot." {
+      
+      example sentence="I hate to see a brave, bold fellow sotted." {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To tipple to stupidity." {
+    }
+  }
 }

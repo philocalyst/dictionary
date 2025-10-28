@@ -1,34 +1,28 @@
 dictionary-entry headword="Indivisible" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In`di*vis\"i*ble" region="General American"
-
-  etymology "L. indivisibilis: cf. F. indivisible. See {In-} not, and {Divisible}."
-
-  part-of-speech pos="noun" {
-    sense definition="Not divisible; incapable of being divided, separated, or broken; not separable into parts. --Dryden" {
-      example "One indivisible point of time."
-    }
-
-    sense definition="An infinitely small quantity which is assumed to admit of no further division" {
-      label type="domain" value="Geom"
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Not capable of exact division, as one quantity by another; incommensurable. Indivisible \\In`di*vis\"i*ble\\, n" {
-      label type="domain" value="Math"
-    }
-
-  }
-
+  
+  etymology "[L. indivisibilis: cf. F. indivisible. See In- not, and Divisible.]"
+  pronunciation respelling="Inˊdi-vis′i-ble" language="en" script="Latn"
+  pronunciation respelling="Inˊdi-vis′i-ble" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="That which is indivisible. By atom, nobody will imagine we intend to express a perfect indivisible, but only the least sort of natural bodies. --Digby" {
+    
+    sense definition="Not divisible; incapable of being divided, separated, or broken; not separable into parts." {
     }
-
+    
+    sense definition="Not capable of exact division, as one quantity by another; incommensurable." {
+    }
   }
-
-  phrase key="Method of indivisibles" {
-    definition "a kind of calculus, formerly in use, in which lines were considered as made up of an infinite number of points; surfaces, as made up of an infinite number of lines; and volumes, as made up of an infinite number of surfaces"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is indivisible." {
+      
+      example sentence="By atom, nobody will imagine we intend to express a perfect indivisible, but only the least sort of natural bodies." {
+        citation source="Digby."
+      }
+    }
+    
+    sense definition="An infinitely small quantity which is assumed to admit of no further division." {
+    }
   }
-
 }

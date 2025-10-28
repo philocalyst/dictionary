@@ -1,18 +1,31 @@
 dictionary-entry headword="Recollect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rec\"ol*lect" region="General American"
-
-  etymology "See {Recollet}."
-
+  
+  etymology "[Pref. re- + collect: cf. L. recolligere, recollectum, to collect. Cf. Recollet.]"
+  pronunciation respelling="(rĕkˊŏl-lĕkt′)" language="en" script="Latn"
+  pronunciation respelling="(rĕk′ŏl-lĕkt)" language="en" script="Latn"
+  pronunciation respelling="Recˊol-lect′ " language="en" script="Latn"
+  pronunciation respelling="Rec′ol-lect " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To recover or recall the knowledge of; to bring back to the mind or memory; to remember." {
+    }
+    
+    sense definition="Reflexively, to compose one’s self; to recover self-command; as, to recollect one's self after a burst of anger; – sometimes, formerly, in the perfect participle." {
+      
+      example sentence="""
+The Tyrian queen . . . 
+ Admired his fortunes, more admired the man;
+ Then recollected stood.
+""" {
+        citation source="Dryden."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To recover or recall the knowledge of; to bring back to the mind or memory; to remember" {
+    
+    sense definition="A friar of the Strict Observance, – an order of Franciscans." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Reflexively, to compose one's self; to recover self-command; as, to recollect one's self after a burst of anger; -- sometimes, formerly, in the perfect participle. The Tyrian queen . . . Admired his fortunes, more admired the man; Then recollected stood. --Dryden" {
-    }
-
-  }
-
 }

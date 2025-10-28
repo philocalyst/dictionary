@@ -1,16 +1,26 @@
 dictionary-entry headword="Alert" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*lert\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Alert , n. An alarm from a real or threatened attack; a sudden attack; also, a bugle sound to give warning. --Farrow" {
-      label type="domain" value="Military"
-      example "We have had an alert."
+  
+  etymology "[F. alerte, earlier à l’erte on the watch, fr. It. all' erta on the watch, prop. (standing) on a height, where one can look around; erta a declivity, steep, erto steep, p. p. of ergere, erigere, to erect, raise, L. erigere. See Erect.]"
+  pronunciation respelling="(ȧ-lẽrt′)" language="en" script="Latn"
+  pronunciation respelling="A-lert′ " language="en" script="Latn"
+  pronunciation respelling="A-lert′" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Watchful; vigilant; active in vigilance." {
     }
-
+    
+    sense definition="Brisk; nimble; moving with celerity." {
+      
+      example sentence="An alert young fellow." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="On the alert" {
-    definition "Watchful; vigilant; active in vigilance"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An alarm from a real or threatened attack; a sudden attack; also, a bugle sound to give warning." {
+    }
   }
-
 }

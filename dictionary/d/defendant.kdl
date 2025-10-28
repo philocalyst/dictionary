@@ -1,25 +1,33 @@
 dictionary-entry headword="Defendant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*fend\"ant" region="General American"
-
-  etymology "F. d['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Serving, or suitable, for defense; defensive. [Obs.] With men of courage and with means defendant. --Shak" {
-    }
-
-    sense definition="Making defense. Defendant \\De*fend\"ant\\, n" {
-    }
-
-  }
-
+  
+  etymology "[F. défendant, p. pr. of défendre. See Defend.]"
+  pronunciation respelling="(dē̍-fĕnd′ant)" language="en" script="Latn"
+  pronunciation respelling="De-fend′ant " language="en" script="Latn"
+  pronunciation respelling="De-fend′ant" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="One who defends; a defender. The rampiers and ditches which the defendants had cast up. --Spotswood" {
+    
+    sense definition="Serving, or suitable, for defense; defensive." {
+      
+      example sentence="With men of courage and with means defendant." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A person required to make answer in an action or suit; -- opposed to plaintiff. --Abbott. Note: The term is applied to any party of whom a demand is made in court, whether the party denies and defends the claim, or admits it, and suffers a default; also to a party charged with a criminal offense" {
-      label type="domain" value="Law"
+    
+    sense definition="Making defense." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who defends; a defender." {
+      
+      example sentence="The rampiers and ditches which the defendants had cast up." {
+        citation source="Spotswood."
+      }
+    }
+    
+    sense definition="A person required to make answer in an action or suit; – opposed to plaintiff." {
+    }
+  }
 }

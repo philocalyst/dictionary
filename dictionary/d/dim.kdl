@@ -1,13 +1,70 @@
 dictionary-entry headword="Dim" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Dim , v. i. To grow dim. --J. C. Shairp. Dim \\Dim\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Dimmed"
+  
+  etymology "[AS. dim; akin to OFries. dim, Icel. dimmr: cf. MHG. timmer, timber; of uncertain origin.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Not bright or distinct; wanting luminousness or clearness; obscure in luster or sound; dusky; darkish; obscure; indistinct; overcast; tarnished." {
+      
+      example sentence="The dim magnificence of poetry." {
+        citation source="Whewell."
+      }
+      
+      example sentence="How is the gold become dim!" {
+        citation source="Lam. iv. 1."
+      }
+      
+      example sentence="""
+I never saw
+ The heavens so dim by day.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Three sleepless nights I passed in sounding on,
+ Through words and things, a dim and perilous way.
+""" {
+        citation source="Wordsworth."
+      }
     }
-
+    
+    sense definition="Of obscure vision; not seeing clearly; hence, dull of apprehension; of weak perception; obtuse." {
+      
+      example sentence="Mine eye also is dim by reason of sorrow." {
+        citation source="Job xvii. 7."
+      }
+      
+      example sentence="The understanding is dim." {
+        citation source="Rogers."
+      }
+    }
   }
-
-  phrase key="Dimming" {
-    definition "To render dim, obscure, or dark; to make less bright or distinct; to take away the luster of; to darken; to dull; to obscure; to eclipse. A king among his courtiers, who dims all his attendants. --Dryden. Now set the sun, and twilight dimmed the ways. --Cowper"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To render dim, obscure, or dark; to make less bright or distinct; to take away the luster of; to darken; to dull; to obscure; to eclipse." {
+      
+      example sentence="A king among his courtiers, who dims all his attendants." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Now set the sun, and twilight dimmed the ways." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="To deprive of distinct vision; to hinder from seeing clearly, either by dazzling or clouding the eyes; to darken the senses or understanding of." {
+      
+      example sentence="Her starry eyes were dimmed with streaming tears." {
+        citation source="C. Pitt."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To grow dim." {
+    }
+  }
 }

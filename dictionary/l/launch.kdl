@@ -1,28 +1,62 @@
 dictionary-entry headword="Launch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Spenser"
-
+  
+  etymology "[OE. launchen to throw as a lance, OF. lanchier, another form of lancier, F. lancer, fr. lance lance. See Lance.]"
+  pronunciation respelling="(la̤nch or länch)" language="en" script="Latn"
+  pronunciation respelling="(la̤ncht or läncht)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To throw, as a lance or dart; to hurl; to let fly." {
+    }
+    
+    sense definition="To strike with, or as with, a lance; to pierce." {
+      
+      example sentence="Launch your hearts with lamentable wounds." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To cause to move or slide from the land into the water; to set afloat; as, to launch a ship." {
+      
+      example sentence="""
+With stays and cordage last he rigged the ship,
+ And rolled on levers, launched her in the deep.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To send out; to start (one) on a career; to set going; to give a start to (something); to put in operation; as, to launch a son in the world; to launch a business project or enterprise." {
+      
+      example sentence="All art is used to sink episcopacy, and launch presbytery in England." {
+        citation source="Eikon Basilike."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To move with force and swiftness like a sliding from the stocks into the water; to plunge; to make a beginning; as, to launch into the current of a stream; to launch into an argument or discussion; to launch into lavish expenditures; – often with out." {
+      
+      example sentence="Launch out into the deep, and let down your nets for a draught." {
+        citation source="Luke v. 4."
+      }
+      
+      example sentence="He [Spenser] launches out into very flowery paths." {
+        citation source="Prior."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="The act of launching" {
+    
+    sense definition="The act of launching." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The movement of a vessel from land into the water; especially, the sliding on ways from the stocks on which it is built" {
+    
+    sense definition="The movement of a vessel from land into the water; especially, the sliding on ways from the stocks on which it is built." {
     }
-
-    sense definition="[Cf. Sp. lancha.] The boat of the largest size belonging to a ship of war; also, an open boat of any size driven by steam, naphtha, electricity, or the like" {
-      label type="domain" value="Nautical"
+    
+    sense definition="The boat of the largest size belonging to a ship of war; also, an open boat of any size driven by steam, naphtha, electricity, or the like." {
     }
-
   }
-
-  phrase key="Launching ways" {
-    definition "See , n. . Launch \\Launch\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Launching" {
-    definition "To throw, as a lance or dart; to hurl; to let fly"
-  }
-
 }

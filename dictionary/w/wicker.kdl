@@ -1,24 +1,39 @@
 dictionary-entry headword="Wicker" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wick\"er" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A small pliant twig or osier; a rod for making basketwork and the like; a withe" {
-    }
-
-    sense definition="Wickerwork; a piece of wickerwork, esp. a basket. Then quick did dress His half milk up for cheese, and in a press Of wicker pressed it. --Chapman" {
-    }
-
-  }
-
+  
+  etymology "[OE. wiker, wikir, osier, probably akin to AS. wīcan to give way. Cf. Weak.]"
+  pronunciation respelling="Wick′er" language="en" script="Latn"
+  pronunciation respelling="Wick′er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Same as 1st . [Prov. Eng.]" {
-      cross-reference type="related term" target="Wike"
+    
+    sense definition="A small pliant twig or osier; a rod for making basketwork and the like; a withe." {
     }
-
-    sense definition="Wike , n. A temporary mark or boundary, as a bough of a tree set up in marking out or dividing anything, as tithes, swaths to be mowed in common ground, etc.; -- called also" {
-      cross-reference type="related term" target="wicker"
+    
+    sense definition="Wickerwork; a piece of wickerwork, esp. a basket." {
+      
+      example sentence="""
+Then quick did dress
+ His half milk up for cheese, and in a press
+ Of wicker pressed it.
+""" {
+        citation source="Chapman."
+      }
     }
-
+    
+    sense definition="Same as 1st Wike." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Made of, or covered with, twigs or osiers, or wickerwork." {
+      
+      example sentence="""
+Each one a little wicker basket had,
+ Made of fine twigs, entrailéd curiously.
+""" {
+        citation source="Spenser."
+      }
+    }
+  }
 }

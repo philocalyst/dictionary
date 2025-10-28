@@ -1,24 +1,54 @@
 dictionary-entry headword="Deposit" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*pos\"it" region="General American"
-
-  etymology "imp. & p. p. {Deposited}; p. pr. & vb. n. {Depositing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Deposit , v. t. [L. depositus, p. p. of deponere. See" {
+  
+  etymology "[L. depositus, p. p. of deponere. See Depone, and cf. Deposit, noun]"
+  pronunciation respelling="De-pos′it" language="en" script="Latn"
+  pronunciation respelling="De-pos′it" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To lay down; to place; to put; to let fall or throw down (as sediment); as, a crocodile deposits her eggs in the sand; the waters deposited a rich alluvium." {
+      
+      example sentence="The fear is deposited in conscience." {
+        citation source="Jer. Taylor."
+      }
     }
-
+    
+    sense definition="To lay up or away for safe keeping; to put up; to store; as, to deposit goods in a warehouse." {
+    }
+    
+    sense definition="To lodge in some one’s hands for safe keeping; to commit to the custody of another; to intrust; esp., to place in a bank, as a sum of money subject to order." {
+    }
+    
+    sense definition="To lay aside; to rid one's self of." {
+      
+      example sentence="If what is written prove useful to you, to the depositing that which I can not but deem an error." {
+        citation source="Hammond."
+      }
+    }
   }
-
-  phrase key="Depone" {
-    definition "To lay down; to place; to put; to let fall or throw down (as sediment); as, a crocodile deposits her eggs in the sand; the waters deposited a rich alluvium. The fear is deposited in conscience. --Jer. Taylor"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="That which is deposited, or laid or thrown down; as, a deposit in a flue; especially, matter precipitated from a solution (as the siliceous deposits of hot springs), or that which is mechanically deposited (as the mud, gravel, etc., deposits of a river)." {
+      
+      example sentence="The deposit already formed affording to the succeeding portion of the charged fluid a basis." {
+        citation source="Kirwan."
+      }
+    }
+    
+    sense definition="A natural occurrence of a useful mineral under the conditions to invite exploitation." {
+    }
+    
+    sense definition="That which is placed anywhere, or in any one's hands, for safe keeping; something intrusted to the care of another; esp., money lodged with a bank or banker, subject to order; anything given as pledge or security." {
+    }
+    
+    sense definition="A bailment of money or goods to be kept gratuitously for the bailor." {
+    }
+    
+    sense definition="Money lodged with a party as earnest or security for the performance of a duty assumed by the person depositing." {
+    }
+    
+    sense definition="A place of deposit; a depository." {
+    }
   }
-
-  phrase key="Bank of deposit" {
-    definition "See under"
-  }
-
-  phrase key="In deposit" {
-    definition "or , in trust or safe keeping as a deposit; as, coins were received on deposit"
-  }
-
 }

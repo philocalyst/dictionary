@@ -1,17 +1,33 @@
 dictionary-entry headword="Wand" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Of Scand. origin; cf. Icel. v[\"o"
-
-  part-of-speech pos="adjective" {
-    sense definition="A small stick; a rod; a verge. With good smart blows of a wand on his back. --Locke" {
+  
+  etymology "[Of Scand. origin; cf. Icel. vöndr, akin to Dan. vaand, Goth. wandus; perhaps originally, a pliant twig, and akin to E. wind to turn.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small stick; a rod; a verge." {
+      
+      example sentence="With good smart blows of a wand on his back." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="Specifically: A staff of authority. Though he had both spurs and wand, they seemed rather marks of sovereignty than instruments of punishment. --Sir P. Sidney. (b) A rod used by conjurers, diviners, magicians, etc. Picus bore a buckler in his hand; His other waved a long divining wand. --Dryden" {
+    
+    sense definition="A staff of authority." {
+      
+      example sentence="Though he had both spurs and wand, they seemed rather marks of sovereignty than instruments of punishment." {
+        citation source="Sir P. Sidney."
+      }
     }
-
+    
+    sense definition="A rod used by conjurers, diviners, magicians, etc." {
+      
+      example sentence="""
+Picus bore a buckler in his hand;
+ His other waved a long divining wand.
+""" {
+        citation source="Dryden."
+      }
+      
+      label type="domain" value="Scots Law"
+    }
   }
-
-  phrase key="Wand of peace" {
-    definition "a wand, or staff, carried by the messenger of a court, which he breaks when deforced (that is, hindered from executing process), as a symbol of the deforcement, and protest for remedy of law. --Burrill"
-  }
-
 }

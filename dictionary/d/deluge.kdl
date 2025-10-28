@@ -1,19 +1,54 @@
 dictionary-entry headword="Deluge" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Del\"uge" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Deluge , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Deluged"
+  
+  etymology "[F. déluge, L. diluvium, fr. diluere wash away; di- = dis- + luere, equiv. to lavare to wash. See Lave, and cf. Diluvium.]"
+  pronunciation respelling="(dĕl′ū̍j)" language="en" script="Latn"
+  pronunciation respelling="Del′uge " language="en" script="Latn"
+  pronunciation respelling="Del′uge" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A washing away; an overflowing of the land by water; an inundation; a flood; specifically, The Deluge, the great flood in the days of Noah (Gen. vii.)." {
     }
-
+    
+    sense definition="Fig.: Anything which overwhelms, or causes great destruction." {
+      
+      example sentence="""
+A fiery deluge fed
+ With ever-burning sulphur unconsumed.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="As I grub up some quaint old fragment of a [London] street, or a house, or a shop, or tomb or burial ground, which has still survived in the deluge." {
+        citation source="F. Harrison."
+      }
+      
+      example sentence="""
+After me the deluge.
+ (Aprés moi le déluge.)
+""" {
+        citation source="Madame de Pompadour."
+      }
+    }
   }
-
-  phrase key="Deluging" {
-    definition "To overflow with water; to inundate; to overwhelm. The deluged earth would useless grow. --Blackmore"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To overflow with water; to inundate; to overwhelm." {
+      
+      example sentence="The deluged earth would useless grow." {
+        citation source="Blackmore."
+      }
+    }
+    
+    sense definition="To overwhelm, as with a deluge; to cover; to overspread; to overpower; to submerge; to destroy; as, the northern nations deluged the Roman empire with their armies; the land is deluged with woe." {
+      
+      example sentence="""
+At length corruption, like a general flood . . . 
+ Shall deluge all.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Lave" {
-    definition "A washing away; an overflowing of the land by water; an inundation; a flood; specifically, The Deluge, the great flood in the days of Noah (--Gen. vii.)"
-  }
-
 }

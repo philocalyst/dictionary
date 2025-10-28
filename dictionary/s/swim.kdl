@@ -1,28 +1,75 @@
 dictionary-entry headword="Swim" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Eng."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of swimming; a gliding motion, like that of one swimming. --B. Jonson" {
+  
+  etymology "[AS. swimman; akin to D. zwemmen, OHG. swimman, G. schwimmen, Icel. svimma, Dan. swömme, Sw. simma. Cf. Sound an air bladder, a strait.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To be supported by water or other fluid; not to sink; to float; as, any substance will swim, whose specific gravity is less than that of the fluid in which it is immersed." {
     }
-
-    sense definition="The sound, or air bladder, of a fish" {
+    
+    sense definition="To move progressively in water by means of strokes with the hands and feet, or the fins or the tail." {
+      
+      example sentence="""
+Leap in with me into this angry flood,
+ And swim to yonder point.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A part of a stream much frequented by fish" {
+    
+    sense definition="To be overflowed or drenched." {
+      
+      example sentence="Sudden the ditches swell, the meadows swim." {
+        citation source="Thomson."
+      }
     }
-
+    
+    sense definition="Fig.: To be as if borne or floating in a fluid." {
+      
+      example sentence="[They] now swim in joy." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To be filled with swimming animals." {
+      
+      example sentence="[Streams] that swim full of small fishes." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Swim bladder" {
-    definition "an air bladder of a fish"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pass or move over or on by swimming; as, to swim a stream." {
+      
+      example sentence="Sometimes he thought to swim the stormy main." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To cause or compel to swim; to make to float; as, to swim a horse across a river." {
+    }
+    
+    sense definition="To immerse in water that the lighter parts may float; as, to swim wheat in order to select seed." {
+    }
   }
-
-  phrase key="To be in the swim" {
-    definition "To be supported by water or other fluid; not to sink; to float; as, any substance will swim, whose specific gravity is less than that of the fluid in which it is immersed"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of swimming; a gliding motion, like that of one swimming." {
+    }
+    
+    sense definition="The sound, or air bladder, of a fish." {
+    }
+    
+    sense definition="A part of a stream much frequented by fish." {
+    }
   }
-
-  phrase key="Squemish" {
-    definition "To pass or move over or on by swimming; as, to swim a stream. Sometimes he thought to swim the stormy main. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be dizzy; to have an unsteady or reeling sensation; as, the head swims." {
+    }
   }
-
 }

@@ -1,34 +1,45 @@
 dictionary-entry headword="Suspense" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sus*pense\"" region="General American"
-
-  etymology "F. suspens, L. suspensus, p. p. of suspendere. See {Suspend}."
-
-  part-of-speech pos="noun" {
-    sense definition="Held or lifted up; held or prevented from proceeding. [Obs.] [The great light of day] suspense in heaven. --Milton" {
-    }
-
-    sense definition="Expressing, or proceeding from, suspense or doubt. [Obs.] --Milton. Suspense \\Sus*pense\"\\, n. [From F. suspens, a. See , a.]" {
-      example "Expectation held his look suspense."
-      cross-reference type="related term" target="Suspense"
-    }
-
-  }
-
+  
+  etymology "[F. suspens, L. suspensus, p. p. of suspendere. See Suspend.]"
+  pronunciation respelling="Sus-pense′" language="en" script="Latn"
+  pronunciation respelling="Sus-pense′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="The state of being suspended; specifically, a state of uncertainty and expectation, with anxiety or apprehension; indetermination; indecision; as, the suspense of a person waiting for the verdict of a jury. Ten days the prophet in suspense remained. --Denham. Upon the ticklish balance of suspense. --Cowper" {
+    
+    sense definition="Held or lifted up; held or prevented from proceeding." {
+      
+      example sentence="[The great light of day] suspense in heaven." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Cessation for a time; stop; pause. A cool suspense from pleasure and from pain. --Pope" {
+    
+    sense definition="Expressing, or proceeding from, suspense or doubt." {
     }
-
-    sense definition="[Cf. F. suspense.] A temporary cessation of one's right; suspension, as when the rent or other profits of land cease by unity of possession of land and rent" {
-      label type="domain" value="Law"
-    }
-
   }
-
-  phrase key="Suspense account" {
-    definition "an account in which receipts or disbursements are temporarily entered until their proper position in the books is determined"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="The state of being suspended; specifically, a state of uncertainty and expectation, with anxiety or apprehension; indetermination; indecision; as, the suspense of a person waiting for the verdict of a jury." {
+      
+      example sentence="Ten days the prophet in suspense remained." {
+        citation source="Denham."
+      }
+      
+      example sentence="Upon the ticklish balance of suspense." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="Cessation for a time; stop; pause." {
+      
+      example sentence="A cool suspense from pleasure and from pain." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A temporary cessation of one’s right; suspension, as when the rent or other profits of land cease by unity of possession of land and rent." {
+      
+      label type="domain" value="Bookkeeping"
+    }
   }
-
 }

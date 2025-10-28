@@ -1,48 +1,147 @@
 dictionary-entry headword="Tender" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tend\"er" region="General American"
-
-  etymology "From {Tend} to attend. Cf. {Attender}."
-
-  part-of-speech pos="adjective" {
-    sense definition="One who tends; one who takes care of any person or thing; a nurse" {
-    }
-
-    sense definition="A vessel employed to attend other vessels, to supply them with provisions and other stores, to convey intelligence, or the like. Tender \\Ten\"der\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. tendre to stretch, stretch out, reach, L. tendere. See to move.]" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="Tendered"
-      cross-reference type="related term" target="Tendering"
-      cross-reference type="related term" target="Tend"
-    }
-
-    sense definition="To offer in payment or satisfaction of a demand, in order to save a penalty or forfeiture; as, to tender the amount of rent or debt" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="An offer, either of money to pay a debt, or of service to be performed, in order to save a penalty or forfeiture, which would be incurred by nonpayment or nonperformance; as, the tender of rent due, or of the amount of a note, with interest. Note: To constitute a legal tender, such money must be offered as the law prescribes. So also the tender must be at the time and place where the rent or debt ought to be paid, and it must be to the full amount due" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="Any offer or proposal made for acceptance; as, a tender of a loan, of service, or of friendship; a tender of a bid for a contract. A free, unlimited tender of the gospel. --South" {
-    }
-
-  }
-
+  
+  etymology "[From Tend to attend. Cf. Attender.]"
+  pronunciation respelling="Tend′er" language="en" script="Latn"
+  pronunciation respelling="Ten′der" language="en" script="Latn"
+  pronunciation respelling="Ten′der" language="en" script="Latn"
+  pronunciation respelling="Ten′der" language="en" script="Latn"
+  pronunciation respelling="Ten′der" language="en" script="Latn"
+  pronunciation respelling="Ten′der" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To offer in words; to present for acceptance. You see how all conditions, how all minds, . . . tender down Their services to Lord Timon. --Shak. Tender \\Ten\"der\\, n. [Cf. F. tendre.] Regard; care; kind concern. [Obs.] --Shak. Tender \\Ten\"der\\, n" {
+    
+    sense definition="One who tends; one who takes care of any person or thing; a nurse." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="The thing offered; especially, money offered in payment of an obligation. --Shak. Tender \\Ten\"der\\, v. t. To have a care of; to be tender toward; hence, to regard; to esteem; to value. [Obs.] For first, next after life, he tendered her good. --Spenser. Tender yourself more dearly. --Shak. To see a prince in want would move a miser's charity. Our western princes tendered his case, which they counted might be their own. --Fuller. Tender \\Ten\"der\\, a. [Compar. ; superl. .] [F. tendre, L. tener; probably akin to tenuis thin. See" {
-      cross-reference type="related term" target="Tenderer"
-      cross-reference type="related term" target="Tenderest"
+    
+    sense definition="A vessel employed to attend other vessels, to supply them with provisions and other stores, to convey intelligence, or the like." {
     }
-
+    
+    sense definition="A car attached to a locomotive, for carrying a supply of fuel and water." {
+    }
   }
-
-  phrase key="Thin" {
-    definition "Easily impressed, broken, bruised, or injured; not firm or hard; delicate; as, tender plants; tender flesh; tender fruit"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To offer in payment or satisfaction of a demand, in order to save a penalty or forfeiture; as, to tender the amount of rent or debt." {
+    }
+    
+    sense definition="To offer in words; to present for acceptance." {
+      
+      example sentence="""
+You see how all conditions, how all minds, . . . tender down
+ Their services to Lord Timon.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An offer, either of money to pay a debt, or of service to be performed, in order to save a penalty or forfeiture, which would be incurred by nonpayment or nonperformance; as, the tender of rent due, or of the amount of a note, with interest." {
+    }
+    
+    sense definition="Any offer or proposal made for acceptance; as, a tender of a loan, of service, or of friendship; a tender of a bid for a contract." {
+      
+      example sentence="A free, unlimited tender of the gospel." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="The thing offered; especially, money offered in payment of an obligation." {
+      
+      label type="domain" value="Law"
+    }
+  }
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Easily impressed, broken, bruised, or injured; not firm or hard; delicate; as, tender plants; tender flesh; tender fruit." {
+    }
+    
+    sense definition="Sensible to impression and pain; easily pained." {
+      
+      example sentence="Our bodies are not naturally more tender than our faces." {
+        citation source="L’Estrange."
+      }
+    }
+    
+    sense definition="Physically weak; not hardly or able to endure hardship; immature; effeminate." {
+      
+      example sentence="The tender and delicate woman among you." {
+        citation source="Deut. xxviii. 56."
+      }
+    }
+    
+    sense definition="Susceptible of the softer passions, as love, compassion, kindness; compassionate; pitiful; anxious for another's good; easily excited to pity, forgiveness, or favor; sympathetic." {
+      
+      example sentence="The Lord is very pitiful, and of tender mercy." {
+        citation source="James v. 11."
+      }
+      
+      example sentence="I am choleric by my nature, and tender by my temper." {
+        citation source="Fuller."
+      }
+    }
+    
+    sense definition="Exciting kind concern; dear; precious." {
+      
+      example sentence="""
+I love Valentine,
+ Whose life's as tender to me as my soul!
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Careful to save inviolate, or not to injure; – with of." {
+      
+      example sentence="The civil authority should be tender of the honor of God and religion." {
+        citation source="Tillotson."
+      }
+    }
+    
+    sense definition="Unwilling to cause pain; gentle; mild." {
+      
+      example sentence="""
+You, that are thus so tender o'er his follies,
+ Will never do him good.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Adapted to excite feeling or sympathy; expressive of the softer passions; pathetic; as, tender expressions; tender expostulations; a tender strain." {
+    }
+    
+    sense definition="Apt to give pain; causing grief or pain; delicate; as, a tender subject." {
+    }
+    
+    sense definition="Heeling over too easily when under sail; – said of a vessel." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Regard; care; kind concern." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To have a care of; to be tender toward; hence, to regard; to esteem; to value." {
+      
+      example sentence="For first, next after life, he tendered her good." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Tender yourself more dearly." {
+        citation source="Shak."
+      }
+      
+      example sentence="To see a prince in want would move a miser's charity. Our western princes tendered his case, which they counted might be their own." {
+        citation source="Fuller."
+      }
+    }
+  }
 }

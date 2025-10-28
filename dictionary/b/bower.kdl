@@ -1,46 +1,73 @@
 dictionary-entry headword="Bower" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bo\"wer" region="General American"
-
-  etymology "From {Bow}, v. & n."
-
+  
+  etymology "[From Bow, verb or noun]"
+  pronunciation respelling="(bou′ẽr)" language="en" script="Latn"
+  pronunciation respelling="Bo′wer" language="en" script="Latn"
+  pronunciation respelling="Bow′er " language="en" script="Latn"
+  pronunciation respelling="Bow′er" language="en" script="Latn"
+  pronunciation respelling="Bow′er" language="en" script="Latn"
+  pronunciation respelling="Bow′er" language="en" script="Latn"
+  pronunciation respelling="Bow′er" language="en" script="Latn"
+  
+  part-of-speech pos="verb or noun" {
+    
+    sense definition="One who bows or bends." {
+    }
+    
+    sense definition="An anchor carried at the bow of a ship." {
+    }
+    
+    sense definition="A muscle that bends a limb, esp. the arm." {
+      
+      example sentence="""
+His rawbone arms, whose mighty brawned bowers
+ Were wont to rive steel plates and helmets hew.
+""" {
+        citation source="Spenser."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="One who bows or bends" {
+    
+    sense definition="One of the two highest cards in the pack commonly used in the game of euchre." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="An anchor carried at the bow of a ship" {
-      label type="domain" value="Nautical"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Anciently, a chamber; a lodging room; esp., a lady’s private apartment." {
+      
+      example sentence="""
+Give me my lute in bed now as I lie,
+ And lock the doors of mine unlucky bower.
+""" {
+        citation source="Gascoigne."
+      }
     }
-
-    sense definition="A muscle that bends a limb, esp. the arm. [Obs.] His rawbone arms, whose mighty brawned bowers Were wont to rive steel plates and helmets hew. --Spenser" {
+    
+    sense definition="A rustic cottage or abode; poetically, an attractive abode or retreat." {
     }
-
+    
+    sense definition="A shelter or covered place in a garden, made with boughs of trees or vines, etc., twined together; an arbor; a shady recess." {
+    }
   }
-
-  phrase key="Best bower" {
-    definition "See . Bower \\Bow\"er\\ (bou\"r), n. [G. bauer a peasant. So called from the figure sometimes used for the knave in cards. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To embower; to inclose." {
+    }
   }
-
-  phrase key="Boor" {
-    definition "] One of the two highest cards in the pack commonly used in the game of euchre"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lodge." {
+    }
   }
-
-  phrase key="Right bower" {
-    definition "the knave of the trump suit, the highest card (except the ) in the game"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A young hawk, when it begins to leave the nest." {
+    }
   }
-
-  phrase key="Left bower" {
-    definition "the knave of the other suit of the same color as the trump, being the next to the right bower in value"
-  }
-
-  phrase key="Best bower" {
-    definition "or , in some forms of euchre and some other games, an extra card sometimes added to the pack, which takes precedence of all others as the highest card. Bower \\Bow\"er\\, n. r, fr. the root of AS. b[=u]an to dwell; akin to Icel. b[=u]r chamber, storehouse, Sw. b[=u]r cage, Dan. buur, OHG. p[=u]r room, G. bauer cage, bauer a peasant. [root]97] Cf"
-  }
-
-  phrase key="Byre" {
-    definition "Anciently, a chamber; a lodging room; esp., a lady's private apartment. Give me my lute in bed now as I lie, And lock the doors of mine unlucky bower. --Gascoigne"
-  }
-
 }

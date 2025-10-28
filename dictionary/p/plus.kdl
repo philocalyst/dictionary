@@ -1,16 +1,19 @@
 dictionary-entry headword="Plus" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L., more; akin to Gr. �, �, and E. full. See Full, adjective, and cf. Più, Pleonasm.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="Plus , a. [L., more; akin to Gr. ?, ?, and E. full. See" {
+    
+    sense definition="More, required to be added; positive, as distinguished from negative; – opposed to minus." {
     }
-
+    
+    sense definition="Hence, in a literary sense, additional; real; actual." {
+      
+      example sentence="Success goes invariably with a certain plus or positive power." {
+        citation source="Emerson."
+      }
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Full" {
-    definition "More, required to be added; positive, as distinguished from negative; -- opposed to"
-  }
-
-  phrase key="Plus sign" {
-    definition "the sign (+) which denotes addition, or a positive quantity"
-  }
-
 }

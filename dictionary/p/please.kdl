@@ -1,25 +1,64 @@
 dictionary-entry headword="Please" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Please , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pleased"
+  
+  etymology "[OE. plesen, OF. plaisir, fr. L. placere, akin to placare to reconcile. Cf. Complacent, Placable, Placid, Plea, Plead, Pleasure.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give pleasure to; to excite agreeable sensations or emotions in; to make glad; to gratify; to content; to satisfy." {
+      
+      example sentence="I pray to God that it may plesen you." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="What next I bring shall please thee, be assured." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To have or take pleasure in; hence, to choose; to wish; to desire; to will." {
+      
+      example sentence="Whatsoever the Lord pleased, that did he." {
+        citation source="Ps. cxxxv. 6."
+      }
+      
+      example sentence="A man doing as he wills, and doing as he pleases, are the same things in common speech." {
+        citation source="J. Edwards."
+      }
+    }
+    
+    sense definition="To be the will or pleasure of; to seem good to; – used impersonally." {
+      
+      example sentence="To-morrow, may it please you." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Pleasing" {
-    definition "] [OE. plesen, OF. plaisir, fr. L. placere, akin to placare to reconcile. Cf"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To afford or impart pleasure; to excite agreeable emotions." {
+      
+      example sentence="What pleasing scemed, for her now pleases more." {
+        citation source="Milton."
+      }
+      
+      example sentence="For we that live to please, must please to live." {
+        citation source="Johnson."
+      }
+    }
+    
+    sense definition="To have pleasure; to be willing, as a matter of affording pleasure or showing favor; to vouchsafe; to consent." {
+      
+      example sentence="""
+Heavenly stranger, please to taste
+ These bounties.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="That he would please 8give me my liberty." {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="Placid" {
-    definition "To give pleasure to; to excite agreeable sensations or emotions in; to make glad; to gratify; to content; to satisfy. I pray to God that it may plesen you. --Chaucer. What next I bring shall please thee, be assured. --Milton"
-  }
-
-  phrase key="To be pleased in" {
-    definition "or , to have complacency in; to take pleasure in"
-  }
-
-  phrase key="To be pleased to do a thing" {
-    definition "To afford or impart pleasure; to excite agreeable emotions. What pleasing scemed, for her now pleases more. --Milton. For we that live to please, must please to live. --Johnson"
-  }
-
 }

@@ -1,31 +1,36 @@
 dictionary-entry headword="Lattice" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lat\"tice" region="General American"
-
-  etymology "imp. & p. p. {Latticed}; p. pr. & vb. n. {Latticing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To make a lattice of; as, to lattice timbers" {
+  
+  etymology "[OE. latis, F. lattis lathwork, fr. latte lath. See Latten, 1st Lath.]"
+  pronunciation respelling="Lat′tice" language="en" script="Latn"
+  pronunciation respelling="Lat′tice" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any work of wood, metal, plastic, or other solid material, made by crossing a series of parallel laths, or thin strips, with another series at a diagonal angle, and forming a network with openings between the strips; as, the lattice of a window; – called also latticework." {
+      
+      example sentence="The mother of Sisera looked out at a window, and cried through the lattice." {
+        citation source="Judg. v. 28."
+      }
     }
-
-    sense definition="To close, as an opening, with latticework; to furnish with a lattice; as, to lattice a window" {
+    
+    sense definition="The representation of a piece of latticework used as a bearing, the bands being vertical and horizontal." {
+      
+      label type="domain" value="Arch."
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="To lattice up" {
-    definition "Any work of wood or metal, made by crossing laths, or thin strips, and forming a network; as, the lattice of a window; -- called also . The mother of Sisera looked out at a window, and cried through the lattice. --Judg. v. 28"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a lattice of; as, to lattice timbers." {
+    }
+    
+    sense definition="To close, as an opening, with latticework; to furnish with a lattice; as, to lattice a window." {
+      
+      example sentence="Therein it seemeth he [Alexander] hath latticed up Caesar." {
+        citation source="Sir T. North."
+      }
+    }
   }
-
-  phrase key="Lattice bridge" {
-    definition "a bridge supported by lattice girders, or latticework trusses"
-  }
-
-  phrase key="Lattice girder" {
-    definition "a girder of which the wed consists of diagonal pieces crossing each other in the manner of latticework"
-  }
-
-  phrase key="Lattice plant" {
-    definition "an aquatic plant of Madagascar (), whose leaves have interstices between their ribs and cross veins, so as to resemble latticework. A second species is . The genus is merged in by recent authors"
-  }
-
 }

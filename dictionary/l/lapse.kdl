@@ -1,26 +1,87 @@
 dictionary-entry headword="Lapse" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L. lapsus, fr. labi, p. p. lapsus, to slide, to fall: cf. F. laps. See {Sleep}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A gliding, slipping, or gradual falling; an unobserved or imperceptible progress or passing away,; -- restricted usually to immaterial things, or to figurative uses. The lapse to indolence is soft and imperceptible. --Rambler. Bacon was content to wait the lapse of long centuries for his expected revenue of fame. --I. Taylor" {
+  
+  etymology "[L. lapsus, fr. labi, p. p. lapsus, to slide, to fall: cf. F. laps. See Sleep.]"
+  pronunciation respelling="(lăps)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A gliding, slipping, or gradual falling; an unobserved or imperceptible progress or passing away,; – restricted usually to immaterial things, or to figurative uses." {
+      
+      example sentence="The lapse to indolence is soft and imperceptible." {
+        citation source="Rambler."
+      }
+      
+      example sentence="Bacon was content to wait the lapse of long centuries for his expected revenue of fame." {
+        citation source="I. Taylor."
+      }
     }
-
-    sense definition="A slip; an error; a fault; a failing in duty; a slight deviation from truth or rectitude. To guard against those lapses and failings to which our infirmities daily expose us. --Rogers" {
+    
+    sense definition="A slip; an error; a fault; a failing in duty; a slight deviation from truth or rectitude." {
+      
+      example sentence="To guard against those lapses and failings to which our infirmities daily expose us." {
+        citation source="Rogers."
+      }
     }
-
-    sense definition="The termination of a right or privilege through neglect to exercise it within the limited time, or through failure of some contingency; hence, the devolution of a right or privilege" {
-      label type="domain" value="Law"
+    
+    sense definition="The termination of a right or privilege through neglect to exercise it within the limited time, or through failure of some contingency; hence, the devolution of a right or privilege." {
     }
-
-    sense definition="A fall or apostasy. Lapse \\Lapse\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Theol"
-      cross-reference type="related term" target="Lapsed"
+    
+    sense definition="A fall or apostasy." {
     }
-
   }
-
-  phrase key="Lapsing" {
-    definition "To pass slowly and smoothly downward, backward, or away; to slip downward, backward, or away; to glide; -- mostly restricted to figurative uses. A tendency to lapse into the barbarity of those northern nations from whom we are descended. --Swift. Homer, in his characters of Vulcan and Thersites, has lapsed into the burlesque character. --Addison"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pass slowly and smoothly downward, backward, or away; to slip downward, backward, or away; to glide; – mostly restricted to figurative uses." {
+      
+      example sentence="A tendency to lapse into the barbarity of those northern nations from whom we are descended." {
+        citation source="Swift."
+      }
+      
+      example sentence="Homer, in his characters of Vulcan and Thersites, has lapsed into the burlesque character." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To slide or slip in moral conduct; to fail in duty; to fall from virtue; to deviate from rectitude; to commit a fault by inadvertence or mistake." {
+      
+      example sentence="""
+To lapse in fullness
+ Is sorer than to lie for need.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To fall or pass from one proprietor to another, or from the original destination, by the omission, negligence, or failure of some one, as a patron, a legatee, etc." {
+    }
+    
+    sense definition="To become ineffectual or void; to fall." {
+      
+      example sentence="If the archbishop shall not fill it up within six months ensuing, it lapses to the king." {
+        citation source="Ayliffe."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To let slip; to permit to devolve on another; to allow to pass." {
+      
+      example sentence="An appeal may be deserted by the appellant’s lapsing the term of law." {
+        citation source="Ayliffe."
+      }
+    }
+    
+    sense definition="To surprise in a fault or error; hence, to surprise or catch, as an offender." {
+      
+      example sentence="""
+For which, if be lapsed in this place,
+ I shall pay dear.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

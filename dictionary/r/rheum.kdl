@@ -1,34 +1,25 @@
 dictionary-entry headword="Rheum" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rhe\"ic" region="General American"
-
-  etymology "NL. Rheum rhubarb, Gr. ??? See {Rhubarb}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Rheic , a. Pertaining to, or designating, an acid (commonly called chrysophanic acid) found in rhubarb (). [Obsoles.] Rheum \\Rhe\"um\\ (r[=e]\"[u^]m), n. [NL., from L. Rha the river Volga, on the banks of which it grows. See .] A genus of plants. See . Rheum \\Rheum\\ (r[udd]m), n. [OF. reume, rheume, F. rhume a cold,, L. rheuma rheum, from Gr. ???, fr. \"rei^n to flow, akin to E. stream. See , n., and cf. .] A serous or mucous discharge, especially one from the eves or nose. I have a rheum in mine eyes too. --Shak" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="Rheum"
-      cross-reference type="related term" target="Rhubarb"
-      cross-reference type="related term" target="Rhubarb"
-      cross-reference type="related term" target="Stream"
-      cross-reference type="related term" target="Hemorrhoids"
+  
+  etymology "[NL., from L. Rha the river Volga, on the banks of which it grows. See Rhubarb.]"
+  pronunciation respelling="(rē′ŭm)" language="en" script="Latn"
+  pronunciation respelling="(rṳm)" language="en" script="Latn"
+  pronunciation respelling="Rhe′um " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A genus of plants. See Rhubarb." {
     }
-
   }
-
-  phrase key="Salt rheum" {
-    definition "See , in the Vocab. Rhubarb \\Rhu\"barb\\, n. [F. rhubarbe, OF. rubarbe, rheubarbe, reubarbare, reobarbe, LL. rheubarbarum for rheum barbarum, Gr. ??? (and ??) rhubarb, from the river Rha (the Volga) on whose banks it grew. Originally, therefore, it was the barbarian plant from the Rha. Cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A serous or mucous discharge, especially one from the eves or nose." {
+      
+      example sentence="I have a rheum in mine eyes too." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Rhaponticine" {
-    definition "The name of several large perennial herbs of the genus and order"
-  }
-
-  phrase key="Monk's rhubarb" {
-    definition "See under"
-  }
-
-  phrase key="Turkey rhubarb" {
-    definition "the roots of"
-  }
-
 }

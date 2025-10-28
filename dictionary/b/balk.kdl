@@ -1,23 +1,109 @@
 dictionary-entry headword="Balk" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. balca beam, ridge; akin to Icel. b[=a"
-
-  part-of-speech pos="noun" {
-    sense definition="Balk , n. lkr partition, bj[=a]lki beam, OS. balko, G. balken; cf. Gael. balc ridge of earth between two furrows. Cf" {
-      cross-reference type="related term" target="Balcony"
+  
+  etymology "[AS. balca beam, ridge; akin to Icel. bālkr partition, bjālki beam, OS. balko, G. balken; cf. Gael. balc ridge of earth between two furrows. Cf. Balcony, Balk, transitive verb, 3d Bulk.]"
+  pronunciation respelling="(ba̤k)" language="en" script="Latn"
+  pronunciation respelling="(ba̤kt)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A ridge of land left unplowed between furrows, or at the end of a field; a piece missed by the plow slipping aside." {
+      
+      example sentence="Bad plowmen made balks of such ground." {
+        citation source="Fuller."
+      }
     }
-
+    
+    sense definition="A great beam, rafter, or timber; esp., the tie-beam of a house. The loft above was called “the balks.”" {
+      
+      example sentence="Tubs hanging in the balks." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="One of the beams connecting the successive supports of a trestle bridge or bateau bridge." {
+    }
+    
+    sense definition="A hindrance or disappointment; a check." {
+      
+      example sentence="A balk to the confidence of the bold undertaker." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="A sudden and obstinate stop; a failure." {
+    }
+    
+    sense definition="A deceptive gesture of the pitcher, as if to deliver the ball. It is illegal and is penalized by allowing the runners on base to advance one base." {
+      
+      label type="domain" value="Billiards"
+    }
   }
-
-  phrase key="Balk" {
-    definition "A ridge of land left unplowed between furrows, or at the end of a field; a piece missed by the plow slipping aside. Bad plowmen made balks of such ground. --Fuller"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To leave or make balks in." {
+    }
+    
+    sense definition="To leave heaped up; to heap up in piles." {
+      
+      example sentence="""
+Ten thousand bold Scots, two and twenty knights,
+ Balk'd in their own blood did Sir Walter see.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To omit, miss, or overlook by chance." {
+    }
+    
+    sense definition="To miss intentionally; to avoid; to shun; to refuse; to let go by; to shirk." {
+      
+      example sentence="By reason of the contagion then in London, we balked the inns." {
+        citation source="Evelyn."
+      }
+      
+      example sentence="Sick he is, and keeps his bed, and balks his meat." {
+        citation source="Bp. Hall."
+      }
+      
+      example sentence="""
+Nor doth he any creature balk,
+ But lays on all he meeteth.
+""" {
+        citation source="Drayton."
+      }
+    }
+    
+    sense definition="To disappoint; to frustrate; to foil; to baffle; to thwart; as, to balk expectation." {
+      
+      example sentence="They shall not balk my entrance." {
+        citation source="Byron."
+      }
+    }
   }
-
-  phrase key="Balk line" {
-    definition "To engage in contradiction; to be in opposition. In strifeful terms with him to balk. --Spenser"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To engage in contradiction; to be in opposition." {
+      
+      example sentence="In strifeful terms with him to balk." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To stop abruptly and stand still obstinately; to jib; to stop short; to swerve; as, the horse balks." {
+      
+      example sentence="""
+Ne ever ought but of their true loves talkt,
+ Ne ever for rebuke or blame of any balkt.
+"""
+    }
   }
-
-  phrase key="Balking" {
-    definition "To leave or make balks in. [Obs.] --Gower"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To indicate to fishermen, by shouts or signals from shore, the direction taken by the shoals of herring." {
+    }
   }
-
 }

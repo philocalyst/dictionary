@@ -1,21 +1,31 @@
 dictionary-entry headword="Gabble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gab\"ble" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Loud or rapid talk without meaning. Forthwith a hideous gabble rises loud Among the builders. --Milton" {
+  
+  etymology "[Freq. of gab. See Gab, intransitive verb]"
+  pronunciation respelling="Gab′ble" language="en" script="Latn"
+  pronunciation respelling="Gab′ble" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To talk fast, or to talk without meaning; to prate; to jabber." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Inarticulate sounds rapidly uttered; as of fowls. Gabble \\Gab\"ble\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Gabbled"
+    
+    sense definition="To utter inarticulate sounds with rapidity; – used of fowls as well as people; as, gabbling geese." {
     }
-
   }
-
-  phrase key="Gabbling" {
-    definition "To talk fast, or to talk without meaning; to prate; to jabber. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Loud or rapid talk without meaning." {
+      
+      example sentence="""
+Forthwith a hideous gabble rises loud
+ Among the builders.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Inarticulate sounds rapidly uttered; as of fowls." {
+    }
   }
-
 }

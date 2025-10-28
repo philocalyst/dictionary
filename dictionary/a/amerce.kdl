@@ -1,18 +1,27 @@
 dictionary-entry headword="Amerce" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*merce\"" region="General American"
-
-  etymology "imp. & p. p. {Amerced}; p. pr. & vb. n. {Amercing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To punish by a pecuniary penalty, the amount of which is not fixed by law, but left to the discretion of the court; as, the amerced the criminal in the sum on the hundred dollars. Note: The penalty of fine may be expressed without a preposition, or it may be introduced by in, with, or of" {
+  
+  etymology "[OF. amercier, fr. a merci at the mercy of, liable to a punishment. See Mercy.]"
+  pronunciation respelling="(ȧ-mẽrs′)" language="en" script="Latn"
+  pronunciation respelling="(ȧ-mẽrst′)" language="en" script="Latn"
+  pronunciation respelling="A-merce′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To punish by a pecuniary penalty, the amount of which is not fixed by law, but left to the discretion of the court; as, the court amerced the criminal in the sum of one hundred dollars." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To punish, in general; to mulct. Millions of spirits for his fault amerced Of Heaven. --Milton. Shall by him be amerced with penance due. --Spenser" {
+    
+    sense definition="To punish, in general; to mulct." {
+      
+      example sentence="""
+Millions of spirits for his fault amerced
+ Of Heaven.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Shall by him be amerced with penance due." {
+        citation source="Spenser."
+      }
     }
-
   }
-
 }

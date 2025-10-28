@@ -1,26 +1,47 @@
 dictionary-entry headword="Blossom" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Blos\"som" region="General American"
-
-  etymology "imp. & p. p. {Blossomed}; p. pr. & vb. n. {Blossoming}."
-
+  
+  etymology "[OE. blosme, blostme, AS. blōsma, blōstma, blossom; akin to D. bloesem, L. fios, and E. flower; from the root of E. blow to blossom. See Blow to blossom, and cf. Bloom a blossom.]"
+  pronunciation respelling="(blŏs′sŭm)" language="en" script="Latn"
+  pronunciation respelling="Blos′som " language="en" script="Latn"
+  pronunciation respelling="Blos′som" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To put forth blossoms or flowers; to bloom; to blow; to flower. The moving whisper of huge trees that branched And blossomed. --Tennyson" {
+    
+    sense definition="The flower of a plant, or the essential organs of reproduction, with their appendages; florescence; bloom; the flowers of a plant, collectively; as, the blossoms and fruit of a tree; an apple tree in blossom." {
+      
+      example sentence="Blossoms flaunting in the eye of day." {
+        citation source="Longfellow."
+      }
     }
-
-    sense definition="To flourish and prosper. Israel shall blossom and bud, and full the face of the world with fruit. --Isa. xxvii" {
+    
+    sense definition="A blooming period or stage of development; something lovely that gives rich promise." {
+      
+      example sentence="In the blossom of my youth." {
+        citation source="Massinger."
+      }
     }
-
-    sense definition="Blossom \\Blos\"som\\ (bl[o^]s\"s[u^]m), n. [OE. blosme, blostme, AS. bl[=o]sma, bl[=o]stma, blossom; akin to D. bloesem, L. fios, and E. flower; from the root of E. blow to blossom. See" {
+    
+    sense definition="The color of a horse that has white hairs intermixed with sorrel and bay hairs; – otherwise called peach color." {
     }
-
   }
-
-  phrase key="Blow" {
-    definition "The flower of a plant, or the essential organs of reproduction, with their appendages; florescence; bloom; the flowers of a plant, collectively; as, the blossoms and fruit of a tree; an apple tree in blossom. Note: The term has been applied by some botanists, and is also applied in common usage, to the corolla. It is more commonly used than flower or bloom, when we have reference to the fruit which is to succeed. Thus we use flowers when we speak of plants cultivated for ornament, and bloom in a more general sense, as of flowers in general, or in reference to the beauty of flowers. Blossoms flaunting in the eye of day. --Longfellow"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To put forth blossoms or flowers; to bloom; to blow; to flower." {
+      
+      example sentence="""
+The moving whisper of huge trees that branched
+ And blossomed.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To flourish and prosper; to develop into a superior type." {
+      
+      example sentence="Israel shall blossom and bud, and full the face of the world with fruit." {
+        citation source="Isa. xxvii. 6."
+      }
+    }
   }
-
-  phrase key="In blossom" {
-    definition "having the blossoms open; in bloom"
-  }
-
 }

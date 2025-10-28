@@ -1,30 +1,24 @@
 dictionary-entry headword="Centripetal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cen*trip\"e*tal" region="General American"
-
-  etymology "L. centrum center + petere to move toward."
-
-  part-of-speech pos="noun" {
-    sense definition="Tending, or causing, to approach the center" {
-    }
-
-  }
-
+  
+  etymology "[L. centrum center + petere to move toward.]"
+  pronunciation respelling="Cen-trip′e-tal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Expanding first at the base of the inflorescence, and proceeding in order towards the summit. (b) Having the radicle turned toward the axis of the fruit, as some embryos" {
-      label type="domain" value="Botany"
+    
+    sense definition="Tending, or causing, to approach the center." {
     }
-
-    sense definition="Progressing by changes from the exterior of a thing toward its center; as, the centripetal calcification of a bone. --R. Owen" {
+    
+    sense definition="Expanding first at the base of the inflorescence, and proceeding in order towards the summit." {
     }
-
+    
+    sense definition="Having the radicle turned toward the axis of the fruit, as some embryos." {
+    }
+    
+    sense definition="Progressing by changes from the exterior of a thing toward its center; as, the centripetal calcification of a bone." {
+      
+      label type="domain" value="Mech."
+      
+      label type="domain" value="Physiol."
+    }
   }
-
-  phrase key="Centripetal force" {
-    definition "a force whose direction is towards a center, as in case of a planet revolving round the sun, the center of the system, See , under"
-  }
-
-  phrase key="Centripetal impression" {
-    definition "an impression (sensory) transmitted by an afferent nerve from the exterior of the body inwards, to the central organ"
-  }
-
 }

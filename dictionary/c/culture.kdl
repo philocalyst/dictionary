@@ -1,19 +1,54 @@
 dictionary-entry headword="Culture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cul\"ture" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The cultivation of bacteria or other organisms in artificial media or under artificial conditions. (b) The collection of organisms resulting from such a cultivation. Culture \\Cul\"ture\\ (k?l\"t?r; 135), n. [F. culture, L. cultura, fr. colere to till, cultivate; of uncertain origin. Cf" {
-      label type="domain" value="Biol"
+  
+  etymology "[F. culture, L. cultura, fr. colere to till, cultivate; of uncertain origin. Cf. Colony.]"
+  pronunciation respelling="(k?l′t?r; 135)" language="en" script="Latn"
+  pronunciation respelling="(-t?rd; 135)" language="en" script="Latn"
+  pronunciation respelling="Cul′ture " language="en" script="Latn"
+  pronunciation respelling="Cul′ture" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act or practice of cultivating, or of preparing the earth for seed and raising crops by tillage; as, the culture of the soil." {
     }
-
+    
+    sense definition="The act of, or any labor or means employed for, training, disciplining, or refining the moral and intellectual nature of man; as, the culture of the mind." {
+      
+      example sentence="""
+If vain our toil
+ We ought to blame the culture, not the soil.
+""" {
+        citation source="Pepe."
+      }
+    }
+    
+    sense definition="The state of being cultivated; result of cultivation; physical improvement; enlightenment and discipline acquired by mental and moral training; civilization; refinement in manners and taste." {
+      
+      example sentence="What the Greeks expressed by their παιδεία, the Romans by their humanitas, we less happily try to express by the more artificial word culture." {
+        citation source="J. C. Shairp."
+      }
+      
+      example sentence="The list of all the items of the general life of a people represents that whole which we call its culture." {
+        citation source="Tylor."
+      }
+    }
+    
+    sense definition="The cultivation of bacteria or other organisms (such as fungi or eukaryotic cells from mulitcellular organisms) in artificial media or under artificial conditions." {
+    }
+    
+    sense definition="The collection of organisms resulting from such a cultivation." {
+    }
+    
+    sense definition="Those details of a map, collectively, which do not represent natural features of the area delineated, as names and the symbols for towns, roads, houses, bridges, meridians, and parallels." {
+    }
   }
-
-  phrase key="Colony" {
-    definition "The act or practice of cultivating, or of preparing the earth for seed and raising crops by tillage; as, the culture of the soil"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cultivate; to educate." {
+      
+      example sentence="They came . . . into places well inhabited and cultured." {
+        citation source="Usher."
+      }
+    }
   }
-
-  phrase key="Culture fluid" {
-    definition "a fluid in which the germs of microscopic organisms are made to develop, either for purposes of study or as a means of modifying their virulence. Culture \\Cul\"ture\\, v. t. To cultivate; to educate. They came . . . into places well inhabited and cultured. --Usher"
-  }
-
 }

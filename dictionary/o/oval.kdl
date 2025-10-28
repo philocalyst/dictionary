@@ -1,27 +1,28 @@
 dictionary-entry headword="Oval" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="O\"val" region="General American"
-
-  etymology "F. ovale, fr. L. ovum egg. Cf. {Egg}, {Ovum}."
-
+  
+  etymology "[F. ovale, fr. L. ovum egg. Cf. Egg, Ovum.]"
+  pronunciation respelling="O′val" language="en" script="Latn"
+  pronunciation respelling="O′val" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to eggs; done in the egg, or inception; as, oval conceptions." {
+    }
+    
+    sense definition="Having the figure of an egg; oblong and curvilinear, with one end broader than the other, or with both ends of about the same breadth; in popular usage, elliptical." {
+    }
+    
+    sense definition="Broadly elliptical." {
+      
+      label type="domain" value="Mech."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to eggs; done in the egg, or inception; as, oval conceptions. [Obs.]" {
+    
+    sense definition="A body or figure in the shape of an egg, or popularly, of an ellipse." {
+      
+      label type="domain" value="Geom."
     }
-
-    sense definition="Having the figure of an egg; oblong and curvilinear, with one end broader than the other, or with both ends of about the same breadth; in popular usage, elliptical" {
-    }
-
-    sense definition="Broadly elliptical" {
-      label type="domain" value="Botany"
-    }
-
   }
-
-  phrase key="Oval chuck" {
-    definition "a lathe chuck so constructed that work attached to it, and cut by the turning tool in the usual manner, becomes of an oval form. Oval \\O\"val\\, n. A body or figure in the shape of an egg, or popularly, of an ellipse"
-  }
-
-  phrase key="Cassinian oval" {
-    definition "the locus of a point the product of whose distances from two fixed points is constant; -- so called from Cassini, who first investigated the curve. Thus, in the diagram, if P moves so that P A.P B is constant, the point P describes a Cassinian oval. The locus may consist of a single closed line, as shown by the dotted line, or of two equal ovals about the points A and B"
-  }
-
 }

@@ -1,24 +1,66 @@
 dictionary-entry headword="Protest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pro\"test" region="General American"
-
-  etymology "Cf. F. prot[^e"
-
-  part-of-speech pos="noun" {
-    sense definition="Protest , n. t, It. protesto. See" {
+  
+  etymology "[F. protester, L. protestari, pro before + testari to be a witness, testis a witness. See Testify.]"
+  pronunciation respelling="Pro-test′" language="en" script="Latn"
+  pronunciation respelling="Pro-test′" language="en" script="Latn"
+  pronunciation respelling="Pro′test" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To affirm in a public or formal manner; to bear witness; to declare solemnly; to avow." {
+      
+      example sentence="He protest that his measures are pacific." {
+        citation source="Landor."
+      }
+      
+      example sentence="The lady doth protest too much, methinks." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To make a solemn declaration (often a written one) expressive of opposition; – with against; as, he protest against your votes." {
+      
+      example sentence="The conscience has power . . . to protest againts the exorbitancies of the passions." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Protest" {
-    definition "A solemn declaration of opinion, commonly a formal objection against some act; especially, a formal and solemn declaration, in writing, of dissent from the proceedings of a legislative body; as, the protest of lords in Parliament"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make a solemn declaration or affirmation of; to proclaim; to display; as, to protest one’s loyalty." {
+      
+      example sentence="I will protest your cowardice." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To call as a witness in affirming or denying, or to prove an affirmation; to appeal to." {
+      
+      example sentence="""
+Fiercely [they] opposed
+ My journey strange, with clamorous uproar
+ Protesting fate supreme.
+""" {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Testify" {
-    definition "To affirm in a public or formal manner; to bear witness; to declare solemnly; to avow. He protest that his measures are pacific. --Landor. The lady doth protest too much, methinks. --Shak"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A solemn declaration of opinion, commonly a formal objection against some act; especially, a formal and solemn declaration, in writing, of dissent from the proceedings of a legislative body; as, the protest of lords in Parliament." {
+    }
+    
+    sense definition="A solemn declaration in writing, in due form, made by a notary public, usually under his notarial seal, on behalf of the holder of a bill or note, protesting against all parties liable for any loss or damage by the nonacceptance or nonpayment of the bill, or by the nonpayment of the note, as the case may be." {
+    }
+    
+    sense definition="A declaration made by the master of a vessel before a notary, consul, or other authorized officer, upon his arrival in port after a disaster, stating the particulars of it, and showing that any damage or loss sustained was not owing to the fault of the vessel, her officers or crew, but to the perils of the sea, etc., ads the case may be, and protesting against them." {
+    }
+    
+    sense definition="A declaration made by a party, before or while paying a tax, duty, or the like, demanded of him, which he deems illegal, denying the justice of the demand, and asserting his rights and claims, in order to show that the payment was not voluntary." {
+    }
   }
-
-  phrase key="To protest a bill or note" {
-    definition "to make a solemn written declaration, in due form, on behalf of the holder, against all parties liable for any loss or damage to be sustained by the nonacceptance or the nonpayment of the bill or note, as the case may be. This should be made by a notary public, whose seal it is the usual practice to affix. --Kent. Story"
-  }
-
 }

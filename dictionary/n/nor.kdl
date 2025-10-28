@@ -1,16 +1,31 @@
 dictionary-entry headword="Nor" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. nor, contr. from nother. See {Neither}."
-
-  part-of-speech pos="noun" {
-    sense definition="Where neither moth nor rust doth corrupt. --Matt. vi" {
+  
+  etymology "[OE. nor, contr. from nother. See Neither.]"
+  pronunciation respelling="(nôr)" language="en" script="Latn"
+  
+  part-of-speech pos="conjunction" {
+    
+    sense definition="A negative connective or particle, introducing the second member or clause of a negative proposition, following neither, or not, in the first member or clause (as or in affirmative propositions follows either). Nor is also used sometimes in the first member for neither, and sometimes the neither is omitted and implied by the use of nor." {
+      
+      example sentence="Provide neither gold nor silver, nor brass, in your purses, nor scrip for your journey." {
+        citation source="Matt. x. 9, 10."
+      }
+      
+      example sentence="Where neither moth nor rust doth corrupt." {
+        citation source="Matt. vi. 20."
+      }
+      
+      example sentence="I love him not, nor fear him." {
+        citation source="Shak."
+      }
+      
+      example sentence="Where neither party is nor true, nor kind." {
+        citation source="Shak."
+      }
+      
+      example sentence="Simois nor Xanthus shall be wanting there." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="I love him not, nor fear him. --Shak. Where neither party is nor true, nor kind. --Shak. Simois nor Xanthus shall be wanting there. --Dryden" {
-    }
-
-  }
-
 }

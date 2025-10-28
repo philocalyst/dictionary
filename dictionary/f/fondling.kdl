@@ -1,20 +1,32 @@
 dictionary-entry headword="Fondling" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fon\"dling" region="General American"
-
-  etymology "From {Fondle}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A person or thing fondled or caressed; one treated with foolish or doting affection. Fondlings are in danger to be made fools. --L'Estrange" {
+  
+  etymology "[From Fondle.]"
+  pronunciation respelling="Fon′dling" language="en" script="Latn"
+  pronunciation respelling="Fond′ling" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of caressing; manifestation of tenderness." {
+      
+      example sentence="""
+Cyrus made no . . . amorous fondling
+ To fan her pride, or melt her guardless heart.
+""" {
+        citation source="Mickle."
+      }
     }
-
-    sense definition="A fool; a simpleton; a ninny. [Obs.] --Chapman. Fondle \\Fon\"dle\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Fondled"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A person or thing fondled or caressed; one treated with foolish or doting affection." {
+      
+      example sentence="Fondlings are in danger to be made fools." {
+        citation source="L’Estrange."
+      }
     }
-
+    
+    sense definition="A fool; a simpleton; a ninny." {
+    }
   }
-
-  phrase key="Fondling" {
-    definition "] To treat or handle with tenderness or in a loving manner; to caress; as, a nurse fondles a child. Syn: Syn.- See"
-  }
-
 }

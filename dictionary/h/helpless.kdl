@@ -1,29 +1,37 @@
 dictionary-entry headword="Helpless" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Help\"less" region="General American"
-
-  etymology "Obs."
-
+  pronunciation respelling="Help′less" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Destitute of help or strength; unable to help or defend one's self; needing help; feeble; weak; as, a helpless infant. How shall I then your helpless fame defend? --Pope" {
+    
+    sense definition="Destitute of help or strength; unable to help or defend one’s self; needing help; feeble; weak; as, a helpless infant." {
+      
+      example sentence="How shall I then your helpless fame defend?" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Beyond help; irremediable." {
+      
+      example sentence="Some helpless disagreement or dislike, either of mind or body." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Bringing no help; unaiding." {
+      
+      example sentence="""
+Yet since the gods have been
+ Helpless foreseers of my plagues.
+""" {
+        citation source="Chapman."
+      }
+    }
+    
+    sense definition="Unsupplied; destitute; – with of." {
+      
+      example sentence="Helpless of all that human wants require." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Beyond help; irremediable. Some helpless disagreement or dislike, either of mind or body. --Milton" {
-    }
-
-    sense definition="Bringing no help; unaiding. Yet since the gods have been Helpless foreseers of my plagues. --Chapman" {
-    }
-
-  }
-
-  part-of-speech pos="adverb" {
-    sense definition="Unsupplied; destitute; -- with of. [R.] Helpless of all that human wants require. --Dryden. -- , adv. -- , n" {
-      cross-reference type="related term" target="Help\"less*ly"
-      cross-reference type="related term" target="Help\"less*ness"
-    }
-
-  }
-
 }

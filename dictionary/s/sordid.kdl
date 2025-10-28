@@ -1,14 +1,31 @@
 dictionary-entry headword="Sordid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sor\"did" region="General American"
-
+  
+  etymology "[L. sordidus, fr. sordere to be filthy or dirty; probably akin to E. swart: cf. F. sordide. See Swart, adjective]"
+  pronunciation respelling="Sor′did" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Sordid , a. [L. sordidus, fr. sordere to be filthy or dirty; probably akin to E. swart: cf. F. sordide. See" {
+    
+    sense definition="Filthy; foul; dirty." {
+      
+      example sentence="""
+A sordid god; down from his hoary chin
+ A length of beard descends, uncombed, unclean.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Vile; base; gross; mean; as, vulgar, sordid mortals." {
+    }
+    
+    sense definition="Meanly avaricious; covetous; niggardly." {
+      
+      example sentence="""
+He may be old,
+ And yet sordid, who refuses gold.
+""" {
+        citation source="Sir J. Denham."
+      }
+    }
   }
-
-  phrase key="Swart" {
-    definition "Filthy; foul; dirty. A sordid god; down from his hoary chin A length of beard descends, uncombed, unclean. --Dryden"
-  }
-
 }

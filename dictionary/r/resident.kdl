@@ -1,26 +1,29 @@
 dictionary-entry headword="Resident" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Res\"i*dent" region="General American"
-
-  etymology "F. r['e"
-
+  
+  etymology "[F. résident, L. residens, -entis, p. pr. of residere. See Reside.]"
+  pronunciation respelling="(-dent)" language="en" script="Latn"
+  pronunciation respelling="Res′i-dent " language="en" script="Latn"
+  pronunciation respelling="Res′i-dent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Dwelling, or having an abode, in a place for a continued length of time; residing on one's own estate; -- opposed to nonresident; as, resident in the city or in the country" {
+    
+    sense definition="Dwelling, or having an abode, in a place for a continued length of time; residing on one’s own estate; – opposed to nonresident; as, resident in the city or in the country." {
     }
-
-    sense definition="Fixed; stable; certain. [Obs.] --Jer. TAylor. One there still resident as day and night. --Davenant. Resident \\Res\"i*dent\\, n" {
-      example "Stable and resident like a rock."
+    
+    sense definition="Fixed; stable; certain." {
+      
+      example sentence="One there still resident as day and night." {
+        citation source="Davenant."
+      }
     }
-
-    sense definition="One who resides or dwells in a place for some time" {
-    }
-
-    sense definition="A diplomatic representative who resides at a foreign court; -- a term usualy applied to ministers of a rank inferrior to that of ambassadors. See the Note under" {
-    }
-
   }
-
-  phrase key="Minister" {
-    definition "4"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who resides or dwells in a place for some time." {
+    }
+    
+    sense definition="A diplomatic representative who resides at a foreign court; – a term usualy applied to ministers of a rank inferior to that of ambassadors. See the Note under Minister, 4." {
+    }
   }
-
 }

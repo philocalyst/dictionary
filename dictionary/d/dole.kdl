@@ -1,18 +1,72 @@
 dictionary-entry headword="Dole" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. d[=a"
-
+  
+  etymology "[OE. deol, doel, dol, OF. doel, fr. doloir to suffer, fr. L. dolere; perh. akin to dolare to hew.]"
+  pronunciation respelling="(dōl)" language="en" script="Latn"
+  pronunciation respelling="(dōl)" language="en" script="Latn"
+  pronunciation respelling="(dōld)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dole , n. l portion; same word as d?l. See" {
+    
+    sense definition="grief; sorrow; lamentation." {
+      
+      example sentence="""
+And she died.
+ So that day there was dole in Astolat.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Deal" {
-    definition "Distribution; dealing; apportionment. At her general dole, Each receives his ancient soul. -- Cleveland"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="See Dolus." {
+    }
   }
-
-  phrase key="Doling" {
-    definition "] To deal out in small portions; to distribute, as a dole; to deal out scantily or grudgingly. The supercilious condescension with which even his reputed friends doled out their praises to him. --De Quincey"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Distribution; dealing; apportionment." {
+      
+      example sentence="""
+At her general dole,
+ Each receives his ancient soul.
+""" {
+        citation source="Cleveland."
+      }
+    }
+    
+    sense definition="That which is dealt out; a part, share, or portion also, a scanty share or allowance." {
+    }
+    
+    sense definition="Alms; charitable gratuity or portion." {
+      
+      example sentence="""
+So sure the dole, so ready at their call,
+ They stood prepared to see the manna fall.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="Heaven has in store a precious dole." {
+        citation source="Keble."
+      }
+    }
+    
+    sense definition="A boundary; a landmark." {
+    }
+    
+    sense definition="A void space left in tillage." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To deal out in small portions; to distribute, as a dole; to deal out scantily or grudgingly." {
+      
+      example sentence="The supercilious condescension with which even his reputed friends doled out their praises to him." {
+        citation source="De Quincey."
+      }
+    }
+  }
 }

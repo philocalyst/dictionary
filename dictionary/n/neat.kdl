@@ -1,28 +1,54 @@
 dictionary-entry headword="Neat" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. ne['a"
-
-  part-of-speech pos="noun" {
-    sense definition="Neat , n. sing. & pl. t; akin to OHG. n?z, Icel. naut, Sw. n[\"o]t, Dan. n[\"o]d, and to AS. ne['o]tan to make use of, G. geniessen, Goth. niutan to have a share in, have joy of, Lith. nauda use, profit.] (Zo[\"o]l.) Cattle of the genus , as distinguished from horses, sheep, and goats; an animal of the genus ; as, a neat's tongue; a neat's foot. --Chaucer. Wherein the herds[men] were keeping of their neat. --Spenser. The steer, the heifer, and the calf Are all called neat. --Shak. A neat and a sheep of his own. --Tusser" {
-      cross-reference type="related term" target="Bos"
-      cross-reference type="related term" target="Bos"
+  
+  etymology "[AS. neát; akin to OHG. nōz, Icel. naut, Sw. nöt, Dan. nöd, and to AS. neótan to make use of, G. geniessen, Goth. niutan to have a share in, have joy of, Lith. nauda use, profit.]"
+  pronunciation respelling="(nēt)" language="en" script="Latn"
+  
+  part-of-speech pos="singular or plural noun" {
+    
+    sense definition="Cattle of the genus Bos, as distinguished from horses, sheep, and goats; an animal of the genus Bos; as, a neat’s tongue; a neat's foot." {
+      
+      example sentence="Wherein the herds[men] were keeping of their neat." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+The steer, the heifer, and the calf
+ Are all called neat.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="A neat and a sheep of his own." {
+        citation source="Tusser."
+      }
     }
-
   }
-
-  phrase key="Neat's-foot" {
-    definition "an oil obtained by boiling the feet of neat cattle. It is used to render leather soft and pliable. Neat \\Neat\\, a. Of or pertaining to the genus , or to cattle of that genus; as, neat cattle. Neat \\Neat\\, a. [Compar. ; superl. .] [OE. nett, F. nett, fr. L. nitidus, fr. nitere to shine. Cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Of or pertaining to the genus Bos, or to cattle of that genus; as, neat cattle." {
+    }
   }
-
-  phrase key="Nitid" {
-    definition "Free from that which soils, defiles, or disorders; clean; cleanly; tidy. If you were to see her, you would wonder what poor body it was that was so surprisingly neat and clean. --Law"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Free from that which soils, defiles, or disorders; clean; cleanly; tidy." {
+      
+      example sentence="If you were to see her, you would wonder what poor body it was that was so surprisingly neat and clean." {
+        citation source="Law."
+      }
+    }
+    
+    sense definition="Free from what is unbecoming, inappropriate, or tawdry; simple and becoming; pleasing with simplicity; tasteful; chaste; as, a neat style; a neat dress." {
+    }
+    
+    sense definition="Free from admixture or adulteration; good of its kind; as, neat brandy; to drink one's vodka neat." {
+    }
+    
+    sense definition="Pure; undiluted; as, dissolved in neat acetone." {
+    }
+    
+    sense definition="Excellent in character, skill, or performance, etc.; nice; finished; adroit; as, a neat design; a neat thief." {
+    }
   }
-
-  phrase key="neat line" {
-    definition "a line to which work is to be built or formed"
-  }
-
-  phrase key="Neat work" {
-    definition "work built or formed to neat lines. Syn: Nice; pure; cleanly; tidy; trim; spruce"
-  }
-
 }

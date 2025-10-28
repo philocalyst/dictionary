@@ -1,23 +1,49 @@
 dictionary-entry headword="Glutton" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Glut\"ton" region="General American"
-
-  etymology "OE. glotoun, glotun, F. glouton, fr. L. gluto, glutto. See {Glut}."
-
-  part-of-speech pos="adjective" {
-    sense definition="One who eats voraciously, or to excess; a gormandizer" {
-    }
-
-    sense definition="(Zo[\"o]l.) A carnivorous mammal (), of the family , about the size of a large badger. It was formerly believed to be inordinately voracious, whence the name; the wolverene. It is a native of the northern parts of America, Europe, and Asia. Glutton \\Glut\"ton\\, v. t. & i. To glut; to eat voraciously. [Obs.] Gluttoned at last, return at home to pine. --Lovelace. Whereon in Egypt gluttoning they fed. --Drayton" {
-      cross-reference type="related term" target="Gulo luscus"
-      cross-reference type="related term" target="Mustelid[ae]"
-    }
-
-  }
-
+  
+  etymology "[OE. glotoun, glotun, F. glouton, fr. L. gluto, glutto. See Glut.]"
+  pronunciation respelling="Glut′ton" language="en" script="Latn"
+  pronunciation respelling="Glut′ton" language="en" script="Latn"
+  pronunciation respelling="Glut′ton" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fig.: One who gluts himself. Gluttons in murder, wanton to destroy. --Granville" {
+    
+    sense definition="One who eats voraciously, or to excess; a gormandizer." {
     }
-
+    
+    sense definition="Fig.: One who gluts himself." {
+      
+      example sentence="Gluttons in murder, wanton to destroy." {
+        citation source="Granville."
+      }
+    }
+    
+    sense definition="A carnivorous mammal (Gulo gulo formerly Gulo luscus), of the weasel family Mustelidæ, about the size of a large badger; called also wolverine, wolverene and carcajou. It was formerly believed to be inordinately voracious, whence the name. It is a native of the northern parts of America, Europe, and Asia." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Gluttonous; greedy; gormandizing." {
+      
+      example sentence="A glutton monastery in former ages makes a hungry ministry in our days." {
+        citation source="Fuller."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To glut; to eat voraciously." {
+      
+      example sentence="Gluttoned at last, return at home to pine." {
+        citation source="Lovelace."
+      }
+      
+      example sentence="Whereon in Egypt gluttoning they fed." {
+        citation source="Drayton."
+      }
+    }
+  }
 }

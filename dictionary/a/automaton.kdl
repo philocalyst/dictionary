@@ -1,19 +1,22 @@
 dictionary-entry headword="Automaton" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Au*tom\"a*ton" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Automaton , n.; pl. L. , E" {
-      cross-reference type="related term" target="Automata"
+  
+  etymology "[L. fr. Gr. �, neut. of � self-moving; � self + a root ma, man, to strive, think, cf. � to strive. See Mean, intransitive verb]"
+  pronunciation respelling="Au-tom′a-ton" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Any thing or being regarded as having the power of spontaneous motion or action." {
+      
+      example sentence="So great and admirable an automaton as the world." {
+        citation source="Boyle."
+      }
+      
+      example sentence="These living automata, human bodies." {
+        citation source="Boyle."
+      }
     }
-
+    
+    sense definition="A self-moving machine, or one which has its motive power within itself; – applied chiefly to machines which appear to imitate spontaneously the motions of living beings, such as men, birds, etc." {
+    }
   }
-
-  phrase key="Automatons" {
-    definition "[L. fr. Gr. ?, neut. of ? self-moving; ? self + a root ma, man, to strive, think, cf. ? to strive. See"
-  }
-
-  phrase key="Mean" {
-    definition "Any thing or being regarded as having the power of spontaneous motion or action. --Huxley. So great and admirable an automaton as the world. --Boyle. These living automata, human bodies. --Boyle"
-  }
-
 }

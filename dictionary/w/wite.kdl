@@ -1,26 +1,27 @@
 dictionary-entry headword="Wite" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wit" region="General American"
-
+  
+  etymology "[AS. wītan; akin to D. wijten, G. verweisen, Icel. vīta to mulct, and E. wit; cf. AS. wītan to see, L. animadvertere to observe, to punish. ����. See Wit, verb]"
+  
   part-of-speech pos="verb" {
-    sense definition="Wit , v. t. & i. [inf. ; pres. sing. ; pl" {
-      label type="domain" value="To"
-      cross-reference type="related term" target="Wit"
-      cross-reference type="related term" target="Wot"
+    
+    sense definition="To reproach; to blame; to censure; also, to impute as blame." {
+      
+      example sentence="Though that I be jealous, wite me not." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+There if that I misspeak or say,
+ Wite it the ale of Southwark, I you pray.
+""" {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  phrase key="Wite" {
-    definition "imp. ; p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Blame; reproach." {
+    }
   }
-
-  phrase key="Wit(t)ing" {
-    definition "See the Note below.] t, imp. wiste, wisse; akin to OFries. wita, OS. witan, D. weten, G. wissen, OHG. wizzan, Icel. vita, Sw. veta, Dan. vide, Goth. witan to observe, wait I know, Russ. vidiete to see, L. videre, Gr. ?, Skr. vid to know, learn; cf. Skr. vid to find. ????. Cf"
-  }
-
-  phrase key="Vision" {
-    definition "a. & n., .] To know; to learn. --Chaucer. Wite \\Wite\\, v. t. tan; akin to D. wijten, G. verweisen, Icel. v[=i]ta to mulct, and E. wit; cf. AS. w[=i]tan to see, L. animadvertere to observe, to punish. ????. See , v.] To reproach; to blame; to censure; also, to impute as blame. [Obs. or Scot.] --Spenser. Though that I be jealous, wite me not. --Chaucer. There if that I misspeak or say, Wite it the ale of Southwark, I you pray. --Chaucer. Wite \\Wite\\, n. [AS. w[=i]te punishment. ????. See , v.] Blame; reproach. [Obs. or Scot.] --Chaucer"
-    example "I wot and wist alway."
-  }
-
 }

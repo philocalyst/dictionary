@@ -1,29 +1,24 @@
 dictionary-entry headword="Debt" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. dette, F. dette, LL. debita, fr. L. debitus owed, p. p. of debere to owe, prop., to have on loan; de- + habere to have. See {Habit}, and cf. {Debit}, {Due}."
-
+  
+  etymology "[OE. dette, F. dette, LL. debita, fr. L. debitus owed, p. p. of debere to owe, prop., to have on loan; de- + habere to have. See Habit, and cf. Debit, Due.]"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is due from one person to another, whether money, goods, or services; that which one person is bound to pay to another, or to perform for his benefit; thing owed; obligation; liability. Your son, my lord, has paid a soldier's debt. --Shak. When you run in debt, you give to another power over your liberty. --Franklin" {
+    
+    sense definition="That which is due from one person to another, whether money, goods, or services; that which one person is bound to pay to another, or to perform for his benefit; thing owed; obligation; liability." {
+      
+      example sentence="Your son, my lord, has paid a soldier’s debt." {
+        citation source="Shak."
+      }
+      
+      example sentence="When you run in debt, you give to another power over your liberty." {
+        citation source="Franklin."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A duty neglected or violated; a fault; a sin; a trespass. --Matt. vi. 12" {
-      example "Forgive us our debts."
+    
+    sense definition="A duty neglected or violated; a fault; a sin; a trespass." {
     }
-
-    sense definition="An action at law to recover a certain specified sum of money alleged to be due. --Burrill" {
-      label type="domain" value="Law"
+    
+    sense definition="An action at law to recover a certain specified sum of money alleged to be due." {
     }
-
   }
-
-  phrase key="Bond debt" {
-    definition "etc. See under , , etc"
-  }
-
-  phrase key="Debt of nature" {
-    definition "death"
-  }
-
 }

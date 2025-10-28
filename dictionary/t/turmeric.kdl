@@ -1,42 +1,25 @@
 dictionary-entry headword="Turmeric" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tur\"mer*ic" region="General American"
-
-  etymology "F. terre-m['e"
-
+  
+  etymology "[F. terre-mérite, NL. terramerita, turmerica; apparently meaning, excellent earth, but perhaps a corruption of Ar. kurkum. Cf. Curcuma.]"
+  pronunciation respelling="Tur′mer-ic" language="en" script="Latn"
+  pronunciation respelling="Tur′mer-ic" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An East Indian plant of the genus , of the Ginger family" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Curcuma"
+    
+    sense definition="An East Indian plant of the genus Curcuma, of the Ginger family." {
     }
-
-    sense definition="Bloodroot , n. A plant (), with a red root and red sap, and bearing a pretty, white flower in early spring; -- called also" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Sanguinaria Canadensis"
-      cross-reference type="related term" target="puccoon"
-      cross-reference type="related term" target="redroot"
-      cross-reference type="related term" target="bloodwort"
-      cross-reference type="related term" target="tetterwort"
+    
+    sense definition="The root or rootstock of the Curcuma longa. It is externally grayish, but internally of a deep, lively yellow or saffron color, and has a slight aromatic smell, and a bitterish, slightly acrid taste. It is used for a dye, a medicine, a condiment, and a chemical test." {
     }
-
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="The root or rootstock of the . It is externally grayish, but internally of a deep, lively yellow or saffron color, and has a slight aromatic smell, and a bitterish, slightly acrid taste. It is used for a dye, a medicine, a condiment, and a chemical test. Turmeric \\Tur\"mer*ic\\, a. Of or pertaining to turmeric; resembling, or obtained from, turmeric; specif., designating an acid obtained by the oxidation of turmerol" {
-      cross-reference type="related term" target="Curcuma longa"
+    
+    sense definition="Of or pertaining to turmeric; resembling, or obtained from, turmeric; specif., designating an acid obtained by the oxidation of turmerol." {
+      
+      label type="domain" value="Chem."
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Turmeric paper" {
-    definition "paper impregnated with turmeric and used as a test for alkaline substances, by which it is changed from yellow to brown"
-  }
-
-  phrase key="Turmeric root" {
-    definition "Bloodroot. (b) Orangeroot"
-  }
-
-  phrase key="turmeric" {
-    definition "and . It has acrid emetic properties, and the rootstock is used as a stimulant expectorant. See . Note: In England the name is given to the tormentil, once used as a remedy for dysentery"
-  }
-
 }

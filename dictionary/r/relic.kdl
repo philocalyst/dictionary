@@ -1,18 +1,44 @@
 dictionary-entry headword="Relic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rel\"ic" region="General American"
-
-  etymology "F. relique, from L. reliquiae, pl., akin to relinquere to leave behind. See {Relinquish}."
-
-  part-of-speech pos="adjective" {
-    sense definition="That which remains; that which is left after loss or decay; a remaining portion; a remnant. --Chaucer. Wyclif. The relics of lost innocence. --Kebe. The fragments, scraps, the bits and greasy relics. --Shak" {
+  
+  etymology "[F. relique, from L. reliquiae, pl., akin to relinquere to leave behind. See Relinquish.]"
+  pronunciation respelling="(r?l′?k)" language="en" script="Latn"
+  pronunciation respelling="Rel′ic " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which remains; that which is left after loss or decay; a remaining portion; a remnant." {
+      
+      example sentence="The relics of lost innocence." {
+        citation source="Kebe."
+      }
+      
+      example sentence="The fragments, scraps, the bits and greasy relics." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The body from which the soul has departed; a corpse; especially, the body, or some part of the body, of a deceased saint or martyr; -- usually in the plural when referring to the whole body. There are very few treasuries of relics in Italy that have not a tooth or a bone of this saint. --Addison. Thy relics, Rowe, to this fair urn we trust, And sacred place by Dryden's awful dust. --Pope" {
+    
+    sense definition="The body from which the soul has departed; a corpse; especially, the body, or some part of the body, of a deceased saint or martyr; – usually in the plural when referring to the whole body." {
+      
+      example sentence="There are very few treasuries of relics in Italy that have not a tooth or a bone of this saint." {
+        citation source="Addison."
+      }
+      
+      example sentence="""
+Thy relics, Rowe, to this fair urn we trust,
+ And sacred place by Dryden’s awful dust.
+""" {
+        citation source="Pope."
+      }
     }
-
-    sense definition="Hence, a memorial; anything preserved in remembrance; as, relics of youthful days or friendships. The pearls were spilt; Some lost, some stolen, some as relics kept. --Tennyson" {
+    
+    sense definition="Hence, a memorial; anything preserved in remembrance; as, relics of youthful days or friendships." {
+      
+      example sentence="""
+The pearls were spilt;
+ Some lost, some stolen, some as relics kept.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
 }

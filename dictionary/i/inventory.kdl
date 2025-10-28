@@ -1,15 +1,33 @@
 dictionary-entry headword="Inventory" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"ven*to*ry" region="General American"
-
-  etymology "imp. & p. p. {Inventoried}; p. pr. & vb. n. {Inventorying}."
-
-  part-of-speech pos="verb" {
-    sense definition="Inventory , v. t. [Cf. F. inventorier.] To make an inventory of; to make a list, catalogue, or schedule of; to insert or register in an account of goods; as, a merchant inventories his stock. I will give out divers schedules of my beauty; it shall be inventoried, and every particle and utensil labeled. --Shak. Inventory \\In\"ven*to*ry\\, n.; pl. . [L. inventarium: cf. LL. inventorium, F. inventaire, OF. also inventoire. See .] An account, catalogue, or schedule, made by an executor or administrator, of all the goods and chattels, and sometimes of the real estate, of a deceased person; a list of the property of which a person or estate is found to be possessed; hence, an itemized list of goods or valuables, with their estimated worth; specifically, the annual account of stock taken in any business. There take an inventory of all I have. --Shak. Syn: List; register; schedule; catalogue. See" {
-      cross-reference type="related term" target="Inventories"
-      cross-reference type="related term" target="Invent"
-      cross-reference type="related term" target="List"
+  
+  etymology "[L. inventarium: cf. LL. inventorium, F. inventaire, OF. also inventoire. See Invent.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="In′ven-to-ry" language="en" script="Latn"
+  pronunciation respelling="In′ven-to-ry" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An account, catalogue, or schedule, made by an executor or administrator, of all the goods and chattels, and sometimes of the real estate, of a deceased person; a list of the property of which a person or estate is found to be possessed; hence, an itemized list of goods or valuables, with their estimated worth." {
     }
-
+    
+    sense definition="Any listing, as in a catalogue, of objects or resources on hand and available for use or for sale." {
+    }
+    
+    sense definition="the annual account listing the stock on hand, taken in any business." {
+      
+      example sentence="There take an inventory of all I have." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make an inventory of; to make a list, catalogue, or schedule of; to insert or register in an account of goods; as, a merchant inventories his stock." {
+      
+      example sentence="I will give out divers schedules of my beauty; it shall be inventoried, and every particle and utensil labeled." {
+        citation source="Shak."
+      }
+    }
+  }
 }

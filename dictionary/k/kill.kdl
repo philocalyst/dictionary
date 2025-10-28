@@ -1,28 +1,59 @@
 dictionary-entry headword="Kill" language="en" script="Latn" is-multiword-expression=false {
-  etymology "D. kil."
-
+  
+  etymology "[D. kil.]"
+  pronunciation respelling="(kĭl)" language="en" script="Latn"
+  pronunciation respelling="(kĭld)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Kill , n. A channel or arm of the sea; a river; a stream; as, the channel between Staten Island and Bergen Neck is the Kill van Kull, or the Kills; -- used also in composition; as, Schuylkill, Catskill, etc. Kill \\Kill\\, n. A kiln. [Obs.] --Fuller. Kill \\Kill\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Killed"
+    
+    sense definition="A kiln." {
     }
-
   }
-
-  phrase key="Killing" {
-    definition "] [OE. killen, kellen, cullen, to kill, strike; perh. the same word as cwellen, quellen, to kill (cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A channel or arm of the sea; a river; a stream; as, the channel between Staten Island and Bergen Neck is the Kill van Kull, or the Kills; – used also in composition; as, Schuylkill, Catskill, etc." {
+    }
   }
-
-  phrase key="Quell" {
-    definition "To deprive of life, animal or vegetable, in any manner or by any means; to render inanimate; to put to death; to slay. Ah, kill me with thy weapon, not with words ! --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To deprive of life, animal or vegetable, in any manner or by any means; to render inanimate; to put to death; to slay." {
+      
+      example sentence="Ah, kill me with thy weapon, not with words !" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To destroy; to ruin; as, to kill one’s chances; to kill the sale of a book." {
+      
+      example sentence="Her lively color kill'd with deadly cares." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To cause to cease; to quell; to calm; to still; as, in seamen's language, a shower of rain kills the wind; new sound insultation killed the loud noises from outside." {
+      
+      example sentence="""
+Be comforted, good madam; the great rage,
+ You see, is killed in him.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To destroy the effect of; to counteract; to neutralize; as, alkali kills acid." {
+      
+      example sentence="“There is none like to me!” says the cub in the pride of his earliest kill." {
+        citation source="Kipling."
+      }
+    }
+    
+    sense definition="An animal killed in the hunt, as by a beast of prey." {
+      
+      example sentence="If ye plunder his kill from a weaker, devour not all in thy pride." {
+        citation source="Kipling."
+      }
+    }
   }
-
-  phrase key="To kill time" {
-    definition "to busy one's self with something which occupies the attention, or makes the time pass without tediousness. Syn: To murder; assassinate; slay; butcher; destroy. -- To"
-  }
-
-  phrase key="Kill" {
-    definition "The act of killing. says the cub in the pride of his earliest kill. --Kipling"
-    example "There is none like to me!"
-  }
-
 }

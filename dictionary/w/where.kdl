@@ -1,29 +1,104 @@
 dictionary-entry headword="Where" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs. or Colloq."
-
+  
+  etymology "[See Whether.]"
+  
+  part-of-speech pos="pronoun or conjunction" {
+    
+    sense definition="Whether." {
+      
+      example sentence="""
+Men must enquire (this is mine assent),
+ Wher she be wise or sober or dronkelewe.
+""" {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="At or in what place; hence, in what situation, position, or circumstances; – used interrogatively." {
+      
+      example sentence="God called unto Adam, . . . Where art thou?" {
+        citation source="Gen. iii. 9."
+      }
+    }
+    
+    sense definition="At or in which place; at the place in which; hence, in the case or instance in which; – used relatively." {
+      
+      example sentence="She visited that place where first she was so happy." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="""
+Where I thought the remnant of mine age
+ Should have been cherished by her childlike duty.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Where one on his side fights, thousands will fly." {
+        citation source="Shak."
+      }
+      
+      example sentence="But where he rode one mile, the dwarf ran four." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To what or which place; hence, to what goal, result, or issue; whither; – used interrogatively and relatively; as, where are you going?" {
+      
+      example sentence="But where does this tend?" {
+        citation source="Goldsmith."
+      }
+      
+      example sentence="""
+Lodged in sunny cleft,
+ Where the gold breezes come not.
+""" {
+        citation source="Bryant."
+      }
+      
+      example sentence="The star . . . stood over where the young child was." {
+        citation source="Matt. ii. 9."
+      }
+      
+      example sentence="The Son of man hath not where to lay his head." {
+        citation source="Matt. viii. 20."
+      }
+      
+      example sentence="Within about twenty paces of where we were." {
+        citation source="Goldsmith."
+      }
+      
+      example sentence="Where did the minstrels come from?" {
+        citation source="Dickens."
+      }
+      
+      label type="domain" value="Naut."
+    }
+  }
+  
+  part-of-speech pos="conjunction" {
+    
+    sense definition="Whereas." {
+      
+      example sentence="""
+And flight and die is death destroying death;
+ Where fearing dying pays death servile breath.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="At or in what place; hence, in what situation, position, or circumstances; -- used interrogatively. God called unto Adam, . . . Where art thou? --Gen. iii. 9. Note: See the Note under , pron., 1" {
-      cross-reference type="related term" target="What"
+    
+    sense definition="Place; situation." {
+      
+      example sentence="Finding the nymph asleep in secret where." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="At or in which place; at the place in which; hence, in the case or instance in which; -- used relatively. She visited that place where first she was so happy. --Sir P. Sidney. Where I thought the remnant of mine age Should have been cherished by her childlike duty. --Shak. Where one on his side fights, thousands will fly. --Shak. But where he rode one mile, the dwarf ran four. --Sir W. Scott" {
-    }
-
-    sense definition="To what or which place; hence, to what goal, result, or issue; whither; -- used interrogatively and relatively; as, where are you going? But where does this tend? --Goldsmith. Lodged in sunny cleft, Where the gold breezes come not. --Bryant. Note: Where is often used pronominally with or without a preposition, in elliptical sentences for a place in which, the place in which, or what place. The star . . . stood over where the young child was. --Matt. ii. 9. The Son of man hath not where to lay his head. --Matt. viii" {
-    }
-
-    sense definition="Within about twenty paces of where we were. --Goldsmith. Where did the minstrels come from? --Dickens. Note: Where is much used in composition with preposition, and then is equivalent to a pronoun. Cf" {
-      cross-reference type="related term" target="Whereat"
-    }
-
   }
-
-  phrase key="Whereby" {
-    definition "etc"
-  }
-
-  phrase key="Where away" {
-    definition "in what direction; as, where away is the land? Syn: See . Where \\Where\\, conj. Whereas. And flight and die is death destroying death; Where fearing dying pays death servile breath. --Shak"
-  }
-
 }

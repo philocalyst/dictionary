@@ -1,18 +1,40 @@
 dictionary-entry headword="Were" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Were , v. t. & i. To wear. See 3d . --Chaucer. Were \\Were\\, n. A weir. See . [Obs.] --Chaucer. Sir P. Sidney. Were \\Were\\, v. t. [AS. werian.] To guard; to protect. [Obs.] --Chaucer. Were \\Were\\ (w[~e]r; 277). [AS. w[=ae]re (thou) wast, w[=ae]ron (we, you, they) were, w[=ae]re imp. subj. See .] The imperfect indicative plural, and imperfect subjunctive singular and plural, of the verb be. See . Were \\Were\\ (w[=e]r), n. [AS. wer; akin to OS. & OHG. wer, Goth. wa['i]r, L. vir, Skr. v[=i]ra. Cf. , and" {
-      cross-reference type="related term" target="Wear"
-      cross-reference type="related term" target="Weir"
-      cross-reference type="related term" target="Was"
-      cross-reference type="related term" target="Weregild"
+  
+  etymology "[AS. werian.]"
+  pronunciation respelling="(wẽr; 277)" language="en" script="Latn"
+  pronunciation respelling="(wēr)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To wear. See 3d Wear." {
     }
-
   }
-
-  phrase key="Werewolf" {
-    definition "A man"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A weir. See Weir." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To guard; to protect." {
+    }
+    
+    sense definition="The imperfect indicative plural, and imperfect subjunctive singular and plural, of the verb be. See Be." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A man." {
+    }
+    
+    sense definition="A fine for slaying a man; the money value set upon a man’s life; weregild." {
+      
+      example sentence="Every man was valued at a certain sum, which was called his were." {
+        citation source="Bosworth."
+      }
+    }
+  }
 }

@@ -1,24 +1,23 @@
 dictionary-entry headword="Caveat" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ca\"ve*at" region="General American"
-
-  etymology "L. caved let him beware, pres. subj. of cavere to be on one's guard to, beware."
-
-  part-of-speech pos="adjective" {
-    sense definition="A notice given by an interested party to some officer not to do a certain act until the party is heard in opposition; as, a caveat entered in a probate court to stop the proving of a will or the taking out of letters of administration, etc. --Bouvier" {
+  
+  etymology "[L. caved let him beware, pres. subj. of cavere to be on one’s guard to, beware.]"
+  pronunciation respelling="Ca′ve-at" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A notice given by an interested party to some officer not to do a certain act until the party is heard in opposition; as, a caveat entered in a probate court to stop the proving of a will or the taking out of letters of administration, etc." {
+    }
+    
+    sense definition="A description of some invention, designed to be patented, lodged in the patent office before the patent right is applied for, and operating as a bar to the issue of letters patent to any other person, respecting the same invention." {
+    }
+    
+    sense definition="Intimation of caution; warning; protest." {
+      
+      example sentence="We think it right to enter our caveat against a conclusion." {
+        citation source="Jeffrey."
+      }
+      
       label type="domain" value="Law"
     }
-
-    sense definition="A description of some invention, designed to be patented, lodged in the patent office before the patent right is applied for, and operating as a bar to the issue of letters patent to any other person, respecting the same invention. Note: A caveat is operative for one year only, but may be renewed" {
-      label type="domain" value="U. S. Patent Laws"
-    }
-
-    sense definition="Intimation of caution; warning; protest. We think it right to enter our caveat against a conclusion. --Jeffrey" {
-    }
-
   }
-
-  phrase key="Caveat emptor" {
-    definition "let the purchaser beware, i. e., let him examine the article he is buying, and act on his own judgment"
-  }
-
 }

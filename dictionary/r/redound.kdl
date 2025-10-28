@@ -1,18 +1,55 @@
 dictionary-entry headword="Redound" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*dound\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Redound (r?*dound\"), v. i. [imp. & p. p" {
+  
+  etymology "[F. redonder, L. redundare; pref. red-, re-, re- + undare to rise in waves or surges, fr. unda a wave. See Undulate, and cf. Redundant.]"
+  pronunciation respelling="(r?-dound′)" language="en" script="Latn"
+  pronunciation respelling="Re-dound′ " language="en" script="Latn"
+  pronunciation respelling="Re-dound′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To roll back, as a wave or flood; to be sent or driven back; to flow back, as a consequence or effect; to conduce; to contribute; to result." {
+      
+      example sentence="""
+The evil, soon
+ Driven back, redounded as a flood on those
+ From whom it sprung.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The honor done to our religion ultimately redounds to God, the author of it." {
+        citation source="Rogers."
+      }
+      
+      example sentence="both . . . will devour great quantities of paper, there will no small use redound from them to that manufacture." {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="To be in excess; to remain over and above; to be redundant; to overflow." {
+      
+      example sentence="""
+For every dram of honey therein found,
+ A pound of gall doth over it redound.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Redounded" {
-    definition "p. pr. & vb. n. .] [F. redonder, L. redundare; pref. red-, re-, re- + undare to rise in waves or surges, fr. unda a wave. See , and cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The coming back, as of consequence or effect; result; return; requital." {
+      
+      example sentence="""
+We give you welcome; not without redound
+ Of use and glory to yourselves ye come.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="Rebound; reverberation." {
+    }
   }
-
-  phrase key="Redundant" {
-    definition "To roll back, as a wave or flood; to be sent or driven back; to flow back, as a consequence or effect; to conduce; to contribute; to result. The evil, soon Driven back, redounded as a flood on those From whom it sprung. --Milton. The honor done to our religion ultimately redounds to God, the author of it. --Rogers. both . . . will devour great quantities of paper, there will no small use redound from them to that manufacture. --Addison"
-  }
-
 }

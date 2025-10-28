@@ -1,22 +1,43 @@
 dictionary-entry headword="Quash" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OF. quasser, F. casser, fr. L. quassare to shake, shatter, shiver, v. intens. fr. quatere, quassum, to shake, shatter. Cf. {Concussion}, {Discuss}, {Rescue}, and also {Quash} to annul."
-
+  
+  etymology "[OF. quasser, F. casser, fr. L. cassare to annihilate, annul, fr. cassus empty, vain, of uncertain origin. The word has been confused with L. quassare to shake, F. casser to break, which is probably of different origin. Cf. Cashier, transitive verb]"
+  
   part-of-speech pos="noun" {
-    sense definition="To beat down, or beat in pieces; to dash forcibly; to crush. The whales Against sharp rocks, like reeling vessels, quashed, Though huge as mountains, are in pieces dashed. --Waller" {
+    
+    sense definition="Same as Squash." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To crush; to subdue; to suppress or extinguish summarily and completely; as, to quash a rebellion. Contrition is apt to quash or allay all worldly grief. --Barrow. Quash \\Quash\\, n. Same as . Quash \\Quash\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Squash"
-      cross-reference type="related term" target="Quashed"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To abate, annul, overthrow, or make void; as, to quash an indictment." {
     }
-
   }
-
-  phrase key="Quashing" {
-    definition "] To abate, annul, overthrow, or make void; as, to quash an indictment. --Blackstone. Quash \\Quash\\, v. i. To be shaken, or dashed about, with noise"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To beat down, or beat in pieces; to dash forcibly; to crush." {
+      
+      example sentence="""
+The whales
+ Against sharp rocks, like reeling vessels, quashed,
+ Though huge as mountains, are in pieces dashed.
+""" {
+        citation source="Waller."
+      }
+    }
+    
+    sense definition="To crush; to subdue; to suppress or extinguish summarily and completely; as, to quash a rebellion." {
+      
+      example sentence="Contrition is apt to quash or allay all worldly grief." {
+        citation source="Barrow."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be shaken, or dashed about, with noise." {
+    }
+  }
 }

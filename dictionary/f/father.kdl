@@ -1,79 +1,122 @@
 dictionary-entry headword="Father" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fa\"ther" region="General American"
-
-  etymology "OE. fader, AS. f[ae"
-
+  
+  etymology "[OE. fader, AS. fæder; akin to OS. fadar, D. vader, OHG. fatar, G. vater, Icel. faðir Sw. & Dan. fader, OIr. athir, L. pater, Gr. πατήρ, Skr. pitr, perh. fr. Skr. pā protect. √75, 247. Cf. Papa, Paternal, Patriot, Potential, Pablum.]"
+  pronunciation respelling="(fä′thẽr)" language="en" script="Latn"
+  pronunciation respelling="Fa′ther " language="en" script="Latn"
+  pronunciation respelling="Fa′ther" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Father , n. der; akin to OS. fadar, D. vader, OHG. fatar, G. vater, Icel. Fa?ir Sw. & Dan. fader, OIr. athir, L. pater, Gr. ?????, Skr. pitr, perh. fr. Skr. p[=a] protect. ???,???. Cf" {
-      cross-reference type="related term" target="Papa"
-      cross-reference type="related term" target="Paternal"
+    
+    sense definition="One who has begotten a child, whether son or daughter; a generator; a male parent." {
+      
+      example sentence="A wise son maketh a glad father." {
+        citation source="Prov. x. 1."
+      }
     }
-
+    
+    sense definition="A male ancestor more remote than a parent; a progenitor; especially, a first ancestor; a founder of a race or family; – in the plural, fathers, ancestors." {
+      
+      example sentence="David slept with his fathers." {
+        citation source="1 Kings ii. 10."
+      }
+      
+      example sentence="Abraham, who is the father of us all." {
+        citation source="Rom. iv. 16."
+      }
+    }
+    
+    sense definition="One who performs the offices of a parent by maintenance, affetionate care, counsel, or protection." {
+      
+      example sentence="I was a father to the poor." {
+        citation source="Job xxix. 16."
+      }
+      
+      example sentence="He hath made me a father to Pharaoh, and lord of all his house." {
+        citation source="Gen. xiv. 8."
+      }
+    }
+    
+    sense definition="A respectful mode of address to an old man." {
+      
+      example sentence="And Joash the king of Israel came down unto him [Elisha], . . . and said, O my father, my father!" {
+        citation source="2 Kings xiii. 14."
+      }
+    }
+    
+    sense definition="A senator of ancient Rome." {
+    }
+    
+    sense definition="A dignitary of the church, a superior of a convent, a confessor (called also father confessor), or a priest; also, the eldest member of a profession, or of a legislative assembly, etc." {
+      
+      example sentence="Bless you, good father friar !" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="One of the chief ecclesiastical authorities of the first centuries after Christ; – often spoken of collectively as the Fathers; as, the Latin, Greek, or apostolic Fathers." {
+    }
+    
+    sense definition="One who, or that which, gives origin; an originator; a producer, author, or contriver; the first to practice any art, profession, or occupation; a distinguished example or teacher." {
+      
+      example sentence="The father of all such as handle the harp and organ." {
+        citation source="Gen. iv. 21."
+      }
+      
+      example sentence="Might be the father, Harry, to that thought." {
+        citation source="Shak."
+      }
+      
+      example sentence="The father of good news." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The Supreme Being and Creator; God; in theology, the first person in the Trinity." {
+      
+      example sentence="Our Father, which art in heaven." {
+        citation source="Matt. vi. 9."
+      }
+      
+      example sentence="""
+Now had the almighty Father from above . . . 
+ Bent down his eye.
+""" {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="R. C. Ch."
+      
+      label type="domain" value="R. C. Ch."
+    }
   }
-
-  phrase key="Patriot" {
-    definition "One who has begotten a child, whether son or daughter; a generator; a male parent. A wise son maketh a glad father. --Prov. x. 1"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make one’s self the father of; to beget." {
+      
+      example sentence="Cowards father cowards, and base things sire base." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To take as one's own child; to adopt; hence, to assume as one's own work; to acknowledge one's self author of or responsible for (a statement, policy, etc.)." {
+      
+      example sentence="""
+Men of wit
+ Often fathered what he writ.
+""" {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To provide with a father." {
+      
+      example sentence="""
+Think you I am no stronger than my sex,
+ Being so fathered and so husbanded ?
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Adoptive father" {
-    definition "one who adopts the child of another, treating it as his own"
-  }
-
-  phrase key="Apostolic father" {
-    definition "See under"
-  }
-
-  phrase key="Apostolic" {
-    definition "etc"
-  }
-
-  phrase key="Father in God" {
-    definition "a title given to bishops"
-  }
-
-  phrase key="Father of lies" {
-    definition "the Devil"
-  }
-
-  phrase key="Father of the bar" {
-    definition "the oldest practitioner at the bar"
-  }
-
-  phrase key="Fathers of the city" {
-    definition "the aldermen"
-  }
-
-  phrase key="Father of the Faithful" {
-    definition "Abraham. --Rom. iv. --Gal. iii. 6-9. (b) Mohammed, or one of the sultans, his successors"
-  }
-
-  phrase key="Father of the house" {
-    definition "the member of a legislative body who has had the longest continuous service"
-  }
-
-  phrase key="Most Reverend Father in God" {
-    definition "a title given to archbishops and metropolitans, as to the archbishops of Canterbury and York"
-  }
-
-  phrase key="Natural father" {
-    definition "the father of an illegitimate child"
-  }
-
-  phrase key="Putative father" {
-    definition "one who is presumed to be the father of an illegitimate child; the supposed father"
-  }
-
-  phrase key="Spiritual father" {
-    definition "A religious teacher or guide, esp. one instrumental in leading a soul to God. (b) A priest who hears confession in the sacrament of penance"
-  }
-
-  phrase key="The Holy Father" {
-    definition "To make one's self the father of; to beget. Cowards father cowards, and base things sire base. --Shak"
-  }
-
-  phrase key="To father on" {
-    definition "or , to ascribe to, or charge upon, as one's offspring or work; to put or lay upon as being responsible. --Barrow"
-    example "Nothing can be so uncouth or extravagant, which may not be fathered on some fetch of wit, or some caprice of humor."
-  }
-
 }

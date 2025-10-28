@@ -1,24 +1,124 @@
 dictionary-entry headword="Spur" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Sparrow}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A branch of a vein" {
-      label type="domain" value="Mining"
+  
+  etymology "[See Sparrow.]"
+  pronunciation respelling="(spûr)" language="en" script="Latn"
+  pronunciation respelling="(spûrd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sparrow." {
     }
-
-    sense definition="The track of an animal, as an otter; a spoor. Spur \\Spur\\, n. (Zo[\"o]l.) A sparrow. [Scot.] (b) A tern. [Prov. Eng.] Spur \\Spur\\, n. [OE. spure, AS. spura, spora; akin to D. spoor, G. sporn, OHG. sporo, Icel. spori, Dan. spore, Sw. sporre, and to AS. spor a trace, footstep, spyrian to trace, track, examine, and E. spurn. [root]171. Cf" {
-      cross-reference type="related term" target="Sparrow"
-      cross-reference type="related term" target="Spere"
+    
+    sense definition="A tern." {
     }
-
   }
-
-  phrase key="Spoor" {
-    definition "An implement secured to the heel, or above the heel, of a horseman, to urge the horse by its pressure. Modern spurs have a small wheel, or rowel, with short points. Spurs were the badge of knighthood. And on her feet a pair of spurs large. --Chaucer. Spur \\Spur\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An implement secured to the heel, or above the heel, of a horseman, to urge the horse by its pressure. Modern spurs have a small wheel, or rowel, with short points. Spurs were the badge of knighthood." {
+      
+      example sentence="And on her feet a pair of spurs large." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="That which goads to action; an incitement." {
+      
+      example sentence="""
+Fame is the spur that the clear spirit doth raise
+ (That last infirmity of noble mind)
+ To scorn delights and live laborious days.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Something that projects; a snag." {
+    }
+    
+    sense definition="One of the large or principal roots of a tree." {
+    }
+    
+    sense definition="Any stiff, sharp spine, as on the wings and legs of certain birds, on the legs of insects, etc.; especially, the spine on a cock’s leg." {
+    }
+    
+    sense definition="A mountain that shoots from any other mountain, or range of mountains, and extends to some distance in a lateral direction, or at right angles." {
+    }
+    
+    sense definition="A spiked iron worn by seamen upon the bottom of the boot, to enable them to stand upon the carcass of a whale, to strip off the blubber." {
+    }
+    
+    sense definition="A brace strengthening a post and some connected part, as a rafter or crossbeam; a strut." {
+    }
+    
+    sense definition="The short wooden buttress of a post." {
+    }
+    
+    sense definition="A projection from the round base of a column, occupying the angle of a square plinth upon which the base rests, or bringing the bottom bed of the base to a nearly square form. It is generally carved in leafage." {
+    }
+    
+    sense definition="Any projecting appendage of a flower looking like a spur." {
+    }
+    
+    sense definition="Ergotized rye or other grain." {
+    }
+    
+    sense definition="A wall that crosses a part of a rampart and joins to an inner wall." {
+    }
+    
+    sense definition="A piece of timber fixed on the bilge ways before launching, having the upper ends bolted to the vessel's side." {
+    }
+    
+    sense definition="A curved piece of timber serving as a half beam to support the deck where a whole beam can not be placed." {
+    }
+    
+    sense definition="A branch of a vein." {
+    }
+    
+    sense definition="The track of an animal, as an otter; a spoor." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Mach."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Spurring" {
-    definition "To prick with spurs; to incite to a more hasty pace; to urge or goad; as, to spur a horse"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To prick with spurs; to incite to a more hasty pace; to urge or goad; as, to spur a horse." {
+    }
+    
+    sense definition="To urge or encourage to action, or to a more vigorous pursuit of an object; to incite; to stimulate; to instigate; to impel; to drive." {
+      
+      example sentence="Love will not be spurred to what it loathes." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To put spurs on; as, a spurred boot." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To spur on one's horse; to travel with great expedition; to hasten; hence, to press forward in any pursuit." {
+      
+      example sentence="""
+The Parthians shall be there,
+ And, spurring from the fight, confess their fear.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="The roads leading to the capital were covered with multitudes of yeomen, spurring hard to Westminster." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Some bold men, . . . by spurring on, refine themselves." {
+        citation source="Grew."
+      }
+    }
+  }
 }

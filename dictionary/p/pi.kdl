@@ -1,24 +1,27 @@
 dictionary-entry headword="Pi" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imac"
-
-  part-of-speech pos="adjective" {
-    sense definition="A Greek letter ([Pi], [pi]) corresponding to the Roman letter" {
+  
+  etymology "[See Pica, Pie magpie, service-book.]"
+  pronunciation respelling="(pī)" language="en" script="Latn"
+  pronunciation respelling="(pī)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mass of type confusedly mixed or unsorted." {
     }
-
-    sense definition="Specif.: The letter [Pi], [pi], as used to denote the number or quotient approximately expressing the ratio of the circumference of a circle to its diameter; also, the quotient or the ratio itself. The value of the quotient pi, to eight decimal places, is 3.14159265. The quotient pi cannot be expressed as a root of an algebraic equation; and from this fact follows the impossibility of the quadrature of the circle by purely algebraic processes, or by the aid of a ruler and compass. Pi \\Pi\\, n. [See , magpie, service-book.] A mass of type confusedly mixed or unsorted. [Written also" {
-      label type="domain" value="Math"
-      cross-reference type="related term" target="Pica"
-      cross-reference type="related term" target="Pie"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A Greek letter (Π, π) corresponding to the Roman letter P." {
     }
-
+    
+    sense definition="The letter π, Π, as used to denote the number or quotient approximately expressing the ratio of the circumference of a circle to its diameter; also, the quotient or the ratio itself. The value of the quotient pi, to twenty decimal places, is 3.14159265358979323846 (see note). The number pi is an irrational number, i.e. it cannot be expressed as the quotient of two integers. It is also a transcendental number, i.e. it cannot be expressed as a root of an algebraic equation with a finite number of terms; and from this fact follows the impossibility of the quadrature of the circle by purely algebraic processes, or by the aid of a ruler and compass." {
+    }
   }
-
-  phrase key="pie" {
-    definition "] Pi \\Pi\\, v. t. To put into a mixed and disordered condition, as type; to mix and disarrange the type of; as, to pi a form. [Written also"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put into a mixed and disordered condition, as type; to mix and disarrange the type of; as, to pi a form." {
+    }
   }
-
-  phrase key="pie" {
-    definition "]"
-  }
-
 }

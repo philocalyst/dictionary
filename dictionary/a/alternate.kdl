@@ -1,38 +1,74 @@
 dictionary-entry headword="Alternate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al*ter\"nate" region="General American"
-
-  etymology "L. alternatus, p. p. of alternate, fr. alternus. See {Altern}, {Alter}."
-
-  part-of-speech pos="noun" {
-    sense definition="Being or succeeding by turns; one following the other in succession of time or place; by turns first one and then the other; hence, reciprocal. And bid alternate passions fall and rise. --Pope" {
-    }
-
-    sense definition="Distributed, as leaves, singly at different heights of the stem, and at equal intervals as respects angular divergence. --Gray" {
-      label type="domain" value="Botany"
-    }
-
-  }
-
+  
+  etymology "[L. alternatus, p. p. of alternate, fr. alternus. See Altern, Alter.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Al-ter′nate " language="en" script="Latn"
+  pronunciation respelling="Al-ter′nate " language="en" script="Latn"
+  pronunciation respelling="Al′ter-nate " language="en" script="Latn"
+  pronunciation respelling="Al′ter-nate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Designating the members in a series, which regularly intervene between the members of another series, as the odd or even numbers of the numerals; every other; every second; as, the alternate members 1, 3, 5, 7, etc.; read every alternate line" {
+    
+    sense definition="Being or succeeding by turns; one following the other in succession of time or place; by turns first one and then the other; hence, reciprocal." {
+      
+      example sentence="And bid alternate passions fall and rise." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Designating the members in a series, which regularly intervene between the members of another series, as the odd or even numbers of the numerals; every other; every second; as, the alternate members 1, 3, 5, 7, etc. ; read every alternate line." {
+    }
+    
+    sense definition="Distributed, as leaves, singly at different heights of the stem, and at equal intervals as respects angular divergence." {
+      
+      label type="domain" value="Geom."
+      
+      label type="domain" value="Biol."
+    }
   }
-
-  phrase key="Alternate alligation" {
-    definition "See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which alternates with something else; vicissitude." {
+      
+      example sentence="Grateful alternates of substantial." {
+        citation source="Prior."
+      }
+    }
+    
+    sense definition="A substitute; one designated to take the place of another, if necessary, in performing some duty." {
+    }
+    
+    sense definition="A proportion derived from another proportion by interchanging the means." {
+    }
   }
-
-  phrase key="Alternate angles" {
-    definition "the internal and angles made by two lines with a third, on opposite sides of it. It the parallels AB, CD, are cut by the line EF, the angles AGH, GHD, as also the angles BGH and GHC, are called alternate angles"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To perform by turns, or in succession; to cause to succeed by turns; to interchange regularly." {
+      
+      example sentence="The most high God, in all things appertaining unto this life, for sundry wise ends alternates the disposition of good and evil." {
+        citation source="Grew."
+      }
+    }
   }
-
-  phrase key="Alternate generation" {
-    definition "That which alternates with something else; vicissitude. Grateful alternates of substantial. --Prior"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To happen, succeed, or act by turns; to follow reciprocally in place or time; – followed by with; as, the flood and ebb tides alternate with each other." {
+      
+      example sentence="Rage, shame, and grief alternate in his breast." {
+        citation source="J. Philips."
+      }
+      
+      example sentence="Different species alternating with each other." {
+        citation source="Kirwan."
+      }
+    }
+    
+    sense definition="To vary by turns; as, the land alternates between rocky hills and sandy plains." {
+    }
   }
-
-  phrase key="Alternated" {
-    definition "To happen, succeed, or act by turns; to follow reciprocally in place or time; -- followed by with; as, the flood and ebb tides alternate with each other. Rage, shame, and grief alternate in his breast. --J. Philips. Different species alternating with each other. --Kirwan"
-  }
-
 }

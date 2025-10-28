@@ -1,33 +1,41 @@
 dictionary-entry headword="Revel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rev\"el" region="General American"
-
-  etymology "imp. & p. p. {Reveled}or {Revelled}; p. pr. & vb. n. {Reveling} or {Revelling}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To feast in a riotous manner; to carouse; to act the bacchanalian; to make merry. --Shak" {
+  
+  etymology "[OF. revel rebellion, disorder, feast, sport. See Revel, intransitive verb]"
+  pronunciation respelling="Rev′el" language="en" script="Latn"
+  pronunciation respelling="Rev′el" language="en" script="Latn"
+  pronunciation respelling="Rev′el" language="en" script="Latn"
+  pronunciation respelling="Re-vel′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="See Reveal." {
     }
-
-    sense definition="A revealing; a disclosure" {
-    }
-
-    sense definition="The side of an opening for a window, doorway, or the like, between the door frame or window frame and the outer surface of the wall; or, where the opening is not filled with a door, etc., the whole thickness of the wall; the jamb. [Written also .]" {
-      label type="domain" value="Arch"
-      cross-reference type="related term" target="revel"
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To move playfully; to indulge without restraint. --Shak. Revel \\Re*vel\"\\, v. t. [L. revellere; re- + vellere to pluck, pull.] To draw back; to retract. [Obs.] --Harvey. Revel \\Rev\"el\\, n. See . [R.] Revel \\Rev\"el\\, n. [OF. revel rebellion, disorder, feast, sport. See , v. i.] A feast with loose and noisy jollity; riotous festivity or merrymaking; a carousal. This day in mirth and revel to dispend. --Chaucer. Some men ruin . . . their bodies by incessant revels. --Rambler" {
-      example "Where joy most revels."
-      cross-reference type="related term" target="Reveal"
-      cross-reference type="related term" target="Revel"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A feast with loose and noisy jollity; riotous festivity or merrymaking; a carousal." {
+      
+      example sentence="This day in mirth and revel to dispend."
+      
+      example sentence="Some men ruin . . . their bodies by incessant revels." {
+        citation source="Rambler."
+      }
     }
-
   }
-
-  phrase key="Master of the revels" {
-    definition "Same as , under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To feast in a riotous manner; to carouse; to act the bacchanalian; to make merry." {
+    }
+    
+    sense definition="To move playfully; to indulge without restraint." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To draw back; to retract." {
+    }
+  }
 }

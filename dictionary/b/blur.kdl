@@ -1,13 +1,57 @@
 dictionary-entry headword="Blur" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Blur , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Blurred"
+  
+  etymology "[Prob. of same origin as blear. See Blear.]"
+  pronunciation respelling="(blûr)" language="en" script="Latn"
+  pronunciation respelling="(blûrd)" language="en" script="Latn"
+  pronunciation respelling="(blûr)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To render obscure by making the form or outline of confused and uncertain, as by soiling; to smear; to make indistinct and confused; as, to blur manuscript by handling it while damp; to blur the impression of a woodcut by an excess of ink." {
+      
+      example sentence="""
+But time hath nothing blurred those lines of favor
+ Which then he wore.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To cause imperfection of vision in; to dim; to darken." {
+      
+      example sentence="Her eyes are blurred with the lightning’s glare." {
+        citation source="J. R. Drake."
+      }
+    }
+    
+    sense definition="To sully; to stain; to blemish, as reputation." {
+      
+      example sentence="""
+Sarcasms may eclipse thine own,
+ But can not blur my lost renown.
+""" {
+        citation source="Hudibras."
+      }
+    }
   }
-
-  phrase key="Blurring" {
-    definition "To render obscure by making the form or outline of confused and uncertain, as by soiling; to smear; to make indistinct and confused; as, to blur manuscript by handling it while damp; to blur the impression of a woodcut by an excess of ink. But time hath nothing blurred those lines of favor Which then he wore. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which obscures without effacing; a stain; a blot, as upon paper or other substance." {
+      
+      example sentence="As for those who cleanse blurs with blotted fingers, they make it worse." {
+        citation source="Fuller."
+      }
+    }
+    
+    sense definition="A dim, confused appearance; indistinctness of vision; as, to see things with a blur; it was all blur." {
+    }
+    
+    sense definition="A moral stain or blot." {
+      
+      example sentence="Lest she . . . will with her railing set a great blur on mine honesty and good name." {
+        citation source="Udall."
+      }
+    }
   }
-
 }

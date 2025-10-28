@@ -1,23 +1,64 @@
 dictionary-entry headword="Vie" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Vied}; p. pr. & vb. n. {Vying}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To stake a sum upon a hand of cards, as in the old game of gleek. See . [Obs.]" {
-      cross-reference type="related term" target="Revie"
+  
+  etymology "[OE. vien, shortened fr. envien, OF. envier to invite, to challenge, a word used in gambling, L. invitare to invite; of uncertain origin. Cf. Invite, Envie.]"
+  pronunciation respelling="(vī)" language="en" script="Latn"
+  pronunciation respelling="(vīd)" language="en" script="Latn"
+  pronunciation respelling="(vī′ĭng)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stake a sum upon a hand of cards, as in the old game of gleek. See Revie." {
     }
-
-    sense definition="To strive for superiority; to contend; to use emulous effort, as in a race, contest, or competition. In a trading nation, the younger sons may be placed in such a way of life as . . . to vie with the best of their family. --Addison. While Waterloo with Cann[ae]'s carnage vies. --Byron. Vie \\Vie\\, v. t" {
+    
+    sense definition="To strive for superiority; to contend; to use emulous effort, as in a race, contest, or competition." {
+      
+      example sentence="In a trading nation, the younger sons may be placed in such a way of life as . . . to vie with the best of their family." {
+        citation source="Addison."
+      }
+      
+      example sentence="While Waterloo with Cannae’s carnage vies." {
+        citation source="Byron."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To stake; to wager." {
+    }
+    
+    sense definition="To do or produce in emulation, competition, or rivalry; to put in competition; to bandy." {
+      
+      example sentence="""
+She hung about my neck; and kiss on kiss
+ She vied so fast.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Nor was he set over us to vie wisdom with his Parliament, but to be guided by them." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+And vying malice with my gentleness,
+ Pick quarrels with their only happiness.
+""" {
+        citation source="Herbert."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To stake; to wager. [Obs.] --B. Jonson" {
+    
+    sense definition="A contest for superiority; competition; rivalry; strife; also, a challenge; a wager." {
+      
+      example sentence="""
+We 'll all to church together instantly,
+ And then a vie for boys.
+""" {
+        citation source="J. Fletcher."
+      }
     }
-
-    sense definition="To do or produce in emulation, competition, or rivalry; to put in competition; to bandy. [Obs.] She hung about my neck; and kiss on kiss She vied so fast. --Shak. Nor was he set over us to vie wisdom with his Parliament, but to be guided by them. --Milton. And vying malice with my gentleness, Pick quarrels with their only happiness. --Herbert. Vie \\Vie\\, n. A contest for superiority; competition; rivalry; strife; also, a challenge; a wager. [Obs.] We 'll all to church together instantly, And then a vie for boys. --J. Fletcher" {
-    }
-
   }
-
 }

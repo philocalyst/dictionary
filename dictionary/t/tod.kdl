@@ -1,22 +1,31 @@
 dictionary-entry headword="Tod" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A bush; a thick shrub; a bushy clump. [R.] --Spenser. The ivy tod is heavy with snow. --Coleridge" {
-      example "An ivy todde."
-    }
-
-    sense definition="A fox; -- probably so named from its bushy tail. The wolf, the tod, the brock. --B. Jonson" {
-    }
-
-  }
-
+  
+  etymology "[Akin to D. todde a rag, G. zotte shag, rag, a tuft of hair, Icel. toddi a piece of a thing, a tod of wool.]"
+  pronunciation respelling="(tŏd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An old weight used in weighing wool, being usually twenty-eight pounds" {
+    
+    sense definition="A bush; a thick shrub; a bushy clump." {
+      
+      example sentence="The ivy tod is heavy with snow." {
+        citation source="Coleridge."
+      }
     }
-
+    
+    sense definition="An old weight used in weighing wool, being usually twenty-eight pounds." {
+    }
+    
+    sense definition="A fox; – probably so named from its bushy tail." {
+      
+      example sentence="The wolf, the tod, the brock." {
+        citation source="B. Jonson."
+      }
+    }
   }
-
-  phrase key="Tod stove" {
-    definition "a close stove adapted for burning small round wood, twigs, etc. --Knight. Tod \\Tod\\, v. t. & i. To weigh; to yield in tods. [Obs.]"
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To weigh; to yield in tods." {
+    }
   }
-
 }

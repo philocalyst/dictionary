@@ -1,21 +1,42 @@
 dictionary-entry headword="Sometime" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Some\"time`" region="General American"
-
+  pronunciation respelling="(sŭm′tīmˊ)" language="en" script="Latn"
+  pronunciation respelling="Some′timeˊ" language="en" script="Latn"
+  pronunciation respelling="Some′timeˊ " language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="At a past time indefinitely referred to; once; formerly." {
+      
+      example sentence="Did they not sometime cry “All hail” to me?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="At a time undefined; once in a while; now and then; sometimes." {
+      
+      example sentence="""
+Sometime we see a cloud that’s dragonish,
+ A vapor sometime like a bear or lion.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="At one time or other hereafter; as, I will do it sometime." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="At a past time indefinitely referred to; once; formerly. Did they not sometime cry to me? --Shak" {
-      example "All hail"
+    
+    sense definition="Having been formerly; former; late; whilom." {
+      
+      example sentence="Our sometime sister, now our queen." {
+        citation source="Shak."
+      }
+      
+      example sentence="Ion, our sometime darling, whom we prized." {
+        citation source="Talfourd."
+      }
     }
-
-    sense definition="At a time undefined; once in a while; now and then; sometimes. Sometime we see a cloud that's dragonish, A vapor sometime like a bear or lion. --Shak" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="At one time or other hereafter; as, I will do it sometime. --Chaucer. Sometime \\Some\"time`\\, a. Having been formerly; former; late; whilom. Our sometime sister, now our queen. --Shak. Ion, our sometime darling, whom we prized. --Talfourd" {
-      example "Sometime he reckon shall."
-    }
-
-  }
-
 }

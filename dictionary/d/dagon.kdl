@@ -1,11 +1,31 @@
 dictionary-entry headword="Dagon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Da\"gon" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Dagon (d\"g[o^]n), [Heb. D[=a]gon, fr. dag a fish: cf. Gr. Dagw`n.] The national god of the Philistines, represented with the face and hands and upper part of a man, and the tail of a fish. --W. Smith. This day a solemn feast the people hold To Dagon, their sea idol. --Milton. They brought it into the house of Dagon. --1 Sam. v. 2. Dagon \\Dag\"on\\ (d[a^]g\"[o^]n), n. [See a loose end.] A slip or piece. [Obs.] --Chaucer" {
-      cross-reference type="related term" target="Dag"
+  
+  etymology "[Heb. Dāgon, fr. dag a fish: cf. Gr. Δαγών.]"
+  pronunciation respelling="(dā′gŏn)" language="en" script="Latn"
+  pronunciation respelling="(dăg′ŏn)" language="en" script="Latn"
+  pronunciation respelling="Da′gon " language="en" script="Latn"
+  pronunciation respelling="Dag′on " language="en" script="Latn"
+  
+  part-of-speech pos="unknown" {
+    
+    sense definition="The national god of the Philistines, represented with the face and hands and upper part of a man, and the tail of a fish." {
+      
+      example sentence="""
+This day a solemn feast the people hold
+ To Dagon, their sea idol.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="They brought it into the house of Dagon." {
+        citation source="1 Sam. v. 2."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A slip or piece." {
+    }
+  }
 }

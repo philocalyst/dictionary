@@ -1,18 +1,25 @@
 dictionary-entry headword="Auction" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Auc\"tion" region="General American"
-
+  
+  etymology "[L. auctio an increasing, a public sale, where the price was called out, and the article to be sold was adjudged to the last increaser of the price, or the highest bidder, fr. L. augere, auctum, to increase. See Augment.]"
+  pronunciation respelling="Auc′tion" language="en" script="Latn"
+  pronunciation respelling="Auc′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Auction , n. [L. auctio an increasing, a public sale, where the price was called out, and the article to be sold was adjudged to the last increaser of the price, or the highest bidder, fr. L. augere, auctum, to increase. See" {
+    
+    sense definition="A public sale of property to the highest bidder, esp. by a person licensed and authorized for the purpose; a vendue." {
     }
-
+    
+    sense definition="The things sold by auction or put up to auction." {
+      
+      example sentence="Ask you why Phryne the whole auction buys ?" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Augment" {
-    definition "A public sale of property to the highest bidder, esp. by a person licensed and authorized for the purpose; a vendue"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To sell by auction." {
+    }
   }
-
-  phrase key="Dutch auction" {
-    definition "the public offer of property at a price beyond its value, then gradually lowering the price, till some one accepts it as purchaser. --P. Cyc. Auction \\Auc\"tion\\, v. t. To sell by auction"
-  }
-
 }

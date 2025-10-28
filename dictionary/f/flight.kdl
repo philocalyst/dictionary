@@ -1,14 +1,76 @@
 dictionary-entry headword="Flight" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imac"
-
+  
+  etymology "[AS. fliht, flyht, a flying, fr. fleógan to fly; cf. flyht a fleeing, fr. fleón to flee, G. flucht a fleeing, Sw. flykt, G. flug a flying, Sw. flygt, D. vlugt a fleeing or flying, Dan. flugt. √84. See Flee, Fly.]"
+  pronunciation respelling="(flīt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Flight (flt), n. [AS. fliht, flyht, a flying, fr. fle['o]gan to fly; cf. flyht a fleeing, fr. fle['o]n to flee, G. flucht a fleeing, Sw. flykt, G. flug a flying, Sw. flygt, D. vlugt a fleeing or flying, Dan. flugt. [root]84. See" {
+    
+    sense definition="The act of flying; a passing through the air by the help of wings; volitation; mode or style of flying." {
+      
+      example sentence="Like the night owl’s lazy flight." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The act of fleeing; the act of running away, to escape danger or expected evil; hasty departure." {
+      
+      example sentence="Pray ye that your flight be not in the winter." {
+        citation source="Matt. xxiv. 20."
+      }
+      
+      example sentence="Fain by flight to save themselves." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Lofty elevation and excursion; a mounting; a soaring; as, a flight of imagination, ambition, folly." {
+      
+      example sentence="""
+Could he have kept his spirit to that flight,
+ He had been happy.
+""" {
+        citation source="Byron."
+      }
+      
+      example sentence="His highest flights were indeed far below those of Taylor." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="A number of beings or things passing through the air together; especially, a flock of birds flying in company; the birds that fly or migrate together; the birds produced in one season; as, a flight of arrows." {
+      
+      example sentence="Swift flights of angels ministrant." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Like a flight of fowl
+ Scattered winds and tempestuous gusts.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A series of steps or stairs from one landing to another." {
+    }
+    
+    sense definition="A kind of arrow for the longbow; also, the sport of shooting with it. See Shaft." {
+      
+      example sentence="Challenged Cupid at the flight." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Not a flight drawn home
+ E'er made that haste that they have.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="The husk or glume of oats." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Flee" {
-    definition "The act or flying; a passing through the air by the help of wings; volitation; mode or style of flying. Like the night owl's lazy flight. --Shak"
-  }
-
 }

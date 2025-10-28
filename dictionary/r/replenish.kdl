@@ -1,14 +1,45 @@
 dictionary-entry headword="Replenish" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*plen\"ish" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Replenish (r?-pl?n\"?sh), v. t. [imp. & p. p" {
+  
+  etymology "[OE. replenissen, OF. replenir; L. pref. re- re- + plenus full. See Full, -ish, and cf. Replete.]"
+  pronunciation respelling="(r?-pl?n′?sh)" language="en" script="Latn"
+  pronunciation respelling="(-?sht)" language="en" script="Latn"
+  pronunciation respelling="Re-plen′ish " language="en" script="Latn"
+  pronunciation respelling="Re-plen′ish" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fill again after having been diminished or emptied; to stock anew; hence, to fill completely; to cause to abound." {
+      
+      example sentence="Multiply and replenish the earth." {
+        citation source="Gen. i. 28."
+      }
+      
+      example sentence="""
+The waters thus
+ With fish replenished, and the air with fowl.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To finish; to complete; to perfect." {
+      
+      example sentence="""
+We smothered
+ The most replenished sweet work of nature.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Replenished" {
-    definition "To fill again after having been diminished or emptied; to stock anew; hence, to fill completely; to cause to abound. Multiply and replenish the earth. --Gen. i. 28. The waters thus With fish replenished, and the air with fowl. --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To recover former fullness." {
+      
+      example sentence="The humors will not replenish so soon." {
+        citation source="Bacon."
+      }
+    }
   }
-
 }

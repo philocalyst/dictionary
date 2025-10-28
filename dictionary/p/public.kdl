@@ -1,55 +1,52 @@
 dictionary-entry headword="Public" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pub\"lic" region="General American"
-
-  etymology "Scot."
-
+  
+  etymology "[L. publicus, poblicus, fr. populus people: cf. F. public. See People.]"
+  pronunciation respelling="Pub′lic" language="en" script="Latn"
+  pronunciation respelling="Pub′lic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="The general body of mankind, or of a nation, state, or community; the people, indefinitely; as, the American public; also, a particular body or aggregation of people; as, an author's public. The public is more disposed to censure than to praise. --Addison" {
+    
+    sense definition="Of or pertaining to the people; belonging to the people; relating to, or affecting, a nation, state, or community; – opposed to private; as, the public treasury." {
+      
+      example sentence="""
+To the public good
+ Private respects must yield.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="He [Alexander Hamilton] touched the dead corpse of the public credit, and it sprung upon its feet." {
+        citation source="D. Webster."
+      }
     }
-
-    sense definition="A public house; an inn. --Sir W. Scott" {
+    
+    sense definition="Open to the knowledge or view of all; general; common; notorious; as, public report; public scandal." {
+      
+      example sentence="Joseph, . . . not willing to make her a public example, was minded to put her away privily." {
+        citation source="Matt. i. 19."
+      }
     }
-
+    
+    sense definition="Open to common or general use; as, a public road; a public house." {
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Eng. Universities"
+    }
   }
-
-  phrase key="In public" {
-    definition "Of or pertaining to the people; belonging to the people; relating to, or affecting, a nation, state, or community; -- opposed to ; as, the public treasury. To the public good Private respects must yield. --Milton. He [Alexander Hamilton] touched the dead corpse of the public credit, and it sprung upon its feet. --D. Webster"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The general body of mankind, or of a nation, state, or community; the people, indefinitely; as, the American public; also, a particular body or aggregation of people; as, an author’s public." {
+      
+      example sentence="The public is more disposed to censure than to praise." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="A public house; an inn." {
+    }
   }
-
-  phrase key="Public act" {
-    definition "or , an act or statute affecting matters of public concern. Of such statutes the courts take judicial notice"
-  }
-
-  phrase key="Public credit" {
-    definition "See under"
-  }
-
-  phrase key="Public funds" {
-    definition "See , 3"
-  }
-
-  phrase key="Public house" {
-    definition "an inn, or house of entertainment"
-  }
-
-  phrase key="Public law" {
-    definition "See , under . (b) A public act or statute"
-  }
-
-  phrase key="Public nuisance" {
-    definition "See under"
-  }
-
-  phrase key="Public orator" {
-    definition "See , 3"
-  }
-
-  phrase key="Public stores" {
-    definition "military and naval stores, equipments, etc"
-  }
-
-  phrase key="Public works" {
-    definition "all fixed works built by civil engineers for public use, as railways, docks, canals, etc.; but strictly, military and civil engineering works constructed at the public cost"
-  }
-
 }

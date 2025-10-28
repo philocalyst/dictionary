@@ -1,20 +1,25 @@
 dictionary-entry headword="Exigent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"i*gent" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Exigency; pressing necessity; decisive moment. Why do you cross me in this exigent? --Shak" {
-    }
-
-  }
-
+  
+  etymology "[L. exigens, -entis, p. pr. of exigere to drive out or forth, require, exact. See Exact.]"
+  pronunciation respelling="Exˊi-gent" language="en" script="Latn"
+  pronunciation respelling="Ex′i-gent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="(o. Eng. Law) The name of a writ in proceedings before outlawry. --Abbott. Exigent \\Ex`i*gent\\, a. [L. exigens, -entis, p. pr. of exigere to drive out or forth, require, exact. See .] Exacting or requiring immediate aid or action; pressing; critical. --Burke" {
-      example "At this exigent moment."
-      cross-reference type="related term" target="Exact"
+    
+    sense definition="Exacting or requiring immediate aid or action; pressing; critical." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Exigency; pressing necessity; decisive moment." {
+      
+      example sentence="Why do you cross me in this exigent?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The name of a writ in proceedings before outlawry." {
+    }
+  }
 }

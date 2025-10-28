@@ -1,49 +1,94 @@
 dictionary-entry headword="Thing" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Dan. thing, ting, Norw. ting, or Sw. ting."
-
-  part-of-speech pos="adjective" {
-    sense definition="Whatever exists, or is conceived to exist, as a separate entity, whether animate or inanimate; any separable or distinguishable object of thought. God made . . . every thing that creepeth upon the earth after his kind. --Gen. i. 25. He sent after this manner; ten asses laden with the good things of Egypt. --Gen. xiv" {
+  
+  etymology "[AS. þing a thing, cause, assembly, judicial assembly; akin to þingan to negotiate, þingian to reconcile, conciliate, D. ding a thing, OS. thing thing, assembly, judicial assembly, G. ding a thing, formerly also, an assembly, court, Icel. þing a thing, assembly, court, Sw. & Dan. ting; perhaps originally used of the transaction of or before a popular assembly, or the time appointed for such an assembly; cf. G. dingen to bargain, hire, MHG. dingen to hold court, speak before a court, negotiate, Goth. þeihs time, perhaps akin to L. tempus time. Cf. Hustings, and Temporal of time.]"
+  pronunciation respelling="(thĭng)" language="en" script="Latn"
+  pronunciation respelling="[In this sense pronounced tĭng.]" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Whatever exists, or is conceived to exist, as a separate entity, whether animate or inanimate; any separable or distinguishable object of thought." {
+      
+      example sentence="God made . . . every thing that creepeth upon the earth after his kind." {
+        citation source="Gen. i. 25."
+      }
+      
+      example sentence="He sent after this manner; ten asses laden with the good things of Egypt." {
+        citation source="Gen. xiv. 23."
+      }
+      
+      example sentence="A thing of beauty is a joy forever." {
+        citation source="Keats."
+      }
     }
-
-    sense definition="A thing of beauty is a joy forever. --Keats" {
+    
+    sense definition="An inanimate object, in distinction from a living being; any lifeless material." {
+      
+      example sentence="Ye meads and groves, unconscious things!" {
+        citation source="Cowper."
+      }
     }
-
-    sense definition="An inanimate object, in distinction from a living being; any lifeless material. Ye meads and groves, unconscious things! --Cowper" {
+    
+    sense definition="A transaction or occurrence; an event; a deed." {
+      
+      example sentence="[And Jacob said] All these things are against me." {
+        citation source="Gen. xlii. 36."
+      }
+      
+      example sentence="Which if ye tell me, I in like wise will tell you by what authority I do these things." {
+        citation source="Matt. xxi. 24."
+      }
     }
-
-    sense definition="A transaction or occurrence; an event; a deed. [And Jacob said] All these things are against me. --Gen. xlii" {
+    
+    sense definition="A portion or part; something." {
+      
+      example sentence="Wicked men who understand any thing of wisdom." {
+        citation source="Tillotson."
+      }
     }
-
-    sense definition="4. A portion or part; something. Wicked men who understand any thing of wisdom. --Tillotson" {
+    
+    sense definition="A diminutive or slighted object; any object viewed as merely existing; – often used in pity or contempt." {
+      
+      example sentence="See, sons, what things you are!" {
+        citation source="Shak."
+      }
+      
+      example sentence="The poor thing sighed, and . . . turned from me." {
+        citation source="Addison."
+      }
+      
+      example sentence="I’ll be this abject thing no more." {
+        citation source="Granville."
+      }
+      
+      example sentence="I have a thing in prose." {
+        citation source="Swift."
+      }
     }
-
-    sense definition="A diminutive or slighted object; any object viewed as merely existing; -- often used in pity or contempt. See, sons, what things you are! --Shak. The poor thing sighed, and . . . turned from me. --Addison. I'll be this abject thing no more. --Granville. I have a thing in prose. --Swift" {
+    
+    sense definition="Clothes; furniture; appurtenances; luggage; as, to pack or store one's things." {
+      
+      example sentence="And them she gave her moebles and her thing." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+In the garden [he] walketh to and fro,
+ And hath his things [*i. e.*, prayers, devotions] said full courteously.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Hearkening his minstrels their things play." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="pl. Clothes; furniture; appurtenances; luggage; as, to pack or store one's things. [Colloq.] Note: Formerly, the singular was sometimes used in a plural or collective sense. And them she gave her moebles and her thing. --Chaucer. Note: Thing was used in a very general sense in Old English, and is still heard colloquially where some more definite term would be used in careful composition. In the garden [he] walketh to and fro, And hath his things [i. e., prayers, devotions] said full courteously. --Chaucer. Hearkening his minstrels their things play. --Chaucer" {
+    
+    sense definition="Whatever may be possessed or owned; a property; – distinguished from person." {
     }
-
-    sense definition="Whatever may be possessed or owned; a property; -- distinguished from person" {
+    
+    sense definition="In Scandinavian countries, a legislative or judicial assembly." {
+      
       label type="domain" value="Law"
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Which if ye tell me, I in like wise will tell you by what authority I do these things. --Matt. xxi" {
-    }
-
-    sense definition="[In this sense pronounced t[i^]ng.] In Scandinavian countries, a legislative or judicial assembly. --Longfellow" {
-    }
-
-  }
-
-  phrase key="Things personal" {
-    definition "Same as , under"
-  }
-
-  phrase key="Things real" {
-    definition "Same as , under"
-  }
-
 }

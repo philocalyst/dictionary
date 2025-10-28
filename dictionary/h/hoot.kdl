@@ -1,27 +1,43 @@
 dictionary-entry headword="Hoot" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. hoten, houten, huten; cf. OSw. huta, Sw. huta ut to take one up sharply, fr. Sw. hut interj., begone! cf. also W. hwt off! off with it! away! hoot!]"
+  pronunciation respelling="(hoo͞t)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cry out or shout in contempt." {
+      
+      example sentence="Matrons and girls shall hoot at thee no more." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To make the peculiar cry of an owl." {
+      
+      example sentence="The clamorous owl that nightly hoots." {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To assail with contemptuous cries or shouts; to follow with derisive shouts." {
+      
+      example sentence="Partridge and his clan may hoot me for a cheat." {
+        citation source="Swift."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To cry out or shout in contempt. Matrons and girls shall hoot at thee no more. --Dryden" {
+    
+    sense definition="A derisive cry or shout." {
     }
-
-    sense definition="The cry of an owl" {
+    
+    sense definition="The cry of an owl." {
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To make the peculiar cry of an owl. The clamorous owl that nightly hoots. --Shak. Hoot \\Hoot\\, v. t. To assail with contemptuous cries or shouts; to follow with derisive shouts. Partridge and his clan may hoot me for a cheat. --Swift. Hoot \\Hoot\\, n" {
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A derisive cry or shout. --Glanvill" {
-    }
-
-  }
-
-  phrase key="Hoot owl" {
-    definition "the barred owl (). See"
-  }
-
 }

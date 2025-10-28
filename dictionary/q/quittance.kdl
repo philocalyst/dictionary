@@ -1,18 +1,26 @@
 dictionary-entry headword="Quittance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Quit\"tance" region="General American"
-
-  etymology "OE. quitaunce, OF. quitance, F. quittance. See {Quit}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="Discharge from a debt or an obligation; acquittance. Omittance is no quittance. --Shak" {
+  
+  etymology "[OE. quitaunce, OF. quitance, F. quittance. See Quit, transitive verb]"
+  pronunciation respelling="(kwĭt′tans)" language="en" script="Latn"
+  pronunciation respelling="Quit′tance " language="en" script="Latn"
+  pronunciation respelling="Quit′tance" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Discharge from a debt or an obligation; acquittance." {
+      
+      example sentence="Omittance is no quittance." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Recompense; return; repayment. [Obs.] --Shak. Quittance \\Quit\"tance\\, v. t. To repay; to requite. [Obs.] --Shak" {
+    
+    sense definition="Recompense; return; repayment." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To repay; to requite." {
+    }
+  }
 }

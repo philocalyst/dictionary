@@ -1,14 +1,19 @@
 dictionary-entry headword="Artisan" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ar\"ti*san" region="General American"
-
+  
+  etymology "[F. artisan, fr. L. artitus skilled in arts, fr. ars, artis, art: cf. It. artigiano. See Art, noun]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Ar′ti-san " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Artisan (?; 277), n. [F. artisan, fr. L. artitus skilled in arts, fr. ars, artis, art: cf. It. artigiano. See" {
+    
+    sense definition="One who professes and practices some liberal art; an artist." {
     }
-
+    
+    sense definition="One trained to manual dexterity in some mechanic art or trade; and handicraftsman; a mechanic." {
+      
+      example sentence="This is willingly submitted to by the artisan, who can . . . compensate his additional toil and fatigue." {
+        citation source="Hume."
+      }
+    }
   }
-
-  phrase key="Art" {
-    definition "One who professes and practices some liberal art; an artist"
-  }
-
 }

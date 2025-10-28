@@ -1,24 +1,31 @@
 dictionary-entry headword="Inwardly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"ward*ly" region="General American"
-
-  etymology "AS. inweardlice."
-
-  part-of-speech pos="noun" {
-    sense definition="In the inner parts; internally. Let Benedick, like covered fire, Consume away in sighs, waste inwardly. --Shak" {
+  
+  etymology "[AS. inweardlice.]"
+  pronunciation respelling="In′ward-ly" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In the inner parts; internally." {
+      
+      example sentence="""
+Let Benedick, like covered fire,
+ Consume away in sighs, waste inwardly.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Toward the center; inward; as, to curve inwardly" {
+    
+    sense definition="Toward the center; inward; as, to curve inwardly." {
     }
-
-    sense definition="In the heart or mind; mentally; privately; secret?y; as, he inwardly repines" {
+    
+    sense definition="In the heart or mind; mentally; privately; secretly; as, he inwardly repines." {
     }
-
+    
+    sense definition="Intimately; thoroughly." {
+      
+      example sentence="I shall desire to know him more inwardly." {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Intimately; thoroughly. [Obs.] I shall desire to know him more inwardly. --Beau. & Fl" {
-    }
-
-  }
-
 }

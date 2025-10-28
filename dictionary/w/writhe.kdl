@@ -1,20 +1,49 @@
 dictionary-entry headword="Writhe" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. {Writhed}; p. p. {Writhed}, Obs. or Poetic {Writhen}; p. pr. & vb. n. {Writhing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To twist; to turn; now, usually, to twist or turn so as to distort; to wring. --Chaucer. Then Satan first knew pain, And writhed him to and fro. --Milton. Her mouth she writhed, her forehead taught to frown. --Dryden. His battle-writhen arms, and mighty hands. --Tennyson" {
-      example "With writhing [turning] of a pin."
+  
+  etymology "[OE. writhen, AS. wrī�an to twist; akin to OHG. rīdan, Icel. rī�a, Sw. vrida, Dan. vride. Cf. Wreathe, Wrest, Wroth.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To twist; to turn; now, usually, to twist or turn so as to distort; to wring." {
+      
+      example sentence="""
+Then Satan first knew pain,
+ And writhed him to and fro.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Her mouth she writhed, her forehead taught to frown." {
+        citation source="Dryden."
+      }
+      
+      example sentence="His battle-writhen arms, and mighty hands." {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="To wrest; to distort; to pervert." {
+      
+      example sentence="The reason which he yieldeth showeth the least part of his meaning to be that whereunto his words are writhed." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="To extort; to wring; to wrest." {
+      
+      example sentence="The nobility hesitated not to follow the example of their sovereign in writhing money from them by every species of oppression." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To wrest; to distort; to pervert. The reason which he yieldeth showeth the least part of his meaning to be that whereunto his words are writhed. --Hooker" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To twist or contort the body; to be distorted; as, to writhe with agony. Also used figuratively." {
+      
+      example sentence="After every attempt, he felt that he had failed, and writhed with shame and vexation." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="To extort; to wring; to wrest. [R.]" {
-    }
-
   }
-
 }

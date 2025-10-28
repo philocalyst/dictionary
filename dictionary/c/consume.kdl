@@ -1,13 +1,43 @@
 dictionary-entry headword="Consume" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*sume\"" region="General American"
-
-  etymology "imp. & p. p. {Consumed}; p. pr. & vb. n. {Consuming}."
-
-  part-of-speech pos="verb" {
-    sense definition="Consume , v. t. [L. consumere to take wholly or complectely, to consume; con- + sumere to take; sub + emere to buv. See .] To destroy, as by decomposition, dissipation, waste, or fire; to use up; to expend; to waste; to burn up; to eat up; to devour. If he were putting to my house the brand That shall consume it. --Shak. Lay up for yourselves treasures in heaven, where neither moth nor rust doth consume. --Matt. vi. 20 (Rev. Ver. ). Let me alone . . . that I may consume them. --Ex. xxxii. 10. Syn: To destroy; swallow up; ingulf; absorb; waste; exhaust; spend; expend; squander; lavish; dissipate. Consume \\Con*sume\"\\, v. i. To waste away slowly. Therefore, let Renedick, like covered fire, Consume away in sighs. --Shak" {
-      cross-reference type="related term" target="Redeem"
+  
+  etymology "[L. consumere to take wholly or completely, to consume; con- + sumere to take; sub + emere to buy. See Redeem.]"
+  pronunciation respelling="(kŏn-sūm′)" language="en" script="Latn"
+  pronunciation respelling="(kŏn-sūmd′)" language="en" script="Latn"
+  pronunciation respelling="(kŏn-sūm′)" language="en" script="Latn"
+  pronunciation respelling="Con-sume′ " language="en" script="Latn"
+  pronunciation respelling="Con-sume′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To destroy, as by decomposition, dissipation, waste, or fire; to use up; to expend; to waste; to burn up; to eat up; to devour." {
+      
+      example sentence="""
+If he were putting to my house the brand
+ That shall consume it.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Lay up for yourselves treasures in heaven, where neither moth nor rust doth consume." {
+        citation source="Matt. vi. 20 (Rev. Ver.)."
+      }
+      
+      example sentence="Let me alone . . . that I may consume them." {
+        citation source="Ex. xxxii. 10."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To waste away slowly." {
+      
+      example sentence="""
+Therefore, let Benedick, like covered fire,
+ Consume away in sighs.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

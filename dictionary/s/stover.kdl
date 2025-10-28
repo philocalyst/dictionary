@@ -1,15 +1,26 @@
 dictionary-entry headword="Stover" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sto\"ver" region="General American"
-
+  
+  etymology "[OE. estoveir, estovoir, necessity, provisions, properly an inf., “to be necessary.” Cf. Estovers.]"
+  pronunciation respelling="(stō′vẽr)" language="en" script="Latn"
+  pronunciation respelling="Sto′ver " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Stover , n. [OE. estoveir, estovoir, necessity, provisions, properly an inf., Cf" {
-      example "to be necessary."
+    
+    sense definition="Fodder for cattle, especially straw or coarse hay." {
+      
+      example sentence="""
+Where live nibbling sheep,
+ And flat meads thatched with stover them to keep.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Thresh barley as yet but as need shall require,
+ Fresh threshed for stover thy cattle desire.
+""" {
+        citation source="Tusser."
+      }
     }
-
   }
-
-  phrase key="Estovers" {
-    definition "] Fodder for cattle, especially straw or coarse hay. Where live nibbling sheep, And flat meads thatched with stover them to keep. --Shak. Thresh barley as yet but as need shall require, Fresh threshed for stover thy cattle desire. --Tusser"
-  }
-
 }

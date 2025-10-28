@@ -1,44 +1,53 @@
 dictionary-entry headword="Slack" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Slacker}; superl. {Slackest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Weak; not holding fast; as, a slack hand. --Milton" {
-    }
-
-    sense definition="4. Not violent, rapid, or pressing; slow; moderate; easy; as, business is slack. --Chaucer. C?sar . . . about sunset, hoisting sail with a slack southwest, at midnight was becalmed. --Milton" {
-      example "With slack pace."
-    }
-
-  }
-
+  
+  etymology "[Cf. Slag.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Remiss; backward; not using due diligence or care; not earnest or eager; as, slack in duty or service. The Lord is not slack concerning his promise, as some men count slackness. --2 Pet. iii" {
+    
+    sense definition="Small coal; also, coal dust; culm." {
     }
-
   }
-
-  phrase key="Slack in stays" {
-    definition "slow in going about, as a ship"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A valley, or small, shallow dell." {
+    }
   }
-
-  phrase key="Slack water" {
-    definition "the time when the tide runs slowly, or the water is at rest; or the interval between the flux and reflux of the tide"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Lax; not tense; not hard drawn; not firmly extended; as, a slack rope." {
+    }
+    
+    sense definition="Weak; not holding fast; as, a slack hand." {
+    }
+    
+    sense definition="Remiss; backward; not using due diligence or care; not earnest or eager; as, slack in duty or service." {
+      
+      example sentence="The Lord is not slack concerning his promise, as some men count slackness." {
+        citation source="2 Pet. iii. 9."
+      }
+    }
+    
+    sense definition="Not violent, rapid, or pressing; slow; moderate; easy; as, business is slack." {
+      
+      example sentence="Caesar . . . about sunset, hoisting sail with a slack southwest, at midnight was becalmed." {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Slack-water navigation" {
-    definition "To render slack; to make less tense or firm; as, to slack a rope; to slacken a bandage. --Wycklif (Acts xxvii. 40)"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Slackly; as, slack dried hops." {
+    }
   }
-
-  phrase key="Air-slacked lime" {
-    definition "lime slacked by exposure to the air, in consequence of the absorption of carton dioxide and water, by which it is converted into carbonate of lime and hydrate of lime. Slack \\Slack\\, adv. Slackly; as, slack dried hops. Slack \\Slack\\, n. The part of anything that hangs loose, having no strain upon it; as, the slack of a rope or of a sail. Slack \\Slack\\, Slacken \\Slack\"en\\, v. i. [imp. & p. p"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The part of anything that hangs loose, having no strain upon it; as, the slack of a rope or of a sail." {
+    }
   }
-
-  phrase key="Slacked" {
-    definition "p. pr. & vb. n"
-  }
-
-  phrase key="Slackening" {
-    definition "To become slack; to be made less tense, firm, or rigid; to decrease in tension; as, a wet cord slackens in dry weather"
-  }
-
 }

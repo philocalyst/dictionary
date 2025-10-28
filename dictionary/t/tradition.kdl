@@ -1,30 +1,52 @@
 dictionary-entry headword="Tradition" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tra*di\"tion" region="General American"
-
-  etymology "OE. tradicioun, L. traditio, from tradere to give up, transmit. See {Treason}, {Traitor}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of delivering into the hands of another; delivery. --Blackstone" {
-      example "A deed takes effect only from the tradition or delivery."
-    }
-
-    sense definition="An unwritten code of law represented to have been given by God to Moses on Sinai. Making the word of God of none effect through your tradition, which ye have delivered. --Mark vii. 13. (b) That body of doctrine and discipline, or any article thereof, supposed to have been put forth by Christ or his apostles, and not committed to writing. Stand fast, and hold the traditions which ye have been taught, whether by word or our epistle. --2 Thess. ii" {
-      label type="domain" value="Theol"
-    }
-
-  }
-
+  
+  etymology "[OE. tradicioun, L. traditio, from tradere to give up, transmit. See Treason, Traitor.]"
+  pronunciation respelling="Tra-di′tion" language="en" script="Latn"
+  pronunciation respelling="Tra-di′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The unwritten or oral delivery of information, opinions, doctrines, practices, rites, and customs, from father to son, or from ancestors to posterity; the transmission of any knowledge, opinions, or practice, from forefathers to descendants by oral communication, without written memorials" {
+    
+    sense definition="The act of delivering into the hands of another; delivery." {
     }
-
-    sense definition="Hence, that which is transmitted orally from father to son, or from ancestors to posterity; knowledge or belief transmitted without the aid of written memorials; custom or practice long observed. Will you mock at an ancient tradition begun upon an honorable respect? --Shak. Naught but tradition remains of the beautiful village of Grand-Pr['e]. --Longfellow" {
+    
+    sense definition="The unwritten or oral delivery of information, opinions, doctrines, practices, rites, and customs, from father to son, or from ancestors to posterity; the transmission of any knowledge, opinions, or practice, from forefathers to descendants by oral communication, without written memorials." {
     }
-
+    
+    sense definition="Hence, that which is transmitted orally from father to son, or from ancestors to posterity; knowledge or belief transmitted without the aid of written memorials; custom or practice long observed." {
+      
+      example sentence="Will you mock at an ancient tradition begun upon an honorable respect?" {
+        citation source="Shak."
+      }
+      
+      example sentence="Naught but tradition remains of the beautiful village of Grand-Pré." {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="An unwritten code of law represented to have been given by God to Moses on Sinai." {
+      
+      example sentence="Making the word of God of none effect through your tradition, which ye have delivered." {
+        citation source="Mark vii. 13."
+      }
+    }
+    
+    sense definition="That body of doctrine and discipline, or any article thereof, supposed to have been put forth by Christ or his apostles, and not committed to writing." {
+      
+      example sentence="Stand fast, and hold the traditions which ye have been taught, whether by word or our epistle." {
+        citation source="2 Thess. ii. 15."
+      }
+      
+      label type="domain" value="Eccl."
+    }
   }
-
-  phrase key="Tradition Sunday" {
-    definition "Palm Sunday; -- so called because the creed was then taught to candidates for baptism at Easter. Tradition \\Tra*di\"tion\\, v. t. To transmit by way of tradition; to hand down. The following story is . . . traditioned with very much credit amongst our English Catholics. --Fuller"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To transmit by way of tradition; to hand down." {
+      
+      example sentence="The following story is . . . traditioned with very much credit amongst our English Catholics." {
+        citation source="Fuller."
+      }
+    }
   }
-
 }

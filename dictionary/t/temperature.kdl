@@ -1,35 +1,48 @@
 dictionary-entry headword="Temperature" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tem\"per*a*ture" region="General American"
-
+  
+  etymology "[F. température, L. temperatura due measure, proportion, temper, temperament.]"
+  pronunciation respelling="Tem′per-a-ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Constitution; state; degree of any quality. The best composition and temperature is, to have openness in fame and opinion, secrecy in habit, dissimulation in seasonable use, and a power to feign, if there be no remedy. --Bacon. Memory depends upon the consistence and the temperature of the brain. --I. Watts" {
+    
+    sense definition="Constitution; state; degree of any quality." {
+      
+      example sentence="The best composition and temperature is, to have openness in fame and opinion, secrecy in habit, dissimulation in seasonable use, and a power to feign, if there be no remedy." {
+        citation source="Bacon."
+      }
+      
+      example sentence="Memory depends upon the consistence and the temperature of the brain." {
+        citation source="I. Watts."
+      }
     }
-
-    sense definition="Freedom from passion; moderation. [Obs.] In that proud port, which her so goodly graceth, Most goodly temperature you may descry. --Spenser" {
+    
+    sense definition="Freedom from passion; moderation." {
+      
+      example sentence="""
+In that proud port, which her so goodly graceth,
+ Most goodly temperature you may descry.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Condition with respect to heat or cold, especially as indicated by the sensation produced, or by the thermometer or pyrometer; degree of heat or cold; as, the temperature of the air; high temperature; low temperature; temperature of freezing or of boiling" {
+    
+    sense definition="Condition with respect to heat or cold, especially as indicated by the sensation produced, or by the thermometer or pyrometer; degree of heat or cold; as, the temperature of the air; high temperature; low temperature; temperature of freezing or of boiling." {
+    }
+    
+    sense definition="Mixture; compound." {
+      
+      example sentence="Made a temperature of brass and iron together." {
+        citation source="Holland."
+      }
+    }
+    
+    sense definition="The degree of heat of the body of a living being, esp. of the human body; also (Colloq.), loosely, the excess of this over the normal (of the human body 98°-99.5° F., in the mouth of an adult about 98.4°)." {
+      
       label type="domain" value="Physics"
+      
+      label type="domain" value="Physiol."
+      
+      label type="domain" value="Physiol."
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Mixture; compound. [Obs.] Made a temperature of brass and iron together. --Holland" {
-    }
-
-  }
-
-  phrase key="Absolute temperature" {
-    definition "See under"
-  }
-
-  phrase key="Animal temperature" {
-    definition "the nearly constant temperature maintained in the bodies of warm-blooded (homoiothermal) animals during life. The ultimate source of the heat is to be found in the potential energy of the food and the oxygen which is absorbed from the air during respiration. See"
-  }
-
-  phrase key="Temperature sense" {
-    definition "the faculty of perceiving cold and warmth, and so of perceiving differences of temperature in external objects. --H. N. Martin"
-  }
-
 }

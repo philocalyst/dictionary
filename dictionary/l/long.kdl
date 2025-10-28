@@ -1,51 +1,131 @@
 dictionary-entry headword="Long" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Longer}; superl. {Longest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Drawn out in a line, or in the direction of length; protracted; extended; as, a long line; -- opposed to short, and distinguished from broad or wide. Long \\Long\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Longed"
+  
+  etymology "[AS. long, lang; akin to OS, OFries., D., & G. lang, Icel. langr, Sw. lång, Dan. lang, Goth. laggs, L. longus. √125. Cf. Length, Ling a fish, Linger, Lunge, Purloin.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Drawn out in a line, or in the direction of length; protracted; extended; as, a long line; – opposed to short, and distinguished from broad or wide." {
     }
-
+    
+    sense definition="Drawn out or extended in time; continued through a considerable tine, or to a great length; as, a long series of events; a long debate; a long drama; a long history; a long book." {
+    }
+    
+    sense definition="Slow in passing; causing weariness by length or duration; lingering; as, long hours of watching." {
+    }
+    
+    sense definition="Occurring or coming after an extended interval; distant in time; far away." {
+      
+      example sentence="""
+The we may us reserve both fresh and strong
+ Against the tournament, which is not long.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Having a length of the specified measure; of a specified length; as, a span long; a yard long; a mile long, that is, extended to the measure of a mile, etc." {
+    }
+    
+    sense definition="Far-reaching; extensive." {
+    }
   }
-
-  phrase key="Longing" {
-    definition "To feel a strong or morbid desire or craving; to wish for something with eagerness; -- followed by an infinitive, or by after or for. I long to see you. --Rom. i. 11. I have longed after thy precepts. --Ps. cxix"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Having a supply of stocks or goods; prepared for, or depending for a profit upon, advance in prices; as, long of cotton. Hence, the phrases: to be, or go, long of the market, to be on the long side of the market, to hold products or securities for a rise in price, esp. when bought on a margin. Contrasted to short." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Eng. Hist."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Whist"
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Coal Mining"
+      
+      label type="domain" value="Stock Exchange"
+    }
   }
-
-  phrase key="Quadruple" {
-    definition "under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A note formerly used in music, one half the length of a large, twice that of a breve." {
+    }
+    
+    sense definition="A long sound, syllable, or vowel." {
+    }
+    
+    sense definition="The longest dimension; the greatest extent; – in the phrase, the long and the short of it, that is, the sum and substance of it." {
+    }
   }
-
-  phrase key="Compound" {
-    definition "A number which is contained in a given number a number of times without a remainder; as in the phrases, the common measure, the greatest common measure, etc., of two or more numbers"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="To a great extent in space; as, a long drawn out line." {
+    }
+    
+    sense definition="To a great extent in time; during a long time." {
+      
+      example sentence="They that tarry long at the wine." {
+        citation source="Prov. xxiii. 30."
+      }
+      
+      example sentence="When the trumpet soundeth long." {
+        citation source="Ex. xix. 13."
+      }
+    }
+    
+    sense definition="At a point of duration far distant, either prior or posterior; as, not long before; not long after; long before the foundation of Rome; long after the Conquest." {
+    }
+    
+    sense definition="Through the whole extent or duration." {
+      
+      example sentence="The bird of dawning singeth all night long." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Through an extent of time, more or less; – only in question; as, how long will you be gone?" {
+    }
   }
-
-  phrase key="Lineal" {
-    definition "or , , measure of length; the measure of lines or distances"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="By means of; by the fault of; because of." {
+    }
   }
-
-  phrase key="Liquid measure" {
-    definition "the measure of liquids"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To feel a strong or morbid desire or craving; to wish for something with eagerness; – followed by an infinitive, or by for or after." {
+      
+      example sentence="I long to see you." {
+        citation source="Rom. i. 11."
+      }
+      
+      example sentence="I have longed after thy precepts." {
+        citation source="Ps. cxix. 40."
+      }
+      
+      example sentence="I have longed for thy salvation." {
+        citation source="Ps. cxix. 174."
+      }
+      
+      example sentence="Nicomedes, longing for herrings, was supplied with fresh ones . . . at a great distance from the sea." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="To belong; – used with to, unto, or for." {
+      
+      example sentence="The labor which that longeth unto me." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Square measure" {
-    definition "the measure of superficial area of surfaces in square units, as inches, feet, miles, etc"
-  }
-
-  phrase key="To have hard measure" {
-    definition "to have harsh treatment meted out to one; to be harshly or oppressively dealt with"
-  }
-
-  phrase key="To take measures" {
-    definition "to make preparations; to provide means"
-  }
-
-  phrase key="To take one's measure" {
-    definition "to measure one, as for a garment; hence, to form an opinion of one's disposition, character, ability, etc"
-  }
-
-  phrase key="To tread a measure" {
-    definition "to dance in the style so called. See 9 . Say to her, we have measured many miles To tread a measure with her on this grass. --Shak"
-  }
-
 }

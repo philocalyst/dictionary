@@ -1,34 +1,63 @@
 dictionary-entry headword="Ghost" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. gast, gost, soul, spirit, AS. g[=a"
-
+  
+  etymology "[OE. gast, gost, soul, spirit, AS. gāst breath, spirit, soul; akin to OS. gēst spirit, soul, D. geest, G. geist, and prob. to E. gaze, ghastly.]"
+  pronunciation respelling="(gōst)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The spirit; the soul of man. [Obs.] Then gives her grieved ghost thus to lament. --Spenser" {
+    
+    sense definition="The spirit; the soul of man." {
+      
+      example sentence="Then gives her grieved ghost thus to lament." {
+        citation source="Spenser."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The disembodied soul; the soul or spirit of a deceased person; a spirit appearing after death; an apparition; a specter. The mighty ghosts of our great Harrys rose. --Shak. I thought that I had died in sleep, And was a blessed ghost. --Coleridge" {
+    
+    sense definition="The disembodied soul; the soul or spirit of a deceased person; a spirit appearing after death; an apparition; a specter." {
+      
+      example sentence="The mighty ghosts of our great Harrys rose." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+I thought that I had died in sleep,
+ And was a blessed ghost.
+""" {
+        citation source="Coleridge."
+      }
     }
-
-    sense definition="Any faint shadowy semblance; an unsubstantial image; a phantom; a glimmering; as, not a ghost of a chance; the ghost of an idea. Each separate dying ember wrought its ghost upon the floor. --Poe" {
+    
+    sense definition="Any faint shadowy semblance; an unsubstantial image; a phantom; a glimmering; as, not a ghost of a chance; the ghost of an idea." {
+      
+      example sentence="Each separate dying ember wrought its ghost upon the floor." {
+        citation source="Poe."
+      }
     }
-
-    sense definition="A false image formed in a telescope by reflection from the surfaces of one or more lenses" {
+    
+    sense definition="A false image formed in a telescope by reflection from the surfaces of one or more lenses." {
+      
+      example sentence="And he gave up the ghost full softly." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Jacob . . . yielded up the ghost, and was gathered unto his people" {
+        citation source="Gen. xlix. 33."
+      }
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Theol."
     }
-
   }
-
-  phrase key="Ghost moth" {
-    definition "a large European moth ; so called from the white color of the male, and the peculiar hovering flight; -- called also"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To die; to expire." {
+    }
   }
-
-  phrase key="Holy Ghost" {
-    definition "the Holy Spirit; the Paraclete; the Comforter; the third person in the Trinity"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To appear to or haunt in the form of an apparition." {
+    }
   }
-
-  phrase key="To" {
-    definition "Ghost \\Ghost\\, v. i. To die; to expire. --Sir P. Sidney. Ghost \\Ghost\\, v. t. To appear to or haunt in the form of an apparition. [Obs.] --Shak"
-  }
-
 }

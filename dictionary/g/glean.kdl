@@ -1,13 +1,63 @@
 dictionary-entry headword="Glean" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Glean , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Gleaned"
+  
+  etymology "[OE. glenen, OF. glener, glaner, F. glaner, fr. LL. glenare; cf. W. glan clean, glanh�u to clean, purify, or AS. gelm, gilm, a hand�ul.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To gather after a reaper; to collect in scattered or fragmentary parcels, as the grain left by a reaper, or grapes left after the gathering." {
+      
+      example sentence="""
+To glean the broken ears after the man
+ That the main harvest reaps.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To gather from (a field or vineyard) what is left." {
+    }
+    
+    sense definition="To collect with patient and minute labor; to pick out; to obtain." {
+      
+      example sentence="Content to glean what we can from . . . experiments." {
+        citation source="Locke."
+      }
+    }
   }
-
-  phrase key="Gleaning" {
-    definition "To gather after a reaper; to collect in scattered or fragmentary parcels, as the grain left by a reaper, or grapes left after the gathering. To glean the broken ears after the man That the main harvest reaps. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To gather stalks or ears of grain left by reapers." {
+      
+      example sentence="And she went, and came, and gleaned in the field after the reapers." {
+        citation source="Ruth ii. 3."
+      }
+    }
+    
+    sense definition="To pick up or gather anything by degrees." {
+      
+      example sentence="""
+Piecemeal they this acre first, then that;
+ Glean on, and gather up the whole estate.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A collection made by gleaning." {
+      
+      example sentence="The gleans of yellow thyme distend his thighs." {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Cleaning; afterbirth." {
+    }
+  }
 }

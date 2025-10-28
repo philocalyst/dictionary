@@ -1,10 +1,39 @@
 dictionary-entry headword="Coif" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. F. coiffer."
-
-  part-of-speech pos="verb" {
-    sense definition="Coif (koif) Coif \\Coif\\ (koif), v. t. To cover or dress with, or as with, a coif. And coif me, where I'm bald, with flowers. --J. G. Cooper" {
+  
+  etymology "[OF. coife, F. coiffe, LL. cofea, cuphia, fr. OHG. kuppa, kuppha, miter, perh. fr. L. cupa tub. See Cup, noun; but cf. also Cop, Cuff the article of dress, Quoif, noun]"
+  pronunciation respelling="(koif or kwäf)" language="en" script="Latn"
+  pronunciation respelling="(koif or kwäf)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A cap." {
     }
-
+    
+    sense definition="A close-fitting cap covering the sides of the head, like a small hood without a cape." {
+    }
+    
+    sense definition="An official headdress, such as that worn by certain judges in England." {
+      
+      example sentence="""
+From point and saucy ermine down
+ To the plain coif and russet gown.
+""" {
+        citation source="H. Brocke."
+      }
+      
+      example sentence="The judges, . . . althout they are not of the first magnitude, nor need be of the degree of the coif, yet are they considerable." {
+        citation source="Bacon."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cover or dress with, or as with, a coif." {
+      
+      example sentence="And coif me, where I’m bald, with flowers." {
+        citation source="J. G. Cooper."
+      }
+    }
+  }
 }

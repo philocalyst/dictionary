@@ -1,29 +1,113 @@
 dictionary-entry headword="Shape" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Shape (shp), v. t. [imp. (sh[=a]pt); p. p" {
-      cross-reference type="related term" target="Shaped"
+  
+  etymology "[OE. shapen, schapen, AS. sceapian. The p. p. shapen is from the strong verb, AS. scieppan, scyppan, sceppan, p. p. sceapen. See Shape, noun]"
+  pronunciation respelling="(shāp)" language="en" script="Latn"
+  pronunciation respelling="(shāpt)" language="en" script="Latn"
+  pronunciation respelling="(shāp′’n)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To form or create; especially, to mold or make into a particular form; to give proper form or figure to." {
+      
+      example sentence="I was shapen in iniquity." {
+        citation source="Ps. li. 5."
+      }
+      
+      example sentence="Grace shaped her limbs, and beauty decked her face." {
+        citation source="Prior."
+      }
     }
-
+    
+    sense definition="To adapt to a purpose; to regulate; to adjust; to direct; as, to shape the course of a vessel." {
+      
+      example sentence="""
+To the stream, when neither friends, nor force,
+ Nor speed nor art avail, he shapes his course.
+""" {
+        citation source="Denham."
+      }
+      
+      example sentence="""
+Charmed by their eyes, their manners I acquire,
+ And shape my foolishness to their desire.
+""" {
+        citation source="Prior."
+      }
+    }
+    
+    sense definition="To imagine; to conceive; to call forth (ideas)." {
+      
+      example sentence="""
+Oft my jealousy
+ Shapes faults that are not.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To design; to prepare; to plan; to arrange." {
+      
+      example sentence="""
+When shapen was all this conspiracy,
+ From point to point.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="I will early shape me therefor." {
+        citation source="Chaucer."
+      }
+      
+      label type="domain" value="Mach."
+    }
   }
-
-  phrase key="Shaped" {
-    definition "or (shp\"'n); p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To suit; to be adjusted or conformable." {
+    }
   }
-
-  phrase key="Shaping" {
-    definition "To form or create; especially, to mold or make into a particular form; to give proper form or figure to. I was shapen in iniquity. --Ps. li. 5. Grace shaped her limbs, and beauty decked her face. --Prior"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Character or construction of a thing as determining its external appearance; outward aspect; make; figure; form; guise; as, the shape of a tree; the shape of the head; an elegant shape." {
+      
+      example sentence="He beat me grievously, in the shape of a woman." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="That which has form or figure; a figure; an appearance; a being." {
+      
+      example sentence="""
+Before the gates three sat,
+ On either side, a formidable shape.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A model; a pattern; a mold." {
+    }
+    
+    sense definition="Form of embodiment, as in words; form, as of thought or conception; concrete embodiment or example, as of some quality." {
+    }
+    
+    sense definition="Dress for disguise; guise." {
+      
+      example sentence="""
+Look better on this virgin, and consider
+ This Persian shape laid by, and she appearing
+ In a Greekish dress.
+""" {
+        citation source="Messinger."
+      }
+    }
+    
+    sense definition="A rolled or hammered piece, as a bar, beam, angle iron, etc., having a cross section different from merchant bar." {
+    }
+    
+    sense definition="A piece which has been roughly forged nearly to the form it will receive when completely forged or fitted." {
+    }
   }
-
-  phrase key="Shaping machine" {
-    definition "Same as"
-  }
-
-  phrase key="To shape one's self" {
-    definition "Character or construction of a thing as determining its external appearance; outward aspect; make; figure; form; guise; as, the shape of a tree; the shape of the head; an elegant shape. He beat me grievously, in the shape of a woman. --Shak"
-  }
-
-  phrase key="To take shape" {
-    definition "to assume a definite form"
-  }
-
 }

@@ -1,17 +1,36 @@
 dictionary-entry headword="Too" language="en" script="Latn" is-multiword-expression=false {
-  etymology "The same word as to, prep. See {To}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Over; more than enough; -- noting excess; as, a thing is too long, too short, or too wide; too high; too many; too much. His will, too strong to bend, too proud to learn. --Cowley" {
+  
+  etymology "[The same word as to, prep. See To.]"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Over; more than enough; – noting excess; as, a thing is too long, too short, or too wide; too high; too many; too much." {
+      
+      example sentence="His will, too strong to bend, too proud to learn." {
+        citation source="Cowley."
+      }
     }
-
-    sense definition="Likewise; also; in addition. An honest courtier, yet a patriot too. --Pope. Let those eyes that view The daring crime, behold the vengeance too. --Pope" {
+    
+    sense definition="Likewise; also; in addition." {
+      
+      example sentence="An honest courtier, yet a patriot too." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Let those eyes that view
+ The daring crime, behold the vengeance too.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="O that this too too solid flesh would melt." {
+        citation source="Shak."
+      }
+      
+      example sentence="Such is not Charles his too too active age." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Too too" {
-    definition "a duplication used to signify great excess. O that this too too solid flesh would melt. --Shak. Such is not Charles his too too active age. --Dryden. Syn: Also; likewise. See"
-  }
-
 }

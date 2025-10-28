@@ -1,23 +1,29 @@
 dictionary-entry headword="Lenten" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lent\"en" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to the fast called Lent; used in, or suitable to, Lent; as, the Lenten season. She quenched her fury at the flood, And with a Lenten salad cooled her blood. --Dryden" {
-    }
-
-  }
-
+  
+  etymology "[From OE. lenten lent. See Lent, noun ]"
+  pronunciation respelling="(lĕnt′’n)" language="en" script="Latn"
+  pronunciation respelling="Lent′en " language="en" script="Latn"
+  pronunciation respelling="Lent′en" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Spare; meager; plain; somber; unostentatious; not abundant or showy. --Shak. --Beau. & Fl" {
-      example "Lenten entertainment."
-      example "Lenten answer."
-      example "Lenten suit."
+    
+    sense definition="Lent." {
     }
-
   }
-
-  phrase key="Lenten color" {
-    definition "black or violet. --F. G. Lee"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Of or pertaining to the fast called Lent; used in, or suitable to, Lent; as, the Lenten season." {
+      
+      example sentence="""
+She quenched her fury at the flood,
+ And with a Lenten salad cooled her blood.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Spare; meager; plain; somber; unostentatious; not abundant or showy." {
+    }
   }
-
 }

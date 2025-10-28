@@ -1,29 +1,37 @@
 dictionary-entry headword="Uncouth" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un*couth\"" region="General American"
-
-  etymology "OE. uncouth, AS. unc?? unknown, strange: un- (see {Un-} not) + c?? known, p. p. of cunnan to know. See {Can} to be able, and cf. {Unco}, {Unked}."
-
-  part-of-speech pos="interjection" {
-    sense definition="Unknown. [Obs.] --Milton. To leave the good that I had in hand, In hope of better that was uncouth. --Spenser" {
-      example "This uncouth errand."
+  
+  etymology "[OE. uncouth, AS. uncūð unknown, strange: un- (see Un- not) + cūð known, p. p. of cunnan to know. See Can to be able, and cf. Unco, Unked.]"
+  pronunciation respelling="(ŭn-koo͞th′)" language="en" script="Latn"
+  pronunciation respelling="Un-couth′ " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Unknown." {
+      
+      example sentence="""
+To leave the good that I had in hand,
+ In hope of better that was uncouth.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Unfamiliar; strange; hence, mysterious; dreadful; also, odd; awkward; boorish; as, uncouth manners. --I. Taylor. I am surprised with an uncouth fear. --Shak. Thus sang the uncouth swain. --Milton. Syn: See . -- , adv. --" {
-      example "Uncouth in guise and gesture."
-      cross-reference type="related term" target="Awkward"
-      cross-reference type="related term" target="Un*couth\"ly"
+    
+    sense definition="Uncommon; rare; exquisite; elegant." {
+      
+      example sentence="Harness . . . so uncouth and so rich." {
+        citation source="Chaucer."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Uncommon; rare; exquisite; elegant. [Obs.] Harness . . . so uncouth and so rish. --Chaucer" {
+    
+    sense definition="Unfamiliar; strange; hence, mysterious; dreadful; also, odd; awkward; boorish; as, uncouth manners." {
+      
+      example sentence="I am surprised with an uncouth fear." {
+        citation source="Shak."
+      }
+      
+      example sentence="Thus sang the uncouth swain." {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Un*couth\"ness" {
-    definition "n"
-  }
-
 }

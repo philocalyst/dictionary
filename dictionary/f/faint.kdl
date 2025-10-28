@@ -1,25 +1,52 @@
 dictionary-entry headword="Faint" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Faint (fnt), a. [Compar. (-[~e]r); superl" {
-      cross-reference type="related term" target="Fainter"
+  
+  etymology "[OE. feint, faint, false, faint, F. feint, p. p. of feindre to feign, suppose, hesitate. See Feign, and cf. Feint.]"
+  pronunciation respelling="(fānt)" language="en" script="Latn"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Lacking strength; weak; languid; inclined to swoon; as, faint with fatigue, hunger, or thirst." {
     }
-
+    
+    sense definition="Wanting in courage, spirit, or energy; timorous; cowardly; dejected; depressed; as, “Faint heart ne’er won fair lady.”" {
+    }
+    
+    sense definition="Lacking distinctness; hardly perceptible; striking the senses feebly; not bright, or loud, or sharp, or forcible; weak; as, a faint color, or sound." {
+    }
+    
+    sense definition="Performed, done, or acted, in a weak or feeble manner; not exhibiting vigor, strength, or energy; slight; as, faint efforts; faint resistance." {
+      
+      example sentence="The faint prosecution of the war." {
+        citation source="Sir J. Davies."
+      }
+    }
   }
-
-  phrase key="Faintest" {
-    definition "] [OE. feint, faint, false, faint, F. feint, p. p. of feindre to feign, suppose, hesitate. See , and cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To sink into dejection; to lose courage or spirit; to become depressed or despondent." {
+      
+      example sentence="If thou faint in the day of adversity, thy strength is small." {
+        citation source="Prov. xxiv. 10."
+      }
+    }
+    
+    sense definition="To decay; to disappear; to vanish." {
+      
+      example sentence="Gilded clouds, while we gaze upon them, faint before the eye." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Feint" {
-    definition "Lacking strength; weak; languid; inclined to swoon; as, faint with fatigue, hunger, or thirst"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to faint or become dispirited; to depress; to weaken." {
+      
+      example sentence="It faints me to think what follows." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Fainting" {
-    definition "To become weak or wanting in vigor; to grow feeble; to lose strength and color, and the control of the bodily or mental functions; to swoon; -- sometimes with away. See"
-  }
-
-  phrase key="Fainting" {
-    definition "n. Hearing the honor intended her, she fainted away. --Guardian. If I send them away fasting . . . they will faint by the way. --Mark viii. 8"
-  }
-
 }

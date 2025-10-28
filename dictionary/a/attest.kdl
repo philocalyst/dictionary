@@ -1,21 +1,39 @@
 dictionary-entry headword="Attest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="At\"test\"" region="General American"
-
-  etymology "imp. & p. p. {Attested}; p. pr. & vb. n. {Attesting}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To bear witness to; to certify; to affirm to be true or genuine; as, to attest the truth of a writing, a copy of record. Facts . . . attested by particular pagan authors. --Addison" {
+  
+  etymology "[L. attestari; ad + testari to bear witness: cf. F. attester.]"
+  pronunciation respelling="At′test′" language="en" script="Latn"
+  pronunciation respelling="At-test′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bear witness to; to certify; to affirm to be true or genuine; as, to attest the truth of a writing, a copy of record." {
+      
+      example sentence="Facts . . . attested by particular pagan authors." {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="To give proof of; to manifest; as, the ruins of Palmyra attest its ancient magnificence." {
+    }
+    
+    sense definition="To call to witness; to invoke." {
+      
+      example sentence="""
+The sacred streams which Heaven’s imperial state
+ Attests in oaths, and fears to violate.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To give proof of; to manifest; as, the ruins of Palmyra attest its ancient magnificence" {
+    
+    sense definition="Witness; testimony; attestation." {
+      
+      example sentence="The attest of eyes and ears." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To call to witness; to invoke. [Archaic] The sacred streams which Heaven's imperial state Attests in oaths, and fears to violate. --Dryden. Attest \\At*test\"\\, n. Witness; testimony; attestation. [R.] The attest of eyes and ears. --Shak" {
-    }
-
   }
-
 }

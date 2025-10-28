@@ -1,62 +1,50 @@
 dictionary-entry headword="Brown" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Browner}; superl. {Brownest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Brown , n. A dark color inclining to red or yellow, resulting from the mixture of red and black, or of red, black, and yellow; a tawny, dusky hue. Brown \\Brown\\, a. [OE. brun, broun, AS. br?n; akin to D. bruin, OHG. br?n, Icel. br?nn, Sw. brun, Dan. bruun, G. braun, Lith. brunas, Skr. babhru. [root]93, 253. Cf" {
-      cross-reference type="related term" target="Bruin"
-      cross-reference type="related term" target="Beaver"
-      cross-reference type="related term" target="Burnish"
+  
+  etymology "[OE. brun, broun, AS. brün; akin to D. bruin, OHG. brün, Icel. brúnn, Sw. brun, Dan. bruun, G. braun, Lith. brunas, Skr. babhru. √93, 253. Cf. Bruin, Beaver, Burnish, Brunette.]"
+  pronunciation respelling="(broun)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Of a dark color, of various shades between black and red or yellow." {
+      
+      example sentence="Cheeks brown as the oak leaves." {
+        citation source="Longfellow."
+      }
+      
+      label type="domain" value="Min."
+      
+      label type="domain" value="Min."
     }
-
   }
-
-  phrase key="Brunette" {
-    definition "] Of a dark color, of various shades between black and red or yellow. Cheeks brown as the oak leaves. --Longfellow"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A dark color inclining to red or yellow, resulting from the mixture of red and black, or of red, black, and yellow; a tawny, dusky hue." {
+    }
   }
-
-  phrase key="Brown Bess" {
-    definition "the old regulation flintlock smoothbore musket, with bronzed barrel, formerly used in the British army"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make brown or dusky." {
+      
+      example sentence="""
+A trembling twilight o’er welkin moves,
+ Browns the dim void and darkens deep the groves.
+""" {
+        citation source="Barlow."
+      }
+    }
+    
+    sense definition="To make brown by scorching slightly; as, to brown meat or flour." {
+    }
+    
+    sense definition="To give a bright brown color to, as to gun barrels, by forming a thin coat of oxide on their surface." {
+    }
   }
-
-  phrase key="Brown bread" {
-    definition "Dark colored bread; esp. a kind made of unbolted wheat flour, sometimes called in the United States Graham bread. --Shak. (b) Dark colored bread made of rye meal and Indian meal, or of wheat and rye or Indian; rye and Indian bread"
-    example "He would mouth with a beggar though she smelt brown bread and garlic."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become brown." {
+    }
   }
-
-  phrase key="Brown coal" {
-    definition "wood coal. See"
-  }
-
-  phrase key="Brown hematite" {
-    definition "or , the hydrous iron oxide, limonite, which has a brown streak. See"
-  }
-
-  phrase key="Brown holland" {
-    definition "See under"
-  }
-
-  phrase key="Brown paper" {
-    definition "dark colored paper, esp. coarse wrapping paper, made of unbleached materials"
-  }
-
-  phrase key="Brown spar" {
-    definition "a ferruginous variety of dolomite, in part identical with ankerite"
-  }
-
-  phrase key="Brown stone" {
-    definition "See"
-  }
-
-  phrase key="Brown stout" {
-    definition "a strong kind of porter or malt liquor"
-  }
-
-  phrase key="Brown study" {
-    definition "a state of mental abstraction or serious reverie. --W. Irving. Brown \\Brown\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Browning" {
-    definition "To make brown or dusky. A trembling twilight o'er welkin moves, Browns the dim void and darkens deep the groves. --Barlow"
-  }
-
 }

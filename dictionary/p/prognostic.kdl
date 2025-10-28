@@ -1,16 +1,35 @@
 dictionary-entry headword="Prognostic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Prog*nos\"tic" region="General American"
-
-  etymology "Gr. ?. See {Prognosis}."
-
+  
+  etymology "[Gr. προγνωστικόν. See Prognosis.]"
+  pronunciation respelling="Prog-nos′tic" language="en" script="Latn"
+  pronunciation respelling="Prog-nos′tic" language="en" script="Latn"
+  pronunciation respelling="Prog-nos′tic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="That which prognosticates; a sign by which a future event may be known or foretold; an indication; a sign or omen; hence, a foretelling; a prediction. That choice would inevitably be considered by the country as a prognostic of the highest import. --Macaulay" {
+    
+    sense definition="Indicating something future by signs or symptoms; foreshowing; aiding in prognosis; as, the prognostic symptoms of a disease; prognostic signs." {
     }
-
-    sense definition="A sign or symptom indicating the course and termination of a disease. --Parr. Syn: Sign; omen; presage; token; indication. Prognostic \\Prog*nos\"tic\\, v. t. To prognosticate. [Obs.]" {
-      label type="domain" value="Medicine"
-    }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That which prognosticates; a sign by which a future event may be known or foretold; an indication; a sign or omen; hence, a foretelling; a prediction." {
+      
+      example sentence="""
+That choice would inevitably be considered by the country
+ as a prognostic of the highest import.
+""" {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="A sign or symptom indicating the course and termination of a disease." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To prognosticate." {
+    }
+  }
 }

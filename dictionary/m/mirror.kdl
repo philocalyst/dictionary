@@ -1,28 +1,44 @@
 dictionary-entry headword="Mirror" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mir\"ror" region="General American"
-
+  
+  etymology "[OE. mirour, F. miroir, OF. also mireor, fr. (assumed) LL. miratorium, fr. mirare to look at, L. mirari to wonder. See Marvel, and cf. Miracle, Mirador.]"
+  pronunciation respelling="Mir′ror" language="en" script="Latn"
+  pronunciation respelling="Mir′ror" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Mirror , n. [OE. mirour, F. miroir, OF. also mireor, fr. (assumed) LL. miratorium, fr. mirare to look at, L. mirari to wonder. See , and cf" {
-      cross-reference type="related term" target="Marvel"
-      cross-reference type="related term" target="Miracle"
+    
+    sense definition="A looking-glass or a speculum; any glass or polished substance that forms images by the reflection of rays of light." {
+      
+      example sentence="""
+And in her hand she held a mirror bright,
+ Wherein her face she often viewèd fair.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="That which gives a true representation, or in which a true image may be seen; hence, a pattern; an exemplar." {
+      
+      example sentence="She is mirour of all courtesy." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+O goddess, heavenly bright,
+ Mirror of grace and majesty divine.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="See Speculum." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Mirador" {
-    definition "A looking-glass or a speculum; any glass or polished substance that forms images by the reflection of rays of light. And in her hand she held a mirror bright, Wherein her face she often viewd fair. --Spenser"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To reflect, as in a mirror." {
+    }
   }
-
-  phrase key="Mirror carp" {
-    definition "a domesticated variety of the carp, having only three or fur rows of very large scales side"
-  }
-
-  phrase key="Mirror plate" {
-    definition "A flat glass mirror without a frame. (b) Flat glass used for making mirrors"
-  }
-
-  phrase key="Mirror writing" {
-    definition "a manner or form of backward writing, making manuscript resembling in slant and order of letters the reflection of ordinary writing in a mirror. The substitution of this manner of writing for the common manner is a symptom of some kinds of nervous disease. Mirror \\Mir\"ror\\, v. t. To reflect, as in a mirror"
-  }
-
 }

@@ -1,30 +1,63 @@
 dictionary-entry headword="Busy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bus\"y" region="General American"
-
+  
+  etymology "[OE. busi, bisi, AS. bysig; akin to D. bezig, LG. besig; cf. Skr. bhūsh to be active, busy.]"
+  pronunciation respelling="(bĭz′zy̆)" language="en" script="Latn"
+  pronunciation respelling="(bĭz′zy̆)" language="en" script="Latn"
+  pronunciation respelling="(bĭz′zĭd)" language="en" script="Latn"
+  pronunciation respelling="Bus′y " language="en" script="Latn"
+  pronunciation respelling="Bus′y " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Engaged in some business; hard at work (either habitually or only for the time being); occupied with serious affairs; not idle nor at leisure; as, a busy merchant. Sir, my mistress sends you word That she is busy, and she can not come. --Shak" {
+    
+    sense definition="Engaged in some business; hard at work (either habitually or only for the time being); occupied with serious affairs; not idle nor at leisure; as, a busy merchant." {
+      
+      example sentence="""
+Sir, my mistress sends you word
+ That she is busy, and she can not come.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Crowded with business or activities; -- said of places and times; as, a busy street. To-morrow is a busy day. --Shak" {
+    
+    sense definition="Constantly at work; diligent; active." {
+      
+      example sentence="Busy hammers closing rivets up." {
+        citation source="Shak."
+      }
+      
+      example sentence="Religious motives . . . are so busy in the heart." {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="Crowded with business or activities; – said of places and times; as, a busy street." {
+      
+      example sentence="To-morrow is a busy day." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Officious; meddling; foolish active." {
+      
+      example sentence="On meddling monkey, or on busy ape." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Careful; anxious." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Constantly at work; diligent; active. Busy hammers closing rivets up. --Shak. Religious motives . . . are so busy in the heart. --Addison" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make or keep busy; to employ; to engage or keep engaged; to occupy; as, to busy one’s self with books." {
+      
+      example sentence="""
+Be it thy course to busy giddy minds
+ With foreign quarrels.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Officious; meddling; foolish active. On meddling monkey, or on busy ape. --Shak" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Careful; anxious. [Obs.] --Chaucer. Syn: Diligent; industrious; assiduous; active; occupied; engaged. Busy \\Bus\"y\\ (b[i^]z\"z[y^]), v. t. [imp. & p. p. (b[i^]z\"z[i^]d); p. pr. & vb. n. .] [AS. bysgian.] To make or keep busy; to employ; to engage or keep engaged; to occupy; as, to busy one's self with books. Be it thy course to busy giddy minds With foreign quarrels. --Shak" {
-      cross-reference type="related term" target="Busied"
-      cross-reference type="related term" target="Busying"
-    }
-
-  }
-
 }

@@ -1,18 +1,31 @@
 dictionary-entry headword="Harry" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Har\"ry" region="General American"
-
-  etymology "imp. & p. p. {Harried}( ?); p. pr. & vb. n. {Harrying}."
-
-  part-of-speech pos="verb" {
-    sense definition="Harry , v. t. [OF. harwen, herien, her[yogh]ien, AS. hergian to act as an army, to ravage, plunder, fr. here army; akin to G. here army; akin to G. heer, Icel. herr, Goth. harjis, and Lith. karas war. Gf" {
-      cross-reference type="related term" target="Harbor"
-      cross-reference type="related term" target="Herald"
+  
+  etymology "[OE. harwen, herien, herȝien, AS. hergian to act as an army, to ravage, plunder, fr. here army; akin to G. heer, Icel. herr, Goth. harjis, and Lith. karas war. Cf. Harbor, Herald, Heriot.]"
+  pronunciation respelling="(-ry̆)" language="en" script="Latn"
+  pronunciation respelling="(-rĭd)" language="en" script="Latn"
+  pronunciation respelling="Har′ry " language="en" script="Latn"
+  pronunciation respelling="Har′ry" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strip; to pillage; to lay waste; as, the Northmen came several times and harried the land." {
+      
+      example sentence="To harry this beautiful region." {
+        citation source="W. Irving."
+      }
+      
+      example sentence="A red squirrel had harried the nest of a wood thrush." {
+        citation source="J. Burroughs."
+      }
     }
-
+    
+    sense definition="To agitate; to worry; to harrow; to harass." {
+    }
   }
-
-  phrase key="Heriot" {
-    definition "To strip; to lay waste; as, the Northmen came several times and harried the land. To harry this beautiful region. --W. Irving. A red squirrel had harried the nest of a wood thrush. --J. Burroughs"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a predatory incursion; to plunder or lay waste." {
+    }
   }
-
 }

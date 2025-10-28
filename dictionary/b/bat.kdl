@@ -1,51 +1,74 @@
 dictionary-entry headword="Bat" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Siamese."
-
-  part-of-speech pos="adjective" {
-    sense definition="To bate or flutter, as a hawk. [Obs. or Prov. Eng.]" {
-    }
-
-    sense definition="In badminton, tennis, and similar games, a racket" {
-    }
-
-    sense definition="A stroke; a sharp blow. [Colloq. or Slang]" {
-    }
-
-    sense definition="A stroke of work. [Scot. & Prov. Eng.]" {
-    }
-
-    sense definition="Rate of motion; speed. [Colloq.] --Pall Mall Mag" {
-      example "A vast host of fowl . . . making at full bat for the North Sea."
-    }
-
-    sense definition="A spree; a jollification. [Slang, U. S.]" {
-    }
-
-  }
-
+  
+  etymology "[OE. batte, botte, AS. batt; perhaps fr. the Celtic; cf. Ir. bat, bata, stick, staff; but cf. also F. batte a beater (thing), wooden sword, battre to beat.]"
+  pronunciation respelling="(băt)" language="en" script="Latn"
+  pronunciation respelling="(băt′tĕd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To wink. [Local, U. S. & Prov Eng.] Bat \\Bat\\, n" {
+    
+    sense definition="A large stick; a club; specifically, a piece of wood with one end thicker or broader than the other, used in playing baseball, cricket, etc." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Manner; rate; condition; state of health. [Scot. & Prov. Eng.] Bat \\Bat\\, v. t. [imp. & p. p. (?); p. pr. & vb. n" {
-      cross-reference type="related term" target="Batted"
+    
+    sense definition="In badminton, tennis, and similar games, a racket." {
     }
-
+    
+    sense definition="A sheet of cotton used for filling quilts or comfortables; batting." {
+    }
+    
+    sense definition="A part of a brick with one whole end; a brickbat." {
+    }
+    
+    sense definition="Shale or bituminous shale." {
+    }
+    
+    sense definition="A stroke; a sharp blow." {
+    }
+    
+    sense definition="A stroke of work." {
+    }
+    
+    sense definition="Rate of motion; speed." {
+    }
+    
+    sense definition="A spree; a jollification." {
+    }
+    
+    sense definition="Manner; rate; condition; state of health." {
+      
+      label type="domain" value="Machinery"
+    }
   }
-
-  phrase key="Batting" {
-    definition "] To strike or hit with a bat or a pole; to cudgel; to beat. --Holland. Bat \\Bat\\, v. i. To use a bat, as in a game of baseball. Bat \\Bat\\, n. r-blaka (le[eth]r leather), Icel. blaka to flutter.] (Zo[\"o]l.) One of the Cheiroptera, an order of flying mammals, in which the wings are formed by a membrane stretched between the elongated fingers, legs, and tail. The common bats are small and insectivorous. See and"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To strike or hit with a bat or a pole; to cudgel; to beat." {
+    }
   }
-
-  phrase key="Bat tick" {
-    definition "A large stick; a club; specifically, a piece of wood with one end thicker or broader than the other, used in playing baseball, cricket, etc"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To use a bat, as in a game of baseball; when used with a numerical postmodifier it indicates a baseball player’s performance (as a decimal) at bat; as, he batted .270 in 1993 (i.e. he got safe hits in 27 percent of his official turns at bat)." {
+    }
   }
-
-  phrase key="Bat bolt" {
-    definition "a bolt barbed or jagged at its butt or tang to make it hold the more firmly. --Knight"
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To bate or flutter, as a hawk." {
+    }
+    
+    sense definition="To wink." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One of the Chiroptera, an order of flying mammals, in which the wings are formed by a membrane stretched between the elongated fingers, legs, and tail. The common bats are small and insectivorous. See Chiroptera and Vampire." {
+      
+      example sentence="Silent bats in drowsy clusters cling." {
+        citation source="Goldsmith."
+      }
+      
+      label type="domain" value="Zool."
+    }
+  }
 }

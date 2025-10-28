@@ -1,15 +1,20 @@
-dictionary-entry headword="Affiance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Af*fi\"ance" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Affiance , n. [OE. afiaunce trust, confidence, OF. afiance, fr. afier to trust, fr. LL. affidare to trust; ad + fidare to trust, fr. L. fides faith. See , and cf" {
-      cross-reference type="related term" target="Faith"
+dictionary-entry headword="affiance" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Cf. OF. afiancier, fr. afiance.]"
+  pronunciation respelling="(ăf-fī′anst)" language="en" script="Latn"
+  pronunciation respelling="(ăf-fī′an-sĭng)" language="en" script="Latn"
+  pronunciation respelling="af-fi′ance" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To betroth; to pledge one’s faith to for marriage, or solemnly promise (one's self or another) in marriage." {
+      
+      example sentence="To me, sad maid, he was affianced." {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="To assure by promise." {
+    }
   }
-
-  phrase key="Affidavit" {
-    definition "Plighted faith; marriage contract or promise"
-  }
-
 }

@@ -1,19 +1,36 @@
 dictionary-entry headword="Portraiture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Por\"trai*ture" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A portrait; a likeness; a painted resemblance; hence, that which is copied from some example or model. For, by the image of my cause, I see The portraiture of his. --Shak. Divinity maketh the love of ourselves the pattern; the love of our neighbors but the portraiture. --Bacon" {
-    }
-
-  }
-
+  
+  etymology "[F. portraiture.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Por′trai-ture " language="en" script="Latn"
+  pronunciation respelling="Por′trai-ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pictures, collectively; painting. [Obs.] --Chaucer" {
+    
+    sense definition="A portrait; a likeness; a painted resemblance; hence, that which is copied from some example or model." {
+      
+      example sentence="""
+For, by the image of my cause, I see
+ The portraiture of his.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Divinity maketh the love of ourselves the pattern; the love of our neighbors but the portraiture." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="The art or practice of making portraits. --Walpole" {
+    
+    sense definition="Pictures, collectively; painting." {
     }
-
+    
+    sense definition="The art or practice of making portraits." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To represent by a portrait, or as by a portrait; to portray." {
+    }
+  }
 }

@@ -1,17 +1,73 @@
 dictionary-entry headword="Prompt" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Prompt , n. A limit of time given for payment of an account for produce purchased, this limit varying with different goods. See" {
-      label type="domain" value="Com"
+  
+  etymology "[F. prompt, L. promptus, properly, brought forth (to light or view), hence, visible, evident, at hand, ready, quick, – p. p. of promere to take or bring forth; pro forth + emere to take. See Redeem. ]"
+  pronunciation respelling="(prŏmt; 215)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Ready and quick to act as occasion demands; meeting requirements readily; not slow, dilatory, or hesitating in decision or action; responding on the instant; immediate; as, prompt in obedience or compliance; – said of persons." {
+      
+      example sentence="Very discerning and prompt in giving orders." {
+        citation source="Clarendon."
+      }
+      
+      example sentence="""
+Tell him I am prompt
+ To lay my crown at’s feet.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="And you, perhaps, too prompt in your replies." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Done or rendered quickly, readily, or immediately; given without delay or hesitation; – said of conduct; as, prompt assistance." {
+      
+      example sentence="""
+When Washington heard the voice of his country in distress,
+ his obedience was prompt.
+""" {
+        citation source="Ames."
+      }
+    }
+    
+    sense definition="Easy; unobstructed." {
+      
+      example sentence="The reception of the light into the body of the building was very prompt." {
+        citation source="Sir H. Wotton."
+      }
+    }
   }
-
-  phrase key="Prompt-note" {
-    definition "To cover any probable difference of price which might arise before the expiration of the prompt, which for this article is three months. --J. S. Mill. Prompt \\Prompt\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A limit of time given for payment of an account for produce purchased, this limit varying with different goods. See Prompt-note." {
+      
+      example sentence="To cover any probable difference of price which might arise before the expiration of the prompt, which for this article [tea] is three months." {
+        citation source="J. S. Mill."
+      }
+    }
   }
-
-  phrase key="Prompting" {
-    definition "To assist or induce the action of; to move to action; to instigate; to incite. God first . . . prompted on the infirmities of the infant world by temporal prosperity. --Jer. Taylor"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To assist or induce the action of; to move to action; to instigate; to incite." {
+      
+      example sentence="God first . . . prompted on the infirmities of the infant world by temporal prosperity." {
+        citation source="Jer. Taylor."
+      }
+    }
+    
+    sense definition="To suggest; to dictate." {
+      
+      example sentence="And whispering angles prompt her golden dreams." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To remind, as an actor or an orator, of words or topics forgotten." {
+    }
   }
-
 }

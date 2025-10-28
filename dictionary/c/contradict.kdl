@@ -1,16 +1,47 @@
 dictionary-entry headword="Contradict" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con`tra*dict\"" region="General American"
-
-  etymology "imp. & p. p. {Contradicted}; p. pr. & vb. n. {Contradicting}."
-
-  part-of-speech pos="verb" {
-    sense definition="Contradict , v. t. [L. contradictus, p. p. of contradicere to speak against; contra + dicere to speak. See" {
+  
+  etymology "[L. contradictus, p. p. of contradicere to speak against; contra + dicere to speak. See Diction.]"
+  pronunciation respelling="Conˊtra-dict′" language="en" script="Latn"
+  pronunciation respelling="Conˊtra-dict" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To assert the contrary of; to oppose in words; to take issue with; to gainsay; to deny the truth of, as of a statement or a speaker; to impugn." {
+      
+      example sentence="""
+Dear Duff, I prithee, contradict thyself,
+ And say it is not so.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The future can not contradict the past." {
+        citation source="Wordsworth."
+      }
     }
-
+    
+    sense definition="To be contrary to; to oppose; to resist." {
+      
+      example sentence="No truth can contradict another truth." {
+        citation source="Hooker."
+      }
+      
+      example sentence="""
+A greater power than we can contradict
+ Hath thwarted our intents.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Diction" {
-    definition "To assert the contrary of; to oppose in words; to take issue with; to gainsay; to deny the truth of, as of a statement or a speaker; to impugn. Dear Duff, I prithee, contradict thyself, And say it is not so. --Shak. The future can not contradict the past. --Wordsworth"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To oppose in words; to gainsay; to deny, or assert the contrary of, something." {
+      
+      example sentence="They . . . spake against those things which were spoken by Paul, contradicting and blaspheming." {
+        citation source="Acts xiii. 45."
+      }
+    }
   }
-
 }

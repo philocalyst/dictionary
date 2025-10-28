@@ -1,26 +1,64 @@
 dictionary-entry headword="Contest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*test\"" region="General American"
-
-  etymology "imp. & p. p. {Contested}; p. pr. & vb. n. {Contesting}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To make a subject of dispute, contention, litigation, or emulation; to contend for; to call in question; to controvert; to oppose; to dispute. The people . . . contested not what was done. --Locke. Few philosophical aphorisms have been more frequenty repeated, few more contested than this. --J. D. Morell" {
+  
+  etymology "[F. contester, fr. L. contestari to call to witness, contestari litem to introduce a lawsuit by calling witnesses, to bring an action; con- + testari to be a witness, testic witness. See Testify.]"
+  pronunciation respelling="Con-test′" language="en" script="Latn"
+  pronunciation respelling="Con-test′" language="en" script="Latn"
+  pronunciation respelling="Con′test" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a subject of dispute, contention, litigation, or emulation; to contend for; to call in question; to controvert; to oppose; to dispute." {
+      
+      example sentence="The people . . . contested not what was done." {
+        citation source="Locke."
+      }
+      
+      example sentence="Few philosophical aphorisms have been more frequenty repeated, few more contested than this." {
+        citation source="J. D. Morell."
+      }
     }
-
-    sense definition="To make a subject of litigation; to defend, as a suit; to dispute or resist; as a claim, by course of law; to controvert" {
-      label type="domain" value="Law"
+    
+    sense definition="To strive earnestly to hold or maintain; to struggle to defend; as, the troops contested every inch of ground." {
     }
-
+    
+    sense definition="To make a subject of litigation; to defend, as a suit; to dispute or resist; as a claim, by course of law; to controvert." {
+      
+      label type="domain" value="Polit."
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To engage in contention, or emulation; to contend; to strive; to vie; to emulate; – followed usually by with." {
+      
+      example sentence="The difficulty of an argument adds to the pleasure of contesting with it, when there are hopes of victory." {
+        citation source="Bp. Burnet."
+      }
+      
+      example sentence="Of man, who dares in pomp with Jove contest?" {
+        citation source="Pope."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To strive earnestly to hold or maintain; to struggle to defend; as, the troops contested every inch of ground" {
+    
+    sense definition="Earnest dispute; strife in argument; controversy; debate; altercation." {
+      
+      example sentence="Leave all noisy contests, all immodest clamors and brawling language." {
+        citation source="I. Watts."
+      }
     }
-
+    
+    sense definition="Earnest struggle for superiority, victory, defense, etc.; competition; emulation; strife in arms; conflict; combat; encounter." {
+      
+      example sentence="The late battle had, in effect, been a contest between one usurper and another." {
+        citation source="Hallam."
+      }
+      
+      example sentence="It was fully expected that the contest there would be long and fierce." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="To contest an election" {
-    definition "Earnest dispute; strife in argument; controversy; debate; altercation. Leave all noisy contests, all immodest clamors and brawling language. --I. Watts"
-  }
-
 }

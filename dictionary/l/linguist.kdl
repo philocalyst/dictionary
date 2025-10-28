@@ -1,13 +1,26 @@
 dictionary-entry headword="Linguist" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lin\"guist" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A master of the use of language; a talker. [Obs.] I'll dispute with him; He's a rare linguist. --J. Webster" {
+  
+  etymology "[L. lingua tongue, speech, language: cf. F. linguiste.]"
+  pronunciation respelling="(lĭṉ′gwĭst)" language="en" script="Latn"
+  pronunciation respelling="Lin′guist " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A master of the use of language; a talker." {
+      
+      example sentence="""
+I’ll dispute with him;
+ He's a rare linguist.
+""" {
+        citation source="J. Webster."
+      }
     }
-
-    sense definition="A person skilled in languages. There too were Gibbon, the greatest historian, and Jones, the greatest linguist, of the age. --Macaulay" {
+    
+    sense definition="A person skilled in languages." {
+      
+      example sentence="There too were Gibbon, the greatest historian, and Jones, the greatest linguist, of the age." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
 }

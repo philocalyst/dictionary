@@ -1,17 +1,75 @@
 dictionary-entry headword="Drug" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Drug , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Drugged"
+  
+  etymology "[See 1st Drudge.]"
+  pronunciation respelling="(drŭg)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To drudge; to toil laboriously." {
     }
-
   }
-
-  phrase key="Drugging" {
-    definition "To affect or season with drugs or ingredients; esp., to stupefy by a narcotic drug. Also Fig. The laboring masses . . . [were] drugged into brutish good humor by a vast system of public spectacles. --C. Kingsley. Drug thy memories, lest thou learn it. --Tennyson"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A drudge (?)." {
+    }
   }
-
-  phrase key="Dry" {
-    definition "Any animal, vegetable, or mineral substance used in the composition of medicines; any stuff used in dyeing or in chemical operations. Whence merchants bring Their spicy drugs. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any animal, vegetable, or mineral substance used in the composition of medicines." {
+      
+      example sentence="""
+Whence merchants bring
+ Their spicy drugs.
+"""
+    }
+    
+    sense definition="Any commodity that lies on hand, or is not salable; an article of slow sale, or in no demand; – used often in the phrase “a drug on the market”." {
+      
+      example sentence="And virtue shall a drug become." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="any stuff used in dyeing or in chemical operations." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To prescribe or administer drugs or medicines." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To affect or season with drugs or ingredients; esp., to stupefy by a narcotic drug. Also Fig." {
+      
+      example sentence="The laboring masses . . . [were] drugged into brutish good humor by a vast system of public spectacles." {
+        citation source="C. Kingsley."
+      }
+      
+      example sentence="Drug thy memories, lest thou learn it." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To tincture with something offensive or injurious." {
+      
+      example sentence="""
+Drugged as oft,
+ With hatefullest disrelish writhed their jaws.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To dose to excess with, or as with, drugs." {
+      
+      example sentence="With pleasure drugged, he almost longed for woe." {
+        citation source="Byron."
+      }
+    }
+  }
 }

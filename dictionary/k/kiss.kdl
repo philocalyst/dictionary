@@ -1,19 +1,66 @@
 dictionary-entry headword="Kiss" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="To make or give salutation with the lips in token of love, respect, etc.; as, kiss and make friends" {
+  
+  etymology "[OE. kissen, cussen, AS. cyssan, fr. coss a kiss; of uncertain origin; akin to D. kus, G. kuss, Icel. koss.]"
+  pronunciation respelling="(kĭs)" language="en" script="Latn"
+  pronunciation respelling="(kĭst)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To salute with the lips, as a mark of affection, reverence, submission, forgiveness, etc." {
+      
+      example sentence="""
+He . . . kissed her lips with such a clamorous smack,
+ That at the parting all the church echoed.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To meet; to come in contact; to touch fondly. Like fire and powder, Which as they kiss consume. --Shak. Rose, rose and clematis, Trail and twine and clasp and kiss. --Tennyson" {
+    
+    sense definition="To touch gently, as if fondly or caressingly." {
+      
+      example sentence="When the sweet wind did gently kiss the trees." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Kissing comfit" {
-    definition "a perfumed sugarplum to sweeten the breath. --Shak. Kiss \\Kiss\\, v. t. [imp. & p. p. ;p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make or give salutation with the lips in token of love, respect, etc.; as, kiss and make friends." {
+    }
+    
+    sense definition="To meet; to come in contact; to touch fondly." {
+      
+      example sentence="""
+Like fire and powder,
+ Which as they kiss consume.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Rose, rose and clematis,
+ Trail and twine and clasp and kiss.
+""" {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Kissing" {
-    definition "To salute with the lips, as a mark of affection, reverence, submission, forgiveness, etc. He . . . kissed her lips with such a clamorous smack, That at the parting all the church echoed. --Shak"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A salutation with the lips, as a token of affection, respect, etc.; as, a parting kiss; a kiss of reconciliation." {
+      
+      example sentence="Last with a kiss, she took a long farewell." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Dear as remembered kisses after death." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="A small piece of confectionery." {
+    }
   }
-
 }

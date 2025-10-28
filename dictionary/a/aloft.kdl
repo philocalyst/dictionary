@@ -1,20 +1,26 @@
 dictionary-entry headword="Aloft" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*loft\"" region="General American"
-
-  etymology "Pref. a- + loft, which properly meant air. See {Loft}."
-
-  part-of-speech pos="noun" {
-    sense definition="On high; in the air; high above the ground. --Milton" {
-      example "He steers his flight aloft."
+  
+  etymology "[Pref. a- + loft, which properly meant air. See Loft.]"
+  pronunciation respelling="(?; 115)" language="en" script="Latn"
+  pronunciation respelling="A-loft′ " language="en" script="Latn"
+  pronunciation respelling="A-loft′" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="On high; in the air; high above the ground." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="In the top; at the mast head, or on the higher yards or rigging; overhead; hence (Fig. and Colloq.), in or to heaven. Aloft \\A*loft\"\\, prep. Above; on top of. [Obs.] Fresh waters run aloft the sea. --Holland" {
-      label type="domain" value="Nautical"
+    
+    sense definition="In the top; at the mast head, or on the higher yards or rigging; overhead; hence (Fig. and Colloq.), in or to heaven." {
     }
-
   }
-
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="Above; on top of." {
+      
+      example sentence="Fresh waters run aloft the sea." {
+        citation source="Holland."
+      }
+    }
+  }
 }

@@ -1,15 +1,35 @@
 dictionary-entry headword="Serpentine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ser\"pen*tine" region="General American"
-
+  
+  etymology "[L. serpentinus: cf. F. serpentin.]"
+  pronunciation respelling="Ser′pen-tine" language="en" script="Latn"
+  pronunciation respelling="Ser′pen-tine" language="en" script="Latn"
+  pronunciation respelling="Ser′pen-tine" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A mineral or rock consisting chiefly of the hydrous silicate of magnesia. It is usually of an obscure green color, often with a spotted or mottled appearance resembling a serpent's skin. Precious, or noble, serpentine is translucent and of a rich oil-green color. Note: Serpentine has been largely produced by the alteration of other minerals, especially of chrysolite" {
-      label type="domain" value="Min"
+    
+    sense definition="Resembling a serpent; having the shape or qualities of a serpent; subtle; winding or turning one way and the other, like a moving serpent; anfractuous; meandering; sinuous; zigzag; as, serpentine braid." {
+      
+      example sentence="""
+Thy shape
+ Like his, and color serpentine.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A kind of ancient cannon" {
-      label type="domain" value="Ordnance"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mineral or rock consisting chiefly of the hydrous silicate of magnesia. It is usually of an obscure green color, often with a spotted or mottled appearance resembling a serpent’s skin. Precious, or noble, serpentine is translucent and of a rich oil-green color." {
+    }
+    
+    sense definition="A kind of ancient cannon." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To serpentize." {
+    }
+  }
 }

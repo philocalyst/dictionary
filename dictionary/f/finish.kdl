@@ -1,50 +1,57 @@
 dictionary-entry headword="Finish" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fin\"ish" region="General American"
-
+  
+  etymology "[F. finir (with a stem finiss- in several forms, whence E. -ish: see -ish.),fr. L. finire to limit, finish, end, fr. finis boundary, limit, end; perh. for fidnis, and akin findere to cleave, E. fissure.]"
+  pronunciation respelling="Fin′ish" language="en" script="Latn"
+  pronunciation respelling="Fin′ish" language="en" script="Latn"
+  pronunciation respelling="Fin′ish" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To arrive at the end of; to bring to an end; to put an end to; to make an end of; to terminate." {
+      
+      example sentence="""
+And heroically hath finished
+ A life heroic.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To bestow the last required labor upon; to complete; to bestow the utmost possible labor upon; to perfect; to accomplish; to polish." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To come to an end; to terminate." {
+      
+      example sentence="His days may finish ere that hapless time." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To end; to die." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To come to an end; to terminate. His days may finish ere that hapless time. --Shak" {
+    
+    sense definition="That which finishes, puts an end to� or perfects." {
     }
-
-    sense definition="To end; to die. --Shak. Finish \\Fin\"ish\\, n" {
+    
+    sense definition="The joiner work and other finer work required for the completion of a building, especially of the interior. See Inside finish, and Outside finish." {
     }
-
-    sense definition="That which finishes, puts an end to? or perfects" {
+    
+    sense definition="The labor required to give final completion to any work; hence, minute detail, careful elaboration, or the like." {
     }
-
-    sense definition="To bestow the last required labor upon; to complete; to bestow the utmost possible labor upon; to perfect; to accomplish; to polish. Syn: To end; terminate; close; conclude; complete; accomplish; perfect" {
+    
+    sense definition="See Finishing coat, under Finishing." {
     }
-
+    
+    sense definition="The result of completed labor, as on the surface of an object; manner or style of finishing; as, a rough, dead, or glossy finish given to cloth, stone, metal, etc." {
+    }
+    
+    sense definition="Completion; – opposed to start, or beginning." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The joiner work and other finer work required for the completion of a building, especially of the interior. See , and" {
-      label type="domain" value="Arch"
-      cross-reference type="related term" target="Inside finish"
-      cross-reference type="related term" target="Outside finish"
-    }
-
-    sense definition="The labor required to give final completion to any work; hence, minute detail, careful elaboration, or the like. (b) See , under" {
-      label type="domain" value="Fine Arts"
-      cross-reference type="related term" target="Finishing coat"
-      cross-reference type="related term" target="Finishing"
-    }
-
-    sense definition="The result of completed labor, as on the surface of an object; manner or style of finishing; as, a rough, dead, or glossy finish given to cloth, stone, metal, etc" {
-    }
-
-    sense definition="To arrive at the end of; to bring to an end; to put an end to; to make an end of; to terminate. And heroically hath finished A life heroic. --Milton" {
-    }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Completion; -- opposed to , or . Finish \\Fin\"ish\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. finir (with a stem finiss- in several forms, whence E. -ish: see -ish.),fr. L. finire to limit, finish, end, fr. finis boundary, limit, end; perh. for fidnis, and akin findere to cleave, E. fissure.]" {
-      cross-reference type="related term" target="start"
-      cross-reference type="related term" target="beginning"
-      cross-reference type="related term" target="Finished"
-      cross-reference type="related term" target="Finishing"
-    }
-
-  }
-
 }

@@ -1,15 +1,41 @@
 dictionary-entry headword="Rascal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ras`cal" region="General American"
-
-  etymology "OE. rascaille rabble, probably from an OF. racaille, F. racaille the rabble, rubbish, probably akin to F. racler to scrape, (assumed) LL. rasiculare, rasicare, fr. L. radere, rasum. See {Rase}, v."
-
-  part-of-speech pos="adjective" {
-    sense definition="One of the rabble; a low, common sort of person or creature; collectively, the rabble; the common herd; also, a lean, ill-conditioned beast, esp. a deer. [Obs.] He smote of the people seventy men, and fifty thousand of the rascal. --Wyclif (1 Kings [1 Samuel] vi. 19). Poor men alone? No, no; the noblest deer hath them [horns] as huge as the rascal. --Shak" {
+  
+  etymology "[OE. rascaille rabble, probably from an OF. racaille, F. racaille the rabble, rubbish, probably akin to F. racler to scrape, (assumed) LL. rasiculare, rasicare, fr. L. radere, rasum. See Rase, verb]"
+  pronunciation respelling="(răs′kal)" language="en" script="Latn"
+  pronunciation respelling="Ras′cal " language="en" script="Latn"
+  pronunciation respelling="Ras′cal" language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="One of the rabble; a low, common sort of person or creature; collectively, the rabble; the common herd; also, a lean, ill-conditioned beast, esp. a deer." {
+      
+      example sentence="He smote of the people seventy men, and fifty thousand of the rascal." {
+        citation source="Wyclif (1 Kings [1 Samuel] vi. 19)."
+      }
+      
+      example sentence="Poor men alone? No, no; the noblest deer hath them [horns] as huge as the rascal." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A mean, trickish fellow; a base, dishonest person; a rogue; a scoundrel; a trickster. For I have sense to serve my turn in store, And he's a rascal who pretends to more. --Dryden" {
+    
+    sense definition="A mean, trickish fellow; a base, dishonest person; a rogue; a scoundrel; a trickster." {
+      
+      example sentence="""
+For I have sense to serve my turn in store,
+ And he’s a rascal who pretends to more.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to the common herd or common people; low; mean; base." {
+      
+      example sentence="While she called me rascal fiddler." {
+        citation source="Shak."
+      }
+    }
+  }
 }

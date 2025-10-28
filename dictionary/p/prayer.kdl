@@ -1,27 +1,32 @@
 dictionary-entry headword="Prayer" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pray\"er" region="General American"
-
-  etymology "OE. preiere, OF. preiere, F. pri[`e"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of praying, or of asking a favor; earnest request or entreaty; hence, a petition or memorial addressed to a court or a legislative body. --Chaucer" {
-      example "Their meek preyere."
+  
+  etymology "[OE. preiere, OF. preiere, F. prière, fr. L. precarius obtained by prayer, fr. precari to pray. See Pray, intransitive verb]"
+  pronunciation respelling="(�; 277)" language="en" script="Latn"
+  pronunciation respelling="Pray′er" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who prays; a supplicant." {
     }
-
-    sense definition="The act of addressing supplication to a divinity, especially to the true God; the offering of adoration, confession, supplication, and thanksgiving to the Supreme Being; as, public prayer; secret prayer. As he is famed for mildness, peace, and prayer. --Shak" {
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="The act of praying, or of asking a favor; earnest request or entreaty; hence, a petition or memorial addressed to a court or a legislative body." {
     }
-
-    sense definition="The form of words used in praying; a formula of supplication; an expressed petition; especially, a supplication addressed to God; as, a written or extemporaneous prayer; to repeat one's prayers. He made those excellent prayers which were published immediately after his death. --Bp. Fell" {
+    
+    sense definition="The act of addressing supplication to a divinity, especially to the true God; the offering of adoration, confession, supplication, and thanksgiving to the Supreme Being; as, public prayer; secret prayer." {
+      
+      example sentence="As he is famed for mildness, peace, and prayer." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The form of words used in praying; a formula of supplication; an expressed petition; especially, a supplication addressed to God; as, a written or extemporaneous prayer; to repeat one’s prayers." {
+      
+      example sentence="He made those excellent prayers which were published immediately after his death." {
+        citation source="Bp. Fell."
+      }
+    }
   }
-
-  phrase key="Prayer book" {
-    definition "a book containing devotional prayers"
-  }
-
-  phrase key="Prayer meeting" {
-    definition "a meeting or gathering for prayer to God. Syn: Petition; orison; supplication; entreaty; suit"
-  }
-
 }

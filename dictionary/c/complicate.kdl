@@ -1,16 +1,40 @@
 dictionary-entry headword="Complicate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"pli*cate" region="General American"
-
-  etymology "imp. & p. p. {Complicated}; p. pr. & vb. n. {Complicating}."
-
-  part-of-speech pos="noun" {
-    sense definition="Composed of two or more parts united; complex; complicated; involved. How poor, how rich, how abject, how august, How complicate, how wonderful is man! --Young" {
+  
+  etymology "[L. complicatus, p. p. of complicare to fold together. See Complex.]"
+  pronunciation respelling="Com′pli-cate" language="en" script="Latn"
+  pronunciation respelling="Com′pli-cate" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Composed of two or more parts united; complex; complicated; involved." {
+      
+      example sentence="""
+How poor, how rich, how abject, how august,
+ How complicate, how wonderful is man!
+""" {
+        citation source="Young."
+      }
     }
-
-    sense definition="Folded together, or upon itself, with the fold running lengthwise" {
-      label type="domain" value="Botany"
+    
+    sense definition="Folded together, or upon itself, with the fold running lengthwise." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fold or twist together; to combine intricately; to make complex; to combine or associate so as to make intricate or difficult." {
+      
+      example sentence="Nor can his complicated sinews fail." {
+        citation source="Young."
+      }
+      
+      example sentence="Avarice and luxury very often become one complicated principle of action." {
+        citation source="Addison."
+      }
+      
+      example sentence="When the disease is complicated with other diseases." {
+        citation source="Arbuthnot."
+      }
+    }
+  }
 }

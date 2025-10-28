@@ -1,18 +1,67 @@
 dictionary-entry headword="Throng" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Thring" region="General American"
-
-  etymology "imp. {Throng}."
-
-  part-of-speech pos="verb" {
-    sense definition="Thring , v. t. & i. [AS. [thorn]ringan. See .] To press, crowd, or throng. [Obs.] --Chaucer. Throng \\Throng\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Throng"
-      cross-reference type="related term" target="Thronged"
+  
+  etymology "[OE. þrong, þrang, AS. geþrang, fr. þringan to crowd, to press; akin to OS. thringan, D. & G. dringen, OHG. dringan, Icel. þryngva, þröngva, Goth. þriehan, D. & G. drang a throng, press, Icel. þröng a throng, Lith. trenkti to jolt, tranksmas a tumult. Cf. Thring.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A multitude of persons or of living beings pressing or pressed into a close body or assemblage; a crowd." {
     }
-
+    
+    sense definition="A great multitude; as, the heavenly throng." {
+      
+      example sentence="""
+So, with this bold opposer rushes on
+ This many-headed monster, multitude.
+""" {
+        citation source="Daniel."
+      }
+      
+      example sentence="""
+Not to know me argues yourselves unknown,
+ The lowest of your throng.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+I come from empty noise, and tasteless pomp,
+ From crowds that hide a monarch from himself.
+""" {
+        citation source="Johnson."
+      }
+    }
   }
-
-  phrase key="Thronging" {
-    definition "A multitude of persons or of living beings pressing or pressed into a close body or assemblage; a crowd"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To crowd together; to press together into a close body, as a multitude of persons; to gather or move in multitudes." {
+      
+      example sentence="I have seen the dumb men throng to see him." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To crowd, or press, as persons; to oppress or annoy with a crowd of living beings." {
+      
+      example sentence="Much people followed him, and thronged him." {
+        citation source="Mark v. 24."
+      }
+    }
+    
+    sense definition="To crowd into; to fill closely by crowding or pressing into, as a hall or a street." {
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Thronged; crowded; also, much occupied; busy." {
+      
+      example sentence="To the intent the sick . . . should not lie too throng." {
+        citation source="Robynson (More’s Utopia)."
+      }
+    }
+  }
 }

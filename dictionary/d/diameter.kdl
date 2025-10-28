@@ -1,25 +1,20 @@
 dictionary-entry headword="Diameter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di*am\"e*ter" region="General American"
-
-  etymology "F. diam[`e"
-
-  part-of-speech pos="adjective" {
-    sense definition="Any right line passing through the center of a figure or body, as a circle, conic section, sphere, cube, etc., and terminated by the opposite boundaries; a straight line which bisects a system of parallel chords drawn in a curve. (b) A diametral plane" {
-      label type="domain" value="Geom"
+  
+  etymology "[F. diamètre, L. diametros, fr. Gr. �; διά through + � measure. See Meter.]"
+  pronunciation respelling="Di-am′e-ter" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any right line passing through the center of a figure or body, as a circle, conic section, sphere, cube, etc., and terminated by the opposite boundaries; a straight line which bisects a system of parallel chords drawn in a curve." {
     }
-
-    sense definition="The length of a straight line through the center of an object from side to side; width; thickness; as, the diameter of a tree or rock. Note: In an elongated object the diameter is usually taken at right angles to the longer axis" {
+    
+    sense definition="A diametral plane." {
     }
-
-    sense definition="The distance through the lower part of the shaft of a column, used as a standard measure for all parts of the order. See" {
-      label type="domain" value="Arch"
-      cross-reference type="related term" target="Module"
+    
+    sense definition="The length of a straight line through the center of an object from side to side; width; thickness; as, the diameter of a tree or rock." {
     }
-
+    
+    sense definition="The distance through the lower part of the shaft of a column, used as a standard measure for all parts of the order. See Module." {
+    }
   }
-
-  phrase key="Conjugate diameters" {
-    definition "See under"
-  }
-
 }

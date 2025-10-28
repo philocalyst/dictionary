@@ -1,36 +1,47 @@
 dictionary-entry headword="Song" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. song, sang, fr. singan to sing; akin to D. zang, G. sang, Icel. s[\"o"
-
+  
+  etymology "[AS. song, sang, fr. singan to sing; akin to D. zang, G. sang, Icel. söngr, Goth. saggws. See Sing.]"
+  pronunciation respelling="(sŏng; 115)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Song (?; 115), n. ngr, Goeth. sagws. See" {
+    
+    sense definition="That which is sung or uttered with musical modulations of the voice, whether of a human being or of a bird, insect, etc." {
     }
-
+    
+    sense definition="A lyrical poem adapted to vocal music; a ballad." {
+    }
+    
+    sense definition="More generally, any poetical strain; a poem." {
+      
+      example sentence="""
+The bard that first adorned our native tongue
+ Tuned to his British lyre this ancient song.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Poetical composition; poetry; verse." {
+      
+      example sentence="This subject for heroic song." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="An object of derision; a laughingstock." {
+      
+      example sentence="And now am I their song, yea, I am their byword." {
+        citation source="Job xxx. 9."
+      }
+    }
+    
+    sense definition="A trifle; an insignificant sum of money; as, he bought it for a song." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Sing" {
-    definition "That which is sung or uttered with musical modulations of the voice, whether of a human being or of a bird, insect, etc. --Hawthorne"
-    example "That most ethereal of all sounds, the song of crickets."
-  }
-
-  phrase key="Old song" {
-    definition "a trifle; nothing of value. --Dr. H. More"
-    example "I do not intend to be thus put off with an old song."
-  }
-
-  phrase key="Song bird" {
-    definition "any singing bird; one of the Oscines"
-  }
-
-  phrase key="Song sparrow" {
-    definition "a very common North American sparrow (, or ) noted for the sweetness of its song in early spring. Its breast is covered with dusky brown streaks which form a blotch in the center"
-  }
-
-  phrase key="Song thrush" {
-    definition "a common European thrush (), noted for its melodius song; -- called also"
-  }
-
-  phrase key="mavis" {
-    definition "and . Syn: Sonnet; ballad; canticle; carol; canzonet; ditty; hymn; descant; lay; strain; poesy; verse"
-  }
-
 }

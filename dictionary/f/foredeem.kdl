@@ -1,13 +1,29 @@
 dictionary-entry headword="Foredeem" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fore*deem\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Foredeem , v. t. To recognize or judge in advance; to forebode. --Udall. Laugh at your misery, as foredeeming you An idle meteor. --J. Webster. Foredeem \\Fore*deem\"\\, v. i. [Cf. .] To know or discover beforehand; to foretell. [Obs.] Which [maid] could guess and foredeem of things past, present, and to come. --Genevan Test" {
-      cross-reference type="related term" target="Foredoom"
+  
+  etymology "[Cf. Foredoom.]"
+  pronunciation respelling="Fore-deem′" language="en" script="Latn"
+  pronunciation respelling="Fore-deem′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To recognize or judge in advance; to forebode." {
+      
+      example sentence="""
+Laugh at your misery, as foredeeming you
+ An idle meteor.
+""" {
+        citation source="J. Webster."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To know or discover beforehand; to foretell." {
+      
+      example sentence="Which [maid] could guess and foredeem of things past, present, and to come." {
+        citation source="Genevan Test."
+      }
+    }
+  }
 }

@@ -1,27 +1,144 @@
 dictionary-entry headword="Shift" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Shift , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Shifted"
+  
+  etymology "[OE. shiften, schiften, to divide, change, remove. AS. sciftan to divide; akin to LG. & D. schiften to divide, distinguish, part Icel. skipta to divide, to part, to shift, to change, Dan skifte, Sw. skifta, and probably to Icel. skīfa to cut into slices, as n., a slice, and to E. shive, sheave, n., shiver, n.]"
+  pronunciation respelling="(shĭft)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To divide; to distribute; to apportion." {
+      
+      example sentence="""
+To which God of his bounty would shift
+ Crowns two of flowers well smelling.
+""" {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="To change the place of; to move or remove from one place to another; as, to shift a burden from one shoulder to another; to shift the blame." {
+      
+      example sentence="Hastily he schifte him[self]." {
+        citation source="Piers Plowman."
+      }
+      
+      example sentence="""
+Pare saffron between the two St. Mary’s days,
+ Or set or go shift it that knowest the ways.
+""" {
+        citation source="Tusser."
+      }
+    }
+    
+    sense definition="To change the position of; to alter the bearings of; to turn; as, to shift the helm or sails." {
+      
+      example sentence="Carrying the oar loose, [they] shift it hither and thither at pleasure." {
+        citation source="Sir W. Raleigh."
+      }
+    }
+    
+    sense definition="To exchange for another of the same class; to remove and to put some similar thing in its place; to change; as, to shift the clothes; to shift the scenes." {
+      
+      example sentence="I would advise you to shift a shirt." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To change the clothing of; – used reflexively." {
+      
+      example sentence="As it were to ride day and night; and . . . not to have patience to shift me." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To put off or out of the way by some expedient." {
+      
+      example sentence="""
+Shift the scene for half an hour;
+ Time and place are in thy power.
+""" {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="Shifting" {
-    definition "To divide; to distribute; to apportion. [Obs.] To which God of his bounty would shift Crowns two of flowers well smelling. --Chaucer"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To divide; to distribute." {
+      
+      example sentence="Some this, some that, as that him liketh shift." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="To make a change or changes; to change position; to move; to veer; to substitute one thing for another; – used in the various senses of the transitive verb." {
+      
+      example sentence="""
+The sixth age shifts
+ Into the lean and slippered pantaloon.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Here the Baillie shifted and fidgeted about in his seat." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To resort to expedients for accomplishing a purpose; to contrive; to manage." {
+      
+      example sentence="Men in distress will look to themselves, and leave their companions to shift as well as they can." {
+        citation source="L'Estrange."
+      }
+    }
+    
+    sense definition="To practice indirect or evasive methods." {
+      
+      example sentence="All those schoolmen, though they were exceeding witty, yet better teach all their followers to shift, than to resolve by their distinctions." {
+        citation source="Sir W. Raleigh."
+      }
+    }
+    
+    sense definition="To slip to one side of a ship, so as to destroy the equilibrum; – said of ballast or cargo; as, the cargo shifted." {
+    }
   }
-
-  phrase key="To shift off" {
-    definition "to delay; to defer; to put off; to lay aside"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of shifting." {
+    }
+    
+    sense definition="The act of putting one thing in the place of another, or of changing the place of a thing; change; substitution." {
+      
+      example sentence="My going to Oxford was not merely for shift of air." {
+        citation source="Sir H. Wotton."
+      }
+      
+      example sentence="I 'll find a thousand shifts to get away." {
+        citation source="Shak."
+      }
+      
+      example sentence="Little souls on little shifts rely." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Something frequently shifted; especially, a woman's under-garment; a chemise." {
+    }
+    
+    sense definition="The change of one set of workmen for another; hence, a spell, or turn, of work; also, a set of workmen who work in turn with other sets; as, a night shift." {
+    }
+    
+    sense definition="In building, the extent, or arrangement, of the overlapping of plank, brick, stones, etc., that are placed in courses so as to break joints." {
+    }
+    
+    sense definition="A breaking off and dislocation of a seam; a fault." {
+    }
+    
+    sense definition="A change of the position of the hand on the finger board, in playing the violin." {
+      
+      example sentence="[They] made a shift to keep their own in Ireland." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="To shift the scene" {
-    definition "The act of shifting. Specifically: The act of putting one thing in the place of another, or of changing the place of a thing; change; substitution. My going to Oxford was not merely for shift of air. --Sir H. Wotton. (b) A turning from one thing to another; hence, an expedient tried in difficalty; often, an evasion; a trick; a fraud. --Macaulay. I 'll find a thousand shifts to get away. --Shak. Little souls on little shifts rely. --Dryden"
-    example "Reduced to pitiable shifts."
-  }
-
-  phrase key="To make shift" {
-    definition "to contrive or manage in an exigency. --Shak. made a shift to keep their own in Ireland. --Milton"
-    example "I shall make shift to go without him."
-  }
-
 }

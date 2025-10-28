@@ -1,25 +1,39 @@
 dictionary-entry headword="Ruminate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ru\"mi*nate" region="General American"
-
-  etymology "imp. & p. p. {Ruminated}; p. pr. & vb. n. {Ruminating}."
-
-  part-of-speech pos="noun" {
-    sense definition="To chew the cud; to chew again what has been slightly chewed and swallowed. --Wordsworth" {
-      example "Cattle free to ruminate."
+  
+  etymology "[L. ruminatus, p. p. of ruminari, ruminare, fr. rumen, -inis, throat, akin to ructare to belch, erugere to belch out, Gr. �, AS. roccettan.]"
+  pronunciation respelling="Ru′mi-nate" language="en" script="Latn"
+  pronunciation respelling="Ru′mi-nate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To chew the cud; to chew again what has been slightly chewed and swallowed." {
     }
-
-    sense definition="Fig.: To think again and again; to muse; to meditate; to ponder; to reflect. --Cowper. Apart from the hope of the gospel, who is there that ruminates on the felicity of heaven? --I. Taylor. Ruminate \\Ru\"mi*nate\\, v. t" {
+    
+    sense definition="To think again and again; to muse; to meditate; to ponder; to reflect." {
+      
+      example sentence="Apart from the hope of the gospel, who is there that ruminates on the felicity of heaven?" {
+        citation source="I. Taylor."
+      }
     }
-
-    sense definition="To chew over again" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Fig.: To meditate or ponder over; to muse on. Mad with desire, she ruminates her sin. --Dryden. What I know Is ruminated, plotted, and set down. --Shak. Ruminate \\Ru\"mi*nate\\, Ruminated \\Ru\"mi*na`ted\\, a. Having a hard albumen penetrated by irregular channels filled with softer matter, as the nutmeg and the seeds of the North American papaw" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To chew over again." {
     }
-
+    
+    sense definition="To meditate or ponder over; to muse on." {
+      
+      example sentence="Mad with desire, she ruminates her sin." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+What I know
+ Is ruminated, plotted, and set down.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

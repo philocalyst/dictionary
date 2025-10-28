@@ -1,36 +1,71 @@
 dictionary-entry headword="Baffle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Baf\"fle" region="General American"
-
-  etymology "Local, U. S."
-
-  part-of-speech pos="adjective" {
-    sense definition="A deflector, as a plate or wall, so arranged across a furnace or boiler flue as to mingle the hot gases and deflect them against the substance to be heated. (b) A grating or plate across a channel or pipe conveying water, gas, or the like, by which the flow is rendered more uniform in different parts of the cross section of the stream; -- used in measuring the rate of flow, as by means of a weir" {
-      label type="domain" value="Engin"
+  
+  etymology "[Cf. Lowland Scotch bauchle to treat contemptuously, bauch tasteless, abashed, jaded, Icel. bāgr uneasy, poor, or bāgr, n., struggle, bægja to push, treat harshly, OF. beffler, beffer, to mock, deceive, dial. G. bäppe mouth, beffen to bark, chide.]"
+  pronunciation respelling="(băf′f’l)" language="en" script="Latn"
+  pronunciation respelling="(-flĭng)" language="en" script="Latn"
+  pronunciation respelling="Baf′fle " language="en" script="Latn"
+  pronunciation respelling="Baf′fle" language="en" script="Latn"
+  pronunciation respelling="Baf′fle" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause to undergo a disgraceful punishment, as a recreant knight." {
+      
+      example sentence="""
+He by the heels him hung upon a tree,
+ And baffled so, that all which passed by
+ The picture of his punishment might see.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="A lever for operating the throttle valve of a winding engine. Baffle \\Baf\"fle\\ (b[a^]f\"f'l), v. t. [imp. & p. p. (-f'ld); p. pr. & vb. n. (-fl[i^]ng).] [Cf. Lowland Scotch bauchle to treat contemptuously, bauch tasteless, abashed, jaded, Icel. b[=a]gr uneasy, poor, or b[=a]gr, n., struggle, b[ae]gja to push, treat harshly, OF. beffler, beffer, to mock, deceive, dial. G. b[\"a]ppe mouth, beffen to bark, chide.]" {
-      label type="domain" value="Coal Mining"
-      cross-reference type="related term" target="Baffled"
-      cross-reference type="related term" target="Baffling"
+    
+    sense definition="To check by shifts and turns; to elude; to foil." {
+      
+      example sentence="The art that baffles time's tyrannic claim." {
+        citation source="Cowper."
+      }
     }
-
-    sense definition="To cause to undergo a disgraceful punishment, as a recreant knight. [Obs.] He by the heels him hung upon a tree, And baffled so, that all which passed by The picture of his punishment might see. --Spenser" {
+    
+    sense definition="To check by perplexing; to disconcert, frustrate, or defeat; to thwart." {
+      
+      example sentence="A suitable scripture ready to repel and baffle them all." {
+        citation source="South."
+      }
+      
+      example sentence="Calculations so difficult as to have baffled, until within a . . . recent period, the most enlightened nations." {
+        citation source="Prescott."
+      }
+      
+      example sentence="The mere intricacy of a question should not baffle us." {
+        citation source="Locke."
+      }
+      
+      label type="domain" value="Naut."
     }
-
-    sense definition="To check by perplexing; to disconcert, frustrate, or defeat; to thwart. --De Quincey. A suitable scripture ready to repel and baffle them all. --South. Calculations so difficult as to have baffled, until within a . . . recent period, the most enlightened nations. --Prescott. The mere intricacy of a question should not baffle us. --Locke" {
-      example "A baffled purpose."
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To practice deceit." {
+    }
+    
+    sense definition="To struggle against in vain; as, a ship baffles with the winds." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To check by shifts and turns; to elude; to foil. The art that baffles time's tyrannic claim. --Cowper" {
+    
+    sense definition="A defeat by artifice, shifts, and turns; discomfiture." {
     }
-
+    
+    sense definition="A deflector, as a plate or wall, so arranged across a furnace or boiler flue as to mingle the hot gases and deflect them against the substance to be heated." {
+    }
+    
+    sense definition="A grating or plate across a channel or pipe conveying water, gas, or the like, by which the flow is rendered more uniform in different parts of the cross section of the stream; – used in measuring the rate of flow, as by means of a weir." {
+    }
+    
+    sense definition="A lever for operating the throttle valve of a winding engine." {
+    }
   }
-
-  phrase key="Baffling wind" {
-    definition "To practice deceit. --Barrow"
-  }
-
 }

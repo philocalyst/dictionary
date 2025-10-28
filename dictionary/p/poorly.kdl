@@ -1,27 +1,32 @@
 dictionary-entry headword="Poorly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Poor\"ly" region="General American"
-
+  pronunciation respelling="Poor′ly" language="en" script="Latn"
+  pronunciation respelling="Poor′ly" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a poor manner or condition; without plenty, or sufficiency, or suitable provision for comfort; as, to live poorly." {
+    }
+    
+    sense definition="With little or no success; indifferently; with little profit or advantage; as, to do poorly in business." {
+    }
+    
+    sense definition="Meanly; without spirit." {
+      
+      example sentence="""
+Nor is their courage or their wealth so low,
+ That from his wars they poorly would retire.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Without skill or merit; as, he performs poorly." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="In a poor manner or condition; without plenty, or sufficiency, or suitable provision for comfort; as, to live poorly" {
+    
+    sense definition="Somewhat ill; indisposed; not in health." {
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="With little or no success; indifferently; with little profit or advantage; as, to do poorly in business" {
-    }
-
-    sense definition="Meanly; without spirit. Nor is their courage or their wealth so low, That from his wars they poorly would retire. --Dryden" {
-    }
-
-    sense definition="Without skill or merit; as, he performs poorly" {
-    }
-
-  }
-
-  phrase key="Poorly off" {
-    definition "not well off; not rich. Poorly \\Poor\"ly\\, a. Somewhat ill; indisposed; not in health. --T. Scott"
-    example "Having been poorly in health."
-  }
-
 }

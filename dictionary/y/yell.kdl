@@ -1,15 +1,45 @@
 dictionary-entry headword="Yell" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Yell (yl), v. i. [imp. & p. p. ; p. pr. & vb. n. .] [OE. yellen, [yogh]ellen, AS. giellan, gillan, gyllan; akin to D. gillen, OHG. gellan, G. gellen, Icel. gjalla, Sw. g[\"a]lla to ring, resound, and to AS., OS., & OHG. galan to sing, Icel. gala. Cf. 1st , and" {
-      cross-reference type="related term" target="Yelled"
-      cross-reference type="related term" target="Yelling"
-      cross-reference type="related term" target="Gale"
+  
+  etymology "[OE. yellen, ȝellen, AS. giellan, gillan, gyllan; akin to D. gillen, OHG. gellan, G. gellen, Icel. gjalla, Sw. gälla to ring, resound, and to AS., OS., & OHG. galan to sing, Icel. gala. Cf. 1st Gale, and Nightingale.]"
+  pronunciation respelling="(yĕl)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cry out, or shriek, with a hideous noise; to cry or scream as with agony or horror." {
+      
+      example sentence="They yelleden as feendes doon in helle." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Nor the night raven, that still deadly yells." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Infernal ghosts and hellish furies round
+ Environed thee; some howled, some yelled.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Nightingale" {
-    definition "] To cry out, or shriek, with a hideous noise; to cry or scream as with agony or horror. They yelleden as feendes doon in helle. --Chaucer. Nor the night raven, that still deadly yells. --Spenser. Infernal ghosts and hellish furies round Environed thee; some howled, some yelled. --Milton. Yell \\Yell\\, v. t. To utter or declare with a yell; to proclaim in a loud tone. --Shak. Yell \\Yell\\, n. A sharp, loud, hideous outcry. Their hideous yells Rend the dark welkin. --J. Philips"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter or declare with a yell; to proclaim in a loud tone." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sharp, loud, hideous outcry." {
+      
+      example sentence="""
+Their hideous yells
+ Rend the dark welkin.
+""" {
+        citation source="J. Philips."
+      }
+    }
+  }
 }

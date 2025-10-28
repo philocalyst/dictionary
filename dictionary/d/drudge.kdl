@@ -1,13 +1,32 @@
 dictionary-entry headword="Drudge" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Drudge , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Drudged"
+  
+  etymology "[OE. druggen; prob not akin to E. drag, v. t., but fr. Celtic; cf. Ir. drugaire a slave or drudge.]"
+  pronunciation respelling="(drŭj)" language="en" script="Latn"
+  pronunciation respelling="(drŭjd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To perform menial work; to labor in mean or unpleasant offices with toil and fatigue." {
+      
+      example sentence="He gradually rose in the estimation of the booksellers for whom he drudged." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
-  phrase key="Drudging" {
-    definition "] To perform menial work; to labor in mean or unpleasant offices with toil and fatigue. He gradually rose in the estimation of the booksellers for whom he drudged. --Macaulay. Drudge \\Drudge\\, v. t. To consume laboriously; -- with away. Rise to our toils and drudge away the day. --Otway. Drudge \\Drudge\\, n. One who drudges; one who works hard in servile employment; a mental servant. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To consume laboriously; – with away." {
+      
+      example sentence="Rise to our toils and drudge away the day." {
+        citation source="Otway."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who drudges; one who works hard in servile employment; a menial servant." {
+    }
+  }
 }

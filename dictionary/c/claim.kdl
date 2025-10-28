@@ -1,16 +1,46 @@
 dictionary-entry headword="Claim" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Claim , v. i. To be entitled to anything; to deduce a right or title; to have a claim. We must know how the first ruler, from whom any one claims, came by his authority. --Locke. Claim \\Claim\\, n. [Of. claim cry, complaint, from clamer. See" {
+  
+  etymology "[OE. clamen, claimen, OF. clamer, fr. L. clamare to cry out, call; akin to calare to proclaim, Gr. καλεῖν to call, Skr. kal to sound, G. holen to fetch, E. hale haul.]"
+  pronunciation respelling="(klām)" language="en" script="Latn"
+  pronunciation respelling="(klāmd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To ask for, or seek to obtain, by virtue of authority, right, or supposed right; to challenge as a right; to demand as due." {
     }
-
+    
+    sense definition="To proclaim." {
+    }
+    
+    sense definition="To call or name." {
+    }
+    
+    sense definition="To assert; to maintain." {
+    }
   }
-
-  phrase key="Claim" {
-    definition "A demand of a right or supposed right; a calling on another for something due or supposed to be due; an assertion of a right or fact"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be entitled to anything; to deduce a right or title; to have a claim." {
+      
+      example sentence="We must know how the first ruler, from whom any one claims, came by his authority." {
+        citation source="Locke."
+      }
+    }
   }
-
-  phrase key="To lay claim to" {
-    definition "To ask for, or seek to obtain, by virtue of authority, right, or supposed right; to challenge as a right; to demand as due"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A demand of a right or supposed right; a calling on another for something due or supposed to be due; an assertion of a right or fact." {
+    }
+    
+    sense definition="A right to claim or demand something; a title to any debt, privilege, or other thing in possession of another; also, a title to anything which another should give or concede to, or confer on, the claimant." {
+    }
+    
+    sense definition="The thing claimed or demanded; that (as land) to which any one intends to establish a right; ; as, a settler’s claim; a miner's claim." {
+    }
+    
+    sense definition="A loud call." {
+    }
   }
-
 }

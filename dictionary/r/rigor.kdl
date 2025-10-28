@@ -1,30 +1,68 @@
 dictionary-entry headword="Rigor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ri\"gor" region="General American"
-
-  etymology "L. See {Rigor}., below."
-
+  
+  etymology "[L. See Rigor., below.]"
+  pronunciation respelling="Ri′gor" language="en" script="Latn"
+  pronunciation respelling="Rig′or" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Rigidity; stiffness" {
+    
+    sense definition="Rigidity; stiffness." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="(ed.) A sense of chilliness, with contraction of the skin; a convulsive shuddering or tremor, as in the chill preceding a fever" {
+    
+    sense definition="A sense of chilliness, with contraction of the skin; a convulsive shuddering or tremor, as in the chill preceding a fever." {
+      
+      label type="domain" value="Physiol."
     }
-
   }
-
-  phrase key="Rigor caloris" {
-    definition "a form of rigor mortis induced by heat, as when the muscle of a mammal is heated to about 50[deg]C"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The becoming stiff or rigid; the state of being rigid; rigidity; stiffness; hardness." {
+      
+      example sentence="""
+The rest his look
+ Bound with Gorgonian rigor not to move.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="See 1st Rigor, 2." {
+    }
+    
+    sense definition="Severity of climate or season; inclemency; as, the rigor of the storm; the rigors of winter." {
+    }
+    
+    sense definition="Stiffness of opinion or temper; rugged sternness; hardness; relentless severity; hard-heartedness; cruelty." {
+      
+      example sentence="All his rigor is turned to grief and pity." {
+        citation source="Denham."
+      }
+      
+      example sentence="""
+If I shall be condemn’d
+ Upon surmises, . . . I tell you
+ 'T is rigor and not law.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Exactness without allowance, deviation, or indulgence; strictness; as, the rigor of criticism; to execute a law with rigor; to enforce moral duties with rigor; – opposed to lenity." {
+    }
+    
+    sense definition="Severity of life; austerity; voluntary submission to pain, abstinence, or mortification." {
+      
+      example sentence="The prince lived in this convent with all the rigor and austerity of a capuchin." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Violence; force; fury." {
+      
+      example sentence="Whose raging rigor neither steel nor brass could stay." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Rigor mortis" {
-    definition "death stiffening; the rigidity of the muscles that occurs at death and lasts till decomposition sets in. It is due to the formation of myosin by the coagulation of the contents of the individual muscle fibers. Rigor \\Rig\"or\\, n. [OE. rigour, OF. rigour, F. rigueur, from L. rigor, fr. rigere to be stiff. See .] [Written also"
-  }
-
-  phrase key="rigour" {
-    definition "The becoming stiff or rigid; the state of being rigid; rigidity; stiffness; hardness. The rest his look Bound with Gorgonian rigor not to move. --Milton"
-  }
-
 }

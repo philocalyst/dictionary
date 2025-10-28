@@ -1,24 +1,16 @@
 dictionary-entry headword="Ecliptic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*clip\"tic" region="General American"
-
-  etymology "Cf. F. ['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Ecliptic , n. cliptique, L. linea ecliptica, Gr. ?, prop. adj., of an eclipse, because in this circle eclipses of the sun and moon take place. See" {
+  
+  etymology "[L. eclipticus belonging to an eclipse, Gr. ἐκλειπτικός. See Eclipse.]"
+  pronunciation respelling="E-clip′tic" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Pertaining to the ecliptic; as, the ecliptic way." {
     }
-
+    
+    sense definition="Pertaining to an eclipse or to eclipses." {
+      
+      label type="domain" value="Astron."
+    }
   }
-
-  phrase key="Ecliptic" {
-    definition "A great circle of the celestial sphere, making an angle with the equinoctial of about 23 28'. It is the apparent path of the sun, or the real path of the earth as seen from the sun"
-  }
-
-  phrase key="Lunar ecliptic limit" {
-    definition "the space of 12 on the moon's orbit from the node, within which, if the moon happens to be at full, it will be eclipsed"
-  }
-
-  phrase key="Solar ecliptic limit" {
-    definition "the space of 17 from the lunar node, within which, if a conjunction of the sun and moon occur, the sun will be eclipsed"
-  }
-
 }

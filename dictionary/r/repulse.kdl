@@ -1,30 +1,41 @@
 dictionary-entry headword="Repulse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*pulse\"" region="General American"
-
-  etymology "L. repulsa, fr. repellere, repulsum."
-
+  
+  etymology "[L. repulsus, p. p. of repellere. See Repel.]"
+  pronunciation respelling="(r?-p?ls′)" language="en" script="Latn"
+  pronunciation respelling="(-p?lst′)" language="en" script="Latn"
+  pronunciation respelling="Re-pulse′ " language="en" script="Latn"
+  pronunciation respelling="Re-pulse′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To repel; to beat or drive back; as, to repulse an assault; to repulse the enemy." {
+      
+      example sentence="""
+Complete to have discovered and repulsed
+ Whatever wiles of foe or seeming friend.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To repel by discourtesy, coldness, or denial; to reject; to send away; as, to repulse a suitor or a proffer." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="The act of repelling or driving back; also, the state of being repelled or driven back. By fate repelled, and with repulses tired. --Denham. He received in the repulse of Tarquin seven hurts in the body. --Shak" {
+    
+    sense definition="The act of repelling or driving back; also, the state of being repelled or driven back." {
+      
+      example sentence="By fate repelled, and with repulses tired." {
+        citation source="Denham."
+      }
+      
+      example sentence="He received in the repulse of Tarquin seven hurts in the body." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To repel; to beat or drive back; as, to repulse an assault; to repulse the enemy. Complete to have discovered and repulsed Whatever wiles of foe or seeming friend. --Milton" {
+    
+    sense definition="Figuratively: Refusal; denial; rejection; failure." {
     }
-
   }
-
-  part-of-speech pos="pronoun" {
-    sense definition="Figuratively: Refusal; denial; rejection; failure. Repulse \\Re*pulse\"\\ (r?-p?ls\"), v. t. [imp. & p. p. (-p?lst\"); p. pr. & vb. n. .] [L. repulsus, p. p. of repellere. See .]" {
-      cross-reference type="related term" target="Repulsed"
-      cross-reference type="related term" target="Repulsing"
-      cross-reference type="related term" target="Repel"
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To repel by discourtesy, coldness, or denial; to reject; to send away; as, to repulse a suitor or a proffer" {
-    }
-
-  }
-
 }

@@ -1,20 +1,27 @@
 dictionary-entry headword="Holm" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE., prob. from AS. holen holly; as the holly is also called holm. See {Holly}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An islet in a river. --J. Brand" {
-    }
-
-  }
-
+  
+  etymology "[OE., prob. from AS. holen holly; as the holly is also called holm. See Holly.]"
+  pronunciation respelling="(hōm; 277)" language="en" script="Latn"
+  pronunciation respelling="(hōm)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Low, flat land. --Wordsworth. The soft wind blowing over meadowy holms. --Tennyson" {
+    
+    sense definition="A common evergreen oak, of Europe (Quercus Ilex); – called also ilex, and holly." {
     }
-
   }
-
-  phrase key="Holm thrush" {
-    definition "the missel thrush"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An islet in a river." {
+    }
+    
+    sense definition="Low, flat land." {
+      
+      example sentence="The soft wind blowing over meadowy holms." {
+        citation source="Tennyson."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
 }

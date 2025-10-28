@@ -1,16 +1,40 @@
 dictionary-entry headword="Willing" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Will" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Will , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Willed"
+  
+  etymology "[From Will, transitive verb]"
+  pronunciation respelling="Will′ing" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Free to do or to grant; having the mind inclined; not opposed in mind; not choosing to refuse; disposed; not averse; desirous; consenting; complying; ready." {
+      
+      example sentence="Felix, willing to show the Jews a pleasure, left Paul bound." {
+        citation source="Acts xxiv. 27."
+      }
+      
+      example sentence="With wearied wings and willing feet." {
+        citation source="Milton."
+      }
+      
+      example sentence="[Fruit] shaken in August from the willing boughs." {
+        citation source="Bryant."
+      }
     }
-
+    
+    sense definition="Received of choice, or without reluctance; submitted to voluntarily; chosen; desired." {
+      
+      example sentence="""
+[They] are held, with his melodious harmony,
+ In willing chains and sweet captivity.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Spontaneous; self-moved." {
+      
+      example sentence="No spouts of blood run willing from a tree." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Willing" {
-    definition "To form a distinct volition of; to determine by an act of choice; to ordain; to decree. --Milton. By all law and reason, that which the Parliament will not, is no more established in this kingdom. --Milton. Two things he [God] willeth, that we should be good, and that we should be happy. --Barrow"
-    example "What she will to do or say."
-  }
-
 }

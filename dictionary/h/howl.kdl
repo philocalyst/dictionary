@@ -1,21 +1,52 @@
 dictionary-entry headword="Howl" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Howl , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Howled"
+  
+  etymology "[OE. houlen, hulen; akin to D. huilen, MHG. hiulen, hiuweln, OHG. hiuwilōn to exult, h�wo owl, Dan. hyle to howl.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To utter a loud, protracted, mournful sound or cry, as dogs and wolves often do." {
+      
+      example sentence="And dogs in corners set them down to howl." {
+        citation source="Drayton."
+      }
+      
+      example sentence="""
+Methought a legion of foul fiends
+ Environ’d me about, and howled in my ears.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To utter a sound expressive of distress; to cry aloud and mournfully; to lament; to wail." {
+      
+      example sentence="Howl ye, for the day of the Lord is at hand." {
+        citation source="Is. xiii. 6."
+      }
+    }
+    
+    sense definition="To make a noise resembling the cry of a wild beast." {
+      
+      example sentence="Wild howled the wind." {
+        citation source="Sir W. Scott."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Howling" {
-    definition "To utter a loud, protraced, mournful sound or cry, as dogs and wolves often do. And dogs in corners set them down to howl. --Drayton. Methought a legion of foul fiends Environ'd me about, and howled in my ears. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter with outcry." {
+    }
   }
-
-  phrase key="Howling monkey" {
-    definition "See , 2"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The protracted, mournful cry of a dog or a wolf, or other like sound." {
+    }
+    
+    sense definition="A prolonged cry of distress or anguish; a wail." {
+    }
   }
-
-  phrase key="Howling wilderness" {
-    definition "The protracted, mournful cry of a dog or a wolf, or other like sound"
-  }
-
 }

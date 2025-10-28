@@ -1,42 +1,54 @@
 dictionary-entry headword="Fee" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Fee (f), v. t. [imp. & p. p. (f[=e]d); p. pr. & vb. n. .] To reward for services performed, or to be performed; to recompense; to hire or keep in hire; hence, to bribe. The patient . . . fees the doctor. --Dryden. There's not a one of them but in his house I keep a servant feed. --Shak. Fee \\Fee\\ (f[=e]), n. [OE. fe, feh, feoh, cattle, property, money, fief, AS. feoh cattle, property, money; the senses of arising from cattle being used in early times as a medium of exchange or payment, property chiefly consisting of cattle; akin to OS. fehu cattle, property, D. vee cattle, OHG. fihu, fehu, G. vieh, Icel. f[=e] cattle, property, money, Goth. fa['i]hu, L. pecus cattle, pecunia property, money, Skr. pa[,c]u cattle, perh. orig., from a root signifying to bind, and perh. akin to E. fang, fair, a.; cf. OF. fie, flu, feu, fleu, fief, F. fief, from German, of the same origin. the sense fief is due to the French. [root]249. Cf" {
-      example "property, money,"
-      example "a fastened or tethered animal,"
-      cross-reference type="related term" target="Feed"
-      cross-reference type="related term" target="Feeing"
-      cross-reference type="related term" target="Feud"
+  
+  etymology "[OE. fe, feh, feoh, cattle, property, money, fief, AS. feoh cattle, property, money; the senses of “property, money,” arising from cattle being used in early times as a medium of exchange or payment, property chiefly consisting of cattle; akin to OS. fehu cattle, property, D. vee cattle, OHG. fihu, fehu, G. vieh, Icel. fē cattle, property, money, Goth. faíhu, L. pecus cattle, pecunia property, money, Skr. paçu cattle, perh. orig., “a fastened or tethered animal,” from a root signifying to bind, and perh. akin to E. fang, fair, a.; cf. OF. fie, flu, feu, fleu, fief, F. fief, from German, of the same origin. the sense fief is due to the French. √249. Cf. Feud, Fief, Fellow, Pecuniary.]"
+  pronunciation respelling="(fē)" language="en" script="Latn"
+  pronunciation respelling="(fē)" language="en" script="Latn"
+  pronunciation respelling="(fēd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="property; possession; tenure." {
+      
+      example sentence="Once did she hold the gorgeous East in fee." {
+        citation source="Wordsworth."
+      }
     }
-
+    
+    sense definition="Reward or compensation for services rendered or to be rendered; especially, payment for professional services, of optional amount, or fixed by custom or laws; charge; pay; perquisite; as, the fees of lawyers and physicians; the fees of office; clerk’s fees; sheriff's fees; marriage fees, etc." {
+      
+      example sentence="To plead for love deserves more fee than hate." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A right to the use of a superior's land, as a stipend for services to be performed; also, the land so held; a fief." {
+    }
+    
+    sense definition="An estate of inheritance supposed to be held either mediately or immediately from the sovereign, and absolutely vested in the owner." {
+    }
+    
+    sense definition="An estate of inheritance belonging to the owner, and transmissible to his heirs, absolutely and simply, without condition attached to the tenure." {
+      
+      example sentence="Buy the fee simple of my life for an hour and a quarter." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Fief" {
-    definition "property; possession; tenure. --Spenser. Once did she hold the gorgeous East in fee. --Wordsworth"
-    example "Laden with rich fee."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To reward for services performed, or to be performed; to recompense; to hire or keep in hire; hence, to bribe." {
+      
+      example sentence="The patient . . . fees the doctor." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+There's not a one of them but in his house
+ I keep a servant feed.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Fee estate" {
-    definition "land or tenements held in fee in consideration or some acknowledgment or service rendered to the lord"
-  }
-
-  phrase key="Fee farm" {
-    definition "land held of another in fee, in consideration of an annual rent, without homage, fealty, or any other service than that mentioned in the feoffment; an estate in fee simple, subject to a perpetual rent. --Blackstone"
-  }
-
-  phrase key="Fee farm rent" {
-    definition "a perpetual rent reserved upon a conveyance in fee simple"
-  }
-
-  phrase key="Fee fund" {
-    definition "certain court dues out of which the clerks and other court officers are paid"
-  }
-
-  phrase key="Fee simple" {
-    definition "an absolute fee; a fee without conditions or limits. Buy the fee simple of my life for an hour and a quarter. --Shak"
-  }
-
-  phrase key="Fee tail" {
-    definition "an estate of inheritance, limited and restrained to some particular heirs. --Burill"
-  }
-
 }

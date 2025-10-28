@@ -1,25 +1,38 @@
 dictionary-entry headword="Grammar" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gram\"mar" region="General American"
-
+  
+  etymology "[OE. gramere, OF. gramaire, F. grammaire Prob. fr. L. gramatica Gr �, fem. of � skilled in grammar, fr. � letter. See Gramme, Graphic, and cf. Grammatical, Gramarye.]"
+  pronunciation respelling="Gram′mar" language="en" script="Latn"
+  pronunciation respelling="Gram′mar" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Grammar , n. [OE. gramere, OF. gramaire, F. grammaire Prob. fr. L. gramatica Gr ?, fem. of ? skilled in grammar, fr. ? letter. See , , and cf" {
-      cross-reference type="related term" target="Gramme"
-      cross-reference type="related term" target="Graphic"
-      cross-reference type="related term" target="Grammatical"
+    
+    sense definition="The science which treats of the principles of language; the study of forms of speech, and their relations to one another; the art concerned with the right use and application of the rules of a language, in speaking or writing." {
     }
-
+    
+    sense definition="The art of speaking or writing with correctness or according to established usage; speech considered with regard to the rules of a grammar." {
+      
+      example sentence="The original bad grammar and bad spelling." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="A treatise on the principles of language; a book containing the principles and rules for correctness in speaking or writing." {
+    }
+    
+    sense definition="treatise on the elements or principles of any science; as, a grammar of geography." {
+      
+      example sentence="""
+When any town shall increase to the number of a hundred
+ families or householders, they shall set up a grammar school, the master thereof being able to instruct youth so far as they may be fitted for the University.
+""" {
+        citation source="Mass. Records (1647)."
+      }
+    }
   }
-
-  phrase key="Gramarye" {
-    definition "The science which treats of the principles of language; the study of forms of speech, and their relations to one another; the art concerned with the right use aud application of the rules of a language, in speaking or writing. Note: The whole fabric of grammar rests upon the classifying of words according to their function in the sentence. --Bain"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To discourse according to the rules of grammar; to use grammar." {
+    }
   }
-
-  phrase key="Comparative grammar" {
-    definition "the science which determines the relations of kindred languages by examining and comparing their grammatical forms"
-  }
-
-  phrase key="Grammar school" {
-    definition "A school, usually endowed, in which Latin and Greek grammar are taught, as also other studies preparatory to colleges or universities; as, the famous Rugby Grammar School. This use of the word is more common in England than in the United States. When any town shall increase to the number of a hundred families or householders, they shall set up a grammar school, the master thereof being able to instruct youth so far as they may be fitted for the University. --Mass. Records (1647). (b) In the American system of graded common schools an intermediate grade between the primary school and the high school, in which the principles of English grammar are taught. Grammar \\Gram\"mar\\, v. i. To discourse according to the rules of grammar; to use grammar. --Beau. & Fl"
-  }
-
 }

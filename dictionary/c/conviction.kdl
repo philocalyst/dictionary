@@ -1,15 +1,44 @@
 dictionary-entry headword="Conviction" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*vic\"tion" region="General American"
-
+  
+  etymology "[L. convictio proof: cf. F. conviction conviction (in sense 3 & 4). See Convict, Convince.]"
+  pronunciation respelling="(kŏn-vĭk′shŭn)" language="en" script="Latn"
+  pronunciation respelling="Con-vic′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Conviction , n. [L. convictio proof: cf. F. conviction conviction (in sense 3 & 4). See" {
-      cross-reference type="related term" target="Convict"
+    
+    sense definition="The act of convicting; the act of proving, finding, or adjudging, guilty of an offense." {
+      
+      example sentence="The greater certainty of conviction and the greater certainty of punishment." {
+        citation source="Hallam."
+      }
     }
-
+    
+    sense definition="A judgment of condemnation entered by a court having jurisdiction; the act or process of finding guilty, or the state of being found guilty of any crime by a legal tribunal." {
+      
+      example sentence="Conviction may accrue two ways." {
+        citation source="Blackstone."
+      }
+    }
+    
+    sense definition="The act of convincing of error, or of compelling the admission of a truth; confutation." {
+      
+      example sentence="""
+For all his tedious talk is but vain boast,
+ Or subtle shifts conviction to evade.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The state of being convinced or convicted; strong persuasion or belief; especially, the state of being convicted of sin, or by one’s conscience." {
+      
+      example sentence="To call good evil, and evil good, against the conviction of their own consciences." {
+        citation source="Swift."
+      }
+      
+      example sentence="And did you presently fall under the power of this conviction?" {
+        citation source="Bunyan."
+      }
+    }
   }
-
-  phrase key="Convince" {
-    definition "The act of convicting; the act of proving, finding, or adjudging, guilty of an offense. The greater certainty of conviction and the greater certainty of punishment. --Hallam"
-  }
-
 }

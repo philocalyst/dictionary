@@ -1,17 +1,45 @@
 dictionary-entry headword="Deliberate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*lib\"er*ate" region="General American"
-
-  etymology "imp. & p. p. {Deliberated}; p. pr. & vb. n. {Deliberating}."
-
-  part-of-speech pos="verb" {
-    sense definition="Deliberate , v. t. To weigh in the mind; to consider the reasons for and against; to consider maturely; to reflect upon; to ponder; as, to deliberate a question. Deliberate \\De*lib\"er*ate\\, v. i. To take counsel with one's self; to weigh the arguments for and against a proposed course of action; to reflect; to consider; to hesitate in deciding; -- sometimes with on, upon, about, concerning. The woman that deliberates is lost. --Addison. Deliberate \\De*lib\"er*ate\\, a. [L. deliberatus, p. p. of deliberare to deliberate; de- + librare to weigh. See" {
+  
+  etymology "[L. deliberatus, p. p. of deliberare to deliberate; de- + librare to weigh. See Librate.]"
+  pronunciation respelling="(dē̍-lĭb′ẽr-ā̍t)" language="en" script="Latn"
+  pronunciation respelling="(dē̍-lĭb′ẽr-āt)" language="en" script="Latn"
+  pronunciation respelling="De-lib′er-ate " language="en" script="Latn"
+  pronunciation respelling="De-lib′er-ate " language="en" script="Latn"
+  pronunciation respelling="De-lib′er-ate" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Weighing facts and arguments with a view to a choice or decision; carefully considering the probable consequences of a step; circumspect; slow in determining; – applied to persons; as, a deliberate judge or counselor." {
     }
-
+    
+    sense definition="Formed with deliberation; well-advised; carefully considered; not sudden or rash; as, a deliberate opinion; a deliberate measure or result." {
+      
+      example sentence="Settled visage and deliberate word." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Not hasty or sudden; slow." {
+      
+      example sentence="His enunciation was so deliberate." {
+        citation source="W. Wirt."
+      }
+    }
   }
-
-  phrase key="Librate" {
-    definition "Weighing facts and arguments with a view to a choice or decision; carefully considering the probable consequences of a step; circumspect; slow in determining; -- applied to persons; as, a deliberate judge or counselor. --Shak"
-    example "These deliberate fools."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To weigh in the mind; to consider the reasons for and against; to consider maturely; to reflect upon; to ponder; as, to deliberate a question." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take counsel with one’s self; to weigh the arguments for and against a proposed course of action; to reflect; to consider; to hesitate in deciding; – sometimes with on, upon, about, concerning." {
+      
+      example sentence="The woman that deliberates is lost." {
+        citation source="Addison."
+      }
+    }
+  }
 }

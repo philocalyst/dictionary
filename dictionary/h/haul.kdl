@@ -1,31 +1,64 @@
 dictionary-entry headword="Haul" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Haul (hl), v. t. [imp. & p. p. (h[add]ld); p. pr. & vb. n. .] [OE. halen, halien, F. haler, of German or Scand. origin; akin to AS. geholian to acquire, get, D. halen to fetch, pull, draw, OHG. hol[=o]n, hal[=o]n, G. holen, Dan. hale to haul, Sw. hala, and to L. calare to call, summon, Gr. kalei^n to call. Cf. , v. t" {
-      cross-reference type="related term" target="Hauled"
-      cross-reference type="related term" target="Hauling"
-      cross-reference type="related term" target="Hale"
+  
+  etymology "[OE. halen, halien, F. haler, of German or Scand. origin; akin to AS. geholian to acquire, get, D. halen to fetch, pull, draw, OHG. holōn, halōn, G. holen, Dan. hale to haul, Sw. hala, and to L. calare to call, summon, Gr. καλεῖν to call. Cf. Hale, transitive verb, Claim. Class, Council, Ecclesiastic.]"
+  pronunciation respelling="(ha̤l)" language="en" script="Latn"
+  pronunciation respelling="(ha̤ld)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pull or draw with force; to drag." {
+      
+      example sentence="Some dance, some haul the rope." {
+        citation source="Denham."
+      }
+      
+      example sentence="Thither they bent, and hauled their ships to land." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Romp-loving miss
+ Is hauled about in gallantry robust.
+""" {
+        citation source="Thomson."
+      }
     }
-
+    
+    sense definition="To transport by drawing, as with horses or oxen; as, to haul logs to a sawmill." {
+      
+      example sentence="When I was seven or eight years of age, I began hauling all the wood used in the house and shops." {
+        citation source="U. S. Grant."
+      }
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Claim" {
-    definition "To pull or draw with force; to drag. Some dance, some haul the rope. --Denham. Thither they bent, and hauled their ships to land. --Pope. Romp-loving miss Is hauled about in gallantry robust. --Thomson"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pull apart, as oxen sometimes do when yoked." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="To haul over the coals" {
-    definition "See under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pulling with force; a violent pull." {
+    }
+    
+    sense definition="A single draught of a net; as, to catch a hundred fish at a haul." {
+    }
+    
+    sense definition="That which is caught, taken, or gained at once, as by hauling a net." {
+    }
+    
+    sense definition="Transportation by hauling; the distance through which anything is hauled, as freight in a railroad car; as, a long haul or short haul." {
+    }
+    
+    sense definition="A bundle of about four hundred threads, to be tarred." {
+    }
   }
-
-  phrase key="To haul the wind" {
-    definition "A pulling with force; a violent pull"
-  }
-
-  phrase key="To haul around" {
-    definition "to shift to any point of the compass; -- said of the wind"
-  }
-
-  phrase key="To haul off" {
-    definition "to sail closer to the wind, in order to get farther away from anything; hence, to withdraw; to draw back"
-  }
-
 }

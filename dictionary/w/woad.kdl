@@ -1,26 +1,19 @@
 dictionary-entry headword="Woad" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wod, AS. w[=a"
-
+  
+  etymology "[OE. wod, AS. wād; akin to D. weede, G. waid, OHG. weit, Dan. vaid, veid, Sw. veide, L. vitrum.]"
+  
   part-of-speech pos="noun" {
-    sense definition="An herbaceous cruciferous plant (). It was formerly cultivated for the blue coloring matter derived from its leaves" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Isatis tinctoria"
+    
+    sense definition="An herbaceous cruciferous plant (Isatis tinctoria) of the family Cruciferae (syn. Brassicaceae). It was formerly cultivated for the blue coloring matter derived from its leaves. See isatin." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A blue dyestuff, or coloring matter, consisting of the powdered and fermented leaves of the Isatis tinctoria. It is now superseded by indigo, but is somewhat used with indigo as a ferment in dyeing. Their bodies . . . painted with woad in sundry figures. --Milton" {
+    
+    sense definition="A blue dyestuff, or coloring matter, consisting of the powdered and fermented leaves of the Isatis tinctoria. It is now superseded by indigo, but is somewhat used with indigo as a ferment in dyeing." {
+      
+      example sentence="Their bodies . . . painted with woad in sundry figures." {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Wild woad" {
-    definition "the weld (). See"
-  }
-
-  phrase key="Woad mill" {
-    definition "a mill grinding and preparing woad"
-  }
-
 }

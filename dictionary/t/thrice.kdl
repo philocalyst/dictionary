@@ -1,15 +1,29 @@
 dictionary-entry headword="Thrice" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. thries; thrie thrice (AS. [thorn"
-
+  
+  etymology "[OE. thries; thrie thrice (AS. þriga, þriwa) + -s, the adverbal suffix. See Three, and -wards.]"
+  pronunciation respelling="(thrīs)" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Thrice , adv. riga, [thorn]riwa) + -s, the adverbal suffix. See" {
+    
+    sense definition="Three times." {
+      
+      example sentence="Verily I say unto thee. That this night, before the cock crow, thou shalt deny me thrice." {
+        citation source="Matt. xxvi. 34."
+      }
     }
-
+    
+    sense definition="In a threefold manner or degree; repeatedly; very." {
+      
+      example sentence="""
+Thrice noble lord, let me entreat of you
+ To pardon me.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Thrice is he armed that hath his quarrel just." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Three" {
-    definition "Three times. --Spenser. Verily I say unto thee. That this night, before the cock crow, thou shalt deny me thrice. --Matt. xxvi"
-    example "Thrice in vain."
-  }
-
 }

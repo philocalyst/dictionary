@@ -1,41 +1,40 @@
 dictionary-entry headword="Privy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Priv\"y" region="General American"
-
-  etymology "F. priv['e"
-
+  
+  etymology "[F. privé, fr. L. privatus. See Private.]"
+  pronunciation respelling="Priv′y" language="en" script="Latn"
+  pronunciation respelling="Priv′y" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Privy , a. , fr. L. privatus. See" {
+    
+    sense definition="Of or pertaining to some person exclusively; assigned to private uses; not public; private; as, the privy purse." {
     }
-
+    
+    sense definition="Secret; clandestine." {
+    }
+    
+    sense definition="Appropriated to retirement; private; not open to the public." {
+    }
+    
+    sense definition="Admitted to knowledge of a secret transaction; secretly cognizant; privately knowing." {
+      
+      example sentence="His wife also being privy to it." {
+        citation source="Acts v. 2."
+      }
+      
+      example sentence="Myself am one made privy to the plot." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Eng. Law"
+    }
   }
-
-  phrase key="Private" {
-    definition "Of or pertaining to some person exclusively; assigned to private uses; not public; private; as, the privy purse. --Chaucer"
-    example "Privee knights and squires."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A partaker; a person having an interest in any action or thing; one who has an interest in an estate created by another; a person having an interest derived from a contract or conveyance to which he is not himself a party. The term, in its proper sense, is distinguished from party." {
+    }
+    
+    sense definition="A necessary house or place for performing excretory functions in private; an outhouse; a backhouse." {
+    }
   }
-
-  phrase key="Privy chamber" {
-    definition "a private apartment in a royal residence"
-  }
-
-  phrase key="Privy council" {
-    definition "the principal council of the sovereign, composed of the cabinet ministers and other persons chosen by the king or queen. --Burrill"
-  }
-
-  phrase key="Privy councilor" {
-    definition "a member of the privy council"
-  }
-
-  phrase key="Privy purse" {
-    definition "moneys set apart for the personal use of the monarch; also, the title of the person having charge of these moneys. --Macaulay"
-  }
-
-  phrase key="Privy seal" {
-    definition "or , the seal which the king uses in grants, etc., which are to pass the great seal, or which the uses in matters of subordinate consequence which do not require the great seal; also, elliptically, the principal secretary of state, or person intrusted with the privy seal"
-  }
-
-  phrase key="Privy verdict" {
-    definition "A partaker; a person having an interest in any action or thing; one who has an interest in an estate created by another; a person having an interest derived from a contract or conveyance to which he is not himself a party. The term, in its proper sense, is distinguished from party. --Burrill. Wharton"
-  }
-
 }

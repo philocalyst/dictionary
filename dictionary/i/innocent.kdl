@@ -1,22 +1,67 @@
 dictionary-entry headword="Innocent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"no*cent" region="General American"
-
+  
+  etymology "[F. innocent, L. innocens, -entis; pref. in- not + nocens, p. pr. of nocere to harm, hurt. See Noxious.]"
+  pronunciation respelling="In′no-cent" language="en" script="Latn"
+  pronunciation respelling="In′no-cent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Innocent , a. [F. innocent, L. innocens, -entis; pref. in- not + nocens, p. pr. of nocere to harm, hurt. See" {
+    
+    sense definition="Not harmful; free from that which can injure; innoxious; innocuous; harmless; as, an innocent medicine or remedy." {
+      
+      example sentence="""
+The spear
+ Sung innocent, and spent its force in air.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Morally free from guilt; guiltless; not tainted with sin; pure; upright." {
+      
+      example sentence="To offer up a weak, poor, innocent lamb." {
+        citation source="Shak."
+      }
+      
+      example sentence="I have sinned in that I have betrayed the innocent blood." {
+        citation source="Matt. xxvii. 4."
+      }
+      
+      example sentence="The aidless, innocent lady, his wished prey." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Free from the guilt of a particular crime or offense; as, a man is innocent of the crime charged." {
+      
+      example sentence="Innocent from the great transgression." {
+        citation source="Ps. xix. 13."
+      }
+    }
+    
+    sense definition="Simple; artless; foolish." {
+    }
+    
+    sense definition="Lawful; permitted; as, an innocent trade." {
+    }
+    
+    sense definition="Not contraband; not subject to forfeiture; as, innocent goods carried to a belligerent nation." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Noxious" {
-    definition "Not harmful; free from that which can injure; innoxious; innocuous; harmless; as, an innocent medicine or remedy. The spear Sung innocent,and spent its force in air. --Pope"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An innocent person; one free from, or unacquainted with, guilt or sin." {
+    }
+    
+    sense definition="An unsophisticated person; hence, a child; a simpleton; an idiot." {
+      
+      example sentence="In Scotland a natural fool was called an innocent." {
+        citation source="Sir W. Scott."
+      }
+      
+      label type="domain" value="Eccl."
+    }
   }
-
-  phrase key="Innocent party" {
-    definition "An innocent person; one free from, or unacquainted with, guilt or sin. --Shak"
-  }
-
-  phrase key="Innocents' day" {
-    definition "Childermas day"
-  }
-
 }

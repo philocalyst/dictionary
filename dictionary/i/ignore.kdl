@@ -1,16 +1,28 @@
 dictionary-entry headword="Ignore" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ig*nore\"" region="General American"
-
-  etymology "imp. & p. p. {Ignored}; p. pr. & vb. n. {Ignoring}."
-
-  part-of-speech pos="verb" {
-    sense definition="Ignore , v. t. [L. ignorare; pref. in- not + the root of gnarus knowing, noscere to become acquainted with. See" {
+  
+  etymology "[L. ignorare; pref. in- not + the root of gnarus knowing, noscere to become acquainted with. See Know, and cf. Narrate.]"
+  pronunciation respelling="Ig-nore′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be ignorant of or not acquainted with." {
+      
+      example sentence="Philosophy would solidly be established, if men would more carefully distinguish those things that they know from those that they ignore." {
+        citation source="Boyle."
+      }
     }
-
+    
+    sense definition="To throw out or reject as false or ungrounded; – said of a bill rejected by a grand jury for lack of evidence. See Ignoramus." {
+    }
+    
+    sense definition="Hence: To refuse to take notice of; to shut the eyes to; not to recognize; to disregard willfully and causelessly; as, to ignore certain facts; to ignore the presence of an objectionable person." {
+      
+      example sentence="""
+Ignoring Italy under our feet,
+ And seeing things before, behind.
+""" {
+        citation source="Mrs. Browning."
+      }
+    }
   }
-
-  phrase key="Know" {
-    definition "To be ignorant of or not acquainted with. Philosophy would solidly be established, if men would more carefully distinguish those things that they know from those that they ignore. --Boyle"
-  }
-
 }

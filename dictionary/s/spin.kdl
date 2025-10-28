@@ -1,41 +1,81 @@
 dictionary-entry headword="Spin" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Spun}(Archaic imp. {Span}); p. pr. & vb. n. {Spinning}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To draw out, and twist into threads, either by the hand or machinery; as, to spin wool, cotton, or flax; to spin goat's hair; to produce by drawing out and twisting a fibrous material. All the yarn she [Penelope] spun in Ulysses' absence did but fill Ithaca full of moths. --Shak" {
+  
+  etymology "[AS. spinnan; akin to D. & G. spinnen, Icel. & Sw. spinna, Dan. spinde, Goth. spinnan, and probably to E. span. √170. Cf. Span, transitive verb, Spider.]"
+  pronunciation respelling="(spĭn)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To draw out, and twist into threads, either by the hand or machinery; as, to spin wool, cotton, or flax; to spin goat’s hair; to produce by drawing out and twisting a fibrous material." {
+      
+      example sentence="All the yarn she [Penelope] spun in Ulysses' absence did but fill Ithaca full of moths." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To draw out tediously; to form by a slow process, or by degrees; to extend to a great length; -- with out; as, to spin out large volumes on a subject. Do you mean that story is tediously spun out? --Sheridan" {
+    
+    sense definition="To draw out tediously; to form by a slow process, or by degrees; to extend to a great length; – with out; as, to spin out large volumes on a subject." {
+      
+      example sentence="Do you mean that story is tediously spun out?" {
+        citation source="Sheridan."
+      }
     }
-
-    sense definition="To cause to turn round rapidly; to whirl; to twirl; as, to spin a top" {
+    
+    sense definition="To protract; to spend by delays; as, to spin out the day in idleness." {
+      
+      example sentence="By one delay after another they spin out their whole lives." {
+        citation source="L'Estrange."
+      }
     }
-
-    sense definition="To form (a web, a cocoon, silk, or the like) from threads produced by the extrusion of a viscid, transparent liquid, which hardens on coming into contact with the air; -- said of the spider, the silkworm, etc" {
+    
+    sense definition="To cause to turn round rapidly; to whirl; to twirl; as, to spin a top." {
     }
-
-    sense definition="To shape, as malleable sheet metal, into a hollow form, by bending or buckling it by pressing against it with a smooth hand tool or roller while the metal revolves, as in a lathe" {
-      label type="domain" value="Mech"
+    
+    sense definition="To form (a web, a cocoon, silk, or the like) from threads produced by the extrusion of a viscid, transparent liquid, which hardens on coming into contact with the air; – said of the spider, the silkworm, etc." {
     }
-
+    
+    sense definition="To shape, as malleable sheet metal, into a hollow form, by bending or buckling it by pressing against it with a smooth hand tool or roller while the metal revolves, as in a lathe." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Mil."
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To practice spinning; to work at drawing and twisting threads; to make yarn or thread from fiber; as, the woman knows how to spin; a machine or jenny spins with great exactness." {
+      
+      example sentence="They neither know to spin, nor care to toll." {
+        citation source="Prior."
+      }
+    }
+    
+    sense definition="To move round rapidly; to whirl; to revolve, as a top or a spindle, about its axis." {
+      
+      example sentence="""
+Round about him spun the landscape,
+ Sky and forest reeled together.
+""" {
+        citation source="Longfellow."
+      }
+      
+      example sentence="With a whirligig of jubilant mosquitoes spinning about each head." {
+        citation source="G. W. Cable."
+      }
+    }
+    
+    sense definition="To stream or issue in a thread or a small current or jet; as, blood spinsfrom a vein." {
+    }
+    
+    sense definition="To move swiftly; as, to spin along the road in a carriage, on a bicycle, etc." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To protract; to spend by delays; as, to spin out the day in idleness. By one delay after another they spin out their whole lives. --L'Estrange" {
+    
+    sense definition="The act of spinning; as, the spin of a top; a spin a bicycle." {
     }
-
+    
+    sense definition="Velocity of rotation about some specified axis." {
+    }
   }
-
-  phrase key="To spin a yarn" {
-    definition "to tell a story, esp. a long or fabulous tale"
-  }
-
-  phrase key="To spin hay" {
-    definition "to twist it into ropes for convenient carriage on an expedition"
-  }
-
-  phrase key="To spin street yarn" {
-    definition "To practice spinning; to work at drawing and twisting threads; to make yarn or thread from fiber; as, the woman knows how to spin; a machine or jenny spins with great exactness. They neither know to spin, nor care to toll. --Prior"
-  }
-
 }

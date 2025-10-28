@@ -1,22 +1,76 @@
 dictionary-entry headword="Sad" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Sad (sd), a. [Compar. ; supperl. .] [OE. sad sated, tired, satisfied, firm, steadfast, AS. s[ae]d satisfied, sated; akin to D. zat, OS. sad, G. satt, OHG. sat, Icel. sa[eth]r, saddr, Goth. sa[thorn]s, Lith. sotus, L. sat, satis, enough, satur sated, Gr. 'a`menai to satiate, 'a`dnh enough. Cf" {
-      cross-reference type="related term" target="Sadder"
-      cross-reference type="related term" target="Saddest"
-      cross-reference type="related term" target="Assets"
-      cross-reference type="related term" target="Sate"
-      cross-reference type="related term" target="Satiate"
-      cross-reference type="related term" target="Satisfy"
+  
+  etymology "[OE. sad sated, tired, satisfied, firm, steadfast, AS. saed satisfied, sated; akin to D. zat, OS. sad, G. satt, OHG. sat, Icel. saðr, saddr, Goth. saþs, Lith. sotus, L. sat, satis, enough, satur sated, Gr. ἄμεναι to satiate, ἄδνη enough. Cf. Assets, Sate, Satiate, Satisfy, Satire.]"
+  pronunciation respelling="(săd)" language="en" script="Latn"
+  pronunciation respelling="(săd′dẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Sated; satisfied; weary; tired." {
+      
+      example sentence="""
+Yet of that art they can not waxen sad,
+ For unto them it is a bitter sweet.
+""" {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="Heavy; weighty; ponderous; close; hard." {
+      
+      example sentence="His hand, more sad than lump of lead." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Chalky lands are naturally cold and sad." {
+        citation source="Mortimer."
+      }
+    }
+    
+    sense definition="Dull; grave; dark; somber; – said of colors." {
+      
+      example sentence="Woad, or wade, is used by the dyers to lay the foundation of all sad colors." {
+        citation source="Mortimer."
+      }
+    }
+    
+    sense definition="Serious; grave; sober; steadfast; not light or frivolous." {
+      
+      example sentence="Lady Catharine, a sad and religious woman."
+      
+      example sentence="Which treaty was wisely handled by sad and discrete counsel of both parties." {
+        citation source="Ld. Berners."
+      }
+    }
+    
+    sense definition="Affected with grief or unhappiness; cast down with affliction; downcast; gloomy; mournful." {
+      
+      example sentence="""
+First were we sad, fearing you would not come;
+ Now sadder, that you come so unprovided.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The angelic guards ascended, mute and sad." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Afflictive; calamitous; causing sorrow; as, a sad accident; a sad misfortune." {
+    }
+    
+    sense definition="Hence, bad; naughty; troublesome; wicked." {
+    }
   }
-
-  phrase key="Satire" {
-    definition "Sated; satisfied; weary; tired. Yet of that art they can not waxen sad, For unto them it is a bitter sweet. --Chaucer"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make sorrowful; to sadden." {
+      
+      example sentence="How it sadded the minister’s spirits!" {
+        citation source="H. Peters."
+      }
+    }
   }
-
-  phrase key="Sad bread" {
-    definition "heavy bread. --Bartlett. Syn: Sorrowful; mournful; gloomy; dejected; depressed; cheerless; downcast; sedate; serious; grave; grievous; afflictive; calamitous. Sad \\Sad\\, v. t. To make sorrowful; to sadden. [Obs.] How it sadded the minister's spirits! --H. Peters"
-  }
-
 }

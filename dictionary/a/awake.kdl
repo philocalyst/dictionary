@@ -1,23 +1,71 @@
 dictionary-entry headword="Awake" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*wake\"" region="General American"
-
-  etymology "imp. {Awoke}, {Awaked}; p. p. {Awaked}; (Obs.) {Awaken}, {Awoken}; p. pr. & vb. n. {Awaking}. The form {Awoke} is sometimes used as a p. p."
-
+  
+  etymology "[AS. āwæcnan, v. i. (imp. awōc), and āwacian, v. i. (imp. awacode). See Awaken, Wake.]"
+  pronunciation respelling="A-wake′" language="en" script="Latn"
+  pronunciation respelling="A-wake′" language="en" script="Latn"
+  pronunciation respelling="A-wake′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To rouse from sleep; to wake; to awaken." {
+      
+      example sentence="Where morning’s earliest ray . . . awake her." {
+        citation source="Tennyson."
+      }
+      
+      example sentence="And his disciples came to him, and awoke him, saying, Lord, save us; we perish." {
+        citation source="Matt. viii. 25."
+      }
+    }
+    
+    sense definition="To rouse from a state resembling sleep, as from death, stupidity., or inaction; to put into action; to give new life to; to stir up; as, to awake the dead; to awake the dormant faculties." {
+      
+      example sentence="I was soon awaked from this disagreeable reverie." {
+        citation source="Goldsmith."
+      }
+      
+      example sentence="It way awake my bounty further." {
+        citation source="Shak."
+      }
+      
+      example sentence="No sunny gleam awakes the trees." {
+        citation source="Keble."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To cease to sleep; to come out of a state of natural sleep; and, figuratively, out of a state resembling sleep, as inaction or death." {
+      
+      example sentence="The national spirit again awoke." {
+        citation source="Freeman."
+      }
+      
+      example sentence="Awake to righteousness, and sin not." {
+        citation source="1 Cor. xv. 34."
+      }
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="Awake \\A*wake\"\\, v. t. [AS. [=a]w[ae]cnan, v. i. (imp. aw[=o]c), and [=a]wacian, v. i. (imp. awacode). See , .]" {
-      cross-reference type="related term" target="Awaken"
-      cross-reference type="related term" target="Wake"
+    
+    sense definition="Not sleeping or lethargic; roused from sleep; in a state of vigilance or action." {
+      
+      example sentence="Before whom awake I stood." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+She still beheld,
+ Now wide awake, the vision of her sleep.
+""" {
+        citation source="Keats."
+      }
+      
+      example sentence="He was awake to the danger." {
+        citation source="Froude."
+      }
     }
-
-    sense definition="2. To rouse from a state resembling sleep, as from death, stupidity., or inaction; to put into action; to give new life to; to stir up; as, to awake the dead; to awake the dormant faculties. I was soon awaked from this disagreeable reverie. --Goldsmith. It way awake my bounty further. --Shak. No sunny gleam awakes the trees. --Keble. Awake \\A*wake\"\\, a. [From awaken, old p. p. of awake.] Not sleeping or lethargic; roused from sleep; in a state of vigilance or action. Before whom awake I stood. --Milton. She still beheld, Now wide awake, the vision of her sleep. --Keats. He was awake to the danger. --Froude" {
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To rouse from sleep; to wake; to awaken. Where morning's earliest ray . . . awake her. --Tennyson. And his disciples came to him, and awoke him, saying, Lord, save us; we perish. --Matt. viii" {
-    }
-
-  }
-
 }

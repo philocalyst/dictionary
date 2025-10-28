@@ -1,19 +1,59 @@
 dictionary-entry headword="Delay" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*lay\"" region="General American"
-
+  
+  etymology "[F. délai, fr. OF. deleer to delay, or fr. L. dilatum, which, though really from a different root, is used in Latin only as a p. p. neut. of differre to carry apart, defer, delay. See Tolerate, and cf. Differ, Delay, verb]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="De-lay′" language="en" script="Latn"
+  pronunciation respelling="De-lay′" language="en" script="Latn"
+  pronunciation respelling="De-lay′" language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="Delay , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Delayed"
+    
+    sense definition="A putting off or deferring; procrastination; lingering inactivity; stop; detention; hindrance." {
+      
+      example sentence="Without any delay, on the morrow I sat on the judgment seat." {
+        citation source="Acts xxv. 17."
+      }
+      
+      example sentence="The government ought to be settled without the delay of a day." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
-  phrase key="Delaying" {
-    definition "] lai, or directly fr. L. dilatare to enlarge, dilate, in LL., to put off. See , n., and cf. , 1st"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To put off; to defer; to procrastinate; to prolong the time of or before." {
+      
+      example sentence="My lord delayeth his coming." {
+        citation source="Matt. xxiv. 48."
+      }
+    }
+    
+    sense definition="To retard; to stop, detain, or hinder, for a time; to retard the motion, or time of arrival, of; as, the mail is delayed by a heavy fall of snow." {
+      
+      example sentence="""
+Thyrsis! whose artful strains have oft delayed
+ The huddling brook to hear his madrigal.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To allay; to temper." {
+      
+      example sentence="The watery showers delay the raging wind." {
+        citation source="Surrey."
+      }
+    }
   }
-
-  phrase key="Dilate" {
-    definition "To put off; to defer; to procrastinate; to prolong the time of or before. My lord delayeth his coming. --Matt. xxiv"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To move slowly; to stop for a time; to linger; to tarry." {
+      
+      example sentence="There seem to be certain bounds to the quickness and slowness of the succession of those ideas, . . . beyond which they can neither delay nor hasten." {
+        citation source="Locke."
+      }
+    }
   }
-
 }

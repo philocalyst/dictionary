@@ -1,20 +1,44 @@
 dictionary-entry headword="Ballot" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bal\"lot" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Originally, a ball used for secret voting. Hence: Any printed or written ticket used in voting" {
-    }
-
-  }
-
+  
+  etymology "[F. ballotte, fr. It. ballotta. See Ball round body.]"
+  pronunciation respelling="(băl′lŭt)" language="en" script="Latn"
+  pronunciation respelling="(băl′lŭt)" language="en" script="Latn"
+  pronunciation respelling="Bal′lot " language="en" script="Latn"
+  pronunciation respelling="Bal′lot " language="en" script="Latn"
+  pronunciation respelling="Bal′lot" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of voting by balls or written or printed ballots or tickets; the system of voting secretly by balls or by tickets. The insufficiency of the ballot. --Dickens. Ballot \\Bal\"lot\\ (b[a^]l\"l[u^]t), v. i. [imp. & p. p" {
+    
+    sense definition="Originally, a ball used for secret voting. Hence: Any printed or written ticket used in voting." {
     }
-
+    
+    sense definition="The act of secret voting, whether by balls, written or printed ballots or tickets, or by use of a voting machine; the system of voting secretly." {
+      
+      example sentence="The insufficiency of the ballot." {
+        citation source="Dickens."
+      }
+    }
+    
+    sense definition="The whole number of votes cast at an election, or in a given territory or electoral district." {
+    }
+    
+    sense definition="the official list of candidates competing in an election." {
+    }
   }
-
-  phrase key="Balloted" {
-    definition "p. pr. & vb. n. .] To vote or decide by ballot; as, to ballot for a candidate"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To vote or decide by ballot; as, to ballot for a candidate." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To vote for or in opposition to." {
+      
+      example sentence="None of the competitors arriving to a sufficient number of balls, they fell to ballot some others." {
+        citation source="Sir H. Wotton."
+      }
+    }
+  }
 }

@@ -1,13 +1,25 @@
 dictionary-entry headword="Officiate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Of*fi\"ci*ate" region="General American"
-
-  etymology "imp. & p. p. {Officiated}; p. pr. & vb. n. {Officiating}."
-
-  part-of-speech pos="verb" {
-    sense definition="Officiate , v. i. [LL. officiare. See .] To act as an officer in performing a duty; to transact the business of an office or public trust; to conduct a public service. --Bp. Stillingfleet. Officiate \\Of*fi\"ci*ate\\, v. t. To discharge, perform, or supply, as an official duty or function. [Obs.] Merely to officiate light Round this opacous earth. --Milton" {
-      cross-reference type="related term" target="Office"
+  
+  etymology "[LL. officiare. See Office.]"
+  pronunciation respelling="Of-fi′ci-ate" language="en" script="Latn"
+  pronunciation respelling="Of-fi′ci-ate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To act as an officer in performing a duty; to transact the business of an office or public trust; to conduct a public ceremony or service." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To discharge, perform, or supply, as an official duty or function." {
+      
+      example sentence="""
+Merely to officiate light
+ Round this opacous earth.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

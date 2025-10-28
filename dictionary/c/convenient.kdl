@@ -1,14 +1,33 @@
 dictionary-entry headword="Convenient" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*ven\"ient" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Convenient (?; 277), a. [L. conveniens, -entis, suitable, p. pr. of convenire to be suitable, to come. See" {
+  
+  etymology "[L. conveniens, -entis, suitable, p. pr. of convenire to be suitable, to come. See Convene, intransitive verb]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Con-ven′ient " language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Fit or adapted; suitable; proper; becoming; appropriate." {
+      
+      example sentence="Feed me with food convenient for me." {
+        citation source="Prov. xxx. 8."
+      }
+      
+      example sentence="Neither filthiness, nor foolish talking, nor jesting, which are not convenient." {
+        citation source="Eph. v. 4."
+      }
     }
-
+    
+    sense definition="Affording accommodation or advantage; well adapted to use; handly; as, a convenient house; convenient implements or tools." {
+    }
+    
+    sense definition="Seasonable; timely; opportune; as, a convenient occasion; a convenient season." {
+    }
+    
+    sense definition="Near at hand; easy of access." {
+      
+      example sentence="Hereties used to be brought thither, convenient for burning." {
+        citation source="Thackeray."
+      }
+    }
   }
-
-  phrase key="Convene" {
-    definition "Fit or adapted; suitable; proper; becoming; appropriate. Feed me with food convenient for me. --Prov. xxx"
-  }
-
 }

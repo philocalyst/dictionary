@@ -1,15 +1,29 @@
 dictionary-entry headword="Horrid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hor\"rid" region="General American"
-
+  
+  etymology "[L. horridus. See Horror, and cf. Ordure.]"
+  pronunciation respelling="Hor′rid" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Horrid , a. [L. horridus. See , and cf" {
-      cross-reference type="related term" target="Horror"
+    
+    sense definition="Rough; rugged; bristling." {
+      
+      example sentence="Horrid with fern, and intricate with thorn." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Fitted to excite horror; dreadful; hideous; shocking; hence, very offensive." {
+      
+      example sentence="""
+Not in the legions
+ Of horrid hell.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The horrid things they say." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Ordure" {
-    definition "Rough; rugged; bristling. Horrid with fern, and intricate with thorn. --Dryden"
-  }
-
 }

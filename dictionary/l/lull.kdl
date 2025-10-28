@@ -1,21 +1,34 @@
 dictionary-entry headword="Lull" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="The power or quality of soothing; that which soothes; a lullaby. --Young" {
+  
+  etymology "[Akin to OD. lullen to sing to sleep, G. lullen, Dan. lulle, Sw. lulla; all of imitative origin. Cf. Loll, Lollard.]"
+  pronunciation respelling="(lŭl)" language="en" script="Latn"
+  pronunciation respelling="(lŭld)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause to rest by soothing influences; to compose; to calm; to soothe; to quiet." {
+      
+      example sentence="""
+Such sweet compulsion doth in music lie,
+ To lull the daughters of necessity.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A temporary cessation of storm or confusion. Lull \\Lull\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Lulled"
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become gradually calm; to subside; to cease or abate for a time; as, the storm lulls." {
     }
-
   }
-
-  phrase key="Lulling" {
-    definition "] [Akin to OD. lullen to sing to sleep, G. lullen, Dan. lulle, Sw. lulla; all of imitative origin. Cf"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The power or quality of soothing; that which soothes; a lullaby." {
+    }
+    
+    sense definition="A temporary cessation of storm or confusion." {
+    }
   }
-
-  phrase key="Lollard" {
-    definition "] To cause to rest by soothing influences; to compose; to calm; to soothe; to quiet. --Spenser. Such sweet compulsion doth in music lie, To lull the daughters of necessity. --Milton"
-    example "To lull him soft asleep."
-  }
-
 }

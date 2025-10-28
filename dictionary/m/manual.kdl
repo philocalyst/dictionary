@@ -1,34 +1,37 @@
 dictionary-entry headword="Manual" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Man\"u*al" region="General American"
-
+  
+  etymology "[OE. manuel, F. manuel, L. manualis, fr. manus hand; prob. akin to AS. mund hand, protection, OHG. munt, G. mündel a ward, vormund guardian, Icel. mund hand. Cf. Emancipate, Legerdemain, Maintain, Manage, Manner, Manure, Mound a hill.]"
+  pronunciation respelling="(măn′ū̍-al)" language="en" script="Latn"
+  pronunciation respelling="Man′u-al " language="en" script="Latn"
+  pronunciation respelling="Man′u-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Manual (mn\"[-u]*al), a. [OE. manuel, F. manuel, L. manualis, fr. manus hand; prob. akin to AS. mund hand, protection, OHG. munt, G. m[\"u]ndel a ward, vormund guardian, Icel. mund hand. Cf" {
-      cross-reference type="related term" target="Emancipate"
-      cross-reference type="related term" target="Legerdemain"
-      cross-reference type="related term" target="Maintain"
+    
+    sense definition="Of or pertaining to the hand." {
     }
-
+    
+    sense definition="Performed by a person using physical as contrasted with mental effort; as, manual labor." {
+    }
+    
+    sense definition="Done or made by the hand. In some contexts, contrasted with automatic or mechanical." {
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Manage" {
-    definition "a hill.] Of or pertaining to the hand; done or made by the hand; as, manual labor; the king's sign manual. --Tatham"
-    example "Manual and ocular examination."
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A small book, such as may be carried in the hand, or conveniently handled; a handbook; specifically, the service book of the Roman Catholic Church." {
+      
+      example sentence="This manual of laws, styled the Confessor’s Laws." {
+        citation source="Sir M. Hale."
+      }
+    }
+    
+    sense definition="A keyboard of an organ or harmonium for the fingers, as distinguished from the pedals; a clavier, or set of keys." {
+    }
+    
+    sense definition="A prescribed exercise in the systematic handing of a weapon; as, the manual of arms; the manual of the sword; the manual of the piece (cannon, mortar, etc.)." {
+    }
   }
-
-  phrase key="Manual alphabet" {
-    definition "See"
-  }
-
-  phrase key="Manual exercise" {
-    definition "the exercise by which soldiers are taught the use of their muskets and other arms"
-  }
-
-  phrase key="Seal manual" {
-    definition "the impression of a seal worn on the hand as a ring"
-  }
-
-  phrase key="Sign manual" {
-    definition "A small book, such as may be carried in the hand, or conveniently handled; a handbook; specifically, the service book of the Roman Catholic Church. This manual of laws, styled the Confessor's Laws. --Sir M. Hale"
-  }
-
 }

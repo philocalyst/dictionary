@@ -1,14 +1,31 @@
 dictionary-entry headword="Churn" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To stir, beat, or agitate, as milk or cream in a churn, in order to make butter" {
+  
+  etymology "[OE. chirne, cherne, AS. ceren, cyrin; akin to D. karn, Dan. kierne. See Churn, transitive verb]"
+  pronunciation respelling="(chûrn)" language="en" script="Latn"
+  pronunciation respelling="(chûrnd)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A vessel in which milk or cream is stirred, beaten, or otherwise agitated (as by a plunging or revolving dasher) in order to separate the oily globules from the other parts, and obtain butter." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To shake or agitate with violence. Churned in his teeth, the foamy venom rose. --Addison. Churn \\Churn\\, v. i. To perform the operation of churning" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stir, beat, or agitate, as milk or cream in a churn, in order to make butter." {
     }
-
+    
+    sense definition="To shake or agitate with violence." {
+      
+      example sentence="Churned in his teeth, the foamy venom rose." {
+        citation source="Addison."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To perform the operation of churning." {
+    }
+  }
 }

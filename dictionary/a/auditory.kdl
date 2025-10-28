@@ -1,17 +1,23 @@
 dictionary-entry headword="Auditory" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Au\"di*to*ry" region="General American"
-
-  etymology "L. auditorius."
-
+  
+  etymology "[L. auditorius.]"
+  pronunciation respelling="Au′di-to-ry" language="en" script="Latn"
+  pronunciation respelling="Au′di-to-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Auditory , a. Of or pertaining to hearing, or to the sense or organs of hearing; as, the auditory nerve. See" {
-      cross-reference type="related term" target="Ear"
+    
+    sense definition="Of or pertaining to hearing, or to the sense or organs of hearing; as, the auditory nerve. See Ear." {
+      
+      label type="domain" value="Anat."
     }
-
   }
-
-  phrase key="Auditory canal" {
-    definition "An assembly of hearers; an audience"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An assembly of hearers; an audience." {
+    }
+    
+    sense definition="An auditorium." {
+    }
   }
-
 }

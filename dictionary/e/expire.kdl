@@ -1,30 +1,55 @@
 dictionary-entry headword="Expire" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*pire\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="To emit the breath" {
+  
+  etymology "[L. expirare, exspirare, expiratum, exspiratum; ex out + spirare to breathe: cf. F. expirer. See Spirit.]"
+  pronunciation respelling="Ex-pire′" language="en" script="Latn"
+  pronunciation respelling="Ex-pire′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To breathe out; to emit from the lungs; to throw out from the mouth or nostrils in the process of respiration; – opposed to inspire." {
+      
+      example sentence="Anatomy exhibits the lungs in a continual motion of inspiring and expiring air." {
+        citation source="Harvey."
+      }
+      
+      example sentence="This chafed the boar; his nostrils flames expire." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To emit the last breath; to breathe out the life; to die; as, to expire calmly; to expire in agony" {
+    
+    sense definition="To give forth insensibly or gently, as a fluid or vapor; to emit in minute particles; to exhale; as, the earth expires a damp vapor; plants expire odors." {
+      
+      example sentence="The expiring of cold out of the inward parts of the earth in winter." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="To come to an end; to cease; to terminate; to perish; to become extinct; as, the flame expired; his lease expires to-day; the month expired on Saturday" {
+    
+    sense definition="To emit; to give out." {
     }
-
+    
+    sense definition="To bring to a close; to terminate." {
+      
+      example sentence="""
+Expire the term
+ Of a despised life.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To burst forth; to fly out with a blast. --Dryden. Expire \\Ex*pire\"\\, v. t. [imp. & p. p. ; p. pr & vb. n" {
-      example "The ponderous ball expires."
-      cross-reference type="related term" target="Expired"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To emit the breath." {
     }
-
+    
+    sense definition="To emit the last breath; to breathe out the life; to die; as, to expire calmly; to expire in agony." {
+    }
+    
+    sense definition="To come to an end; to cease; to terminate; to perish; to become extinct; as, the flame expired; his lease expires to-day; the month expired on Saturday." {
+    }
+    
+    sense definition="To burst forth; to fly out with a blast." {
+    }
   }
-
-  phrase key="Expiring" {
-    definition "To breathe out; to emit from the lungs; to throw out from the mouth or nostrils in the process of respiration; -- opposed to inspire. Anatomy exhibits the lungs in a continual motion of inspiring and expiring air. --Harvey. This chafed the boar; his nostrils flames expire. --Dryden"
-  }
-
 }

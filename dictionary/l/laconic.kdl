@@ -1,20 +1,34 @@
 dictionary-entry headword="Laconic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="La*con\"ic" region="General American"
-
-  etymology "L. Laconicus Laconian, Gr. ??, fr. ?? a Laconian, Laced[ae"
-
-  part-of-speech pos="interjection" {
-    sense definition="Expressing much in few words, after the manner of the Laconians or Spartans; brief and pithy; brusque; epigrammatic. In this sense laconic is the usual form. I grow laconic even beyond laconicism; for sometimes I return only yes, or no, to questionary or petitionary epistles of half a yard long. --Pope. His sense was strong and his style laconic. --Welwood" {
+  
+  etymology "[L. Laconicus Laconian, Gr. ��, fr. �� a Laconian, Lacedæmonian, or Spartan: cf. F. laconique.]"
+  pronunciation respelling="La-con′ic" language="en" script="Latn"
+  pronunciation respelling="La-con′ic-al" language="en" script="Latn"
+  pronunciation respelling="La-con′ic" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Expressing much in few words, after the manner of the Laconians or Spartans; brief and pithy; concise; brusque; epigrammatic. In this sense laconic is the usual form." {
+      
+      example sentence="I grow laconic even beyond laconicism; for sometimes I return only yes, or no, to questionary or petitionary epistles of half a yard long." {
+        citation source="Pope."
+      }
+      
+      example sentence="His sense was strong and his style laconic." {
+        citation source="Welwood."
+      }
     }
-
+    
+    sense definition="Laconian; characteristic of, or like, the Spartans; hence, stern or severe; cruel; unflinching." {
+      
+      example sentence="His head had now felt the razor, his back the rod; all that laconical discipline pleased him well." {
+        citation source="Bp. Hall."
+      }
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Laconian; characteristic of, or like, the Spartans; hence, stern or severe; cruel; unflinching. His head had now felt the razor, his back the rod; all that laconical discipline pleased him well. --Bp. Hall. Syn: Short; brief; concise; succinct; sententious; pointed; pithy. Usage: , . Concise means without irrelevant or superfluous matter; it is the opposite of diffuse. Laconic means concise with the additional quality of pithiness, sometimes of brusqueness. Laconic \\La*con\"ic\\, n. Laconism. [Obs.] --Addison" {
-      cross-reference type="related term" target="Laconic"
-      cross-reference type="related term" target="Concise"
+    
+    sense definition="Laconism." {
     }
-
   }
-
 }

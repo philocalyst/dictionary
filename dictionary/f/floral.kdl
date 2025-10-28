@@ -1,23 +1,16 @@
 dictionary-entry headword="Floral" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Flo\"ral" region="General American"
-
-  etymology "L. Floralis belonging to Flora: cf. F. floral. See {Flora}."
-
-  part-of-speech pos="noun" {
-    sense definition="Pertaining to Flora, or to flowers; made of flowers; as, floral games, wreaths" {
-    }
-
-  }
-
+  
+  etymology "[L. Floralis belonging to Flora: cf. F. floral. See Flora.]"
+  pronunciation respelling="Flo′ral" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Containing, or belonging to, a flower; as, a floral bud; a floral leaf; floral characters. --Martyn" {
-      label type="domain" value="Botany"
+    
+    sense definition="Pertaining to Flora, or to flowers; made of flowers; as, floral games, wreaths." {
     }
-
+    
+    sense definition="Containing, or belonging to, a flower; as, a floral bud; a floral leaf; floral characters." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Floral envelope" {
-    definition "the calyx and corolla, one or the other of which (mostly the corolla) may be wanting"
-  }
-
 }

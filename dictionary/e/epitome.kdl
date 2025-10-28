@@ -1,16 +1,30 @@
 dictionary-entry headword="Epitome" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*pit\"o*me" region="General American"
-
-  etymology "L., fr. Gr. ? a surface incision, also, and abridgment, fr. ? to cut into, cut short; 'epi` upon + te`mnein to cut: cf. F. ['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A work in which the contents of a former work are reduced within a smaller space by curtailment and condensation; a brief summary; an abridgement. [An] epitome of the contents of a very large book. --Sydney Smith" {
+  
+  etymology "[L., fr. Gr. � a surface incision, also, and abridgment, fr. � to cut into, cut short; ἐπί upon + τέμνειν to cut: cf. F. épitome. See Tome.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="E-pit′o-me" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A work in which the contents of a former work are reduced within a smaller space by curtailment and condensation; a brief summary; an abridgement." {
+      
+      example sentence="[An] epitome of the contents of a very large book." {
+        citation source="Sydney Smith."
+      }
     }
-
-    sense definition="A compact or condensed representation of anything. An epitome of English fashionable life. --Carlyle. A man so various that he seemed to be Not one, but all mankind's epitome. --Dryden. Syn: Abridgement; compendium; compend; abstract; synopsis; abbreviature. See" {
-      cross-reference type="related term" target="Abridgment"
+    
+    sense definition="A compact or condensed representation of anything; something possessing conspicuously or to a high degree the qualities of a class." {
+      
+      example sentence="An epitome of English fashionable life." {
+        citation source="Carlyle."
+      }
+      
+      example sentence="""
+A man so various that he seemed to be
+ Not one, but all mankind’s epitome.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
 }

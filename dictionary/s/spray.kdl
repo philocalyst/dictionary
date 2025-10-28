@@ -1,22 +1,56 @@
 dictionary-entry headword="Spray" language="en" script="Latn" is-multiword-expression=false {
-  etymology "probably from a Dutch or Low German form akin to E. spread. See {Spread}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="Water flying in small drops or particles, as by the force of wind, or the dashing of waves, or from a waterfall, and the like" {
+  
+  etymology "[Cf. Dan. sprag. See Sprig.]"
+  pronunciation respelling="(sprā)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small shoot or branch; a twig." {
+      
+      example sentence="""
+The painted birds, companions of the spring,
+ Hopping from spray to spray, were heard to sing.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="A jet of fine medicated vapor, used either as an application to a diseased part or to charge the air of a room with a disinfectant or a deodorizer. (b) An instrument for applying such a spray; an atomizer" {
-      label type="domain" value="Medicine"
+    
+    sense definition="A collective body of small branches, or cut flowers with long stems; as, the tree has a beautiful spray; many sprays were sent in condolence to the funeral home." {
+      
+      example sentence="And from the trees did lop the needless spray." {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="A side channel or branch of the runner of a flask, made to distribute the metal in all parts of the mold." {
+    }
+    
+    sense definition="A group of castings made in the same mold and connected by sprues formed in the runner and its branches." {
+      
+      label type="domain" value="Agric."
+    }
   }
-
-  phrase key="Spray condenser" {
-    definition "To let fall in the form of spray. --M. Arnold"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Water flying in small drops or particles, as by the force of wind, or the dashing of waves, or from a waterfall, and the like." {
+    }
+    
+    sense definition="A jet of fine medicated vapor, used either as an application to a diseased part or to charge the air of a room with a disinfectant or a deodorizer." {
+    }
+    
+    sense definition="An instrument for applying such a spray; an atomizer." {
+      
+      label type="domain" value="Steam Engine"
+    }
   }
-
-  phrase key="Spray drain" {
-    definition "a drain made by laying under earth the sprays or small branches of trees, which keep passages open"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To let fall in the form of spray." {
+    }
+    
+    sense definition="To throw spray upon; to treat with a liquid in the form of spray; as, to spray a wound, or a surgical instrument, with carbolic acid." {
+    }
   }
-
 }

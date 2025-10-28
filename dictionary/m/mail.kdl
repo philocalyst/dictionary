@@ -1,68 +1,77 @@
 dictionary-entry headword="Mail" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[F. maille, OF. also maaille, LL. medalia. See Medal.]"
+  pronunciation respelling="(māl)" language="en" script="Latn"
+  pronunciation respelling="(māl)" language="en" script="Latn"
+  pronunciation respelling="(māl)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To arm with mail" {
+    
+    sense definition="A spot." {
     }
-
-    sense definition="To pinion. Mail \\Mail\\, n. [OE. male bag, OF. male, F. malle bag, trunk, mail, OHG. malaha, malha, wallet; akin to D. maal, male; cf. Gael. & Ir. mala, Gr. ? hide, skin.]" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small piece of money; especially, an English silver half-penny of the time of Henry V." {
     }
-
-    sense definition="The bag or bags with the letters, papers, papers, or other matter contained therein, conveyed under public authority from one post office to another; the whole system of appliances used by government in the conveyance and delivery of mail matter. There is a mail come in to-day, with letters dated Hague. --Tatler" {
+    
+    sense definition="Rent; tribute." {
+      
+      label type="domain" value="Scots Law"
     }
-
-    sense definition="That which comes in the mail; letters, etc., received through the post office" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A flexible fabric made of metal rings interlinked. It was used especially for defensive armor." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A bag; a wallet. [Obs.] --Chaucer" {
+    
+    sense definition="Hence generally, armor, or any defensive covering." {
     }
-
-    sense definition="A trunk, box, or bag, in which clothing, etc., may be carried. [Obs.] --Sir W. Scott" {
+    
+    sense definition="A contrivance of interlinked rings, for rubbing off the loose hemp on lines and white cordage." {
     }
-
+    
+    sense definition="Any hard protective covering of an animal, as the scales and plates of reptiles, shell of a lobster, etc." {
+      
+      example sentence="We . . . strip the lobster of his scarlet mail." {
+        citation source="Gay."
+      }
+    }
   }
-
-  phrase key="Mail bag" {
-    definition "a bag in which mailed matter is conveyed under public authority"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To arm with mail." {
+    }
+    
+    sense definition="To pinion." {
+    }
   }
-
-  phrase key="Mail boat" {
-    definition "a boat that carries the mail"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bag; a wallet." {
+    }
+    
+    sense definition="The bag or bags with the letters, papers, or other matter contained therein, conveyed under public authority from one post office to another; the whole system of appliances used by government in the conveyance and delivery of mail matter." {
+      
+      example sentence="There is a mail come in to-day, with letters dated Hague." {
+        citation source="Tatler."
+      }
+    }
+    
+    sense definition="That which comes in the mail; letters, etc., received through the post office." {
+    }
+    
+    sense definition="A trunk, box, or bag, in which clothing, etc., may be carried." {
+    }
   }
-
-  phrase key="Mail catcher" {
-    definition "an iron rod, or other contrivance, attached to a railroad car for catching a mail bag while the train is in motion"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To deliver into the custody of the postoffice officials, or place in a government letter box, for transmission by mail; to post; as, to mail a letter." {
+    }
   }
-
-  phrase key="Mail guard" {
-    definition "an officer whose duty it is to guard the public mails"
-  }
-
-  phrase key="Mail train" {
-    definition "a railroad train carrying the mail. Mail \\Mail\\, n. A spot. Mail \\Mail\\, n. [F. maille, OF. also maaille, LL. medalia. See"
-  }
-
-  phrase key="Medal" {
-    definition "A small piece of money; especially, an English silver half-penny of the time of Henry V. [Written also"
-  }
-
-  phrase key="maile" {
-    definition "Rent; tribute"
-  }
-
-  phrase key="Mail and duties" {
-    definition "A flexible fabric made of metal rings interlinked. It was used especially for defensive armor. --Chaucer"
-  }
-
-  phrase key="Chain mail" {
-    definition "Hence generally, armor, or any defensive covering"
-  }
-
-  phrase key="Mailing" {
-    definition "] To deliver into the custody of the postoffice officials, or place in a government letter box, for transmission by mail; to post; as, to mail a letter. Note: In the United States to mail and to post are both in common use; as, to mail or post a letter. In England post is the commoner usage"
-  }
-
 }

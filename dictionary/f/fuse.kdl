@@ -1,25 +1,34 @@
 dictionary-entry headword="Fuse" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A plug fitted to the fuse hole of a shell to hold the fuse" {
-      label type="domain" value="Ordnance"
+  
+  etymology "[L. fusus, p. p. of fundere to pour, melt, cast. See Foundo to cast, and cf. Futile.]"
+  pronunciation respelling="(fūz)" language="en" script="Latn"
+  pronunciation respelling="(fūzd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To liquefy by heat; to render fluid; to dissolve; to melt." {
     }
-
-    sense definition="A fusible plug that screws into a receptacle, used as a fuse in electric wiring. Fuse \\Fuse\\, v. t. [imp. & p. p. (fuzd); p. pr. & vb. n" {
-      cross-reference type="related term" target="Fused"
+    
+    sense definition="To unite or blend, as if melted together." {
+      
+      example sentence="Whose fancy fuses old and new." {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Fusing" {
-    definition "To liquefy by heat; to render fiuid; to dissolve; to melt"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be reduced from a solid to a fluid state by heat; to be melted; to melt." {
+    }
+    
+    sense definition="To be blended, as if melted together." {
+    }
   }
-
-  phrase key="Fusing point" {
-    definition "the degree of temperature at which a substance melts; the point of fusion. Fuse \\Fuse\\, n. (Gunnery, Mining, etc.) A tube or casing filled with combustible matter, by means of which a charge of powder is ignited, as in blasting; -- called also . See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tube or casing filled with combustible matter, by means of which a charge of powder is ignited, as in blasting; – called also fuzee. See Fuze." {
+    }
   }
-
-  phrase key="Fuse hole" {
-    definition "the hole in a shell prepared for the reception of the fuse. --Farrow"
-  }
-
 }

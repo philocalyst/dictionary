@@ -1,22 +1,28 @@
 dictionary-entry headword="Morrow" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mor\"row" region="General American"
-
+  
+  etymology "[OE. morwe, morwen, AS. morgen. See Morn.]"
+  pronunciation respelling="Mor′row" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Morrow , n. [OE. morwe, morwen, AS. morgen. See" {
+    
+    sense definition="Morning." {
+      
+      example sentence="We loved he by the morwe a sop in wine." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="The next following day; the day subsequent to any day specified or understood." {
+      
+      example sentence="""
+Till this stormy night is gone,
+ And the eternal morrow dawn.
+""" {
+        citation source="Crashaw."
+      }
+    }
+    
+    sense definition="The day following the present; to-morrow." {
+    }
   }
-
-  phrase key="Morn" {
-    definition "Morning. ``White as morrow's milk.'' --Bp. Hall. We loved he by the morwe a sop in wine. --Chaucer"
-  }
-
-  phrase key="Good morrow" {
-    definition "good morning; -- a form of salutation"
-  }
-
-  phrase key="To morrow" {
-    definition "See in the Vocabulary"
-  }
-
 }

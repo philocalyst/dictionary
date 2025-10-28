@@ -1,20 +1,32 @@
 dictionary-entry headword="Profile" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pro\"file" region="General American"
-
-  etymology "imp. & p. p. {Profiled}; p. pr. & vb. n. {Profiling}"
-
-  part-of-speech pos="verb" {
-    sense definition="Profile , v. t. [Cf. F. profiler, It. profilare. See" {
+  
+  etymology "[It. profilo, fr. L. pro before + filum a thread, an outline, shape: cf. F. profil. See File arow, and cf. Purfle, Purl, a fringe.]"
+  pronunciation respelling="Pro′file" language="en" script="Latn"
+  pronunciation respelling="Pro′file" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An outline, or contour; as, the profile of an apple." {
     }
-
+    
+    sense definition="A human head represented sidewise, or in a side view; the side face or half face." {
+    }
+    
+    sense definition="A section of any member, made at right angles with its main lines, showing the exact shape of moldings and the like." {
+    }
+    
+    sense definition="A drawing exhibiting a vertical section of the ground along a surveyed line, or graded work, as of a railway, showing elevations, depressions, grades, etc." {
+      
+      label type="domain" value="Civil Engin."
+    }
   }
-
-  phrase key="Profile" {
-    definition "to draw the outline of; to draw in profile, as an architectural member"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="to draw the outline of; to draw in profile, as an architectural member." {
+    }
+    
+    sense definition="To shape the outline of an object by passing a cutter around it." {
+    }
   }
-
-  phrase key="Profiling machine" {
-    definition "An outline, or contour; as, the profile of an apple"
-  }
-
 }

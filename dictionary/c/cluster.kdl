@@ -1,14 +1,79 @@
 dictionary-entry headword="Cluster" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Clus\"ter" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Cluster , v. t. To collect into a cluster or clusters; to gather into a bunch or close body. Not less the bee would range her cells, . . . The foxglove cluster dappled bells. --Tennyson. Or from the forest falls the clustered snow. --Thomson" {
+  
+  etymology "[AS. cluster, clyster; cf. LG. kluster (also Sw. & Dan. klase a cluster of grapes, D. klissen to be entangled?.)]"
+  pronunciation respelling="(klŭs′tẽr)" language="en" script="Latn"
+  pronunciation respelling="Clus′ter " language="en" script="Latn"
+  pronunciation respelling="Clus′ter" language="en" script="Latn"
+  pronunciation respelling="Clus′ter" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A number of things of the same kind growing together; a bunch." {
+      
+      example sentence="""
+Her deeds were like great clusters of ripe grapes,
+ Which load the bunches of the fruitful vine.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="A number of similar things collected together or lying contiguous; a group; as, a cluster of islands." {
+    }
+    
+    sense definition="A number of individuals grouped together or collected in one place; a crowd; a mob." {
+      
+      example sentence="""
+As bees . . . 
+ Pour forth their populous youth about the hive
+ In clusters.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+We loved him; but, like beasts
+ And cowardly nobles, gave way unto your clusters,
+ Who did hoot him out o’ the city.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Clustered column" {
-    definition "A number of things of the same kind growing together; a bunch. Her deeds were like great clusters of ripe grapes, Which load the bunches of the fruitful vine. --Spenser"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To grow in clusters or assemble in groups; to gather or unite in a cluster or clusters." {
+      
+      example sentence="""
+His sunny hair
+ Cluster'd about his temples, like a god's.
+""" {
+        citation source="Tennyson."
+      }
+      
+      example sentence="The princes of the country clustering together." {
+        citation source="Foxe."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To collect into a cluster or clusters; to gather into a bunch or close body." {
+      
+      example sentence="""
+Not less the bee would range her cells, . . . 
+ The foxglove cluster dappled bells.
+""" {
+        citation source="Tennyson."
+      }
+      
+      example sentence="Or from the forest falls the clustered snow." {
+        citation source="Thomson."
+      }
+      
+      label type="domain" value="Arch."
+    }
+  }
 }

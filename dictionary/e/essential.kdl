@@ -1,25 +1,66 @@
 dictionary-entry headword="Essential" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Es*sen\"tial" region="General American"
-
-  etymology "Cf. F. essentiel. See {Essence}."
-
-  part-of-speech pos="noun" {
-    sense definition="Belonging to the essence, or that which makes an object, or class of objects, what it is. Majestic as the voice sometimes became, there was forever in it an essential character of plaintiveness. --Hawthorne" {
-    }
-
-  }
-
+  
+  etymology "[Cf. F. essentiel. See Essence.]"
+  pronunciation respelling="(ĕs-sĕn′sjal)" language="en" script="Latn"
+  pronunciation respelling="(ĕs-sĕn′sjal)" language="en" script="Latn"
+  pronunciation respelling="Es-sen′tial " language="en" script="Latn"
+  pronunciation respelling="Es-sen′tial " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Hence, really existing; existent. Is it true, that thou art but a a name, And no essential thing? --Webster (1623)" {
+    
+    sense definition="Belonging to the essence, or that which makes an object, or class of objects, what it is." {
+      
+      example sentence="Majestic as the voice sometimes became, there was forever in it an essential character of plaintiveness." {
+        citation source="Hawthorne."
+      }
     }
-
-    sense definition="Important in the highest degree; indispensable to the attainment of an object; indispensably necessary. Judgment's more essential to a general Than courage. --Denham. How to live? -- that is the essential question for us. --H. Spencer" {
+    
+    sense definition="Hence, really existing; existent." {
+      
+      example sentence="""
+Is it true, that thou art but a name,
+ And no essential thing?
+""" {
+        citation source="Webster (1623)."
+      }
     }
-
-    sense definition="Containing the essence or characteristic portion of a substance, as of a plant; highly rectified; pure; hence, unmixed; as, an essential oil. --Ford" {
-      example "Mine own essential horror."
+    
+    sense definition="Important in the highest degree; indispensable to the attainment of an object; indispensably necessary." {
+      
+      example sentence="""
+Judgment’s more essential to a general
+ Than courage.
+""" {
+        citation source="Denham."
+      }
+      
+      example sentence="How to live? – that is the essential question for us." {
+        citation source="H. Spencer."
+      }
     }
-
+    
+    sense definition="Containing the essence or characteristic portion of a substance, as of a plant; highly rectified; pure; hence, unmixed; as, an essential oil." {
+    }
+    
+    sense definition="Necessary; indispensable; – said of those tones which constitute a chord, in distinction from ornamental or passing tones." {
+    }
+    
+    sense definition="Idiopathic; independent of other diseases." {
+      
+      label type="domain" value="Biol."
+      
+      label type="domain" value="Med."
+      
+      label type="domain" value="Chem."
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Existence; being." {
+    }
+    
+    sense definition="That which is essential; first or constituent principle; as, the essentials of religion." {
+    }
+  }
 }

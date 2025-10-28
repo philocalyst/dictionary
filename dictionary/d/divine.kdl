@@ -1,64 +1,111 @@
 dictionary-entry headword="Divine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di*vine\"" region="General American"
-
-  etymology "Compar. {Diviner}; superl. {Divinest}."
-
-  part-of-speech pos="noun" {
-    sense definition="To use or practice divination; to foretell by divination; to utter prognostications. The prophets thereof divine for money. --Micah iii" {
-    }
-
-    sense definition="Of or belonging to God; as, divine perfections; the divine will. --Paley" {
-      example "The immensity of the divine nature."
-    }
-
-    sense definition="Proceeding from God; as, divine judgments. --Bacon" {
-      example "Divine protection."
-    }
-
-    sense definition="Appropriated to God, or celebrating his praise; religious; pious; holy; as, divine service; divine songs; divine worship" {
-    }
-
-    sense definition="Godlike; heavenly; excellent in the highest degree; supremely admirable; apparently above what is human. In this application, the word admits of comparison; as, the divinest mind. Sir J. Davies. --Shak. A divine sentence is in the lips of the king. --Prov. xvi" {
-      example "The divine Desdemona."
-    }
-
-    sense definition="But not to one in this benighted age Is that diviner inspiration given. --Gray" {
-    }
-
-    sense definition="Presageful; foreboding; prescient. [Obs.] Yet oft his heart, divine of something ill, Misgave him. --Milton" {
-    }
-
-    sense definition="Relating to divinity or theology. Church history and other divine learning. --South. Syn: Supernatural; superhuman; godlike; heavenly; celestial; pious; holy; sacred; pre[\"e]minent. Divine \\Di*vine\"\\, n. [L. divinus a soothsayer, LL., a theologian. See , a.]" {
-      cross-reference type="related term" target="Divine"
-    }
-
-  }
-
+  
+  etymology "[Compar. Diviner; superl. Divinest.]"
+  pronunciation respelling="Di-vine′" language="en" script="Latn"
+  pronunciation respelling="Di-vine′" language="en" script="Latn"
+  pronunciation respelling="Di-vine′" language="en" script="Latn"
+  pronunciation respelling="Di-vine′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="2. To have or feel a presage or foreboding. Suggest but truth to my divining thoughts. --Shak" {
+    
+    sense definition="Of or belonging to God; as, divine perfections; the divine will." {
     }
-
-    sense definition="To conjecture or guess; as, to divine rightly. Divine \\Di*vine\"\\, a. [F. divin, L. divinus divine, divinely inspired, fr. divus, dius, belonging to a deity; akin to Gr. ?, and L. deus, God. See .]" {
-      cross-reference type="related term" target="Deity"
+    
+    sense definition="Proceeding from God; as, divine judgments." {
     }
-
-    sense definition="Pertaining to, or proceeding from, a deity; partaking of the nature of a god or the gods. --Shak" {
-      example "The divine Apollo said."
+    
+    sense definition="Appropriated to God, or celebrating his praise; religious; pious; holy; as, divine service; divine songs; divine worship." {
     }
-
-    sense definition="One skilled in divinity; a theologian. --Denham" {
-      example "Poets were the first divines."
+    
+    sense definition="Pertaining to, or proceeding from, a deity; partaking of the nature of a god or the gods." {
     }
-
-    sense definition="A minister of the gospel; a priest; a clergyman. The first divines of New England were surpassed by none in extensive erudition. --J. Woodbridge. Divine \\Di*vine\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. divinare: cf. F. deviner. See" {
-      cross-reference type="related term" target="Divined"
-      cross-reference type="related term" target="Divining"
+    
+    sense definition="Godlike; heavenly; excellent in the highest degree; supremely admirable; apparently above what is human. In this application, the word admits of comparison; as, the divinest mind." {
+      
+      example sentence="A divine sentence is in the lips of the king." {
+        citation source="Prov. xvi. 10."
+      }
+      
+      example sentence="""
+But not to one in this benighted age
+ Is that diviner inspiration given.
+""" {
+        citation source="Gray."
+      }
     }
-
+    
+    sense definition="Presageful; foreboding; prescient." {
+      
+      example sentence="""
+Yet oft his heart, divine of something ill,
+ Misgave him.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Relating to divinity or theology." {
+      
+      example sentence="Church history and other divine learning." {
+        citation source="South."
+      }
+    }
   }
-
-  phrase key="Divination" {
-    definition "To foresee or foreknow; to detect; to anticipate; to conjecture. A sagacity which divined the evil designs. --Bancroft"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="One skilled in divinity; a theologian." {
+    }
+    
+    sense definition="A minister of the gospel; a priest; a clergyman." {
+      
+      example sentence="The first divines of New England were surpassed by none in extensive erudition." {
+        citation source="J. Woodbridge."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To foresee or foreknow; to detect; to anticipate; to conjecture." {
+      
+      example sentence="A sagacity which divined the evil designs." {
+        citation source="Bancroft."
+      }
+    }
+    
+    sense definition="To foretell; to predict; to presage." {
+      
+      example sentence="Darest thou . . . divine his downfall?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To render divine; to deify." {
+      
+      example sentence="Living on earth like angel new divined." {
+        citation source="Spenser."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To use or practice divination; to foretell by divination; to utter prognostications." {
+      
+      example sentence="The prophets thereof divine for money." {
+        citation source="Micah iii. 11."
+      }
+    }
+    
+    sense definition="To have or feel a presage or foreboding." {
+      
+      example sentence="Suggest but truth to my divining thoughts." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To conjecture or guess; as, to divine rightly." {
+    }
+  }
 }

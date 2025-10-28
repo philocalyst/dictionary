@@ -1,24 +1,23 @@
 dictionary-entry headword="Wain" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wain, AS. w[ae"
-
-  part-of-speech pos="adjective" {
-    sense definition="A four-wheeled vehicle for the transportation of goods, produce, etc.; a wagon. The wardens see nothing but a wain of hay. --Jeffrey. Driving in ponderous wains their household goods to the seashore. --Longfellow" {
+  
+  etymology "[OE. wain, AS. wægn; akin to D. & G. wagen, OHG. wagan, Icel. & Sw. vagn, Dan. vogn, and E. way. ����. See Way, Weigh, and cf. Wagon.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A four-wheeled vehicle for the transportation of goods, produce, etc.; a wagon." {
+      
+      example sentence="The wardens see nothing but a wain of hay." {
+        citation source="Jeffrey."
+      }
+      
+      example sentence="Driving in ponderous wains their household goods to the seashore." {
+        citation source="Longfellow."
+      }
     }
-
-    sense definition="A chariot. [Obs.]" {
+    
+    sense definition="A chariot." {
+      
+      label type="domain" value="Astron."
     }
-
-    sense definition="Conestoga wagon or wain \\wain\\ A kind of large broad-wheeled wagon, usually covered, for traveling in soft soil and on prairies" {
-    }
-
   }
-
-  phrase key="The Wain" {
-    definition "See , in the Vocabulary"
-  }
-
-  phrase key="Wain rope" {
-    definition "a cart rope. --Shak"
-  }
-
 }

@@ -1,45 +1,65 @@
 dictionary-entry headword="Sap" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Sap , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Sapped"
+  
+  etymology "[AS. saep; akin to OHG. saf, G. saft, Icel. safi; of uncertain origin; possibly akin to L. sapere to taste, to be wise, sapa must or new wine boiled thick. Cf. Sapid, Sapient.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The juice of plants of any kind, especially the ascending and descending juices or circulating fluid essential to nutrition." {
     }
-
+    
+    sense definition="The sapwood, or alburnum, of a tree." {
+    }
+    
+    sense definition="A simpleton; a saphead; a milksop." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Sapping" {
-    definition "To subvert by digging or wearing away; to mine; to undermine; to destroy the foundation of. Nor safe their dwellings were, for sapped by floods, Their houses fell upon their household gods. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To subvert by digging or wearing away; to mine; to undermine; to destroy the foundation of." {
+      
+      example sentence="""
+Nor safe their dwellings were, for sapped by floods,
+ Their houses fell upon their household gods.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To pierce with saps." {
+    }
+    
+    sense definition="To make unstable or infirm; to unsettle; to weaken." {
+      
+      example sentence="Ring out the grief that saps the mind." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Sapid" {
-    definition "The juice of plants of any kind, especially the ascending and descending juices or circulating fluid essential to nutrition. Note: The ascending is the crude sap, the assimilation of which takes place in the leaves, when it becomes the elaborated sap suited to the growth of the plant"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To proceed by mining, or by secretly undermining; to execute saps." {
+      
+      example sentence="Both assaults are carried on by sapping." {
+        citation source="Tatler."
+      }
+    }
   }
-
-  phrase key="Sap ball" {
-    definition "any large fungus of the genus Polyporus. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A narrow ditch or trench made from the foremost parallel toward the glacis or covert way of a besieged place by digging under cover of gabions, etc." {
+      
+      label type="domain" value="Mil."
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Sap green" {
-    definition "a dull light green pigment prepared from the juice of the ripe berries of the , or buckthorn. It is used especially by water-color artists"
-  }
-
-  phrase key="Sap rot" {
-    definition "the dry rot. See under"
-  }
-
-  phrase key="Sap sucker" {
-    definition "any one of several species of small American woodpeckers of the genus , especially the yellow-bellied woodpecker () of the Eastern United States. They are so named because they puncture the bark of trees and feed upon the sap. The name is loosely applied to other woodpeckers"
-  }
-
-  phrase key="Sap tube" {
-    definition "a vessel that conveys sap. Sap \\Sap\\, v. i. To proceed by mining, or by secretly undermining; to execute saps. --W. P. Craighill. Both assaults are carried on by sapping. --Tatler. Sap \\Sap\\, n. A narrow ditch or trench made from the foremost parallel toward the glacis or covert way of a besieged place by digging under cover of gabions, etc"
-  }
-
-  phrase key="Sap fagot" {
-    definition "a fascine about three feet long, used in sapping, to close the crevices between the gabions before the parapet is made"
-  }
-
-  phrase key="Sap roller" {
-    definition "a large gabion, six or seven feet long, filled with fascines, which the sapper sometimes rolls along before him for protection from the fire of an enemy"
-  }
-
 }

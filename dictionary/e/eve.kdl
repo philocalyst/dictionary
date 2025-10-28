@@ -1,21 +1,20 @@
 dictionary-entry headword="Eve" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Even}, n."
-
+  
+  etymology "[See Even, noun]"
+  pronunciation respelling="(ēv)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Evening. [Poetic] Winter oft, at eve resumes the breeze. --Thomson" {
+    
+    sense definition="Evening." {
+      
+      example sentence="Winter oft, at eve resumes the breeze." {
+        citation source="Thomson."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The evening before a holiday, -- from the Jewish mode of reckoning the day as beginning at sunset. not at midnight; as, Christians eve is the evening before Christmas; also, the period immediately preceding some important event. --Keble" {
-      example "On the eve of death."
+    
+    sense definition="The evening before a holiday, – from the Jewish mode of reckoning the day as beginning at sunset, not at midnight; as, Christmas eve is the evening before Christmas; also, the period immediately preceding some important event." {
+      
+      label type="domain" value="Zoöl."
     }
-
   }
-
-  phrase key="Eve churr" {
-    definition "the European goatsucker or nightjar; -- called also , and"
-  }
-
 }

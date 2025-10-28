@@ -1,13 +1,23 @@
 dictionary-entry headword="Plod" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Plod , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Plodded"
+  
+  etymology "[Gf. Gael. plod a clod, a pool; also, to strike or pelt with a clod or clods.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To travel slowly but steadily; to trudge." {
     }
-
+    
+    sense definition="To toil; to drudge; especially, to study laboriously and patiently." {
+    }
   }
-
-  phrase key="Plodding" {
-    definition "To travel slowly but steadily; to trudge. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To walk on slowly or heavily." {
+      
+      example sentence="The ploughman homeward plods his weary way." {
+        citation source="Gray."
+      }
+    }
   }
-
 }

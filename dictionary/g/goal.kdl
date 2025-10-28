@@ -1,20 +1,29 @@
 dictionary-entry headword="Goal" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. gaule pole, Prov. F. waule, of German origin; cf. Fries. walu staff, stick, rod, Goth. walus, Icel. v[\"o"
-
-  part-of-speech pos="adjective" {
-    sense definition="The mark set to bound a race, and to or around which the constestants run, or from which they start to return to it again; the place at which a race or a journey is to end. Part curb their fiery steeds, or shun the goal With rapid wheels. --Milton" {
+  
+  etymology "[F. gaule pole, Prov. F. waule, of German origin; cf. Fries. walu staff, stick, rod, Goth. walus, Icel. völr a round stick; prob. akin to E. wale.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The mark set to bound a race, and to or around which the constestants run, or from which they start to return to it again; the place at which a race or a journey is to end." {
+      
+      example sentence="""
+Part curb their fiery steeds, or shun the goal
+ With rapid wheels.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="The final purpose or aim; the end to which a design tends, or which a person aims to reach or attain. Each individual seeks a several goal. --Pope" {
+    
+    sense definition="The final purpose or aim; the end to which a design tends, or which a person aims to reach or attain." {
+      
+      example sentence="Each individual seeks a several goal." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="A base, station, or bound used in various games; in football, a line between two posts across which the ball must pass in order to score; also, the act of kicking the ball over the line between the goal posts" {
+    
+    sense definition="A base, station, or bound used in various games as the point or object which a team must reach in order to score points; in certain games, the point which the ball or puck must pass in order for points to be scored. In football, it is a line between two posts across which the ball must pass in order to score points; in soccer or ice hockey, it is a net at each end of the soccer field into which the soccer ball or hocjey puck must be propelled; in basketball, it is the basket{7} suspended from the backboard, through which the basketball must pass." {
+      
+      label type="domain" value="Sport"
     }
-
   }
-
-  phrase key="Goal keeper" {
-    definition "the player charged with the defense of the goal"
-  }
-
 }

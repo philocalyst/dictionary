@@ -1,23 +1,48 @@
 dictionary-entry headword="Revolve" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*volve\"" region="General American"
-
-  etymology "imp. & p. p. {Revolved}; p. pr. & vb. n. {Revolving}."
-
-  part-of-speech pos="noun" {
-    sense definition="To cause to turn, as on an axis. Then in the east her turn she shines, Revolved on heaven's great axile. --Milton" {
+  
+  etymology "[L. revolvere, revolutum; pref. re- re- + volvere to roll, turn round. See Voluble, and cf. Revolt, revolution.]"
+  pronunciation respelling="Re-volve′" language="en" script="Latn"
+  pronunciation respelling="Re-volve′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To turn or roll round on, or as on, an axis, like a wheel; to rotate, – which is the more specific word in this sense." {
+      
+      example sentence="If the earth revolve thus, each house near the equator must move a thousand miles an hour." {
+        citation source="I. Watts."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Hence, to turn over and over in the mind; to reflect repeatedly upon; to consider all aspects of. This having heard, straight I again revolved The law and prophets. --Milton. Revolve \\Re*volve\"\\, v. i. [L. revolvere, revolutum; pref. re- re- + volvere to roll, turn round. See , and cf" {
-      cross-reference type="related term" target="Voluble"
+    
+    sense definition="To move in a curved path round a center; as, the planets revolve round the sun." {
     }
-
+    
+    sense definition="To pass in cycles; as, the centuries revolve." {
+    }
+    
+    sense definition="To return; to pass." {
+    }
   }
-
-  phrase key="Revolt" {
-    definition "To turn or roll round on, or as on, an axis, like a wheel; to rotate, -- which is the more specific word in this sense. If the earth revolve thus, each house near the equator must move a thousand miles an hour. --I. Watts"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to turn, as on an axis." {
+      
+      example sentence="""
+Then in the east her turn she shines,
+ Revolved on heaven’s great axile.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Hence, to turn over and over in the mind; to reflect repeatedly upon; to consider all aspects of." {
+      
+      example sentence="""
+This having heard, straight I again revolved
+ The law and prophets.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

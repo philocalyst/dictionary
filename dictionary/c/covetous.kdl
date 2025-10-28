@@ -1,16 +1,30 @@
 dictionary-entry headword="Covetous" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cov\"et*ous" region="General American"
-
-  etymology "OF. coveitos, F. convoiteux. See {Covet}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="Very desirous; eager to obtain; -- used in a good sense. [Archaic] Covetous of wisdom and fair virtue. --Shak. Covetous death bereaved us all, To aggrandize one funeral. --Emerson" {
+  
+  etymology "[OF. coveitos, F. convoiteux. See Covet, transitive verb]"
+  pronunciation respelling="(k?v′?t-?s)" language="en" script="Latn"
+  pronunciation respelling="Cov′et-ous " language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Very desirous; eager to obtain; – used in a good sense." {
+      
+      example sentence="Covetous of wisdom and fair virtue." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Covetous death bereaved us all,
+ To aggrandize one funeral.
+""" {
+        citation source="Emerson."
+      }
     }
-
-    sense definition="Inordinately desirous; excessively eager to obtain and possess (esp. money); avaricious; -- in a bad sense. The covetous person lives as if the world were madealtogether for him, and not he for the world. --South. Syn: Avaricious; parsimonious; penurious; misrely; niggardly. See" {
-      cross-reference type="related term" target="Avaricious"
+    
+    sense definition="Inordinately desirous; excessively eager to obtain and possess (esp. money); avaricious; – in a bad sense." {
+      
+      example sentence="The covetous person lives as if the world were madealtogether for him, and not he for the world." {
+        citation source="South."
+      }
     }
-
   }
-
 }

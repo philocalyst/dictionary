@@ -1,57 +1,48 @@
 dictionary-entry headword="Slave" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Slav" region="General American"
-
-  etymology "A word originally meaning, intelligible, and used to contrast the people so called with foreigners who spoke languages unintelligible to the Slavs; akin to OSlav. slovo a word, slava fame, Skr. [,c"
-
-  part-of-speech pos="adjective" {
-    sense definition="A person who is held in bondage to another; one who is wholly subject to the will of another; one who is held as a chattel; one who has no freedom of action, but whose person and services are wholly under the control of another. thou our slave, Our captive, at the public mill our drudge? --Milton" {
+  
+  etymology "[Cf. F. esclave, D. slaaf, Dan. slave, sclave, Sw. slaf, all fr. G. sklave, MHG. also slave, from the national name of the Slavonians, or Sclavonians (in LL. Slavi or Sclavi), who were frequently made slaves by the Germans. See Slav.]"
+  pronunciation respelling="(släv or slăv; 277)" language="en" script="Latn"
+  pronunciation respelling="(slāv)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="See Slav." {
     }
-
-    sense definition="One who has lost the power of resistance; one who surrenders himself to any power whatever; as, a slave to passion, to lust, to strong drink, to ambition" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A person who is held in bondage to another; one who is wholly subject to the will of another; one who is held as a chattel; one who has no freedom of action, but whose person and services are wholly under the control of another." {
+      
+      example sentence="""
+Art thou our slave,
+ Our captive, at the public mill our drudge?
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A drudge; one who labors like a slave" {
+    
+    sense definition="One who has lost the power of resistance; one who surrenders himself to any power whatever; as, a slave to passion, to lust, to strong drink, to ambition." {
     }
-
-    sense definition="An abject person; a wretch. --Shak" {
+    
+    sense definition="A drudge; one who labors like a slave." {
     }
-
+    
+    sense definition="An abject person; a wretch." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Slave ant" {
-    definition "any species of ants which is captured and enslaved by another species, especially of Europe and America, which is commonly enslaved by"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To drudge; to toil; to labor as a slave." {
+    }
   }
-
-  phrase key="Slave catcher" {
-    definition "one who attempted to catch and bring back a fugitive slave to his master"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To enslave." {
+    }
   }
-
-  phrase key="Slave coast" {
-    definition "part of the western coast of Africa to which slaves were brought to be sold to foreigners"
-  }
-
-  phrase key="Slave driver" {
-    definition "one who superintends slaves at their work; hence, figuratively, a cruel taskmaster"
-  }
-
-  phrase key="Slave hunt" {
-    definition "A search after persons in order to reduce them to slavery. --Barth. (b) A search after fugitive slaves, often conducted with bloodhounds"
-  }
-
-  phrase key="Slave ship" {
-    definition "a vessel employed in the slave trade or used for transporting slaves; a slaver"
-  }
-
-  phrase key="Slave trade" {
-    definition "the business of dealing in slaves, especially of buying them for transportation from their homes to be sold elsewhere"
-  }
-
-  phrase key="Slave trader" {
-    definition "one who traffics in slaves. Syn: Bond servant; bondman; bondslave; captive; henchman; vassal; dependent; drudge. See . Slave \\Slave\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Slaving" {
-    definition "] To drudge; to toil; to labor as a slave. Slave \\Slave\\, v. t. To enslave. --Marston"
-  }
-
 }

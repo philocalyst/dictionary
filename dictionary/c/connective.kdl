@@ -1,18 +1,24 @@
 dictionary-entry headword="Connective" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*nect\"ive" region="General American"
-
+  pronunciation respelling="Con-nect′ive" language="en" script="Latn"
+  pronunciation respelling="Con-nect′ive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Connective , a. Connecting, or adapted to connect; involving connection" {
+    
+    sense definition="Connecting, or adapted to connect; involving connection." {
+      
+      label type="domain" value="Anat."
     }
-
   }
-
-  phrase key="Connection tissue" {
-    definition "See , under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which connects" {
+    }
+    
+    sense definition="A word that connect words or sentences; a conjunction or preposition." {
+    }
+    
+    sense definition="That part of an anther which connects its thecæ, lobes, or cells." {
+    }
   }
-
-  phrase key="Conjunctive" {
-    definition "Connective \\Con*nect\"ive\\, n. That which connects. Specifically: A word that connect words or sentences; a conjunction or preposition. (b) That part of an anther which connects its thec, lobes, or cells"
-  }
-
 }

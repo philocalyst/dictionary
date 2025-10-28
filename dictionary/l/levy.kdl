@@ -1,41 +1,71 @@
 dictionary-entry headword="Levy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lev\"y" region="General American"
-
-  etymology "imp. & p. p. {Levied} (l[e^"
-
-  part-of-speech pos="adjective" {
-    sense definition="To raise, as a siege. [Obs.] --Holland" {
-    }
-
-    sense definition="To gather or exact; as, to levy money. (b) To erect, build, or set up; to make or construct; to raise or cast up; as, to levy a mill, dike, ditch, a nuisance, etc. [Obs.] --Cowell. --Blackstone. (c) To take or seize on execution; to collect by execution" {
-      label type="domain" value="Law"
-    }
-
-  }
-
+  
+  etymology "[A contr. of elevenpence or elevenpenny bit.]"
+  pronunciation respelling="(-y̆)" language="en" script="Latn"
+  pronunciation respelling="(-ĭz)" language="en" script="Latn"
+  pronunciation respelling="(lĕv′ĭd)" language="en" script="Latn"
+  pronunciation respelling="Lev′y " language="en" script="Latn"
+  pronunciation respelling="Lev′y" language="en" script="Latn"
+  pronunciation respelling="Lev′y" language="en" script="Latn"
+  pronunciation respelling="Lev′y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To raise; to collect; said of troops, to form into an army by enrollment, conscription, etc. Augustine . . . inflamed Ethelbert, king of Kent, to levy his power, and to war against them. --Fuller" {
+    
+    sense definition="A name formerly given in Pennsylvania, Maryland, and Virginia to the Spanish real of one eighth of a dollar (or 12½ cents), valued at eleven pence when the dollar was rated at 7s. 6d." {
     }
-
-    sense definition="To raise or collect by assessment; to exact by authority; as, to levy taxes, toll, tribute, or contributions. If they do this . . . my ransom, then, Will soon be levied. --Shak" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of levying or collecting by authority; as, the levy of troops, taxes, etc." {
+      
+      example sentence="A levy of all the men left under sixty." {
+        citation source="Thirlwall."
+      }
     }
-
+    
+    sense definition="That which is levied, as an army, force, tribute, etc." {
+    }
+    
+    sense definition="The taking or seizure of property on executions to satisfy judgments, or on warrants for the collection of taxes; a collecting by execution." {
+    }
   }
-
-  phrase key="To levy a fine" {
-    definition "to commence and carry on a suit for assuring the title to lands or tenements. --Blackstone"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To raise, as a siege." {
+    }
+    
+    sense definition="To raise; to collect; said of troops, to form into an army by enrollment, conscription, etc." {
+      
+      example sentence="Augustine . . . inflamed Ethelbert, king of Kent, to levy his power, and to war against them." {
+        citation source="Fuller."
+      }
+    }
+    
+    sense definition="To raise or collect by assessment; to exact by authority; as, to levy taxes, toll, tribute, or contributions." {
+      
+      example sentence="""
+If they do this . . . my ransom, then,
+ Will soon be levied.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To gather or exact; as, to levy money." {
+    }
+    
+    sense definition="To erect, build, or set up; to make or construct; to raise or cast up; as, to levy a mill, dike, ditch, a nuisance, etc." {
+    }
+    
+    sense definition="To take or seize on execution; to collect by execution." {
+    }
   }
-
-  phrase key="To levy war" {
-    definition "The act of levying or collecting by authority; as, the levy of troops, taxes, etc. A levy of all the men left under sixty. --Thirlwall"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To seize property, real or personal, or subject it to the operation of an execution; to make a levy; as, to levy on property; the usual mode of levying, in England, is by seizing the goods." {
+    }
   }
-
-  phrase key="Levy in mass" {
-    definition "e en masse], a requisition of all able-bodied men for military service. Levy \\Lev\"y\\, v. i. To seize property, real or personal, or subject it to the operation of an execution; to make a levy; as, to levy on property; the usual mode of levying, in England, is by seizing the goods"
-  }
-
-  phrase key="To levy on goods and chattels" {
-    definition "to take into custody or seize specific property in satisfaction of a writ"
-  }
-
 }

@@ -1,40 +1,66 @@
 dictionary-entry headword="Stead" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OE. stede place, AS. stede; akin to LG. & D. stede, OS. stad, stedi, OHG. stat, G. statt, stätte, Icel. staðr, Dan. sted, Sw. stad, Goth. staþs, and E. stand. √163. See Stand, and cf. Staith, Stithy.]"
+  pronunciation respelling="(stĕd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To help; to support; to benefit; to assist. Perhaps my succour or advisement meet, Mote stead you much your purpose to subdue. --Spenser. It nothing steads us To chide him from our eaves. --Shak" {
+    
+    sense definition="Place, or spot, in general." {
+      
+      example sentence="Fly, therefore, fly this fearful stead anon." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="To fill place of. --Shak. Stead \\Stead\\, n. [OE. stede place, AS. stede; akin to LG. & D. stede, OS. stad, stedi, OHG. stat, G. statt, st[\"a]tte, Icel. sta[eth]r, Dan. sted, Sw. stad, Goth. sta?s, and E. stand. [root]163. See , and cf. , .]" {
-      cross-reference type="related term" target="Stand"
-      cross-reference type="related term" target="Staith"
-      cross-reference type="related term" target="Stithy"
+    
+    sense definition="Place or room which another had, has, or might have." {
+      
+      example sentence="In stead of bounds, he a pillar set." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="Place, or spot, in general. [Obs., except in composition.] --Chaucer. Fly, therefore, fly this fearful stead anon. --Spenser" {
+    
+    sense definition="A frame on which a bed is laid; a bedstead." {
+      
+      example sentence="""
+The genial bed,
+ Sallow the feet, the borders, and the stead.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="A farmhouse and offices." {
+      
+      example sentence="The smallest act . . . shall stand us in great stead." {
+        citation source="Atterbury."
+      }
+      
+      example sentence="Here thy sword can do thee little stead." {
+        citation source="Milton."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Place or room which another had, has, or might have. --Piers Plowman. In stead of bounds, he a pillar set. --Chaucer" {
-      example "Stewards of your steads."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To help; to support; to benefit; to assist." {
+      
+      example sentence="""
+Perhaps my succour or advisement meet,
+ Mote stead you much your purpose to subdue.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+It nothing steads us
+ To chide him from our eaves.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A frame on which a bed is laid; a bedstead. [R.] The genial bed, Sallow the feet, the borders, and the stead. --Dryden" {
+    
+    sense definition="To fill the place of." {
     }
-
-    sense definition="A farmhouse and offices. [Prov. Eng. & Scot.] Note: The word is now commonly used as the last part of a compound; as, farmstead, homestead, readstead, etc" {
-    }
-
   }
-
-  phrase key="In stead of" {
-    definition "in place of. See"
-  }
-
-  phrase key="To stand in stead" {
-    definition "or , to be of use or great advantage. The smallest act . . . shall stand us in great stead. --Atterbury. Here thy sword can do thee little stead. --Milton"
-  }
-
 }

@@ -1,35 +1,88 @@
 dictionary-entry headword="Hood" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. hood, hod, AS. h[=o"
-
+  
+  etymology "[OE. hood, hod, AS. hōd; akin to D. hoed hat, G. hut, OHG. huot, also to E. hat, and prob. to E. heed. √13.]"
+  pronunciation respelling="(hoo͝d)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="State; condition. [Obs.] How could thou ween, through that disguised hood To hide thy state from being understood? --Spenser" {
+    
+    sense definition="State; condition." {
+      
+      example sentence="""
+How could thou ween, through that disguised hood
+ To hide thy state from being understood?
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="A covering or garment for the head or the head and shoulders, often attached to the body garment" {
+    }
+    
+    sense definition="A soft covering for the head, worn by women, which leaves only the face exposed." {
+    }
+    
+    sense definition="A part of a monk’s outer garment, with which he covers his head; a cowl." {
+    }
+    
+    sense definition="A like appendage to a cloak or loose overcoat, that may be drawn up over the head at pleasure." {
+    }
+    
+    sense definition="An ornamental fold at the back of an academic gown or ecclesiastical vestment; as, a master's hood." {
+    }
+    
+    sense definition="A covering for a horse's head." {
+    }
+    
+    sense definition="A covering for a hawk's head and eyes. See Illust. of Falcon." {
+    }
+    
+    sense definition="Anything resembling a hood in form or use" {
+    }
+    
+    sense definition="The top or head of a carriage." {
+    }
+    
+    sense definition="A chimney top, often contrived to secure a constant draught by turning with the wind." {
+    }
+    
+    sense definition="A projecting cover above a hearth, forming the upper part of the fireplace, and confining the smoke to the flue." {
+    }
+    
+    sense definition="The top of a pump." {
+    }
+    
+    sense definition="A covering for a mortar." {
+    }
+    
+    sense definition="The hood-shaped upper petal of some flowers, as of monkshood; – called also helmet." {
+    }
+    
+    sense definition="A covering or porch for a companion hatch." {
+    }
+    
+    sense definition="The endmost plank of a strake which reaches the stem or stern." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A covering or garment for the head or the head and shoulders, often attached to the body garment; especially: A soft covering for the head, worn by women, which leaves only the face exposed. (b) A part of a monk's outer garment, with which he covers his head; a cowl. --Shak. (c) A like appendage to a cloak or loose overcoat, that may be drawn up over the head at pleasure. (d) An ornamental fold at the back of an academic gown or ecclesiastical vestment; as, a master's hood. (e) A covering for a horse's head. (f) A covering for a hawk's head and eyes. See Illust. of" {
-      example "All hoods make not monks."
-      cross-reference type="related term" target="Falcon"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cover with a hood; to furnish with a hood or hood-shaped appendage." {
+      
+      example sentence="The friar hooded, and the monarch crowned." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="Anything resembling a hood in form or use; as: The top or head of a carriage. (b) A chimney top, often contrived to secure a constant draught by turning with the wind. (c) A projecting cover above a hearth, forming the upper part of the fireplace, and confining the smoke to the flue. (d) The top of a pump. (e) A covering for a mortar. (f) The hood-shaped upper petal of some flowers, as of monkshood; -- called also . --Gray. (g) A covering or porch for a companion hatch" {
-      cross-reference type="related term" target="helmet"
-    }
-
-    sense definition="The endmost plank of a strake which reaches the stem or stern. Hood \\Hood\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
+    
+    sense definition="To cover; to hide; to blind." {
+      
+      example sentence="""
+While grace is saying, I'll hood mine eyes
+ Thus with my hat, and sigh and say, “Amen.”
+""" {
+        citation source="Shak."
+      }
+      
       label type="domain" value="Shipbuilding"
-      cross-reference type="related term" target="Hooded"
     }
-
   }
-
-  phrase key="Hooding" {
-    definition "To cover with a hood; to furnish with a hood or hood-shaped appendage. The friar hooded, and the monarch crowned. --Pope"
-  }
-
-  phrase key="Hooding end" {
-    definition "the end of a hood where it enters the rabbet in the stem post or stern post"
-  }
-
 }

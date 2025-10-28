@@ -1,30 +1,44 @@
 dictionary-entry headword="Urchin" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ur\"chin" region="General American"
-
-  etymology "OE. urchon, irchon, a hedgehog, OF. ire[,c"
-
+  
+  etymology "[OE. urchon, irchon, a hedgehog, OF. ireçon, eriçon, heriçon, herichon, F. hérisson, a derivative fr. L. ericius, from er a hedgehog, for her; akin to Gr. χήρ. Cf. Herisson.]"
+  pronunciation respelling="(û′chĭn)" language="en" script="Latn"
+  pronunciation respelling="Ur′chin " language="en" script="Latn"
+  pronunciation respelling="Ur′chin" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A hedgehog." {
+    }
+    
+    sense definition="A sea urchin. See Sea urchin." {
+    }
+    
+    sense definition="A mischievous elf supposed sometimes to take the form a hedgehog." {
+    }
+    
+    sense definition="A pert or roguish child; – now commonly used only of a boy." {
+      
+      example sentence="""
+And the urchins that stand with their thievish eyes
+ Forever on watch ran off each with a prize.
+""" {
+        citation source="W. Howitt."
+      }
+      
+      example sentence="You did indeed dissemble, you urchin you; but where's the girl that won't dissemble for an husband?" {
+        citation source="Goldsmith."
+      }
+    }
+    
+    sense definition="One of a pair in a series of small card cylinders, arranged around a carding drum; – so called from its fancied resemblance to the hedgehog." {
+      
+      label type="domain" value="Zool."
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="(Zo[\"o]l.) A hedgehog" {
+    
+    sense definition="Rough; pricking; piercing." {
     }
-
-    sense definition="(Zo[\"o]l.) A sea urchin. See" {
-      cross-reference type="related term" target="Sea urchin"
-    }
-
-    sense definition="A mischievous elf supposed sometimes to take the form a hedgehog. ``We 'll dress [them] like urchins, ouphes, and fairies.'' --Shak" {
-    }
-
-    sense definition="A pert or roguish child; -- now commonly used only of a boy. And the urchins that stand with their thievish eyes Forever on watch ran off each with a prize. --W. Howitt. You did indeed dissemble, you urchin you; but where's the girl that won't dissemble for an husband? --Goldsmith" {
-    }
-
-    sense definition="One of a pair in a series of small card cylinders, arranged around a carding drum; -- so called from its fancied resemblance to the hedgehog. --Knight" {
-    }
-
   }
-
-  phrase key="Urchin fish" {
-    definition "a diodon. Urchin \\Ur\"chin\\, a. Rough; pricking; piercing. [R.] --Milton"
-    example "Helping all urchin blasts."
-  }
-
 }

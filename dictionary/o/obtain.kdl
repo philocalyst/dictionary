@@ -1,24 +1,59 @@
 dictionary-entry headword="Obtain" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ob*tain\"" region="General American"
-
-  etymology "imp. & p. p. {Obtained}; p. pr. & vb. n. {Obtaining}."
-
-  part-of-speech pos="noun" {
-    sense definition="To hold; to keep; to possess. [Obs.] His mother, then, is mortal, but his Sire He who obtains the monarchy of heaven. --Milton" {
+  
+  etymology "[F. obtenir, L. obtinere; ob (see Ob-) + tenere to hold. See Tenable.]"
+  pronunciation respelling="Ob-tain′" language="en" script="Latn"
+  pronunciation respelling="Ob-tain′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To hold; to keep; to possess." {
+      
+      example sentence="""
+His mother, then, is mortal, but his Sire
+ He who obtains the monarchy of heaven.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To get hold of by effort; to gain possession of; to procure; to acquire, in any way. Some pray for riches; riches they obtain. --Dryden. By guileful fair words peace may be obtained. --Shak. It may be that I may obtain children by her. --Gen. xvi. 2. Syn: To attain; gain; procure; acquire; win; earn. Usage: See . -- To" {
-      cross-reference type="related term" target="Attain"
-      cross-reference type="related term" target="Obtain"
-      cross-reference type="related term" target="Get"
-      cross-reference type="related term" target="Gain"
-      cross-reference type="related term" target="Earn"
+    
+    sense definition="To get hold of by effort; to gain possession of; to procure; to acquire, in any way." {
+      
+      example sentence="Some pray for riches; riches they obtain." {
+        citation source="Dryden."
+      }
+      
+      example sentence="By guileful fair words peace may be obtained." {
+        citation source="Shak."
+      }
+      
+      example sentence="It may be that I may obtain children by her." {
+        citation source="Gen. xvi. 2."
+      }
     }
-
   }
-
-  phrase key="Acquire" {
-    definition "To become held; to gain or have a firm footing; to be recognized or established; to subsist; to become prevalent or general; to prevail; as, the custom obtains of going to the seashore in summer. Sobriety hath by use obtained to signify temperance in drinking. --Jer. Taylor. The Theodosian code, several hundred years after Justinian's time, did obtain in the western parts of Europe. --Baker"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To gain or have a firm footing; to be recognized or established; to become prevalent or general; to prevail; as, the custom obtains of going to the seashore in summer." {
+      
+      example sentence="Sobriety hath by use obtained to signify temperance in drinking." {
+        citation source="Jer. Taylor."
+      }
+      
+      example sentence="The Theodosian code, several hundred years after Justinian’s time, did obtain in the western parts of Europe." {
+        citation source="Baker."
+      }
+    }
+    
+    sense definition="To prevail; to succeed." {
+      
+      example sentence="So run that ye may obtain." {
+        citation source="1 Cor. ix. 24."
+      }
+      
+      example sentence="There is due from the judge to the advocate, some commendation, where causes are fair pleaded; especially towards the side which obtaineth not." {
+        citation source="Bacon."
+      }
+    }
   }
-
 }

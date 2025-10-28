@@ -1,59 +1,89 @@
 dictionary-entry headword="Space" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. space, F. espace, from L. spatium space; cf. Gr. σπᾶν to draw, to tear; perh. akin to E. span. Cf. Expatiate.]"
+  pronunciation respelling="(spās)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Extension, considered independently of anything which it may contain; that which makes extended objects conceivable and possible. Pure space is capable neither of resistance nor motion. --Locke" {
+    
+    sense definition="Extension, considered independently of anything which it may contain; that which makes extended objects conceivable and possible." {
+      
+      example sentence="Pure space is capable neither of resistance nor motion." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="Place, having more or less extension; room. They gave him chase, and hunted him as hare; Long had he no space to dwell [in]. --R. of Brunne. While I have time and space. --Chaucer" {
+    
+    sense definition="Place, having more or less extension; room." {
+      
+      example sentence="""
+They gave him chase, and hunted him as hare;
+ Long had he no space to dwell [in].
+""" {
+        citation source="R. of Brunne."
+      }
+      
+      example sentence="While I have time and space." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="4. Quantity of time; an interval between two points of time; duration; time. --R. of brunne. Nine times the space that measures day and night. --Milton. God may defer his judgments for a time, and give a people a longer space of repentance. --Tillotson" {
-      example "Grace God gave him here, this land to keep long space."
+    
+    sense definition="A quantity or portion of extension; distance from one thing to another; an interval between any two or more objects; as, the space between two stars or two hills; the sound was heard for the space of a mile." {
+      
+      example sentence="Put a space betwixt drove and drove." {
+        citation source="Gen. xxxii. 16."
+      }
     }
-
-    sense definition="Walk; track; path; course. [Obs.] This ilke [same] monk let old things pace, And held after the new world the space. --Chaucer" {
+    
+    sense definition="Quantity of time; an interval between two points of time; duration; time." {
+      
+      example sentence="Nine times the space that measures day and night." {
+        citation source="Milton."
+      }
+      
+      example sentence="God may defer his judgments for a time, and give a people a longer space of repentance." {
+        citation source="Tillotson."
+      }
     }
-
-    sense definition="One of the intervals, or open places, between the lines of the staff" {
-      label type="domain" value="Music"
+    
+    sense definition="A short time; a while." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A quantity or portion of extension; distance from one thing to another; an interval between any two or more objects; as, the space between two stars or two hills; the sound was heard for the space of a mile. Put a space betwixt drove and drove. --Gen. xxxii" {
+    
+    sense definition="Walk; track; path; course." {
+      
+      example sentence="""
+This ilke [same] monk let old things pace,
+ And held after the new world the space.
+""" {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="A short time; a while. [R.] --Spenser" {
-      example "To stay your deadly strife a space."
+    
+    sense definition="A small piece of metal cast lower than a face type, so as not to receive the ink in printing, – used to separate words or letters." {
     }
-
-    sense definition="(print.) A small piece of metal cast lower than a face type, so as not to receive the ink in printing, -- used to separate words or letters. (b) The distance or interval between words or letters in the lines, or between lines, as in books. Note: Spaces are of different thicknesses to enable the compositor to arrange the words at equal distances from each other in the same line" {
+    
+    sense definition="The distance or interval between words or letters in the lines, or between lines, as in books, on a computer screen, etc." {
     }
-
+    
+    sense definition="One of the intervals, or open places, between the lines of the staff." {
+      
+      label type="domain" value="Print."
+      
+      label type="domain" value="Print."
+    }
   }
-
-  phrase key="Absolute space" {
-    definition "etc. See under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To walk; to rove; to roam." {
+      
+      example sentence="And loved in forests wild to space." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Absolute" {
-    definition "etc"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To arrange or adjust the spaces in or between; as, to space words, lines, or letters." {
+    }
   }
-
-  phrase key="Space line" {
-    definition "a thin piece of metal used by printers to open the lines of type to a regular distance from each other, and for other purposes; a lead. --Hansard"
-  }
-
-  phrase key="Space rule" {
-    definition "a fine, thin, short metal rule of the same height as the type, used in printing short lines in tabular matter. Space \\Space\\, v. i. [Cf. OF. espacier, L. spatiari. See"
-  }
-
-  phrase key="Space" {
-    definition "n.] To walk; to rove; to roam. And loved in forests wild to space. --Spenser. Space \\Space\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Spacong" {
-    definition "] To arrange or adjust the spaces in or between; as, to space words, lines, or letters"
-  }
-
 }

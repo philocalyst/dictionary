@@ -1,21 +1,25 @@
 dictionary-entry headword="Caracole" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Car\"a*cole" region="General American"
-
-  etymology "F. caracole, caracol, fr. Sp. caracol snail, winding staircase, a wheeling about."
-
-  part-of-speech pos="adjective" {
-    sense definition="A half turn which a horseman makes, either to the right or the left" {
-      label type="domain" value="Man"
+  
+  etymology "[F. caracole, caracol, fr. Sp. caracol snail, winding staircase, a wheeling about.]"
+  pronunciation respelling="Car′a-cole" language="en" script="Latn"
+  pronunciation respelling="Car′a-cole" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A half turn which a horseman makes, either to the right or the left." {
     }
-
-    sense definition="A staircase in a spiral form" {
-      label type="domain" value="Arch"
+    
+    sense definition="A staircase in a spiral form." {
     }
-
   }
-
-  phrase key="En caracole" {
-    definition "spiral; -- said of a staircase. Caracole \\Car\"a*cole\\, v. i. [imp. & p. p. .] [Cf. F. caracoler.] To move in a caracole, or in caracoles; to wheel. Prince John caracoled within the lists. --Sir W. Scott"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move in a caracole, or in caracoles; to wheel." {
+      
+      example sentence="Prince John caracoled within the lists." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
 }

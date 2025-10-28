@@ -1,22 +1,31 @@
 dictionary-entry headword="Explain" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*plain\"" region="General American"
-
-  etymology "imp. & p. p. {Explained}; p. pr. & vb. n. {Explaining}."
-
-  part-of-speech pos="verb" {
-    sense definition="Explain , v. t. [L. explandare to flatten, spread out, explain; ex out+plandare to make level or plain, planus plain: cf. OF. esplaner, explaner. See ,a., and cf" {
-      cross-reference type="related term" target="Plain"
+  
+  etymology "[L. explandare to flatten, spread out, explain; ex out + plandare to make level or plain, planus plain: cf. OF. esplaner, explaner. See Plain,adjective, and cf. Esplanade.]"
+  pronunciation respelling="(ĕks-plān′)" language="en" script="Latn"
+  pronunciation respelling="(ĕks-plānd′)" language="en" script="Latn"
+  pronunciation respelling="Ex-plain′ " language="en" script="Latn"
+  pronunciation respelling="Ex-plain′" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To flatten; to spread out; to unfold; to expand." {
+      
+      example sentence="The horse-chestnut is . . . ready to explain its leaf." {
+        citation source="Evelyn."
+      }
     }
-
+    
+    sense definition="To make plain, manifest, or intelligible; to clear of obscurity; to expound; to unfold and illustrate the meaning of; as, to explain a chapter of the Bible." {
+      
+      example sentence="Commentators to explain the difficult passages to you." {
+        citation source="Gay."
+      }
+    }
   }
-
-  phrase key="Esplanade" {
-    definition "To flatten; to spread out; to unfold; to expand. The horse-chestnut is . . . ready to explain its leaf. --Evelyn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To give an explanation." {
+    }
   }
-
-  phrase key="To explain away" {
-    definition "to get rid of by explanation. --Pope. Syn: To expound; interpret; elucidate; clear up. Explain \\Ex*plain\"\\, v. i. To give an explanation"
-    example "Those explain the meaning quite away."
-  }
-
 }

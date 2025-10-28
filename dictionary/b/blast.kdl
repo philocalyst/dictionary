@@ -1,29 +1,106 @@
 dictionary-entry headword="Blast" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Blast , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Blasted"
+  
+  etymology "[AS. blǣst a puff of wind, a blowing; akin to Icel. blāstr, OHG. blāst, and fr. a verb akin to Icel. blāsa to blow, OHG. blâsan, Goth. blēsan (in comp.); all prob. from the same root as E. blow. See Blow to eject air.]"
+  pronunciation respelling="(blȧst)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A violent gust of wind." {
+      
+      example sentence="""
+And see where surly Winter passes off,
+ Far to the north, and calls his ruffian blasts;
+ His blasts obey, and quit the howling hill.
+""" {
+        citation source="Thomson."
+      }
     }
-
+    
+    sense definition="A forcible stream of air from an orifice, as from a bellows, the mouth, etc. Hence: The continuous blowing to which one charge of ore or metal is subjected in a furnace; as, to melt so many tons of iron at a blast." {
+    }
+    
+    sense definition="The exhaust steam from and engine, driving a column of air out of a boiler chimney, and thus creating an intense draught through the fire; also, any draught produced by the blast." {
+    }
+    
+    sense definition="The sound made by blowing a wind instrument; strictly, the sound produces at one breath." {
+      
+      example sentence="""
+One blast upon his bugle horn
+ Were worth a thousand men.
+""" {
+        citation source="Sir W. Scott."
+      }
+      
+      example sentence="The blast of triumph o’er thy grave." {
+        citation source="Bryant."
+      }
+    }
+    
+    sense definition="A sudden, pernicious effect, as if by a noxious wind, especially on animals and plants; a blight." {
+      
+      example sentence="By the blast of God they perish." {
+        citation source="Job iv. 9."
+      }
+      
+      example sentence="Virtue preserved from fell destruction's blast." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The act of rending, or attempting to rend, heavy masses of rock, earth, etc., by the explosion of gunpowder, dynamite, etc.; also, the charge used for this purpose." {
+    }
+    
+    sense definition="A flatulent disease of sheep." {
+    }
   }
-
-  phrase key="Blasting" {
-    definition "To injure, as by a noxious wind; to cause to wither; to stop or check the growth of, and prevent from fruit-bearing, by some pernicious influence; to blight; to shrivel. Seven thin ears, and blasted with the east wind. --Gen. xii. 6"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To injure, as by a noxious wind; to cause to wither; to stop or check the growth of, and prevent from fruit-bearing, by some pernicious influence; to blight; to shrivel." {
+      
+      example sentence="Seven thin ears, and blasted with the east wind." {
+        citation source="Gen. xii. 6."
+      }
+    }
+    
+    sense definition="Hence, to affect with some sudden violence, plague, calamity, or blighting influence, which destroys or causes to fail; to visit with a curse; to curse; to ruin; as, to blast pride, hopes, or character." {
+      
+      example sentence="I'll cross it, though it blast me." {
+        citation source="Shak."
+      }
+      
+      example sentence="Blasted with excess of light." {
+        citation source="T. Gray."
+      }
+    }
+    
+    sense definition="To confound by a loud blast or din." {
+      
+      example sentence="""
+Trumpeters,
+ With brazen din blast you the city's ear.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To rend open by any explosive agent, as gunpowder, dynamite, etc.; to shatter; as, to blast rocks." {
+    }
   }
-
-  phrase key="Blast furnace" {
-    definition "a furnace, usually a shaft furnace for smelting ores, into which air is forced by pressure"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be blighted or withered; as, the bud blasted in the blossom." {
+    }
+    
+    sense definition="To blow; to blow on a trumpet." {
+      
+      example sentence="""
+Toke his blake trumpe faste
+ And gan to puffen and to blaste.
+""" {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Blast hole" {
-    definition "a hole in the bottom of a pump stock through which water enters"
-  }
-
-  phrase key="Blast nozzle" {
-    definition "a fixed or variable orifice in the delivery end of a blast pipe; -- called also"
-  }
-
-  phrase key="In full blast" {
-    definition "To be blighted or withered; as, the bud blasted in the blossom"
-  }
-
 }

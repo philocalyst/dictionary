@@ -1,23 +1,17 @@
-dictionary-entry headword="Passenger" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pas\"sen*ger" region="General American"
-
-  etymology "OE. & F. passager. See {Passage}, and cf. {Messenger}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A passer or passer-by; a wayfarer. --Shak" {
+dictionary-entry headword="passenger" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. & F. passager. See Passage, and cf. Messenger.]"
+  pronunciation respelling="(păs′sĕn-jẽr)" language="en" script="Latn"
+  pronunciation respelling="pas′sen-ger " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A passer or passer-by; a wayfarer." {
     }
-
-    sense definition="A traveler by some established conveyance, as a coach, steamboat, railroad train, etc" {
+    
+    sense definition="A traveler by some established conveyance, as a coach, steamboat, railroad train, etc." {
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Passenger falcon" {
-    definition "a migratory hawk. --Ainsworth"
-  }
-
-  phrase key="Passenger pigeon" {
-    definition "the common wild pigeon of North America (), so called on account of its extensive migrations"
-  }
-
 }

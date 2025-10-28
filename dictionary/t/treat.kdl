@@ -1,13 +1,75 @@
 dictionary-entry headword="Treat" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Treat , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Treated"
+  
+  etymology "[OE. treten, OF. traitier, F. traiter, from L. tractare to draw violently, to handle, manage, treat, v. intens. from trahere, tractum, to draw. See Trace, transitive verb, and cf. Entreat, Retreat, Trait.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To handle; to manage; to use; to bear one’s self toward; as, to treat prisoners cruelly; to treat children kindly." {
     }
-
+    
+    sense definition="To discourse on; to handle in a particular manner, in writing or speaking; as, to treat a subject diffusely." {
+    }
+    
+    sense definition="To entertain with food or drink, especially the latter, as a compliment, or as an expression of friendship or regard; as, to treat the whole company." {
+    }
+    
+    sense definition="To negotiate; to settle; to make terms for." {
+      
+      example sentence="""
+To treat the peace, a hundred senators
+ Shall be commissioned.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To care for medicinally or surgically; to manage in the use of remedies or appliances; as, to treat a disease, a wound, or a patient." {
+    }
+    
+    sense definition="To subject to some action; to apply something to; as, to treat a substance with sulphuric acid." {
+    }
+    
+    sense definition="To entreat; to beseech." {
+    }
   }
-
-  phrase key="Treating" {
-    definition "To handle; to manage; to use; to bear one's self toward; as, to treat prisoners cruelly; to treat children kindly"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To discourse; to handle a subject in writing or speaking; to make discussion; – usually with of; as, Cicero treats of old age and of duties." {
+      
+      example sentence="And, shortly of this story for to treat." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Now of love they treat." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To negotiate; to come to terms of accommodation; – often followed by with; as, envoys were appointed to treat with France." {
+      
+      example sentence="Inform us, will the emperor treat!" {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To give a gratuitous entertainment, esp. of food or drink, as a compliment." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A parley; a conference." {
+      
+      example sentence="Bid him battle without further treat." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="An entertainment given as an expression of regard." {
+    }
+    
+    sense definition="That which affords entertainment; a gratification; a satisfaction; as, the concert was a rich treat." {
+    }
+  }
 }

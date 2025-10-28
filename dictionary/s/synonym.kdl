@@ -1,21 +1,29 @@
 dictionary-entry headword="Synonym" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Syn\"o*nym" region="General American"
-
-  etymology "Rare"
-
-  part-of-speech pos="adjective" {
-    sense definition="An incorrect or incorrectly applied scientific name, as a new name applied to a species or genus already properly named, or a specific name preoccupied by that of another species of the same genus; -- so used in the system of nomenclature (which see) in which the correct scientific names of certain natural groups (usually genera, species, and subspecies) are regarded as determined by priority" {
+  
+  etymology "[F. synonyme, L. synonyma, pl. of synonymum, Gr. συνώνυμον. See Synonymous.]"
+  pronunciation respelling="(sĭn′ō̍-nĭm)" language="en" script="Latn"
+  pronunciation respelling="(sĭn′ō̍-nĭmz)" language="en" script="Latn"
+  pronunciation respelling="Syn′o-nym " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One of two or more words (commonly words of the same language) which are equivalents of each other; one of two or more words which have very nearly the same signification, and therefore may often be used interchangeably. See under Synonymous." {
+      
+      example sentence="All languages tend to clear themselves of synonyms as intellectual culture advances, the superfluous words being taken up and appropriated by new shades and combinations of thought evolved in the progress of society." {
+        citation source="De Quincey."
+      }
+      
+      example sentence="His name has thus become, throughout all civilized countries, a synonym for probity and philanthropy." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="In popular literary acceptation, and as employed in special dictionaries of such words, synonyms are words sufficiently alike in general signification to be liable to be confounded, but yet so different in special definition as to require to be distinguished."
     }
-
-    sense definition="One of two or more words corresponding in meaning but of different languages; a heteronym. Synonym \\Syn\"o*nym\\ (s[i^]n\"[-o]*n[i^]m), n.; pl. (-n[i^]mz). [F. synonyme, L. synonyma, pl. of synonymum, Gr. synw`nymon. See .] One of two or more words (commonly words of the same language) which are equivalents of each other; one of two or more words which have very nearly the same signification, and therefore may often be used interchangeably. See under" {
-      cross-reference type="related term" target="Synonyms"
-      cross-reference type="related term" target="Synonymous"
+    
+    sense definition="An incorrect or incorrectly applied scientific name, as a new name applied to a species or genus already properly named, or a specific name preoccupied by that of another species of the same genus; – so used in the system of nomenclature (which see) in which the correct scientific names of certain natural groups (usually genera, species, and subspecies) are regarded as determined by priority." {
     }
-
+    
+    sense definition="One of two or more words corresponding in meaning but of different languages; a heteronym." {
+    }
   }
-
-  phrase key="Synonymous" {
-    definition "All languages tend to clear themselves of synonyms as intellectual culture advances, the superfluous words being taken up and appropriated by new shades and combinations of thought evolved in the progress of society. --De Quincey. His name has thus become, throughout all civilized countries, a synonym for probity and philanthropy. --Macaulay. In popular literary acceptation, and as employed in special dictionaries of such words, synonyms are words sufficiently alike in general signification to be liable to be confounded, but yet so different in special definition as to require to be distinguished. --G. P. Marsh"
-  }
-
 }

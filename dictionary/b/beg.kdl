@@ -1,15 +1,54 @@
 dictionary-entry headword="Beg" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Turk. beg, pronounced bay. Cf. {Bey}, {Begum}."
-
-  part-of-speech pos="verb" {
-    sense definition="Beg , v. i. To ask alms or charity, especially to ask habitually by the wayside or from house to house; to live by asking alms. I can not dig; to beg I am ashamed. --Luke xvi. 3. Beg \\Beg\\, n. A title of honor in Turkey and in some other parts of the East; a bey. Beg \\Beg\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Begged"
+  
+  etymology "[Turk. beg, pronounced bay. Cf. Bey, Begum.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A title of honor in Turkey and in some other parts of the East; a bey." {
     }
-
   }
-
-  phrase key="Begging" {
-    definition "To ask earnestly for; to entreat or supplicate for; to beseech. I do beg your good will in this case. --Shak. [Joseph] begged the body of Jesus. --Matt. xxvii"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To ask earnestly for; to entreat or supplicate for; to beseech." {
+      
+      example sentence="I do beg your good will in this case." {
+        citation source="Shak."
+      }
+      
+      example sentence="[Joseph] begged the body of Jesus." {
+        citation source="Matt. xxvii. 58."
+      }
+    }
+    
+    sense definition="To ask for as a charity, esp. to ask for habitually or from house to house." {
+      
+      example sentence="Yet have I not seen the righteous forsaken, nor his seed begging bread." {
+        citation source="Ps. xxxvii. 25."
+      }
+    }
+    
+    sense definition="To make petition to; to entreat; as, to beg a person to grant a favor." {
+    }
+    
+    sense definition="To take for granted; to assume without proof." {
+    }
+    
+    sense definition="To ask to be appointed guardian for, or to also to have a guardian appointed for." {
+      
+      example sentence="Else some will beg thee, in the court of wards." {
+        citation source="Harrington."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To ask alms or charity, especially to ask habitually by the wayside or from house to house; to live by asking alms." {
+      
+      example sentence="I can not dig; to beg I am ashamed." {
+        citation source="Luke xvi. 3."
+      }
+    }
+  }
 }

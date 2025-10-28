@@ -1,30 +1,39 @@
-dictionary-entry headword="Moir'e" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Moi`r['e]\"" region="General American"
-
-  etymology "F., p.p. of moirer to water (silk, etc.). See {Moire}."
-
+dictionary-entry headword="Moire" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. Cf. Mohair.]"
+  pronunciation respelling="(mwär)" language="en" script="Latn"
+  pronunciation respelling="(mwäˊrā′; mō′rā)" language="en" script="Latn"
+  pronunciation respelling="Moiˊré′ " language="en" script="Latn"
+  pronunciation respelling="Moiˊré′" language="en" script="Latn"
+  pronunciation respelling="Moi-ré′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Originally, a fine textile fabric made of the hair of an Asiatic goat; afterwards, any textile fabric to which a watered appearance is given in the process of calendering." {
+    }
+    
+    sense definition="A watered, clouded, or frosted appearance produced upon either textile fabrics or metallic surfaces; moi`ré." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A watered, clouded, or frosted appearance on textile fabrics or metallic surfaces." {
+    }
+    
+    sense definition="Erroneously, moire, the fabric." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A watered, clouded, or frosted appearance on textile fabrics or metallic surfaces" {
+    
+    sense definition="Watered; having a watered or clouded appearance; – as of silk or metals." {
     }
-
-    sense definition="Originally, a fine textile fabric made of the hair of an Asiatic goat; afterwards, any textile fabric to which a watered appearance is given in the process of calendering" {
-    }
-
-    sense definition="A watered, clouded, or frosted appearance produced upon either textile fabrics or metallic surfaces" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Erroneously, moire, the fabric. Moir'e \\Moi*r['e]\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] Also Moire \\Moire\\ [F. moir['e].] To give a watered or clouded appearance to (a surface)" {
-      cross-reference type="related term" target="Moir['e]ed"
-      cross-reference type="related term" target="Moir['e]eing"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give a watered or clouded appearance to (a surface)." {
     }
-
   }
-
-  phrase key="Moire antique" {
-    definition "a superior kind of thick moire. Moir'e \\Moi*r\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] Also Moire \\Moire\\ [F. moir['e].] To give a watered or clouded appearance to (a surface)"
-  }
-
 }

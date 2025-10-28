@@ -1,20 +1,46 @@
 dictionary-entry headword="Which" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. which, whilk, AS. hwilc, hwylc, hwelc, from the root of hw[=a"
-
-  part-of-speech pos="interjection" {
-    sense definition="Which , pron. who + l[=i]c body; hence properly, of what sort or kind; akin to OS. hwilik which, OFries. hwelik, D. welk, G. welch, OHG. wel[=i]h, hwel[=i]h, Icel. hv[=i]l[=i]kr, Dan. & Sw. hvilken, Goth. hwileiks, hw?leiks; cf. L. qualis. ????. See , and , a., and cf" {
-      cross-reference type="related term" target="Who"
-      cross-reference type="related term" target="Like"
+  
+  etymology "[OE. which, whilk, AS. hwilc, hwylc, hwelc, from the root of hwā who + līc body; hence properly, of what sort or kind; akin to OS. hwilik which, OFries. hwelik, D. welk, G. welch, OHG. welīh, hwelīh, Icel. hvīlīkr, Dan. & Sw. hvilken, Goth. hwileiks, hw�leiks; cf. L. qualis. ����. See Who, and Like, adjective, and cf. Such.]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of what sort or kind; what; what a; who." {
+      
+      example sentence="And which they weren and of what degree." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  phrase key="Such" {
-    definition "Of what sort or kind; what; what a; who. And which they weren and of what degree. --Chaucer"
+  
+  part-of-speech pos="pronoun" {
+    
+    sense definition="A relative pronoun, used esp. in referring to an antecedent noun or clause, but sometimes with reference to what is specified or implied in a sentence, or to a following noun or clause (generally involving a reference, however, to something which has preceded). It is used in all numbers and genders, and was formerly used of persons." {
+      
+      example sentence="""
+And when thou fail’st – as God forbid the hour! –
+ Must Edward fall, which peril heaven forfend!
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="God . . . rested on the seventh day from all his work which he had made." {
+        citation source="Gen. ii. 2."
+      }
+      
+      example sentence="Our Father, which art in heaven." {
+        citation source="Matt. vi. 9."
+      }
+      
+      example sentence="The temple of God is holy, which temple ye are." {
+        citation source="1 Cor. iii. 17."
+      }
+    }
+    
+    sense definition="A compound relative or indefinite pronoun, standing for any one which, whichever, that which, those which, the . . . which, and the like; as, take which you will." {
+      
+      example sentence="Do not they blaspheme that worthy name by the which ye are called?" {
+        citation source="James ii. 7."
+      }
+    }
   }
-
-  phrase key="What" {
-    definition "3. A relative pronoun, used esp. in referring to an antecedent noun or clause, but sometimes with reference to what is specified or implied in a sentence, or to a following noun or clause (generally involving a reference, however, to something which has preceded). It is used in all numbers and genders, and was formerly used of persons. And when thou fail'st -- as God forbid the hour! -- Must Edward fall, which peril heaven forfend! --Shak. God . . . rested on the seventh day from all his work which he had made. --Gen. ii. 2. Our Father, which art in heaven. --Matt. vi. 9. The temple of God is holy, which temple ye are. --1 Cor. iii. 17"
-  }
-
 }

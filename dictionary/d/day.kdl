@@ -1,39 +1,45 @@
 dictionary-entry headword="Day" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. day, dai,, dei, AS. d[ae"
-
+  
+  etymology "[OE. day, dai, dei, AS. dæg; akin to OS., D., Dan., & Sw. dag, G. tag, Icel. dagr, Goth. dags; cf. Skr. dah (for dhagh ?) to burn. √69. Cf. Dawn.]"
+  pronunciation respelling="(dā)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The time of light, or interval between one night and the next; the time between sunrise and sunset, or from dawn to darkness; hence, the light; sunshine" {
+    
+    sense definition="The time of light, or interval between one night and the next; the time between sunrise and sunset, or from dawn to darkness; hence, the light; sunshine; – also called daytime." {
     }
-
-    sense definition="Relating to the stars; starry; astral; as, sidereal astronomy" {
+    
+    sense definition="The period of the earth’s revolution on its axis. – ordinarily divided into twenty-four hours. It is measured by the interval between two successive transits of a celestial body over the same meridian, and takes a specific name from that of the body. Thus, if this is the sun, the day (the interval between two successive transits of the sun's center over the same meridian) is called a solar day; if it is a star, a sidereal day; if it is the moon, a lunar day. See Civil day, Sidereal day, below." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The period of the earth's revolution on its axis. -- ordinarily divided into twenty-four hours. It is measured by the interval between two successive transits of a celestial body over the same meridian, and takes a specific name from that of the body. Thus, if this is the sun, the day (the interval between two successive transits of the sun's center over the same meridian) is called a" {
+    
+    sense definition="Those hours, or the daily recurring period, allotted by usage or law for work." {
     }
-
-    sense definition="Measuring by the apparent motion of the stars; designated, marked out, or accompanied, by a return to the same position in respect to the stars; as, the sidereal revolution of a planet; a sidereal day" {
-      label type="domain" value="Astron"
+    
+    sense definition="A specified time or period; time, considered with reference to the existence or prominence of a person or thing; age; time." {
+      
+      example sentence="A man who was great among the Hellenes of his day." {
+        citation source="Jowett (Thucyd. )"
+      }
+      
+      example sentence="""
+If my debtors do not keep their day, . . . 
+ I must with patience all the terms attend.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="(Preceded by the) Some day in particular, as some day of contest, some anniversary, etc." {
+      
+      example sentence="""
+The field of Agincourt,
+ Fought on the day of Crispin Crispianus.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="His name struck fear, his conduct won the day." {
+        citation source="Roscommon."
+      }
+    }
   }
-
-  phrase key="solar day" {
-    definition "Those hours, or the daily recurring period, allotted by usage or law for work"
-  }
-
-  phrase key="Sidereal clock" {
-    definition "See under"
-  }
-
-  phrase key="Day" {
-    definition "etc"
-  }
-
-  phrase key="Sideral time" {
-    definition "time as reckoned by sideral days, or, taking the sidereal day as the unit, the time elapsed since a transit of the vernal equinox, reckoned in parts of a sidereal day. This is, strictly, apparent sidereal time, mean sidereal time being reckoned from the transit, not of the true, but of the mean, equinoctial point"
-  }
-
 }

@@ -1,27 +1,25 @@
 dictionary-entry headword="Ellipse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="El*lipse\"" region="General American"
-
-  etymology "Gr. ?, prop., a defect, the inclination of the ellipse to the base of the cone being in defect when compared with that of the side to the base: cf. F. ellipse. See {Ellipsis}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An oval or oblong figure, bounded by a regular curve, which corresponds to an oblique projection of a circle, or an oblique section of a cone through its opposite sides. The greatest diameter of the ellipse is the major axis, and the least diameter is the minor axis. See , under , and cf" {
-      label type="domain" value="Geom"
-      cross-reference type="related term" target="Conic section"
-      cross-reference type="related term" target="Conic"
-      cross-reference type="related term" target="Focus"
-    }
-
-    sense definition="The elliptical orbit of a planet. The Sun flies forward to his brother Sun; The dark Earth follows wheeled in her ellipse. --Tennyson" {
-    }
-
-  }
-
+  
+  etymology "[Gr. ἔλλειψις, prop., a defect, the inclination of the ellipse to the base of the cone being in defect when compared with that of the side to the base: cf. F. ellipse. See Ellipsis.]"
+  pronunciation respelling="(ĕl-lĭps′)" language="en" script="Latn"
+  pronunciation respelling="El-lipse′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Omission. See" {
-      label type="domain" value="Gram"
-      cross-reference type="related term" target="Ellipsis"
+    
+    sense definition="An oval or oblong figure, bounded by a regular curve, which corresponds to an oblique projection of a circle, or an oblique section of a cone through its opposite sides. The greatest diameter of the ellipse is the major axis, and the least diameter is the minor axis. See Conic section, under Conic, and cf. Focus." {
     }
-
+    
+    sense definition="Omission. See Ellipsis." {
+    }
+    
+    sense definition="The elliptical orbit of a planet." {
+      
+      example sentence="""
+The Sun flies forward to his brother Sun;
+ The dark Earth follows wheeled in her ellipse.
+""" {
+        citation source="Tennyson."
+      }
+    }
   }
-
 }

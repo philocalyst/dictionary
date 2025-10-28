@@ -1,18 +1,27 @@
 dictionary-entry headword="Rebus" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re\"bus" region="General American"
-
-  etymology "John Morton"
-
-  part-of-speech pos="adjective" {
-    sense definition="A mode of expressing words and phrases by pictures of objects whose names resemble those words, or the syllables of which they are composed; enigmatical representation of words by figures; hence, a peculiar form of riddle made up of such representations. Note: A gallant, in love with a woman named Rose Hill, had, embroidered on his gown, a rose, a hill, an eye, a loaf, and a well, signifying, Rose Hill I love well" {
+  
+  etymology "[L. rebus by things, abl. pl. of res a thing: cf. F. rébus. Cf. 3d Real.]"
+  pronunciation respelling="(rē′bŭs)" language="en" script="Latn"
+  pronunciation respelling="(rē′bŭs-ĕz)" language="en" script="Latn"
+  pronunciation respelling="Re′bus " language="en" script="Latn"
+  pronunciation respelling="Re′bus" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mode of expressing words and phrases by pictures of objects whose names resemble those words, or the syllables of which they are composed; enigmatical representation of words by figures; hence, a peculiar form of riddle made up of such representations." {
     }
-
-    sense definition="A pictorial suggestion on a coat of arms of the name of the person to whom it belongs. See , under" {
-      label type="domain" value="Heraldry"
-      cross-reference type="related term" target="Canting arms"
-      cross-reference type="related term" target="Canting"
+    
+    sense definition="A pictorial suggestion on a coat of arms of the name of the person to whom it belongs. See Canting arms, under Canting." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To mark or indicate by a rebus." {
+      
+      example sentence="He [John Morton] had a fair library rebused with More in text and Tun under it." {
+        citation source="Fuller."
+      }
+    }
+  }
 }

@@ -1,20 +1,36 @@
 dictionary-entry headword="Crumb" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. cruma, akin to D. kruim, G. krume; cf. G. krauen to scratch, claw.]"
+  pronunciation respelling="(krŭm)" language="en" script="Latn"
+  pronunciation respelling="(krŭmd)" language="en" script="Latn"
+  pronunciation respelling="(krŭm′ĭng)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Crumb (krm), n. [AS. cruma, akin to D. kruim, G. krume; cf. G. krauen to scratch, claw.] [Written also" {
+    
+    sense definition="A small fragment or piece; especially, a small piece of bread or other food, broken or cut off." {
+      
+      example sentence="Desiring to be fed with the crumbs which fell from the rich man’s table." {
+        citation source="Luke xvi. 21."
+      }
     }
-
+    
+    sense definition="Fig.: A little; a bit; as, a crumb of comfort." {
+    }
+    
+    sense definition="The soft part of bread." {
+      
+      example sentence="""
+Dust unto dust, what must be, must;
+ If you can't get crumb, you'd best eat crust.
+""" {
+        citation source="Old Song."
+      }
+    }
   }
-
-  phrase key="crum" {
-    definition "A small fragment or piece; especially, a small piece of bread or other food, broken or cut off. Desiring to be fed with the crumbs which fell from the rich man's table. --Luke xvi"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To break into crumbs or small pieces with the fingers; as, to crumb bread." {
+    }
   }
-
-  phrase key="Crumb brush" {
-    definition "a brush for sweeping crumbs from a table"
-  }
-
-  phrase key="To a crum" {
-    definition "with great exactness; completely. Crumb \\Crumb\\, v. t. To break into crumbs or small pieces with the fingers; as, to crumb bread. [Written also .]"
-  }
-
 }

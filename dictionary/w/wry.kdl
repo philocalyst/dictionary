@@ -1,27 +1,68 @@
 dictionary-entry headword="Wry" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. wre['o"
-
+  
+  etymology "[AS. wreón.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cover." {
+      
+      example sentence="Wrie you in that mantle." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Turned to one side; twisted; distorted; as, a wry mouth." {
+    }
+    
+    sense definition="Hence, deviating from the right direction; misdirected; out of place; as, wry words." {
+      
+      example sentence="Not according to the wry rigor of our neighbors, who never take up an old idea without some extravagance in its application." {
+        citation source="Landor."
+      }
+    }
+    
+    sense definition="Wrested; perverted." {
+      
+      example sentence="He . . . puts a wry sense upon Protestant writers." {
+        citation source="Atterbury."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To twist; to writhe; to bend or wind." {
+    }
+    
+    sense definition="To deviate from the right way; to go away or astray; to turn side; to swerve." {
+      
+      example sentence="This Phebus gan awayward for to wryen." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+How many
+ Must murder wives much better than themselves
+ For wrying but a little!
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="Turned to one side; twisted; distorted; as, a wry mouth" {
+    
+    sense definition="To twist; to distort; to writhe; to wrest; to vex." {
+      
+      example sentence="""
+Guests by hundreds, not one caring
+ If the dear host’s neck were wried.
+""" {
+        citation source="R. Browning."
+      }
     }
-
-    sense definition="Wrested; perverted. He . . . puts a wry sense upon Protestant writers. --Atterbury" {
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Hence, deviating from the right direction; misdirected; out of place; as, wry words. Not according to the wry rigor of our neighbors, who never take up an old idea without some extravagance in its application. --Landor" {
-    }
-
-  }
-
-  phrase key="Wry face" {
-    definition "To twist; to writhe; to bend or wind"
-  }
-
-  phrase key="Wrying" {
-    definition "] To twist; to distort; to writhe; to wrest; to vex. --Sir P. Sidney. Guests by hundreds, not one caring If the dear host's neck were wried. --R. Browning"
-  }
-
 }

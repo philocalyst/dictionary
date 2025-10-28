@@ -1,18 +1,21 @@
 dictionary-entry headword="Maidenhood" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Maid\"en*hood" region="General American"
-
-  etymology "AS. m[ae"
-
-  part-of-speech pos="adjective" {
-    sense definition="The state of being a maid or a virgin; virginity. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[AS. maegdenhād. See Maid, and -hood.]"
+  pronunciation respelling="Maid′en-hood" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Newness; freshness; uncontaminated state. The maidenhood Of thy fight. --Shak" {
+    
+    sense definition="The state of being a maid or a virgin; virginity." {
     }
-
+    
+    sense definition="Newness; freshness; uncontaminated state." {
+      
+      example sentence="""
+The maidenhood
+ Of thy fight.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

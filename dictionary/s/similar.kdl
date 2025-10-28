@@ -1,33 +1,26 @@
 dictionary-entry headword="Similar" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sim\"i*lar" region="General American"
-
-  etymology "F. similaire, fr. L. similis like, similar. See {Same}, a., and cf. {Simulate}."
-
-  part-of-speech pos="noun" {
-    sense definition="Exactly corresponding; resembling in all respects; precisely like" {
-    }
-
-    sense definition="Homogenous; uniform. [R.] --Boyle" {
-    }
-
-  }
-
+  
+  etymology "[F. similaire, fr. L. similis like, similar. See Same, adjective, and cf. Simulate.]"
+  pronunciation respelling="Sim′i-lar" language="en" script="Latn"
+  pronunciation respelling="Sim′i-lar" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Nearly corresponding; resembling in many respects; somewhat like; having a general likeness" {
+    
+    sense definition="Exactly corresponding; resembling in all respects; precisely like." {
     }
-
+    
+    sense definition="Nearly corresponding; resembling in many respects; somewhat like; having a general likeness." {
+    }
+    
+    sense definition="Homogenous; uniform." {
+      
+      label type="domain" value="Geom."
+    }
   }
-
-  phrase key="Similar figures" {
-    definition "figures which differ from each other only in magnitude, being made up of the same number of like parts similarly situated"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is similar to, or resembles, something else, as in quality, form, etc." {
+    }
   }
-
-  phrase key="Similar rectilineal figures" {
-    definition "such as have their several angles respectively equal, each to each, and their sides about the equal angles proportional"
-  }
-
-  phrase key="Similar solids" {
-    definition "such as are contained by the same number of similar planes, similarly situated, and having like inclination to one another. Similar \\Sim\"i*lar\\, n. That which is similar to, or resembles, something else, as in quality, form, etc"
-  }
-
 }

@@ -1,17 +1,27 @@
 dictionary-entry headword="Energy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="En\"er*gy" region="General American"
-
-  etymology "F. ['e"
-
+  
+  etymology "[F. énergie, LL. energia, fr. Gr.�, fr. � active; � in + � work. See In, and Work.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="En′er-gy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Energy , n.; pl. . nergie, LL. energia, fr. Gr.?, fr. ? active; ? in + ? work. See , and" {
-      cross-reference type="related term" target="Energies"
+    
+    sense definition="Internal or inherent power; capacity of acting, operating, or producing an effect, whether exerted or not; as, men possessing energies may suffer them to lie inactive." {
+      
+      example sentence="The great energies of nature are known to us only by their effects." {
+        citation source="Paley."
+      }
     }
-
+    
+    sense definition="Power efficiently and forcibly exerted; vigorous or effectual operation; as, the energy of a magistrate." {
+    }
+    
+    sense definition="Strength of expression; force of utterance; power to impress the mind and arouse the feelings; life; spirit; – said of speech, language, words, style; as, a style full of energy." {
+    }
+    
+    sense definition="Capacity for performing work." {
+      
+      label type="domain" value="Physics"
+    }
   }
-
-  phrase key="Work" {
-    definition "Internal or inherent power; capacity of acting, operating, or producing an effect, whether exerted or not; as, men possessing energies may suffer them to lie inactive. The great energies of nature are known to us only by their effects. --Paley"
-  }
-
 }

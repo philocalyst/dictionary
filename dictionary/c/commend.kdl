@@ -1,25 +1,62 @@
 dictionary-entry headword="Commend" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*mend\"" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[L. commendare; com- + mandare to intrust to one’s charge, enjoin, command. Cf. Command, Mandate.]"
+  pronunciation respelling="Com-mend′" language="en" script="Latn"
+  pronunciation respelling="Com-mend′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To commit, intrust, or give in charge for care or preservation." {
+      
+      example sentence="His eye commends the leading to his hand." {
+        citation source="Shak."
+      }
+      
+      example sentence="Father, into thy hands I commend my spirit." {
+        citation source="Luke xxiii. 46."
+      }
+    }
+    
+    sense definition="To recommend as worthy of confidence or regard; to present as worthy of notice or favorable attention." {
+      
+      example sentence="Among the objects of knowledge, two especially commend themselves to our contemplation." {
+        citation source="Sir M. Hale."
+      }
+      
+      example sentence="I commend unto you Phebe our sister." {
+        citation source="Rom. xvi. 1."
+      }
+    }
+    
+    sense definition="To mention with approbation; to praise; as, to commend a person or an act." {
+      
+      example sentence="Historians commend Alexander for weeping when he read the actions of Achilles." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To mention by way of courtesy, implying remembrance and good will." {
+      
+      example sentence="Commend me to my brother." {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Commendation; praise. Speak in his just commend. --Shak" {
+    
+    sense definition="Commendation; praise." {
+      
+      example sentence="Speak in his just commend." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="pl. Compliments; greetings. [Obs.] Hearty commends and much endeared love to you. --Howell. Commend \\Com*mend\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. commendare; com- + mandare to intrust to one's charge, enjoin, command. Cf" {
-      cross-reference type="related term" target="Commended"
-      cross-reference type="related term" target="Commending"
-      cross-reference type="related term" target="Command"
+    
+    sense definition="Compliments; greetings." {
+      
+      example sentence="Hearty commends and much endeared love to you." {
+        citation source="Howell."
+      }
     }
-
   }
-
-  phrase key="Mandate" {
-    definition "To commit, intrust, or give in charge for care or preservation. His eye commends the leading to his hand. --Shak. Father, into thy hands I commend my spirit. --Luke xxiii. 46"
-  }
-
 }

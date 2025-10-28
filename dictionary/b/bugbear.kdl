@@ -1,14 +1,41 @@
 dictionary-entry headword="Bugbear" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bug\"bear`" region="General American"
-
-  etymology "See {Bug}."
-
+  
+  etymology "[See Bug.]"
+  pronunciation respelling="Bugˊa-boo′" language="en" script="Latn"
+  pronunciation respelling="Bug′bearˊ " language="en" script="Latn"
+  pronunciation respelling="Bug′bearˊ" language="en" script="Latn"
+  pronunciation respelling="Bug′bearˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Bugbear , n. Same as . -- a. Causing needless fright. --Locke. Bugbear \\Bug\"bear`\\, v. t. To alarm with idle phantoms. Bugaboo \\Bug`a*boo\"\\, Bugbear \\Bug\"bear`\\, n. Something frightful, as a specter; anything imaginary that causes needless fright; something used to excite needless fear; also, something really dangerous, used to frighten children, etc. --Lloyd. But, to the world no bugbear is so great As want of figure and a small estate. --Pope. The bugaboo of the liberals is the church pray. --S. B. Griffin. The great bugaboo of the birds is the owl. --J. Burroughs. Syn: Hobgoblin; goblin; specter; ogre; scarecrow" {
-      example "Bugaboos to fright ye."
-      cross-reference type="related term" target="Bugaboo"
+    
+    sense definition="Something frightful, as a specter; anything imaginary that causes needless fright; something used to excite needless fear; also, something really dangerous, or an imaginary monster, used to frighten children, etc." {
+      
+      example sentence="""
+But, to the world no bugbear is so great
+ As want of figure and a small estate.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="The bugaboo of the liberals is the church pray." {
+        citation source="S. B. Griffin."
+      }
+      
+      example sentence="The great bugaboo of the birds is the owl." {
+        citation source="J. Burroughs."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Same as Bugaboo." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To alarm with idle phantoms." {
+    }
+  }
 }

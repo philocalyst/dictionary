@@ -1,18 +1,23 @@
 dictionary-entry headword="Empiric" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Em*pir\"ic" region="General American"
-
+  
+  etymology "[L. empiricus an empiric, Gr. � experienced, equiv. to �; � in + � a trial, experiment; akin to � ford, way, and E. fare: cf. F. empirique. See In, and Fare.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Em-pir′ic " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Empiric (?; 277), n. [L. empiricus an empiric, Gr. ? experienced, equiv. to ?; ? in + ? a trial, experiment; akin to ? ford, way, and E. fare: cf. F. empirique. See , and" {
+    
+    sense definition="One who follows an empirical method; one who relies upon practical experience." {
     }
-
+    
+    sense definition="One who confines himself to applying the results of mere experience or his own observation; especially, in medicine, one who deviates from the rules of science and regular practice; an ignorant and unlicensed pretender; a quack; a charlatan." {
+      
+      example sentence="Among the Greek physicians, those who founded their practice on experience called themselves empirics." {
+        citation source="Krauth-Fleming."
+      }
+      
+      example sentence="Swallow down opinions as silly people do empirics’ pills." {
+        citation source="Locke."
+      }
+    }
   }
-
-  phrase key="Fare" {
-    definition "One who follows an empirical method; one who relies upon practical experience"
-  }
-
-  phrase key="Empirical formula" {
-    definition "See under . Syn: See"
-  }
-
 }

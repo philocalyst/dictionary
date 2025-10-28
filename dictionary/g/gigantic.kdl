@@ -1,14 +1,22 @@
 dictionary-entry headword="Gigantic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gi*gan\"tic" region="General American"
-
+  
+  etymology "[L. gigas, -antis, giant. See Giant.]"
+  pronunciation respelling="Gi-gan′tic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Gigantic , a. [L. gigas, -antis, giant. See" {
+    
+    sense definition="Of extraordinary size; like a giant." {
     }
-
+    
+    sense definition="Such as a giant might use, make, or cause; immense; tremendous; extraordinary; as, gigantic deeds; gigantic wickedness." {
+      
+      example sentence="""
+When descends on the Atlantic
+ The gigantic
+ Strom wind of the equinox.
+""" {
+        citation source="Longfellow."
+      }
+    }
   }
-
-  phrase key="Giant" {
-    definition "Of extraordinary size; like a giant"
-  }
-
 }

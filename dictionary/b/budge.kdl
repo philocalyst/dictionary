@@ -1,22 +1,50 @@
 dictionary-entry headword="Budge" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Budge , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Budged"
+  
+  etymology "[F. bouger to stir, move (akin to Pr. bojar, bolegar, to stir, move, It. bulicare to boil, bubble), fr. L. bullire. See Boil, intransitive verb]"
+  pronunciation respelling="(bŭj)" language="en" script="Latn"
+  pronunciation respelling="(bŭjd)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To move off; to stir; to walk away." {
+      
+      example sentence="I’ll not budge an inch, boy." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+The mouse ne'er shunned the cat as they did budge
+ From rascals worse than they.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Budging" {
-    definition "Lined with budge; hence, scholastic. --Milton"
-    example "Budge gowns."
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Brisk; stirring; jocund." {
+    }
   }
-
-  phrase key="Budge bachelor" {
-    definition "one of a company of men clothed in long gowns lined with budge, who formerly accompanied the lord mayor of London in his inaugural procession"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A kind of fur prepared from lambskin dressed with the wool on; – used formerly as an edging and ornament, esp. of scholastic habits." {
+    }
   }
-
-  phrase key="Budge barrel" {
-    definition "a small copper-hooped barrel with only one head, the other end being closed by a piece of leather, which is drawn together with strings like a purse. It is used for carrying powder from the magazine to the battery, in siege or seacoast service"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Lined with budge; hence, scholastic." {
+    }
+    
+    sense definition="Austere or stiff, like scholastics." {
+      
+      example sentence="Those budge doctors of the stoic fur." {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Mil."
+    }
   }
-
 }

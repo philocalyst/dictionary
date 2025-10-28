@@ -1,34 +1,41 @@
 dictionary-entry headword="Domestic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Do*mes\"tic" region="General American"
-
-  etymology "L. domesticus, fr. domus use: cf. F. domestique. See 1st {Dome}."
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to one's house or home, or one's household or family; relating to home life; as, domestic concerns, life, duties, cares, happiness, worship, servants. His fortitude is the more extraordinary, because his domestic feelings were unusually strong. --Macaulay" {
-    }
-
-    sense definition="Living in or near the habitations of man; domesticated; tame as distinguished from wild; as, domestic animals" {
-    }
-
-    sense definition="Made in one's own house, nation, or country; as, domestic manufactures, wines, etc. Domestic \\Do*mes\"tic\\, n" {
-    }
-
-    sense definition="pl. Articles of home manufacture, especially cotton goods. [U. S.]" {
-      label type="domain" value="Com"
-    }
-
-  }
-
+  
+  etymology "[L. domesticus, fr. domus use: cf. F. domestique. See 1st Dome.]"
+  pronunciation respelling="Do-mes′tic" language="en" script="Latn"
+  pronunciation respelling="Do-mes′tic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to a nation considered as a family or home, or to one's own country; intestine; not foreign; as, foreign wars and domestic dissensions. --Shak" {
+    
+    sense definition="Of or pertaining to one’s house or home, or one's household or family; relating to home life; as, domestic concerns, life, duties, cares, happiness, worship, servants." {
+      
+      example sentence="His fortitude is the more extraordinary, because his domestic feelings were unusually strong." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="Remaining much at home; devoted to home duties or pleasures; as, a domestic man or woman" {
+    
+    sense definition="Of or pertaining to a nation considered as a family or home, or to one's own country; intestine; not foreign; as, foreign wars and domestic dissensions." {
     }
-
-    sense definition="One who lives in the family of an other, as hired household assistant; a house servant. The master labors and leads an anxious life, to secure plenty and ease to the domestic. --V. Knox" {
+    
+    sense definition="Remaining much at home; devoted to home duties or pleasures; as, a domestic man or woman." {
     }
-
+    
+    sense definition="Living in or near the habitations of man; domesticated; tame as distinguished from wild; as, domestic animals." {
+    }
+    
+    sense definition="Made in one's own house, nation, or country; as, domestic manufactures, wines, etc." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who lives in the family of an other, as hired household assistant; a house servant." {
+      
+      example sentence="The master labors and leads an anxious life, to secure plenty and ease to the domestic." {
+        citation source="V. Knox."
+      }
+    }
+    
+    sense definition="Articles of home manufacture, especially cotton goods." {
+    }
+  }
 }

@@ -1,23 +1,25 @@
 dictionary-entry headword="Equilibrium" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E`qui*lib\"ri*um" region="General American"
-
+  
+  etymology "[L. aequilibrium, fr. aequilibris in equilibrium, level; aequus equal + libra balance. See Equal, and Librate.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Eˊqui-lib′ri-um" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Equilibrium , n.; pl. E. , L" {
-      cross-reference type="related term" target="Equilibriums"
+    
+    sense definition="Equality of weight or force; an equipoise or a state of rest produced by the mutual counteraction of two or more forces." {
     }
-
+    
+    sense definition="A level position; a just poise or balance in respect to an object, so that it remains firm; equipoise; as, to preserve the equilibrium of the body." {
+      
+      example sentence="Health consists in the equilibrium between those two powers." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="A balancing of the mind between motives or reasons, with consequent indecision and doubt." {
+      
+      label type="domain" value="Steam Engine"
+    }
   }
-
-  phrase key="Equilibria" {
-    definition "[L. aequilibrium, fr. aequilibris in equilibrium, level; aequus equal + libra balance. See"
-  }
-
-  phrase key="Equal" {
-    definition "Equality of weight or force; an equipoise or a state of rest produced by the mutual counteraction of two or more forces"
-  }
-
-  phrase key="Equilibrium valve" {
-    definition "a balanced valve. See under"
-  }
-
 }

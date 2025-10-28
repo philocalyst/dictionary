@@ -1,18 +1,23 @@
 dictionary-entry headword="Misty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mist\"y" region="General American"
-
-  etymology "Compar. {Mistier}; superl. {Mistiest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Accompained with mist; characterized by the presence of mist; obscured by, or overspread with, mist; as, misty weather; misty mountains; a misty atmosphere" {
+  
+  etymology "[AS. mistig. See Mist. In some senses misty has been confused with mystic.]"
+  pronunciation respelling="(mĭst′y̆)" language="en" script="Latn"
+  pronunciation respelling="(mĭst′ĭ-ẽr)" language="en" script="Latn"
+  pronunciation respelling="Mist′y " language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Accompanied with mist; characterized by the presence of mist; obscured by, or overspread with, mist; as, a misty morning; misty weather; misty mountains; a misty atmosphere." {
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Obscured as if by mist; dim; obscure; clouded; as, misty sight. The more I muse therein [theology], The mistier it seemeth. --Piers Plowman" {
+    
+    sense definition="Obscured as if by mist; dim; obscure; clouded; as, misty sight; to peer into the misty future." {
+      
+      example sentence="""
+The more I muse therein [theology],
+ The mistier it seemeth.
+""" {
+        citation source="Piers Plowman."
+      }
     }
-
   }
-
 }

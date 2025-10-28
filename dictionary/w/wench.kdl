@@ -1,13 +1,48 @@
 dictionary-entry headword="Wench" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Wench , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wenched"
+  
+  etymology "[OE. wenche, for older wenchel a child, originally, weak, tottering; cf. AS. wencle a maid, a daughter, wencel a pupil, orphan, wincel, winclu, children, offspring, wencel weak, wancol unstable, OHG. wanchol; perhaps akin to E. wink. See Wink.]"
+  pronunciation respelling="(wĕnch)" language="en" script="Latn"
+  pronunciation respelling="(wĕnch)" language="en" script="Latn"
+  pronunciation respelling="(wĕncht)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A young woman; a girl; a maiden." {
+      
+      example sentence="Lord and lady, groom and wench." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+That they may send again
+ My most sweet wench, and gifts to boot.
+""" {
+        citation source="Chapman."
+      }
+      
+      example sentence="He was received by the daughter of the house, a pretty, buxom, blue-eyed little wench." {
+        citation source="W. Black."
+      }
     }
-
+    
+    sense definition="A low, vicious young woman; a drab; a strumpet." {
+      
+      example sentence="She shall be called his wench or his leman." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="It is not a digression to talk of bawds in a discourse upon wenches." {
+        citation source="Spectator."
+      }
+    }
+    
+    sense definition="A colored woman; a negress." {
+    }
   }
-
-  phrase key="Wenching" {
-    definition "A young woman; a girl; a maiden. --Shak. Lord and lady, groom and wench. --Chaucer. That they may send again My most sweet wench, and gifts to boot. --Chapman. He was received by the daughter of the house, a pretty, buxom, blue-eyed little wench. --W. Black"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To frequent the company of wenches, or women of ill fame." {
+    }
   }
-
 }

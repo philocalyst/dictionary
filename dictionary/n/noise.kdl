@@ -1,28 +1,57 @@
 dictionary-entry headword="Noise" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. noise noisy strife, quarrel, brawl, fr. L. nausea seasickness, sickness, disgust. See {Nausea}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Sound of any kind. The heavens turn about in a most rapid motion without noise to us perceived. --Bacon. Note: Noise is either a sound of too short a duration to be determined, like the report of a cannon; or else it is a confused mixture of many discordant sounds, like the rolling of thunder or the noise of the waves. Nevertheless, the difference between sound and noise is by no means precise. --Ganot" {
-    }
-
-    sense definition="Music, in general; a concert; also, a company of musicians; a band. [Obs.] --Milton. The king has his noise of gypsies. --B. Jonson. Syn: Cry; outcry; clamor; din; clatter; uproar. Noise \\Noise\\, v. i. To sound; to make a noise. --Milton. Noise \\Noise\\, v. t. [imp. & p. p. ; p pr. & vb. n" {
-      cross-reference type="related term" target="Noised"
-    }
-
-  }
-
+  
+  etymology "[F. noise noisy strife, quarrel, brawl, fr. L. nausea seasickness, sickness, disgust. See Nausea.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Especially, loud, confused, or senseless sound; clamor; din" {
+    
+    sense definition="Sound of any kind." {
+      
+      example sentence="""
+The heavens turn about in a most rapid motion without noise
+ to us perceived.
+""" {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Loud or continuous talk; general talk or discussion; rumor; report. --Shak. What noise have we had about transplantation of diseases and transfusion of blood! --T. Baker. Soerates lived in Athens during the great plague which has made so much noise in all ages. --Spectator" {
-      example "The noise goes."
+    
+    sense definition="Especially, loud, confused, or senseless sound; clamor; din." {
     }
-
+    
+    sense definition="Loud or continuous talk; general talk or discussion; rumor; report." {
+      
+      example sentence="What noise have we had about transplantation of diseases and transfusion of blood!" {
+        citation source="T. Baker."
+      }
+      
+      example sentence="Socrates lived in Athens during the great plague which has made so much noise in all ages." {
+        citation source="Spectator."
+      }
+    }
+    
+    sense definition="Music, in general; a concert; also, a company of musicians; a band." {
+      
+      example sentence="The king has his noise of gypsies." {
+        citation source="B. Jonson."
+      }
+    }
   }
-
-  phrase key="Noising" {
-    definition "To spread by rumor or report. All these sayings were noised abroad. --Luke i. 65"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sound; to make a noise." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To spread by rumor or report." {
+      
+      example sentence="All these sayings were noised abroad." {
+        citation source="Luke i. 65."
+      }
+    }
+    
+    sense definition="To disturb with noise." {
+    }
+  }
 }

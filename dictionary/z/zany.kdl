@@ -1,17 +1,36 @@
 dictionary-entry headword="Zany" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Za\"ny" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Zany , v. t. To mimic. Your part is acted; give me leave at distance To zany it. --Massinger. Zany \\Za\"ny\\, n.; pl. . [It. zanni a buffoon, merry-andrew, orig. same as Giovanni John, i. e., merry John, L. Ioannes, Gr. ?, Heb. Y[=o]kh[=a]n[=a]n, prop., the Lord graciously gave: cf. F. zani, fr. the Italian. Cf" {
-      cross-reference type="related term" target="Zanies"
+  
+  etymology "[It. zanni a buffoon, merry-andrew, orig. same as Giovanni John, i. e., merry John, L. Ioannes, Gr. �, Heb. Yōkhānān, prop., the Lord graciously gave: cf. F. zani, fr. the Italian. Cf. Jenneting.]"
+  pronunciation respelling="Za′ny" language="en" script="Latn"
+  pronunciation respelling="Za′ny" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A merry-andrew; a buffoon." {
+      
+      example sentence="""
+Then write that I may follow, and so be
+ Thy echo, thy debtor, thy foil, thy zany.
+""" {
+        citation source="Donne."
+      }
+      
+      example sentence="Preacher at once, and zany of thy age." {
+        citation source="Pope."
+      }
     }
-
   }
-
-  phrase key="Jenneting" {
-    definition "] A merry-andrew; a buffoon. Then write that I may follow, and so be Thy echo, thy debtor, thy foil, thy zany. --Donne. Preacher at once, and zany of thy age. --Pope"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To mimic." {
+      
+      example sentence="""
+Your part is acted; give me leave at distance
+ To zany it.
+""" {
+        citation source="Massinger."
+      }
+    }
   }
-
 }

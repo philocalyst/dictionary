@@ -1,31 +1,49 @@
 dictionary-entry headword="Appall" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ap*pall\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="To grow faint; to become weak; to become dismayed or discouraged. --Gower" {
-    }
-
-    sense definition="To lose flavor or become stale. [Obs.] Appall \\Ap*pall\"\\, n. Terror; dismay. [Poet.] --Cowper. Appall \\Ap*pall\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [OF. appalir to grow pale, make pale; a (L. ad) + p[^a]lir to grow pale, to make pale, p[^a]le pale. See Pale, a., and cf. .]" {
-      cross-reference type="related term" target="Appalled"
-      cross-reference type="related term" target="Appalling"
-      cross-reference type="related term" target="Pall"
-    }
-
-    sense definition="To make pale; to blanch. [Obs.] The answer that ye made to me, my dear, . . . Hath so appalled my countenance. --Wyatt" {
-    }
-
-    sense definition="To weaken; to enfeeble; to reduce; as, an old appalled wight. [Obs.] --Chaucer. Wine, of its own nature, will not congeal and freeze, only it will lose the strength, and become appalled in extremity of cold. --Holland" {
-    }
-
-  }
-
+  
+  etymology "[OF. appalir to grow pale, make pale; a (L. ad) + pâlir to grow pale, to make pale, pâle pale. See Pale, adjective, and cf. Pall.]"
+  pronunciation respelling="Ap-pall′" language="en" script="Latn"
+  pronunciation respelling="Ap-pall′" language="en" script="Latn"
+  pronunciation respelling="Ap-pall′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To depress or discourage with fear; to impress with fear in such a manner that the mind shrinks, or loses its firmness; to overcome with sudden terror or horror; to dismay; as, the sight appalled the stoutest heart. The house of peers was somewhat appalled at this alarum. --Clarendon. Syn: To dismay; terrify; daunt; frighten; affright; scare; depress. See" {
-      cross-reference type="related term" target="Dismay"
+    
+    sense definition="To make pale; to blanch." {
+      
+      example sentence="""
+The answer that ye made to me, my dear, . . . 
+ Hath so appalled my countenance.
+""" {
+        citation source="Wyatt."
+      }
     }
-
+    
+    sense definition="To weaken; to enfeeble; to reduce; as, an old appalled wight." {
+      
+      example sentence="Wine, of its own nature, will not congeal and freeze, only it will lose the strength, and become appalled in extremity of cold." {
+        citation source="Holland."
+      }
+    }
+    
+    sense definition="To depress or discourage with fear; to impress with fear in such a manner that the mind shrinks, or loses its firmness; to overcome with sudden terror or horror; to dismay; as, the sight appalled the stoutest heart." {
+      
+      example sentence="The house of peers was somewhat appalled at this alarum." {
+        citation source="Clarendon."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To grow faint; to become weak; to become dismayed or discouraged." {
+    }
+    
+    sense definition="To lose flavor or become stale." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Terror; dismay." {
+    }
+  }
 }

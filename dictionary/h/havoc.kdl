@@ -1,12 +1,52 @@
 dictionary-entry headword="Havoc" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hav\"oc" region="General American"
-
-  etymology "See {Havoc}, n."
-
+  
+  etymology "[W. hafog devastation, havoc; or, if this be itself fr. E. havoc, cf. OE. havot, or AS. hafoc hawk, which is a cruel or rapacious bird, or F. hai, voux! a cry to hounds.]"
+  pronunciation respelling="(hăv′ŏk)" language="en" script="Latn"
+  pronunciation respelling="Hav′oc " language="en" script="Latn"
+  pronunciation respelling="Hav′oc" language="en" script="Latn"
+  pronunciation respelling="Hav′oc" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Ye gods, what havoc does ambition make Among your works! --Addison" {
+    
+    sense definition="Wide and general destruction; devastation; waste." {
+      
+      example sentence="As for Saul, he made havoc of the church." {
+        citation source="Acts viii. 3."
+      }
+      
+      example sentence="""
+Ye gods, what havoc does ambition make
+ Among your works!
+""" {
+        citation source="Addison."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To devastate; to destroy; to lay waste." {
+      
+      example sentence="To waste and havoc yonder world." {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A cry in war as the signal for indiscriminate slaughter." {
+      
+      example sentence="""
+Do not cry havoc, where you should but hunt
+ With modest warrant.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Cry ’havoc,' and let slip the dogs of war!" {
+        citation source="Shak."
+      }
+    }
+  }
 }

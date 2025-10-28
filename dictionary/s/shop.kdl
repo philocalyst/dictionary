@@ -1,21 +1,50 @@
 dictionary-entry headword="Shop" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Shop , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Shopped"
+  
+  etymology "[OE. shoppe, schoppe, AS. sceoppa a treasury, a storehouse, stall, booth; akin to scypen a shed, LG. schup a shed, G. schoppen, schuppen, a shed, a coachhouse, OHG. scopf.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A building or an apartment in which goods, wares, drugs, etc., are sold by retail." {
+      
+      example sentence="""
+From shop to shop
+ Wandering, and littering with unfolded silks
+ The polished counter.
+""" {
+        citation source="Cowper."
+      }
     }
-
+    
+    sense definition="A building in which mechanics or artisans work; as, a shoe shop; a car shop." {
+      
+      example sentence="A tailor called me in his shop." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A person’s occupation, business, profession, or the like, as a subject of attention, interest, conversation, etc.; – sometimes in deprecation or disapproval; as, to talk shop at a party. Also used attributively, as in shop talk." {
+    }
+    
+    sense definition="A place where any industry is carried on; as, a chemist's shop;" {
+    }
+    
+    sense definition="any of the various places of business which are commonly called offices, as of a lawyer, doctor, broker, etc." {
+    }
+    
+    sense definition="Any place of resort, as one's house, a restaurant, etc." {
+    }
+    
+    sense definition="the group of workers and the activities controlled by an administrator; as, to have five people in one's shop." {
+    }
   }
-
-  phrase key="Shopping" {
-    definition "A building or an apartment in which goods, wares, drugs, etc., are sold by retail. From shop to shop Wandering, and littering with unfolded silks The polished counter. --Cowper"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To visit shops for the purpose of purchasing goods." {
+      
+      example sentence="He was engaged with his mother and some ladies to go shopping." {
+        citation source="Byron."
+      }
+    }
   }
-
-  phrase key="To smell of the shop" {
-    definition "to indicate too distinctively one's occupation or profession"
-  }
-
-  phrase key="To talk shop" {
-    definition "A person's occupation, business, profession, or the like, as a subject of attention, interest, conversation, etc.; -- generally in deprecation"
-  }
-
 }

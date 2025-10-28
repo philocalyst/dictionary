@@ -1,13 +1,26 @@
 dictionary-entry headword="Tomorrow" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="To*mor\"row" region="General American"
-
-  etymology "Prep. to + morrow."
-
+  
+  etymology "[Prep. to + morrow.]"
+  pronunciation respelling="To-mor′row" language="en" script="Latn"
+  pronunciation respelling="To-mor′row" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Tomorrow , adv. On the day after the present day; on the next day; on the morrow. Summon him to-morrow to the Tower. --Shak. Tomorrow \\To*mor\"row\\, n. The day after the present; the morrow. -- Cowper. One today is worth two to-morrows. --Franklin" {
-      example "To-morrow is our wedding day."
+    
+    sense definition="On the day after the present day; on the next day; on the morrow." {
+      
+      example sentence="Summon him to-morrow to the Tower." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The day after the present; the morrow." {
+      
+      example sentence="One today is worth two to-morrows." {
+        citation source="Franklin."
+      }
+    }
+  }
 }

@@ -1,35 +1,45 @@
 dictionary-entry headword="Negotiate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ne*go\"ti*ate" region="General American"
-
-  etymology "L. negotiatus, p. p. of negotiari, fr. negotium business; nec not + otium leisure. Cf. {Neglect}."
-
-  part-of-speech pos="noun" {
-    sense definition="To transact business; to carry on trade. [Obs.] --Hammond" {
+  
+  etymology "[L. negotiatus, p. p. of negotiari, fr. negotium business; nec not + otium leisure. Cf. Neglect.]"
+  pronunciation respelling="Ne-go′ti-ate" language="en" script="Latn"
+  pronunciation respelling="Ne-go′ti-ate" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To transact business; to carry on trade." {
     }
-
-    sense definition="To carry on negotiations concerning; to procure or arrange for by negotiation; as, to negotiate peace, or an exchange. Constantinople had negotiated in the isles of the Archipelago . . . the most indispensable supplies. --Gibbon" {
+    
+    sense definition="To treat with another respecting purchase and sale or some business affair; to bargain or trade; as, to negotiate with a man for the purchase of goods or a farm." {
     }
-
+    
+    sense definition="To hold intercourse respecting a treaty, league, convention, or other proposed agreement; to treat with, respecting peace or commerce; to conduct communications or conferences." {
+      
+      example sentence="""
+He that negotiates between God and man
+ Is God’s ambassador.
+""" {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="To intrigue; to scheme." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To treat with another respecting purchase and sale or some business affair; to bargain or trade; as, to negotiate with a man for the purchase of goods or a farm" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To carry on negotiations concerning; to procure or arrange for by negotiation; as, to negotiate peace, or an exchange." {
+      
+      example sentence="Constantinople had negotiated in the isles of the Archipelago . . . the most indispensable supplies." {
+        citation source="Gibbon."
+      }
     }
-
-    sense definition="To hold intercourse respecting a treaty, league, or convention; to treat with, respecting peace or commerce; to conduct communications or conferences. He that negotiates between God and man Is God's ambassador. --Cowper" {
+    
+    sense definition="To transfer for a valuable consideration under rules of commercial law; to sell; to pass." {
+      
+      example sentence="The notes were not negotiated to them in the usual course of business or trade." {
+        citation source="Kent."
+      }
     }
-
-    sense definition="To transfer for a valuable consideration under rules of commercial law; to sell; to pass. The notes were not negotiated to them in the usual course of business or trade. --Kent" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To intrigue; to scheme. [Obs.] --Bacon. Negotiate \\Ne*go\"ti*ate\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="Negotiated"
-      cross-reference type="related term" target="Negotiating"
-    }
-
-  }
-
 }

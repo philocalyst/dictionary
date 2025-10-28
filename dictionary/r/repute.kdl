@@ -1,23 +1,41 @@
 dictionary-entry headword="Repute" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*pute\"" region="General American"
-
-  etymology "imp. & p. p. {Reputed}; p. pr. & vb. n. {Reputing}."
-
+  
+  etymology "[F. réputer, L. reputare to count over, think over; pref. re- re- + putare to count, think. See Putative.]"
+  pronunciation respelling="(r?-p?t′)" language="en" script="Latn"
+  pronunciation respelling="Re-pute′ " language="en" script="Latn"
+  pronunciation respelling="Re-pute′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To hold in thought; to account; to estimate; to hold; to think; to reckon." {
+      
+      example sentence="Wherefore are we counted as beasts, and reputed vile in your sight?" {
+        citation source="Job xviii. 3."
+      }
+      
+      example sentence="""
+The king your father was reputed for
+ A prince most prudent.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Character reputed or attributed; reputation, whether good or bad; established opinion; public estimate. He who regns Monarch in heaven, till then as one secure Sat on his throne, upheld by old repute. --Milton" {
+    
+    sense definition="Character reputed or attributed; reputation, whether good or bad; established opinion; public estimate." {
+      
+      example sentence="""
+He who regns
+ Monarch in heaven, till then as one secure
+ Sat on his throne, upheld by old repute.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Specifically: Good character or reputation; credit or honor derived from common or public opinion; -- opposed to disrepute. --F. Beaumont. Repute \\Re*pute\"\\ (r?-p?t\"), v. t. [F. r['e]puter, L. reputare to count over, think over; pref. re- re- + putare to count, think. See .] To hold in thought; to account; to estimate; to hold; to think; to reckon. Wherefore are we counted as beasts, and reputed vile in your sight? --Job xviii" {
-      example "Dead stocks, which have been of repute."
-      cross-reference type="related term" target="Putative"
+    
+    sense definition="Specifically: Good character or reputation; credit or honor derived from common or public opinion; – opposed to disrepute." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The king your father was reputed for A prince most prudent. --Shak" {
-    }
-
-  }
-
 }

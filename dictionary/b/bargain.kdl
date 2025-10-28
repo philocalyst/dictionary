@@ -1,36 +1,55 @@
 dictionary-entry headword="Bargain" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bar\"gain" region="General American"
-
+  
+  etymology "[OE. bargayn, bargany, OF. bargaigne, bargagne, prob. from a supposed LL. barcaneum, fr. barca a boat which carries merchandise to the shore; hence, to traffic to and fro, to carry on commerce in general. See Bark a vessel. ]"
+  pronunciation respelling="Bar′gain" language="en" script="Latn"
+  pronunciation respelling="Bar′gain" language="en" script="Latn"
+  pronunciation respelling="Bar′gain" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Bargain , n. [OE. bargayn, bargany, OF. bargaigne, bargagne, prob. from a supposed LL. barcaneum, fr. barca a boat which carries merchandise to the shore; hence, to traffic to and fro, to carry on commerce in general. See" {
+    
+    sense definition="An agreement between parties concerning the sale of property; or a contract by which one party binds himself to transfer the right to some property for a consideration, and the other party binds himself to receive the property and pay the consideration." {
+      
+      example sentence="A contract is a bargain that is legally binding." {
+        citation source="Wharton."
+      }
     }
-
+    
+    sense definition="An agreement or stipulation; mutual pledge." {
+      
+      example sentence="""
+And whon your honors mean to solemnize
+ The bargain of your faith.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A purchase; also ( when not qualified), a gainful transaction; an advantageous purchase; as, to buy a thing at a bargain." {
+    }
+    
+    sense definition="The thing stipulated or purchased; also, anything bought cheap." {
+      
+      example sentence="She was too fond of her most filthy bargain." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Bark" {
-    definition "An agreement between parties concerning the sale of property; or a contract by which one party binds himself to transfer the right to some property for a consideration, and the other party binds himself to receive the property and pay the consideration. A contract is a bargain that is legally binding. --Wharton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To make a bargain; to make a contract for the exchange of property or services; – followed by with and for; as, to bargain with a farmer for a cow." {
+      
+      example sentence="So worthless peasants bargain for their wives." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Bargain and sale" {
-    definition "a species of conveyance, by which the bargainor contracts to convey the lands to the bargainee, and becomes by such contract a trustee for and seized to the use of the bargainee. The statute then completes the purchase; i. e., the bargain vests the use, and the statute vests the possession. --Blackstone"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To transfer for a consideration; to barter; to trade; as, to bargain one horse for another." {
+    }
   }
-
-  phrase key="Into the bargain" {
-    definition "over and above what is stipulated; besides"
-  }
-
-  phrase key="To sell bargains" {
-    definition "to make saucy (usually indelicate) repartees. --Swift"
-  }
-
-  phrase key="To strike a bargain" {
-    definition "to reach or ratify an agreement. --Macaulay. Syn: Contract; stipulation; purchase; engagement. Bargain \\Bar\"gain\\, v. i. To make a bargain; to make a contract for the exchange of property or services; -- followed by with and for; as, to bargain with a farmer for a cow. So worthless peasants bargain for their wives. --Shak. Bargain \\Bar\"gain\\, v. t. [imp. & p. p. (?); p. pr. & vb. n. .] To transfer for a consideration; to barter; to trade; as, to bargain one horse for another"
-    example "A bargain was struck."
-  }
-
-  phrase key="To bargain away" {
-    definition "to dispose of in a bargain; -- usually with a sense of loss or disadvantage; as, to bargain away one's birthright. --G. Eliot"
-    example "The heir . . . had somehow bargained away the estate."
-  }
-
 }

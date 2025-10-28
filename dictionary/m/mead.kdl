@@ -1,14 +1,34 @@
 dictionary-entry headword="Mead" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. mede, AS. meodo; akin to D. mede, G. met, meth, OHG. metu, mitu, Icel. mj[\"o"
-
+  
+  etymology "[OE. mede, AS. meodo; akin to D. mede, G. met, meth, OHG. metu, mitu, Icel. mjöðr, Dan. miöd, Sw. mjöd, Russ. med’, Lith. midus, W. medd, Gr. μέθυ wine, Skr. madhu honey, a sweet drink, as adj., sweet. √270. Cf. Metheglin.]"
+  pronunciation respelling="(mēd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Mead , n. ?r, Dan. mi[\"o]d, Sw. mj[\"o]d, Russ. med', Lith. midus, W. medd, Gr. ? wine, Skr. madhu honey, a sweet drink, as adj., sweet. ?. Cf" {
+    
+    sense definition="A fermented drink made of water and honey with malt, yeast, etc.; metheglin; hydromel." {
     }
-
+    
+    sense definition="A drink composed of sirup of sarsaparilla or other flavoring extract, and water. It is sometimes charged with carbonic acid gas." {
+    }
   }
-
-  phrase key="Metheglin" {
-    definition "A fermented drink made of water and honey with malt, yeast, etc.; metheglin; hydromel. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A meadow." {
+      
+      example sentence="""
+A mede
+ All full of freshe flowers, white and reede.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+To fertile vales and dewy meads
+ My weary, wandering steps he leads.
+""" {
+        citation source="Addison."
+      }
+    }
   }
-
 }

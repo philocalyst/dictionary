@@ -1,20 +1,103 @@
 dictionary-entry headword="Pale" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Your isle, which stands"
-
-  part-of-speech pos="verb" {
-    sense definition="Pale , v. t. To inclose with pales, or as with pales; to encircle; to encompass; to fence off. ribbed and paled in With rocks unscalable and roaring waters. --Shak. Pale \\Pale\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Paled"
+  
+  etymology "[F. pâle, fr. pâlir to turn pale, L. pallere to be or look pale. Cf. Appall, Fallow, pall, intransitive verb, Pallid.]"
+  pronunciation respelling="(pāl)" language="en" script="Latn"
+  pronunciation respelling="(pāl′ẽr)" language="en" script="Latn"
+  pronunciation respelling="(pāld)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Wanting in color; not ruddy; dusky white; pallid; wan; as, a pale face; a pale red; a pale blue." {
+      
+      example sentence="Speechless he stood and pale." {
+        citation source="Milton."
+      }
+      
+      example sentence="They are not of complexion red or pale." {
+        citation source="T. Randolph."
+      }
     }
-
+    
+    sense definition="Not bright or brilliant; of a faint luster or hue; dim; as, the pale light of the moon." {
+      
+      example sentence="""
+The night, methinks, is but the daylight sick;
+ It looks a little paler.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Paling" {
-    definition "A pointed stake or slat, either driven into the ground, or fastened to a rail at the top and bottom, for fencing or inclosing; a picket. Deer creep through when a pale tumbles down. --Mortimer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Paleness; pallor." {
+    }
   }
-
-  phrase key="English pale" {
-    definition "Wanting in color; not ruddy; dusky white; pallid; wan; as, a pale face; a pale red; a pale blue. --Chaucer. Speechless he stood and pale. --Milton. They are not of complexion red or pale. --T. Randolph"
-    example "Pale as a forpined ghost."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To turn pale; to lose color or luster." {
+      
+      example sentence="Apt to pale at a trodden worm." {
+        citation source="Mrs. Browning."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make pale; to diminish the brightness of." {
+      
+      example sentence="""
+The glowworm shows the matin to be near,
+ And ’gins to pale his uneffectual fire.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pointed stake or slat, either driven into the ground, or fastened to a rail at the top and bottom, for fencing or inclosing; a picket." {
+      
+      example sentence="Deer creep through when a pale tumbles down." {
+        citation source="Mortimer."
+      }
+    }
+    
+    sense definition="That which incloses or fences in; a boundary; a limit; a fence; a palisade." {
+    }
+    
+    sense definition="A space or field having bounds or limits; a limited region or place; an inclosure; – often used figuratively." {
+    }
+    
+    sense definition="A stripe or band, as on a garment." {
+    }
+    
+    sense definition="One of the greater ordinaries, being a broad perpendicular stripe in an escutcheon, equally distant from the two edges, and occupying one third of it." {
+    }
+    
+    sense definition="A cheese scoop." {
+    }
+    
+    sense definition="A shore for bracing a timber before it is fastened." {
+      
+      label type="domain" value="Hist."
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To inclose with pales, or as with pales; to encircle; to encompass; to fence off." {
+      
+      example sentence="""
+[Your isle, which stands] ribbed and paled in
+ With rocks unscalable and roaring waters.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

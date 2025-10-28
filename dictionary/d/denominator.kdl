@@ -1,23 +1,21 @@
 dictionary-entry headword="Denominator" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*nom\"i*na`tor" region="General American"
-
-  etymology "Cf. F. d['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="One who, or that which, gives a name; origin or source of a name. This opinion that Aram . . . was the father and denomination of the Syrians in general. --Sir W. Raleigh" {
-    }
-
-    sense definition="That part of any expression under a fractional form which is situated below the horizontal line signifying division. Note: In this sense, the denominator is not necessarily a number, but may be any expression, either positive or negative, real or imaginary. --Davies & Peck (Math. Dict. )" {
-      label type="domain" value="Alg"
-    }
-
-  }
-
+  
+  etymology "[Cf. F. dénominateur.]"
+  pronunciation respelling="De-nom′i-naˊtor" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That number placed below the line in vulgar fractions which shows into how many parts the integer or unit is divided. Note: Thus, in 3/5, 5 is the denominator, showing that the integer is divided into five parts; and the numerator, 3, shows how many parts are taken" {
-      label type="domain" value="Arith"
+    
+    sense definition="One who, or that which, gives a name; origin or source of a name." {
+      
+      example sentence="This opinion that Aram . . . was the father and denomination of the Syrians in general." {
+        citation source="Sir W. Raleigh."
+      }
     }
-
+    
+    sense definition="That number placed below the line in common fractions which shows into how many parts the integer or unit is divided." {
+    }
+    
+    sense definition="That part of any expression under a fractional form which is situated below the horizontal line signifying division." {
+    }
   }
-
 }

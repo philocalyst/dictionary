@@ -1,13 +1,38 @@
 dictionary-entry headword="Lar" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L.]"
+  pronunciation respelling="(lär)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="(lär)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Lar , n. A species of gibbon (), found in Burmah. Called also . Lar \\Lar\\, n.; pl. , sometimes . [L.] A tutelary deity; a deceased ancestor regarded as a protector of the family. The domestic Lares were the tutelar deities of a house; household gods. Hence, Eng.: Hearth or dwelling house. Nor will she her dear Lar forget, Victorious by his benefit. --Lovelace. The Lars and Lemures moan with midnight plaint. --Milton. Looking backward in vain toward their Lares and lands. --Longfellow" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="Hylobates lar"
-      cross-reference type="related term" target="white-handed gibbon"
-      cross-reference type="related term" target="Lares"
-      cross-reference type="related term" target="Lars"
+    
+    sense definition="A tutelary deity; a deceased ancestor regarded as a protector of the family. The domestic Lares were the tutelar deities of a house; household gods." {
     }
-
+    
+    sense definition="Hearth or dwelling house." {
+      
+      example sentence="""
+Nor will she her dear Lar forget,
+ Victorious by his benefit.
+""" {
+        citation source="Lovelace."
+      }
+      
+      example sentence="The Lars and Lemures moan with midnight plaint." {
+        citation source="Milton."
+      }
+      
+      example sentence="Looking backward in vain toward their Lares and lands." {
+        citation source="Longfellow."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A species of gibbon (Hylobates lar), found in Burmah. Called also white-handed gibbon." {
+    }
+  }
 }

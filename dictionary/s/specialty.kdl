@@ -1,25 +1,33 @@
 dictionary-entry headword="Specialty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Spe\"cial*ty" region="General American"
-
-  etymology "F. sp['e"
-
+  
+  etymology "[F. spécialité. Cf. Speciality.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Spe′cial-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Particularity. Specialty of rule hath been neglected. --Shak" {
+    
+    sense definition="Particularity." {
+      
+      example sentence="Specialty of rule hath been neglected." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A particular or peculiar case." {
+    }
+    
+    sense definition="A contract or obligation under seal; a contract by deed; a writing, under seal, given as security for a debt particularly specified." {
+      
+      example sentence="Let specialties be therefore drawn between us." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="That for which a person is distinguished, in which he is specially versed, or which he makes an object of special attention; a speciality." {
+      
+      example sentence="Men of boundless knowledge, like Humbold, must have had once their specialty, their pet subject." {
+        citation source="C. Kingsley."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A particular or peculiar case. [Obs.]" {
-    }
-
-    sense definition="A contract or obligation under seal; a contract by deed; a writing, under seal, given as security for a debt particularly specified. --Chitty. --Bouvier. --Wharton . Let specialties be therefore drawn between us. --Shak" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="That for which a person is distinguished, in which he is specially versed, or which he makes an object of special attention; a speciality. Men of boundless knowledge, like Humbold, must have had once their specialty, their pet subject. --C. Kingsley" {
-    }
-
-  }
-
 }

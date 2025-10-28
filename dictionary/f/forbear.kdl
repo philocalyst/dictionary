@@ -1,21 +1,78 @@
 dictionary-entry headword="Forbear" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="For*bear\"" region="General American"
-
-  etymology "See {Fore}, and {Bear} to produce."
-
+  
+  etymology "[See Fore, and Bear to produce.]"
+  pronunciation respelling="(fŏr-bâr′)" language="en" script="Latn"
+  pronunciation respelling="(fŏr-bâr′)" language="en" script="Latn"
+  pronunciation respelling="For-bear′ " language="en" script="Latn"
+  pronunciation respelling="For-bear′ " language="en" script="Latn"
+  pronunciation respelling="For-bear′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Forbear , n. An ancestor; a forefather; -- usually in the plural. [Scot.] --Sir W. Scott. Forbear \\For*bear\"\\, v. i. [imp. (, [Obs.]); p. p. ; p. pr. & vb. n. .] [OE. forberen, AS. forberan; pref. for- + beran to bear. See" {
-      example "Your forbears of old."
-      cross-reference type="related term" target="Forbore"
-      cross-reference type="related term" target="Forbare"
-      cross-reference type="related term" target="Forborne"
-      cross-reference type="related term" target="Forbearing"
+    
+    sense definition="An ancestor; a forefather; – usually in the plural." {
     }
-
   }
-
-  phrase key="Bear" {
-    definition "To refrain from proceeding; to pause; to delay. Shall I go against Ramoth-gilead to battle, or shall I forbear? --1 Kinds xxii. 6"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To refrain from proceeding; to pause; to delay." {
+      
+      example sentence="Shall I go against Ramoth-gilead to battle, or shall I forbear?" {
+        citation source="1 Kings xxii. 6."
+      }
+    }
+    
+    sense definition="To refuse; to decline; to give no heed." {
+      
+      example sentence="Thou shalt speak my words unto them, whether they will hear, or whether they will forbear." {
+        citation source="Ezek. ii. 7."
+      }
+    }
+    
+    sense definition="To control one’s self when provoked." {
+      
+      example sentence="""
+The kindest and the happiest pair
+ Will find occasion to forbear.
+""" {
+        citation source="Cowper."
+      }
+      
+      example sentence="Both bear and forbear." {
+        citation source="Old Proverb."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To keep away from; to avoid; to abstain from; to give up; as, to forbear the use of a word of doubtful propriety." {
+      
+      example sentence="But let me that plunder forbear." {
+        citation source="Shenstone."
+      }
+      
+      example sentence="""
+The King
+ In open battle or the tilting field
+ Forbore his own advantage.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To treat with consideration or indulgence." {
+      
+      example sentence="Forbearing one another in love." {
+        citation source="Eph. iv. 2."
+      }
+    }
+    
+    sense definition="To cease from bearing." {
+      
+      example sentence="Whenas my womb her burden would forbear." {
+        citation source="Spenser."
+      }
+    }
+  }
 }

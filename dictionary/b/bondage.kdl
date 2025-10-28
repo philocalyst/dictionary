@@ -1,19 +1,29 @@
 dictionary-entry headword="Bondage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bond\"age" region="General American"
-
-  etymology "LL. bondagium. See {Bond}, a."
-
-  part-of-speech pos="noun" {
-    sense definition="The state of being bound; condition of being under restraint; restraint of personal liberty by compulsion; involuntary servitude; slavery; captivity. The King, when he designed you for my guard, Resolved he would not make my bondage hard. --Dryden" {
+  
+  etymology "[LL. bondagium. See Bond, adjective]"
+  pronunciation respelling="(-ā̍j)" language="en" script="Latn"
+  pronunciation respelling="Bond′age " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="The state of being bound; condition of being under restraint; restraint of personal liberty by compulsion; involuntary servitude; slavery; captivity." {
+      
+      example sentence="""
+The King, when he designed you for my guard,
+ Resolved he would not make my bondage hard.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Obligation; tie of duty. He must resolve by no means to be . . . brought under the bondage of onserving oaths. --South" {
+    
+    sense definition="Obligation; tie of duty." {
+      
+      example sentence="He must resolve by no means to be . . . brought under the bondage of observing oaths." {
+        citation source="South."
+      }
     }
-
-    sense definition="Villenage; tenure of land on condition of doing the meanest services for the owner. Syn: Thralldom; bond service; imprisonment" {
-      label type="domain" value="Old Eng. Law"
+    
+    sense definition="Villenage; tenure of land on condition of doing the meanest services for the owner." {
     }
-
   }
-
 }

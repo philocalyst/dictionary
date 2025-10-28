@@ -1,18 +1,34 @@
 dictionary-entry headword="Drown" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Drown , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Drowned"
+  
+  etymology "[OE. drunen, drounen, earlier drunknen, druncnien, AS. druncnian to be drowned, sink, become drunk, fr. druncen drunken. See Drunken, Drink.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be suffocated in water or other fluid; to perish in water." {
+      
+      example sentence="Methought, what pain it was to drown." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Drowning" {
-    definition "To overwhelm in water; to submerge; to inundate. --Dryden"
-    example "They drown the land."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To overwhelm in water; to submerge; to inundate." {
+    }
+    
+    sense definition="To deprive of life by immersion in water or other liquid." {
+    }
+    
+    sense definition="To overpower; to overcome; to extinguish; – said especially of sound." {
+      
+      example sentence="Most men being in sensual pleasures drowned." {
+        citation source="Sir J. Davies."
+      }
+      
+      example sentence="My private voice is drowned amid the senate." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="To drown up" {
-    definition "to swallow up. --Holland"
-  }
-
 }

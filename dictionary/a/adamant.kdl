@@ -1,14 +1,26 @@
 dictionary-entry headword="Adamant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad\"a*mant" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A stone imagined by some to be of impenetrable hardness; a name given to the diamond and other substances of extreme hardness; but in modern mineralogy it has no technical signification. It is now a rhetorical or poetical name for the embodiment of impenetrable hardness. Opposed the rocky orb Of tenfold adamant, his ample shield. --Milton" {
+  
+  etymology "[OE. adamaunt, adamant, diamond, magnet, OF. adamant, L. adamas, adamantis, the hardest metal, fr. Gr. ἀδάμας, -αντος; ἀ priv. + δαμᾶ,ν to tame, subdue. In OE., from confusion with L. adamare to love, be attached to, the word meant also magnet, as in OF. and LL. See Diamond, Tame.]"
+  pronunciation respelling="(ăd′ȧ-mănt)" language="en" script="Latn"
+  pronunciation respelling="Ad′a-mant " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A stone imagined by some to be of impenetrable hardness; a name given to the diamond and other substances of extreme hardness; but in modern mineralogy it has no technical signification. It is now a rhetorical or poetical name for the embodiment of impenetrable hardness." {
+      
+      example sentence="""
+Opposed the rocky orb
+ Of tenfold adamant, his ample shield.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Lodestone; magnet. [Obs.] --Bacon. As true to thee as steel to adamant. --Greene" {
-      example "A great adamant of acquaintance."
+    
+    sense definition="Lodestone; magnet." {
+      
+      example sentence="As true to thee as steel to adamant." {
+        citation source="Greene."
+      }
     }
-
   }
-
 }

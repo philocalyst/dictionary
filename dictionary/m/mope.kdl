@@ -1,14 +1,29 @@
 dictionary-entry headword="Mope" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Mope , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Moped"
+  
+  etymology "[Cf. D. moppen to pout, Prov. G. muffen to sulk.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be dull and spiritless; to spend time doing little; as, to mope around the house." {
+      
+      example sentence="""
+A sickly part of one true sense
+ Could not so mope.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Moping" {
-    definition "] To be dull and spiritless. --Milton. A sickly part of one true sense Could not so mope. --Shak. Mope \\Mope\\, v. t. To make spiritless and stupid. [Obs.] Mope \\Mope\\, n. A dull, spiritless person. --Burton"
-    example "Moping melancholy."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make spiritless and stupid." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A dull, spiritless person." {
+    }
+  }
 }

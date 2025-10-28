@@ -1,18 +1,30 @@
 dictionary-entry headword="Embrasure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Em*bra\"sure" region="General American"
-
-  etymology "See {Embrace}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A splay of a door or window. Apart, in the twilight gloom of a window's embrasure, Sat the lovers. --Longfellow" {
-      label type="domain" value="Arch"
+  
+  etymology "[See Embrace.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="(277)" language="en" script="Latn"
+  pronunciation respelling="Em-bra′sure " language="en" script="Latn"
+  pronunciation respelling="Em-bra′sure " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An embrace." {
     }
-
-    sense definition="An aperture with slant sides in a wall or parapet, through which cannon are pointed and discharged; a crenelle. See Illust. of" {
-      label type="domain" value="Fort"
-      cross-reference type="related term" target="Casemate"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A splay of a door or window." {
+      
+      example sentence="""
+Apart, in the twilight gloom of a window’s embrasure,
+ Sat the lovers.
+""" {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="An aperture with slant sides in a wall or parapet, through which cannon are pointed and discharged; a crenelle. See Illust. of Casemate." {
+    }
+  }
 }

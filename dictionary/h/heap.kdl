@@ -1,21 +1,58 @@
 dictionary-entry headword="Heap" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. heep, heap, heap, multitude, AS. he['a"
-
-  part-of-speech pos="adjective" {
-    sense definition="A crowd; a throng; a multitude or great number of persons. [Now Low or Humorous] The wisdom of a heap of learned men. --Chaucer. A heap of vassals and slaves. --Bacon. He had heaps of friends. --W.Black" {
+  
+  etymology "[OE. heep, heap, heap, multitude, AS. heáp; akin to OS. hōp, D. hoop, OHG. houf, hūfo, G. haufe, haufen, Sw. hop, Dan. hob, Icel. hōpr troop, flock, Russ. kupa heap, crowd, Lith. kaupas. Cf. Hope, in Forlorn hope.]"
+  pronunciation respelling="(hēp)" language="en" script="Latn"
+  pronunciation respelling="(hēpt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A crowd; a throng; a multitude or great number of persons." {
+      
+      example sentence="The wisdom of a heap of learned men." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="A heap of vassals and slaves." {
+        citation source="Bacon."
+      }
+      
+      example sentence="He had heaps of friends." {
+        citation source="W. Black."
+      }
     }
-
-    sense definition="A great number or large quantity of things not placed in a pile. [Now Low or Humorous] A vast heap, both of places of scripture and quotations. --Bp. Burnet. I have noticed a heap of things in my life. --R. L. Stevenson" {
+    
+    sense definition="A great number or large quantity of things not placed in a pile; as, a heap of trouble." {
+      
+      example sentence="A vast heap, both of places of scripture and quotations." {
+        citation source="Bp. Burnet."
+      }
+      
+      example sentence="I have noticed a heap of things in my life." {
+        citation source="R. L. Stevenson."
+      }
     }
-
-    sense definition="A pile or mass; a collection of things laid in a body, or thrown together so as to form an elevation; as, a heap of earth or stones. Huge heaps of slain around the body rise. --Dryden. Heap \\Heap\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Heaped"
+    
+    sense definition="A pile or mass; a collection of things laid in a body, or thrown together so as to form an elevation; as, a heap of earth or stones." {
+      
+      example sentence="Huge heaps of slain around the body rise." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Heaping" {
-    definition "To collect in great quantity; to amass; to lay up; to accumulate; -- usually with up; as, to heap up treasures. Though he heap up silver as the dust. --Job. xxvii"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To collect in great quantity; to amass; to lay up; to accumulate; – usually with up; as, to heap up treasures." {
+      
+      example sentence="Though he heap up silver as the dust." {
+        citation source="Job. xxvii. 16."
+      }
+    }
+    
+    sense definition="To throw or lay in a heap; to make a heap of; to pile; as, to heap stones; – often with up; as, to heap up earth; or with on; as, to heap on wood or coal." {
+    }
+    
+    sense definition="To form or round into a heap, as in measuring; to fill (a measure) more than even full." {
+    }
   }
-
 }

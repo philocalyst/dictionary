@@ -1,28 +1,45 @@
 dictionary-entry headword="Rein" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Reined} (r?nd); p. pr. & vb. n. {Reining}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To govern or direct with the reins; as, to rein a horse one way or another. He mounts and reins his horse. --Chapman" {
-    }
-
-  }
-
+  
+  etymology "[F. rêne, fr. (assumed) LL. retina, fr. L. retinere to hold back. See Retain.]"
+  pronunciation respelling="(r?n)" language="en" script="Latn"
+  pronunciation respelling="(r?nd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To restrain; to control; to check. Being once chafed, he can not Be reined again to temperance. --Shak" {
+    
+    sense definition="The strap of a bridle, fastened to the curb or snaffle on each side, by which the rider or driver governs the horse." {
+      
+      example sentence="This knight laid hold upon his reyne." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="Hence, an instrument or means of curbing, restraining, or governing; government; restraint." {
+    }
   }
-
-  phrase key="To rein in" {
-    definition "The strap of a bridle, fastened to the curb or snaffle on each side, by which the rider or driver governs the horse. This knight laid hold upon his reyne. --Chaucer"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To govern or direct with the reins; as, to rein a horse one way or another." {
+      
+      example sentence="He mounts and reins his horse." {
+        citation source="Chapman."
+      }
+    }
+    
+    sense definition="To restrain; to control; to check." {
+      
+      example sentence="""
+Being once chafed, he can not
+ Be reined again to temperance.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To give rein" {
-    definition "to give license to; to leave withouut restrain"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be guided by reins." {
+    }
   }
-
-  phrase key="To take the reins" {
-    definition "to take the guidance or government; to assume control"
-  }
-
 }

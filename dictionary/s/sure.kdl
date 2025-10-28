@@ -1,39 +1,71 @@
 dictionary-entry headword="Sure" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Surer}; superl. {Surest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Certainly knowing and believing; confident beyond doubt; implicity trusting; unquestioning; positive. We are sure that the judgment of God is according to truth against them which commit such things. --Rom. ii. 2. I'm sure care 's an enemy of life. --Shak" {
+  
+  etymology "[OE. sur, OF. seür, F. sûr, L. securus; se aside, without + cura care. See Secure, and cf. Assure, Insure, Sicker sure.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Certainly knowing and believing; confident beyond doubt; implicity trusting; unquestioning; positive." {
+      
+      example sentence="We are sure that the judgment of God is according to truth against them which commit such things." {
+        citation source="Rom. ii. 2."
+      }
+      
+      example sentence="I’m sure care 's an enemy of life." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Certain to find or retain; as, to be sure of game; to be sure of success; to be sure of life or health" {
+    
+    sense definition="Certain to find or retain; as, to be sure of game; to be sure of success; to be sure of life or health." {
     }
-
-    sense definition="Fit or worthy to be depended on; certain not to fail or disappoint expectation; unfailing; strong; permanent; enduring. --Keble. The Lord will certainly make my lord a sure house; because my lord fighteth the battles of the Lord. --1 Sam. xxv" {
-      example "His sure word."
+    
+    sense definition="Fit or worthy to be depended on; certain not to fail or disappoint expectation; unfailing; strong; permanent; enduring." {
+      
+      example sentence="The Lord will certainly make my lord a sure house; because my lord fighteth the battles of the Lord." {
+        citation source="1 Sam. xxv. 28."
+      }
+      
+      example sentence="The testimony of the Lord is sure." {
+        citation source="Ps. xix. 7."
+      }
+      
+      example sentence="Which put in good sure leather sacks." {
+        citation source="Chapman."
+      }
     }
-
-    sense definition="The testimony of the Lord is sure. --Ps. xix. 7. Which put in good sure leather sacks. --Chapman" {
+    
+    sense definition="Betrothed; engaged to marry." {
+      
+      example sentence="The king was sure to Dame Elizabeth Lucy, and her husband before God." {
+        citation source="Sir T. More."
+      }
+      
+      example sentence="I presume . . . that you had been sure as fast as faith could bind you, man and wife." {
+        citation source="Brome."
+      }
     }
-
-    sense definition="Free from danger; safe; secure. Fear not; the forest is not three leagues off; If we recover that we are sure enough. --Shak" {
+    
+    sense definition="Free from danger; safe; secure." {
+      
+      example sentence="""
+Fear not; the forest is not three leagues off;
+ If we recover that we are sure enough.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="She that's made sure to him she loves not well." {
+        citation source="Cotgrave."
+      }
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Betrothed; engaged to marry. [Obs.] The king was sure to Dame Elizabeth Lucy, and her husband before God. --Sir T. More. I presume . . . that you had been sure as fast as faith could bind you, man and wife. --Brome" {
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a sure manner; safely; certainly." {
+      
+      example sentence="'T is pleasant, sure, to see one's name in print." {
+        citation source="Byron."
+      }
     }
-
   }
-
-  phrase key="To be sure" {
-    definition "or , certainly; without doubt; as, Shall you do? To be sure I shall"
-  }
-
-  phrase key="To make sure" {
-    definition "To make certain; to secure so that there can be no failure of the purpose or object. --Addison. --Sir W. Temple. (b) To betroth. She that's made sure to him she loves not well. --Cotgrave. Syn: Certain; unfailing; infallible; safe; firm; permanent; steady; stable; strong; secure; indisputable; confident; positive"
-    example "Make Cato sure."
-    example "A peace can not fail, provided we make sure of Spain."
-  }
-
 }

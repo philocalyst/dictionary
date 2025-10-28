@@ -1,16 +1,46 @@
 dictionary-entry headword="Amuse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*muse\"" region="General American"
-
+  
+  etymology "[F. amuser to make stay, to detain, to amuse, à (L. ad) + OF. muser. See Muse, verb]"
+  pronunciation respelling="(ȧ-mūz′)" language="en" script="Latn"
+  pronunciation respelling="(ȧ-mūzd′)" language="en" script="Latn"
+  pronunciation respelling="A-muse′ " language="en" script="Latn"
+  pronunciation respelling="A-muse′" language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="Amuse (*m[=u]z\"), v. t. [imp. & p. p. ([.a]*m[=u]zd\"); p. pr. & vb. n. .] [F. amuser to make stay, to detain, to amuse, [`a] (L. ad) + OF. muser. See" {
-      cross-reference type="related term" target="Amused"
-      cross-reference type="related term" target="Amusing"
+    
+    sense definition="To occupy or engage the attention of; to lose in deep thought; to absorb; also, to distract; to bewilder." {
+      
+      example sentence="Camillus set upon the Gauls when they were amused in receiving their gold." {
+        citation source="Holland."
+      }
+      
+      example sentence="Being amused with grief, fear, and fright, he could not find the house." {
+        citation source="Fuller."
+      }
     }
-
+    
+    sense definition="To entertain or occupy in a pleasant manner; to stir with pleasing or mirthful emotions; to divert." {
+      
+      example sentence="A group of children amusing themselves with pushing stones from the top [of the cliff], and watching as they plunged into the lake." {
+        citation source="Gilpin."
+      }
+    }
+    
+    sense definition="To keep in expectation; to beguile; to delude." {
+      
+      example sentence="He amused his followers with idle promises." {
+        citation source="Johnson."
+      }
+      
+      example sentence="Whatever amuses serves to kill time, to lull the faculties, and to banish reflection. Whatever entertains usually awakens the understanding or gratifies the fancy. Whatever diverts is lively in its nature, and sometimes tumultuous in its effects." {
+        citation source="Crabb."
+      }
+    }
   }
-
-  phrase key="Muse" {
-    definition "To occupy or engage the attention of; to lose in deep thought; to absorb; also, to distract; to bewilder. Camillus set upon the Gauls when they were amused in receiving their gold. --Holland. Being amused with grief, fear, and fright, he could not find the house. --Fuller"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To muse; to mediate." {
+    }
   }
-
 }

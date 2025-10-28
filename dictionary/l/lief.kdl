@@ -1,18 +1,66 @@
 dictionary-entry headword="Lief" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. leef, lef, leof, AS. leíf; akin to OS. liof, OFries. liaf, D. lief, G. lieb, OHG. liob, Icel. lj�fr, Sw. ljuf, Goth. liubs, and E. love. √124. See Love, and cf. Believe, Leave, noun, Furlough, Libidinous.]"
+  pronunciation respelling="(lēf)" language="en" script="Latn"
+  pronunciation respelling="(lēf)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Lief (lf), n. Same as . Lief \\Lief\\ (l[=e]f), a. [Written also .] [OE. leef, lef, leof, AS. le['o]f; akin to OS. liof, OFries. liaf, D. lief, G. lieb, OHG. liob, Icel. lj[=u]fr, Sw. ljuf, Goth. liubs, and E. love. [root]124. See , and cf" {
-      cross-reference type="related term" target="Lif"
-      cross-reference type="related term" target="lieve"
-      cross-reference type="related term" target="Love"
-      cross-reference type="related term" target="Believe"
+    
+    sense definition="Same as Lif." {
     }
-
   }
-
-  phrase key="Leave" {
-    definition "Dear; beloved. --Chaucer. --Shak. As thou art lief and dear. --Tennyson"
-    example "My liefe mother."
-    example "My liefest liege."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Dear; beloved." {
+      
+      example sentence="As thou art lief and dear." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="Pleasing; agreeable; acceptable; preferable." {
+    }
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Willing; disposed." {
+      
+      example sentence="I am not lief to gab." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="He up arose, however lief or loth." {
+        citation source="Spenser."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A dear one; a sweetheart." {
+    }
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Gladly; willingly; freely; – now used only in the phrases, had as lief, and would as lief; as, I had, or would, as lief go as not." {
+      
+      example sentence="""
+All women liefest would
+ Be sovereign of man’s love.
+""" {
+        citation source="Gower."
+      }
+      
+      example sentence="I had as lief the town crier spoke my lines." {
+        citation source="Shak."
+      }
+      
+      example sentence="Far liefer by his dear hand had I die." {
+        citation source="Tennyson."
+      }
+    }
+  }
 }

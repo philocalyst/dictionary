@@ -1,13 +1,54 @@
 dictionary-entry headword="Swerve" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Swerve , v. t. To turn aside. --Gauden. Swerve \\Swerve\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Swerved"
+  
+  etymology "[OE. swerven, AS. sweorfan to wipe off, to file, to polish; akin to OFries. swerva to creep, D. zwerven to swerve, to rope, OS. swerban to wipe off, MHG. swerben to be whirled, OHG. swerban to wipe off, Icel. sverfa to file, Goth. swaírban (in comp.) to wipe, and perhaps to E. swarm. Cf. Swarm.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stray; to wander; to rope." {
+      
+      example sentence="""
+A maid thitherward did run,
+ To catch her sparrow which from her did swerve.
+""" {
+        citation source="Sir P. Sidney."
+      }
     }
-
+    
+    sense definition="To go out of a straight line; to deflect." {
+    }
+    
+    sense definition="To wander from any line prescribed, or from a rule or duty; to depart from what is established by law, duty, custom, or the like; to deviate." {
+      
+      example sentence="I swerve not from thy commandments." {
+        citation source="Bk. of Com. Prayer."
+      }
+      
+      example sentence="They swerve from the strict letter of the law." {
+        citation source="Clarendon."
+      }
+      
+      example sentence="Many who, through the contagion of evil example, swerve exceedingly from the rules of their holy religion." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="To bend; to incline." {
+    }
+    
+    sense definition="To climb or move upward by winding or turning." {
+      
+      example sentence="""
+The tree was high;
+ Yet nimbly up from bough to bough I swerved.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Swerving" {
-    definition "To stray; to wander; to rope. [Obs.] A maid thitherward did run, To catch her sparrow which from her did swerve. --Sir P. Sidney"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To turn aside." {
+    }
   }
-
 }

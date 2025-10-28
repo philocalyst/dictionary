@@ -1,17 +1,27 @@
 dictionary-entry headword="Navel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Na\"vel" region="General American"
-
+  
+  etymology "[AS. nafela, fr. nafu nave; akin to D. navel, G. nabel, OHG. nabolo, Icel. nafli, Dan. navle, Sw. nafle, L. umbilicus, Gr. ὀμφαλός, Skr. nābhīla. √260. See Nave hub, and cf. Omphalic, Nombril, Umbilical.]"
+  pronunciation respelling="(nā′v’l)" language="en" script="Latn"
+  pronunciation respelling="Na′vel " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Navel (n\"v'l), n. [AS. nafela, fr. nafu nave; akin to D. navel, G. nabel, OHG. nabolo, Icel. nafli, Dan. navle, Sw. nafle, L. umbilicus, Gr. 'omfalo`s, Skr. n[=a]bh[=i]la. [root]260. See hub, and cf" {
-      cross-reference type="related term" target="Nave"
-      cross-reference type="related term" target="Omphalic"
-      cross-reference type="related term" target="Nombril"
+    
+    sense definition="A mark or depression in the middle of the abdomen; the umbilicus; called also belly button in humans. See Umbilicus." {
     }
-
+    
+    sense definition="The central part or point of anything; the middle." {
+      
+      example sentence="""
+Within the navel of this hideous wood,
+ Immured in cypress shades, a sorcerer dwells.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="An eye on the under side of a carronade for securing it to a carriage." {
+      
+      label type="domain" value="Her."
+    }
   }
-
-  phrase key="Umbilical" {
-    definition "A mark or depression in the middle of the abdomen; the umbilicus. See"
-  }
-
 }

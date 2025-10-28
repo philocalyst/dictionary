@@ -1,13 +1,40 @@
 dictionary-entry headword="Meanly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mean\"ly" region="General American"
-
-  etymology "{Mean} middle."
-
+  
+  etymology "[Mean middle.]"
+  pronunciation respelling="Mean′ly" language="en" script="Latn"
+  pronunciation respelling="Mean′ly" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Meanly , adv. Moderately. [Obs.] A man meanly learned himself, but not meanly affectioned to set forward learning in others. --Ascham. Meanly \\Mean\"ly\\, adv. [From low.] In a mean manner; unworthily; basely; poorly; ungenerously. While the heaven-born child All meanly wrapt in the rude manger lies. --Milton. Would you meanly thus rely On power you know I must obey ? --Prior. We can not bear to have others think meanly of them [our kindred]. --I. Watts" {
-      cross-reference type="related term" target="Mean"
+    
+    sense definition="Moderately." {
+      
+      example sentence="A man meanly learned himself, but not meanly affectioned to set forward learning in others." {
+        citation source="Ascham."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a mean manner; unworthily; basely; poorly; ungenerously." {
+      
+      example sentence="""
+While the heaven-born child
+ All meanly wrapt in the rude manger lies.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Would you meanly thus rely
+ On power you know I must obey ?
+""" {
+        citation source="Prior."
+      }
+      
+      example sentence="We can not bear to have others think meanly of them [our kindred]." {
+        citation source="I. Watts."
+      }
+    }
+  }
 }

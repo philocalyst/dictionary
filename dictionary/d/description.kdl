@@ -1,19 +1,29 @@
 dictionary-entry headword="Description" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*scrip\"tion" region="General American"
-
-  etymology "F. description, L. descriptio. See {Describe}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of describing; a delineation by marks or signs" {
+  
+  etymology "[F. description, L. descriptio. See Describe.]"
+  pronunciation respelling="De-scrip′tion" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of describing; a delineation by marks or signs." {
     }
-
-    sense definition="A sketch or account of anything in words; a portraiture or representation in language; an enumeration of the essential qualities of a thing or species. Milton has descriptions of morning. --D. Webster" {
+    
+    sense definition="A sketch or account of anything in words; a portraiture or representation in language; an enumeration of the essential qualities of a thing or species." {
+      
+      example sentence="Milton has descriptions of morning." {
+        citation source="D. Webster."
+      }
     }
-
-    sense definition="A class to which a certain representation is applicable; kind; sort. A difference . . . between them and another description of public creditors. --A. Hamilton. The plates were all of the meanest description. --Macaulay. Syn: Account; definition; recital; relation; detail; narrative; narration; explanation; delineation; representation; kind; sort. See" {
-      cross-reference type="related term" target="Definition"
+    
+    sense definition="A class to which a certain representation is applicable; kind; sort." {
+      
+      example sentence="A difference . . . between them and another description of public creditors." {
+        citation source="A. Hamilton."
+      }
+      
+      example sentence="The plates were all of the meanest description." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
 }

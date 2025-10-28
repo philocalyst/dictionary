@@ -1,15 +1,27 @@
 dictionary-entry headword="Particulate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Par*tic\"u*late" region="General American"
-
-  etymology "See {Particle}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Having the form of a particle" {
+  
+  etymology "[See Particle.]"
+  pronunciation respelling="(pär-tĭk′ū̍-lāt)" language="en" script="Latn"
+  pronunciation respelling="(pär-tĭk′ū̍-lā̍t)" language="en" script="Latn"
+  pronunciation respelling="Par-tic′u-late " language="en" script="Latn"
+  pronunciation respelling="Par-tic′u-late " language="en" script="Latn"
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To particularize." {
     }
-
-    sense definition="Referring to, or produced by, particles, such as dust, minute germs, etc. [R.] The smallpox is a particulate disease. --Tyndall" {
-    }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Having the form of a particle." {
+    }
+    
+    sense definition="Referring to, or produced by, particles, such as dust, minute germs, etc." {
+      
+      example sentence="The smallpox is a particulate disease." {
+        citation source="Tyndall."
+      }
+    }
+  }
 }

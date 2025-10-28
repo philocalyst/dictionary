@@ -1,19 +1,48 @@
 dictionary-entry headword="Prelude" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pre*lude\"" region="General American"
-
-  etymology "imp. & p. p. {Preluded}; p. pr. & vb. n. {Preluding}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To introduce with a previous performance; to play or perform a prelude to; as, to prelude a concert with a lively air" {
+  
+  etymology "[F. prélude (cf. It. preludio, LL. praeludium), fr. L. prae before + ludus play. See Prelude, transitive verb]"
+  pronunciation respelling="Pre′lude" language="en" script="Latn"
+  pronunciation respelling="Pre-lude′" language="en" script="Latn"
+  pronunciation respelling="Pre-lude′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="An introductory performance, preceding and preparing for the principal matter; a preliminary part, movement, strain, etc.; especially (Mus.), a strain introducing the theme or chief subject; a movement introductory to a fugue, yet independent; – with recent composers often synonymous with overture." {
+      
+      example sentence="The last Georgic was a good prelude to the Aenis" {
+        citation source="Addison."
+      }
+      
+      example sentence="The cause is more than the prelude, the effect is more than the sequel, of the fact." {
+        citation source="Whewell."
+      }
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To serve as prelude to; to precede as introductory. [Music] preluding some great tragedy. --Longfellow Prelude \\Pre\"lude\\, n. [F. pr['e]lude (cf. It. preludio, LL. praeludium), fr. L. prae before + ludus play. See , v. t.] An introductory performance, preceding and preparing for the principal matter; a preliminary part, movement, strain, etc.; especially , a strain introducing the theme or chief subject; a movement introductory to a fugue, yet independent; -- with recent composers often synonymous with overture. The last Georgic was a good prelude to the [AE]nis --Addison. The cause is more than the prelude, the effect is more than the sequel, of the fact. --Whewell. Syn: Preface; introduction; preliminary; preamble; forerunner; harbinger; precursor" {
-      cross-reference type="related term" target="Prelude"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To play an introduction or prelude; to give a prefatory performance; to serve as prelude." {
+      
+      example sentence="The musicians preluded on their instruments." {
+        citation source="Sir. W. Scott."
+      }
+      
+      example sentence="We are preluding too largely, and must come at once to the point." {
+        citation source="Jeffrey."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To introduce with a previous performance; to play or perform a prelude to; as, to prelude a concert with a lively air." {
+    }
+    
+    sense definition="To serve as prelude to; to precede as introductory." {
+      
+      example sentence="[Music] preluding some great tragedy." {
+        citation source="Longfellow"
+      }
+    }
+  }
 }

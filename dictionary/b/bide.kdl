@@ -1,20 +1,36 @@
 dictionary-entry headword="Bide" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To encounter; to remain firm under (a hardship); to endure; to suffer; to undergo. Poor naked wretches, wheresoe'er you are, That bide the pelting of this pitiless storm. --Shak" {
+  
+  etymology "[OE. biden, AS. bīdan; akin to OHG. bītan, Goth. beidan, Icel. bī��; perh. orig., to wait with trust, and akin to bid. See Bid, transitive verb, and cf. Abide.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To dwell; to inhabit; to abide; to stay." {
+      
+      example sentence="""
+All knees to thee shall bow of them that bide
+ In heaven or earth, or under earth, in hell.
+""" {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To wait for; as, I bide my time. See . Bide \\Bide\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Abide"
-      cross-reference type="related term" target="Bided"
+    
+    sense definition="To remain; to continue or be permanent in a place or state; to continue to be." {
     }
-
   }
-
-  phrase key="Biding" {
-    definition "To dwell; to inhabit; to abide; to stay. All knees to thee shall bow of them that bide In heaven or earth, or under earth, in hell. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To encounter; to remain firm under (a hardship); to endure; to suffer; to undergo." {
+      
+      example sentence="""
+Poor naked wretches, wheresoe’er you are,
+ That bide the pelting of this pitiless storm.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To wait for; as, I bide my time. See Abide." {
+    }
   }
-
 }

@@ -1,15 +1,28 @@
 dictionary-entry headword="Brisk" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. W. brysg, fr. brys haste, Gael. briosg quick, lively, Ir. broisg a start, leap, jerk."
-
-  part-of-speech pos="noun" {
-    sense definition="Full of liveliness and activity; characterized by quickness of motion or action; lively; spirited; quick. Cheerily, boys; be brick awhile. --Shak. Brick toil alternating with ready ease. --Wordworth" {
+  
+  etymology "[Cf. W. brysg, fr. brys haste, Gael. briosg quick, lively, Ir. broisg a start, leap, jerk.]"
+  pronunciation respelling="(brĭsk)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Full of liveliness and activity; characterized by quickness of motion or action; lively; spirited; quick." {
+      
+      example sentence="Cheerily, boys; be brick awhile." {
+        citation source="Shak."
+      }
+      
+      example sentence="Brisk toil alternating with ready ease." {
+        citation source="Wordworth."
+      }
     }
-
-    sense definition="Full of spirit of life; effervesc?ng, as liquors; sparkling; as, brick cider. Syn: Active; lively; agile; alert; nimble; quick; sprightly; vivacious; gay; spirited; animated. Brisk \\Brisk\\, v. t. & i. [imp. & p. p. ; p. pr. & vb. n. .] To make or become lively; to enliven; to animate; to take, or cause to take, an erect or bold attitude; -- usually with up" {
-      cross-reference type="related term" target="Bricked"
-      cross-reference type="related term" target="Bricking"
+    
+    sense definition="Full of spirit of life; effervescing, as liquors; sparkling; as, brick cider." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make or become lively; to enliven; to animate; to take, or cause to take, an erect or bold attitude; – usually with up." {
+    }
+  }
 }

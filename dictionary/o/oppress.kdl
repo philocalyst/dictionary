@@ -1,27 +1,35 @@
 dictionary-entry headword="Oppress" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Op*press\"" region="General American"
-
-  etymology "imp. & p. p. {Oppressed}; p. pr. & vb. n. {Oppressing}."
-
-  part-of-speech pos="interjection" {
-    sense definition="To impose excessive burdens upon; to overload; hence, to treat with unjust rigor or with cruelty. --Wyclif. For thee, oppress[`e]d king, am I cast down. --Shak. Behold the kings of the earth; how they oppress Thy chosen ! --Milton" {
+  
+  etymology "[F. oppresser, LL. oppressare, fr. L. oppressus, p. p. of opprimere; ob (see Ob-) + premere to press. See Press.]"
+  pronunciation respelling="Op-press′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To impose excessive burdens upon; to overload; hence, to treat with unjust rigor or with cruelty." {
+      
+      example sentence="For thee, oppressèd king, am I cast down." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Behold the kings of the earth; how they oppress
+ Thy chosen!
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To ravish; to violate." {
+    }
+    
+    sense definition="To put down; to crush out; to suppress." {
+      
+      example sentence="The mutiny he there hastes to oppress." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To produce a sensation of weight in (some part of the body); as, my lungs are oppressed by the damp air; excess of food oppresses the stomach." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To ravish; to violate. [Obs.] --Chaucer" {
-    }
-
-    sense definition="To put down; to crush out; to suppress. [Obs.] The mutiny he there hastes to oppress. --Shak" {
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To produce a sensation of weight in (some part of the body); as, my lungs are oppressed by the damp air; excess of food oppresses the stomach" {
-    }
-
-  }
-
 }

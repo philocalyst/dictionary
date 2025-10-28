@@ -1,14 +1,38 @@
 dictionary-entry headword="Fantastic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fan*tas\"tic" region="General American"
-
+  
+  etymology "[F. fantastique, fr. Gr. ����������� able to represent, fr. ��������� to make visible. See Fancy.]"
+  pronunciation respelling="Fan-tas′tic" language="en" script="Latn"
+  pronunciation respelling="Fan-tas′tic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Fantastic , a. [F. fantastique, fr. Gr. ??????????? able to represent, fr. ????????? to make visible. See" {
+    
+    sense definition="Existing only in imagination; fanciful; imaginary; not real; chimerical." {
     }
-
+    
+    sense definition="Having the nature of a phantom; unreal." {
+    }
+    
+    sense definition="Indulging the vagaries of imagination; whimsical; full of absurd fancies; capricious; as, fantastic minds; a fantastic mistress." {
+    }
+    
+    sense definition="Resembling fantasies in irregularity, caprice, or eccentricity; irregular; oddly shaped; grotesque." {
+      
+      example sentence="""
+There at the foot of yonder nodding beech,
+ That wreathes its old fantastic roots so high.
+""" {
+        citation source="T. Gray."
+      }
+    }
   }
-
-  phrase key="Fancy" {
-    definition "Existing only in imagination; fanciful; imaginary; not real; chimerical"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A person given to fantastic dress, manners, etc.; an eccentric person; a fop." {
+      
+      example sentence="Our fantastics, who, having a fine watch, take all ocasions to draw it out to be seen." {
+        citation source="Fuller."
+      }
+    }
   }
-
 }

@@ -1,13 +1,21 @@
 dictionary-entry headword="Eglantine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Eg\"lan*tine" region="General American"
-
-  etymology "F. ['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="--Dr. Prior" {
-      example "In our early writers and in Gerarde and the herbalists, it was a shrub with white flowers."
+  
+  etymology "[F. églantine, fr. OF. aiglent brier, hip tree, fr. (assumed) LL. acuculentus, fr. a dim. of L. acus needle; cf. F. aiguille needle. Cf. Aglet.]"
+  pronunciation respelling="Eg′lan-tine" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A species of rose (Rosa Eglanteria), with fragrant foliage and flowers of various colors." {
     }
-
+    
+    sense definition="The sweetbrier (R. rubiginosa)." {
+      
+      example sentence="""
+Through the sweetbrier, or the vine,
+ Or the twisted eglantine.
+""" {
+        citation source="L’Allegro, 47."
+      }
+    }
   }
-
 }

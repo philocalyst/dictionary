@@ -1,18 +1,40 @@
 dictionary-entry headword="Various" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Va\"ri*ous" region="General American"
-
-  etymology "L. varius. Cf. {Vair}."
-
+  
+  etymology "[L. varius. Cf. Vair.]"
+  pronunciation respelling="Va′ri-ous" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Different; diverse; several; manifold; as, men of various names; various occupations; various colors. So many and so various laws are given. --Milton. A wit as various, gay, grave, sage, or wild. --Byron" {
+    
+    sense definition="Different; diverse; several; manifold; as, men of various names; various occupations; various colors." {
+      
+      example sentence="So many and so various laws are given." {
+        citation source="Milton."
+      }
+      
+      example sentence="A wit as various, gay, grave, sage, or wild." {
+        citation source="Byron."
+      }
     }
-
-    sense definition="Changeable; uncertain; inconstant; variable. A man so various, that he seemed to be Not one, but all mankind's epitome. --Dryden. The names of mixed modes . . . are very various. --Locke" {
+    
+    sense definition="Changeable; uncertain; inconstant; variable." {
+      
+      example sentence="""
+A man so various, that he seemed to be
+ Not one, but all mankind’s epitome.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="The names of mixed modes . . . are very various." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="Variegated; diversified; not monotonous. A happy rural seat of various view. --Milton" {
+    
+    sense definition="Variegated; diversified; not monotonous." {
+      
+      example sentence="A happy rural seat of various view." {
+        citation source="Milton."
+      }
     }
-
   }
-
 }

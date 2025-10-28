@@ -1,13 +1,69 @@
 dictionary-entry headword="Need" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Need , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Needed"
+  
+  etymology "[OE. need, neod, nede, AS. neád, nȳd; akin to D. nood, G. not, noth, Icel. nauðr, Sw. & Dan. nöd, Goth. nauþs.]"
+  pronunciation respelling="(nēd)" language="en" script="Latn"
+  pronunciation respelling="(nēd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A state that requires supply or relief; pressing occasion for something; necessity; urgent want." {
+      
+      example sentence="And the city had no need of the sun." {
+        citation source="Rev. xxi. 23."
+      }
+      
+      example sentence="I have no need to beg." {
+        citation source="Shak."
+      }
+      
+      example sentence="Be governed by your needs, not by your fancy." {
+        citation source="Jer. Taylor."
+      }
     }
-
+    
+    sense definition="Want of the means of subsistence; poverty; indigence; destitution." {
+      
+      example sentence="""
+Famine is in thy cheeks;
+ Need and oppression starveth in thine eyes.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="That which is needful; anything necessary to be done; (pl.) necessary things; business." {
+    }
+    
+    sense definition="Situation of need; peril; danger." {
+    }
   }
-
-  phrase key="Needing" {
-    definition "A state that requires supply or relief; pressing occasion for something; necessity; urgent want. And the city had no need of the sun. --Rev. xxi"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To be in want of; to have cause or occasion for; to lack; to require, as supply or relief." {
+      
+      example sentence="""
+Other creatures all day long
+ Rove idle, unemployed, and less need rest.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be wanted; to be necessary." {
+      
+      example sentence="When we have done it, we have done all that is in our power, and all that needs." {
+        citation source="Locke."
+      }
+    }
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Of necessity. See Needs." {
+    }
+  }
 }

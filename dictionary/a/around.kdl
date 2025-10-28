@@ -1,50 +1,34 @@
 dictionary-entry headword="Around" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*round\"" region="General American"
-
-  etymology "Pref. a- + round."
-
-  part-of-speech pos="adjective" {
-    sense definition="In a circle; circularly; on every side; round" {
-    }
-
-    sense definition="In a circuit; here and there within the surrounding space; all about; as, to travel around from town to town" {
-    }
-
-    sense definition="On all sides of; encircling; encompassing; so as to make the circuit of; about. A lambent flame arose, which gently spread Around his brows. --Dryden" {
-    }
-
-    sense definition="From one part to another of; at random through; about; on another side of; as, to travel around the country; a house standing around the corner. [Colloq. U. S.]" {
-    }
-
-  }
-
+  
+  etymology "[Pref. a- + round.]"
+  pronunciation respelling="A-round′" language="en" script="Latn"
+  pronunciation respelling="A-round′" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Near; in the neighborhood; as, this man was standing around when the fight took place. [Colloq. U. S.] Note: See , the shorter form, adv. & prep., which, in some of the meanings, is more commonly used. Around \\A*round\"\\, prep" {
-      cross-reference type="related term" target="Round"
+    
+    sense definition="In a circle; circularly; on every side; round." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Hem , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Hemmed"
+    
+    sense definition="In a circuit; here and there within the surrounding space; all about; as, to travel around from town to town." {
     }
-
+    
+    sense definition="Near; in the neighborhood; as, this man was standing around when the fight took place." {
+    }
   }
-
-  phrase key="Hemming" {
-    definition "To form a hem or border to; to fold and sew down the edge of. --Wordsworth"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="On all sides of; encircling; encompassing; so as to make the circuit of; about." {
+      
+      example sentence="""
+A lambent flame arose, which gently spread
+ Around his brows.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="From one part to another of; at random through; about; on another side of; as, to travel around the country; a house standing around the corner." {
+    }
   }
-
-  phrase key="To hem about" {
-    definition "or , to inclose and confine; to surround; to environ. --Fairfax. --Daniel"
-    example "With valiant squadrons round about to hem."
-    example "Hemmed in to be a spoil to tyranny."
-  }
-
-  phrase key="To hem out" {
-    definition "to shut out. --J. Webster"
-    example "You can not hem me out of London."
-  }
-
 }

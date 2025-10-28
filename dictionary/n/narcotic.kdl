@@ -1,14 +1,24 @@
 dictionary-entry headword="Narcotic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Nar*cot\"ic" region="General American"
-
-  etymology "F. narcotique, Gr. ??????????, fr. ??????? to benumb, na`rkh numbness, torpor."
-
+  
+  etymology "[F. narcotique, Gr. ναρκωτικός, fr. ναρκοῦν to benumb, νάρκη numbness, torpor.]"
+  pronunciation respelling="(när-kŏt′ĭk)" language="en" script="Latn"
+  pronunciation respelling="(när-kŏt′ĭk)" language="en" script="Latn"
+  pronunciation respelling="Nar-cot′ic " language="en" script="Latn"
+  pronunciation respelling="Nar-cot′ic " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Narcotic , a. Having the properties of a narcotic; operating as a narcotic. -- , n. Narcotic \\Nar*cot\"ic\\, n. A drug which, in medicinal doses, generally allays morbid susceptibility, relieves pain, and produces sleep; but which, in poisonous doses, produces stupor, coma, or convulsions, and, when given in sufficient quantity, causes death. The best examples are opium (with morphine), belladonna (with atropine), and conium. Nercotykes and opye (opium) of Thebes. --Chaucer" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Nar*cot\"ic*ness"
+    
+    sense definition="Having the properties of a narcotic; operating as a narcotic." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A drug which, in medicinal doses, generally allays morbid susceptibility, relieves pain, and produces sleep; but which, in poisonous doses, produces stupor, coma, or convulsions, and, when given in sufficient quantity, causes death. The best examples are opium (with morphine), belladonna (with atropine), and conium." {
+      
+      example sentence="Nercotykes and opye (opium) of Thebes." {
+        citation source="Chaucer."
+      }
+    }
+  }
 }

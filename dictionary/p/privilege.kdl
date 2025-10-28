@@ -1,37 +1,48 @@
 dictionary-entry headword="Privilege" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Priv\"i*lege" region="General American"
-
-  etymology "F. privil[`e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A peculiar benefit, advantage, or favor; a right or immunity not enjoyed by others or by all; special enjoyment of a good, or exemption from an evil or burden; a prerogative; advantage; franchise. He pleads the legal privilege of a Roman. --Kettlewell. The privilege birthright was a double portion. --Locke. A people inheriting privileges, franchises, and liberties. --Burke" {
-    }
-
-  }
-
+  
+  etymology "[F. privilège, L. privilegium an ordinance or law against or in favor of an individual; privus private + lex, legis, law. See Private, and Legal.]"
+  pronunciation respelling="Priv′i-lege" language="en" script="Latn"
+  pronunciation respelling="Priv′i-lege" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(Stockbroker's Cant) See , , , etc" {
-      cross-reference type="related term" target="Call"
-      cross-reference type="related term" target="Put"
-      cross-reference type="related term" target="Spread"
+    
+    sense definition="A peculiar benefit, advantage, or favor; a right or immunity not enjoyed by others or by all; special enjoyment of a good, or exemption from an evil or burden; a prerogative; advantage; franchise." {
+      
+      example sentence="He pleads the legal privilege of a Roman." {
+        citation source="Kettlewell."
+      }
+      
+      example sentence="The privilege birthright was a double portion." {
+        citation source="Locke."
+      }
+      
+      example sentence="A people inheriting privileges, franchises, and liberties." {
+        citation source="Burke."
+      }
     }
-
+    
+    sense definition="See Call, Put, Spread, etc." {
+      
+      label type="domain" value="Parliamentary practice"
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Breach of privilege" {
-    definition "See under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To grant some particular right or exemption to; to invest with a peculiar right or immunity; to authorize; as, to privilege representatives from arrest." {
+      
+      example sentence="To privilege dishonor in thy name." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To bring or put into a condition of privilege or exemption from evil or danger; to exempt; to deliver." {
+      
+      example sentence="He took this place for sanctuary, And it shall privilege him from your hands." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Question of privilege" {
-    definition "(Parliamentary practice), a question which concerns the security of a member of a legislative body in his special privileges as such"
-  }
-
-  phrase key="Water privilege" {
-    definition "the advantage of having machinery driven by a stream, or a place affording such advantage"
-  }
-
-  phrase key="Writ of privilege" {
-    definition "To grant some particular right or exemption to; to invest with a peculiar right or immunity; to authorize; as, to privilege representatives from arrest. To privilege dishonor in thy name. --Shak"
-  }
-
 }

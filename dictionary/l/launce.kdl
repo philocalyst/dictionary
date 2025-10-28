@@ -1,20 +1,26 @@
 dictionary-entry headword="Launce" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[It. lance, L. lanx, lancis, plate, scale of a balance. Cf. Balance.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Launce , n. A lance. Launce \\Launce\\, n. [It. lance, L. lanx, lancis, plate, scale of a balance. Cf. .] A balance. [Obs.] Fortune all in equal launce doth sway. --Spenser. Launce \\Launce\\, n. (Zo[\"o]l.) See , the fish" {
-      cross-reference type="related term" target="Balance"
-      cross-reference type="related term" target="Lant"
+    
+    sense definition="A lance." {
     }
-
-    sense definition="Lant , n. (Zo[\"o]l.) Any one of several species of small, slender, marine fishes of the genus . The common European species () and the American species () live on sandy shores, buried in the sand, and are caught in large quantities for bait. Called also , and" {
-      cross-reference type="related term" target="Ammedytes"
-      cross-reference type="related term" target="A. tobianus"
-      cross-reference type="related term" target="A. Americanus"
-      cross-reference type="related term" target="launce"
-      cross-reference type="related term" target="sand eel"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A balance." {
+      
+      example sentence="Fortune all in equal launce doth sway." {
+        citation source="Spenser."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="See Lant, the fish." {
+    }
+  }
 }

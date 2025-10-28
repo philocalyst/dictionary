@@ -1,14 +1,37 @@
 dictionary-entry headword="Woodland" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wood\"land" region="General American"
-
+  pronunciation respelling="Wood′land" language="en" script="Latn"
+  pronunciation respelling="Wood′land" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Woodland , n. Land covered with wood or trees; forest; land on which trees are suffered to grow, either for fuel or timber. Here hills and vales, the woodland and the plain, Here earth and water seem to strive again. --Pope. Woodlands and cultivated fields are harmoniously blended. --Bancroft. Woodland \\Wood\"land\\, a. Of or pertaining to woods or woodland; living in the forest; sylvan. She had a rustic, woodland air. --Wordsworth. Like summer breeze by woodland stream. --Keble" {
+    
+    sense definition="Land covered with wood or trees; forest; land on which trees are allowed to grow, either for fuel or timber." {
+      
+      example sentence="""
+Here hills and vales, the woodland and the plain,
+ Here earth and water seem to strive again.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="Woodlands and cultivated fields are harmoniously blended." {
+        citation source="Bancroft."
+      }
     }
-
   }
-
-  phrase key="Woodland caribou" {
-    definition "See under"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to woods or woodland; living in the forest; sylvan." {
+      
+      example sentence="She had a rustic, woodland air." {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="Like summer breeze by woodland stream." {
+        citation source="Keble."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
 }

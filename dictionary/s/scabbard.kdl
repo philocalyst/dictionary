@@ -1,21 +1,24 @@
 dictionary-entry headword="Scabbard" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Scab\"bard" region="General American"
-
-  etymology "OE. scaubert, scauberk, OF. escaubers, escauberz, pl., scabbards, probably of German or Scan. origin; cf. Icel. sk[=a"
-
+  
+  etymology "[OE. scaubert, scauberk, OF. escaubers, escauberz, pl., scabbards, probably of German or Scan. origin; cf. Icel. skālpr scabbard, and G. bergen to conceal. Cf. Hauberk.]"
+  pronunciation respelling="Scab′bard" language="en" script="Latn"
+  pronunciation respelling="Scab′bard" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Scabbard , n. lpr scabbard, and G. bergen to conceal. Cf. .] The case in which the blade of a sword, dagger, etc., is kept; a sheath. Nor in thy scabbard sheathe that famous blade. --Fairfax" {
-      cross-reference type="related term" target="Hauberk"
+    
+    sense definition="The case in which the blade of a sword, dagger, etc., is kept; a sheath." {
+      
+      example sentence="Nor in thy scabbard sheathe that famous blade." {
+        citation source="Fairfax."
+      }
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Scabbard fish" {
-    definition "a long, compressed, silver-colored t[ae]nioid fish (), found on the European coasts, and more abundantly about New Zealand, where it is called"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put in a scabbard." {
+    }
   }
-
-  phrase key="frostfish" {
-    definition "and considered an excellent food fish. Scabbard \\Scab\"bard\\, v. t. To put in a scabbard"
-  }
-
 }

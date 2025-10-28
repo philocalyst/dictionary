@@ -1,59 +1,58 @@
 dictionary-entry headword="Angel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="An\"gel" region="General American"
-
-  etymology "AS. [ae"
-
-  part-of-speech pos="adjective" {
-    sense definition="A messenger. [R.] The dear good angel of the Spring, The nightingale. --B. Jonson" {
-    }
-
-    sense definition="A spiritual, celestial being, superior to man in power and intelligence. In the Scriptures the angels appear as God's messengers. O, welcome, pure-eyed Faith, white-handed Hope, Thou hovering angel, girt with golden wings. --Milton" {
-    }
-
-    sense definition="One of a class of an evil spirit; as, the devil and his angels" {
-      example "fallen angels;"
-    }
-
-    sense definition="A minister or pastor of a church, as in the Seven Asiatic churches. [Archaic] Unto the angel of the church of Ephesus write. --Rev. ii. 1" {
-    }
-
-    sense definition="An appellation given to a person supposed to be of angelic goodness or loveliness; a darling. When pain and anguish wring the brow, A ministering angel thou. --Sir W. Scott" {
-    }
-
-    sense definition="An ancient gold coin of England, bearing the figure of the archangel Michael. It varied in value from 6s. 8d. to 10s. --Amer. Cyc. Note: Angel is sometimes used adjectively; as, angel grace; angel whiteness" {
-      label type="domain" value="Numis"
-    }
-
-  }
-
+  
+  etymology "[AS. ængel, engel, influenced by OF. angele, angle, F. ange. Both the AS. and the OF. words are from L. angelus, Gr. ἄγγελοσ messenger, a messenger of God, an angel.]"
+  pronunciation respelling="An′gel" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Attendant spirit; genius; demon. --Shak" {
+    
+    sense definition="A messenger." {
+      
+      example sentence="""
+The dear good angel of the Spring,
+ The nightingale.
+""" {
+        citation source="B. Jonson."
+      }
     }
-
+    
+    sense definition="A spiritual, celestial being, superior to man in power and intelligence. In the Scriptures the angels appear as God’s messengers." {
+      
+      example sentence="""
+O, welcome, pure-eyed Faith, white-handed Hope,
+ Thou hovering angel, girt with golden wings.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="One of a class of “fallen angels;” an evil spirit; as, the devil and his angels." {
+    }
+    
+    sense definition="A minister or pastor of a church, as in the Seven Asiatic churches." {
+      
+      example sentence="Unto the angel of the church of Ephesus write." {
+        citation source="Rev. ii. 1."
+      }
+    }
+    
+    sense definition="Attendant spirit; genius; demon." {
+    }
+    
+    sense definition="An appellation given to a person supposed to be of angelic goodness or loveliness; a darling." {
+      
+      example sentence="""
+When pain and anguish wring the brow,
+ A ministering angel thou.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="An ancient gold coin of England, bearing the figure of the archangel Michael. It varied in value from 6s. 8d. to 10s." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Angel bed" {
-    definition "a bed without posts"
-  }
-
-  phrase key="Angel fish" {
-    definition "A species of shark () from six to eight feet long, found on the coasts of Europe and North America. It takes its name from its pectoral fins, which are very large and extend horizontally like wings when spread. (b) One of several species of compressed, bright colored fishes warm seas, belonging to the family"
-  }
-
-  phrase key="Angel gold" {
-    definition "standard gold. --Fuller"
-  }
-
-  phrase key="Angel shark" {
-    definition "See"
-  }
-
-  phrase key="Angel shot" {
-    definition "a kind of chain shot"
-  }
-
-  phrase key="Angel water" {
-    definition "a perfumed liquid made at first chiefly from angelica; afterwards containing rose, myrtle, and orange-flower waters, with ambergris, etc"
-  }
-
 }

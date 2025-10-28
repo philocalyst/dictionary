@@ -1,16 +1,23 @@
 dictionary-entry headword="Faulty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fault\"y" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Containing faults, blemishes, or defects; imperfect; not fit for the use intended. Created once So goodly and erect, though faulty since. --Milton" {
-    }
-
-  }
-
+  pronunciation respelling="Fault′y" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Guilty of a fault, or of faults; hence, blamable; worthy of censure. --Shak. The king doth speak . . . as one which is faulty. --2 Sam. xiv. 13" {
+    
+    sense definition="Containing faults, blemishes, or defects; imperfect; not fit for the use intended." {
+      
+      example sentence="""
+Created once
+ So goodly and erect, though faulty since.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Guilty of a fault, or of faults; hence, blamable; worthy of censure." {
+      
+      example sentence="The king doth speak . . . as one which is faulty." {
+        citation source="2 Sam. xiv. 13."
+      }
+    }
   }
-
 }

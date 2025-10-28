@@ -1,13 +1,43 @@
 dictionary-entry headword="Soothe" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Soothe , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Soothed"
+  
+  etymology "[Originally, to assent to as true; OE. soðien to verify, AS. gesōðian to prove the truth of, to bear witness. See Sooth, adjective]"
+  pronunciation respelling="(soo͞th)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To assent to as true." {
     }
-
+    
+    sense definition="To assent to; to comply with; to gratify; to humor by compliance; to please with blandishments or soft words; to flatter." {
+      
+      example sentence="Good, my lord, soothe him, let him take the fellow." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+I’ve tried the force of every reason on him,
+ Soothed and caressed, been angry, soothed again.
+""" {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To assuage; to mollify; to calm; to comfort; as, to soothe a crying child; to soothe one's sorrows." {
+      
+      example sentence="""
+Music hath charms to soothe the savage breast,
+ To soften rocks, or bend a knotted oak.
+""" {
+        citation source="Congreve."
+      }
+      
+      example sentence="""
+Though the sound of Fame
+ May for a moment soothe, it can not slake
+ The fever of vain longing.
+""" {
+        citation source="Byron."
+      }
+    }
   }
-
-  phrase key="Soothing" {
-    definition "To assent to as true. [Obs.] --Testament of Love"
-  }
-
 }

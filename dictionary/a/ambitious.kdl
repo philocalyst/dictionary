@@ -1,24 +1,40 @@
 dictionary-entry headword="Ambitious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Am*bi\"tious" region="General American"
-
-  etymology "L. ambitiosus: cf. F. ambitieux. See {Ambition}."
-
-  part-of-speech pos="noun" {
-    sense definition="Possessing, or controlled by, ambition; greatly or inordinately desirous of power, honor, office, superiority, or distinction. Yet Brutus says he was ambitious, And Brutus is an honorable man. --Shak" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Strongly desirous; -- followed by of or the infinitive; as, ambitious to be or to do something. I was not ambitious of seeing this ceremony. --Evelyn. Studious of song, and yet ambitious not to sing in vain. --Cowper" {
-    }
-
-  }
-
+  
+  etymology "[L. ambitiosus: cf. F. ambitieux. See Ambition.]"
+  pronunciation respelling="Am-bi′tious" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Springing from, characterized by, or indicating, ambition; showy; aspiring; as, an ambitious style. A giant statue . . . Pushed by a wild and artless race, From off wide, ambitious base. --Collins" {
+    
+    sense definition="Possessing, or controlled by, ambition; greatly or inordinately desirous of power, honor, office, superiority, or distinction." {
+      
+      example sentence="""
+Yet Brutus says he was ambitious,
+ And Brutus is an honorable man.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Strongly desirous; – followed by of or the infinitive; as, ambitious to be or to do something." {
+      
+      example sentence="I was not ambitious of seeing this ceremony." {
+        citation source="Evelyn."
+      }
+      
+      example sentence="Studious of song, and yet ambitious not to sing in vain." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="Springing from, characterized by, or indicating, ambition; showy; aspiring; as, an ambitious style." {
+      
+      example sentence="""
+A giant statue . . . 
+ Pushed by a wild and artless race,
+ From off wide, ambitious base.
+""" {
+        citation source="Collins."
+      }
+    }
   }
-
 }

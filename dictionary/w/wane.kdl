@@ -1,24 +1,57 @@
 dictionary-entry headword="Wane" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="The decrease of the illuminated part of the moon to the eye of a spectator" {
+  
+  etymology "[OE. wanien, AS. wanian, wonian, from wan, won, deficient, wanting; akin to D. wan-, G. wahnsinn, insanity, OHG. wan, wana-, lacking, wan�n to lessen, Icel. vanr lacking, Goth. vans; cf. Gr. � bereaved, Skr. �na wanting, inferior. ����. Cf. Want lack, and Wanton.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be diminished; to decrease; – contrasted with wax, and especially applied to the illuminated part of the moon." {
+      
+      example sentence="""
+Like the moon, aye wax ye and wane.
+ Waning moons their settled periods keep.
+""" {
+        citation source="Addison."
+      }
     }
-
-    sense definition="An inequality in a board. [Prov. Eng.] --Halliwell. Wane \\Wane\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Waned"
+    
+    sense definition="To decline; to fail; to sink." {
+      
+      example sentence="You saw but sorrow in its waning form." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Land and trade ever will wax and wane together." {
+        citation source="Sir J. Child."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to decrease." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Decline; failure; diminution; decrease; declension. An age in which the church is in its wane. --South. Though the year be on the wane. --Keble" {
+    
+    sense definition="The decrease of the illuminated part of the moon to the eye of a spectator." {
     }
-
+    
+    sense definition="Decline; failure; diminution; decrease; declension." {
+      
+      example sentence="An age in which the church is in its wane." {
+        citation source="South."
+      }
+      
+      example sentence="Though the year be on the wane." {
+        citation source="Keble."
+      }
+    }
+    
+    sense definition="An inequality in a board." {
+    }
+    
+    sense definition="The natural curvature of a log or of the edge of a board sawed from a log." {
+    }
   }
-
-  phrase key="Waning" {
-    definition "To be diminished; to decrease; -- contrasted with , and especially applied to the illuminated part of the moon. Like the moon, aye wax ye and wane. Waning moons their settled periods keep. --Addison"
-  }
-
 }

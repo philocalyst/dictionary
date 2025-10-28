@@ -1,35 +1,51 @@
 dictionary-entry headword="Fallow" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fal\"low" region="General American"
-
-  etymology "AS. fealu, fealo, pale yellow or red; akin to D. vaal fallow, faded, OHG. falo, G. falb, fahl, Icel. f[\"o"
-
+  
+  etymology "[AS. fealu, fealo, pale yellow or red; akin to D. vaal fallow, faded, OHG. falo, G. falb, fahl, Icel. fölr, and prob. to Lith. palvas, OSlav. plavŭ white, L. pallidus pale, pallere to be pale, Gr. πολιόσ gray, Skr. palita. Cf. Pale, Favel, adjective, Favor.]"
+  pronunciation respelling="Fal′low" language="en" script="Latn"
+  pronunciation respelling="Fal′low" language="en" script="Latn"
+  pronunciation respelling="Fal′low" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Pale red or pale yellow; as, a fallow deer or greyhound. --Shak" {
+    
+    sense definition="Pale red or pale yellow; as, a fallow deer or greyhound." {
     }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="[Cf. , n.] Left untilled or unsowed after plowing; uncultivated; as, fallow ground" {
-      cross-reference type="related term" target="Fallow"
+    
+    sense definition="Left untilled or unsowed after plowing; uncultivated; as, fallow ground." {
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Fallow chat" {
-    definition "a small European bird, the wheatear (). See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Plowed land." {
+      
+      example sentence="Who . . . pricketh his blind horse over the fallows." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="Land that has lain a year or more untilled or unseeded; land plowed without being sowed for the season." {
+      
+      example sentence="The plowing of fallows is a benefit to land." {
+        citation source="Mortimer."
+      }
+    }
+    
+    sense definition="The plowing or tilling of land, without sowing it for a season; as, summer fallow, properly conducted, has ever been found a sure method of destroying weeds." {
+      
+      example sentence="Be a complete summer fallow, land is rendered tender and mellow. The fallow gives it a better tilth than can be given by a fallow crop." {
+        citation source="Sinclair."
+      }
+    }
   }
-
-  phrase key="Wheatear" {
-    definition "Plowed land. [Obs.] Who . . . pricketh his blind horse over the fallows. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To plow, harrow, and break up, as land, without seeding, for the purpose of destroying weeds and insects, and rendering it mellow; as, it is profitable to fallow cold, strong, clayey land." {
+    }
   }
-
-  phrase key="Fallow crop" {
-    definition "the crop taken from a green fallow"
-  }
-
-  phrase key="Green fallow" {
-    definition "fallow whereby land is rendered mellow and clean from weeds, by cultivating some green crop, as turnips, potatoes, etc"
-  }
-
 }

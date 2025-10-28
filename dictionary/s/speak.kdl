@@ -1,38 +1,122 @@
 dictionary-entry headword="Speak" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Speak , v. i. [imp. ; p. p" {
-      cross-reference type="related term" target="Spoke"
-      cross-reference type="related term" target="Spake"
+  
+  etymology "[OE. speken, AS. specan, sprecan; akin to OF.ries. spreka, D. spreken, OS. spreken, G. sprechen, OHG. sprehhan, and perhaps to Skr. sphūrj to crackle, to thunder. Cf. Spark of fire, Speech.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To utter words or articulate sounds, as human beings; to express thoughts by words; as, the organs may be so obstructed that a man may not be able to speak." {
+      
+      example sentence="Till at the last spake in this manner." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Speak, Lord; for thy servant heareth." {
+        citation source="1 Sam. iii. 9."
+      }
     }
-
+    
+    sense definition="To express opinions; to say; to talk; to converse." {
+      
+      example sentence="That fluid substance in a few minutes begins to set, as the tradesmen speak." {
+        citation source="Boyle."
+      }
+      
+      example sentence="An honest man, is able to speak for himself, when a knave is not." {
+        citation source="Shak."
+      }
+      
+      example sentence="During the century and a half which followed the Conquest, there is, to speak strictly, no English history." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="To utter a speech, discourse, or harangue; to adress a public assembly formally." {
+      
+      example sentence="Many of the nobility made themselves popular by speaking in Parliament against those things which were most grateful to his majesty." {
+        citation source="Clarendon."
+      }
+    }
+    
+    sense definition="To discourse; to make mention; to tell." {
+      
+      example sentence="Lycan speaks of a part of Caesar’s army that came to him from the Leman Lake." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To give sound; to sound." {
+      
+      example sentence="Make all our trumpets speak." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To convey sentiments, ideas, or intelligence as if by utterance; as, features that speak of self-will." {
+      
+      example sentence="Thine eye begins to speak." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Spoken" {
-    definition "(, Obs. or Colloq.); p. pr. & vb. n"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter with the mouth; to pronounce; to utter articulately, as human beings." {
+      
+      example sentence="They sat down with him upn ground seven days and seven nights, and none spake a word unto him." {
+        citation source="Job. ii. 13."
+      }
+    }
+    
+    sense definition="To utter in a word or words; to say; to tell; to declare orally; as, to speak the truth; to speak sense." {
+    }
+    
+    sense definition="To declare; to proclaim; to publish; to make known; to exhibit; to express in any way." {
+      
+      example sentence="""
+It is my father;s muste
+ To speak your deeds.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Speaking a still good morrow with her eyes." {
+        citation source="Tennyson."
+      }
+      
+      example sentence="""
+And for the heaven's wide circuit, let it speak
+ The maker's high magnificence.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Report speaks you a bonny monk." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To talk or converse in; to utter or pronounce, as in conversation; as, to speak Latin." {
+      
+      example sentence="And French she spake full fair and fetisely." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="To address; to accost; to speak to." {
+      
+      example sentence="[He will] thee in hope; he will speak thee fair." {
+        citation source="Ecclus. xiii. 6."
+      }
+      
+      example sentence="""
+each village senior paused to scan
+ And speak the lovely caravan.
+""" {
+        citation source="Emerson."
+      }
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Speaking" {
-    definition "To utter words or articulate sounds, as human beings; to express thoughts by words; as, the organs may be so obstructed that a man may not be able to speak. Till at the last spake in this manner. --Chaucer. Speak, Lord; for thy servant heareth. --1 Sam. iii"
-  }
-
-  phrase key="To speak of" {
-    definition "to take account of, to make mention of. --Robynson (More's Utopia)"
-  }
-
-  phrase key="To speak out" {
-    definition "to speak loudly and distinctly; also, to speak unreservedly"
-  }
-
-  phrase key="To speak well for" {
-    definition "to commend; to be favorable to"
-  }
-
-  phrase key="To speak with" {
-    definition "To utter with the mouth; to pronounce; to utter articulately, as human beings. They sat down with him upn ground seven days and seven nights, and none spake a word unto him. --Job. ii. 13"
-  }
-
-  phrase key="To speak a ship" {
-    definition "to hail and speak to her captain or commander"
-  }
-
 }

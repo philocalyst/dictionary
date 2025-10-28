@@ -1,118 +1,147 @@
 dictionary-entry headword="Reverse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In`den*ta\"tion" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="The act of indenting or state of being indented" {
-    }
-
-  }
-
+  
+  etymology "[OE. revers, OF. revers, L. reversus, p. p. of revertere. See Revert.]"
+  pronunciation respelling="(rē̍-vẽrs′)" language="en" script="Latn"
+  pronunciation respelling="(rē̍-vẽrst′)" language="en" script="Latn"
+  pronunciation respelling="Re-verse′" language="en" script="Latn"
+  pronunciation respelling="Re-verse′ " language="en" script="Latn"
+  pronunciation respelling="Re-verse′" language="en" script="Latn"
+  pronunciation respelling="Re-verse′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A notch or recess, in the margin or border of anything; as, the indentations of a leaf, of the coast, etc" {
+    
+    sense definition="Turned backward; having a contrary or opposite direction; hence; opposite or contrary in kind; as, the reverse order or method." {
     }
-
-    sense definition="A recess or sharp depression in any surface" {
+    
+    sense definition="Turned upside down; greatly disturbed." {
+      
+      example sentence="""
+He found the sea diverse
+ With many a windy storm reverse.
+""" {
+        citation source="Gower."
+      }
     }
-
-    sense definition="The act of beginning a line or series of lines at a little distance within the flush line of the column or page, as in the common way of beginning the first line of a paragraph. (b) The measure of the distance; as, an indentation of one em, or of two ems" {
-      label type="domain" value="Print"
+    
+    sense definition="Reversed; as, a reverse shell." {
+      
+      label type="domain" value="Surv."
+      
+      label type="domain" value="Railways"
+      
+      label type="domain" value="Mil."
+      
+      label type="domain" value="Math."
     }
-
-    sense definition="A defective point in an electric circuit due to a crossing of the parts of the conductor, or to contact with another conductor or the earth, or to a break in the circuit" {
-      label type="domain" value="Elec"
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That which appears or is presented when anything, as a lance, a line, a course of conduct, etc., is reverted or turned contrary to its natural direction." {
+      
+      example sentence="He did so with the reverse of the lance." {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="(Geol. & Mining) A dislocation caused by a slipping of rock masses along a plane of facture; also, the dislocated structure resulting from such slipping. Note: The surface along which the dislocated masses have moved is called the" {
+    
+    sense definition="That which is directly opposite or contrary to something else; a contrary; an opposite." {
+      
+      example sentence="And then mistook reverse of wrong for right." {
+        citation source="Pope."
+      }
+      
+      example sentence="To make everything the reverse of what they have seen, is quite as easy as to destroy." {
+        citation source="Burke."
+      }
     }
-
+    
+    sense definition="The act of reversing; complete change; reversal; hence, total change in circumstances or character; especially, a change from better to worse; misfortune; a check or defeat; as, the enemy met with a reverse." {
+      
+      example sentence="""
+The strange reverse of fate you see;
+ I pitied you, now you may pity me.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="By a reverse of fortune, Stephen becomes rich." {
+        citation source="Lamb."
+      }
+    }
+    
+    sense definition="The back side; as, the reverse of a drum or trench; the reverse of a medal or coin, that is, the side opposite to the obverse. See Obverse." {
+    }
+    
+    sense definition="A thrust in fencing made with a backward turn of the hand; a backhanded stroke." {
+    }
+    
+    sense definition="A turn or fold made in bandaging, by which the direction of the bandage is changed." {
+    }
   }
-
-  phrase key="Hanging" {
-    definition "That which appears or is presented when anything, as a lance, a line, a course of conduct, etc., is reverted or turned contrary to its natural direction. He did so with the reverse of the lance. --Sir W. Scott"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To turn back; to cause to face in a contrary direction; to cause to depart." {
+      
+      example sentence="""
+And that old dame said many an idle verse,
+ Out of her daughter’s heart fond fancies to reverse.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To cause to return; to recall." {
+      
+      example sentence="""
+And to his fresh remembrance did reverse
+ The ugly view of his deformed crimes.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To change totally; to alter to the opposite." {
+      
+      example sentence="Reverse the doom of death." {
+        citation source="Shak."
+      }
+      
+      example sentence="She reversed the conduct of the celebrated vicar of Bray." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To turn upside down; to invert." {
+      
+      example sentence="A pyramid reversed may stand upon his point if balanced by admirable skill." {
+        citation source="Sir W. Temple."
+      }
+    }
+    
+    sense definition="Hence, to overthrow; to subvert." {
+      
+      example sentence="These can divide, and these reverse, the state." {
+        citation source="Pope."
+      }
+      
+      example sentence="Custom . . . reverses even the distinctions of good and evil." {
+        citation source="Rogers."
+      }
+    }
+    
+    sense definition="To overthrow by a contrary decision; to make void; to under or annual for error; as, to reverse a judgment, sentence, or decree." {
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Reverse bearing" {
-    definition "the bearing of a back station as observed from the station next in advance"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To return; to revert." {
+    }
+    
+    sense definition="To become or be reversed." {
+    }
   }
-
-  phrase key="Reverse curve" {
-    definition "a curve like the letter S, formed of two curves bending in opposite directions"
-  }
-
-  phrase key="Reverse fire" {
-    definition "a fire in the rear"
-  }
-
-  phrase key="Reverse operation" {
-    definition "To turn back; to cause to face in a contrary direction; to cause to depart. And that old dame said many an idle verse, Out of her daughter's heart fond fancies to reverse. --Spenser"
-  }
-
-  phrase key="Reverse arms" {
-    definition "a position of a soldier in which the piece passes between the right elbow and the body at an angle of 45, and is held as in the illustration"
-  }
-
-  phrase key="To reverse an engine" {
-    definition "To return; to revert. --Spenser"
-  }
-
-  phrase key="fault plane" {
-    definition "When this plane is vertical, the fault is a"
-  }
-
-  phrase key="vertical fault" {
-    definition "when its inclination is such that the present relative position of the two masses could have been produced by the sliding down, along the fault plane, of the mass on its upper side, the fault is a"
-  }
-
-  phrase key="normal" {
-    definition "or , . When the fault plane is so inclined that the mass on its upper side has moved up relatively, the fault is then called a"
-  }
-
-  phrase key="reverse" {
-    definition "(or ), , or"
-  }
-
-  phrase key="fault" {
-    definition "If no vertical displacement has resulted, the fault is then called a"
-  }
-
-  phrase key="horizontal fault" {
-    definition "The linear extent of the dislocation measured on the fault plane and in the direction of movement is the"
-  }
-
-  phrase key="displacement" {
-    definition "the vertical displacement is the"
-  }
-
-  phrase key="throw" {
-    definition "the horizontal displacement is the"
-  }
-
-  phrase key="heave" {
-    definition "The direction of the line of intersection of the fault plane with a horizontal plane is the"
-  }
-
-  phrase key="trend" {
-    definition "of the fault. A fault is a"
-  }
-
-  phrase key="strike fault" {
-    definition "when its trend coincides approximately with the strike of associated strata (i.e., the line of intersection of the plane of the strata with a horizontal plane); it is a"
-  }
-
-  phrase key="dip fault" {
-    definition "when its trend is at right angles to the strike; an"
-  }
-
-  phrase key="oblique fault" {
-    definition "when its trend is oblique to the strike. Oblique faults and dip faults are sometimes called"
-  }
-
-  phrase key="cross faults" {
-    definition "A series of closely associated parallel faults are sometimes called"
-  }
-
-  phrase key="step faults" {
-    definition "and sometimes"
-  }
-
 }

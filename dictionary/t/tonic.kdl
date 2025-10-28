@@ -1,33 +1,37 @@
 dictionary-entry headword="Tonic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ton\"ic" region="General American"
-
-  etymology "Cf. F. tonique, NL. tonicum."
-
+  
+  etymology "[Cf. F. tonigue, Gr. �. See Tone.]"
+  pronunciation respelling="Ton′ic" language="en" script="Latn"
+  pronunciation respelling="Ton′ic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A tonic element or letter; a vowel or a diphthong" {
-      label type="domain" value="Phon"
+    
+    sense definition="Of or relating to tones or sounds; specifically (Phon.), applied to, or distingshing, a speech sound made with tone unmixed and undimmed by obstruction, such sounds, namely, the vowels and diphthongs, being so called by Dr. James Rush (1833) “ from their forming the purest and most plastic material of intonation.”" {
     }
-
-    sense definition="A medicine that increases the strength, and gives vigor of action to the system" {
-      label type="domain" value="Medicine"
+    
+    sense definition="Of or pertaining to tension; increasing tension; hence, increasing strength; as, tonic power." {
     }
-
+    
+    sense definition="Increasing strength, or the tone of the animal system; obviating the effects of debility, and restoring healthy functions." {
+    }
+    
+    sense definition="Characterized by continuous muscular contraction; as, tonic convulsions." {
+      
+      label type="domain" value="Med."
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="The key tone, or first tone of any scale" {
-      label type="domain" value="Music"
+    
+    sense definition="A tonic element or letter; a vowel or a diphthong." {
     }
-
+    
+    sense definition="The key tone, or first tone of any scale." {
+    }
+    
+    sense definition="A medicine that increases the strength, and gives vigor of action to the system." {
+      
+      label type="domain" value="Mus."
+    }
   }
-
-  phrase key="Tonic sol-fa" {
-    definition "Of or relating to tones or sounds; specifically , applied to, or distingshing, a speech sound made with tone unmixed and undimmed by obstruction, such sounds, namely, the vowels and diphthongs, being so called by Dr. James Rush (1833)"
-    example "from their forming the purest and most plastic material of intonation."
-  }
-
-  phrase key="Tonic spasm" {
-    definition "See the Note under"
-  }
-
 }

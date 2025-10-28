@@ -1,24 +1,36 @@
 dictionary-entry headword="Gleek" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Prob. fr. Icel. leika to play, play a trick on, with the prefix ge-; akin to AS. gel[=a"
-
-  part-of-speech pos="adjective" {
-    sense definition="A jest or scoff; a trick or deception. [Obs.] Where's the Bastard's braves, and Charles his gleeks ? --Shak" {
-    }
-
-    sense definition="[Cf. ] An enticing look or glance. [Obs.] A pretty gleek coming from Pallas' eye. --Beau. & Fl. Gleek \\Gleek\\, v. i. To make sport; to gibe; to sneer; to spend time idly. [Obs.] --Shak. Gleek \\Gleek\\, n. [OF. glic, G. gl[\"u]ck, fortune. See .]" {
-      cross-reference type="related term" target="Glicke"
-      cross-reference type="related term" target="Luck"
-    }
-
-    sense definition="A game at cards, once popular, played by three persons. [Obs.] --Pepys. Evelyn" {
-    }
-
-  }
-
+  
+  etymology "[Prob. fr. Icel. leika to play, play a trick on, with the prefix ge-; akin to AS. gelācan, Sw. leka to play, Dan. lege.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Three of the same cards held in the same hand; -- hence, three of anything. [Obs.]" {
+    
+    sense definition="A jest or scoff; a trick or deception." {
+      
+      example sentence="Where’s the Bastard's braves, and Charles his gleeks ?" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="An enticing look or glance." {
+      
+      example sentence="A pretty gleek coming from Pallas' eye." {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make sport; to gibe; to sneer; to spend time idly." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A game at cards, once popular, played by three persons." {
+    }
+    
+    sense definition="Three of the same cards held in the same hand; – hence, three of anything." {
+    }
+  }
 }

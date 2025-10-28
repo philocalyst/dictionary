@@ -1,21 +1,19 @@
 dictionary-entry headword="Thyme" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imac"
-
+  
+  etymology "[OE. tyme, L. thymum, Gr. θύμον, θύμος; cf. θύειν, to sacrifice, θύοσ a sacrifice, offering, incense: cf. F. thym; – perhaps so named because of its sweet smell. Cf. Fume, noun]"
+  pronunciation respelling="(tīm)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Thyme (tm), n. [OE. tyme, L. thymum, Gr. qy`mon, qy`mos; cf. qy`ein, to sacrifice, qy`os a sacrifice, offering, incense: cf. F. thym; -- perhaps so named because of its sweet smell. Cf. , n.] Any plant of the labiate genus . The garden thyme () is a warm, pungent aromatic, much used to give a relish to seasoning and soups. Ankle deep in moss and flowery thyme. --Cowper" {
-      cross-reference type="related term" target="Fume"
-      cross-reference type="related term" target="Thymus"
-      cross-reference type="related term" target="Thymus vulgaris"
+    
+    sense definition="Any plant of the labiate genus Thymus. The garden thyme (Thymus vulgaris) is a warm, pungent aromatic, much used to give a relish to seasoning and soups." {
+      
+      example sentence="Ankle deep in moss and flowery thyme." {
+        citation source="Cowper."
+      }
+      
+      example sentence="I know a bank where the wild thyme blows." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Cat thyme" {
-    definition "a labiate plant () of the Mediterranean religion. Cats are said to be fond of rolling on it. --J. Smith"
-  }
-
-  phrase key="Wild thyme" {
-    definition "common on banks and hillsides in Europe. I know a bank where the wild thyme blows. --Shak"
-  }
-
 }

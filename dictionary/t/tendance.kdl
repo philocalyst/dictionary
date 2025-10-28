@@ -1,15 +1,21 @@
 dictionary-entry headword="Tendance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tend\"ance" region="General American"
-
+  
+  etymology "[See Tend to attend, and cf. Attendance.]"
+  pronunciation respelling="Tend′ance" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Tendance , n. [See to attend, and cf" {
-      cross-reference type="related term" target="Tend"
+    
+    sense definition="The act of attending or waiting; attendance." {
+      
+      example sentence="""
+The breath
+ Of her sweet tendance hovering over him.
+""" {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="Persons in attendance; attendants." {
+    }
   }
-
-  phrase key="Attendance" {
-    definition "The act of attending or waiting; attendance. --Spenser. The breath Of her sweet tendance hovering over him. --Tennyson"
-  }
-
 }

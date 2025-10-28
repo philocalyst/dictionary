@@ -1,14 +1,15 @@
 dictionary-entry headword="Severalty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sev\"er*al*ty" region="General American"
-
+  pronunciation respelling="Sev′er-al-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Severalty , n. A state of separation from the rest, or from all others; a holding by individual right. Forests which had never been owned in severalty. --Bancroft" {
+    
+    sense definition="A state of separation from the rest, or from all others; a holding by individual right." {
+      
+      example sentence="Forests which had never been owned in severalty." {
+        citation source="Bancroft."
+      }
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Estate in severalty" {
-    definition "an estate which the tenant holds in his own right, without being joined in interest with any other person; -- distinguished from joint tenancy, coparcenary, and common. --Blackstone"
-  }
-
 }

@@ -1,20 +1,43 @@
 dictionary-entry headword="Tempest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tem\"pest" region="General American"
-
-  etymology "Cf. OF. tempester, F. temp[^e"
-
-  part-of-speech pos="adjective" {
-    sense definition="An extensive current of wind, rushing with great velocity and violence, and commonly attended with rain, hail, or snow; a furious storm. [We] caught in a fiery tempest, shall be hurled, Each on his rock transfixed. --Milton" {
+  
+  etymology "[OF. tempeste, F. tempête, (assumed) LL. tempesta, fr. L. tempestas a portion of time, a season, weather, storm, akin to tempus time. See Temporal of time.]"
+  pronunciation respelling="Tem′pest" language="en" script="Latn"
+  pronunciation respelling="Tem′pest" language="en" script="Latn"
+  pronunciation respelling="Tem′pest" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An extensive current of wind, rushing with great velocity and violence, and commonly attended with rain, hail, or snow; a furious storm." {
+      
+      example sentence="""
+[We] caught in a fiery tempest, shall be hurled,
+ Each on his rock transfixed.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Fig.: Any violent tumult or commotion; as, a political tempest; a tempest of war, or of the passions" {
+    
+    sense definition="Fig.: Any violent tumult or commotion; as, a political tempest; a tempest of war, or of the passions." {
     }
-
-    sense definition="A fashionable assembly; a drum. See the Note under , n., 4. [Archaic] --Smollett. Note: Tempest is sometimes used in the formation of self-explaining compounds; as, tempest-beaten, tempest-loving, tempest-tossed, tempest-winged, and the like. Syn: Storm; agitation; perturbation. See" {
-      cross-reference type="related term" target="Drum"
-      cross-reference type="related term" target="Storm"
-    }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To disturb as by a tempest." {
+      
+      example sentence="""
+Part huge of bulk
+ Wallowing unwieldy, enormous in their gait,
+ Tempest the ocean.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To storm." {
+    }
+  }
 }

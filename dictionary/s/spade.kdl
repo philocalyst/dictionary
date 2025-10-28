@@ -1,31 +1,38 @@
 dictionary-entry headword="Spade" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. sp[ae"
-
+  
+  etymology "[Cf. Spay, noun]"
+  pronunciation respelling="(spād)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Spade , n. d; spada; akin to D. spade, G. spaten, Icel. spa[eth]i, Dan. & Sw. spade, L. spatha a spatula, a broad two-edged sword, a spathe, Gr. spa`qh. Cf" {
+    
+    sense definition="A hart or stag three years old." {
     }
-
+    
+    sense definition="A castrated man or beast." {
+    }
   }
-
-  phrase key="Epaulet" {
-    definition "An implement for digging or cutting the ground, consisting usually of an oblong and nearly rectangular blade of iron, with a handle like that of a shovel. --Milton"
-    example "With spade and pickax armed."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An implement for digging or cutting the ground, consisting usually of an oblong and nearly rectangular blade of iron, with a handle like that of a shovel." {
+    }
+    
+    sense definition="One of that suit of cards each of which bears one or more figures resembling a spade." {
+      
+      example sentence="“Let spades be trumps!” she said." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A cutting instrument used in flensing a whale." {
+      
+      label type="domain" value="Mach."
+    }
   }
-
-  phrase key="Spade bayonet" {
-    definition "a bayonet with a broad blade which may be used digging; -- called also"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To dig with a spade; to pare off the sward of, as land, with a spade." {
+    }
   }
-
-  phrase key="Spade handle" {
-    definition "the forked end of a connecting rod in which a pin is held at both ends. See Illust. of , under . Spade \\Spade\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Spading" {
-    definition "(Zo[\"o]l.) A hart or stag three years old. [Written also"
-  }
-
-  phrase key="spaid" {
-    definition "A castrated man or beast"
-  }
-
 }

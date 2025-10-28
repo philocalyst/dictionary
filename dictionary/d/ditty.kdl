@@ -1,16 +1,34 @@
 dictionary-entry headword="Ditty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dit\"ty" region="General American"
-
-  etymology "OE. dite, OF. diti['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A saying or utterance; especially, one that is short and frequently repeated; a theme. O, too high ditty for my simple rhyme. --Spenser" {
+  
+  etymology "[OE. dite, OF. ditié, fr. L. dictatum, p. p. neut. of dictare to say often, dictate, compose. See Dictate, transitive verb]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Dit′ty" language="en" script="Latn"
+  pronunciation respelling="Dit′ty" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A saying or utterance; especially, one that is short and frequently repeated; a theme." {
+      
+      example sentence="O, too high ditty for my simple rhyme." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="A song; a lay; a little poem intended to be sung. --Milton. And to the warbling lute soft ditties sing. --Sandys. Ditty \\Dit\"ty\\, v. i. To sing; to warble a little tune. Beasts fain would sing; birds ditty to their notes. --Herbert" {
-      example "Religious, martial, or civil ditties."
+    
+    sense definition="A song; a lay; a little poem intended to be sung." {
+      
+      example sentence="And to the warbling lute soft ditties sing." {
+        citation source="Sandys."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sing; to warble a little tune." {
+      
+      example sentence="Beasts fain would sing; birds ditty to their notes." {
+        citation source="Herbert."
+      }
+    }
+  }
 }

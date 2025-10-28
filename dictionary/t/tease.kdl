@@ -1,18 +1,44 @@
 dictionary-entry headword="Tease" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Tease , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Teased"
+  
+  etymology "[AS. t�san to pluck, tease; akin to OD. teesen, MHG. zeisen, Dan. tæse, tæsse. √58. Cf. Touse.]"
+  pronunciation respelling="(tēz)" language="en" script="Latn"
+  pronunciation respelling="(tēzd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To comb or card, as wool or flax." {
     }
-
+    
+    sense definition="To stratch, as cloth, for the purpose of raising a nap; teasel." {
+    }
+    
+    sense definition="To tear or separate into minute shreds, as with needles or similar instruments." {
+    }
+    
+    sense definition="To vex with importunity or impertinence; to harass, annoy, disturb, or irritate by petty requests, or by jests and raillery; to plague." {
+      
+      example sentence="He . . . suffered them to tease him into acts directly opposed to his strongest inclinations." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="""
+Not by the force of carnal reason,
+ But indefatigable teasing.
+""" {
+        citation source="Hudibras."
+      }
+      
+      example sentence="In disappointments, where the affections have been strongly placed, and the expectations sanguine, particularly where the agency of others is concerned, sorrow may degenerate into vexation and chagrin." {
+        citation source="Cogan."
+      }
+      
+      label type="domain" value="Joinery"
+    }
   }
-
-  phrase key="Teasing" {
-    definition "To comb or card, as wool or flax. --Wordsworth"
-    example "Teasing matted wool."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who teases or plagues." {
+    }
   }
-
-  phrase key="Tease tenon" {
-    definition "a long tenon at the top of a post to receive two beams crossing each other one above the other. Tease \\Tease\\, n. One who teases or plagues"
-  }
-
 }

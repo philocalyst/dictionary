@@ -1,15 +1,45 @@
 dictionary-entry headword="Renown" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*nown\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Renown (r?-noun\"), n. [F. renom. See , and cf" {
-      cross-reference type="related term" target="Noun"
+  
+  etymology "[F. renom. See Noun, and cf. Renown, verb]"
+  pronunciation respelling="(r?-noun′)" language="en" script="Latn"
+  pronunciation respelling="(r?-noun′)" language="en" script="Latn"
+  pronunciation respelling="Re-nown′ " language="en" script="Latn"
+  pronunciation respelling="Re-nown′ " language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="The state of being much known and talked of; exalted reputation derived from the extensive praise of great achievements or accomplishments; fame; celebrity; – always in a good sense." {
+      
+      example sentence="""
+Nor envy we
+ Thy great renown, nor grudge thy victory.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Report of nobleness or exploits; praise." {
+      
+      example sentence="""
+This famous duke of Milan,
+ Of whom so often I have heard renown.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Renown" {
-    definition "The state of being much known and talked of; exalted reputation derived from the extensive praise of great achievements or accomplishments; fame; celebrity; -- always in a good sense. Nor envy we Thy great renown, nor grudge thy victory. --Dryden"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make famous; to give renown to." {
+      
+      example sentence="For joy to hear me so renown his son." {
+        citation source="Chapman."
+      }
+      
+      example sentence="The bard whom pilfered pastorals renown." {
+        citation source="Pope."
+      }
+    }
   }
-
 }

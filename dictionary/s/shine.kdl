@@ -1,31 +1,90 @@
 dictionary-entry headword="Shine" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Shone} (? or ?; 277) (archaic {Shined}); p. pr. & vb. n. {Shining}."
-
+  
+  etymology "[OE. shinen, schinen, AS. scīnan; akin to D. schijnen, OFries. skīna, OS. & OHG. scīnan, G. scheinen, Icel. skīna, Sw. skina, Dan. skinne, Goth. skeinan, and perh. to Gr. ��� shadow. √157. Cf. Sheer pure, and Shimmer.]"
+  pronunciation respelling="(� or �; 277)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To emit rays of light; to give light; to beam with steady radiance; to exhibit brightness or splendor; as, the sun shines by day; the moon shines by night." {
+      
+      example sentence="Hyperion’s quickening fire doth shine." {
+        citation source="Shak."
+      }
+      
+      example sentence="God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Cghrist." {
+        citation source="2 Cor. iv. 6."
+      }
+      
+      example sentence="Let thine eyes shine forth in their full luster." {
+        citation source="Denham."
+      }
+    }
+    
+    sense definition="To be bright by reflection of light; to gleam; to be glossy; as, to shine like polished silver." {
+    }
+    
+    sense definition="To be effulgent in splendor or beauty." {
+      
+      example sentence="Once brightest shined this child of heat and air." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To be eminent, conspicuous, or distinguished; to exhibit brilliant intellectual powers; as, to shine in courts; to shine in conversation." {
+      
+      example sentence="Few are qualified to shine in company; but it in most men's power to be agreeable." {
+        citation source="Swift."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to shine, as a light." {
+      
+      example sentence="He [God] doth not rain wealth, nor shine honor and virtues, upon men equally." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To make bright; to cause to shine by reflected light; as, in hunting, to shine the eyes of a deer at night by throwing a light on them." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To emit rays of light; to give light; to beam with steady radiance; to exhibit brightness or splendor; as, the sun shines by day; the moon shines by night. Hyperion's quickening fire doth shine. --Shak. God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Cghrist. --2 Cor. iv" {
+    
+    sense definition="The quality or state of shining; brightness; luster, gloss; polish; sheen." {
+      
+      example sentence="Now sits not girt with taper's holy shine." {
+        citation source="Milton."
+      }
+      
+      example sentence="Fair opening to some court's propitious shine." {
+        citation source="Pope."
+      }
+      
+      example sentence="The distant shine of the celestial city." {
+        citation source="Hawthorne."
+      }
     }
-
-    sense definition="Let thine eyes shine forth in their full luster. --Denham" {
+    
+    sense definition="Sunshine; fair weather." {
+      
+      example sentence="Be it fair or foul, or rain or shine." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To be bright by reflection of light; to gleam; to be glossy; as, to shine like polished silver" {
+    
+    sense definition="A liking for a person; a fancy." {
     }
-
-    sense definition="To be effulgent in splendor or beauty. --Spenser. Once brightest shined this child of heat and air. --Pope" {
-      example "So proud she shined in her princely state."
+    
+    sense definition="Caper; antic; row." {
     }
-
-    sense definition="To be eminent, conspicuous, or distinguished; to exhibit brilliant intellectual powers; as, to shine in courts; to shine in conversation. Few are qualified to shine in company; but it in most men's power to be agreeable. --Swift" {
-    }
-
   }
-
-  phrase key="To make" {
-    definition "The quality or state of shining; brightness; luster, gloss; polish; sheen. Now sits not girt with taper's holy shine. --Milton. Fair opening to some court's propitious shine. --Pope. The distant shine of the celestial city. --Hawthorne"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Shining; sheen." {
+    }
   }
-
-  phrase key="To cut up shines" {
-    definition "To cause to shine, as a light. [Obs.] He [God] doth not rain wealth, nor shine honor and virtues, upon men equally. --Bacon"
-  }
-
 }

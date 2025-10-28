@@ -1,19 +1,39 @@
 dictionary-entry headword="Providence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Prov\"i*dence" region="General American"
-
-  etymology "L. providentia: cf. F. providence. See {Provident}, and cf. {Prudence}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of providing or preparing for future use or application; a making ready; preparation. Providence for war is the best prevention of it. --Bacon" {
+  
+  etymology "[L. providentia: cf. F. providence. See Provident, and cf. Prudence.]"
+  pronunciation respelling="Prov′i-dence" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of providing or preparing for future use or application; a making ready; preparation." {
+      
+      example sentence="Providence for war is the best prevention of it." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Foresight; care; especially, the foresight and care which God manifests for his creatures; hence, God himself, regarded as exercising a constant wise prescience. The world was all before them, where to choose Their place of rest, and Providence their guide. --Milton" {
+    
+    sense definition="Foresight; care; especially, the foresight and care which God manifests for his creatures; hence, God himself, regarded as exercising a constant wise prescience." {
+      
+      example sentence="""
+The world was all before them, where to choose
+ Their place of rest, and Providence their guide.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A manifestation of the care and superintendence which God exercises over his creatures; an event ordained by divine direction. He that hath a numerous family, and many to provide for, needs a greater providence of God. --Jer. Taylor" {
-      label type="domain" value="Theol"
+    
+    sense definition="A manifestation of the care and superintendence which God exercises over his creatures; an event ordained by divine direction." {
+      
+      example sentence="He that hath a numerous family, and many to provide for, needs a greater providence of God." {
+        citation source="Jer. Taylor."
+      }
     }
-
+    
+    sense definition="Prudence in the management of one’s concerns; economy; frugality." {
+      
+      example sentence="It is a high point of providence in a prince to cast an eye rather upon actions than persons." {
+        citation source="Quarles."
+      }
+    }
   }
-
 }

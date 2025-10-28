@@ -1,25 +1,35 @@
 dictionary-entry headword="Imputation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im`pu*ta\"tion" region="General American"
-
-  etymology "L. imputatio an account, a charge: cf. F. imputation."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of imputing or charging; attribution; ascription; also, anything imputed or charged. Shylock. Antonio is a good man. Bassanio. Have you heard any imputation to the contrary? --Shak. If I had a suit to Master Shallow, I would humor his men with the imputation of being near their master. --Shak" {
+  
+  etymology "[L. imputatio an account, a charge: cf. F. imputation.]"
+  pronunciation respelling="Imˊpu-ta′tion" language="en" script="Latn"
+  
+  part-of-speech pos="unknown" {
+    
+    sense definition="The act of imputing or charging; attribution; ascription; also, anything imputed or charged." {
+      
+      example sentence="""
+Shylock. Antonio is a good man.
+ Bassanio. Have you heard any imputation to the contrary?
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="If I had a suit to Master Shallow, I would humor his men with the imputation of being near their master." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A setting of something to the account of; the attribution of personal guilt or personal righteousness of another; as, the imputation of the sin of Adam, or the righteousness of Christ" {
-      label type="domain" value="Theol"
+    
+    sense definition="Charge or attribution of evil; censure; reproach; insinuation." {
+      
+      example sentence="Let us be careful to guard ourselves against these groundless imputation of our enemies." {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="A setting of something to the account of; the attribution of personal guilt or personal righteousness of another; as, the imputation of the sin of Adam, or the righteousness of Christ." {
+    }
+    
+    sense definition="Opinion; intimation; hint." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Charge or attribution of evil; censure; reproach; insinuation. Let us be careful to guard ourselves against these groundless imputation of our enemies. --Addison" {
-    }
-
-    sense definition="Opinion; intimation; hint" {
-    }
-
-  }
-
 }

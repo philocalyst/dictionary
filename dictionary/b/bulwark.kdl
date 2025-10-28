@@ -1,17 +1,35 @@
 dictionary-entry headword="Bulwark" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bul\"wark" region="General American"
-
-  etymology "Akin to D. bolwerk, G. bollwerk, Sw. bolwerk, Dan. bolv[\"a"
-
+  
+  etymology "[Akin to D. bolwerk, G. bollwerk, Sw. bolwerk, Dan. bolvärk, bulvärk, rampart; akin to G. bohle plank, and werk work, defense. See Bole stem, and Work, noun, and cf. Boulevard.]"
+  pronunciation respelling="Bul′wark" language="en" script="Latn"
+  pronunciation respelling="Bul′wark" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Bulwark , n. rk, bulv[\"a]rk, rampart; akin to G. bohle plank, and werk work, defense. See stem, and" {
-      cross-reference type="related term" target="Bole"
+    
+    sense definition="A rampart; a fortification; a bastion or outwork." {
     }
-
+    
+    sense definition="That which secures against an enemy, or defends from attack; any means of defense or protection." {
+      
+      example sentence="The royal navy of England hath ever been its greatest defense, . . . the floating bulwark of our island." {
+        citation source="Blackstone."
+      }
+    }
+    
+    sense definition="The sides of a ship above the upper deck, usually a fencelike structure around the deck." {
+    }
   }
-
-  phrase key="Work" {
-    definition "A rampart; a fortification; a bastion or outwork"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fortify with, or as with, a rampart or wall; to secure by fortification; to protect." {
+      
+      example sentence="""
+Of some proud city, bulwarked round and armed
+ With rising towers.
+""" {
+        citation source="Glover."
+      }
+    }
   }
-
 }

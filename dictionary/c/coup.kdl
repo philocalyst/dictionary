@@ -1,31 +1,48 @@
 dictionary-entry headword="Coup" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A single roll of the wheel at roulette, or a deal at rouge et noir. [Cant]" {
+  
+  etymology "[F., fr.L. colaphus a cuff, Gr. κόλαφος.]"
+  pronunciation respelling="(koo͞)" language="en" script="Latn"
+  pronunciation respelling="(koo͞ˊ de grȧs′)" language="en" script="Latn"
+  pronunciation respelling="(koo͞ˊ de măN′)" language="en" script="Latn"
+  pronunciation respelling="(kōˊ de sō̍-lā̍l or -lā̍′y’)" language="en" script="Latn"
+  pronunciation respelling="(koo͞′ dā̍-tä′)" language="en" script="Latn"
+  pronunciation respelling="(koo͞ˊ dẽl′)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sudden stroke delivered with promptness and force; – used also in various ways to convey the idea of an unexpected, clever, and successful tactic or stratagem." {
     }
-
-    sense definition="Among some tribes of North American Indians, the act of striking or touching an enemy in warfare with the hand or at close quarters, as with a short stick, in such a manner as by custom to entitle the doer to count the deed an act of bravery; hence, any of various other deeds recognized by custom as acts of bravery or honor. While the coup was primarily, and usually, a blow with something held in the hand, other acts in warfare which involved great danger to him who performed them were also reckoned coups by some tribes. --G. B. Grinnell. Among the Blackfeet the capture of a shield, bow, gun, war bonnet, war shirt, or medicine pipe was deemed a coup. --G. B. Grinnell. Coup \\Coup\\ v. i. To make a coup. Woe to the Sioux if the Northern Cheyennes get a chance to coup ! --F. Remington. Coup \\Coup\\ (k??), n. [F., fr.L. colaphus a cuff, Gr. ????.] A sudden stroke; an unexpected device or stratagem; -- a term used in various ways to convey the idea of promptness and force" {
+    
+    sense definition="A single roll of the wheel at roulette, or a deal at rouge et noir." {
     }
-
+    
+    sense definition="Among some tribes of North American Indians especially of the Great Plains, the act of striking or touching an enemy in warfare with the hand or at close quarters, as with a short stick, in such a manner as by custom to entitle the doer to count the deed an act of bravery; hence, any of various other deeds recognized by custom as acts of bravery or honor." {
+      
+      example sentence="While the coup was primarily, and usually, a blow with something held in the hand, other acts in warfare which involved great danger to him who performed them were also reckoned coups by some tribes." {
+        citation source="G. B. Grinnell."
+      }
+      
+      example sentence="Among the Blackfeet the capture of a shield, bow, gun, war bonnet, war shirt, or medicine pipe was deemed a coup." {
+        citation source="G. B. Grinnell."
+      }
+      
+      label type="domain" value="Mil."
+      
+      label type="domain" value="Med."
+      
+      label type="domain" value="Politics"
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Coup de grace" {
-    definition "(k??\" de gr?s\") , the stroke of mercy with which an executioner ends by death the sufferings of the condemned; hence, a decisive, finishing stroke"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a coup." {
+      
+      example sentence="Woe to the Sioux if the Northern Cheyennes get a chance to coup !" {
+        citation source="F. Remington."
+      }
+    }
   }
-
-  phrase key="Coup de main" {
-    definition "(k??` de m?n`) , a sudden and unexpected movement or attack"
-  }
-
-  phrase key="Coup de soleil" {
-    definition "(k??` d s?-l?l or -l?\"y') , a sunstroke. See"
-  }
-
-  phrase key="Coup d'['e]tat" {
-    definition "(k??\" d?-t?\") , a sudden, decisive exercise of power whereby the existing government is subverted without the consent of the people; an unexpected measure of state, more or less violent; a stroke of policy"
-  }
-
-  phrase key="Coup d'[oe]il" {
-    definition "(k` d[~e]l\"). [F.] A single view; a rapid glance of the eye; a comprehensive view of a scene; as much as can be seen at one view. (b) The general effect of a picture. (c) The faculty or the act of comprehending at a glance the weakness or strength of a military position, of a certain arrangement of troops, the most advantageous position for a battlefield, etc"
-  }
-
 }

@@ -1,16 +1,24 @@
-dictionary-entry headword="Malady" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mal\"a*dy" region="General American"
-
-  etymology "F. maladie, fr. malade ill, sick, OF. also, malabde, fr. L. male habitus, i. e., ill-kept, not in good condition. See {Malice}, and {Habit}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Any disease of the human body; a distemper, disorder, or indisposition, proceeding from impaired, defective, or morbid organic functions; especially, a lingering or deep-seated disorder. The maladies of the body may prove medicines to the mind. --Buckminster" {
+dictionary-entry headword="malady" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. maladie, fr. malade ill, sick, OF. also, malabde, fr. L. male habitus, i. e., ill-kept, not in good condition. See Malice, and Habit.]"
+  pronunciation respelling="(măl′ȧ-dy̆)" language="en" script="Latn"
+  pronunciation respelling="(măl′ȧ-dĭz)" language="en" script="Latn"
+  pronunciation respelling="mal′a-dy " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any disease of the human body; a distemper, disorder, or indisposition, proceeding from impaired, defective, or morbid organic functions; especially, a lingering or deep-seated disorder." {
+      
+      example sentence="The maladies of the body may prove medicines to the mind." {
+        citation source="Buckminster."
+      }
     }
-
-    sense definition="A moral or mental defect or disorder. Love's a malady without a cure. --Dryden. Syn: Disorder; distemper; sickness; ailment; disease; illness. See" {
-      cross-reference type="related term" target="Disease"
+    
+    sense definition="A moral or mental defect or disorder." {
+      
+      example sentence="Love’s a malady without a cure." {
+        citation source="Dryden."
+      }
     }
-
   }
-
 }

@@ -1,22 +1,40 @@
 dictionary-entry headword="Achieve" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*chieve\"" region="General American"
-
-  etymology "imp. & p. p. {Achieved}; p. pr. & vb. n. {Achieving}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To carry on to a final close; to bring out into a perfected state; to accomplish; to perform; -- as, to achieve a feat, an exploit, an enterprise. Supposing faculties and powers to be the same, far more may be achieved in any line by the aid of a capital, invigorating motive than without it. --I. Taylor" {
+  
+  etymology "[OE. acheven, OF. achever, achiever, F. achever, to finish; à (L. ad) + OF. chief, F. chef, end, head, fr. L. caput head. See Chief.]"
+  pronunciation respelling="A-chieve′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To carry on to a final close; to bring out into a perfected state; to accomplish; to perform; – as, to achieve a feat, an exploit, an enterprise." {
+      
+      example sentence="Supposing faculties and powers to be the same, far more may be achieved in any line by the aid of a capital, invigorating motive than without it." {
+        citation source="I. Taylor."
+      }
     }
-
+    
+    sense definition="To obtain, or gain, as the result of exertion; to succeed in gaining; to win." {
+      
+      example sentence="Some are born great, some achieve greatness." {
+        citation source="Shak."
+      }
+      
+      example sentence="Thou hast achieved our liberty." {
+        citation source="Milton."
+      }
+      
+      example sentence="Show all the spoils by valiant kings achieved." {
+        citation source="Prior."
+      }
+      
+      example sentence="""
+He hath achieved a maid
+ That paragons description.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To finish; to kill." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To obtain, or gain, as the result of exertion; to succeed in gaining; to win. Some are born great, some achieve greatness. --Shak. Thou hast achieved our liberty. --Milton. Note: [[Obs]., with a material thing as the aim.] Show all the spoils by valiant kings achieved. --Prior. He hath achieved a maid That paragons description. --Shak" {
-    }
-
-    sense definition="To finish; to kill. [Obs.] --Shak. Syn: To accomplish; effect; fulfill; complete; execute; perform; realize; obtain. See" {
-      cross-reference type="related term" target="Accomplish"
-    }
-
-  }
-
 }

@@ -1,17 +1,66 @@
 dictionary-entry headword="Reward" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*ward\"" region="General American"
-
-  etymology "imp. & p. p. {Rewarded}; p. pr. & vb. n. {Rewarding}."
-
-  part-of-speech pos="verb" {
-    sense definition="Reward , v. t. [OF. rewarder, another form of regarder, of German origin. The original sense is, to look at, regard, hence, to regard as worthy, give a reward to. See" {
-      cross-reference type="related term" target="Ward"
+  
+  etymology "[OF. rewarder, another form of regarder, of German origin. The original sense is, to look at, regard, hence, to regard as worthy, give a reward to. See Ward, Regard.]"
+  pronunciation respelling="Re-ward′" language="en" script="Latn"
+  pronunciation respelling="Re-ward′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give in return, whether good or evil; – commonly in a good sense; to requite; to recompense; to repay; to compensate." {
+      
+      example sentence="""
+After the deed that is done, one doom shall reward,
+ Mercy or no mercy as truth will accord.
+""" {
+        citation source="Piers Plowman."
+      }
+      
+      example sentence="Thou hast rewarded me good, whereas I have rewarded thee evil." {
+        citation source="1 Sam. xxiv. 17."
+      }
+      
+      example sentence="I will render vengeance to mine enemies, and will reward them that hate me." {
+        citation source="Deut. xxxii. 41."
+      }
+      
+      example sentence="God rewards those that have made use of the single talent." {
+        citation source="Hammond."
+      }
     }
-
   }
-
-  phrase key="Regard" {
-    definition "I will render vengeance to mine enemies, and will reward them that hate me. --Deut. xxxii"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Regard; respect; consideration." {
+      
+      example sentence="Take reward of thine own value." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="That which is given in return for good or evil done or received; esp., that which is offered or given in return for some service or attainment, as for excellence in studies, for the return of something lost, etc.; recompense; requital." {
+      
+      example sentence="""
+Thou returnest
+ From flight, seditious angel, to receive
+ Thy merited reward.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Rewards and punishments do always presuppose something willingly done well or ill." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="Hence, the fruit of one’s labor or works." {
+      
+      example sentence="The dead know not anything, neither have they any more a reward." {
+        citation source="Eccl. ix. 5."
+      }
+    }
+    
+    sense definition="Compensation or remuneration for services; a sum of money paid or taken for doing, or forbearing to do, some act." {
+    }
   }
-
 }

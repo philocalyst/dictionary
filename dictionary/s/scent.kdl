@@ -1,30 +1,57 @@
 dictionary-entry headword="Scent" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="To have a smell. Thunderbolts . . . do scent strongly of brimstone. --Holland" {
+  
+  etymology "[Originally sent, fr. F. sentir to feel, to smell. See Sense.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To perceive by the olfactory organs; to smell; as, to scent game, as a hound does." {
+      
+      example sentence="Methinks I scent the morning air." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="That which, issuing from a body, affects the olfactory organs of animals; odor; smell; as, the scent of an orange, or of a rose; the scent of musk. With lavish hand diffuses scents ambrosial. --Prior" {
+    
+    sense definition="To imbue or fill with odor; to perfume." {
+      
+      example sentence="""
+Balm from a silver box distilled around,
+ Shall all bedew the roots, and scent the sacred ground.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="The power of smelling; the sense of smell; as, a hound of nice scent; to divert the scent. --I. Watts. Scent \\Scent\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Scented"
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have a smell." {
+      
+      example sentence="Thunderbolts . . . do scent strongly of brimstone." {
+        citation source="Holland."
+      }
+    }
+    
+    sense definition="To hunt animals by means of the sense of smell." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To hunt animals by means of the sense of smell. Scent \\Scent\\, n" {
+    
+    sense definition="That which, issuing from a body, affects the olfactory organs of animals; odor; smell; as, the scent of an orange, or of a rose; the scent of musk." {
+      
+      example sentence="With lavish hand diffuses scents ambrosial." {
+        citation source="Prior."
+      }
     }
-
-    sense definition="Specifically, the odor left by an animal on the ground in passing over it; as, dogs find or lose the scent; hence, course of pursuit; track of discovery. He gained the observations of innumerable ages, and traveled upon the same scent into Ethiopia. --Sir W. Temple" {
+    
+    sense definition="Specifically, the odor left by an animal on the ground in passing over it; as, dogs find or lose the scent; hence, course of pursuit; track of discovery." {
+      
+      example sentence="He gained the observations of innumerable ages, and traveled upon the same scent into Ethiopia." {
+        citation source="Sir W. Temple."
+      }
     }
-
+    
+    sense definition="The power of smelling; the sense of smell; as, a hound of nice scent; to divert the scent." {
+    }
   }
-
-  phrase key="Scenting" {
-    definition "To perceive by the olfactory organs; to smell; as, to scent game, as a hound does. Methinks I scent the morning air. --Shak"
-  }
-
 }

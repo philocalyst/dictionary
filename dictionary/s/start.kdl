@@ -1,56 +1,107 @@
 dictionary-entry headword="Start" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="The act of starting; a sudden spring, leap, or motion, caused by surprise, fear, pain, or the like; any sudden motion, or beginning of motion. The fright awakened Arcite with a start. --Dryden" {
+  
+  etymology "[Perh. from D. storten, which has this meaning also.]"
+  pronunciation respelling="(stärt)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to move suddenly; to disturb suddenly; to startle; to alarm; to rouse; to cause to flee or fly; as, the hounds started a fox." {
+      
+      example sentence="""
+Upon malicious bravery dost thou come
+ To start my quiet?
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Brutus will start a spirit as soon as Caesar." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A convulsive motion, twitch, or spasm; a spasmodic effort. For she did speak in starts distractedly. --Shak. Nature does nothing by starts and leaps, or in a hurry. --L'Estrange" {
+    
+    sense definition="To bring into being or into view; to originate; to invent." {
+      
+      example sentence="Sensual men agree in the pursuit of every pleasure they can start." {
+        citation source="Sir W. Temple."
+      }
     }
-
-    sense definition="A sudden, unexpected movement; a sudden and capricious impulse; a sally; as, starts of fancy. To check the starts and sallies of the soul. --Addison" {
+    
+    sense definition="To cause to move or act; to set going, running, or flowing; as, to start a railway train; to start a mill; to start a stream of water; to start a rumor; to start a business." {
+      
+      example sentence="I was engaged in conversation upon a subject which the people love to start in discourse." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="The beginning, as of a journey or a course of action; first motion from a place; act of setting out; the outset; -- opposed to . The start of first performance is all. --Bacon. I see you stand like greyhounds in the slips, Straining upon the start. --Shak" {
-      cross-reference type="related term" target="finish"
+    
+    sense definition="To move suddenly from its place or position; to displace or loosen; to dislocate; as, to start a bone; the storm started the bolts in the vessel." {
+      
+      example sentence="One, by a fall in wrestling, started the end of the clavicle from the sternum." {
+        citation source="Wiseman."
+      }
     }
-
+    
+    sense definition="To pour out; to empty; to tap and begin drawing from; as, to start a water cask." {
+    }
   }
-
-  phrase key="At a start" {
-    definition "at once; in an instant. At a start he was betwixt them two. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of starting; a sudden spring, leap, or motion, caused by surprise, fear, pain, or the like; any sudden motion, or beginning of motion." {
+      
+      example sentence="The fright awakened Arcite with a start." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A convulsive motion, twitch, or spasm; a spasmodic effort." {
+      
+      example sentence="For she did speak in starts distractedly." {
+        citation source="Shak."
+      }
+      
+      example sentence="Nature does nothing by starts and leaps, or in a hurry." {
+        citation source="L’Estrange."
+      }
+    }
+    
+    sense definition="A sudden, unexpected movement; a sudden and capricious impulse; a sally; as, starts of fancy." {
+      
+      example sentence="To check the starts and sallies of the soul." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="The beginning, as of a journey or a course of action; first motion from a place; act of setting out; the outset; – opposed to finish." {
+      
+      example sentence="The start of first performance is all." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+I see you stand like greyhounds in the slips,
+ Straining upon the start.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="At a start he was betwixt them two." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="To get" {
-    definition "or , , to before another; to gain or have the advantage in a similar undertaking; -- usually with of. --Shak. --Dryden. Start \\Start\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-    example "Get the start of the majestic world."
-    example "She might have forsaken him if he had not got the start of her."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A tail, or anything projecting like a tail." {
+    }
+    
+    sense definition="The handle, or tail, of a plow; also, any long handle." {
+    }
+    
+    sense definition="The curved or inclined front and bottom of a water-wheel bucket." {
+    }
+    
+    sense definition="The arm, or lever, of a gin, drawn around by a horse." {
+    }
   }
-
-  phrase key="starting" {
-    definition "] rzen, OHG. sturzen to turn over, to fall, Sw. st[\"o]ra to cast down, to fall, Dan. styrte, and probably also to E. start a tail; the original sense being, perhaps, to show the tail, to tumble over suddenly. [root]166. Cf"
-  }
-
-  phrase key="Start" {
-    definition "To leap; to jump"
-  }
-
-  phrase key="To start after" {
-    definition "to set out after; to follow; to pursue"
-  }
-
-  phrase key="To start against" {
-    definition "to act as a rival candidate against"
-  }
-
-  phrase key="To start for" {
-    definition "to be a candidate for, as an office"
-  }
-
-  phrase key="To start up" {
-    definition "To cause to move suddenly; to disturb suddenly; to startle; to alarm; to rouse; to cause to flee or fly; as, the hounds started a fox. Upon malicious bravery dost thou come To start my quiet? --Shak. Brutus will start a spirit as soon as Csar. --Shak"
-  }
-
-  phrase key="Stark" {
-    definition "A tail, or anything projecting like a tail"
-  }
-
 }

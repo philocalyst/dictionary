@@ -1,16 +1,30 @@
 dictionary-entry headword="Scorse" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. It. scorsa a course, and E. discourse."
-
+  
+  etymology "[Cf. It. scorsa a course, and E. discourse.]"
+  pronunciation respelling="(? or ?)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To barter or exchange. [Obs.] --Spenser" {
+    
+    sense definition="Barter; exchange; trade." {
+      
+      example sentence="And recompensed them with a better scorse." {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To chase. [Obs.] --Spenser. Scorse \\Scorse\\, v. i. To deal for the purchase of anything; to practice barter. [Obs.] --B. Jonson" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To barter or exchange." {
     }
-
+    
+    sense definition="To chase." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To deal for the purchase of anything; to practice barter." {
+    }
+  }
 }

@@ -1,21 +1,24 @@
 dictionary-entry headword="Detector" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*tect\"or" region="General American"
-
-  etymology "L., a revealer."
-
+  
+  etymology "[L., a revealer.]"
+  pronunciation respelling="De-tect′or" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Detector , n. Specifically: An indicator showing the depth of the water in a boiler. (b) A galvanometer, usually portable, for indicating the direction of a current. (c) Any of various devices for detecting the presence of electric waves. Detector \\De*tect\"or\\, n. One who, or that which, detects; a detecter. --Shak. A deathbed's detector of the heart. --Young" {
-      label type="domain" value="Elec"
+    
+    sense definition="One who, or that which, detects; a detecter." {
+      
+      example sentence="A deathbed’s detector of the heart." {
+        citation source="Young."
+      }
     }
-
+    
+    sense definition="An indicator showing the depth of the water in a boiler." {
+    }
+    
+    sense definition="A galvanometer, usually portable, for indicating the direction of a current." {
+    }
+    
+    sense definition="Any of various devices for detecting the presence of electric waves." {
+    }
   }
-
-  phrase key="Bank-note detector" {
-    definition "a publication containing a description of genuine and counterfeit bank notes, designed to enable persons to discriminate between them"
-  }
-
-  phrase key="Detector lock" {
-    definition "See under"
-  }
-
 }

@@ -1,18 +1,21 @@
 dictionary-entry headword="Punic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pu\"nic" region="General American"
-
-  etymology "L. Punicus pertaining to Carthage, or its inhabitants, fr. Poeni the Carthaginians."
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the ancient Carthaginians" {
-    }
-
-  }
-
+  
+  etymology "[L. Punicus pertaining to Carthage, or its inhabitants, fr. Poeni the Carthaginians.]"
+  pronunciation respelling="Pu′nic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Characteristic of the ancient Carthaginians; faithless; treacherous; as, Punic faith. Yes, yes, his faith attesting nations own; 'T is Punic all, and to a proverb known. -- H. Brooke" {
+    
+    sense definition="Of or pertaining to the ancient Carthaginians." {
     }
-
+    
+    sense definition="Characteristic of the ancient Carthaginians; faithless; treacherous; as, Punic faith." {
+      
+      example sentence="""
+Yes, yes, his faith attesting nations own;
+ ’T is Punic all, and to a proverb known.
+""" {
+        citation source="H. Brooke."
+      }
+    }
   }
-
 }

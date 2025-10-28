@@ -1,26 +1,44 @@
 dictionary-entry headword="Odds" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Difference in favor of one and against another; excess of one of two things or numbers over the other; inequality; advantage; superiority; hence, excess of chances; probability. --Milton. --Trench. The odds Is that we scarce are men and you are gods. --Shak. There appeared, at least, four to one odds against them. --Swift. All the odds between them has been the different scope . . . given to their understandings to range in. --Locke. Judging is balancing an account and determining on which side the odds lie. --Locke" {
-      example "Pre[\"e]minent by so much odds."
-      example "The fearful odds of that unequal fray."
+  
+  etymology "[See Odd, adjective]"
+  pronunciation respelling="(ŏdz)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Difference in favor of one and against another; excess of one of two things or numbers over the other; inequality; advantage; superiority; hence, excess of chances; probability. The odds are often expressed by a ratio; as, the odds are three to one that he will win, i. e. he will win three times out of four" {
+      
+      example sentence="""
+The odds
+ Is that we scarce are men and you are gods.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="There appeared, at least, four to one odds against them." {
+        citation source="Swift."
+      }
+      
+      example sentence="All the odds between them has been the different scope . . . given to their understandings to range in." {
+        citation source="Locke."
+      }
+      
+      example sentence="Judging is balancing an account and determining on which side the odds lie." {
+        citation source="Locke."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Quarrel; dispute; debate; strife; -- chiefly in the phrase at odds. Set them into confounding odds. --Shak. I can not speak Any beginning to this peevish odds. --Shak" {
+    
+    sense definition="Quarrel; dispute; debate; strife; – chiefly in the phrase at odds." {
+      
+      example sentence="Set them into confounding odds." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+I can not speak
+ Any beginning to this peevish odds.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="At odds" {
-    definition "in dispute; at variance. --Spenser. --Shak"
-    example "These squires at odds did fall."
-    example "He flashes into one gross crime or other, that sets us all at odds."
-  }
-
-  phrase key="It is odds" {
-    definition "it is probable"
-  }
-
 }

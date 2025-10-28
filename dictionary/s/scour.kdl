@@ -1,46 +1,86 @@
 dictionary-entry headword="Scour" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Akin to LG. schüren, D. schuren, schueren, G. scheuern, Dan. skure; Sw. skura; all possibly fr. LL. escurare, fr. L. ex + curare to take care. Cf. Cure.]"
+  pronunciation respelling="(skour)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To rub hard with something rough, as sand or Bristol brick, especially for the purpose of cleaning; to clean by friction; to make clean or bright; to cleanse from grease, dirt, etc., as articles of dress." {
+    }
+    
+    sense definition="To purge; as, to scour a horse." {
+    }
+    
+    sense definition="To remove by rubbing or cleansing; to sweep along or off; to carry away or remove, as by a current of water; – often with off or away." {
+      
+      example sentence="""
+[I will] stain my favors in a bloody mask,
+ Which, washed away, shall scour my shame with it.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To pass swiftly over; to brush along; to traverse or search thoroughly; as, to scour the coast." {
+      
+      example sentence="Not so when swift Camilla scours the plain." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To cleanse or clear, as by a current of water; to flush." {
+      
+      example sentence="If my neighbor ought to scour a ditch." {
+        citation source="Blackstone."
+      }
+      
+      label type="domain" value="Metal."
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Woolen Manuf."
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To clean anything by rubbing." {
+    }
+    
+    sense definition="To cleanse anything." {
+      
+      example sentence="Warm water is softer than cold, for it scoureth better." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To be purged freely; to have a diarrhoea." {
+    }
+    
+    sense definition="To run swiftly; to rove or range in pursuit or search of something; to scamper." {
+      
+      example sentence="""
+So four fierce coursers, starting to the race,
+ Scour through the plain, and lengthen every pace.
+""" {
+        citation source="Dryden."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To clean anything by rubbing. --Shak" {
+    
+    sense definition="Diarrhoea or dysentery among cattle." {
     }
-
-    sense definition="To cleanse anything. Warm water is softer than cold, for it scoureth better. --Bacon" {
+    
+    sense definition="The act of scouring." {
     }
-
-    sense definition="To run swiftly; to rove or range in pursuit or search of something; to scamper. So four fierce coursers, starting to the race, Scour through the plain, and lengthen every pace. --Dryden. Scour \\Scour\\ (skour), v. t. [imp. & p. p. ; p. pr. & vb. n. .] [Akin to LG. sch[\"u]ren, D. schuren, schueren, G. scheuern, Dan. skure; Sw. skura; all possibly fr. LL. escurare, fr. L. ex + curare to take care. Cf" {
-      cross-reference type="related term" target="Scoured"
-      cross-reference type="related term" target="Scouring"
+    
+    sense definition="A place scoured out by running water, as in the bed of a stream below a fall." {
+      
+      example sentence="If you catch the two sole denizens [trout] of a particular scour, you will find another pair installed in their place to-morrow." {
+        citation source="Grant Allen."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To be purged freely; to have a diarrha" {
-    }
-
-  }
-
-  phrase key="Cure" {
-    definition "To rub hard with something rough, as sand or Bristol brick, especially for the purpose of cleaning; to clean by friction; to make clean or bright; to cleanse from grease, dirt, etc., as articles of dress"
-  }
-
-  phrase key="Excursion" {
-    definition "] To pass swiftly over; to brush along; to traverse or search thoroughly; as, to scour the coast. Not so when swift Camilla scours the plain. --Pope"
-  }
-
-  phrase key="Scouring barrel" {
-    definition "a tumbling barrel. See under"
-  }
-
-  phrase key="Scouring cinder" {
-    definition "a basic slag, which attacks the lining of a shaft furnace. --Raymond"
-  }
-
-  phrase key="Scouring rush" {
-    definition "See , under"
-  }
-
-  phrase key="Scouring stock" {
-    definition "The act of scouring"
-  }
-
 }

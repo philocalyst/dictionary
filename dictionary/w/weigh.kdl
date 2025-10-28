@@ -1,33 +1,115 @@
 dictionary-entry headword="Weigh" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Wey}."
-
+  
+  etymology "[OE. weien, weyen, weghen, AS. wegan to bear, move; akin to D. wegen to weigh, G. wägen, wiegen, to weigh, bewegen to move, OHG. wegan, Icel. vega to move, carry, lift, weigh, Sw. väga to weigh, Dan. veie, Goth. gawigan to shake, L. vehere to carry, Skr. vah. ����. See Way, and cf. Wey.]"
+  pronunciation respelling="(wā)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Weigh , n. A certain quantity estimated by weight; an English measure of weight. See . Weigh \\Weigh\\ (w[=a]), n. A corruption of , used only in the phrase . An expedition was got under weigh from New York. --Thackeray. The Athenians . . . hurried on board and with considerable difficulty got under weigh. --Jowett . Weigh \\Weigh\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="Wey"
-      cross-reference type="related term" target="Way"
-      cross-reference type="related term" target="under weigh"
-      cross-reference type="related term" target="Weighed"
+    
+    sense definition="A corruption of Way, used only in the phrase under weigh." {
+      
+      example sentence="An expedition was got under weigh from New York." {
+        citation source="Thackeray."
+      }
+      
+      example sentence="The Athenians . . . hurried on board and with considerable difficulty got under weigh." {
+        citation source="Jowett (Thucyd.)."
+      }
     }
-
   }
-
-  phrase key="Weighing" {
-    definition "] gen, wiegen, to weigh, bewegen to move, OHG. wegan, Icel. vega to move, carry, lift, weigh, Sw. v[\"a]ga to weigh, Dan. veie, Goth. gawigan to shake, L. vehere to carry, Skr. vah. ????. See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bear up; to raise; to lift into the air; to swing up; as, to weigh anchor." {
+    }
+    
+    sense definition="To examine by the balance; to ascertain the weight of, that is, the force with which a thing tends to the center of the earth; to determine the heaviness, or quantity of matter of; as, to weigh sugar; to weigh gold." {
+      
+      example sentence="Thou art weighed in the balances, and art found wanting." {
+        citation source="Dan. v. 27."
+      }
+    }
+    
+    sense definition="To be equivalent to in weight; to counterbalance; to have the heaviness of." {
+    }
+    
+    sense definition="To pay, allot, take, or give by weight." {
+      
+      example sentence="They weighed for my price thirty pieces of silver." {
+        citation source="Zech. xi. 12."
+      }
+    }
+    
+    sense definition="To examine or test as if by the balance; to ponder in the mind; to consider or examine for the purpose of forming an opinion or coming to a conclusion; to estimate deliberately and maturely; to balance." {
+      
+      example sentence="A young man not weighed in state affairs." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+Had no better weighed
+ The strength he was to cope with, or his own.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Regard not who it is which speaketh, but weigh only what is spoken." {
+        citation source="Hooker."
+      }
+      
+      example sentence="In nice balance, truth with gold she weighs." {
+        citation source="Pope."
+      }
+      
+      example sentence="Without sufficiently weighing his expressions." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To consider as worthy of notice; to regard." {
+      
+      example sentence="All that she so dear did weigh." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Way" {
-    definition "To bear up; to raise; to lift into the air; to swing up; as, to weigh anchor. --Cowper"
-    example "Weigh the vessel up."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have weight; to be heavy." {
+    }
+    
+    sense definition="To be considered as important; to have weight in the intellectual balance." {
+      
+      example sentence="Your vows to her and me . . . will even weigh." {
+        citation source="Shak."
+      }
+      
+      example sentence="This objection ought to weigh with those whose reading is designed for much talk and little knowledge." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="To bear heavily; to press hard." {
+      
+      example sentence="""
+Cleanse the stuffed bosom of that perilous stuff
+ Which weighs upon the heart.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To judge; to estimate." {
+      
+      example sentence="Could not weigh of worthiness aright." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="To weigh down" {
-    definition "To have weight; to be heavy. --Cowper"
-    example "They only weigh the heavier."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A certain quantity estimated by weight; an English measure of weight. See Wey." {
+    }
   }
-
-  phrase key="To weigh down" {
-    definition "to sink by its own weight"
-  }
-
 }

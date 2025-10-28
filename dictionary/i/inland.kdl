@@ -1,21 +1,37 @@
 dictionary-entry headword="Inland" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"land" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Within the land; more or less remote from the ocean or from open water; interior; as, an inland town. --Spenser. From inland regions to the distant main. --Cowper" {
-      example "This wide inland sea."
-    }
-
-    sense definition="Limited to the land, or to inland routes; within the seashore boundary; not passing on, or over, the sea; as, inland transportation, commerce, navigation, etc" {
-    }
-
-  }
-
+  pronunciation respelling="In′land" language="en" script="Latn"
+  pronunciation respelling="In′land" language="en" script="Latn"
+  pronunciation respelling="In′land" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Confined to a country or state; domestic; not foreing; as, an inland bill of exchange. See" {
-      cross-reference type="related term" target="Exchange"
+    
+    sense definition="Within the land; more or less remote from the ocean or from open water; interior; as, an inland town." {
+      
+      example sentence="From inland regions to the distant main." {
+        citation source="Cowper."
+      }
     }
-
+    
+    sense definition="Limited to the land, or to inland routes; within the seashore boundary; not passing on, or over, the sea; as, inland transportation, commerce, navigation, etc." {
+    }
+    
+    sense definition="Confined to a country or state; domestic; not foreign; as, an inland bill of exchange. See Exchange." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The interior part of a country." {
+    }
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Into, or towards, the interior, away from the coast." {
+      
+      example sentence="The greatest waves of population have rolled inland from the east." {
+        citation source="S. Turner."
+      }
+    }
+  }
 }

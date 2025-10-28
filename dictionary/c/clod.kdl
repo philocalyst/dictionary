@@ -1,18 +1,58 @@
 dictionary-entry headword="Clod" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. clodde, latter form of clot. See Clot.]"
+  pronunciation respelling="(klŏd)" language="en" script="Latn"
+  pronunciation respelling="(klŏd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To pelt with clods. --Jonson" {
+    
+    sense definition="A lump or mass, especially of earth, turf, or clay." {
+      
+      example sentence="The earth that casteth up from the plow a great clod, is not so good as that which casteth up a smaller clod." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="To throw violently; to hurl. [Scot.] --Sir W. Scott. Clod \\Clod\\ (kl[o^]d), n. [OE. clodde, latter form of clot. See" {
+    
+    sense definition="The ground; the earth; a spot of earth or turf." {
+      
+      example sentence="""
+The clod
+ Where once their sultan’s horse has trod.
+""" {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="That which is earthy and of little relative value, as the body of man in comparison with the soul." {
+      
+      example sentence="This cold clod of clay which we carry about with us." {
+        citation source="T. Burnet."
+      }
+    }
+    
+    sense definition="A dull, gross, stupid fellow; a dolt" {
+    }
+    
+    sense definition="A part of the shoulder of a beef creature, or of the neck piece near the shoulder. See Illust. of Beef." {
+    }
   }
-
-  phrase key="Clot" {
-    definition "A lump or mass, especially of earth, turf, or clay. --Carew. --Milton. --E. Fairfax. The earth that casteth up from the plow a great clod, is not so good as that which casteth up a smaller clod. --Bacon"
-    example "Clods of a slimy substance."
-    example "Clods of iron and brass."
-    example "Clods of blood."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To collect into clods, or into a thick mass; to coagulate; to clot; as, clodded gore. See Clot." {
+      
+      example sentence="Clodded in lumps of clay." {
+        citation source="G. Fletcher."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pelt with clods." {
+    }
+    
+    sense definition="To throw violently; to hurl." {
+    }
+  }
 }

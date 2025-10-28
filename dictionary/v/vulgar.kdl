@@ -1,19 +1,60 @@
 dictionary-entry headword="Vulgar" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vul\"gar" region="General American"
-
+  
+  etymology "[L. vulgaris, from vulgus the multitude, the common people; of uncertain origin: cf. F. vulgaire. Cf. Divulge.]"
+  pronunciation respelling="Vul′gar" language="en" script="Latn"
+  pronunciation respelling="Vul′gar" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Vulgar , a. [L. vulgaris, from vulgus the multitude, the common people; of uncertain origin: cf. F. vulgaire. Cf" {
+    
+    sense definition="Of or pertaining to the mass, or multitude, of people; common; general; ordinary; public; hence, in general use; vernacular." {
+      
+      example sentence="Things vulgar, and well-weighed, scarce worth the praise." {
+        citation source="Milton."
+      }
+      
+      example sentence="It might be more useful to the English reader . . . to write in our vulgar language." {
+        citation source="Bp. Fell."
+      }
+      
+      example sentence="The mechanical process of multiplying books had brought the New Testament in the vulgar tongue within the reach of every class." {
+        citation source="Bancroft."
+      }
     }
-
+    
+    sense definition="Belonging or relating to the common people, as distinguished from the cultivated or educated; pertaining to common life; plebeian; not select or distinguished; hence, sometimes, of little or no value." {
+      
+      example sentence="Men who have passed all their time in low and vulgar life." {
+        citation source="Addison."
+      }
+      
+      example sentence="""
+In reading an account of a battle, we follow the hero with our whole attention, but seldom reflect on the
+ vulgar heaps of slaughter.
+""" {
+        citation source="Rambler."
+      }
+    }
+    
+    sense definition="Hence, lacking cultivation or refinement; rustic; boorish; also, offensive to good taste or refined feelings; low; coarse; mean; base; as, vulgar men, minds, language, or manners." {
+      
+      example sentence="Be thou familiar, but by no means vulgar." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Arith."
+    }
   }
-
-  phrase key="Divulge" {
-    definition "Of or pertaining to the mass, or multitude, of people; common; general; ordinary; public; hence, in general use; vernacular. -- Shak. Things vulgar, and well-weighed, scarce worth the praise. --Milton. It might be more useful to the English reader . . . to write in our vulgar language. --Bp. Fell. The mechanical process of multiplying books had brought the New Testament in the vulgar tongue within the reach of every class. --Bancroft"
-    example "As common as any the most vulgar thing to sense."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One of the common people; a vulgar person." {
+      
+      example sentence="These vile vulgars are extremely proud." {
+        citation source="Chapman."
+      }
+    }
+    
+    sense definition="The vernacular, or common language." {
+    }
   }
-
-  phrase key="Vulgar fraction" {
-    definition "One of the common people; a vulgar person. [Obs.] These vile vulgars are extremely proud. --Chapman"
-  }
-
 }

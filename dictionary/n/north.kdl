@@ -1,37 +1,35 @@
 dictionary-entry headword="North" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. nor[eth"
-
+  
+  etymology "[AS. norð; akin to D. noord, G., Sw., & Dan. nord, Icel. norðr. Cf. Norman, Norse.]"
+  pronunciation respelling="(nôrth)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That one of the four cardinal points of the compass, at any place, which lies in the direction of the true meridian, and to the left hand of a person facing the east; the direction opposite to the south." {
+    }
+    
+    sense definition="Any country or region situated farther to the north than another; the northern section of a country." {
+    }
+    
+    sense definition="Specifically: That part of the United States lying north of Mason and Dixon’s line. See under Line." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="That one of the four cardinal points of the compass, at any place, which lies in the direction of the true meridian, and to the left hand of a person facing the east; the direction opposite to the south" {
+    
+    sense definition="Lying toward the north; situated at the north, or in a northern direction from the point of observation or reckoning; proceeding toward the north, or coming from the north." {
     }
-
-    sense definition="Any country or region situated farther to the north than another; the northern section of a country" {
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To turn or move toward the north; to veer from the east or west toward the north." {
     }
-
-    sense definition="Specifically: That part of the United States lying north of Mason and Dixon's line. See under . North \\North\\, a. Lying toward the north; situated at the north, or in a northern direction from the point of observation or reckoning; proceeding toward the north, or coming from the north" {
-      cross-reference type="related term" target="Line"
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Northward." {
     }
-
   }
-
-  phrase key="North following" {
-    definition "See , a., 2"
-  }
-
-  phrase key="North pole" {
-    definition "that point in the heavens, or on the earth, ninety degrees from the equator toward the north"
-  }
-
-  phrase key="North preceding" {
-    definition "See , a., 2"
-  }
-
-  phrase key="North star" {
-    definition "the star toward which the north pole of the earth very nearly points, and which accordingly seems fixed and immovable in the sky. The star (alpha) of the Little Bear, is our present north star, being distant from the pole about 1[deg] 25', and from year to year approaching slowly nearer to it. It is called also"
-  }
-
-  phrase key="Cynosura" {
-    definition "and by astronomers"
-  }
-
 }

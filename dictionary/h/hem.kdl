@@ -1,36 +1,61 @@
 dictionary-entry headword="Hem" language="en" script="Latn" is-multiword-expression=false {
-  etymology "???. See {Hem}, interj."
-
-  part-of-speech pos="adjective" {
-    sense definition="The edge or border of a garment or cloth, doubled over and sewed, to strengthen raveling" {
+  
+  etymology "[OE., fr. AS. him, heom, dative pl. of. hē he. See He, They.]"
+  pronunciation respelling="(hĕm)" language="en" script="Latn"
+  
+  part-of-speech pos="pronoun" {
+    
+    sense definition="Them" {
     }
-
-    sense definition="A border made on sheet-metal ware by doubling over the edge of the sheet, to stiffen it and remove the sharp edge. Hem \\Hem\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Hemmed"
-    }
-
   }
-
+  
+  part-of-speech pos="interjection" {
+    
+    sense definition="An onomatopoetic word used as an expression of hesitation, doubt, etc. It is often a sort of voluntary half cough, loud or subdued, and would perhaps be better expressed by hm." {
+      
+      example sentence="Cough or cry hem, if anybody come." {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Border; edge; margin. --Shak" {
-      example "Hem of the sea."
+    
+    sense definition="An utterance or sound of the voice, hem or hm, often indicative of hesitation or doubt, sometimes used to call attention." {
     }
-
   }
-
-  phrase key="Hemming" {
-    definition "To form a hem or border to; to fold and sew down the edge of. --Wordsworth"
+  
+  part-of-speech pos="interjection" {
+    
+    sense definition="To make the sound expressed by the word hem; hence, to hesitate in speaking." {
+    }
   }
-
-  phrase key="To hem about" {
-    definition "or , to inclose and confine; to surround; to environ. --Fairfax. --Daniel"
-    example "With valiant squadrons round about to hem."
-    example "Hemmed in to be a spoil to tyranny."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The edge or border of a garment or cloth, doubled over and sewed, to strengthen it and prevent raveling." {
+    }
+    
+    sense definition="Border; edge; margin." {
+    }
+    
+    sense definition="A border made on sheet-metal ware by doubling over the edge of the sheet, to stiffen it and remove the sharp edge." {
+    }
   }
-
-  phrase key="To hem out" {
-    definition "to shut out. --J. Webster. Hem \\Hem\\, pron. Them [Obs.] --Chaucer. Hem \\Hem\\, interj. An onomatopoetic word used as an expression of hesitation, doubt, etc. It is often a sort of voluntary half cough, loud or subdued, and would perhaps be better expressed by hm. Cough or cry hem, if anybody come. --Shak"
-    example "You can not hem me out of London."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form a hem or border to; to fold and sew down the edge of." {
+    }
+    
+    sense definition="To border; to edge" {
+      
+      example sentence="""
+All the skirt about
+ Was hemmed with golden fringe.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
 }

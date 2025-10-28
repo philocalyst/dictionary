@@ -1,13 +1,79 @@
 dictionary-entry headword="Guess" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Guess , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Guessed"
+  
+  etymology "[OE. gessen; akin to Dan. gisse, Sw. gissa, Icel. gizha, D. gissen: cf. Dan. giette to guess, Icel. geta to get, to guess. Probably originally, to try to get, and akin to E. get. See Get.]"
+  pronunciation respelling="(gĕs)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form an opinion concerning, without knowledge or means of knowledge; to judge of at random; to conjecture." {
+      
+      example sentence="First, if thou canst, the harder reason guess." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="To judge or form an opinion of, from reasons that seem preponderating, but are not decisive." {
+      
+      example sentence="We may then guess how far it was from his design." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Of ambushed men, whom, by their arms and dress,
+ To be Taxallan enemies I guess.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To solve by a correct conjecture; to conjecture rightly; as, he who guesses the riddle shall have the ring; he has guessed my designs." {
+    }
+    
+    sense definition="To hit upon or reproduce by memory." {
+      
+      example sentence="Tell me their words, as near as thou canst guess them." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To think; to suppose; to believe; to imagine; – followed by an objective clause." {
+      
+      example sentence="""
+Not all together; better far, I guess,
+ That we do make our entrance several ways.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+But in known images of life I guess
+ The labor greater.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Guessing" {
-    definition "To form an opinion concerning, without knowledge or means of knowledge; to judge of at random; to conjecture. First, if thou canst, the harder reason guess. --Pope"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a guess or random judgment; to conjecture; – with at, about, etc." {
+      
+      example sentence="This is the place, as well as I may guess." {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An opinion as to anything, formed without sufficient or decisive evidence or grounds; an attempt to hit upon the truth by a random judgment; a conjecture; a surmise." {
+      
+      example sentence="""
+A poet must confess
+ His art 's like physic – but a happy guess.
+""" {
+        citation source="Dryden."
+      }
+    }
+  }
 }

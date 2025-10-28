@@ -1,28 +1,107 @@
 dictionary-entry headword="Increase" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*crease\"" region="General American"
-
-  etymology "imp. & p. p. {Increased}; p. pr. & vb. n. {Increasing}."
-
-  part-of-speech pos="noun" {
-    sense definition="To become greater or more in size, quantity, number, degree, value, intensity, power, authority, reputation, wealth; to grow; to augment; to advance; -- opposed to" {
+  
+  etymology "[OE. incresen, encresen, enrescen, OF. encreistre, fr. L. increscere; pref. in- in + crescere to grow. See Crescent, and cf. Decrease.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="In-crease′" language="en" script="Latn"
+  pronunciation respelling="In-crease′" language="en" script="Latn"
+  pronunciation respelling="In′crease " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To become greater or more in size, quantity, number, degree, value, intensity, power, authority, reputation, wealth; to grow; to augment; to advance; – opposed to decrease." {
+      
+      example sentence="The waters increased and bare up the ark." {
+        citation source="Gen. vii. 17."
+      }
+      
+      example sentence="He must increase, but I must decrease." {
+        citation source="John iii. 30."
+      }
+      
+      example sentence="""
+The heavens forbid
+ But that our loves and comforts should increase,
+ Even as our days do grow!
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To multiply by the production of young; to be fertile, fruitful, or prolific." {
+      
+      example sentence="Fishes are more numerous or increasing than beasts or birds, as appears by their numerous spawn." {
+        citation source="Sir M. Hale."
+      }
+    }
+    
+    sense definition="To become more nearly full; to show more of the surface; to wax; as, the moon increases." {
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="decrease" {
-    definition "The heavens forbid But that our loves and comforts should increase, Even as our days do grow! --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To augment or make greater in bulk, quantity, extent, value, or amount, etc.; to add to; to extend; to lengthen; to enhance; to aggravate; as, to increase one's possessions, influence." {
+      
+      example sentence="I will increase the famine." {
+        citation source="Ezek. v. 16."
+      }
+      
+      example sentence="""
+Make denials
+ Increase your services.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Increasing function" {
-    definition "a function whose value increases when that of the variable increases, and decreases when the latter is diminished. Syn: To enlarge; extend; multiply; expand; develop; heighten; amplify; raise; enhance; spread; aggravate; magnify; augment; advance. Usage: To , , . Enlarge implies to make larger or broader in size. Extend marks the progress of enlargement so as to have wider boundaries. Increase denotes enlargement by growth and internal vitality, as in the case of plants. A kingdom is enlarged by the addition of new territories; the mind is enlarged by knowledge. A kingdom is extended when its boundaries are carried to a greater distance from the center. A man's riches, honors, knowledge, etc., are increased by accessions which are made from time to time. Increase \\In*crease\"\\, v. t. To augment or make greater in bulk, quantity, extent, value, or amount, etc.; to add to; to extend; to lengthen; to enhance; to aggravate; as, to increase one's possessions, influence. I will increase the famine. --Ezek. v. 16. Make denials Increase your services. --Shak. Increase \\In\"crease\\ (?; 277), n. [OE. encres, encresse. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Addition or enlargement in size, extent, quantity, number, intensity, value, substance, etc.; augmentation; growth." {
+      
+      example sentence="""
+As if increase of appetite had grown
+ By what it fed on.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+For things of tender kind for pleasure made
+ Shoot up with swift increase, and sudden are decay'd.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="That which is added to the original stock by augmentation or growth; produce; profit; interest." {
+      
+      example sentence="Take thou no usury of him, or increase." {
+        citation source="Lev. xxv. 36."
+      }
+      
+      example sentence="Let them not live to taste this land's increase." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Progeny; issue; offspring." {
+      
+      example sentence="All the increase of thy house shall die in the flower of their age." {
+        citation source="1 Sam. ii. 33."
+      }
+    }
+    
+    sense definition="Generation." {
+    }
+    
+    sense definition="The period of increasing light, or luminous phase; the waxing; – said of the moon." {
+      
+      example sentence="Seeds, hair, nails, hedges, and herbs will grow soonest if set or cut in the increase of the moon." {
+        citation source="Bacon."
+      }
+    }
   }
-
-  phrase key="Increase" {
-    definition "Addition or enlargement in size, extent, quantity, number, intensity, value, substance, etc.; augmentation; growth. As if increase of appetite had grown By what if fed on. --Shak. For things of tender kind for pleasure made Shoot up with swift increase, and sudden are decay'd. --Dryden"
-  }
-
-  phrase key="Increase twist" {
-    definition "the twixt of a rifle groove in which the angle of twist increases from the breech to the muzzle. Syn: Enlargement; extension; growth; development; increment; addition; accession; production"
-  }
-
 }

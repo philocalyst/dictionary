@@ -1,20 +1,36 @@
 dictionary-entry headword="Pursuivant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pur\"sui*vant" region="General American"
-
-  etymology "F. poursuivant, fr. poursuivre. See {Pursue}, and cf. {Pursuant}."
-
+  
+  etymology "[F. poursuivant, fr. poursuivre. See Pursue, and cf. Pursuant.]"
+  pronunciation respelling="Pur′sui-vant" language="en" script="Latn"
+  pronunciation respelling="Pur′sui-vant" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pursuivant , n. [Written also" {
+    
+    sense definition="A functionary of lower rank than a herald, but discharging similar duties; – called also pursuivant at arms; an attendant of the heralds. Also used figuratively." {
+      
+      example sentence="""
+The herald Hope, forerunning Fear,
+ And Fear, the pursuivant of Hope.
+""" {
+        citation source="Longfellow."
+      }
     }
-
+    
+    sense definition="The king's messenger; a state messenger." {
+      
+      example sentence="One pursuivant who attempted to execute a warrant there was murdered." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="poursuivant" {
-    definition "(Heralds' College) A functionary of lower rank than a herald, but discharging similar duties; -- called also"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pursue." {
+      
+      example sentence="Their navy was pursuivanted after with a horrible tempest." {
+        citation source="Fuller."
+      }
+    }
   }
-
-  phrase key="pursuivant at arms" {
-    definition "The king's messenger; a state messenger. One pursuivant who attempted to execute a warrant there was murdered. --Macaulay. Pursuivant \\Pur\"sui*vant\\, v. t. To pursue. Their navy was pursuivanted after with a horrible tempest. --Fuller"
-  }
-
 }

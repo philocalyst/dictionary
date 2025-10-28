@@ -1,29 +1,49 @@
 dictionary-entry headword="Pretty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pret\"ty" region="General American"
-
-  etymology "Compar. {Prettier}; superl. {Prettiest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Pleasing by delicacy or grace; attracting, but not striking or impressing; of a pleasing and attractive form a color; having slight or diminutive beauty; neat or elegant without elevation or grandeur; pleasingly, but not grandly, conceived or expressed; as, a pretty face; a pretty flower; a pretty poem. This is the prettiest lowborn lass that ever Ran on the greensward. --Shak" {
+  
+  etymology "[OE. prati, AS. prættig, prætig, crafty, sly, akin to præt, prætt, deceit, trickery, Icel. prettugr tricky, prettr a trick; probably fr. Latin, perhaps through Celtic; cf. W. praith act, deed, practice, LL. practica execution, practice, plot. See Practice.]"
+  pronunciation respelling="Pret′ty" language="en" script="Latn"
+  pronunciation respelling="Pret′ty" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Pleasing by delicacy or grace; attracting, but not striking or impressing; of a pleasing and attractive form a color; having slight or diminutive beauty; neat or elegant without elevation or grandeur; pleasingly, but not grandly, conceived or expressed; as, a pretty face; a pretty flower; a pretty poem." {
+      
+      example sentence="""
+This is the prettiest lowborn lass that ever
+ Ran on the greensward.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Moderately large; considerable; as, he had saved a pretty fortune. --Evelyn" {
-      example "Wavering a pretty while."
+    
+    sense definition="Moderately large; considerable; as, he had saved a pretty fortune." {
     }
-
-    sense definition="Mean; despicable; contemptible; -- used ironically; as, a pretty trick; a pretty fellow" {
+    
+    sense definition="Affectedly nice; foppish; – used in an ill sense." {
+      
+      example sentence="The pretty gentleman is the most complaisant in the world." {
+        citation source="Spectator."
+      }
     }
-
+    
+    sense definition="Mean; despicable; contemptible; – used ironically; as, a pretty trick; a pretty fellow." {
+    }
+    
+    sense definition="Stout; strong and brave; intrepid; valiant." {
+      
+      example sentence="[He] observed they were pretty men, meaning not handsome." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Affectedly nice; foppish; -- used in an ill sense. The pretty gentleman is the most complaisant in the world. --Spectator" {
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In some degree; moderately; considerably; rather; almost; – less emphatic than very; as, I am pretty sure of the fact; pretty cold weather." {
+      
+      example sentence="Pretty plainly professes himself a sincere Christian." {
+        citation source="Atterbury."
+      }
     }
-
-    sense definition="Stout; strong and brave; intrepid; valiant. [Scot.] [He] observed they were pretty men, meaning not handsome. --Sir W. Scott. Syn: Elegant; neat; fine. See" {
-      cross-reference type="related term" target="Handsome"
-    }
-
   }
-
 }

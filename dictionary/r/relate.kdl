@@ -1,28 +1,50 @@
 dictionary-entry headword="Relate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*late\"" region="General American"
-
-  etymology "R.& Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="To stand in some relation; to have bearing or concern; to pertain; to refer; -- with to. All negative or privative words relate positive ideas. --Locke" {
+  
+  etymology "[F. relater to recount, LL. relatare, fr. L. relatus, used as p. p. of referre. See Elate, and cf. Refer.]"
+  pronunciation respelling="(r?-l?t′)" language="en" script="Latn"
+  pronunciation respelling="Re-late′ " language="en" script="Latn"
+  pronunciation respelling="Re-late′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring back; to restore." {
+      
+      example sentence="""
+Abate your zealous haste, till morrow next again
+ Both light of heaven and strength of men relate.
+""" {
+        citation source="Spenser."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To make reference; to take account. Reckoning by the years of their own consecration without relating to any imperial account. --Fuller. Relate \\Re*late\"\\ (r?-l?t\"), v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. relater to recount, LL. relatare, fr. L. relatus, used as p. p. of referre. See" {
-      cross-reference type="related term" target="Related"
-      cross-reference type="related term" target="Relating"
+    
+    sense definition="To refer; to ascribe, as to a source." {
     }
-
+    
+    sense definition="To recount; to narrate; to tell over." {
+      
+      example sentence="This heavy act with heavy heart relate." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To ally by connection or kindred." {
+    }
   }
-
-  phrase key="Elate" {
-    definition "To bring back; to restore. Abate your zealous haste, till morrow next again Both light of heaven and strength of men relate. --Spenser"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To stand in some relation; to have bearing or concern; to pertain; to refer; – with to." {
+      
+      example sentence="All negative or privative words relate positive ideas." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="To make reference; to take account." {
+      
+      example sentence="Reckoning by the years of their own consecration without relating to any imperial account." {
+        citation source="Fuller."
+      }
+    }
   }
-
-  phrase key="To relate one's self" {
-    definition "to vent thoughts in words. Syn: To tell; recite; narrate; recount; rehearse; report; detail; describe"
-  }
-
 }

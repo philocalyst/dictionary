@@ -1,38 +1,79 @@
 dictionary-entry headword="Curb" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="That which curbs, restrains, or subdues; a check or hindrance; esp., a chain or strap attached to the upper part of the branches of a bit, and capable of being drawn tightly against the lower jaw of the horse. He that before ran in the pastures wild Felt the stiff curb control his angry jaws. --Drayton. By these men, religion,that should be The curb, is made the spur of tyranny. --Denham" {
+  
+  etymology "[F. courber to bend, curve, L.curvare, fr. curvus bent, curved; cf. Gr. κυρτόσ curved. Cf. Curve.]"
+  pronunciation respelling="(kûrb)" language="en" script="Latn"
+  pronunciation respelling="(kûrbd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bend or curve." {
+      
+      example sentence="Crooked and curbed lines." {
+        citation source="Holland."
+      }
     }
-
-    sense definition="An assemblage of three or more pieces of timber, or a metal member, forming a frame around an opening, and serving to maintain the integrity of that opening; also, a ring of stone serving a similar purpose, as at the eye of a dome" {
-      label type="domain" value="Arch"
+    
+    sense definition="To guide and manage, or restrain, as with a curb; to bend to one’s will; to subject; to subdue; to restrain; to confine; to keep in check." {
+      
+      example sentence="Part wield their arms, part curb the foaming steed." {
+        citation source="Milton."
+      }
+      
+      example sentence="Where pinching want must curb thy warm desires." {
+        citation source="Prior."
+      }
     }
-
-    sense definition="A frame or wall round the mouth of a well; also, a frame within a well to prevent the earth caving in" {
+    
+    sense definition="To furnish with a curb, as a well; also, to restrain by a curb, as a bank of earth." {
     }
-
-    sense definition="A curbstone" {
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bend; to crouch; to cringe." {
+      
+      example sentence="""
+Virtue itself of vice must pardon beg,
+ Yea, curb and woo for leave to do him good.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A swelling on the back part of the hind leg of a horse, just behind the lowest part of the hock joint, generally causing lameness. --James Law" {
-      label type="domain" value="Far"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which curbs, restrains, or subdues; a check or hindrance; esp., a chain or strap attached to the upper part of the branches of a bit, and capable of being drawn tightly against the lower jaw of the horse." {
+      
+      example sentence="""
+He that before ran in the pastures wild
+ Felt the stiff curb control his angry jaws.
+""" {
+        citation source="Drayton."
+      }
+      
+      example sentence="""
+By these men, religion,that should be
+ The curb, is made the spur of tyranny.
+""" {
+        citation source="Denham."
+      }
     }
-
+    
+    sense definition="An assemblage of three or more pieces of timber, or a metal member, forming a frame around an opening, and serving to maintain the integrity of that opening; also, a ring of stone serving a similar purpose, as at the eye of a dome." {
+    }
+    
+    sense definition="A frame or wall round the mouth of a well; also, a frame within a well to prevent the earth caving in." {
+    }
+    
+    sense definition="A curbstone." {
+    }
+    
+    sense definition="A swelling on the back part of the hind leg of a horse, just behind the lowest part of the hock joint, generally causing lameness." {
+      
+      label type="domain" value="Horology"
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Curb bit" {
-    definition "a stiff bit having branches by which a leverage is obtained upon the jaws of horse. --Knight"
-  }
-
-  phrase key="Curb pins" {
-    definition "the pins on the regulator which restrain the hairspring"
-  }
-
-  phrase key="Curb plate" {
-    definition "a plate serving the purpose of a curb"
-  }
-
-  phrase key="Deck curb" {
-    definition "To bend or curve [Obs.] Crooked and curbed lines. --Holland"
-  }
-
 }

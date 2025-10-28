@@ -1,14 +1,36 @@
 dictionary-entry headword="Springe" language="en" script="Latn" is-multiword-expression=false {
-  etymology "From {Spring}, v. i.: cf. G. sprenkel, Prov. E. springle."
-
-  part-of-speech pos="noun" {
-    sense definition="Springe , n. A noose fastened to an elastic body, and drawn close with a sudden spring, whereby it catches a bird or other animal; a gin; a snare. As a woodcock to mine own springe. --Shak. Springe \\Springe\\, v. t. To catch in a springe; to insnare. [R.] Springe \\Spring\"e\\ (? or ?), v. t. [OE. sprengen. See" {
+  
+  etymology "[From Spring, intransitive verb: cf. G. sprenkel, Prov. E. springle.]"
+  pronunciation respelling="(sprĭnj)" language="en" script="Latn"
+  pronunciation respelling="(sprĭng′e or sprĭng)" language="en" script="Latn"
+  pronunciation respelling="Spring′e " language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A noose fastened to an elastic body, and drawn close with a sudden spring, whereby it catches a bird or other animal; a gin; a snare." {
+      
+      example sentence="As a woodcock to mine own springe." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Sprinkle" {
-    definition "] To sprinkle; to scatter. He would sowen some difficulty, Or springen cockle in our cleane corn. --Chaucer"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To catch in a springe; to insnare." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To sprinkle; to scatter." {
+      
+      example sentence="""
+He would sowen some difficulty,
+ Or springen cockle in our cleane corn.
+""" {
+        citation source="Chaucer."
+      }
+    }
+  }
 }

@@ -1,28 +1,21 @@
 dictionary-entry headword="Sump" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. G. sumpf a sump in a mine, a swamp, akin to LG. sump, D. somp a swamp, Dan. & Sw. sump, and perhaps to E. swamp."
-
-  part-of-speech pos="adjective" {
-    sense definition="A round pit of stone, lined with clay, for receiving the metal on its first fusion. --Ray" {
-      label type="domain" value="Metal"
+  
+  etymology "[Cf. G. sumpf a sump in a mine, a swamp, akin to LG. sump, D. somp a swamp, Dan. & Sw. sump, and perhaps to E. swamp.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A round pit of stone, lined with clay, for receiving the metal on its first fusion." {
     }
-
-    sense definition="The cistern or reservoir made at the lowest point of a mine, from which is pumped the water which accumulates there" {
+    
+    sense definition="The cistern or reservoir made at the lowest point of a mine, from which is pumped the water which accumulates there." {
     }
-
-    sense definition="A pond of water for salt works. --Knight" {
+    
+    sense definition="A pond of water for salt works." {
     }
-
-    sense definition="A puddle or dirty pool. [Prov. Eng.]" {
+    
+    sense definition="A puddle or dirty pool." {
+      
+      label type="domain" value="Mining"
     }
-
   }
-
-  phrase key="Sump fuse" {
-    definition "a fuse used in blasting under water"
-  }
-
-  phrase key="Sump men" {
-    definition "the men who sink the sump in a mine"
-  }
-
 }

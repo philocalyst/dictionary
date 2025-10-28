@@ -1,18 +1,32 @@
 dictionary-entry headword="Quake" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Quake , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Quaked"
+  
+  etymology "[AS. cwacian; cf. G. quackeln. Cf. Quagmire.]"
+  pronunciation respelling="(kwāk)" language="en" script="Latn"
+  pronunciation respelling="(kwākt)" language="en" script="Latn"
+  pronunciation respelling="(kwāk)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be agitated with quick, short motions continually repeated; to shake with fear, cold, etc.; to shudder; to tremble." {
+      
+      example sentence="She stood quaking like the partridge on which the hawk is ready to seize." {
+        citation source="Sir P. Sidney."
+      }
     }
-
+    
+    sense definition="To shake, vibrate, or quiver, either from not being solid, as soft, wet land, or from violent convulsion of any kind; as, the earth quakes; the mountains quake." {
+    }
   }
-
-  phrase key="Quaking" {
-    definition "To be agitated with quick, short motions continually repeated; to shake with fear, cold, etc.; to shudder; to tremble. --Chaucer. She stood quaking like the partridge on which the hawk is ready to seize. --Sir P. Sidney"
-    example "Quaking for dread."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to quake." {
+    }
   }
-
-  phrase key="Quake" {
-    definition "v. t.] To cause to quake. --Shak. Quake \\Quake\\, n. A tremulous agitation; a quick vibratory movement; a shudder; a quivering"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tremulous agitation; a quick vibratory movement; a shudder; a quivering." {
+    }
   }
-
 }

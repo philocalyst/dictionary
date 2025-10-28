@@ -1,20 +1,32 @@
 dictionary-entry headword="Dower" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dow\"er" region="General American"
-
+  
+  etymology "[F. douaire, LL. dotarium, from L. dotare to endow, portion, fr. dos dower; akin to Gr. � gift, and to L. dare to give. See 1st Date, and cf. Dot dowry, Dotation.]"
+  pronunciation respelling="Dow′er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dower , n. [F. douaire, LL. dotarium, from L. dotare to endow, portion, fr. dos dower; akin to Gr. ? gift, and to L. dare to give. See 1st , and cf. dowry" {
-      cross-reference type="related term" target="Date"
-      cross-reference type="related term" target="Dot"
+    
+    sense definition="That with which one is gifted or endowed; endowment; gift." {
+      
+      example sentence="How great, how plentiful, how rich a dower!" {
+        citation source="Sir J. Davies."
+      }
+      
+      example sentence="Man in his primeval dower arrayed." {
+        citation source="Wordsworth."
+      }
     }
-
+    
+    sense definition="The property with which a woman is endowed" {
+    }
+    
+    sense definition="That which a woman brings to a husband in marriage; dowry." {
+      
+      example sentence="His wife brought in dower Cilicia’s crown." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="That portion of the real estate of a man which his widow enjoys during her life, or to which a woman is entitled after the death of her husband." {
+    }
   }
-
-  phrase key="Dotation" {
-    definition "That with which one is gifted or endowed; endowment; gift. How great, how plentiful, how rich a dower! --Sir J. Davies. Man in his primeval dower arrayed. --Wordsworth"
-  }
-
-  phrase key="Assignment of dower" {
-    definition "See under"
-  }
-
 }

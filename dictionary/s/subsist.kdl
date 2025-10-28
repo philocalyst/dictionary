@@ -1,24 +1,43 @@
 dictionary-entry headword="Subsist" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sub*sist\"" region="General American"
-
-  etymology "imp. & p. p. {Subsisted}; p. pr. & vb. n. {Subsisting}."
-
-  part-of-speech pos="noun" {
-    sense definition="To be; to have existence; to inhere. And makes what happiness we justly call, Subsist not in the good of one, but all. --Pope" {
+  
+  etymology "[L. subsistere to stand still, stay, remain alive; sub under + sistere to stand, to cause to stand, from stare to stand: cf. F. subsister. See Stand.]"
+  pronunciation respelling="Sub-sist′" language="en" script="Latn"
+  pronunciation respelling="Sub-sist′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be; to have existence; to inhere." {
+      
+      example sentence="""
+And makes what happiness we justly call,
+ Subsist not in the good of one, but all.
+""" {
+        citation source="Pope."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To continue; to retain a certain state. Firm we subsist, yet possible to swerve. --Milton" {
+    
+    sense definition="To continue; to retain a certain state." {
+      
+      example sentence="Firm we subsist, yet possible to swerve." {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To be maintained with food and clothing; to be supported; to live. --Milton. To subsist on other men's charity. --Atterbury. Subsist \\Sub*sist\"\\, v. t. To support with provisions; to feed; to maintain; as, to subsist one's family. He laid waste the adjacent country in order to render it more difficult for the enemy to subsist their army. --Robertson" {
+    
+    sense definition="To be maintained with food and clothing; to be supported; to live." {
+      
+      example sentence="To subsist on other men’s charity." {
+        citation source="Atterbury."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To support with provisions; to feed; to maintain; as, to subsist one's family." {
+      
+      example sentence="He laid waste the adjacent country in order to render it more difficult for the enemy to subsist their army." {
+        citation source="Robertson."
+      }
+    }
+  }
 }

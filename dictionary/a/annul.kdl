@@ -1,15 +1,26 @@
 dictionary-entry headword="Annul" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="An*nul\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Annul , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Annulled"
+  
+  etymology "[F. annuler, LL. annullare, annulare, fr. L. ad to + nullus none, nullum, neut., nothing. See Null, adjective]"
+  pronunciation respelling="An-nul′" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To reduce to nothing; to obliterate." {
+      
+      example sentence="""
+Light, the prime work of God, to me’s extinct.
+ And all her various objects of delight
+ Annulled.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To make void or of no effect; to nullify; to abolish; to do away with; – used appropriately of laws, decrees, edicts, decisions of courts, or other established rules, permanent usages, and the like, which are made void by component authority." {
+      
+      example sentence="Do they mean to annul laws of inestimable value to our liberties?" {
+        citation source="Burke."
+      }
+    }
   }
-
-  phrase key="Annulling" {
-    definition "To reduce to nothing; to obliterate. Light, the prime work of God, to me's extinct. And all her various objects of delight Annulled. --Milton"
-  }
-
 }

@@ -1,12 +1,29 @@
 dictionary-entry headword="Birdlime" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bird\"lime`" region="General American"
-
-  etymology "Bird + lime viscous substance."
-
+  
+  etymology "[Bird + lime viscous substance.]"
+  pronunciation respelling="Bird′limeˊ" language="en" script="Latn"
+  pronunciation respelling="Bird′limeˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Birdlime , n. An extremely adhesive viscid substance, usually made of the middle bark of the holly, by boiling, fermenting, and cleansing it. When a twig is smeared with this substance it will hold small birds which may light upon it. Hence: Anything which insnares. Not birdlime or Idean pitch produce A more tenacious mass of clammy juice. --Dryden. Note: Birdlime is also made from mistletoe, elder, etc. Birdlime \\Bird\"lime`\\, v. t. To smear with birdlime; to catch with birdlime; to insnare. When the heart is thus birdlimed, then it cleaves to everything it meets with. --Coodwin" {
+    
+    sense definition="An extremely adhesive viscid substance, usually made of the middle bark of the holly, by boiling, fermenting, and cleansing it. When a twig is smeared with this substance it will hold small birds which may light upon it. Hence: Anything which insnares." {
+      
+      example sentence="""
+Not birdlime or Idean pitch produce
+ A more tenacious mass of clammy juice.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To smear with birdlime; to catch with birdlime; to insnare." {
+      
+      example sentence="When the heart is thus birdlimed, then it cleaves to everything it meets with." {
+        citation source="Coodwin."
+      }
+    }
+  }
 }

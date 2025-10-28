@@ -1,25 +1,37 @@
 dictionary-entry headword="Heavenly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Heav\"en*ly" region="General American"
-
-  etymology "AS. heofonic."
-
-  part-of-speech pos="noun" {
-    sense definition="Pertaining to, resembling, or inhabiting heaven; celestial; not earthly; as, heavenly regions; heavenly music. As is the heavenly, such are they also that are heavenly. --1 Cor. xv" {
-    }
-
-    sense definition="By the influence or agency of heaven. Out heavenly guided soul shall climb. --Milton" {
-    }
-
-  }
-
+  
+  etymology "[AS. heofonic.]"
+  pronunciation respelling="(hĕv′’n-ly̆)" language="en" script="Latn"
+  pronunciation respelling="Heav′en-ly " language="en" script="Latn"
+  pronunciation respelling="Heav′en-ly" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="2. Appropriate to heaven in character or happiness; perfect; pure; supremely blessed; as, a heavenly race; the heavenly, throng. The love of heaven makes one heavenly. --Sir P. Sidney. Heavenly \\Heav\"en*ly\\, adv" {
+    
+    sense definition="Pertaining to, resembling, or inhabiting heaven; celestial; not earthly; as, heavenly regions; heavenly music." {
+      
+      example sentence="As is the heavenly, such are they also that are heavenly." {
+        citation source="1 Cor. xv. 48."
+      }
     }
-
-    sense definition="In a manner resembling that of heaven. --Shak" {
-      example "She was heavenly true."
+    
+    sense definition="Appropriate to heaven in character or happiness; perfect; pure; supremely blessed; as, a heavenly race; the heavenly, throng." {
+      
+      example sentence="The love of heaven makes one heavenly." {
+        citation source="Sir P. Sidney."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a manner resembling that of heaven." {
+    }
+    
+    sense definition="By the influence or agency of heaven." {
+      
+      example sentence="Out heavenly guided soul shall climb." {
+        citation source="Milton."
+      }
+    }
+  }
 }

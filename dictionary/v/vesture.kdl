@@ -1,16 +1,30 @@
 dictionary-entry headword="Vesture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ves\"ture" region="General American"
-
-  etymology "OF. vesture, vesteure, F. v[^e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A garment or garments; a robe; clothing; dress; apparel; vestment; covering; envelope. --Piers Plowman. Approach, and kiss her sacred vesture's hem. --Milton. Rocks, precipices, and gulfs, appareled with a vesture of plants. --Bentley. There polished chests embroidered vestures graced. --Pope" {
+  
+  etymology "[OF. vesture, vesteure, F. vêture, LL. vestitura, from L. vestire to clothe, dress. See Vest, transitive verb, and cf. Vestiture.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Ves′ture " language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A garment or garments; a robe; clothing; dress; apparel; vestment; covering; envelope." {
+      
+      example sentence="Approach, and kiss her sacred vesture’s hem." {
+        citation source="Milton."
+      }
+      
+      example sentence="Rocks, precipices, and gulfs, appareled with a vesture of plants." {
+        citation source="Bentley."
+      }
+      
+      example sentence="There polished chests embroidered vestures graced." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="The corn, grass, underwood, stubble, etc., with which land was covered; as, the vesture of an acre. (b) Seizin; possession" {
-      label type="domain" value="O. Eng. Law"
+    
+    sense definition="The corn, grass, underwood, stubble, etc., with which land was covered; as, the vesture of an acre." {
     }
-
+    
+    sense definition="Seizin; possession." {
+    }
   }
-
 }

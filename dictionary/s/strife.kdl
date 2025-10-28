@@ -1,24 +1,41 @@
 dictionary-entry headword="Strife" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OF. estrif. See {Strive}."
-
+  
+  etymology "[OF. estrif. See Strive.]"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of striving; earnest endeavor. [Archaic] --Shak" {
+    
+    sense definition="The act of striving; earnest endeavor." {
     }
-
-    sense definition="Exertion or contention for superiority; contest of emulation, either by intellectual or physical efforts. Doting about questions and strifes of words. --1 Tim. vi. 4. Thus gods contended -- noble strife - Who most should ease the wants of life. --Congreve" {
+    
+    sense definition="Exertion or contention for superiority; contest of emulation, either by intellectual or physical efforts." {
+      
+      example sentence="Doting about questions and strifes of words." {
+        citation source="1 Tim. vi. 4."
+      }
+      
+      example sentence="""
+Thus gods contended – noble strife -
+ Who most should ease the wants of life.
+""" {
+        citation source="Congreve."
+      }
     }
-
-    sense definition="That which is contended against; occasion of contest. [Obs.] --Spenser. Syn: Contest; struggle; quarrel. See" {
-      example "Lamenting her unlucky strife."
-      cross-reference type="related term" target="Contention"
+    
+    sense definition="Altercation; violent contention; fight; battle." {
+      
+      example sentence="Twenty of them fought in this black strife." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+These vows, thus granted, raised a strife above
+ Betwixt the god of war and queen of love.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="That which is contended against; occasion of contest." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Altercation; violent contention; fight; battle. Twenty of them fought in this black strife. --Shak. These vows, thus granted, raised a strife above Betwixt the god of war and queen of love. --Dryden" {
-    }
-
-  }
-
 }

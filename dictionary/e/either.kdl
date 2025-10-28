@@ -1,25 +1,65 @@
 dictionary-entry headword="Either" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ei\"ther" region="General American"
-
-  etymology "OE. either, aither, AS. ?g?er, ?ghw[ae"
-
-  part-of-speech pos="adjective" {
-    sense definition="One of two; the one or the other; -- properly used of two things, but sometimes of a larger number, for any one. Lepidus flatters both, Of both is flattered; but he neither loves, Nor either cares for him. --Shak. Scarce a palm of ground could be gotten by either of the three. --Bacon. There have been three talkers in Great British, either of whom would illustrate what I say about dogmatists. --Holmes" {
+  
+  etymology "[OE. either, aither, AS. ǣgðer, ǣghwæðer (akin to OHG. ēogiwedar, MHG. iegeweder); ā + ge + hwæðer whether. See Each, and Whether, and cf. Or, conj.]"
+  pronunciation respelling="(ē′thẽr or ī′thẽr; 277)" language="en" script="Latn"
+  pronunciation respelling="Ei′ther " language="en" script="Latn"
+  pronunciation respelling="Ei′ther" language="en" script="Latn"
+  
+  part-of-speech pos="adjective or pronoun" {
+    
+    sense definition="One of two; the one or the other; – properly used of two things, but sometimes of a larger number, for any one." {
+      
+      example sentence="""
+Lepidus flatters both,
+ Of both is flattered; but he neither loves,
+ Nor either cares for him.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Scarce a palm of ground could be gotten by either of the three." {
+        citation source="Bacon."
+      }
+      
+      example sentence="There have been three talkers in Great British, either of whom would illustrate what I say about dogmatists." {
+        citation source="Holmes."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Each of two; the one and the other; both; -- formerly, also, each of any number. His flowing hair In curls on either cheek played. --Milton. On either side . . . was there the tree of life. --Rev. xxii" {
+    
+    sense definition="Each of two; the one and the other; both; – formerly, also, each of any number." {
+      
+      example sentence="""
+His flowing hair
+ In curls on either cheek played.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="On either side . . . was there the tree of life." {
+        citation source="Rev. xxii. 2."
+      }
+      
+      example sentence="The extreme right and left of either army never engaged." {
+        citation source="Jowett (Thucyd)."
+      }
     }
-
   }
-
+  
   part-of-speech pos="conjunction" {
-    sense definition="The extreme right and left of either army never engaged. --Jowett . Either \\Ei\"ther\\, conj. Either precedes two, or more, co[\"o]rdinate words or phrases, and is introductory to an alternative. It is correlative to or. Either he is talking, or he is pursuing, or he is in a journey, or peradventure he sleepeth. --1 Kings xviii. 27. Few writers hesitate to use either in what is called a triple alternative; such as, We must either stay where we are, proceed, or recede. --Latham. Note: Either was formerly sometimes used without any correlation, and where we should now use or. Can the fig tree, my brethren, bear olive berries? either a vine, figs?? --James iii. 12" {
-      label type="domain" value="Thucyd"
+    
+    sense definition="Either precedes two, or more, coördinate words or phrases, and is introductory to an alternative. It is correlative to or." {
+      
+      example sentence="Either he is talking, or he is pursuing, or he is in a journey, or peradventure he sleepeth." {
+        citation source="1 Kings xviii. 27."
+      }
+      
+      example sentence="Few writers hesitate to use either in what is called a triple alternative; such as, We must either stay where we are, proceed, or recede." {
+        citation source="Latham."
+      }
+      
+      example sentence="Can the fig tree, my brethren, bear olive berries? either a vine, figs?" {
+        citation source="James iii. 12."
+      }
     }
-
   }
-
 }

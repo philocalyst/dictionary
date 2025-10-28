@@ -1,17 +1,18 @@
 dictionary-entry headword="Pippin" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pip\"pin" region="General American"
-
-  etymology "Probably fr. OE. pippin a seed, as being raised from the seed. See {Pip} a seed."
-
+  
+  etymology "[Probably fr. OE. pippin a seed, as being raised from the seed. See Pip a seed.]"
+  pronunciation respelling="Pip′pin" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pippin , n. An apple from a tree raised from the seed and not grafted; a seedling apple. (b) A name given to apples of several different kinds, as Newtown pippin, summer pippin, fall pippin, golden pippin. We will eat a last year's pippin. --Shak" {
-      label type="domain" value="Botany"
+    
+    sense definition="An apple from a tree raised from the seed and not grafted; a seedling apple." {
     }
-
+    
+    sense definition="A name given to apples of several different kinds, as Newtown pippin, summer pippin, fall pippin, golden pippin." {
+      
+      example sentence="We will eat a last year’s pippin." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Normandy pippins" {
-    definition "sun-dried apples for winter use"
-  }
-
 }

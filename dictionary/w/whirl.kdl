@@ -1,26 +1,68 @@
 dictionary-entry headword="Whirl" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. Dan. hvirvel, Sw. hvirfvel, Icel. hvirfill the crown of the head, G. wirbel whirl, crown of the head, D. wervel. See {Whirl}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="A turning with rapidity or velocity; rapid rotation or circumvolution; quick gyration; rapid or confusing motion; as, the whirl of a top; the whirl of a wheel. --J. H. Newman. The rapid . . . whirl of things here below interrupt not the inviolable rest and calmness of the noble beings above. --South" {
-      example "In no breathless whirl."
+  
+  etymology "[OE. whirlen, probably from the Scand.; cf. Icel. & Sw. hvirfla, Dan. hvirvle; akin to D. wervelen, G. wirbeln, freq. of the verb seen in Icel. hverfa to turn. √16. See Wharf, and cf. Warble, Whorl.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To turn round rapidly; to cause to rotate with velocity; to make to revolve." {
+      
+      example sentence="He whirls his sword around without delay." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Anything that moves with a whirling motion. He saw Falmouth under gray, iron skies, and whirls of March dust. --Carlyle" {
+    
+    sense definition="To remove or carry quickly with, or as with, a revolving motion; to snatch; to harry." {
+      
+      example sentence="""
+See, see the chariot, and those rushing wheels,
+ That whirled the prophet up at Chebar flood.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The passionate heart of the poet is whirl’d into folly." {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="A revolving hook used in twisting, as the hooked spindle of a rope machine, to which the threads to be twisted are attached" {
-    }
-
-    sense definition="(Bot. & Zo[\"o]l.) A whorl. See . Whirl \\Whirl\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Whorl"
-      cross-reference type="related term" target="Whirled"
-    }
-
   }
-
-  phrase key="Whirling" {
-    definition "To turn round rapidly; to cause to rotate with velocity; to make to revolve. He whirls his sword around without delay. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be turned round rapidly; to move round with velocity; to revolve or rotate with great speed; to gyrate." {
+      
+      example sentence="The wooden engine flies and whirls about." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To move hastily or swiftly." {
+      
+      example sentence="But whirled away to shun his hateful sight." {
+        citation source="Dryden."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A turning with rapidity or velocity; rapid rotation or circumvolution; quick gyration; rapid or confusing motion; as, the whirl of a top; the whirl of a wheel." {
+      
+      example sentence="The rapid . . . whirl of things here below interrupt not the inviolable rest and calmness of the noble beings above." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="Anything that moves with a whirling motion." {
+      
+      example sentence="He saw Falmouth under gray, iron skies, and whirls of March dust." {
+        citation source="Carlyle."
+      }
+    }
+    
+    sense definition="A revolving hook used in twisting, as the hooked spindle of a rope machine, to which the threads to be twisted are attached." {
+    }
+    
+    sense definition="A whorl. See Whorl." {
+    }
+  }
 }

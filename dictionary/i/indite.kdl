@@ -1,18 +1,45 @@
 dictionary-entry headword="Indite" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*dite\"" region="General American"
-
-  etymology "imp. & p. p. {Indited}; p. pr. & vb. n. {Inditing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Indite , v. i. To compose; to write, as a poem. Wounded I sing, tormented I indite. --Herbert. Indite \\In*dite\"\\, v. t. [OE. enditen to indite, indict, OF. enditer to indicate, show, dictate, write, inform, and endicter to accuse; both fr. LL. indictare to show, to accuse, fr. L. indicere to proclaim, announce; pref. in- in + dicere to say. The word was influenced also by L. indicare to indicate, and by dictare to dictate. See , and cf" {
-      cross-reference type="related term" target="Diction"
-      cross-reference type="related term" target="Indict"
+  
+  etymology "[OE. enditen to indite, indict, OF. enditer to indicate, show, dictate, write, inform, and endicter to accuse; both fr. LL. indictare to show, to accuse, fr. L. indicere to proclaim, announce; pref. in- in + dicere to say. The word was influenced also by L. indicare to indicate, and by dictare to dictate. See Diction, and cf. Indict, Indicate, Dictate.]"
+  pronunciation respelling="(ĭn-dīt′)" language="en" script="Latn"
+  pronunciation respelling="In-dite′ " language="en" script="Latn"
+  pronunciation respelling="In-dite′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To compose; to write; to be author of; to dictate; to prompt." {
+      
+      example sentence="My heart is inditing a good matter." {
+        citation source="Ps. xlv. 1."
+      }
+      
+      example sentence="Could a common grief have indited such expressions?" {
+        citation source="South."
+      }
+      
+      example sentence="Hear how learned Greece her useful rules indites." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="To invite or ask." {
+      
+      example sentence="She will indite him to some supper." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To indict; to accuse; to censure." {
+    }
   }
-
-  phrase key="Indicate" {
-    definition "To compose; to write; to be author of; to dictate; to prompt. My heart is inditing a good matter. --Ps. xlv. 1. Could a common grief have indited such expressions? --South. Hear how learned Greece her useful rules indites. --Pope"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To compose; to write, as a poem." {
+      
+      example sentence="Wounded I sing, tormented I indite." {
+        citation source="Herbert."
+      }
+    }
   }
-
 }

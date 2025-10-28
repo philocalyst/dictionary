@@ -1,13 +1,18 @@
 dictionary-entry headword="Yode" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. yode, yede, [yogh"
-
-  part-of-speech pos="adjective" {
-    sense definition="Yode , obs. imp. of Go. ede, [yogh]eode, eode, AS. e['o]de, used as the imp. of g[=a]n to go; akin to Goth. iddja I, he, went, L. ire to go, Gr. 'ie`nai, Skr. i, y[=a]. [root]4. Cf. .] Went; walked; proceeded. [Written also .] See . Quer [whether] they rade [rode] or yode. --Cursor Mundi. Then into Cornhill anon I yode. --Lydgate" {
-      cross-reference type="related term" target="Issue"
-      cross-reference type="related term" target="yede"
-      cross-reference type="related term" target="Yede"
+  
+  etymology "[OE. yode, yede, ȝede, ȝeode, eode, AS. eóde, used as the imp. of gān to go; akin to Goth. iddja I, he, went, L. ire to go, Gr. ἰέναι, Skr. i, yā. √4. Cf. Issue.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="Went; walked; proceeded." {
+      
+      example sentence="Quer [whether] they rade [rode] or yode." {
+        citation source="Cursor Mundi."
+      }
+      
+      example sentence="Then into Cornhill anon I yode." {
+        citation source="Lydgate."
+      }
     }
-
   }
-
 }

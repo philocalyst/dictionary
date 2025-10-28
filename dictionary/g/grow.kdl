@@ -1,30 +1,62 @@
 dictionary-entry headword="Grow" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Grow , v. t. To cause to grow; to cultivate; to produce; as, to grow a crop; to grow wheat, hops, or tobacco. --Macaulay. Syn: To raise; to cultivate. See , v. t., 3. Grow \\Grow\\, v. i. [imp. ; p. p. {Grown ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Raise"
-      cross-reference type="related term" target="Grew"
+  
+  etymology "[AS. grōwan; akin to D. groeijen, Icel. grōa, Dan. groe, Sw. gro. Cf. Green, Grass.]"
+  pronunciation respelling="(grō)" language="en" script="Latn"
+  pronunciation respelling="(grṳ)" language="en" script="Latn"
+  pronunciation respelling="(grōn)" language="en" script="Latn"
+  pronunciation respelling="(grō)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To increase in size by a natural and organic process; to increase in bulk by the gradual assimilation of new matter into the living organism; – said of animals and vegetables and their organs." {
     }
-
+    
+    sense definition="To increase in any way; to become larger and stronger; to be augmented; to advance; to extend; to wax; to accrue." {
+      
+      example sentence="Winter began to grow fast on." {
+        citation source="Knolles."
+      }
+      
+      example sentence="""
+Even just the sum that I do owe to you
+ Is growing to me by Antipholus.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To spring up and come to maturity in a natural way; to be produced by vegetation; to thrive; to flourish; as, rice grows in warm countries." {
+      
+      example sentence="Where law faileth, error groweth." {
+        citation source="Gower."
+      }
+    }
+    
+    sense definition="To pass from one state to another; to result as an effect from a cause; to become; as, to grow pale." {
+      
+      example sentence="""
+For his mind
+ Had grown Suspicion’s sanctuary.
+""" {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="To become attached or fixed; to adhere." {
+      
+      example sentence="Our knees shall kneel till to the ground they grow." {
+        citation source="Shak."
+      }
+      
+      example sentence="These wars have grown out of commercial considerations." {
+        citation source="A. Hamilton."
+      }
+    }
   }
-
-  phrase key="Growing" {
-    definition "To increase in size by a natural and organic process; to increase in bulk by the gradual assimilation of new matter into the living organism; -- said of animals and vegetables and their organs"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to grow; to cultivate; to produce; as, to grow a crop; to grow wheat, hops, or tobacco." {
+    }
   }
-
-  phrase key="Growing cell" {
-    definition "or , a device for preserving alive a minute object in water continually renewed, in a manner to permit its growth to be watched under the microscope"
-  }
-
-  phrase key="Grown over" {
-    definition "covered with a growth"
-  }
-
-  phrase key="To grow out of" {
-    definition "to issue from, as plants from the soil, or as a branch from the main stem; to result from. These wars have grown out of commercial considerations. --A. Hamilton"
-  }
-
-  phrase key="To grow up" {
-    definition "to arrive at full stature or maturity; as, grown up children"
-  }
-
 }

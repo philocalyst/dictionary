@@ -1,32 +1,61 @@
 dictionary-entry headword="Sally" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sal\"ly" region="General American"
-
-  etymology "F. saillie, fr. saillir. See Sally, v."
-
-  part-of-speech pos="adjective" {
-    sense definition="A leaping forth; a darting; a spring" {
+  
+  etymology "[F. saillir, fr. L. salire to leap, spring, akin to Gr. ἄλλεσθαι; cf. Skr. sṛ to go, to flow. Cf. Salient, Assail, Assault, Exult, Insult, Saltation, Saltire.]"
+  pronunciation respelling="(săl′ly̆)" language="en" script="Latn"
+  pronunciation respelling="(-lĭd)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Sal′ly " language="en" script="Latn"
+  pronunciation respelling="Sal′ly" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To leap or rush out; to burst forth; to issue suddenly; as a body of troops from a fortified place to attack besiegers; to make a sally." {
+      
+      example sentence="They break the truce, and sally out by night." {
+        citation source="Dryden."
+      }
+      
+      example sentence="The foe retires, – she heads the sallying host." {
+        citation source="Byron."
+      }
     }
-
-    sense definition="A rushing or bursting forth; a quick issue; a sudden eruption; specifically, an issuing of troops from a place besieged to attack the besiegers; a sortie. Sallies were made by the Spaniards, but they were beaten in with loss. --Bacon" {
-    }
-
-    sense definition="An excursion from the usual track; range; digression; deviation. Every one shall know a country better that makes often sallies into it, and traverses it up and down, than he that . . . goes still round in the same track. --Locke" {
-    }
-
-    sense definition="A flight of fancy, liveliness, wit, or the like; a flashing forth of a quick and active mind. The unaffected mirth with which she enjoyed his sallies. --Sir W. Scott" {
-    }
-
-    sense definition="Transgression of the limits of soberness or steadiness; act of levity; wild gayety; frolic; escapade. The excursion was esteemed but a sally of youth. --Sir H. Wotton" {
-    }
-
   }
-
-  phrase key="Sally port" {
-    definition "A postern gate, or a passage underground, from the inner to the outer works, to afford free egress for troops in a sortie. (b) A large port on each quarter of a fireship, for the escape of the men into boats when the train is fired; a large port in an old-fashioned three-decker or a large modern ironclad. Sally \\Sal\"ly\\ (sl\"l[y^]), v. i. [imp. & p. p. (-l[i^]d); p. pr. & vb. n. .] [F. saillir, fr. L. salire to leap, spring, akin to Gr. \"a`llesqai; cf. Skr. s[.r] to go, to flow. Cf"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A leaping forth; a darting; a spring." {
+    }
+    
+    sense definition="A rushing or bursting forth; a quick issue; a sudden eruption; specifically, an issuing of troops from a place besieged to attack the besiegers; a sortie." {
+      
+      example sentence="Sallies were made by the Spaniards, but they were beaten in with loss." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="An excursion from the usual track; range; digression; deviation." {
+      
+      example sentence="Every one shall know a country better that makes often sallies into it, and traverses it up and down, than he that . . . goes still round in the same track." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="A flight of fancy, liveliness, wit, or the like; a flashing forth of a quick and active mind." {
+      
+      example sentence="The unaffected mirth with which she enjoyed his sallies." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="Transgression of the limits of soberness or steadiness; act of levity; wild gayety; frolic; escapade." {
+      
+      example sentence="The excursion was esteemed but a sally of youth." {
+        citation source="Sir H. Wotton."
+      }
+      
+      label type="domain" value="Fort."
+      
+      label type="domain" value="Naval"
+    }
   }
-
-  phrase key="Exult" {
-    definition "] To leap or rush out; to burst forth; to issue suddenly; as a body of troops from a fortified place to attack besiegers; to make a sally. They break the truce, and sally out by night. --Dryden. The foe retires, -- she heads the sallying host. --Byron"
-  }
-
 }

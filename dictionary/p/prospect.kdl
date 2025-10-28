@@ -1,33 +1,70 @@
 dictionary-entry headword="Prospect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pros\"pect" region="General American"
-
-  etymology "L. prospectus, fr. prospicere, prospectum, to look forward; pro before, forward + specere, spicere, look, to see: cf. OF. prospect. See {Spy}, v., and cf. {Prospectus}."
-
-  part-of-speech pos="noun" {
-    sense definition="That which is embraced by eye in vision; the region which the eye overlooks at one time; view; scene; outlook. His eye discovers unaware The goodly prospect of some foreign land. --Milton" {
+  
+  etymology "[L. prospectus, fr. prospicere, prospectum, to look forward; pro before, forward + specere, spicere, look, to see: cf. OF. prospect. See Spy, verb, and cf. Prospectus.]"
+  pronunciation respelling="Pros′pect" language="en" script="Latn"
+  pronunciation respelling="Pros′pect" language="en" script="Latn"
+  pronunciation respelling="Pros′pect" language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="That which is embraced by eye in vision; the region which the eye overlooks at one time; view; scene; outlook." {
+      
+      example sentence="""
+His eye discovers unaware
+ The goodly prospect of some foreign land.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="That which is hoped for; ground for hope or expectation; expectation; probable result; as, the prospect of success. --Cowper. These swell their prospectsd exalt their pride, When offers are disdain'd, and love deny'd. --Pope. Prospect \\Pros\"pect\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To look over; to explore or examine for something; as, to prospect a district for gold. Prospect \\Pros\"pect\\, v. i. To make a search; to seek; to explore, as for mines or the like; as, to prospect for gold" {
-      example "To brighter prospects born."
-      cross-reference type="related term" target="Prospected"
-      cross-reference type="related term" target="Prospecting"
+    
+    sense definition="Especially, a picturesque or widely extended view; a landscape; hence, a sketch of a landscape." {
+      
+      example sentence="I went to Putney . . . to take prospects in crayon." {
+        citation source="Evelyn."
+      }
     }
-
+    
+    sense definition="A position affording a fine view; a lookout." {
+      
+      example sentence="Him God beholding from his prospect high." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Relative position of the front of a building or other structure; face; relative aspect." {
+      
+      example sentence="And their prospect was toward the south." {
+        citation source="Ezek. xl. 44."
+      }
+    }
+    
+    sense definition="The act of looking forward; foresight; anticipation; as, a prospect of the future state." {
+      
+      example sentence="Is he a prudent man as to his temporal estate, that lays designs only for a day, without any prospect to, or provision for, the remaining part of life ?" {
+        citation source="Tillotson."
+      }
+    }
+    
+    sense definition="That which is hoped for; ground for hope or expectation; expectation; probable result; as, the prospect of success." {
+      
+      example sentence="""
+These swell their prospectsd exalt their pride,
+ When offers are disdain’d, and love deny'd.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Especially, a picturesque or widely extended view; a landscape; hence, a sketch of a landscape. I went to Putney . . . to take prospects in crayon. --Evelyn" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To look over; to explore or examine for something; as, to prospect a district for gold." {
     }
-
-    sense definition="A position affording a fine view; a lookout. [R.] Him God beholding from his prospect high. --Milton" {
-    }
-
-    sense definition="Relative position of the front of a building or other structure; face; relative aspect. And their prospect was toward the south. --Ezek. xl" {
-    }
-
-    sense definition="5. The act of looking forward; foresight; anticipation; as, a prospect of the future state. --Locke. Is he a prudent man as to his temporal estate, that lays designs only for a day, without any prospect to, or provision for, the remaining part of life ? --Tillotson" {
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a search; to seek; to explore, as for mines or the like; as, to prospect for gold." {
+    }
+  }
 }

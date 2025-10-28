@@ -1,22 +1,79 @@
 dictionary-entry headword="Join" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Joined}; p. pr. & vb. n. {Joining}."
-
-  part-of-speech pos="verb" {
-    sense definition="Join (join), v. t. [OE. joinen, joignen, F. joindre, fr. L. jungere to yoke, bind together, join; akin to jugum yoke. See" {
+  
+  etymology "[OE. joinen, joignen, F. joindre, fr. L. jungere to yoke, bind together, join; akin to jugum yoke. See Yoke, and cf. Conjugal, Junction, Junta.]"
+  pronunciation respelling="(join)" language="en" script="Latn"
+  pronunciation respelling="(joind)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring together, literally or figuratively; to place in contact; to connect; to couple; to unite; to combine; to associate; to add; to append." {
+      
+      example sentence="Woe unto them that join house to house." {
+        citation source="Is. v. 8."
+      }
+      
+      example sentence="""
+Held up his left hand, which did flame and burn
+ Like twenty torches joined.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Thy tuneful voice with numbers join." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To associate one’s self to; to be or become connected with; to league one's self with; to unite with; as, to join a party; to join the church." {
+      
+      example sentence="We jointly now to join no other head." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To unite in marriage." {
+      
+      example sentence="He that joineth his virgin in matrimony." {
+        citation source="Wyclif."
+      }
+      
+      example sentence="What, therefore, God hath joined together, let not man put asunder." {
+        citation source="Matt. xix. 6."
+      }
+    }
+    
+    sense definition="To enjoin upon; to command." {
+      
+      example sentence="They join them penance, as they call it." {
+        citation source="Tyndale."
+      }
+    }
+    
+    sense definition="To accept, or engage in, as a contest; as, to join encounter, battle, issue." {
+    }
   }
-
-  phrase key="Yoke" {
-    definition "To bring together, literally or figuratively; to place in contact; to connect; to couple; to unite; to combine; to associate; to add; to append. Woe unto them that join house to house. --Is. v. 8. Held up his left hand, which did flame and burn Like twenty torches joined. --Shak. Thy tuneful voice with numbers join. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be contiguous, close, or in contact; to come together; to unite; to mingle; to form a union; as, the bones of the skull join; two rivers join." {
+      
+      example sentence="Whose house joined hard to the synagogue." {
+        citation source="Acts xviii. 7."
+      }
+      
+      example sentence="Should we again break thy commandments, and join in affinity with the people of these abominations?" {
+        citation source="Ezra ix. 14."
+      }
+      
+      example sentence="Nature and fortune joined to make thee great." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To join battle" {
-    definition "See under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The line joining two points; the point common to two intersecting lines." {
+    }
   }
-
-  phrase key="Issue" {
-    definition "Should we again break thy commandments, and join in affinity with the people of these abominations? --Ezra ix. 14. Nature and fortune joined to make thee great. --Shak. Join \\Join\\, n. The line joining two points; the point common to two intersecting lines. --Henrici"
-  }
-
 }

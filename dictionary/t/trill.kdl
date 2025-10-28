@@ -1,16 +1,66 @@
 dictionary-entry headword="Trill" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. trillen to roll, turn round; of Scand. origin; cf. Sw. trilla to roll, Dan. trilde, Icel. [thorn"
-
-  part-of-speech pos="verb" {
-    sense definition="Trill , v. i. yrla to whirl, and E. thrill. Cf. .] To flow in a small stream, or in drops rapidly succeeding each other; to trickle. --Sir W. Scott. And now and then an ample tear trilled down Her delicate cheek. --Shak. Whispered sounds Of waters, trilling from the riven stone. --Glover. Trill \\Trill\\, v. t. [OE. trillen; cf. Sw. trilla to roll.] To turn round; to twirl. [Obs.] --Gascoigne. Bid him descend and trill another pin. --Chaucer. Trill \\Trill\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Thrill"
-      cross-reference type="related term" target="Trilled"
+  
+  etymology "[OE. trillen to roll, turn round; of Scand. origin; cf. Sw. trilla to roll, Dan. trilde, Icel. þyrla to whirl, and E. thrill. Cf. Thrill.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To flow in a small stream, or in drops rapidly succeeding each other; to trickle." {
+      
+      example sentence="""
+And now and then an ample tear trilled down
+ Her delicate cheek.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Whispered sounds
+ Of waters, trilling from the riven stone.
+""" {
+        citation source="Glover."
+      }
     }
-
   }
-
-  phrase key="Trilling" {
-    definition "A sound, of consonantal character, made with a rapid succession of partial or entire intermissions, by the vibration of some one part of the organs in the mouth -- tongue, uvula, epiglottis, or lip -- against another part; as, the r is a trill in most languages"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To turn round; to twirl." {
+      
+      example sentence="Bid him descend and trill another pin." {
+        citation source="Chaucer."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To impart the quality of a trill to; to utter as, or with, a trill; as, to trill the r; to trill a note." {
+      
+      example sentence="The sober-suited songstress trills her lay." {
+        citation source="Thomson."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To utter trills or a trill; to play or sing in tremulous vibrations of sound; to have a trembling sound; to quaver." {
+      
+      example sentence="To judge of trilling notes and tripping feet." {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sound, of consonantal character, made with a rapid succession of partial or entire intermissions, by the vibration of some one part of the organs in the mouth – tongue, uvula, epiglottis, or lip – against another part; as, the r is a trill in most languages." {
+    }
+    
+    sense definition="The action of the organs in producing such sounds; as, to give a trill to the tongue. d" {
+    }
+    
+    sense definition="A shake or quaver of the voice in singing, or of the sound of an instrument, produced by the rapid alternation of two contiguous tones of the scale; as, to give a trill on the high C. See Shake." {
+    }
+  }
 }

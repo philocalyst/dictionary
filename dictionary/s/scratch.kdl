@@ -1,43 +1,90 @@
 dictionary-entry headword="Scratch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Scratched}; p. pr. & vb. n. {Scratching}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To rub and tear or mark the surface of with something sharp or ragged; to scrape, roughen, or wound slightly by drawing something pointed or rough across, as the claws, the nails, a pin, or the like. Small sand-colored stones, so hard as to scratch glass. --Grew. Be mindful, when invention fails, To scratch your head, and bite your nails. --Swift" {
+  
+  etymology "[OE. cracchen (perhaps influenced by OE. scratten to scratch); cf. OHG. chrazzōn, G. kratzen, OD. kratsen, kretsen, D. krassen, Sw. kratsa to scrape, kratta to rake, to scratch, Dan. kradse to scratch, to scrape, Icel. krota to engrave. Cf. Grate to rub.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To rub and tear or mark the surface of with something sharp or ragged; to scrape, roughen, or wound slightly by drawing something pointed or rough across, as the claws, the nails, a pin, or the like." {
+      
+      example sentence="Small sand-colored stones, so hard as to scratch glass." {
+        citation source="Grew."
+      }
+      
+      example sentence="""
+Be mindful, when invention fails,
+ To scratch your head, and bite your nails.
+""" {
+        citation source="Swift."
+      }
     }
-
-    sense definition="To write or draw hastily or awkwardly. --Swift" {
-      example "Scratch out a pamphlet."
+    
+    sense definition="To write or draw hastily or awkwardly." {
     }
-
-    sense definition="To cancel by drawing one or more lines through, as the name of a candidate upon a ballot, or of a horse in a list; hence, to erase; to efface; -- often with out" {
+    
+    sense definition="To cancel by drawing one or more lines through, as the name of a candidate upon a ballot, or of a horse in a list; hence, to erase; to efface; – often with out." {
     }
-
+    
+    sense definition="To dig or excavate with the claws; as, some animals scratch holes, in which they burrow." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To use the claws or nails in tearing or in digging; to make scratches." {
+      
+      example sentence="Dull, tame things, . . . that will neither bite nor scratch." {
+        citation source="Dr. H. More."
+      }
+    }
+    
+    sense definition="To score, not by skillful play but by some fortunate chance of the game." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To dig or excavate with the claws; as, some animals scratch holes, in which they burrow" {
+    
+    sense definition="A break in the surface of a thing made by scratching, or by rubbing with anything pointed or rough; a slight wound, mark, furrow, or incision." {
+      
+      example sentence="The coarse file . . . makes deep scratches in the work." {
+        citation source="Moxon."
+      }
+      
+      example sentence="These nails with scratches deform my breast." {
+        citation source="Prior."
+      }
+      
+      example sentence="""
+God forbid a shallow scratch should drive
+ The prince of Wales from such a field as this.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A line across the prize ring; up to which boxers are brought when they join fight; hence, test, trial, or proof of courage; as, to bring to the scratch; to come up to the scratch." {
+    }
+    
+    sense definition="Minute, but tender and troublesome, excoriations, covered with scabs, upon the heels of horses which have been used where it is very wet or muddy." {
+    }
+    
+    sense definition="A kind of wig covering only a portion of the head." {
+    }
+    
+    sense definition="A shot which scores by chance and not as intended by the player; a fluke." {
+    }
+    
+    sense definition="a shot which results in a penalty, such as dropping the cue ball in a pocket without hitting another ball." {
+    }
+    
+    sense definition="In various sports, the line from which the start is made, except in the case of contestants receiving a distance handicap." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="To scratch a ticket" {
-    definition "To use the claws or nails in tearing or in digging; to make scratches. Dull, tame things, . . . that will neither bite nor scratch. --Dr. H. More"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Made, done, or happening by chance; arranged with little or no preparation; determined by circumstances; haphazard; as, a scratch team; a scratch crew for a boat race; a scratch shot in billiards." {
+    }
   }
-
-  phrase key="Scratch race" {
-    definition "A break in the surface of a thing made by scratching, or by rubbing with anything pointed or rough; a slight wound, mark, furrow, or incision. The coarse file . . . makes deep scratches in the work. --Moxon. These nails with scratches deform my breast. --Prior. God forbid a shallow scratch should drive The prince of Wales from such a field as this. --Shak"
-  }
-
-  phrase key="Scratch cradle" {
-    definition "See , under"
-  }
-
-  phrase key="Scratch grass" {
-    definition "a climbing knotweed () with a square stem beset with fine recurved prickles along the angles"
-  }
-
-  phrase key="Scratch wig" {
-    definition "Same as , 4, above. --Thackeray. Scratch \\Scratch\\, n. In various sports, the line from which the start is made, except in the case of contestants receiving a distance handicap"
-  }
-
 }

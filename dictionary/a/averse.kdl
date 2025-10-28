@@ -1,16 +1,40 @@
 dictionary-entry headword="Averse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*verse\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Averse , v. t. & i. To turn away. --B. Jonson. Averse \\A*verse\"\\, a. [L. aversus, p. p. of avertere. See" {
+  
+  etymology "[L. aversus, p. p. of avertere. See Avert.]"
+  pronunciation respelling="A-verse′" language="en" script="Latn"
+  pronunciation respelling="A-verse′" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Turned away or backward." {
+      
+      example sentence="""
+The tracks averse a lying notice gave,
+ And led the searcher backward from the cave.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Having a repugnance or opposition of mind; disliking; disinclined; unwilling; reluctant." {
+      
+      example sentence="Averse alike to flatter, or offend." {
+        citation source="Pope."
+      }
+      
+      example sentence="Men who were averse to the life of camps." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Pass by securely as men averse from war." {
+        citation source="Micah ii. 8."
+      }
+    }
   }
-
-  phrase key="Avert" {
-    definition "Turned away or backward. The tracks averse a lying notice gave, And led the searcher backward from the cave. --Dryden"
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To turn away." {
+    }
   }
-
 }

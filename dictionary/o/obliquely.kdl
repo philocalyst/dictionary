@@ -1,11 +1,20 @@
 dictionary-entry headword="Obliquely" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ob*lique\"ly" region="General American"
-
+  pronunciation respelling="Ob-lique′ly" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Obliquely , adv. In an oblique manner; not directly; indirectly. --Bp. Fell. Declining from the noon of day, The sun obliquely shoots his burning ray. --Pope His discourse tends obliquely to the detracting from others. --Addison" {
-      example "Truth obliquely leveled."
+    
+    sense definition="In an oblique manner; not directly; indirectly." {
+      
+      example sentence="""
+Declining from the noon of day,
+ The sun obliquely shoots his burning ray.
+""" {
+        citation source="Pope"
+      }
+      
+      example sentence="His discourse tends obliquely to the detracting from others." {
+        citation source="Addison."
+      }
     }
-
   }
-
 }

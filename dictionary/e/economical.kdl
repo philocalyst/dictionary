@@ -1,31 +1,54 @@
 dictionary-entry headword="Economical" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E`co*nom\"ic" region="General American"
-
-  etymology "F. ['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Pertaining to the household; domestic. --Milton" {
-      example "In this economical misfortune [of ill-assorted matrimony.]"
-    }
-
-    sense definition="Relating to domestic economy, or to the management of household affairs. And doth employ her economic art And busy care, her household to preserve. --Sir J. Davies" {
-    }
-
-    sense definition="Managing with frugality; guarding against waste or unnecessary expense; careful and frugal in management and in expenditure; -- said of character or habits. Just rich enough, with economic care, To save a pittance. --Harte" {
-    }
-
-    sense definition="Managed with frugality; not marked with waste or extravagance; frugal; -- said of acts; saving; as, an economical use of money or of time" {
-    }
-
-    sense definition="Regulative; relating to the adaptation of means to an end. --Grew. Note: Economical is the usual form when meaning frugal, saving; economic is the form commonly used when meaning pertaining to the management of a household, or of public affairs" {
-    }
-
-  }
-
+  
+  etymology "[F. économique, L. oeconomicus orderly, methodical, Gr. � economical. See Economy.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Eˊco-nom′ic " language="en" script="Latn"
+  pronunciation respelling="Eˊco-nom′ic-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Relating to the means of living, or the resources and wealth of a country; relating to political economy; as, economic purposes; economical truths. These matters economical and political. --J. C. Shairp. There was no economical distress in England to prompt the enterprises of colonization. --Palfrey. Economic questions, such as money, usury, taxes, lands, and the employment of the people. --H. C. Baird" {
+    
+    sense definition="Pertaining to the household; domestic." {
     }
-
+    
+    sense definition="Relating to domestic economy, or to the management of household affairs." {
+      
+      example sentence="""
+And doth employ her economic art
+ And busy care, her household to preserve.
+""" {
+        citation source="Sir J. Davies."
+      }
+    }
+    
+    sense definition="Managing with frugality; guarding against waste or unnecessary expense; careful and frugal in management and in expenditure; – said of character or habits." {
+      
+      example sentence="""
+Just rich enough, with economic care,
+ To save a pittance.
+""" {
+        citation source="Harte."
+      }
+    }
+    
+    sense definition="Managed with frugality; not marked with waste or extravagance; using the minimum of time or effort or resources required for effectiveness; frugal; – said of acts; saving; as, an economical use of money or of time; an economic use of home heating oil." {
+    }
+    
+    sense definition="of or pertaining to the national or regional economy; relating to political economy; relating to the means of living, or the resources and wealth of a country; relating to the production or consumption of goods and services of a nation or region; as, economic growth; economic purposes; economical truths; an economic downturn." {
+      
+      example sentence="These matters economical and political." {
+        citation source="J. C. Shairp."
+      }
+      
+      example sentence="There was no economical distress in England to prompt the enterprises of colonization." {
+        citation source="Palfrey."
+      }
+      
+      example sentence="Economic questions, such as money, usury, taxes, lands, and the employment of the people." {
+        citation source="H. C. Baird."
+      }
+    }
+    
+    sense definition="Regulative; relating to the adaptation of means to an end." {
+    }
   }
-
 }

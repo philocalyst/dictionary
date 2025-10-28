@@ -1,29 +1,63 @@
 dictionary-entry headword="Moan" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="To bewail audibly; to lament. Ye floods, ye woods, ye echoes, moan My dear Columbo, dead and gone. --Prior" {
+  
+  etymology "[AS. mǣnan to moan, also, to mean; but in the latter sense perh. a different word. Cf. Mean to intend.]"
+  pronunciation respelling="(mōn)" language="en" script="Latn"
+  pronunciation respelling="(mōnd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a low prolonged sound of grief or pain, whether articulate or not; to groan softly and continuously." {
+      
+      example sentence="Unpitied and unheard, where misery moans." {
+        citation source="Thomson."
+      }
+      
+      example sentence="""
+Let there bechance him pitiful mischances,
+ To make him moan.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To afflict; to distress. Which infinitely moans me. --Beau. & Fl. Moan \\Moan\\, n. [OE. mone. See , v. i.]" {
-      cross-reference type="related term" target="Moan"
+    
+    sense definition="To emit a sound like moan; – said of things inanimate; as, the wind moans." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A low prolonged sound, articulate or not, indicative of pain or of grief; a low groan. Sullen moans, hollow groans. --Pope" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To bewail audibly; to lament." {
+      
+      example sentence="""
+Ye floods, ye woods, ye echoes, moan
+ My dear Columbo, dead and gone.
+""" {
+        citation source="Prior."
+      }
     }
-
-    sense definition="A low mournful or murmuring sound; -- of things. Rippling waters made a pleasant moan. --Byron. Moan \\Moan\\ (m[=o]n), v. i. [imp. & p. p. (m[=o]nd); p. pr. & vb. n. .] [AS. m[=ae]nan to moan, also, to mean; but in the latter sense perh. a different word. Cf" {
-      cross-reference type="related term" target="Moaned"
-      cross-reference type="related term" target="Moaning"
+    
+    sense definition="To afflict; to distress." {
+      
+      example sentence="Which infinitely moans me." {
+        citation source="Beau. & Fl."
+      }
     }
-
   }
-
-  phrase key="Mean" {
-    definition "To make a low prolonged sound of grief or pain, whether articulate or not; to groan softly and continuously. Unpitied and unheard, where misery moans. --Thomson. Let there bechance him pitiful mischances, To make him moan. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A low prolonged sound, articulate or not, indicative of pain or of grief; a low groan." {
+      
+      example sentence="Sullen moans, hollow groans." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A low mournful or murmuring sound; – of things." {
+      
+      example sentence="Rippling waters made a pleasant moan." {
+        citation source="Byron."
+      }
+    }
   }
-
 }

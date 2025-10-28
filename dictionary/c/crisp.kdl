@@ -1,52 +1,86 @@
 dictionary-entry headword="Crisp" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. crisp, fr. L. crispus; cf. carpere to pluck, card (wool), and E. harvest. Cf. {Crape}."
-
-  part-of-speech pos="noun" {
-    sense definition="Curling in stiff curls or ringlets; as, crisp hair" {
-    }
-
-    sense definition="Curled with the ripple of the water. [Poetic] You nymphs called Naiads, of the winding brooks . . . Leave jour crisp channels. --Shak" {
-    }
-
-    sense definition="Lively; sparking; effervescing. Your neat crisp claret. --Beau. & Fl" {
-    }
-
-    sense definition="To curl; to form into ringlets, as hair, or the nap of cloth; to interweave, as the branches of trees" {
-    }
-
-    sense definition="To cause to undulate irregularly, as crape or water; to wrinkle; to cause to ripple. Cf. . The lover with the myrtle sprays Adorns his crisped tresses. --Drayton. Along the crisped shades and bowers. --Milton. The crisped brooks, Rolling on orient pearl and sands of gold. --Milton" {
-      cross-reference type="related term" target="Crimp"
-    }
-
-    sense definition="To make crisp or brittle, as in cooking" {
-    }
-
-  }
-
+  
+  etymology "[AS. crisp, fr. L. crispus; cf. carpere to pluck, card (wool), and E. harvest. Cf. Crape.]"
+  pronunciation respelling="(kr?sp)" language="en" script="Latn"
+  pronunciation respelling="(kr?spt)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Brittle; friable; in a condition to break with a short, sharp fracture; as, crisp snow. The cakes at tea ate short and crisp. --Goldsmith" {
+    
+    sense definition="Curling in stiff curls or ringlets; as, crisp hair." {
     }
-
-    sense definition="Possessing a certain degree of firmness and freshness; in a fresh, unwilted condition. It [laurel] has been plucked nine months, and yet looks as hale and crisp as if it would last ninety years. --Leigh Hunt" {
+    
+    sense definition="Curled with the ripple of the water." {
+      
+      example sentence="""
+You nymphs called Naiads, of the winding brooks . . . 
+ Leave jour crisp channels.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Brisk; crackling; cheerful; lively. The snug, small room, and the crisp fire. --Dickens. Crisp \\Crisp\\, v. t. [imp. & p. p. (kr?spt); p. pr. & vb. n. .] [L. crispare, fr. crispus. See . a. ]" {
-      cross-reference type="related term" target="Crisped"
-      cross-reference type="related term" target="Crisping"
-      cross-reference type="related term" target="Crisp"
+    
+    sense definition="Brittle; friable; in a condition to break with a short, sharp fracture; as, crisp snow." {
+      
+      example sentence="The cakes at tea ate short and crisp." {
+        citation source="Goldsmith."
+      }
     }
-
+    
+    sense definition="Possessing a certain degree of firmness and freshness; in a fresh, unwilted condition." {
+      
+      example sentence="It [laurel] has been plucked nine months, and yet looks as hale and crisp as if it would last ninety years." {
+        citation source="Leigh Hunt."
+      }
+    }
+    
+    sense definition="Lively; sparking; effervescing." {
+      
+      example sentence="Your neat crisp claret." {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="Brisk; crackling; cheerful; lively." {
+      
+      example sentence="The snug, small room, and the crisp fire." {
+        citation source="Dickens."
+      }
+    }
   }
-
-  phrase key="Crisping iron" {
-    definition "an instrument by which hair or any textile fabric is crisped"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To curl; to form into ringlets, as hair, or the nap of cloth; to interweave, as the branches of trees." {
+    }
+    
+    sense definition="To cause to undulate irregularly, as crape or water; to wrinkle; to cause to ripple. Cf. Crimp." {
+      
+      example sentence="""
+The lover with the myrtle sprays
+ Adorns his crisped tresses.
+""" {
+        citation source="Drayton."
+      }
+      
+      example sentence="Along the crisped shades and bowers." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+The crisped brooks,
+ Rolling on orient pearl and sands of gold.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To make crisp or brittle, as in cooking." {
+    }
   }
-
-  phrase key="Crisping pin" {
-    definition "the simplest form of crisping iron. --Is. iii. 22"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is crisp or brittle; the state of being crisp or brittle; as, burned to a crisp; specifically, the rind of roasted pork; crackling." {
+    }
   }
-
 }

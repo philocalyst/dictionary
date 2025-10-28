@@ -1,20 +1,44 @@
 dictionary-entry headword="Pump" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Pumped} (p[u^"
-
-  part-of-speech pos="adjective" {
-    sense definition="To raise with a pump, as water or other liquid" {
-    }
-
-    sense definition="To draw water, or the like, from; to from water by means of a pump; as, they pumped the well dry; to pump a ship" {
-    }
-
-  }
-
+  
+  etymology "[Probably so called as being worn for pomp or ornament. See Pomp.]"
+  pronunciation respelling="(pŭmp)" language="en" script="Latn"
+  pronunciation respelling="(pŭmt; 215)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Figuratively, to draw out or obtain, as secrets or money, by persistent questioning or plying; to question or ply persistently in order to elicit something, as information, money, etc. But pump not me for politics. --Otway. Pump \\Pump\\ (p[u^]mp), n. [Probably so called as being worn for pomp or ornament. See .] A low shoe with a thin sole. Pump \\Pump\\, n. [Akin to D. pomp, G. pumpe, F. pompe; of unknown origin.] An hydraulic machine, variously constructed, for raising or transferring fluids, consisting essentially of a moving piece or piston working in a hollow cylinder or other cavity, with valves properly placed for admitting or retaining the fluid as it is drawn or driven through them by the action of the piston" {
-      cross-reference type="related term" target="Pomp"
+    
+    sense definition="A low shoe with a thin sole." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An hydraulic machine, variously constructed, for raising or transferring fluids, consisting essentially of a moving piece or piston working in a hollow cylinder or other cavity, with valves properly placed for admitting or retaining the fluid as it is drawn or driven through them by the action of the piston." {
+      
+      label type="domain" value="Steam Engine"
+      
+      label type="domain" value="Naut."
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To raise with a pump, as water or other liquid." {
+    }
+    
+    sense definition="To draw water, or the like, from; to from water by means of a pump; as, they pumped the well dry; to pump a ship." {
+    }
+    
+    sense definition="Figuratively, to draw out or obtain, as secrets or money, by persistent questioning or plying; to question or ply persistently in order to elicit something, as information, money, etc." {
+      
+      example sentence="But pump not me for politics." {
+        citation source="Otway."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To work, or raise water, a pump." {
+    }
+  }
 }

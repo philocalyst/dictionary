@@ -1,38 +1,54 @@
 dictionary-entry headword="Peak" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. pek, AS. peac, perh of Celtic origin; cf. Ir. peac a sharp-pointed thing. Cf. {Pike}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A point; the sharp end or top of anything that terminates in a point; as, the peak, or front, of a cap. --Beau. & Fl" {
-      example "Run your beard into a peak."
-    }
-
-    sense definition="The top, or one of the tops, of a hill, mountain, or range, ending in a point; often, the whole hill or mountain, esp. when isolated; as, the Peak of Teneriffe. Silent upon a peak in Darien. --Keats" {
-    }
-
-    sense definition="The upper aftermost corner of a fore-and-aft sail; -- used in many combinations; as, peak-halyards, peak-brails, etc. (b) The narrow part of a vessel's bow, or the hold within it. (c) The extremity of an anchor fluke; the bill. [In the last sense written also and .]" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="pea"
-      cross-reference type="related term" target="pee"
-    }
-
-  }
-
+  
+  etymology "[OE. pek, AS. peac, perh of Celtic origin; cf. Ir. peac a sharp-pointed thing. Cf. Pike.]"
+  pronunciation respelling="(pēk)" language="en" script="Latn"
+  pronunciation respelling="(pēkt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Peag , n. [Prob. of North Amer. Indian origin.] A kind of aboriginal shell money, or wampum, of the Atlantic coast of the United States; -- originally applied only to polished white cylindrical beads" {
+    
+    sense definition="A point; the sharp end or top of anything that terminates in a point; as, the peak, or front, of a cap." {
     }
-
+    
+    sense definition="The top, or one of the tops, of a hill, mountain, or range, ending in a point; often, the whole hill or mountain, esp. when isolated; as, the Peak of Teneriffe." {
+      
+      example sentence="Silent upon a peak in Darien." {
+        citation source="Keats."
+      }
+    }
+    
+    sense definition="The upper aftermost corner of a fore-and-aft sail; – used in many combinations; as, peak-halyards, peak-brails, etc." {
+    }
+    
+    sense definition="The narrow part of a vessel’s bow, or the hold within it." {
+    }
+    
+    sense definition="The extremity of an anchor fluke; the bill." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Fore peak" {
-    definition "See under . Peak \\Peak\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To rise or extend into a peak or point; to form, or appear as, a peak." {
+      
+      example sentence="There peaketh up a mighty high mount." {
+        citation source="Holand."
+      }
+    }
+    
+    sense definition="To acquire sharpness of figure or features; hence, to look thin or sickly." {
+    }
+    
+    sense definition="To pry; to peep slyly." {
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Peaking" {
-    definition "To rise or extend into a peak or point; to form, or appear as, a peak. There peaketh up a mighty high mount. --Holand"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To raise to a position perpendicular, or more nearly so; as, to peak oars, to hold them upright; to peak a gaff or yard, to set it nearer the perpendicular." {
+    }
   }
-
-  phrase key="Peak arch" {
-    definition "a pointed or Gothic arch. Peak \\Peak\\, v. t. To raise to a position perpendicular, or more nearly so; as, to peak oars, to hold them upright; to peak a gaff or yard, to set it nearer the perpendicular"
-  }
-
 }

@@ -1,40 +1,59 @@
 dictionary-entry headword="Aspect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="As\"pect" region="General American"
-
+  
+  etymology "[L. aspectus, fr. aspicere, aspectum, to look at; ad + spicere, specere, to look, akin to E. spy.]"
+  pronunciation respelling="As′pect" language="en" script="Latn"
+  pronunciation respelling="As-pect′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of looking; vision; gaze; glance. [R.] --Bacon. His aspect was bent on the ground. --Sir W. Scott" {
-      example "The basilisk killeth by aspect."
+    
+    sense definition="The act of looking; vision; gaze; glance." {
+      
+      example sentence="His aspect was bent on the ground." {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="Look, or particular appearance of the face; countenance; mien; air. --Dryden. [Craggs] with aspect open shall erect his head. --Pope" {
-      example "Serious in aspect."
+    
+    sense definition="Look, or particular appearance of the face; countenance; mien; air." {
+      
+      example sentence="[Craggs] with aspect open shall erect his head." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="The situation of planets or stars with respect to one another, or the angle formed by the rays of light proceeding from them and meeting at the eye; the joint look of planets or stars upon each other or upon the earth. --Milton. Note: The aspects which two planets can assume are five; sextile, ?, when the planets are 60[deg] apart; quartile, or quadrate, ?, when their distance is 90[deg] or the quarter of a circle; trine, ?, when the distance is 120[deg]; opposition, ?, when the distance is 180[deg], or half a circle; and conjunction, ?, when they are in the same degree. Astrology taught that the aspects of the planets exerted an influence on human affairs, in some situations for good and in others for evil" {
-      label type="domain" value="Astrol"
+    
+    sense definition="Appearance to the eye or the mind; look; view." {
+      
+      example sentence="The true aspect of a world lying in its rubbish." {
+        citation source="T. Burnet."
+      }
     }
-
-    sense definition="The influence of the stars for good or evil; as, an ill aspect. --Shak. The astrologers call the evil influences of the stars evil aspects. --Bacon" {
-      label type="domain" value="Astrol"
+    
+    sense definition="Position or situation with regard to seeing; that position which enables one to look in a particular direction; position in relation to the points of the compass; as, a house has a southern aspect, that is, a position which faces the south." {
     }
-
+    
+    sense definition="Prospect; outlook." {
+      
+      example sentence="This town affords a good aspect toward the hill from whence we descended." {
+        citation source="Evelyn."
+      }
+    }
+    
+    sense definition="The situation of planets or stars with respect to one another, or the angle formed by the rays of light proceeding from them and meeting at the eye; the joint look of planets or stars upon each other or upon the earth." {
+    }
+    
+    sense definition="The influence of the stars for good or evil; as, an ill aspect." {
+      
+      example sentence="The astrologers call the evil influences of the stars evil aspects."
+    }
+    
+    sense definition="A view of a plane from a given direction, usually from above; more exactly, the manner of presentation of a plane to a fluid through which it is moving or to a current. If an immersed plane meets a current of fluid long side foremost, or in broadside aspect, it sustains more pressure than when placed short side foremost. Hence, long narrow wings are more effective than short broad ones of the same area." {
+      
+      label type="domain" value="Geom."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Appearance to the eye or the mind; look; view. --Macaulay. The true aspect of a world lying in its rubbish. --T. Burnet" {
-      example "The aspect of affairs."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To behold; to look at." {
     }
-
-    sense definition="Position or situation with regard to seeing; that position which enables one to look in a particular direction; position in relation to the points of the compass; as, a house has a southern aspect, that is, a position which faces the south" {
-    }
-
-    sense definition="Prospect; outlook. [Obs.] This town affords a good aspect toward the hill from whence we descended. --Evelyn" {
-    }
-
   }
-
-  phrase key="Aspect of a plane" {
-    definition "the direction of the plane. Aspect \\As*pect\"\\, v. t. To behold; to look at. [Obs.]"
-  }
-
 }

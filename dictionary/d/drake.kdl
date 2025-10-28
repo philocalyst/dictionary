@@ -1,22 +1,45 @@
 dictionary-entry headword="Drake" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. draca dragon, L. draco. See {Dragon}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A dragon. [Obs.] Beowulf resolves to kill the drake. --J. A. Harrison" {
-      label type="domain" value="Beowulf"
+  
+  etymology "[Akin to LG. drake, OHG. antrache, anetrecho, G. enterich, Icel. andriki, Dan. andrik, OSw. andrak, andrage, masc., and fr. AS. ened, fem., duck; akin to D. eend, G. ente, Icel. önd, Dan. and, Sw. and, Lith. antis, L. anas, Gr. � (for �), and perh. Skr. āti a water fowl. √207. In English the first part of the word was lost. The ending is akin to E. rich. Cf. Gulaund.]"
+  pronunciation respelling="(drāk)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The male of the duck kind." {
     }
-
-    sense definition="A small piece of artillery. [Obs.] Two or three shots, made at them by a couple of drakes, made them stagger. --Clarendon. Drake \\Drake\\, n. [Cf. F. dravik, W. drewg, darnel, cockle, etc.] Wild oats, brome grass, or darnel grass; -- called also" {
+    
+    sense definition="The drake fly." {
+      
+      example sentence="The drake will mount steeple height into the air." {
+        citation source="Walton."
+      }
+      
+      example sentence="The dark drake fly, good in August." {
+        citation source="Walton."
+      }
     }
-
   }
-
-  phrase key="drawk" {
-    definition "The male of the duck kind"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A dragon." {
+      
+      example sentence="Beowulf resolves to kill the drake." {
+        citation source="J. A. Harrison (Beowulf)."
+      }
+    }
+    
+    sense definition="A small piece of artillery." {
+      
+      example sentence="Two or three shots, made at them by a couple of drakes, made them stagger." {
+        citation source="Clarendon."
+      }
+    }
   }
-
-  phrase key="Drake fly" {
-    definition "a kind of fly, sometimes used in angling. The dark drake fly, good in August. --Walton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Wild oats, brome grass, or darnel grass; – called also drawk, dravick, and drank." {
+    }
   }
-
 }

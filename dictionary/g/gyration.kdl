@@ -1,22 +1,23 @@
 dictionary-entry headword="Gyration" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gy*ra\"tion" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of turning or whirling, as around a fixed center; a circular or spiral motion; motion about an axis; rotation; revolution. The gyrations of an ascending balloon. --De Quincey. If a burning coal be nimbly moved round in a circle, with gyrations continually repeated, the whole circle will appear like fire. --Sir I. Newton" {
+  pronunciation respelling="(jī̍-rā′shŭn)" language="en" script="Latn"
+  pronunciation respelling="Gy-ra′tion " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of turning or whirling, as around a fixed center; a circular or spiral motion; motion about an axis; rotation; revolution." {
+      
+      example sentence="The gyrations of an ascending balloon." {
+        citation source="De Quincey."
+      }
+      
+      example sentence="If a burning coal be nimbly moved round in a circle, with gyrations continually repeated, the whole circle will appear like fire." {
+        citation source="Sir I. Newton."
+      }
     }
-
-    sense definition="One of the whorls of a spiral univalve shell" {
-      label type="domain" value="Zol"
+    
+    sense definition="One of the whorls of a spiral univalve shell." {
+      
+      label type="domain" value="Mech."
     }
-
   }
-
-  phrase key="Center of gyration" {
-    definition "See under"
-  }
-
-  phrase key="Radius of gyration" {
-    definition "the distance between the axis of a rotating body and its center of gyration. --Rankine"
-  }
-
 }

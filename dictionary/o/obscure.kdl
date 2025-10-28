@@ -1,24 +1,91 @@
 dictionary-entry headword="Obscure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ob*scure\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Obscure , v. i. To conceal one's self; to hide; to keep dark. How! There's bad news. I must obscure, and hear it. --Beau. & Fl. Obscure \\Ob*scure\"\\, n. Obscurity. [Obs.] --Milton. Obscure \\Ob*scure\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. obscurare, fr. obscurus: cf. OF. obscurer. See , a.] To render obscure; to darken; to make dim; to keep in the dark; to hide; to make less visible, intelligible, legible, glorious, beautiful, or illustrious. They are all couched in a pit hard by Herne's oak, with obscured lights. --Shak. Why, 't is an office of discovery, love, And I should be obscured. --Shak. There is scarce any duty which has been so obscured by the writings of learned men as this. --Wake. And seest not sin obscures thy godlike frame? --Dryden. Obscure \\Ob*scure\"\\, a. [Compar. ; superl" {
-      cross-reference type="related term" target="Obscured"
-      cross-reference type="related term" target="Obscuring"
-      cross-reference type="related term" target="Obscure"
-      cross-reference type="related term" target="Obscurer"
+  
+  etymology "[L. obscurus, orig., covered; ob- (see Ob-) + a root probably meaning, to cover; cf. L. scutum shield, Skr. sku to cover: cf. F. obscur. Cf. Sky.]"
+  pronunciation respelling="(ŏb-skūr′)" language="en" script="Latn"
+  pronunciation respelling="(ŏb-skūr′ẽr)" language="en" script="Latn"
+  pronunciation respelling="(ŏb-skūrd′)" language="en" script="Latn"
+  pronunciation respelling="(ŏb-skūr′)" language="en" script="Latn"
+  pronunciation respelling="Ob-scure′ " language="en" script="Latn"
+  pronunciation respelling="Ob-scure′" language="en" script="Latn"
+  pronunciation respelling="Ob-scure′ " language="en" script="Latn"
+  pronunciation respelling="Ob-scure′" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Covered over, shaded, or darkened; destitute of light; imperfectly illuminated; dusky; dim." {
+      
+      example sentence="His lamp shall be put out in obscure darkness." {
+        citation source="Prov. xx. 20."
+      }
     }
-
+    
+    sense definition="Of or pertaining to darkness or night; inconspicuous to the sight; indistinctly seen; hidden; retired; remote from observation; unnoticed." {
+      
+      example sentence="""
+The obscure bird
+ Clamored the livelong night.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The obscure corners of the earth." {
+        citation source="Sir J. Davies."
+      }
+    }
+    
+    sense definition="Not noticeable; humble; mean." {
+    }
+    
+    sense definition="Not easily understood; not clear or legible; abstruse or incomprehensible; as, an obscure passage or inscription." {
+    }
+    
+    sense definition="Not clear, full, or distinct; clouded; imperfect; as, an obscure view of remote objects." {
+      
+      label type="domain" value="Opt."
+    }
   }
-
-  phrase key="Obscurest" {
-    definition "Covered over, shaded, or darkened; destitute of light; imperfectly illuminated; dusky; dim. His lamp shall be put out in obscure darkness. --Prov. xx"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To render obscure; to darken; to make dim; to keep in the dark; to hide; to make less visible, intelligible, legible, glorious, beautiful, or illustrious." {
+      
+      example sentence="They are all couched in a pit hard by Herne’s oak, with obscured lights." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Why, 't is an office of discovery, love,
+ And I should be obscured.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="There is scarce any duty which has been so obscured by the writings of learned men as this." {
+        citation source="Wake."
+      }
+      
+      example sentence="And seest not sin obscures thy godlike frame?" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Obscure rays" {
-    definition "those rays which are not luminous or visible, and which in the spectrum are beyond the limits of the visible portion. Syn: Dark; dim; darksome; dusky; shadowy; misty; abstruse; intricate; difficult; mysterious; retired; unnoticed; unknown; humble; mean; indistinct"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To conceal one's self; to hide; to keep dark." {
+      
+      example sentence="""
+How! There's bad news.
+ I must obscure, and hear it.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Obscurity." {
+    }
+  }
 }

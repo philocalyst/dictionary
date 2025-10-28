@@ -1,16 +1,21 @@
 dictionary-entry headword="Inclusive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*clu\"sive" region="General American"
-
-  etymology "Cf. F. inclusif."
-
-  part-of-speech pos="noun" {
-    sense definition="Inclosing; encircling; surrounding. The inclusive verge Of golden metal that must round my brow. --Shak" {
+  
+  etymology "[Cf. F. inclusif.]"
+  pronunciation respelling="In-clu′sive" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Inclosing; encircling; surrounding." {
+      
+      example sentence="""
+The inclusive verge
+ Of golden metal that must round my brow.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Comprehending the stated limit or extremes; as, from Monday to Saturday inclusive, that is, taking in both Monday and Saturday; -- opposed to" {
-      cross-reference type="related term" target="exclusive"
+    
+    sense definition="Comprehending the stated limit or extremes; as, from Monday to Saturday inclusive, that is, taking in both Monday and Saturday; – opposed to exclusive." {
     }
-
   }
-
 }

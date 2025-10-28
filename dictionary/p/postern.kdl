@@ -1,17 +1,29 @@
 dictionary-entry headword="Postern" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pos\"tern" region="General American"
-
-  etymology "OF. posterne, posterle, F. poterne, fr. L. posterula, fr. posterus coming after. See {Posterior}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Originally, a back door or gate; a private entrance; hence, any small door or gate. He by a privy postern took his flight. --Spenser. Out at the postern, by the abbey wall. --Shak" {
+  
+  etymology "[OF. posterne, posterle, F. poterne, fr. L. posterula, fr. posterus coming after. See Posterior.]"
+  pronunciation respelling="Pos′tern" language="en" script="Latn"
+  pronunciation respelling="Pos′tern" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Originally, a back door or gate; a private entrance; hence, any small door or gate." {
+      
+      example sentence="He by a privy postern took his flight." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Out at the postern, by the abbey wall." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A subterraneous passage communicating between the parade and the main ditch, or between the ditches and the interior of the outworks. --Mahan. Postern \\Pos\"tern\\, a. Back; being behind; private. --Dryden" {
-      label type="domain" value="Fort"
-      example "The postern door."
+    
+    sense definition="A subterraneous passage communicating between the parade and the main ditch, or between the ditches and the interior of the outworks." {
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Back; being behind; private." {
+    }
+  }
 }

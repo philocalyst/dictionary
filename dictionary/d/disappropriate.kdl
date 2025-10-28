@@ -1,17 +1,27 @@
 dictionary-entry headword="Disappropriate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis`ap*pro\"pri*ate" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="To release from individual ownership or possession. --Milton" {
-    }
-
-  }
-
+  pronunciation respelling="Disˊap-pro′pri-ate" language="en" script="Latn"
+  pronunciation respelling="Disˊap-pro′pri-ate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To sever from appropriation or possession a spiritual corporation. Appropriations of the several parsonages . . . would heave been, by the rules of the common law, disappropriated. --Blackstone" {
-      label type="domain" value="Law"
+    
+    sense definition="Severed from the appropriation or possession of a spiritual corporation." {
+      
+      example sentence="The appropriation may be severed, and the church become disappropriate, two ways." {
+        citation source="Blackstone."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To release from individual ownership or possession." {
+    }
+    
+    sense definition="To sever from appropriation or possession a spiritual corporation." {
+      
+      example sentence="Appropriations of the several parsonages . . . would heave been, by the rules of the common law, disappropriated." {
+        citation source="Blackstone."
+      }
+    }
+  }
 }

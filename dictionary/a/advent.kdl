@@ -1,17 +1,27 @@
 dictionary-entry headword="Advent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad`vent" region="General American"
-
-  etymology "L. adventus, fr. advenire, adventum: cf. F. avent. See {Advene}."
-
+  
+  etymology "[L. adventus, fr. advenire, adventum: cf. F. avent. See Advene.]"
+  pronunciation respelling="Adˊvent" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The period including the four Sundays before Christmas" {
-      label type="domain" value="Eccl"
+    
+    sense definition="The period including the four Sundays before Christmas." {
+      
+      label type="domain" value="Eccl."
     }
-
+    
+    sense definition="The first or the expected second coming of Christ." {
+    }
+    
+    sense definition="Coming; any important arrival; approach." {
+      
+      example sentence="Death’s dreadful advent." {
+        citation source="Young."
+      }
+      
+      example sentence="Expecting still his advent home." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Advent Sunday" {
-    definition "The first or the expected second coming of Christ"
-  }
-
 }

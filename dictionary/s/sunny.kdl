@@ -1,45 +1,33 @@
 dictionary-entry headword="Sunny" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sun\"ny" region="General American"
-
+  pronunciation respelling="Sun′ny" language="en" script="Latn"
+  pronunciation respelling="Sun′ny" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Of or pertaining to the sun; proceeding from, or resembling the sun; hence, shining; bright; brilliant; radiant." {
+    }
+    
+    sense definition="Exposed to the rays of the sun; brightened or warmed by the direct rays of the sun; as, a sunny room; the sunny side of a hill." {
+      
+      example sentence="Her blooming mountains and her sunny shores." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Cheerful; genial; as, a sunny disposition." {
+      
+      example sentence="""
+My decayed fair
+ A sunny look of his would soon repair.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the sun; proceeding from, or resembling the sun; hence, shining; bright; brilliant; radiant. --Spenser. --Shak" {
-      example "Sunny beams."
-      example "Sunny locks."
+    
+    sense definition="See Sunfish (b)." {
     }
-
-    sense definition="Sunfish , n. A very large oceanic plectognath fish (, , or ) having a broad body and a truncated tail. (b) Any one of numerous species of perch-like North American fresh-water fishes of the family . They have a broad, compressed body, and strong dorsal spines. Among the common species of the Eastern United States are" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="Mola mola"
-      cross-reference type="related term" target="Mola rotunda"
-      cross-reference type="related term" target="Orthagoriscus mola"
-      cross-reference type="related term" target="Centrachid[ae]"
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Exposed to the rays of the sun; brightened or warmed by the direct rays of the sun; as, a sunny room; the sunny side of a hill. Her blooming mountains and her sunny shores. --Addison" {
-    }
-
-    sense definition="Cheerful; genial; as, a sunny disposition. My decayed fair A sunny look of his would soon repair. --Shak" {
-    }
-
-  }
-
-  phrase key="Lepomis gibbosus" {
-    definition "(called also"
-  }
-
-  phrase key="pumpkin seed" {
-    definition "and ), the blue sunfish, or dollardee (), and the long-eared sunfish (). Several of the species are called also"
-  }
-
-  phrase key="pondfish" {
-    definition "(c) The moonfish, or bluntnosed shiner. (d) The opah. (e) The basking, or liver, shark. (f) Any large jellyfish. Pondfish \\Pond\"fish`\\, n. Any one of numerous species of American fresh-water fishes belonging to the family ; -- called also"
-  }
-
-  phrase key="pond perch" {
-    definition "and . Note: The common pondfish of New England () is called also , , and . See . The long-eared pondfish () of the Eastern United States is distinguished by its very long opercular flap"
-  }
-
 }

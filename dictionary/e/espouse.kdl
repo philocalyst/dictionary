@@ -1,22 +1,32 @@
 dictionary-entry headword="Espouse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Es*pouse\"" region="General American"
-
-  etymology "imp. & p. p. {Espoused}; p. pr. & vb. n. {Espousing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To betroth; to promise in marriage; to give as spouse. A virgin espoused to a man whose name was Joseph. --Luke i. 27" {
+  
+  etymology "[OF. espouser, esposer, F. épouser, L. sponsare to betroth, espouse, fr. sponsus betrothed, p. p. of spondere to promise solemnly or sacredly. Cf. Spouse.]"
+  pronunciation respelling="Es-pouse′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To betroth; to promise in marriage; to give as spouse." {
+      
+      example sentence="A virgin espoused to a man whose name was Joseph." {
+        citation source="Luke i. 27."
+      }
     }
-
-    sense definition="To take to one's self with a view to maintain; to make one's own; to take up the cause of; to adopt; to embrace. --Bacon. Promised faithfully to espouse his cause as soon as he got out of the war. --Bp. Burnet" {
-      example "He espoused that quarrel."
+    
+    sense definition="To take as spouse; to take to wife; to marry." {
+      
+      example sentence="""
+Lavinia will I make my empress, . . . 
+ And in the sacred Pantheon her espouse.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To take to one’s self with a view to maintain; to make one's own; to take up the cause of; to adopt; to embrace." {
+      
+      example sentence="Promised faithfully to espouse his cause as soon as he got out of the war." {
+        citation source="Bp. Burnet."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To take as spouse; to take to wife; to marry. Lavinia will I make my empress, . . . And in the sacred Pantheon her espouse. --Shak" {
-    }
-
-  }
-
 }

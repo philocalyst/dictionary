@@ -1,27 +1,36 @@
 dictionary-entry headword="Felt" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Feel" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Feel , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Felt"
+  
+  etymology "[AS. felt; akin to D. vilt, G. filz, and possibly to Gr. � hair or wool wrought into felt, L. pilus hair, pileus a felt cap or hat.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A cloth or stuff made of matted fibers of wool, or wool and fur, fulled or wrought into a compact substance by rolling and pressure, with lees or size, without spinning or weaving." {
+      
+      example sentence="""
+It were a delicate stratagem to shoe
+ A troop of horse with felt.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A hat made of felt." {
+    }
+    
+    sense definition="A skin or hide; a fell; a pelt." {
+      
+      example sentence="To know whether sheep are sound or not, see that the felt be loose." {
+        citation source="Mortimer."
+      }
+    }
   }
-
-  phrase key="Feeling" {
-    definition "] hlen, Icel. f[=a]lma to grope, and prob. to AS. folm paim of the hand, L. palma. Cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make into felt, or a feltike substance; to cause to adhere and mat together." {
+    }
+    
+    sense definition="To cover with, or as with, felt; as, to felt the cylinder of a steam engine." {
+    }
   }
-
-  phrase key="Fumble" {
-    definition "To perceive by the touch; to take cognizance of by means of the nerves of sensation distributed all over the body, especially by those of the skin; to have sensation excited by contact of (a thing) with the body or limbs. Who feel Those rods of scorpions and those whips of steel. --Creecn"
-  }
-
-  phrase key="To feel the helm" {
-    definition "A cloth or stuff made of matted fibers of wool, or wool and fur, fulled or wrought into a compact substance by rolling and pressure, with lees or size, without spinning or weaving. It were a delicate stratagem to shoe A troop of horse with felt. --Shak"
-  }
-
-  phrase key="Felting" {
-    definition "To make into felt, or a feltike substance; to cause to adhere and mat together. --Sir M. Hale"
-  }
-
 }

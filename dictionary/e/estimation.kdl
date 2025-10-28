@@ -1,25 +1,35 @@
 dictionary-entry headword="Estimation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Es`ti*ma\"tion" region="General American"
-
-  etymology "L. aestimatio, fr. aestimare: cf. F. estimation. See {Esteem}, v. t."
-
-  part-of-speech pos="noun" {
-    sense definition="The act of estimating. --Shak" {
+  
+  etymology "[L. aestimatio, fr. aestimare: cf. F. estimation. See Esteem, transitive verb]"
+  pronunciation respelling="Esˊti-ma′tion" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of estimating." {
     }
-
-    sense definition="An opinion or judgment of the worth, extent, or quantity of anything, formed without using precise data; valuation; as, estimations of distance, magnitude, amount, or moral qualities. If he be poorer that thy estimation, then he shall present himself before the priest, and the priest, and the priest shall value him. --Lev. xxvii" {
+    
+    sense definition="An opinion or judgment of the worth, extent, or quantity of anything, formed without using precise data; valuation; as, estimations of distance, magnitude, amount, or moral qualities." {
+      
+      example sentence="If he be poorer that thy estimation, then he shall present himself before the priest, and the priest, and the priest shall value him." {
+        citation source="Lev. xxvii. 8."
+      }
     }
-
+    
+    sense definition="Favorable opinion; esteem; regard; honor." {
+      
+      example sentence="I shall have estimation among multitude, and honor with the elders." {
+        citation source="Wisdom viii. 10."
+      }
+    }
+    
+    sense definition="Supposition; conjecture." {
+      
+      example sentence="""
+I speak not this in estimation,
+ As what I think might be, but what I know.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="3. Favorable opinion; esteem; regard; honor. I shall have estimation among multitude, and honor with the elders. --Wisdom viii" {
-    }
-
-    sense definition="4. Supposition; conjecture. I speak not this in estimation, As what I think might be, but what I know. --Shak. Syn: Estimate; calculation; computation; appraisement; esteem; honor; regard. See , n" {
-      cross-reference type="related term" target="Estimate"
-    }
-
-  }
-
 }

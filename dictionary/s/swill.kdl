@@ -1,20 +1,54 @@
 dictionary-entry headword="Swill" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. swilen to wash, AS. swilian.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To wash; to drench." {
+      
+      example sentence="""
+As fearfully as doth a galled rock
+ O’erhang and jutty his confounded base,
+ Swilled with the wild and wasteful ocean.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="The wash, or mixture of liquid substances, given to swine; hogwash; -- called also" {
-      cross-reference type="related term" target="swillings"
+    
+    sense definition="To drink in great draughts; to swallow greedily." {
+      
+      example sentence="Well-dressed people, of both sexes, . . . devouring sliced beef, and swilling pork, and punch, and cider." {
+        citation source="Smollett."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Large draughts of liquor; drink taken in excessive quantities. Swill \\Swill\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Swilled"
+    
+    sense definition="To inebriate; to fill with drink." {
+      
+      example sentence="""
+I should be loth
+ To meet the rudeness and swilled insolence
+ Of such late wassailers.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Swilling" {
-    definition "To wash; to drench. [Obs.] As fearfully as doth a galled rock O'erhang and jutty his confounded base, Swilled with the wild and wasteful ocean. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To drink greedily or swinishly; to drink to excess." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The wash, or mixture of liquid substances, given to swine; hogwash; – called also swillings." {
+    }
+    
+    sense definition="Large draughts of liquor; drink taken in excessive quantities." {
+    }
+  }
 }

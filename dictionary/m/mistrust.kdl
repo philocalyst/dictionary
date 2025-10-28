@@ -1,16 +1,30 @@
 dictionary-entry headword="Mistrust" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mis*trust\"" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="To regard with jealousy or suspicion; to suspect; to doubt the integrity of; to distrust. I will never mistrust my wife again. --Shak" {
+  pronunciation respelling="Mis-trust′" language="en" script="Latn"
+  pronunciation respelling="Mis-trust′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Want of confidence or trust; suspicion; distrust." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To forebode as near, or likely to occur; to surmise. By a divine instinct, men's minds mistrust Ensuing dangers. --Shak" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To regard with jealousy or suspicion; to suspect; to doubt the integrity of; to distrust." {
+      
+      example sentence="I will never mistrust my wife again." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To forebode as near, or likely to occur; to surmise." {
+      
+      example sentence="""
+By a divine instinct, men’s minds mistrust
+ Ensuing dangers.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

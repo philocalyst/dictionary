@@ -1,21 +1,33 @@
 dictionary-entry headword="Satisfaction" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sat`is*fac\"tion" region="General American"
-
-  etymology "OE. satisfaccioun, F. satisfaction, fr. L. satisfactio, fr. satisfacere to satisfy. See {Satisfy}."
-
+  
+  etymology "[OE. satisfaccioun, F. satisfaction, fr. L. satisfactio, fr. satisfacere to satisfy. See Satisfy.]"
+  pronunciation respelling="Satˊis-fac′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of satisfying, or the state of being satisfied; gratification of desire; contentment in possession and enjoyment; repose of mind resulting from compliance with its desires or demands. The mind having a power to suspend the execution and satisfaction of any of its desires. --Locke" {
+    
+    sense definition="The act of satisfying, or the state of being satisfied; gratification of desire; contentment in possession and enjoyment; repose of mind resulting from compliance with its desires or demands." {
+      
+      example sentence="The mind having a power to suspend the execution and satisfaction of any of its desires." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="That which satisfies or gratifies; atonement. Die he, or justice must; unless for him Some other, able, and as willing, pay The rigid satisfaction, death for death. --Milton. Syn: Contentment; content; gratification; pleasure; recompense; compensation; amends; remuneration; indemnification; atonement" {
+    
+    sense definition="Settlement of a claim, due, or demand; payment; indemnification; adequate compensation." {
+      
+      example sentence="We shall make full satisfaction." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="That which satisfies or gratifies; atonement." {
+      
+      example sentence="""
+Die he, or justice must; unless for him
+ Some other, able, and as willing, pay
+ The rigid satisfaction, death for death.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Settlement of a claim, due, or demand; payment; indemnification; adequate compensation. We shall make full satisfaction. --Shak" {
-    }
-
-  }
-
 }

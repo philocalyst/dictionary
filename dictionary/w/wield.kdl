@@ -1,21 +1,47 @@
 dictionary-entry headword="Wield" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Wield , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wielded"
+  
+  etymology "[OE. welden to govern, to have power over, to possess, AS. geweldan, gewyldan, from wealdan; akin to OS. waldan, OFries. walda, G. walten, OHG. waltan, Icel. valda, Sw. vålla to occasion, to cause, Dan. volde, Goth. waldan to govern, rule, L. valere to be strong. Cf. Herald, Valiant.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To govern; to rule; to keep, or have in charge; also, to possess." {
+      
+      example sentence="When a strong armed man keepeth his house, all things that he wieldeth ben in peace." {
+        citation source="Wyclif (Luke xi. 21)."
+      }
+      
+      example sentence="Wile [ne will] ye wield gold neither silver ne money in your girdles." {
+        citation source="Wyclif (Matt. x. 9.)"
+      }
     }
-
+    
+    sense definition="To direct or regulate by influence or authority; to manage; to control; to sway." {
+      
+      example sentence="""
+The famous orators . . . whose resistless eloquence
+ Wielded at will that fierce democraty.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Her newborn power was wielded from the first by unprincipled and ambitions men." {
+        citation source="De Quincey."
+      }
+    }
+    
+    sense definition="To use with full command or power, as a thing not too heavy for the holder; to manage; to handle; hence, to use or employ; as, to wield a sword; to wield the scepter." {
+      
+      example sentence="Base Hungarian wight! wilt thou the spigot wield!" {
+        citation source="Shak."
+      }
+      
+      example sentence="Part wield their arms, part curb the foaming steed." {
+        citation source="Milton."
+      }
+      
+      example sentence="Nothing but the influence of a civilized power could induce a savage to wield a spade." {
+        citation source="S. S. Smith."
+      }
+    }
   }
-
-  phrase key="Wielding" {
-    definition "] lla to occasion, to cause, Dan. volde, Goth. waldan to govern, rule, L. valere to be strong. Cf"
-  }
-
-  phrase key="Valiant" {
-    definition "To govern; to rule; to keep, or have in charge; also, to possess. When a strong armed man keepeth his house, all things that he wieldeth ben in peace. --Wyclif (Luke xi. 21). Wile [ne will] ye wield gold neither silver ne money in your girdles. --Wyclif (Matt. x. 9.)"
-  }
-
-  phrase key="To wield the scepter" {
-    definition "to govern with supreme command"
-  }
-
 }

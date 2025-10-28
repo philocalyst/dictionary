@@ -1,18 +1,43 @@
 dictionary-entry headword="Ordain" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Or*dain\"" region="General American"
-
-  etymology "imp. & p. p. {Ordained}; p. pr. & vb. n. {Ordaining}."
-
-  part-of-speech pos="verb" {
-    sense definition="Ordain , v. t. [OE. ordeinen, OF. ordener, F. ordonner, fr. L. ordinare, from ordo, ordinis, order. See , and cf" {
-      cross-reference type="related term" target="Order"
+  
+  etymology "[OE. ordeinen, OF. ordener, F. ordonner, fr. L. ordinare, from ordo, ordinis, order. See Order, and cf. Ordinance.]"
+  pronunciation respelling="Or-dain′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set in order; to arrange according to rule; to regulate; to set; to establish." {
+      
+      example sentence="The stake that shall be ordained on either side." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="To regulate, or establish, by appointment, decree, or law; to constitute; to decree; to appoint; to institute." {
+      
+      example sentence="Jeroboam ordained a feast in the eighth month." {
+        citation source="1 Kings xii. 32."
+      }
+      
+      example sentence="""
+And doth the power that man adores ordain
+ Their doom ?
+""" {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="To set apart for an office; to appoint." {
+      
+      example sentence="Being ordained his special governor." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To invest with ministerial or sacerdotal functions; to introduce into the office of the Christian ministry, by the laying on of hands, or other forms; to set apart by the ceremony of ordination." {
+      
+      example sentence="Meletius was ordained by Arian bishops." {
+        citation source="Bp. Stillingfleet."
+      }
+    }
   }
-
-  phrase key="Ordinance" {
-    definition "To set in order; to arrange according to rule; to regulate; to set; to establish. --Spenser. The stake that shall be ordained on either side. --Chaucer"
-    example "Battle well ordained."
-  }
-
 }

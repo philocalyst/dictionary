@@ -1,25 +1,87 @@
 dictionary-entry headword="Curse" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Curse (k?rs), v. t. [imp. & p. p. (k?rst) or" {
-      cross-reference type="related term" target="Cursed"
+  
+  etymology "[AS. cursian, corsian, perh. of Scand. origin; cf. Dan. korse to make the sign of the cross, Sw. korsa, fr. Dan. & Sw. kors cross, Icel kross, all these Scand. words coming fr. OF. crois, croiz, fr. L. crux cross. Cf. Cross.]"
+  pronunciation respelling="(k?rs)" language="en" script="Latn"
+  pronunciation respelling="(k?rst)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To call upon divine or supernatural power to send injury upon; to imprecate evil upon; to execrate." {
+      
+      example sentence="Thou shalt not . . . curse the ruler of thy people." {
+        citation source="Ex. xxii. 28."
+      }
+      
+      example sentence="Ere sunset I’ll make thee curse the deed." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To bring great evil upon; to be the cause of serious harm or unhappiness to; to furnish with that which will be a cause of deep trouble; to afflict or injure grievously; to harass or torment." {
+      
+      example sentence="""
+On impious realms and barbarous kings impose
+ Thy plagues, and curse 'em with such sons as those.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Curst" {
-    definition "To call upon divine or supernatural power to send injury upon; to imprecate evil upon; to execrate. Thou shalt not . . . curse the ruler of thy people. --Ex. xxii"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To utter imprecations or curses; to affirm or deny with imprecations; to swear." {
+      
+      example sentence="Then began he to curse and to swear." {
+        citation source="Matt. xxi. 74."
+      }
+      
+      example sentence="""
+His spirits hear me,
+ And yet I need must curse.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To curse by bell, book, and candle" {
-    definition "His spirits hear me, And yet I need must curse. --Shak. Curse \\Curse\\, n"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="An invocation of, or prayer for, harm or injury; malediction." {
+      
+      example sentence="""
+Lady, you know no rules of charity,
+ Which renders good for bad, blessings for curses.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Evil pronounced or invoked upon another, solemnly, or in passion; subjection to, or sentence of, divine condemnation." {
+      
+      example sentence="The priest shall write these curses in a book." {
+        citation source="Num. v. 23."
+      }
+      
+      example sentence="Curses, like chickens, come home to roost." {
+        citation source="Old Proverb."
+      }
+    }
+    
+    sense definition="The cause of great harm, evil, or misfortune; that which brings evil or severe affliction; torment." {
+      
+      example sentence="The common curse of mankind, folly and ignorance." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+All that I eat, or drink, or shall beget,
+ Is propagated curse.
+""" {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Card Playing"
+    }
   }
-
-  phrase key="The curse of Scotland" {
-    definition "the nine of diamonds"
-  }
-
-  phrase key="Not worth a curse" {
-    definition "See under . Syn: Malediction; imprecation; execration. See"
-  }
-
 }

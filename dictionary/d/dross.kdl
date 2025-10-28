@@ -1,14 +1,28 @@
 dictionary-entry headword="Dross" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. dros, fr. dre['o"
-
+  
+  etymology "[AS. dros, fr. dreósan to fall. See Dreary.]"
+  pronunciation respelling="(drŏs; 115)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dross , n. san to fall. See" {
+    
+    sense definition="The scum or refuse matter which is thrown off, or falls from, metals in smelting the ore, or in the process of melting; recrement." {
     }
-
+    
+    sense definition="Rust of metals." {
+    }
+    
+    sense definition="Waste matter; any worthless matter separated from the better part; leavings; dregs; refuse." {
+      
+      example sentence="All world’s glory is but dross unclean." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+At the devil's booth are all things sold,
+ Each ounce of dross coats its ounce of gold.
+""" {
+        citation source="Lowell."
+      }
+    }
   }
-
-  phrase key="Dreary" {
-    definition "The scum or refuse matter which is thrown off, or falls from, metals in smelting the ore, or in the process of melting; recrement"
-  }
-
 }

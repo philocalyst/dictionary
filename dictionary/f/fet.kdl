@@ -1,19 +1,26 @@
 dictionary-entry headword="Fet" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. feat, F. fait, and It. fett? slice, G. fetzen rag, Icel. fat garment."
-
+  
+  etymology "[Cf. feat, F. fait, and It. fett� slice, G. fetzen rag, Icel. fat garment.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Fet , n. A piece. [Obs.] --Dryton. Fet \\Fet\\, v. t. [OE. fetten, feten, AS. fetian; akin to AS. f[ae]t a journey, and to E. foot; cf. G. fassen to seize. [root] 77. See , and cf. .] To fetch. [Obs.] And from the other fifty soon the prisoner fet. --Spenser. Fet \\Fet\\, p. p. of . Fetched. [Obs.] --Chaucer. Fette \\Fet\"te\\ (? or ?), v.t. [imp. , p. p. .] [See" {
-      cross-reference type="related term" target="Foot"
-      cross-reference type="related term" target="Fetch"
-      cross-reference type="related term" target="Fette"
-      cross-reference type="related term" target="Fette"
-      cross-reference type="related term" target="Fet"
+    
+    sense definition="A piece." {
     }
-
   }
-
-  phrase key="Fet" {
-    definition "v. t.] To fetch. --Chaucer"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To fetch." {
+      
+      example sentence="And from the other fifty soon the prisoner fet." {
+        citation source="Spenser."
+      }
+    }
   }
-
+  
+  part-of-speech pos="past participle" {
+    
+    sense definition="Fetched." {
+    }
+  }
 }

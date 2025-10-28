@@ -1,26 +1,44 @@
 dictionary-entry headword="Belch" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="interjection" {
-    sense definition="To eject or throw up from the stomach with violence; to eruct. I belched a hurricane of wind. --Swift" {
+  
+  etymology "[OE. belken, AS. bealcan, akin to E. bellow. See Bellow, intransitive verb]"
+  pronunciation respelling="(bĕlch; 224)" language="en" script="Latn"
+  pronunciation respelling="(bĕlch)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To eject or throw up from the stomach with violence; to eruct." {
+      
+      example sentence="I belched a hurricane of wind." {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="To eject violently from within; to cast forth; to emit; to give vent to; to vent." {
+      
+      example sentence="""
+Within the gates that now
+ Stood open wide, belching outrageous flame.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To eject wind from the stomach through the mouth; to eructate." {
+    }
+    
+    sense definition="To issue with spasmodic force or noise." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To eject violently from within; to cast forth; to emit; to give vent to; to vent. Within the gates that now Stood open wide, belching outrageous flame. --Milton. Belch \\Belch\\, v. i" {
+    
+    sense definition="The act of belching; also, that which is belched; an eructation." {
     }
-
-    sense definition="To eject wind from the stomach through the mouth; to eructate" {
+    
+    sense definition="Malt liquor; – vulgarly so called as causing eructation." {
     }
-
-    sense definition="To issue with spasmodic force or noise. --Dryden. Belch \\Belch\\, n" {
-    }
-
-    sense definition="The act of belching; also, that which is belched; an eructation" {
-    }
-
-    sense definition="Malt liquor; -- vulgarly so called as causing eructation. [Obs.] --Dennis" {
-    }
-
   }
-
 }

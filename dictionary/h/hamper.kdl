@@ -1,24 +1,47 @@
 dictionary-entry headword="Hamper" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ham\"per" region="General American"
-
-  etymology "See {Hamper} to shackle."
-
-  part-of-speech pos="adjective" {
-    sense definition="A shackle; a fetter; anything which impedes. --W. Browne" {
-    }
-
-  }
-
+  
+  etymology "[Contr. fr. hanaper.]"
+  pronunciation respelling="(hăm′pẽr)" language="en" script="Latn"
+  pronunciation respelling="(-pẽrd)" language="en" script="Latn"
+  pronunciation respelling="Ham′per " language="en" script="Latn"
+  pronunciation respelling="Ham′per" language="en" script="Latn"
+  pronunciation respelling="Ham′per" language="en" script="Latn"
+  pronunciation respelling="Ham′per" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Articles ordinarily indispensable, but in the way at certain times. --Ham. Nav. Encyc" {
-      label type="domain" value="Nautical"
+    
+    sense definition="A large basket, usually with a cover, used for the packing and carrying of articles; as, a hamper of wine; a clothes hamper; an oyster hamper, which contains two bushels." {
     }
-
   }
-
-  phrase key="Top hamper" {
-    definition "unnecessary spars and rigging kept aloft. Hamper \\Ham\"per\\, n. A large basket, usually with a cover, used for the packing and carrying of articles; as, a hamper of wine; a clothes hamper; an oyster hamper, which contains two bushels. Hamper \\Ham\"per\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To put in a hamper. Hamper \\Ham\"per\\, v. t. [OE. hamperen, hampren, prob. of the same origin as E. hamble.] To put a hamper or fetter on; to shackle; to insnare; to inveigle; hence, to impede in motion or progress; to embarrass; to encumber. --Blackmore. A lion hampered in a net. --L'Estrange. They hamper and entangle our souls. --Tillotson"
-    example "Hampered nerves."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put in a hamper." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put a hamper or fetter on; to shackle; to insnare; to inveigle; to entangle; hence, to impede in motion or progress; to embarrass; to encumber." {
+      
+      example sentence="A lion hampered in a net." {
+        citation source="L’Estrange."
+      }
+      
+      example sentence="They hamper and entangle our souls." {
+        citation source="Tillotson."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A shackle; a fetter; anything which impedes." {
+    }
+    
+    sense definition="Articles ordinarily indispensable, but in the way at certain times." {
+      
+      label type="domain" value="Naut."
+    }
+  }
 }

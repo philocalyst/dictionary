@@ -1,17 +1,23 @@
 dictionary-entry headword="Sist" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L. sistere to bring to a stand, to stop."
-
+  
+  etymology "[L. sistere to bring to a stand, to stop.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To stay, as judicial proceedings; to delay or suspend; to stop." {
+    }
+    
+    sense definition="To cause to take a place, as at the bar of a court; hence, to cite; to summon; to bring into court." {
+      
+      example sentence="Some, however, have preposterously sisted nature as the first or generative principle." {
+        citation source="Sir W. Hamilton."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To stay, as judicial proceedings; to delay or suspend; to stop" {
-      label type="domain" value="Scots Law"
+    
+    sense definition="A stay or suspension of proceedings; an order for a stay of proceedings." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To cause to take a place, as at the bar of a court; hence, to cite; to summon; to bring into court. [Scot.] Some, however, have preposterously sisted nature as the first or generative principle. --Sir W. Hamilton" {
-    }
-
-  }
-
 }

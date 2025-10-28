@@ -1,16 +1,27 @@
-dictionary-entry headword="Amyloid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Am\"y*loid" region="General American"
-
-  etymology "L. amylum starch + -oid."
-
+dictionary-entry headword="amyloid" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. amylum starch + -oid.]"
+  pronunciation respelling="(ăm′ĭ-loid)" language="en" script="Latn"
+  pronunciation respelling="(ămˊĭ-loid′al)" language="en" script="Latn"
+  pronunciation respelling="(ăm′ĭ-loid)" language="en" script="Latn"
+  pronunciation respelling="am′y-loid " language="en" script="Latn"
+  pronunciation respelling="Amˊy-loid′al " language="en" script="Latn"
+  pronunciation respelling="am′y-loid " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Amyloid , Amyloidal \\Am`y*loid\"al\\, a. Resembling or containing amyl; starchlike" {
+    
+    sense definition="Resembling or containing starch; starchlike." {
     }
-
   }
-
-  phrase key="Amyloid degeneration" {
-    definition "A non-nitrogenous starchy food; a starchlike substance"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A starchlike substance." {
+    }
+    
+    sense definition="Any of a group of diverse starchlike glycoproteins deposited in the organs under some pathological conditions, such as amyloidosis; they are composed of linear nonbranching fibrils when viewed under the electron microscope." {
+      
+      label type="domain" value="Med."
+    }
   }
-
 }

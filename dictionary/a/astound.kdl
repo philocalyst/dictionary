@@ -1,22 +1,39 @@
 dictionary-entry headword="Astound" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="As*ton\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Aston , Astone \\As*tone\"\\, v. t. [imp. & p. p" {
+  
+  etymology "[OE. astouned, astound, astoned, p. p. of astone. See Astone.]"
+  pronunciation respelling="As-tound′" language="en" script="Latn"
+  pronunciation respelling="As-tound′" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Stunned; astounded; astonished." {
+      
+      example sentence="""
+Thus Ellen, dizzy and astound.
+ As sudden ruin yawned around.
+""" {
+        citation source="Sir W. Scott."
+      }
     }
-
   }
-
-  phrase key="Astoned" {
-    definition "or .] To stun; to astonish; to stupefy. [Obs.] --Chaucer. Astound \\As*tound\"\\, v. t. [imp. & p. p. , [Obs.]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To stun; to stupefy." {
+      
+      example sentence="No puissant stroke his senses once astound." {
+        citation source="Fairfax."
+      }
+    }
+    
+    sense definition="To astonish; to strike with amazement; to confound with wonder, surprise, or fear." {
+      
+      example sentence="""
+These thoughts may startle well, but not astound
+ The virtuous mind.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Astound" {
-    definition "To stun; to stupefy. No puissant stroke his senses once astound. --Fairfax"
-  }
-
-  phrase key="Astound" {
-    definition "To stun; to stupefy. No puissant stroke his senses once astound. --Fairfax"
-  }
-
 }

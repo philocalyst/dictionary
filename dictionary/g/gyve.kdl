@@ -1,12 +1,30 @@
 dictionary-entry headword="Gyve" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Gyved} (j[imac"
-
-  part-of-speech pos="verb" {
-    sense definition="Gyve , v. t. vd); p. pr. & vb. n. .] To fetter; to shackle; to chain. --Spenser. I will gyve thee in thine own courtship. --Shak. Gyve \\Gyve\\ (j[imac]v), n. [Of Celtic origin; cf. W. gefyn, Ir. geibbionn, Gael. geimheal.] A shackle; especially, one to confine the legs; a fetter. [Written also .] Like a poor prisoner in his twisted gyves. --Shak. With gyves upon his wrist. --Hood" {
-      cross-reference type="related term" target="Gyving"
-      cross-reference type="related term" target="give"
+  
+  etymology "[Of Celtic origin; cf. W. gefyn, Ir. geibhionn, Gael. geimheal.]"
+  pronunciation respelling="(jīv)" language="en" script="Latn"
+  pronunciation respelling="(jīvd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A shackle; especially, one to confine the legs; a fetter." {
+      
+      example sentence="Like a poor prisoner in his twisted gyves." {
+        citation source="Shak."
+      }
+      
+      example sentence="With gyves upon his wrist." {
+        citation source="Hood."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fetter; to shackle; to chain." {
+      
+      example sentence="I will gyve thee in thine own courtship." {
+        citation source="Shak."
+      }
+    }
+  }
 }

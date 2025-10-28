@@ -1,20 +1,32 @@
 dictionary-entry headword="Trist" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. {Triste}."
-
+  
+  etymology "[See Tryst.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To trust." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Trust. [Obs.]" {
+    
+    sense definition="Trust." {
     }
-
+    
+    sense definition="A post, or station, in hunting." {
+    }
+    
+    sense definition="A secret meeting, or the place of such meeting; a tryst. See Tryst." {
+      
+      example sentence="George Douglas caused a trist to be set between him and the cardinal and four lords; at the which trist he and the cardinal agreed finally." {
+        citation source="Letter dated Sept., 1543."
+      }
+    }
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="A post, or station, in hunting. [Obs.] --Chaucer" {
+    
+    sense definition="Sad; sorrowful; gloomy." {
     }
-
-    sense definition="A secret meeting, or the place of such meeting; a tryst. See . [Obs.] George Douglas caused a trist to be set between him and the cardinal and four lords; at the which trist he and the cardinal agreed finally. --Letter dated Sept., 1543. Trist \\Trist\\, a. [F. triste, L. tristis.] Sad; sorrowful; gloomy. [Obs.] --Fairfax" {
-      cross-reference type="related term" target="Tryst"
-    }
-
   }
-
 }

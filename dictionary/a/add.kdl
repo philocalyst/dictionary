@@ -1,24 +1,44 @@
 dictionary-entry headword="Add" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="interjection" {
-    sense definition="To make an addition. To add to, to augment; to increase; as, it adds to our anxiety. --1 Kings xii. 14" {
-      example "I will add to your yoke."
+  
+  etymology "[L. addere; ad + dare to give, put. Cf. Date, Do.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give by way of increased possession (to any one); to bestow (on)." {
+      
+      example sentence="The Lord shall add to me another son." {
+        citation source="Gen. xxx. 24."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To perform the arithmetical operation of addition; as, he adds rapidly. Add \\Add\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Added"
+    
+    sense definition="To join or unite, as one thing to another, or as several particulars, so as to increase the number, augment the quantity, enlarge the magnitude, or so as to form into one aggregate. Hence: To sum up; to put together mentally; as, to add numbers; to add up a column." {
+      
+      example sentence="""
+Back to thy punishment,
+ False fugitive, and to thy speed add wings.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="As easily as he can add together the ideas of two days or two years." {
+        citation source="Locke."
+      }
     }
-
+    
+    sense definition="To append, as a statement; to say further." {
+      
+      example sentence="He added that he would willingly consent to the entire abolition of the tax." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Adding" {
-    definition "] [L. addere; ad + dare to give, put. Cf"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make an addition. To add to, to augment; to increase; as, it adds to our anxiety." {
+    }
+    
+    sense definition="To perform the arithmetical operation of addition; as, he adds rapidly." {
+    }
   }
-
-  phrase key="Do" {
-    definition "To give by way of increased possession (to any one); to bestow (on). The Lord shall add to me another son. --Gen. xxx. 24"
-  }
-
 }

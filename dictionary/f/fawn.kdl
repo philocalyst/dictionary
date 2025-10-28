@@ -1,22 +1,61 @@
 dictionary-entry headword="Fawn" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OF. faon the young one of any beast, a fawn, F. faon a fawn, for fedon, fr. L. fetus. See {Fetus}."
-
+  
+  etymology "[OF. faon the young one of any beast, a fawn, F. faon a fawn, for fedon, fr. L. fetus. See Fetus.]"
+  pronunciation respelling="(fa̤n)" language="en" script="Latn"
+  pronunciation respelling="(fa̤nd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A young deer; a buck or doe of the first year. See Buck." {
+    }
+    
+    sense definition="The young of an animal; a whelp." {
+      
+      example sentence="[The tigress] . . . followeth . . . after her fawns." {
+        citation source="Holland."
+      }
+    }
+    
+    sense definition="A fawn color." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="(Zo[\"o]l.) A young deer; a buck or doe of the first year. See" {
-      cross-reference type="related term" target="Buck"
+    
+    sense definition="Of the color of a fawn; fawn-colored." {
     }
-
-    sense definition="The young of an animal; a whelp. [Obs.] [The tigress] . . . followeth . . . after her fawns. --Holland" {
-    }
-
-    sense definition="A fawn color. Fawn \\Fawn\\, a. Of the color of a fawn; fawn-colored. Fawn \\Fawn\\, v. i. [Cf. F. faonner.] To bring forth a fawn. Fawn \\Fawn\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Fawned"
-    }
-
   }
-
-  phrase key="Fawning" {
-    definition "] gnian to rejoice; akin to Icel. fagna to rejoice, welcome. See .] To court favor by low cringing, frisking, etc., as a dog; to flatter meanly; -- often followed by on or upon. You showed your teeth like apes, and fawned like hounds. --Shak. Thou with trembling fear, Or like a fawning parasite, obeyest. --Milton. Courtiers who fawn on a master while they betray him. --Macaulay"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bring forth a fawn." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To court favor by low cringing, frisking, etc., as a dog; to flatter meanly; – often followed by on or upon." {
+      
+      example sentence="You showed your teeth like apes, and fawned like hounds." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Thou with trembling fear,
+ Or like a fawning parasite, obeyest.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Courtiers who fawn on a master while they betray him." {
+        citation source="Macaulay."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A servile cringe or bow; mean flattery; sycophancy." {
+    }
+  }
 }

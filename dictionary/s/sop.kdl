@@ -1,29 +1,46 @@
 dictionary-entry headword="Sop" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Sop , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Sopped"
+  
+  etymology "[OE. sop, soppe; akin to AS. s�pan to sup, to sip, to drink, D. sop sop, G. suppe soup, Icel. soppa sop. See Sup, transitive verb, and cf. Soup.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Anything steeped, or dipped and softened, in any liquid; especially, something dipped in broth or liquid food, and intended to be eaten." {
+      
+      example sentence="He it is to whom I shall give a sop, when I have dipped it." {
+        citation source="John xiii. 26."
+      }
+      
+      example sentence="Sops in wine, quantity, inebriate more than wine itself." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+The bounded waters
+ Should lift their bosoms higher than the shores,
+ And make a sop of all this solid globe.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Anything given to pacify; – so called from the sop given to Cerberus, as related in mythology." {
+      
+      example sentence="All nature is cured with a sop." {
+        citation source="L’Estrange."
+      }
+    }
+    
+    sense definition="A thing of little or no value." {
+      
+      example sentence="Garlands of roses and sops in wine." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Sopping" {
-    definition "] To steep or dip in any liquid. Sop \\Sop\\, n. [OE. sop, soppe; akin to AS. s?pan to sup, to sip, to drink, D. sop sop, G. suppe soup, Icel. soppa sop. See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To steep or dip in any liquid." {
+    }
   }
-
-  phrase key="Sup" {
-    definition "Anything steeped, or dipped and softened, in any liquid; especially, something dipped in broth or liquid food, and intended to be eaten. He it is to whom I shall give a sop, when I have dipped it. --John xiii"
-  }
-
-  phrase key="Sops in wine" {
-    definition "an old name of the clove pink, alluding to its having been used to flavor wine. Garlands of roses and sops in wine. --Spenser"
-  }
-
-  phrase key="Sops of wine" {
-    definition "an old European variety of apple, of a yellow and red color, shading to deep red; -- called also"
-  }
-
-  phrase key="sopsavine" {
-    definition "and"
-  }
-
 }

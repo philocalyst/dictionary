@@ -1,24 +1,95 @@
 dictionary-entry headword="Link" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A single ring or division of a chain" {
+  
+  etymology "[Prob. corrupted from lint and this for lunt a torch, match, D. lont match; akin to G. lunte, cf. MHG. lünden to burn. Cf. Lunt, Linstock.]"
+  pronunciation respelling="(lĭṉk)" language="en" script="Latn"
+  pronunciation respelling="(lĭṉk)" language="en" script="Latn"
+  pronunciation respelling="(lĭṉk)" language="en" script="Latn"
+  pronunciation respelling="(lĭṉkt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A torch made of tow and pitch, or the like." {
     }
-
-    sense definition="Hence: Anything, whether material or not, which binds together, or connects, separate things; a part of a connected series; a tie; a bond. --Shak. Link \\Link\\, v. i. To be connected. No one generation could link with the other. --Burke. Link \\Link\\ (l[i^][ng]k), v. t. [imp. & p. p. (l[i^][ng]kt); p. pr. & vb. n. .] To connect or unite with a link or as with a link; to join; to attach; to unite; to couple. All the tribes and nations that composed it [the Roman Empire] were linked together, not only by the same laws and the same government, but by all the facilities of commodious intercourse, and of frequent communication. --Eustace. Link \\Link\\, n. [See .]" {
-      example "Links of iron."
-      cross-reference type="related term" target="Linked"
-      cross-reference type="related term" target="Linking"
-      cross-reference type="related term" target="Linch"
-    }
-
-    sense definition="A hill or ridge, as a sand hill, or a wooded or turfy bank between cultivated fields, etc. [Scot. & Prov. Eng.]" {
-    }
-
-    sense definition="A winding of a river; also, the ground along such a winding; a meander; -- usually in pl. [Scot.] The windings or of the Forth above and below Stirling are extremely tortuous. --Encyc. Brit" {
-    }
-
-    sense definition="pl. Sand hills with the surrounding level or undulating land, such as occur along the seashore, a river bank, etc. [Scot.] Golf may be played on any park or common, but its original home is the or common land which is found by the seashore, where the short close tuft, the sandy subsoil, and the many natural obstacles in the shape of bents, whins, sand holes, and banks, supply the conditions which are easential to the proper pursuit of the game. --Encyc. of Sport" {
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A single ring or division of a chain." {
+    }
+    
+    sense definition="Hence: Anything, whether material or not, which binds together, or connects, separate things; a part of a connected series; a tie; a bond." {
+      
+      example sentence="""
+The link of brotherhood, by which
+ One common Maker bound me to the kind.
+""" {
+        citation source="Cowper."
+      }
+      
+      example sentence="And so by double links enchained themselves in lover’s life." {
+        citation source="Gascoigne."
+      }
+    }
+    
+    sense definition="Anything doubled and closed like a link; as, a link of horsehair." {
+    }
+    
+    sense definition="Any one of the several elementary pieces of a mechanism, as the fixed frame, or a rod, wheel, mass of confined liquid, etc., by which relative motion of other parts is produced and constrained." {
+    }
+    
+    sense definition="Any intermediate rod or piece for transmitting force or motion, especially a short connecting rod with a bearing at each end; specifically (Steam Engine), the slotted bar, or connecting piece, to the opposite ends of which the eccentric rods are jointed, and by means of which the movement of the valve is varied, in a link motion." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bond of affinity, or a unit of valence between atoms; – applied to a unit of chemical force or attraction." {
+    }
+    
+    sense definition="Sausages; – because linked together." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A hill or ridge, as a sand hill, or a wooded or turfy bank between cultivated fields, etc." {
+    }
+    
+    sense definition="A winding of a river; also, the ground along such a winding; a meander; – usually in pl." {
+      
+      example sentence="The windings or “links” of the Forth above and below Stirling are extremely tortuous." {
+        citation source="Encyc. Brit."
+      }
+    }
+    
+    sense definition="Sand hills with the surrounding level or undulating land, such as occur along the seashore, a river bank, etc." {
+      
+      example sentence="Golf may be played on any park or common, but its original home is the “links” or common land which is found by the seashore, where the short close tuft, the sandy subsoil, and the many natural obstacles in the shape of bents, whins, sand holes, and banks, supply the conditions which are essential to the proper pursuit of the game." {
+        citation source="Encyc. of Sport."
+      }
+    }
+    
+    sense definition="Hence, any such piece of ground where golf is played; a golf course." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To connect or unite with a link or as with a link; to join; to attach; to unite; to couple." {
+      
+      example sentence="All the tribes and nations that composed it [the Roman Empire] were linked together, not only by the same laws and the same government, but by all the facilities of commodious intercourse, and of frequent communication." {
+        citation source="Eustace."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be connected." {
+      
+      example sentence="No one generation could link with the other." {
+        citation source="Burke."
+      }
+    }
+  }
 }

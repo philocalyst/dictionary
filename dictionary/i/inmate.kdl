@@ -1,11 +1,32 @@
 dictionary-entry headword="Inmate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"mate`" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Inmate , a. Admitted as a dweller; resident; internal. --Milton. Inmate \\In\"mate`\\, n. [In + mate an associate.] One who lives in the same house or apartment with another; a fellow lodger; esp.,one of the occupants of an asylum, hospital, or prison; by extension, one who occupies or lodges in any place or dwelling. So spake the enemy of mankind, inclos'd In serpent, inmate bad. --Milton" {
-      example "Inmate guests."
+  
+  etymology "[In + mate an associate.]"
+  pronunciation respelling="(ĭn′mātˊ)" language="en" script="Latn"
+  pronunciation respelling="In′mateˊ " language="en" script="Latn"
+  pronunciation respelling="In′mateˊ" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who lives in the same house or apartment with another; a fellow lodger;" {
     }
-
+    
+    sense definition="one of the occupants of an asylum, hospital, or prison;" {
+    }
+    
+    sense definition="one who occupies or lodges in any place or dwelling." {
+      
+      example sentence="""
+So spake the enemy of mankind, inclos’d
+ In serpent, inmate bad.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Admitted as a dweller; resident; internal." {
+    }
+  }
 }

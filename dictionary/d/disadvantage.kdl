@@ -1,18 +1,34 @@
 dictionary-entry headword="Disadvantage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis`ad*van\"tage" region="General American"
-
-  etymology "Cf. F. d['e"
-
-  part-of-speech pos="interjection" {
-    sense definition="Deprivation of advantage; unfavorable or prejudicial quality, condition, circumstance, or the like; that which hinders success, or causes loss or injury. I was brought here under the disadvantage of being unknown by sight to any of you. --Burke. Abandoned by their great patron, the faction henceforward acted at disadvantage. --Palfrey" {
+  
+  etymology "[Cf. F. désavantage.]"
+  pronunciation respelling="(?; 48, 61)" language="en" script="Latn"
+  pronunciation respelling="Disˊad-van′tage " language="en" script="Latn"
+  pronunciation respelling="Disˊad-van′tage" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Deprivation of advantage; unfavorable or prejudicial quality, condition, circumstance, or the like; that which hinders success, or causes loss or injury." {
+      
+      example sentence="I was brought here under the disadvantage of being unknown by sight to any of you." {
+        citation source="Burke."
+      }
+      
+      example sentence="Abandoned by their great patron, the faction henceforward acted at disadvantage." {
+        citation source="Palfrey."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Loss; detriment; hindrance; prejudice to interest, fame, credit, profit, or other good. They would throw a construction on his conduct, to his disadvantage before the public. --Bancroft. Syn: Detriment; injury; hurt; loss; damage" {
+    
+    sense definition="Loss; detriment; hindrance; prejudice to interest, fame, credit, profit, or other good." {
+      
+      example sentence="They would throw a construction on his conduct, to his disadvantage before the public." {
+        citation source="Bancroft."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To injure the interest of; to be detrimental to." {
+    }
+  }
 }

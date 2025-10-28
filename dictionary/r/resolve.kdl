@@ -1,24 +1,125 @@
 dictionary-entry headword="Resolve" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*solve\"" region="General American"
-
-  etymology "imp. & p. p. {Resolved} (-z?lvd\"); p. pr. & vb. n. {Resolving}."
-
-  part-of-speech pos="verb" {
-    sense definition="Resolve (r?*z?lv\"), v. t. [L. resolvere, resolutum, to untie, loosen, relax, enfeeble; pref. re- re- + solvere to loosen, dissolve: cf. F. r['e]soudare to resolve. See , and cf. , v. i" {
-      cross-reference type="related term" target="Solve"
-      cross-reference type="related term" target="Resolve"
-      cross-reference type="related term" target="Resolute"
+  
+  etymology "[L. resolvere, resolutum, to untie, loosen, relax, enfeeble; pref. re- re- + solvere to loosen, dissolve: cf. F. résoudare to resolve. See Solve, and cf. Resolve, intransitive verb, Resolute, Resolution.]"
+  pronunciation respelling="(r?-z?lv′)" language="en" script="Latn"
+  pronunciation respelling="(-z?lvd′)" language="en" script="Latn"
+  pronunciation respelling="(r?-z?lv′)" language="en" script="Latn"
+  pronunciation respelling="Re-solve′ " language="en" script="Latn"
+  pronunciation respelling="Re-solve′ " language="en" script="Latn"
+  pronunciation respelling="Re-solve′" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To separate the component parts of; to reduce to the constituent elements; – said of compound substances; hence, sometimes, to melt, or dissolve." {
+      
+      example sentence="""
+O, that this too too solid flesh would melt,
+ Thaw, and resolve itself into a dew!
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Ye immortal souls, who once were men,
+ And now resolved to elements again.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To reduce to simple or intelligible notions; – said of complex ideas or obscure questions; to make clear or certain; to free from doubt; to disentangle; to unravel; to explain; hence, to clear up, or dispel, as doubt; as, to resolve a riddle." {
+      
+      example sentence="To the resolving whereof we must first know that the Jews were commanded to divorce an unbelieving Gentile." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To cause to perceive or understand; to acquaint; to inform; to convince; to assure; to make certain." {
+      
+      example sentence="Sir, be resolved. I must and will come." {
+        citation source="Beau. & Fl."
+      }
+      
+      example sentence="""
+Resolve me, Reason, which of these is worse,
+ Want with a full, or with an empty purse?
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="In health, good air, pleasure, riches, I am resolved it can not be equaled by any region." {
+        citation source="Sir W. Raleigh."
+      }
+      
+      example sentence="We must be resolved how the law can be pure and perspicuous, and yet throw a polluted skirt over these Eleusinian mysteries." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To determine or decide in purpose; to make ready in mind; to fix; to settle; as, he was resolved by an unexpected event." {
+    }
+    
+    sense definition="To express, as an opinion or determination, by resolution and vote; to declare or decide by a formal vote; – followed by a clause; as, the house resolved (or, it was resolved by the house) that no money should be apropriated (or, to appropriate no money)." {
+    }
+    
+    sense definition="To change or convert by resolution or formal vote; – used only reflexively; as, the house resolved itself into a committee of the whole." {
+    }
+    
+    sense definition="To solve, as a problem, by enumerating the several things to be done, in order to obtain what is required; to find the answer to, or the result of." {
+    }
+    
+    sense definition="To dispere or scatter; to discuss, as an inflammation or a tumor." {
+    }
+    
+    sense definition="To let the tones (as of a discord) follow their several tendencies, resulting in a concord." {
+    }
+    
+    sense definition="To relax; to lay at ease." {
+      
+      label type="domain" value="Astron."
+    }
   }
-
-  phrase key="Resolution" {
-    definition "To separate the component parts of; to reduce to the constituent elements; -- said of compound substances; hence, sometimes, to melt, or dissolve. O, that this too too solid flesh would melt, Thaw, and resolve itself into a dew! --Shak. Ye immortal souls, who once were men, And now resolved to elements again. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be separated into its component parts or distinct principles; to undergo resolution." {
+    }
+    
+    sense definition="To melt; to dissolve; to become fluid." {
+      
+      example sentence="When the blood stagnates in any part, it first coagulates, then resolves, and turns alkaline." {
+        citation source="Arbuthhnot."
+      }
+    }
+    
+    sense definition="To be settled in opinion; to be convinced." {
+      
+      example sentence="Let men resolve of that as they plaease." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="To form a purpose; to make a decision; especially, to determine after reflection; as, to resolve on a better course of life." {
+    }
   }
-
-  phrase key="To resolve a nebula" {
-    definition "The act of resolving or making clear; resolution; solution. --Milton"
-    example "To give a full resolve of that which is so much controverted."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of resolving or making clear; resolution; solution." {
+    }
+    
+    sense definition="That which has been resolved on or determined; decisive conclusion; fixed purpose; determination; also, legal or official determination; a legislative declaration; a resolution." {
+      
+      example sentence="Nor is your firm resolve unknown." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Caesar’s approach has summoned us together,
+ And Rome attends her fate from our resolves.
+""" {
+        citation source="Addison."
+      }
+    }
   }
-
 }

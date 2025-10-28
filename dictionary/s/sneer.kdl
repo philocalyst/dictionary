@@ -1,19 +1,67 @@
 dictionary-entry headword="Sneer" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. sneren, Dan. sn�rre to snarl or grin (like a dog); cf. Prov. E. sneer to grin, sner to snort, snert to sneer at. See Snore, intransitive verb]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To show contempt by turning up the nose, or by a particular facial expression." {
+    }
+    
+    sense definition="To inssinuate contempt by a covert expression; to speak derisively." {
+      
+      example sentence="I could be content to be a little sneared at." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To show mirth awkwardly." {
+      
+      example sentence="""
+And sneers as learnedly as they,
+ Like females o’er their morning tea.
+""" {
+        citation source="Swift."
+      }
+      
+      example sentence="""
+Midas, exposed to all their jeers,
+ Had lost his art, and kept his ears.
+""" {
+        citation source="Swift."
+      }
+      
+      example sentence="""
+The fop, with learning at defiance,
+ Scoffs at the pedant and science.
+""" {
+        citation source="Gay."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter with a grimace or contemptuous expression; to utter with a sneer; to say sneeringly; as, to sneer fulsome lies at a person." {
+      
+      example sentence="“A ship of fools,” he sneered." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To treat with sneers; to affect or move by sneers." {
+      
+      example sentence="Nor sneered nor bribed from virtue into shame." {
+        citation source="Savage."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="The act of sneering" {
+    
+    sense definition="The act of sneering." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A smile, grin, or contortion of the face, indicative of contempt; an indirect expression or insinuation of contempt. ''Who can refute a sneer?'' --Raley. Sneer \\Sneer\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Sneered"
+    
+    sense definition="A smile, grin, or contortion of the face, indicative of contempt; an indirect expression or insinuation of contempt." {
     }
-
   }
-
-  phrase key="Sneering" {
-    definition "To show contempt by turning up the nose, or by a particular facial expression"
-  }
-
 }

@@ -1,14 +1,29 @@
 dictionary-entry headword="Lenitive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Len\"i*tive" region="General American"
-
+  
+  etymology "[Cf. F. lénitif. See Lenient.]"
+  pronunciation respelling="(-tĭv)" language="en" script="Latn"
+  pronunciation respelling="Len′i-tive " language="en" script="Latn"
+  pronunciation respelling="Len′i-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Lenitive (-tv), a. [Cf. F. l['e]nitif. See" {
+    
+    sense definition="Having the quality of softening or mitigating, as pain or acrimony; assuasive; emollient." {
     }
-
   }
-
-  phrase key="Lenient" {
-    definition "A medicine or application that has the quality of easing pain or protecting from the action of irritants. (b) A mild purgative; a laxative"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A medicine or application that has the quality of easing pain or protecting from the action of irritants." {
+    }
+    
+    sense definition="A mild purgative; a laxative." {
+    }
+    
+    sense definition="That which softens or mitigates; that which tends to allay passion, excitement, or pain; a palliative." {
+      
+      example sentence="There is one sweet lenitive at least for evils, which Nature holds out; so I took it kindly at her hands, and fell asleep." {
+        citation source="Sterne."
+      }
+    }
   }
-
 }

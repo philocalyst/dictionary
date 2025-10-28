@@ -1,18 +1,25 @@
 dictionary-entry headword="Titular" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tit\"u*lar" region="General American"
-
+  
+  etymology "[F. titulaire, fr. L. titulus. See Title.]"
+  pronunciation respelling="Tit′u-lar" language="en" script="Latn"
+  pronunciation respelling="Tit′u-lar" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Titular , a. [F. titulaire, fr. L. titulus. See" {
+    
+    sense definition="Existing in title or name only; nominal; having the title to an office or dignity without discharging its appropriate duties; as, a titular prince." {
+      
+      example sentence="""
+If these magnificent titles yet remain
+ Not merely titular.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Title" {
-    definition "] Existing in title or name only; nominal; having the title to an office or dignity without discharging its appropriate duties; as, a titular prince. If these magnificent titles yet remain Not merely titular. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A titulary." {
+    }
   }
-
-  phrase key="Titular bishop" {
-    definition "See under . Titular \\Tit\"u*lar\\, n. A titulary"
-  }
-
 }

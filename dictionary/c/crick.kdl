@@ -1,13 +1,24 @@
 dictionary-entry headword="Crick" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[See Creak.]"
+  pronunciation respelling="(krĭk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Crick (krk), n. [See .] The creaking of a door, or a noise resembling it. [Obs.] --Johnson. Crick \\Crick\\, n. [The same as creek a bending, twisting. See" {
-      cross-reference type="related term" target="Creak"
+    
+    sense definition="The creaking of a door, or a noise resembling it." {
     }
-
   }
-
-  phrase key="Creek" {
-    definition "A painful, spasmodic affection of the muscles of some part of the body, as of the neck or back, rendering it difficult to move the part. To those also that, with a crick or cramp, have thei necks drawn backward. --Holland"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A painful, spasmodic affection of the muscles of some part of the body, as of the neck or back, rendering it difficult to move the part." {
+      
+      example sentence="To those also that, with a crick or cramp, have thei necks drawn backward." {
+        citation source="Holland."
+      }
+    }
+    
+    sense definition="A small jackscrew." {
+    }
   }
-
 }

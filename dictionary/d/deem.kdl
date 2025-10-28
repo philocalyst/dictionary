@@ -1,18 +1,45 @@
 dictionary-entry headword="Deem" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OE. demen to judge, condemn, AS. dēman, fr. dōm doom; akin to OFries. dēma, OS. adōmian, D. doemen, OHG. tuommen, Icel. dæma, Sw. dömma, Dan. dömme, Goth. dōmjan. See Doom, noun, and cf. Doom, verb]"
+  pronunciation respelling="(dēm)" language="en" script="Latn"
+  pronunciation respelling="(dēmd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To be of opinion; to think; to estimate; to opine; to suppose. And deemest thou as those who pore, With aged eyes, short way before? --Emerson" {
+    
+    sense definition="To decide; to judge; to sentence; to condemn." {
+      
+      example sentence="Claudius . . . Was demed for to hang upon a tree." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="To pass judgment. --Spenser. Deem \\Deem\\, n. Opinion; judgment. [Obs.] --Shak. Deem \\Deem\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Deemed"
+    
+    sense definition="To account; to esteem; to think; to judge; to hold in opinion; to regard." {
+      
+      example sentence="For never can I deem him less him less than god." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Deeming" {
-    definition "To decide; to judge; to sentence; to condemn. [Obs.] Claudius . . . Was demed for to hang upon a tree. --Chaucer"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be of opinion; to think; to estimate; to opine; to suppose." {
+      
+      example sentence="""
+And deemest thou as those who pore,
+ With aged eyes, short way before?
+""" {
+        citation source="Emerson."
+      }
+    }
+    
+    sense definition="To pass judgment." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Opinion; judgment." {
+    }
+  }
 }

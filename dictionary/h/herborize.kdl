@@ -1,14 +1,26 @@
 dictionary-entry headword="Herborize" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Her\"bo*rize" region="General American"
-
-  etymology "imp. & p. p. {Herborized}; p. pr. & vb. n. {Herborizing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Herborize , v. i. [F. herboriser, for herbariser, fr. L. herbarium. See .] To search for plants, or new species of plants, with a view to classifying them. He herborized as he traveled. --W. Tooke. Herborize \\Her\"bo*rize\\, v. t. To form the figures of plants in; -- said in reference to minerals. See . Herborized stones contain fine mosses. --Fourcroy" {
-      cross-reference type="related term" target="Hebrarium"
-      cross-reference type="related term" target="Arborized"
+  
+  etymology "[F. herboriser, for herbariser, fr. L. herbarium. See Hebrarium.]"
+  pronunciation respelling="Her′bo-rize" language="en" script="Latn"
+  pronunciation respelling="Her′bo-rize" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To search for plants, or new species of plants, with a view to classifying them." {
+      
+      example sentence="He herborized as he traveled." {
+        citation source="W. Tooke."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To form the figures of plants in; – said in reference to minerals. See Arborized." {
+      
+      example sentence="Herborized stones contain fine mosses." {
+        citation source="Fourcroy (Trans.)"
+      }
+    }
+  }
 }

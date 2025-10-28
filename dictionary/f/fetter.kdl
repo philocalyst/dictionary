@@ -1,26 +1,44 @@
 dictionary-entry headword="Fetter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fet\"ter" region="General American"
-
-  etymology "AS. fetor, feter; akin to OS. feter?s, pl., OD. veter, OHG. fezzera, Icel. fj[\"o"
-
-  part-of-speech pos="adjective" {
-    sense definition="A chain or shackle for the feet; a chain by which an animal is confined by the foot, either made fast or disabled from free and rapid motion; a bond; a shackle. [They] bound him with fetters of brass. --Judg. xvi" {
-    }
-
-    sense definition="2. Anything that confines or restrains; a restraint. Passion's too fierce to be in fetters bound. --Dryden. Fetter \\Fet\"ter\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="Fettered"
-      cross-reference type="related term" target="Fettering"
-    }
-
-    sense definition="To put fetters upon; to shackle or confine the feet of with a chain; to bind. My heels are fettered, but my fist is free. --Milton" {
-    }
-
-  }
-
+  
+  etymology "[AS. fetor, feter; akin to OS. feterōs, pl., OD. veter, OHG. fezzera, Icel. fjöturr, L. pedica, Gr. πέδη, and to E. foot. √ 77. See Foot.]"
+  pronunciation respelling="(fĕt′tẽr)" language="en" script="Latn"
+  pronunciation respelling="Fet′ter " language="en" script="Latn"
+  pronunciation respelling="Fet′ter" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To restrain from motion; to impose restraints on; to confine; to enchain; as, fettered by obligations. My conscience! thou art fettered More than my shanks and wrists. --Shak" {
+    
+    sense definition="A chain or shackle for the feet; a chain by which an animal is confined by the foot, either made fast or disabled from free and rapid motion; a bond; a shackle." {
+      
+      example sentence="[They] bound him with fetters of brass." {
+        citation source="Judg. xvi. 21."
+      }
     }
-
+    
+    sense definition="Anything that confines or restrains; a restraint." {
+      
+      example sentence="Passion’s too fierce to be in fetters bound." {
+        citation source="Dryden."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put fetters upon; to shackle or confine the feet of with a chain; to bind." {
+      
+      example sentence="My heels are fettered, but my fist is free." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To restrain from motion; to impose restraints on; to confine; to enchain; as, fettered by obligations." {
+      
+      example sentence="""
+My conscience! thou art fettered
+ More than my shanks and wrists.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

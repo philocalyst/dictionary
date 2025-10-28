@@ -1,23 +1,48 @@
 dictionary-entry headword="Regret" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*gret\"" region="General American"
-
-  etymology "imp. & p. p. {Regretted} (-t[e^"
-
+  
+  etymology "[F., fr. regretter. See Regret, verb]"
+  pronunciation respelling="(r?-gr?t′)" language="en" script="Latn"
+  pronunciation respelling="(-tĕd)" language="en" script="Latn"
+  pronunciation respelling="Re-gret′ " language="en" script="Latn"
+  pronunciation respelling="Re-gret′" language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="Regret , v. t. d); p. pr. & vb. n. .] [F. regretter, OF. regreter; L. pref. re- re- + a word of Teutonic origin; cf. Goth. gr[=e]tan to weep, Icel. gr[=a]ta. See to lament.] To experience regret on account of; to lose or miss with a sense of regret; to feel sorrow or dissatisfaction on account of (the happening or the loss of something); as, to regret an error; to regret lost opportunities or friends. Calmly he looked on either life, and here Saw nothing to regret, or there to fear. --Pope. In a few hours they [the Israelites] began to regret their slavery, and to murmur against their leader. --Macaulay. Recruits who regretted the plow from which they had been violently taken. --Macaulay. Regret \\Re*gret\"\\ (r?*gr?t\"), n. [F., fr. regretter. See" {
-      cross-reference type="related term" target="Regretting"
-      cross-reference type="related term" target="Greet"
+    
+    sense definition="Pain of mind on account of something done or experienced in the past, with a wish that it had been different; a looking back with dissatisfaction or with longing; grief; sorrow; especially, a mourning on account of the loss of some joy, advantage, or satisfaction." {
+      
+      example sentence="What man does not remember with regret the first time he read Robinson Crusoe?" {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Never any prince expressed a more lively regret for the loss of a servant."
+      
+      example sentence="From its peaceful bosom [the grave] spring none but fond regrets and tender recollections." {
+        citation source="W. Irving."
+      }
     }
-
+    
+    sense definition="Dislike; aversion." {
+    }
   }
-
-  phrase key="Regret" {
-    definition "Pain of mind on account of something done or experienced in the past, with a wish that it had been different; a looking back with dissatisfaction or with longing; grief; sorrow; especially, a mourning on account of the loss of some joy, advantage, or satisfaction. --Dr. H. More. What man does not remember with regret the first time he read Robinson Crusoe? --Macaulay. Never any prince expressed a more lively regret for the loss of a servant. --Clarendon. From its peaceful bosom spring none but fond regrets and tender recollections. --W. Irving"
-    example "A passionate regret at sin."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To experience regret on account of; to lose or miss with a sense of regret; to feel sorrow or dissatisfaction on account of (the happening or the loss of something); as, to regret an error; to regret lost opportunities or friends." {
+      
+      example sentence="""
+Calmly he looked on either life, and here
+ Saw nothing to regret, or there to fear.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="In a few hours they [the Israelites] began to regret their slavery, and to murmur against their leader." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Recruits who regretted the plow from which they had been violently taken." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Repentance" {
-    definition "Regret does not carry with it the energy of remorse, the sting of compunction, the sacredness of contrition, or the practical character of repentance. We even apply the term regret to circumstance over which we have had no control, as the absence of friends or their loss. When connected with ourselves, it relates rather to unwise acts than to wrong or sinful ones. --C. J. Smith"
-  }
-
 }

@@ -1,22 +1,25 @@
 dictionary-entry headword="Advocation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad`vo*ca\"tion" region="General American"
-
-  etymology "L. advocatio: cf. OF. avocation. See {Advowson}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of advocating or pleading; plea; advocacy. [Archaic] The holy Jesus . . . sits in heaven in a perpetual advocation for us. --Jer. Taylor" {
-    }
-
-    sense definition="The process of removing a cause from an inferior court to the supreme court. --Bell" {
-      label type="domain" value="Scots Law"
-    }
-
-  }
-
+  
+  etymology "[L. advocatio: cf. OF. avocation. See Advowson.]"
+  pronunciation respelling="Adˊvo-ca′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Advowson. [Obs.] The donations or advocations of church livings. --Sanderson" {
+    
+    sense definition="The act of advocating or pleading; plea; advocacy." {
+      
+      example sentence="The holy Jesus . . . sits in heaven in a perpetual advocation for us." {
+        citation source="Jer. Taylor."
+      }
     }
-
+    
+    sense definition="Advowson." {
+      
+      example sentence="The donations or advocations of church livings." {
+        citation source="Sanderson."
+      }
+    }
+    
+    sense definition="The process of removing a cause from an inferior court to the supreme court." {
+    }
   }
-
 }

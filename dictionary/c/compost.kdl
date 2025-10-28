@@ -1,25 +1,36 @@
 dictionary-entry headword="Compost" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"post" region="General American"
-
-  etymology "OF. compost, fr. L. compositus, p. p. See {Composite}."
-
+  
+  etymology "[OF. compost, fr. L. compositus, p. p. See Composite.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Com′post " language="en" script="Latn"
+  pronunciation respelling="Com′post" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To manure with compost" {
+    
+    sense definition="A mixture; a compound." {
+      
+      example sentence="A sad compost of more bitter than sweet." {
+        citation source="Hammond."
+      }
     }
-
+    
+    sense definition="A mixture for fertilizing land; esp., a composition of various substances (as muck, mold, lime, and stable manure) thoroughly mingled and decomposed, as in a compost heap." {
+      
+      example sentence="""
+And do not spread the compost on the weeds
+ To make them ranker.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To mingle, as different fertilizing substances, in a mass where they will decompose and form into a compost. Compost \\Com\"post\\ (?; 277), n" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To manure with compost." {
     }
-
-    sense definition="A mixture; a compound. [R.] A sad compost of more bitter than sweet. --Hammond" {
+    
+    sense definition="To mingle, as different fertilizing substances, in a mass where they will decompose and form into a compost." {
     }
-
-    sense definition="A mixture for fertilizing land; esp., a composition of various substances (as muck, mold, lime, and stable manure) thoroughly mingled and decomposed, as in a compost heap. And do not spread the compost on the weeds To make them ranker. --Shak" {
-      label type="domain" value="Agric"
-    }
-
   }
-
 }

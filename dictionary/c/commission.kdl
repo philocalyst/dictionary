@@ -1,48 +1,72 @@
 dictionary-entry headword="Commission" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*mis\"sion" region="General American"
-
-  etymology "Cf. F. factorage."
-
+  
+  etymology "[F., fr. L. commissio. See Commit.]"
+  pronunciation respelling="Com-mis′sion" language="en" script="Latn"
+  pronunciation respelling="Com-mis′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Commission , n. [F., fr. L. commissio. See" {
+    
+    sense definition="The act of committing, doing, or performing; the act of perpetrating." {
+      
+      example sentence="Every commission of sin introduces into the soul a certain degree of hardness." {
+        citation source="South."
+      }
     }
-
-    sense definition="Factorage , n. The allowance given to a factor, as a compensation for his services; -- called also a" {
-      cross-reference type="related term" target="commission"
+    
+    sense definition="The act of intrusting; a charge; instructions as to how a trust shall be executed." {
     }
-
+    
+    sense definition="The duty or employment intrusted to any person or persons; a trust; a charge." {
+    }
+    
+    sense definition="A formal written warrant or authority, granting certain powers or privileges and authorizing or commanding the performance of certain duties." {
+      
+      example sentence="Let him see our commission." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A certificate conferring military or naval rank and authority; as, a colonel’s commission." {
+    }
+    
+    sense definition="A company of persons joined in the performance of some duty or the execution of some trust; as, the interstate commerce commission." {
+      
+      example sentence="A commission was at once appointed to examine into the matter." {
+        citation source="Prescott."
+      }
+    }
+    
+    sense definition="The acting under authority of, or on account of, another." {
+    }
+    
+    sense definition="The thing to be done as agent for another; as, I have three commissions for the city." {
+    }
+    
+    sense definition="The brokerage or allowance made to a factor or agent for transacting business for another; as, a commission of ten per cent on sales. See Del credere." {
+      
+      label type="domain" value="Eng. Hist."
+      
+      label type="domain" value="Mil."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Commit" {
-    definition "The act of committing, doing, or performing; the act of perpetrating. Every commission of sin introduces into the soul a certain degree of hardness. --South"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give a commission to; to furnish with a commission; to empower or authorize; as, to commission persons to perform certain acts; to commission an officer." {
+    }
+    
+    sense definition="To send out with a charge or commission." {
+      
+      example sentence="""
+A chosen band
+ He first commissions to the Latian land.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Commission of array" {
-    definition "See under"
-  }
-
-  phrase key="Commission of bankruptcy" {
-    definition "a commission appointing and empowering certain persons to examine into the facts relative to an alleged bankruptcy, and to secure the bankrupt's lands and effects for the creditors"
-  }
-
-  phrase key="Commission of lunacy" {
-    definition "a commission authorizing an inquiry whether a person is a lunatic or not"
-  }
-
-  phrase key="Commission merchant" {
-    definition "one who buys or sells goods on commission, as the agent of others, receiving a rate per cent as his compensation"
-  }
-
-  phrase key="Commission, or Commissioned" {
-    definition "one who has a commission, in distinction from a noncommissioned or warrant officer"
-  }
-
-  phrase key="Commission of the peace" {
-    definition "a commission under the great seal, constituting one or more persons justices of the peace"
-  }
-
-  phrase key="To put a vessel into commission" {
-    definition "To give a commission to; to furnish with a commission; to empower or authorize; as, to commission persons to perform certain acts; to commission an officer"
-  }
-
 }

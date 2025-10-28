@@ -1,24 +1,68 @@
 dictionary-entry headword="Ebb" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. ebba; akin to Fries. ebba, D. eb, ebbe, Dan. & G. ebbe, Sw. ebb, cf. Goth. ibuks backward; prob. akin to E. even.]"
+  pronunciation respelling="(ĕb)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The reflux or flowing back of the tide; the return of the tidal wave toward the sea; -- opposed to ; as, the boats will go out on the ebb. Thou shoreless flood which in thy ebb and flow Claspest the limits of morality! --Shelley" {
-      cross-reference type="related term" target="flood"
+    
+    sense definition="The European bunting." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The reflux or flowing back of the tide; the return of the tidal wave toward the sea; – opposed to flood; as, the boats will go out on the ebb." {
+      
+      example sentence="""
+Thou shoreless flood which in thy ebb and flow
+ Claspest the limits of morality!
+""" {
+        citation source="Shelley."
+      }
+    }
+    
+    sense definition="The state or time of passing away; a falling from a better to a worse state; low state or condition; decline; decay." {
+      
+      example sentence="Painting was then at its lowest ebb." {
+        citation source="Dryden."
+      }
+      
+      example sentence="This alternation between unhealthy activity and depression, this ebb and flow of the industrial." {
+        citation source="A. T. Hadley."
+      }
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To flow back; to return, as the water of a tide toward the ocean; – opposed to flow." {
+      
+      example sentence="That Power who bids the ocean ebb and flow." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To return or fall back from a better to a worse state; to decline; to decay; to recede." {
+      
+      example sentence="The hours of life ebb fast." {
+        citation source="Blackmore."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to flow back." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="The state or time of passing away; a falling from a better to a worse state; low state or condition; decline; decay. --Roscommon. Painting was then at its lowest ebb. --Dryden" {
-      example "Our ebb of life."
+    
+    sense definition="Receding; going out; falling; shallow; low." {
+      
+      example sentence="The water there is otherwise very low and ebb." {
+        citation source="Holland."
+      }
     }
-
   }
-
-  phrase key="Ebb and flow" {
-    definition "the alternate ebb and flood of the tide; often used figuratively. This alternation between unhealthy activity and depression, this ebb and flow of the industrial. --A. T. Hadley. Ebb \\Ebb\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Ebbing" {
-    definition "To flow back; to return, as the water of a tide toward the ocean; -- opposed to . That Power who bids the ocean ebb and flow. --Pope"
-  }
-
 }

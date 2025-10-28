@@ -1,19 +1,42 @@
 dictionary-entry headword="Engrave" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="En*grave\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Engrave , v. t. [Pref. en- + grave a tomb. Cf" {
+  
+  etymology "[Pref. en- + grave a tomb. Cf. Engrave to carve.]"
+  pronunciation respelling="En-grave′" language="en" script="Latn"
+  pronunciation respelling="En-grave′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To deposit in the grave; to bury." {
     }
-
   }
-
-  phrase key="Engrave" {
-    definition "to carve.] To deposit in the grave; to bury. --Spenser. Engrave \\En*grave\"\\, v. t. [imp. ; p. p. or"
-    example "Their corses to engrave."
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To cut in; to make by incision." {
+      
+      example sentence="""
+Full many wounds in his corrupted flesh
+ He did engrave.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To cut with a graving instrument in order to form an inscription or pictorial representation; to carve figures; to mark with incisions." {
+      
+      example sentence="Like . . . . a signet thou engrave the two stones with the names of the children of Israel." {
+        citation source="Ex. xxviii. 11."
+      }
+    }
+    
+    sense definition="To form or represent by means of incisions upon wood, stone, metal, or the like; as, to engrave an inscription." {
+    }
+    
+    sense definition="To impress deeply; to infix, as if with a graver." {
+      
+      example sentence="Engrave principles in men’s minds." {
+        citation source="Locke."
+      }
+    }
   }
-
-  phrase key="Engraven" {
-    definition "To cut in; to make by incision. [Obs.] Full many wounds in his corrupted flesh He did engrave. --Spenser"
-  }
-
 }

@@ -1,17 +1,21 @@
 dictionary-entry headword="Modify" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mod\"i*fy" region="General American"
-
-  etymology "imp. & p. p. {Modified}; p. pr. & vb. n. {Modifying}."
-
-  part-of-speech pos="verb" {
-    sense definition="Modify , v. t. [F. modifier, L. modificare, modificari; modus limit + -ficare (in comp.) to make. See , and" {
-      cross-reference type="related term" target="Mode"
+  
+  etymology "[F. modifier, L. modificare, modificari; modus limit + -ficare (in comp.) to make. See Mode, and -fy.]"
+  pronunciation respelling="Mod′i-fy" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To change somewhat the form or qualities of; to change a part of something while leaving most parts unchanged; to alter somewhat; as, to modify a contrivance adapted to some mechanical purpose; to modify the terms of a contract." {
     }
-
+    
+    sense definition="To limit or reduce in extent or degree; to moderate; to qualify; to lower." {
+      
+      example sentence="""
+Of his grace
+ He modifies his first severe decree.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="-fy" {
-    definition "To change somewhat the form or qualities of; to alter somewhat; as, to modify a contrivance adapted to some mechanical purpose; to modify the terms of a contract"
-  }
-
 }

@@ -1,21 +1,52 @@
 dictionary-entry headword="Sleek" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Sleeker}; superl. {Sleekest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Having an even, smooth surface; smooth; hence, glossy; as, sleek hair. --Chaucer. So sleek her skin, so faultless was her make. --Dryden" {
+  
+  etymology "[OE. slik; akin to Icel. slīkr, and OE. sliken to glide, slide, G. schleichen, OHG. slīhhan, D. slik, slijk, mud, slime, and E. slink. Cf. Slick, Slink.]"
+  pronunciation respelling="(slēk)" language="en" script="Latn"
+  pronunciation respelling="(slēk′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having an even, smooth surface; smooth; hence, glossy; as, sleek hair." {
+      
+      example sentence="So sleek her skin, so faultless was her make." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Not rough or harsh." {
+      
+      example sentence="Those rugged names to our like mouths grow sleek." {
+        citation source="Milton."
+      }
+    }
   }
-
+  
   part-of-speech pos="adverb" {
-    sense definition="Not rough or harsh. Those rugged names to our like mouths grow sleek. --Milton. Sleek \\Sleek\\, adv. With ease and dexterity. [Low] Sleek \\Sleek\\, n. That which makes smooth; varnish. [R.] Sleek \\Sleek\\, v. t. [imp. & p. p. ;p. pr. & vb. n" {
-      cross-reference type="related term" target="Sleeked"
+    
+    sense definition="With ease and dexterity." {
     }
-
   }
-
-  phrase key="Sleeking" {
-    definition "] To make even and smooth; to render smooth, soft, and glossy; to smooth over. Sleeking her soft alluring locks. --Milton. Gentle, my lord, sleek o'er your rugged looks. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which makes smooth; varnish." {
+    }
+    
+    sense definition="A slick." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make even and smooth; to render smooth, soft, and glossy; to smooth over." {
+      
+      example sentence="Sleeking her soft alluring locks." {
+        citation source="Milton."
+      }
+      
+      example sentence="Gentle, my lord, sleek o’er your rugged looks." {
+        citation source="Shak."
+      }
+    }
+  }
 }

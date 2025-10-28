@@ -1,30 +1,61 @@
 dictionary-entry headword="Brute" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. brut, nasc., brute, fem., raw, rough, rude, brutish, L. brutus stupid, irrational: cf. It. & Sp. bruto.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="An animal destitute of human reason; any animal not human; esp. a quadruped; a beast. Brutes may be considered as either aral, terrestrial, aquatic, or amphibious. --Locke" {
+    
+    sense definition="Not having sensation; senseless; inanimate; unconscious; without intelligence or volition; as, the brute earth; the brute powers of nature." {
     }
-
-    sense definition="A brutal person; a savage in heart or manners; as unfeeling or coarse person. An ill-natured brute of a husband. --Franklin. Syn: See . Brute \\Brute\\, v. t. [For bruit.] To report; to bruit. [Obs.] Brute \\Brute\\, a. [F. brut, nasc., brute, fem., raw, rough, rude, brutish, L. brutus stupid, irrational: cf. It. & Sp. bruto.]" {
-      cross-reference type="related term" target="Beast"
+    
+    sense definition="Not possessing reason, irrational; unthinking; as, a brute beast; the brute creation." {
+      
+      example sentence="""
+A creature . . . not prone
+ And brute as other creatures, but endued
+ With sanctity of reason.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Not possessing reason, irrational; unthinking; as, a brute beast; the brute creation. A creature . . . not prone And brute as other creatures, but endued With sanctity of reason. --Milton" {
+    
+    sense definition="Of, pertaining to, or characteristic of, a brute beast. Hence: Brutal; cruel; fierce; ferocious; savage; pitiless; as, brute violence." {
+      
+      example sentence="The influence of capital and mere brute labor." {
+        citation source="Playfair."
+      }
     }
-
-    sense definition="Of, pertaining to, or characteristic of, a brute beast. Hence: Brutal; cruel; fierce; ferocious; savage; pitiless; as, brute violence. --Macaulay. The influence of capital and mere brute labor. --Playfair" {
+    
+    sense definition="Having the physical powers predominating over the mental; coarse; unpolished; unintelligent." {
+      
+      example sentence="A great brute farmer from Liddesdale." {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="Having the physical powers predominating over the mental; coarse; unpolished; unintelligent. A great brute farmer from Liddesdale. --Sir W. Scott" {
+    
+    sense definition="Rough; uncivilized; unfeeling." {
     }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Not having sensation; senseless; inanimate; unconscious; without intelligence or volition; as, the brute earth; the brute powers of nature" {
+    
+    sense definition="An animal destitute of human reason; any animal not human; esp. a quadruped; a beast." {
+      
+      example sentence="Brutes may be considered as either aërial, terrestrial, aquatic, or amphibious." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="Rough; uncivilized; unfeeling. [R.]" {
+    
+    sense definition="A brutal person; a savage in heart or manners; as unfeeling or coarse person." {
+      
+      example sentence="An ill-natured brute of a husband." {
+        citation source="Franklin."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To report; to bruit." {
+    }
+  }
 }

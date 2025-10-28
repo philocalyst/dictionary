@@ -1,15 +1,24 @@
 dictionary-entry headword="Imprest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im\"prest" region="General American"
-
-  etymology "Cf. It. impresto, imprestito, LL. impraestitum. See {Imprest}, v. t., and {Impress} compulsion to serve."
-
+  
+  etymology "[Pref. im- + prest: cf. It. imprestare. See Prest, noun]"
+  pronunciation respelling="(ĭm-prĕst′)" language="en" script="Latn"
+  pronunciation respelling="(ĭm′prĕst)" language="en" script="Latn"
+  pronunciation respelling="Im-prest′ " language="en" script="Latn"
+  pronunciation respelling="Im′prest " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Imprest , n. A kind of earnest money; loan; -- specifically, money advanced for some public service, as in enlistment. --Burke. The clearing of their imprests for what little of their debts they have received. --Pepys. Imprest \\Im*prest\"\\, v. t. [ imp. & p. p. ; p. pr. & vb. n. .] [Pref. im- + prest: cf. It. imprestare. See , n.] To advance on loan. --Burke" {
-      cross-reference type="related term" target="Imprested"
-      cross-reference type="related term" target="Impresting"
-      cross-reference type="related term" target="Prest"
+    
+    sense definition="To advance on loan." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A kind of earnest money; loan; – specifically, money advanced for some public service, as in enlistment." {
+      
+      example sentence="The clearing of their imprests for what little of their debts they have received." {
+        citation source="Pepys."
+      }
+    }
+  }
 }

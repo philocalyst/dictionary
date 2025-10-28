@@ -1,14 +1,16 @@
 dictionary-entry headword="Deanery" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dean\"er*y" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The office or the revenue of a dean. See the Note under" {
+  pronunciation respelling="Dean′er-y" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The residence of a dean." {
     }
-
+    
+    sense definition="The territorial jurisdiction of a dean." {
+      
+      example sentence="Each archdeaconry is divided into rural deaneries, and each deanery is divided into parishes." {
+        citation source="Blackstone."
+      }
+    }
   }
-
-  phrase key="Benefice" {
-    definition "The residence of a dean. --Shak"
-  }
-
 }

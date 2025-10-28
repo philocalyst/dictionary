@@ -1,30 +1,32 @@
 dictionary-entry headword="Clinic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Clin\"ic" region="General American"
-
-  etymology "See {Clinical}."
-
+  
+  etymology "[See Clinical.]"
+  pronunciation respelling="(klĭn′ĭk-al)" language="en" script="Latn"
+  pronunciation respelling="(klĭn′ĭk)" language="en" script="Latn"
+  pronunciation respelling="Clin′ic" language="en" script="Latn"
+  pronunciation respelling="Clin′ic-al " language="en" script="Latn"
+  pronunciation respelling="Clin′ic " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One confined to the bed by sickness" {
+    
+    sense definition="One confined to the bed by sickness." {
     }
-
+    
+    sense definition="One who receives baptism on a sick bed." {
+    }
+    
+    sense definition="A school, or a session of a school or class, in which medicine or surgery is taught by the examination and treatment of patients in the presence of the pupils." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="One who receives baptism on a sick bed. [Obs.] --Hook" {
-      label type="domain" value="Eccl"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Of or pertaining to a bed, especially, a sick bed." {
     }
-
-    sense definition="A school, or a session of a school or class, in which medicine or surgery is taught by the examination and treatment of patients in the presence of the pupils. Clinical \\Clin\"ic*al\\, Clinic \\Clin\"ic\\, a. [Gr. ?, fr. ? bed, fr. ? to lean, recline: cf. F. clinique. See , v. i.]" {
-      label type="domain" value="Medicine"
-      cross-reference type="related term" target="Lean"
+    
+    sense definition="Of or pertaining to a clinic, or to the study of disease in the living subject." {
+      
+      label type="domain" value="Med."
     }
-
-    sense definition="Of or pertaining to a bed, especially, a sick bed" {
-    }
-
-    sense definition="Of or pertaining to a clinic, or to the study of disease in the living subject" {
-    }
-
   }
-
 }

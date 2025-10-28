@@ -1,47 +1,53 @@
 dictionary-entry headword="Coffer" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cof\"fer" region="General American"
-
-  etymology "OF. cofre, F. coffre, L. cophinus basket, fr. Gr. ?. Cf. {Coffin}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="To put into a coffer. --Bacon" {
-    }
-
-    sense definition="To secure from leaking, as a shaft, by ramming clay behind the masonry or timbering. --Raymond" {
-      label type="domain" value="Mining"
-    }
-
-    sense definition="To form with or in a coffer or coffers; to furnish with a coffer or coffers. Coffer \\Cof\"fer\\ (?; 115), n" {
-    }
-
-    sense definition="A casket, chest, or trunk; especially, one used for keeping money or other valuables. --Chaucer. In ivory coffers I have stuffed my crowns. --Shak" {
-    }
-
-    sense definition="A panel deeply recessed in the ceiling of a vault, dome, or portico; a caisson" {
-      label type="domain" value="Arch"
-    }
-
-    sense definition="A trench dug in the bottom of a dry moat, and extending across it, to enable the besieged to defend it by a raking fire" {
-      label type="domain" value="Fort"
-    }
-
-    sense definition="The chamber of a canal lock; also, a caisson or a cofferdam" {
-    }
-
-  }
-
+  
+  etymology "[OF. cofre, F. coffre, L. cophinus basket, fr. Gr. �. Cf. Coffin, noun]"
+  pronunciation respelling="(?; 115)" language="en" script="Latn"
+  pronunciation respelling="Cof′fer " language="en" script="Latn"
+  pronunciation respelling="Cof′fer" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fig.: Treasure or funds; -- usually in the plural. He would discharge it without any burden to the queen's coffers, for honor sake. --Bacon. Hold, here is half my coffer. --Shak" {
+    
+    sense definition="A casket, chest, or trunk; especially, one used for keeping money or other valuables." {
+      
+      example sentence="In ivory coffers I have stuffed my crowns." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Fig.: Treasure or funds; – usually in the plural." {
+      
+      example sentence="He would discharge it without any burden to the queen’s coffers, for honor sake." {
+        citation source="Bacon."
+      }
+      
+      example sentence="Hold, here is half my coffer." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A panel deeply recessed in the ceiling of a vault, dome, or portico; a caisson." {
+    }
+    
+    sense definition="A trench dug in the bottom of a dry moat, and extending across it, to enable the besieged to defend it by a raking fire." {
+    }
+    
+    sense definition="The chamber of a canal lock; also, a caisson or a cofferdam." {
+      
+      label type="domain" value="Engin."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Coffer dam" {
-    definition "See , in the Vocabulary"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put into a coffer." {
+    }
+    
+    sense definition="To secure from leaking, as a shaft, by ramming clay behind the masonry or timbering." {
+    }
+    
+    sense definition="To form with or in a coffer or coffers; to furnish with a coffer or coffers." {
+    }
   }
-
-  phrase key="Coffer fish" {
-    definition "See"
-  }
-
 }

@@ -1,15 +1,29 @@
 dictionary-entry headword="Cull" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Culled} (k?ld); p. pr. & vb. n. {Culling}."
-
-  part-of-speech pos="noun" {
-    sense definition="Cull , n. A cully; a dupe; a gull. See . Cull \\Cull\\ (k?l), v. t. [OE. cullen, OF. cuillir, coillir, F. cueillir, to gather, pluck, pick, fr. L. colligere. See" {
-      cross-reference type="related term" target="Cully"
+  
+  etymology "[OE.cullen, OF. cuillir, coillir, F.cueillir, to gather, pluck, pick, fr. L. colligere. See Coil, transitive verb, and cf. Collect.]"
+  pronunciation respelling="(k?l)" language="en" script="Latn"
+  pronunciation respelling="(k?ld)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To separate, select, or pick out; to choose and gather or collect; as, to cull flowers." {
+      
+      example sentence="""
+From his herd he culls,
+ For slaughter, from the fairest of his bulls.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="Whitest honey in fairy gardens culled." {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Coil" {
-    definition "v. t., and cf. .] To separate, select, or pick out; to choose and gather or collect; as, to cull flowers. From his herd he culls, For slaughter, from the fairest of his bulls. --Dryden. Whitest honey in fairy gardens culled. --Tennyson"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A cully; a dupe; a gull. See Cully." {
+    }
   }
-
 }

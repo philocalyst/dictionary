@@ -1,53 +1,72 @@
 dictionary-entry headword="Branch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. braunche, F. branche, fr. LL. branca claw of a bird or beast of prey; cf. Armor. brank branch, bough."
-
+  
+  etymology "[OE. braunche, F. branche, fr. LL. branca claw of a bird or beast of prey; cf. Armor. brank branch, bough.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A shoot or secondary stem growing from the main stem, or from a principal limb or bough of a tree or other plant." {
+    }
+    
+    sense definition="Any division extending like a branch; any arm or part connected with the main body of thing; ramification; as, the branch of an antler; the branch of a chandelier; a branch of a river; a branch of a railway." {
+      
+      example sentence="Most of the branches , or streams, were dried up." {
+        citation source="W. Irving."
+      }
+    }
+    
+    sense definition="Any member or part of a body or system; a distinct article; a section or subdivision; a department." {
+      
+      example sentence="It is a branch and parcel of mine oath." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="One of the portions of a curve that extends outwards to an indefinitely great distance; as, the branches of an hyperbola." {
+    }
+    
+    sense definition="A line of family descent, in distinction from some other line or lines from the same stock; any descendant in such a line; as, the English branch of a family." {
+      
+      example sentence="His father, a younger branch of the ancient stock." {
+        citation source="Carew."
+      }
+    }
+    
+    sense definition="A warrant or commission given to a pilot, authorizing him to pilot vessels in certain waters." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A shoot or secondary stem growing from the main stem, or from a principal limb or bough of a tree or other plant" {
-      label type="domain" value="Botany"
+    
+    sense definition="Diverging from, or tributary to, a main stock, line, way, theme, etc.; as, a branch vein; a branch road or line; a branch topic; a branch store." {
     }
-
-    sense definition="Any division extending like a branch; any arm or part connected with the main body of thing; ramification; as, the branch of an antler; the branch of a chandelier; a branch of a river; a branch of a railway. Most of the branches, or streams, were dried up. --W. Irving" {
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shoot or spread in branches; to separate into branches; to ramify." {
     }
-
-    sense definition="Any member or part of a body or system; a distinct article; a section or subdivision; a department. --Prescott. It is a branch and parcel of mine oath. --Shak" {
-      example "Branches of knowledge."
+    
+    sense definition="To divide into separate parts or subdivision." {
+      
+      example sentence="To branch out into a long disputation." {
+        citation source="Spectator."
+      }
     }
-
-    sense definition="One of the portions of a curve that extends outwards to an indefinitely great distance; as, the branches of an hyperbola" {
-      label type="domain" value="Geom"
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To divide as into branches; to make subordinate division in." {
     }
-
-    sense definition="A line of family descent, in distinction from some other line or lines from the same stock; any descendant in such a line; as, the English branch of a family. His father, a younger branch of the ancient stock. --Carew" {
+    
+    sense definition="To adorn with needlework representing branches, flowers, or twigs." {
+      
+      example sentence="""
+The train whereof loose far behind her strayed,
+ Branched with gold and pearl, most richly wrought.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="A warrant or commission given to a pilot, authorizing him to pilot vessels in certain waters" {
-      label type="domain" value="Nautical"
-    }
-
   }
-
-  phrase key="Branches of a bridle" {
-    definition "two pieces of bent iron, which bear the bit, the cross chains, and the curb"
-  }
-
-  phrase key="Branch herring" {
-    definition "See"
-  }
-
-  phrase key="Root and branch" {
-    definition "To divide as into branches; to make subordinate division in"
-  }
-
-  phrase key="Branching" {
-    definition "To shoot or spread in branches; to separate into branches; to ramify"
-  }
-
-  phrase key="To branch off" {
-    definition "to form a branch or a separate part; to diverge"
-  }
-
-  phrase key="To branch out" {
-    definition "to speak diffusively; to extend one's discourse to other topics than the main one; also, to enlarge the scope of one's business, etc. To branch out into a long disputation. --Spectator"
-  }
-
 }

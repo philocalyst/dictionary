@@ -1,19 +1,34 @@
 dictionary-entry headword="Forehead" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fore\"head" region="General American"
-
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Fore′head " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The front of that part of the head which incloses the brain; that part of the face above the eyes; the brow" {
+    
+    sense definition="The front of that part of the head which incloses the brain; that part of the face above the eyes; the brow." {
     }
-
-    sense definition="The aspect or countenance; assurance. To look with forehead bold and big enough Upon the power and puissance of the king. --Shak" {
+    
+    sense definition="The aspect or countenance; assurance." {
+      
+      example sentence="""
+To look with forehead bold and big enough
+ Upon the power and puissance of the king.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The front or fore part of anything." {
+      
+      example sentence="Flames in the forehead of the morning sky." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+So rich advantage of a promised glory
+ As smiles upon the forehead of this action.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The front or fore part of anything. Flames in the forehead of the morning sky. --Milton. So rich advantage of a promised glory As smiles upon the forehead of this action. --Shak" {
-    }
-
-  }
-
 }

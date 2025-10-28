@@ -1,26 +1,42 @@
 dictionary-entry headword="Exterior" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*te\"ri*or" region="General American"
-
-  etymology "L. exterior, compar. of exter or exterus on the outside, outward, foreign, strange, a compar. fr. ex: cf. F. ext['e"
-
+  
+  etymology "[L. exterior, compar. of exter or exterus on the outside, outward, foreign, strange, a compar. fr. ex: cf. F. extérieur. See Ex-, and cf. Extreme, Interior.]"
+  pronunciation respelling="Ex-te′ri-or" language="en" script="Latn"
+  pronunciation respelling="Ex-te′ri-or" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Exterior , a. rieur. See , and cf" {
-      cross-reference type="related term" target="Ex?"
-      cross-reference type="related term" target="Extreme"
+    
+    sense definition="External; outward; pertaining to that which is external; – opposed to interior; as, the exterior part of a sphere." {
+      
+      example sentence="""
+Sith nor the exterior nor the inward man
+ Resemble that it was.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="External; on the outside; without the limits of; extrinsic; as, an object exterior to a man, opposed to what is within, or in his mind." {
+      
+      example sentence="Without exterior help sustained." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Relating to foreign nations; foreign; as, the exterior relations of a state or kingdom." {
+      
+      label type="domain" value="Geom."
+      
+      label type="domain" value="Fort."
+    }
   }
-
-  phrase key="Interior" {
-    definition "External; outward; pertaining to that which is external; -- opposed to interior; as, the exterior part of a sphere. Sith nor the exterior nor the inward man Resemble that it was. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The outward surface or part of a thing; that which is external; outside." {
+    }
+    
+    sense definition="Outward or external deportment, form, or ceremony; visible act; as, the exteriors of religion." {
+    }
   }
-
-  phrase key="Exterior angle" {
-    definition "the angle included between any side of a triangle or polygon and the prolongation of the adjacent side; also, an angle included between a line crossing two parallel lines and either of the latter on the outside"
-  }
-
-  phrase key="Exterior side" {
-    definition "The outward surface or part of a thing; that which is external; outside"
-  }
-
 }

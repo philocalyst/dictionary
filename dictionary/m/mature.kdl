@@ -1,36 +1,52 @@
 dictionary-entry headword="Mature" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ma*ture\"" region="General American"
-
-  etymology "Compar. {Maturer}; superl. {Maturest}."
-
-  part-of-speech pos="noun" {
-    sense definition="Brought by natural process to completeness of growth and development; fitted by growth and development for any function, action, or state, appropriate to its kind; full-grown; ripe. Now is love mature in ear. --Tennison. How shall I meet, or how accost, the sage, Unskilled in speech, nor yet mature of age ? --Pope" {
+  
+  etymology "[L. maturus; prob. akin to E. matin.]"
+  pronunciation respelling="Ma-ture′" language="en" script="Latn"
+  pronunciation respelling="Ma-ture′" language="en" script="Latn"
+  pronunciation respelling="Ma-ture′" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Brought by natural process to completeness of growth and development; fitted by growth and development for any function, action, or state, appropriate to its kind; full-grown; ripe." {
+      
+      example sentence="Now is love mature in ear." {
+        citation source="Tennison."
+      }
+      
+      example sentence="""
+How shall I meet, or how accost, the sage,
+ Unskilled in speech, nor yet mature of age?
+""" {
+        citation source="Pope."
+      }
     }
-
-    sense definition="To advance toward maturity; to become ripe; as, wine matures by age; the judgment matures by age and experience" {
+    
+    sense definition="Completely worked out; fully digested or prepared; ready for action; made ready for destined application or use; perfected; as, a mature plan." {
+      
+      example sentence="This lies glowing, . . . and is almost mature for the violent breaking out." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Of or pertaining to a condition of full development; as, a man of mature years." {
+    }
+    
+    sense definition="Come to, or in a state of, completed suppuration." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Completely worked out; fully digested or prepared; ready for action; made ready for destined application or use; perfected; as, a mature plan. This lies glowing, . . . and is almost mature for the violent breaking out. --Shak" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring or hasten to maturity; to promote ripeness in; to ripen; to complete; as, to mature one’s plans." {
     }
-
-    sense definition="Of or pertaining to a condition of full development; as, a man of mature years" {
-    }
-
-    sense definition="Come to, or in a state of, completed suppuration. Syn: Ripe; perfect; completed; prepared; digested; ready. Usage: , . Both words describe fullness of growth. Mature brings to view the progressiveness of the process; ripe indicates the result. We speak of a thing as mature when thinking of the successive stayes through which it has passed; as ripe, when our attention is directed merely to its state. A mature judgment; mature consideration; ripe fruit; a ripe scholar. Mature \\Ma*ture\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [See , .] To bring or hasten to maturity; to promote ripeness in; to ripen; to complete; as, to mature one's plans. --Bacon. Mature \\Ma*ture\"\\, v. i" {
-      cross-reference type="related term" target="Mature"
-      cross-reference type="related term" target="Ripe"
-      cross-reference type="related term" target="Matured"
-      cross-reference type="related term" target="Maturing"
-      cross-reference type="related term" target="Maturate"
-      cross-reference type="related term" target="Mature"
-    }
-
-    sense definition="Hence, to become due, as a note" {
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To advance toward maturity; to become ripe; as, wine matures by age; the judgment matures by age and experience." {
+    }
+    
+    sense definition="Hence, to become due, as a note." {
+    }
+  }
 }

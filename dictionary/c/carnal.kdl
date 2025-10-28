@@ -1,18 +1,33 @@
 dictionary-entry headword="Carnal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Car\"nal" region="General American"
-
+  
+  etymology "[L. carnalis, fr. caro, carnis, flesh; akin to Gr. �, Skr. kravya; cf. F. charnel, Of. also carnel. Cf. Charnel.]"
+  pronunciation respelling="Car′nal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Carnal , a. [L. carnalis, fr. caro, carnis, flesh; akin to Gr. ?, Skr. kravya; cf. F. charnel, Of. also carnel. Cf" {
+    
+    sense definition="Of or pertaining to the body or its appetites; animal; fleshly; sensual; given to sensual indulgence; lustful; human or worldly as opposed to spiritual." {
+      
+      example sentence="For ye are yet carnal." {
+        citation source="1 Cor. iii. 3."
+      }
+      
+      example sentence="Not sunk in carnal pleasure." {
+        citation source="Milton"
+      }
+      
+      example sentence="Carnal desires after miracles." {
+        citation source="Trench."
+      }
     }
-
+    
+    sense definition="Flesh-devouring; cruel; ravenous; bloody." {
+      
+      example sentence="""
+This carnal cur
+ Preys on the issue of his mother’s body.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Charnel" {
-    definition "Of or pertaining to the body or its appetites; animal; fleshly; sensual; given to sensual indulgence; lustful; human or worldly as opposed to spiritual. For ye are yet carnal. --1 Cor. iii"
-  }
-
-  phrase key="Carnal knowledge" {
-    definition "sexual intercourse; -- used especially of an unlawful act on the part of the man"
-  }
-
 }

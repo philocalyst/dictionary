@@ -1,24 +1,30 @@
 dictionary-entry headword="Forget" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="For*get\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Forget , v. t. [imp. (, Obs.); p. p" {
-      cross-reference type="related term" target="Forgot"
-      cross-reference type="related term" target="Forgat"
+  
+  etymology "[OE. forgeten, foryeten, AS. forgietan, forgitan; pref. for- + gietan, gitan (only in comp.), to get; cf. D. vergeten, G. vergessen, Sw. förgäta, Dan. forgiette. See For-, and Get, transitive verb]"
+  pronunciation respelling="For-get′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To lose the remembrance of; to let go from the memory; to cease to have in mind; not to think of; also, to lose the power of; to cease from doing." {
+      
+      example sentence="Bless the Lord, O my soul, and forget not all his benefits." {
+        citation source="Ps. ciii. 2."
+      }
+      
+      example sentence="Let my right hand forget her cunning." {
+        citation source="Ps. cxxxvii. 5."
+      }
+      
+      example sentence="Hath thy knee forget to bow?" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To treat with inattention or disregard; to slight; to neglect." {
+      
+      example sentence="Can a woman forget her sucking child? . . . Yes, they may forget, yet will I not forget thee." {
+        citation source="Is. xlix. 15."
+      }
+    }
   }
-
-  phrase key="Forgotten" {
-    definition "p. pr. & vb. n. .] rg[\"a]ta, Dan. forgiette. See , and"
-  }
-
-  phrase key="Get" {
-    definition "To lose the remembrance of; to let go from the memory; to cease to have in mind; not to think of; also, to lose the power of; to cease from doing. Bless the Lord, O my soul, and forget not all his benefits. --Ps. ciii. 2. Let y right hand forget her cunning. --Ps. cxxxvii"
-  }
-
-  phrase key="To forget one's self" {
-    definition "To become unmindful of one's own personality; to be lost in thought. (b) To be entirely unselfish. (c) To be guilty of what is unworthy of one; to lose one's dignity, temper, or self-control"
-  }
-
 }

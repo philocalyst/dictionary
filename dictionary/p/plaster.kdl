@@ -1,32 +1,34 @@
 dictionary-entry headword="Plaster" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Plas\"ter" region="General American"
-
-  etymology "AS., a plaster (in sense 1), fr. L. emplastrum, Gr. ?, ?, fr. ? to daub on, stuff in; ? in + ? to mold: cf. OF. plastre a plaster (in sense 2), F. pl[^a"
-
-  part-of-speech pos="adjective" {
-    sense definition="An external application of a consistency harder than ointment, prepared for use by spreading it on linen, leather, silk, or other material. It is adhesive at the ordinary temperature of the body, and is used, according to its composition, to produce a medicinal effect, to bind parts together, etc.; as, a porous plaster; sticking plaster" {
-      label type="domain" value="Medicine"
+  
+  etymology "[AS., a plaster (in sense 1), fr. L. emplastrum, Gr. �, �, fr. � to daub on, stuff in; � in + � to mold: cf. OF. plastre a plaster (in sense 2), F. plâtre. Cf. Plastic, Emplaster, Piaster.]"
+  pronunciation respelling="Plas′ter" language="en" script="Latn"
+  pronunciation respelling="Plas′ter" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An external application of a consistency harder than ointment, prepared for use by spreading it on linen, leather, silk, or other material. It is adhesive at the ordinary temperature of the body, and is used, according to its composition, to produce a medicinal effect, to bind parts together, etc.; as, a porous plaster; sticking plaster." {
     }
-
-    sense definition="A composition of lime, water, and sand, with or without hair as a bond, for coating walls, ceilings, and partitions of houses. See" {
-      cross-reference type="related term" target="Mortar"
+    
+    sense definition="A composition of lime, water, and sand, with or without hair as a bond, for coating walls, ceilings, and partitions of houses. See Mortar." {
     }
-
-    sense definition="Calcined gypsum, or plaster of Paris, especially when ground, as used for making ornaments, figures, moldings, etc.; or calcined gypsum used as a fertilizer" {
+    
+    sense definition="Calcined gypsum, or plaster of Paris, especially when ground, as used for making ornaments, figures, moldings, etc.; or calcined gypsum used as a fertilizer." {
+      
+      label type="domain" value="Chem."
+      
+      label type="domain" value="Surg."
     }
-
   }
-
-  phrase key="Plaster cast" {
-    definition "a copy of an object obtained by pouring plaster of Paris mixed with water into a mold"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cover with a plaster, as a wound or sore." {
+    }
+    
+    sense definition="To overlay or cover with plaster, as the ceilings and walls of a house." {
+    }
+    
+    sense definition="Fig.: To smooth over; to cover or conceal the defects of; to hide, as with a covering of plaster." {
+    }
   }
-
-  phrase key="Plaster of Paris" {
-    definition "Anhydrous calcium sulphate, or calcined gypsum, which forms with water a paste which soon sets or hardens, and is used for casts, moldings, etc. The term is loosely applied to any plaster stone or species of gypsum"
-  }
-
-  phrase key="Plaster of Paris bandage" {
-    definition "To cover with a plaster, as a wound or sore"
-  }
-
 }

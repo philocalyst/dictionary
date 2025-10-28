@@ -1,30 +1,52 @@
 dictionary-entry headword="Comparative" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*par\"a*tive" region="General American"
-
-  etymology "L. comparativus: cf. F. comparatif."
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to comparison. --Glanvill" {
-      example "The comparative faculty."
-    }
-
-    sense definition="Proceeding from, or by the method of, comparison; as, the comparative sciences; the comparative anatomy" {
-    }
-
-    sense definition="Estimated by comparison; relative; not positive or absolute, as compared with another thing or state. The recurrence of comparative warmth and cold. --Whewell. The bubble, by reason of its comparative levity to the fluid that incloses it, would necessarily ascend to the top. --Bentley" {
-    }
-
-  }
-
+  
+  etymology "[L. comparativus: cf. F. comparatif.]"
+  pronunciation respelling="Com-par′a-tive" language="en" script="Latn"
+  pronunciation respelling="Com-par′a-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Expressing a degree greater or less than the positive degree of the quality denoted by an adjective or adverb. The comparative degree is formed from the positive by the use of -er, more, or less; as, brighter, more bright, or less bright" {
-      label type="domain" value="Gram"
+    
+    sense definition="Of or pertaining to comparison." {
     }
-
+    
+    sense definition="Proceeding from, or by the method of, comparison; as, the comparative sciences; the comparative anatomy." {
+    }
+    
+    sense definition="Estimated by comparison; relative; not positive or absolute, as compared with another thing or state." {
+      
+      example sentence="The recurrence of comparative warmth and cold." {
+        citation source="Whewell."
+      }
+      
+      example sentence="The bubble, by reason of its comparative levity to the fluid that incloses it, would necessarily ascend to the top." {
+        citation source="Bentley."
+      }
+    }
+    
+    sense definition="Expressing a degree greater or less than the positive degree of the quality denoted by an adjective or adverb. The comparative degree is formed from the positive by the use of -er, more, or less; as, brighter, more bright, or less bright." {
+    }
   }
-
-  phrase key="Comparative sciences" {
-    definition "An equal; a rival; a compeer. Gerard ever was His full comparative. --Beau. & Fl"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The comparative degree of adjectives and adverbs; also, the form by which the comparative degree is expressed; as, stronger, wiser, weaker, more stormy, less windy, are all comparatives." {
+      
+      example sentence="In comparatives is expressed a relation of two; as in superlatives there is a relation of many." {
+        citation source="Angus."
+      }
+    }
+    
+    sense definition="An equal; a rival; a compeer." {
+      
+      example sentence="""
+Gerard ever was
+ His full comparative.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="One who makes comparisons; one who affects wit." {
+    }
   }
-
 }

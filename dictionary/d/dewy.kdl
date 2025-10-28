@@ -1,20 +1,30 @@
 dictionary-entry headword="Dewy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dew\"y" region="General American"
-
+  pronunciation respelling="Dew′y" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Pertaining to dew; resembling, consisting of, or moist with, dew. A dewy mist Went and watered all the ground. --Milton. When dewy eve her curtain draws. --Keble" {
+    
+    sense definition="Pertaining to dew; resembling, consisting of, or moist with, dew." {
+      
+      example sentence="""
+A dewy mist
+ Went and watered all the ground.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="When dewy eve her curtain draws." {
+        citation source="Keble."
+      }
     }
-
-    sense definition="Resembling a dew-covered surface; appearing as if covered with dew" {
-      label type="domain" value="Botany"
+    
+    sense definition="Falling gently and beneficently, like the dew." {
+      
+      example sentence="Dewy sleep ambrosial." {
+        citation source="Cowper."
+      }
     }
-
+    
+    sense definition="Resembling a dew-covered surface; appearing as if covered with dew." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Falling gently and beneficently, like the dew. Dewy sleep ambrosial. --Cowper" {
-    }
-
-  }
-
 }

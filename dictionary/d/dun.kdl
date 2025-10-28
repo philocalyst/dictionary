@@ -1,29 +1,64 @@
 dictionary-entry headword="Dun" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. dunn. of Celtic origin; cf. W. dwn, Ir. & Gael. donn."
-
-  part-of-speech pos="adjective" {
-    sense definition="Dun , a. Of a dark color; of a color partaking of a brown and black; of a dull brown color; swarthy. Summer's dun cloud comes thundering up. -- Pierpont. Chill and dun Falls on the moor the brief November day. --Keble" {
-    }
-
-  }
-
+  
+  etymology "[See Dune.]"
+  pronunciation respelling="(dŭn)" language="en" script="Latn"
+  pronunciation respelling="(dŭn)" language="en" script="Latn"
+  pronunciation respelling="(dŭnd)" language="en" script="Latn"
+  pronunciation respelling="(dŭn′nĭng)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dune , n. A low hill of drifting sand usually formed on the coats, but often carried far inland by the prevailing winds. [Written also .] Three great rivers, the Rhine, the Meuse, and the Scheldt, had deposited their slime for ages among the dunes or sand banks heaved up by the ocean around their mouths. --Motley" {
-      cross-reference type="related term" target="dun"
+    
+    sense definition="A mound or small hill." {
     }
-
   }
-
-  phrase key="Dun crow" {
-    definition "the hooded crow; -- so called from its color; -- also called , and"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cure, as codfish, in a particular manner, by laying them, after salting, in a pile in a dark place, covered with salt grass or some like substance." {
+    }
   }
-
-  phrase key="Dun diver" {
-    definition "the goosander or merganser. Dun \\Dun\\, v. t. To cure, as codfish, in a particular manner, by laying them, after salting, in a pile in a dark place, covered with salt grass or some like substance. Dun \\Dun\\, n. [See .] A mound or small hill. Dun \\Dun\\, v. t. & i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To ask or beset (e.g., a debtor), for payment; to urge importunately." {
+      
+      example sentence="Hath she sent so soon to dun?" {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="Dunning" {
-    definition "One who duns; a dunner. To be pulled by the sleeve by some rascally dun. --Arbuthnot"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who duns; a dunner." {
+      
+      example sentence="To be pulled by the sleeve by some rascally dun." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="An urgent request or demand of payment; as, he sent his debtor a dun." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of a dark color; of a color partaking of a brown and black; of a dull brown color; swarthy." {
+      
+      example sentence="Summer’s dun cloud comes thundering up." {
+        citation source="Pierpont."
+      }
+      
+      example sentence="""
+Chill and dun
+ Falls on the moor the brief November day.
+""" {
+        citation source="Keble."
+      }
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
+  }
 }

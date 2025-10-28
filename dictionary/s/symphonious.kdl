@@ -1,16 +1,21 @@
 dictionary-entry headword="Symphonious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sym*pho\"ni*ous" region="General American"
-
-  etymology "From {Symphony}."
-
-  part-of-speech pos="noun" {
-    sense definition="Agreeing in sound; accordant; harmonious. Followed with acclamation and the sound Symphonious of ten thousand harps. --Milton" {
+  
+  etymology "[From Symphony.]"
+  pronunciation respelling="Sym-pho′ni-ous" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Agreeing in sound; accordant; harmonious." {
+      
+      example sentence="""
+Followed with acclamation and the sound
+ Symphonious of ten thousand harps.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Symphonic" {
-      label type="domain" value="Music"
+    
+    sense definition="Symphonic." {
     }
-
   }
-
 }

@@ -1,18 +1,41 @@
 dictionary-entry headword="Fantasy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fan\"ta*sy" region="General American"
-
-  etymology "See {Fancy}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Fancy; imagination; especially, a whimsical or fanciful conception; a vagary of the imagination; whim; caprice; humor. Is not this something more than fantasy ? --Shak. A thousand fantasies Being to throng into my memory. --Milton" {
+  
+  etymology "[See Fancy.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Fan′ta-sy" language="en" script="Latn"
+  pronunciation respelling="Fan′ta-sy" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Fancy; imagination; especially, a whimsical or fanciful conception; a vagary of the imagination; whim; caprice; humor." {
+      
+      example sentence="Is not this something more than fantasy ?" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+A thousand fantasies
+ Begin to throng into my memory.
+""" {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Fantastic designs. Embroidered with fantasies and flourishes of gold thread. --Hawthorne. Fantasy \\Fan\"ta*sy\\, v. t. To have a fancy for; to be pleased with; to like; to fancy. [Obs.] --Cavendish. Which he doth most fantasy. --Robynson (More's Utopia)" {
+    
+    sense definition="Fantastic designs." {
+      
+      example sentence="Embroidered with fantasies and flourishes of gold thread." {
+        citation source="Hawthorne."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To have a fancy for; to be pleased with; to like; to fancy." {
+      
+      example sentence="Which he doth most fantasy." {
+        citation source="Robynson (More’s Utopia)."
+      }
+    }
+  }
 }

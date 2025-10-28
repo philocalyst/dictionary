@@ -1,15 +1,33 @@
 dictionary-entry headword="Customary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cus\"tom*a*ry" region="General American"
-
+  
+  etymology "[CF. OF. coustumier, F. coutumier. See Custom, and cf. Customer.]"
+  pronunciation respelling="(kŭs′tŭm-ā̍-ry̆)" language="en" script="Latn"
+  pronunciation respelling="Cus′tom-a-ry " language="en" script="Latn"
+  pronunciation respelling="Cus′tom-a-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Customary (ks\"t[u^]m*[asl]*r[y^]), a. [CF. OF. coustumier, F. coutumier. See , and cf" {
-      cross-reference type="related term" target="Custom"
+    
+    sense definition="Agreeing with, or established by, custom; established by common usage; conventional; habitual." {
+      
+      example sentence="""
+Even now I met him
+ With customary compliment.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="A formal customary attendance upon the offices." {
+        citation source="South."
+      }
     }
-
+    
+    sense definition="Holding or held by custom; as, customary tenants; customary service or estate." {
+    }
   }
-
-  phrase key="Customer" {
-    definition "Agreeing with, or established by, custom; established by common usage; conventional; habitual. Even now I met him With customary compliment. --Shak. A formal customary attendance upon the offices. --South"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A book containing laws and usages, or customs; as, the Customary of the Normans." {
+    }
   }
-
 }

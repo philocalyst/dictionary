@@ -1,29 +1,38 @@
 dictionary-entry headword="Gest" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. {Gist} a resting place."
-
-  part-of-speech pos="adjective" {
-    sense definition="A stage in traveling; a stop for rest or lodging in a journey or progress; a rest. [Obs.] --Kersey" {
-    }
-
-    sense definition="A roll recting the several stages arranged for a royal progress. Many of them are extant in the herald's office. [Obs.] --Hanmer. Gest \\Gest\\, n. A guest. [Obs.] --Chaucer. Gest \\Gest\\, n. [OF. geste exploit. See .]" {
-      cross-reference type="related term" target="Jest"
-    }
-
-    sense definition="Something done or achieved; a deed or an action; an adventure. [Obs.] --Chaucer" {
-    }
-
-    sense definition="A tale of achievements or adventures; a stock story. [Obs.] --Chaucer. Spenser" {
-    }
-
-  }
-
+  
+  etymology "[OF. geste exploit. See Jest.]"
+  
   part-of-speech pos="noun" {
-    sense definition="An action represented in sports, plays, or on the stage; show; ceremony. [Obs.] --Mede" {
+    
+    sense definition="A guest." {
     }
-
-    sense definition="Gesture; bearing; deportment. [Archaic] Through his heroic grace and honorable gest. --Spenser" {
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something done or achieved; a deed or an action; an adventure." {
+    }
+    
+    sense definition="An action represented in sports, plays, or on the stage; show; ceremony." {
+    }
+    
+    sense definition="A tale of achievements or adventures; a stock story." {
+    }
+    
+    sense definition="Gesture; bearing; deportment." {
+      
+      example sentence="Through his heroic grace and honorable gest." {
+        citation source="Spenser."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A stage in traveling; a stop for rest or lodging in a journey or progress; a rest." {
+    }
+    
+    sense definition="A roll reciting the several stages arranged for a royal progress. Many of them are extant in the herald’s office." {
+    }
+  }
 }

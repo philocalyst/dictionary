@@ -1,44 +1,77 @@
 dictionary-entry headword="Quiet" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Qui\"et" region="General American"
-
-  etymology "L. quies, -etis. See {Quiet}, a."
-
+  
+  etymology "[L. quietus, p. p. pf quiescere to rest, keep quiet; akin to quies rest, and prob. to E. while, n. See While, and cf. Coy, adjective, Quiesce, Quietus, Quit, adjective, Quite, Requiem.]"
+  pronunciation respelling="Qui′et" language="en" script="Latn"
+  pronunciation respelling="Qui′et" language="en" script="Latn"
+  pronunciation respelling="Qui′et" language="en" script="Latn"
+  pronunciation respelling="Qui′et" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="The quality or state of being quiet, or in repose; as an hour or a time of quiet" {
+    
+    sense definition="In a state of rest or calm; without stir, motion, or agitation; still; as, a quiet sea; quiet air." {
+      
+      example sentence="They . . . were quiet all the night, saying, In the morning, when it is day, we shall kill him." {
+        citation source="Judg. xvi. 2."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Freedom from disturbance, noise, or alarm; stillness; tranquillity; peace; security. And join with thee, calm Peace and Quiet. --Milton" {
+    
+    sense definition="Free from noise or disturbance; hushed; still." {
     }
-
+    
+    sense definition="Not excited or anxious; calm; peaceful; placid; settled; as, a quiet life; a quiet conscience." {
+      
+      example sentence="""
+That son, who on the quiet state of man
+ Such trouble brought.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Not giving offense; not exciting disorder or trouble; not turbulent; gentle; mild; meek; contented." {
+      
+      example sentence="The ornament of a meek and quiet spirit." {
+        citation source="1 Pet. iii. 4."
+      }
+      
+      example sentence="I will sit as quiet as a lamb." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Not showy; not such as to attract attention; undemonstrative; as, a quiet dress; quiet colors; a quiet movement." {
+    }
   }
-
-  phrase key="At quiet" {
-    definition "still; peaceful"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="The quality or state of being quiet, or in repose; as an hour or a time of quiet." {
+    }
+    
+    sense definition="Freedom from disturbance, noise, or alarm; stillness; tranquillity; peace; security." {
+      
+      example sentence="And join with thee, calm Peace and Quiet." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="In quiet" {
-    definition "quietly. --Shak"
-    example "I will depart in quiet."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stop motion in; to still; to reduce to a state of rest, or of silence." {
+    }
+    
+    sense definition="To calm; to appease; to pacify; to lull; to allay; to tranquillize; as, to quiet the passions; to quiet clamors or disorders; to quiet pain or grief." {
+      
+      example sentence="Quiet yourselves, I pray, and be at peace." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Out of quiet" {
-    definition "disturbed; restless. --Shak. Quiet \\Qui\"et\\, a. [Compar. ; superl. .] [L. quietus, p. p. pf quiescere to rest, keep quiet; akin to quies rest, and prob. to E. while, n. See , and cf"
-    example "She is much out of quiet."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become still, silent, or calm; – often with down; as, be soon quieted down." {
+    }
   }
-
-  phrase key="Coy" {
-    definition "a., , , , a"
-  }
-
-  phrase key="Requiem" {
-    definition "In a state of rest or calm; without stir, motion, or agitation; still; as, a quiet sea; quiet air. They . . . were quiet all the night, saying, In the morning, when it is day, we shall kill him. --Judg. xvi. 2"
-  }
-
-  phrase key="Quieting" {
-    definition "To stop motion in; to still; to reduce to a state of rest, or of silence"
-  }
-
 }

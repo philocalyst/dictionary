@@ -1,104 +1,141 @@
 dictionary-entry headword="Simple" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sim\"ple" region="General American"
-
-  etymology "Compar. {Simpler}; superl. {Simplest}."
-
+  
+  etymology "[F., fr. L. simplus, or simplex, gen. simplicis. The first part of the Latin words is probably akin to E. same, and the sense, one, one and the same; cf. L. semel once, singuli one to each, single. Cg. Single, adjective, Same, adjective, and for the last part of the word cf. Double, Complex.]"
+  pronunciation respelling="Sim′ple" language="en" script="Latn"
+  pronunciation respelling="Sim′ple" language="en" script="Latn"
+  pronunciation respelling="Sim′ple" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Single; not complex; not infolded or entangled; uncombined; not compounded; not blended with something else; not complicated; as, a simple substance; a simple idea; a simple sound; a simple machine; a simple problem; simple tasks" {
+    
+    sense definition="Single; not complex; not infolded or entangled; uncombined; not compounded; not blended with something else; not complicated; as, a simple substance; a simple idea; a simple sound; a simple machine; a simple problem; simple tasks." {
     }
-
-    sense definition="Mere; not other than; being only. A medicine . . . whose simple touch Is powerful to araise King Pepin. --Shak" {
+    
+    sense definition="Plain; unadorned; as, simple dress." {
     }
-
-    sense definition="Direct; clear; intelligible; not abstruse or enigmatical; as, a simple statement; simple language" {
+    
+    sense definition="Mere; not other than; being only." {
+      
+      example sentence="""
+A medicine . . . whose simple touch
+ Is powerful to araise King Pepin.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="8. Not luxurious; without much variety; plain; as, a simple diet; a simple way of living. Thy simple fare and all thy plain delights. --Cowper" {
+    
+    sense definition="Not given to artifice, stratagem, or duplicity; undesigning; sincere; true." {
+      
+      example sentence="Full many fine men go upon my score, as simple as I stand here, and I trust them." {
+        citation source="Marston."
+      }
+      
+      example sentence="Must thou trust Tradition’s simple tongue?" {
+        citation source="Byron."
+      }
+      
+      example sentence="To be simple is to be great." {
+        citation source="Emerson."
+      }
     }
-
-    sense definition="Humble; lowly; undistinguished. A simple husbandman in garments gray. --Spenser. Clergy and laity, male and female, gentle and simple made the fuel of the same fire. --Fuller" {
+    
+    sense definition="Artless in manner; unaffected; unconstrained; natural; inartificial;; straightforward." {
+      
+      example sentence="In simple manners all the secret lies." {
+        citation source="Young."
+      }
     }
-
-    sense definition="(BOt.) Without subdivisions; entire; as, a simple stem; a simple leaf" {
+    
+    sense definition="Direct; clear; intelligible; not abstruse or enigmatical; as, a simple statement; simple language." {
     }
-
-    sense definition="A medicinal plant; -- so called because each vegetable was supposed to possess its particular virtue, and therefore to constitute a simple remedy. What virtue is in this remedy lies in the naked simple itself as it comes over from the Indies. --Sir W. Temple" {
-      label type="domain" value="Medicine"
+    
+    sense definition="Weak in intellect; not wise or sagacious; of but moderate understanding or attainments; hence, foolish; silly." {
+      
+      example sentence="The simple believeth every word; but the prudent man looketh well to his going." {
+        citation source="Prov. xiv. 15."
+      }
     }
-
-    sense definition="A drawloom. (b) A part of the apparatus for raising the heddles of a drawloom" {
-      label type="domain" value="Weaving"
+    
+    sense definition="Not luxurious; without much variety; plain; as, a simple diet; a simple way of living." {
+      
+      example sentence="Thy simple fare and all thy plain delights." {
+        citation source="Cowper."
+      }
     }
-
-    sense definition="A feast which is not a double or a semidouble. Pendulum \\Pen\"du*lum\\, n.; pl. . [NL., fr. L. pendulus hanging, swinging. See .] A body so suspended from a fixed point as to swing freely to and fro by the alternate action of gravity and momentum. It is used to regulate the movements of clockwork and other machinery. Note: The time of oscillation of a pendulum is independent of the arc of vibration, provided this arc be small" {
-      label type="domain" value="R. C. Ch"
-      cross-reference type="related term" target="Pendulums"
-      cross-reference type="related term" target="Pendulous"
+    
+    sense definition="Humble; lowly; undistinguished." {
+      
+      example sentence="A simple husbandman in garments gray." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Clergy and laity, male and female, gentle and simple made the fuel of the same fire." {
+        citation source="Fuller."
+      }
     }
-
+    
+    sense definition="Without subdivisions; entire; as, a simple stem; a simple leaf." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Plain; unadorned; as, simple dress. --Spenser. --Burns" {
-      example "Simple truth."
-      example "His simple story."
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Homogenous." {
     }
-
-    sense definition="Artless in manner; unaffected; unconstrained; natural; inartificial;; straightforward. In simple manners all the secret lies. --Young" {
+    
+    sense definition="Consisting of a single individual or zooid; as, a simple ascidian; – opposed to compound." {
+      
+      example sentence="""
+I am a simple woman, much too weak
+ To oppose your cunning.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="He is the companion of the silliest people in their most silly pleasure; he is ready for every impertinent entertainment and diversion." {
+        citation source="Law."
+      }
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Alg."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Rom. Law"
     }
-
-    sense definition="Weak in intellect; not wise or sagacious; of but moderate understanding or attainments; hence, foolish; silly. --Shak. The simple believeth every word; but the prudent man looketh well to his going. --Prov. xiv" {
-      example "You have simple wits."
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Something not mixed or compounded." {
     }
-
-    sense definition="Not capable of being decomposed into anything more simple or ultimate by any means at present known; elementary; thus, atoms are regarded as simple bodies. Cf. , a. Note: A simple body is one that has not as yet been decomposed. There are indications that many of our simple elements are still compound bodies, though their actual decomposition into anything simpler may never be accomplished. Simple \\Sim\"ple\\, v. i. To gather simples, or medicinal plants. As simpling on the flowery hills she [Circe] strayed. --Garth. Simple \\Sim\"ple\\, n. [F. See , a.]" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="Ultimate"
-      cross-reference type="related term" target="Simple"
+    
+    sense definition="A medicinal plant; – so called because each vegetable was supposed to possess its particular virtue, and therefore to constitute a simple remedy." {
+      
+      example sentence="What virtue is in this remedy lies in the naked simple itself as it comes over from the Indies." {
+        citation source="Sir W. Temple."
+      }
     }
-
-    sense definition="Something not mixed or compounded. --Shak" {
-      example "Compounded of many simples."
+    
+    sense definition="A drawloom." {
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Not given to artifice, stratagem, or duplicity; undesigning; sincere; true. Full many fine men go upon my score, as simple as I stand here, and I trust them. --Marston. Must thou trust Tradition's simple tongue? --Byron. To be simple is to be great. --Emerson" {
+    
+    sense definition="A part of the apparatus for raising the heddles of a drawloom." {
     }
-
+    
+    sense definition="A feast which is not a double or a semidouble." {
+    }
   }
-
-  phrase key="Ballistic pendulum" {
-    definition "See under"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To gather simples, or medicinal plants." {
+      
+      example sentence="As simpling on the flowery hills she [Circe] strayed." {
+        citation source="Garth."
+      }
+    }
   }
-
-  phrase key="Compensation pendulum" {
-    definition "a clock pendulum in which the effect of changes of temperature of the length of the rod is so counteracted, usually by the opposite expansion of differene metals, that the distance of the center of oscillation from the center of suspension remains invariable; as, the mercurial compensation pendulum, in which the expansion of the rod is compensated by the opposite expansion of mercury in a jar constituting the bob; the gridiron pendulum, in which compensation is effected by the opposite expansion of sets of rodsof different metals"
-  }
-
-  phrase key="Compound pendulum" {
-    definition "an ordinary pendulum; -- so called, as being made up of different parts, and contrasted with simple pendulum"
-  }
-
-  phrase key="Conical" {
-    definition "or , , a weight connected by a rod with a fixed point; and revolving in a horizontal cyrcle about the vertical from that point"
-  }
-
-  phrase key="Pendulum bob" {
-    definition "the weight at the lower end of a pendulum"
-  }
-
-  phrase key="Pendulum level" {
-    definition "a plumb level. See under"
-  }
-
-  phrase key="Pendulum wheel" {
-    definition "the balance of a watch"
-  }
-
-  phrase key="Simple" {
-    definition "or , , an imaginary pendulum having no dimensions except length, and no weight except at the center of oscillation; in other words, a material point suspended by an ideal line"
-  }
-
 }

@@ -1,19 +1,21 @@
 dictionary-entry headword="Princess" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Prin\"cess" region="General American"
-
+  
+  etymology "[F. princesse. See Prince, and cf. Princesse.]"
+  pronunciation respelling="Prin′cess" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Princess , n. [F. princesse. See , and cf" {
-      cross-reference type="related term" target="Prince"
+    
+    sense definition="A female prince; a woman having sovereign power, or the rank of a prince." {
+      
+      example sentence="So excellent a princess as the present queen." {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="The daughter of a sovereign; a female member of a royal family." {
+    }
+    
+    sense definition="The consort of a prince; as, the princess of Wales." {
+    }
   }
-
-  phrase key="Princesse" {
-    definition "A female prince; a woman having sovereign power, or the rank of a prince. --Dryden. So excellent a princess as the present queen. --Swift"
-  }
-
-  phrase key="Princess royal" {
-    definition "the eldest daughter of a sovereign"
-  }
-
 }

@@ -1,22 +1,41 @@
 dictionary-entry headword="Approximate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ap*prox\"i*mate" region="General American"
-
+  
+  etymology "[L. approximatus, p. p. of approximare to approach; ad + proximare to come near. See Proximate.]"
+  pronunciation respelling="Ap-prox′i-mate" language="en" script="Latn"
+  pronunciation respelling="Ap-prox′i-mate" language="en" script="Latn"
+  pronunciation respelling="Ap-prox′i-mate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Approximate , a. [L. approximatus, p. p. of approximare to approach; ad + proximare to come near. See" {
+    
+    sense definition="Approaching; proximate; nearly resembling." {
     }
-
+    
+    sense definition="Near correctness; nearly exact; not perfectly accurate; as, approximate results or values." {
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Proximate" {
-    definition "Approaching; proximate; nearly resembling"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To carry or advance near; to cause to approach." {
+      
+      example sentence="To approximate the inequality of riches to the level of nature." {
+        citation source="Burke."
+      }
+    }
+    
+    sense definition="To come near to; to approach." {
+      
+      example sentence="The telescope approximates perfection." {
+        citation source="J. Morse."
+      }
+    }
   }
-
-  phrase key="Approximate quantities" {
-    definition "those which are nearly, but not, equal. Approximate \\Ap*prox\"i*mate\\, v. t. [imp. & p. p"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To draw; to approach." {
+    }
   }
-
-  phrase key="Approximated" {
-    definition "To carry or advance near; to cause to approach. To approximate the inequality of riches to the level of nature. --Burke"
-  }
-
 }

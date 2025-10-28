@@ -1,15 +1,32 @@
 dictionary-entry headword="Include" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*clude\"" region="General American"
-
-  etymology "imp. & p. p. {Included}; p. pr. & vb. n. {Including}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To confine within; to hold; to contain; to shut up; to inclose; as, the shell of a nut includes the kernel; a pearl is included in a shell" {
+  
+  etymology "[L. includere, inclusum; pref. in- in + claudere to shut. See Close, and cf. Enclose.]"
+  pronunciation respelling="In-clude′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To confine within; to hold; to contain; to shut up; to inclose; as, the shell of a nut includes the kernel; a pearl is included in a shell." {
     }
-
-    sense definition="To comprehend or comprise, as a genus the species, the whole a part, an argument or reason the inference; to contain; to embrace; as, this volume of Shakespeare includes his sonnets; he was included in the invitation to the family; to and including page twenty-five" {
+    
+    sense definition="To comprehend or comprise, as a genus the species, the whole a part, an argument or reason the inference; to contain; to embrace; as, this volume of Shakespeare includes his sonnets; he was included in the invitation to the family; to and including page twenty-five." {
+      
+      example sentence="The whole included race, his purposed prey." {
+        citation source="Milton."
+      }
+      
+      example sentence="The loss of such a lord includes all harm." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To conclude; to end; to terminate." {
+      
+      example sentence="""
+Come, let us go; we will include all jars
+ With triumphs, mirth, and rare solemnity.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

@@ -1,24 +1,45 @@
 dictionary-entry headword="Slash" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. {Slashy}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A long cut; a cut made at random" {
+  
+  etymology "[OE. slaschen, of uncertain origin; cf. OF. esclachier to break, esclechier, esclichier, to break, and E. slate, slice, slit, transitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cut by striking violently and at random; to cut in long slits." {
     }
-
-    sense definition="A large slit in the material of any garment, made to show the lining through the openings" {
+    
+    sense definition="To lash; to ply the whip to." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="pl. Swampy or wet lands overgrown with bushes. [Local, U.S.] --Bartlett. Slash \\Slash\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Slashed"
+    
+    sense definition="To crack or snap, as a whip." {
     }
-
   }
-
-  phrase key="Slashing" {
-    definition "To cut by striking violently and at random; to cut in long slits"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To strike violently and at random, esp. with an edged instrument; to lay about one indiscriminately with blows; to cut hastily and carelessly." {
+      
+      example sentence="Hewing and slashing at their idle shades." {
+        citation source="Spenser."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A long cut; a cut made at random." {
+    }
+    
+    sense definition="A large slit in the material of any garment, made to show the lining through the openings." {
+    }
+    
+    sense definition="Swampy or wet lands overgrown with bushes." {
+    }
+    
+    sense definition="A opening or gap in a forest made by wind, fire, or other destructive agency." {
+      
+      example sentence="We passed over the shoulder of a ridge and around the edge of a fire slash, and then we had the mountain fairly before us." {
+        citation source="Henry Van Dyke."
+      }
+    }
+  }
 }

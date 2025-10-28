@@ -1,50 +1,62 @@
 dictionary-entry headword="Travel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Trav\"el" region="General American"
-
-  etymology "imp. & p. p. {Traveled}or {Travelled}; p. pr. & vb. n. {Traveling} or {Travelling}."
-
+  
+  etymology "[Properly, to labor, and the same word as travail.]"
+  pronunciation respelling="Trav′el" language="en" script="Latn"
+  pronunciation respelling="Trav′el" language="en" script="Latn"
+  pronunciation respelling="Trav′el" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To labor; to travail." {
+    }
+    
+    sense definition="To go or march on foot; to walk; as, to travel over the city, or through the streets." {
+    }
+    
+    sense definition="To pass by riding, or in any manner, to a distant place, or to many places; to journey; as, a man travels for his health; he is traveling in California." {
+    }
+    
+    sense definition="To pass; to go; to move." {
+      
+      example sentence="Time travels in divers paces with divers persons." {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To journey over; to traverse; as, to travel the continent." {
+    }
+    
+    sense definition="To force to journey." {
+      
+      example sentence="They shall not be traveled forth of their own franchises." {
+        citation source="Spenser."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To labor; to travail. [Obsoles.] --Hooker" {
+    
+    sense definition="The act of traveling, or journeying from place to place; a journey." {
+      
+      example sentence="With long travel I am stiff and weary." {
+        citation source="Shak."
+      }
+      
+      example sentence="His travels ended at his country seat." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To go or march on foot; to walk; as, to travel over the city, or through the streets" {
+    
+    sense definition="An account, by a traveler, of occurrences and observations during a journey; as, a book of travels; – often used as the title of a book; as, Travels in Italy." {
     }
-
-    sense definition="To force to journey. [R.] They shall not be traveled forth of their own franchises. --Spenser. Travel \\Trav\"el\\, n" {
+    
+    sense definition="The length of stroke of a reciprocating piece; as, the travel of a slide valve." {
     }
-
-    sense definition="Labor; parturition; travail. [Obs.]" {
+    
+    sense definition="Labor; parturition; travail." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To pass by riding, or in any manner, to a distant place, or to many places; to journey; as, a man travels for his health; he is traveling in California" {
-    }
-
-    sense definition="The act of traveling, or journeying from place to place; a journey. With long travel I am stiff and weary. --Shak. His travels ended at his country seat. --Dryden" {
-    }
-
-    sense definition="pl. An account, by a traveler, of occurrences and observations during a journey; as, a book of travels; -- often used as the title of a book; as, Travels in Italy" {
-    }
-
-    sense definition="The length of stroke of a reciprocating piece; as, the travel of a slide valve" {
-      label type="domain" value="Mach"
-    }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To pass; to go; to move. Time travels in divers paces with divers persons. --Shak. Travel \\Trav\"el\\, v. t" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To journey over; to traverse; as, to travel the continent. --Milton" {
-      example "I travel this profound."
-    }
-
-  }
-
 }

@@ -1,27 +1,26 @@
 dictionary-entry headword="Aqueous" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A\"que*ous" region="General American"
-
-  etymology "Cf. F. aqueux, L. aquosus, fr. aqua. See {Aqua}, {Aquose}."
-
-  part-of-speech pos="noun" {
-    sense definition="Partaking of the nature of water, or abounding with it; watery. The aqueous vapor of the air. --Tyndall" {
+  
+  etymology "[Cf. F. aqueux, L. aquosus, fr. aqua. See Aqua, Aquose.]"
+  pronunciation respelling="A′que-ous" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Partaking of the nature of water, or abounding with it; watery." {
+      
+      example sentence="The aqueous vapor of the air." {
+        citation source="Tyndall."
+      }
     }
-
-    sense definition="Made from, or by means of, water. An aqueous deposit. --Dana" {
+    
+    sense definition="Made from, or by means of, water." {
+      
+      example sentence="An aqueous deposit." {
+        citation source="Dana."
+      }
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Geol."
     }
-
   }
-
-  phrase key="Aqueous extract" {
-    definition "an extract obtained from a vegetable substance by steeping it in water"
-  }
-
-  phrase key="Aqueous humor" {
-    definition "one the humors of the eye; a limpid fluid, occupying the space between the crystalline lens and the cornea. (See .)"
-  }
-
-  phrase key="Aqueous rocks" {
-    definition "those which are deposited from water and lie in strata, as opposed to rocks, which are of igneous origin; -- called also rocks"
-  }
-
 }

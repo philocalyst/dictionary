@@ -1,21 +1,46 @@
 dictionary-entry headword="Mire" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Mire , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Mired"
+  
+  etymology "[AS. mīre, mȳre; akin to D. mier, Icel. maurr, Dan. myre, Sw. myra; cf. also Ir. moirbh, Gr. μύρμηξ.]"
+  pronunciation respelling="(mīr)" language="en" script="Latn"
+  pronunciation respelling="(mīrd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An ant." {
     }
-
   }
-
-  phrase key="Miring" {
-    definition "To cause or permit to stick fast in mire; to plunge or fix in mud; as, to mire a horse or wagon"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Deep mud; wet, spongy earth." {
+      
+      example sentence="""
+He his rider from the lofty steed
+ Would have cast down and trod in dirty mire.
+""" {
+        citation source="Spenser."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Mire crow" {
-    definition "the pewit, or laughing gull. [Prov. Eng.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause or permit to stick fast in mire; to plunge or fix in mud; as, to mire a horse or wagon." {
+    }
+    
+    sense definition="To soil with mud or foul matter." {
+      
+      example sentence="Smirched thus and mired with infamy." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Mire drum" {
-    definition "the European bittern"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To stick in mire." {
+    }
   }
-
 }

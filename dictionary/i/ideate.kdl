@@ -1,14 +1,26 @@
 dictionary-entry headword="Ideate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="I*de\"at" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="Ideat , Ideate \\I*de\"ate\\, n. [LL. ideatum. See" {
+  
+  etymology "[LL. ideatum. See Idea.]"
+  pronunciation respelling="I-de′at" language="en" script="Latn"
+  pronunciation respelling="I-de′ate" language="en" script="Latn"
+  pronunciation respelling="I-de′ate" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The actual existence supposed to correspond with an idea; the correlate in real existence to the idea as a thought or existence." {
     }
-
   }
-
-  phrase key="Idea" {
-    definition "To form in idea; to fancy. The ideated man . . . as he stood in the intellect of God. --Sir T. Browne"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To form in idea; to fancy." {
+      
+      example sentence="The ideated man . . . as he stood in the intellect of God." {
+        citation source="Sir T. Browne."
+      }
+    }
+    
+    sense definition="To apprehend in thought so as to fix and hold in the mind; to memorize." {
+    }
   }
-
 }

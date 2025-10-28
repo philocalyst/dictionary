@@ -1,30 +1,56 @@
 dictionary-entry headword="Bury" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bur\"y" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A borough; a manor; as, the Bury of St. Edmond's; Note: used as a termination of names of places; as, Canterbury, Shrewsbury" {
+  
+  etymology "[See 1st Borough.]"
+  pronunciation respelling="(bĕr′ry̆)" language="en" script="Latn"
+  pronunciation respelling="Bur′y " language="en" script="Latn"
+  pronunciation respelling="Bur′y" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A borough; a manor; as, the Bury of St. Edmond’s" {
     }
-
-    sense definition="A manor house; a castle. [Prov. Eng.] To this very day, the chief house of a manor, or the lord's seat, is called bury, in some parts of England. --Miege. Bury \\Bur\"y\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Buried"
+    
+    sense definition="A manor house; a castle." {
+      
+      example sentence="To this very day, the chief house of a manor, or the lord's seat, is called bury, in some parts of England." {
+        citation source="Miege."
+      }
     }
-
   }
-
-  phrase key="Burying" {
-    definition "] rgan. [root]95. Cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cover out of sight, either by heaping something over, or by placing within something, as earth, etc.; to conceal by covering; to hide; as, to bury coals in ashes; to bury the face in the hands." {
+      
+      example sentence="""
+And all their confidence
+ Under the weight of mountains buried deep.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Specifically: To cover out of sight, as the body of a deceased person, in a grave, a tomb, or the ocean; to deposit (a corpse) in its resting place, with funeral ceremonies; to inter; to inhume." {
+      
+      example sentence="Lord, suffer me first to go and bury my father." {
+        citation source="Matt. viii. 21."
+      }
+      
+      example sentence="I'll bury thee in a triumphant grave." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To hide in oblivion; to put away finally; to abandon; as, to bury strife." {
+      
+      example sentence="""
+Give me a bowl of wine
+ In this I bury all unkindness, Cassius.
+""" {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Burrow" {
-    definition "To cover out of sight, either by heaping something over, or by placing within something, as earth, etc.; to conceal by covering; to hide; as, to bury coals in ashes; to bury the face in the hands. And all their confidence Under the weight of mountains buried deep. --Milton"
-  }
-
-  phrase key="Burying beetle" {
-    definition "the general name of many species of beetles, of the tribe ; the sexton beetle; -- so called from their habit of burying small dead animals by digging away the earth beneath them. The larv[ae] feed upon decaying flesh, and are useful scavengers"
-  }
-
-  phrase key="To bury the hatchet" {
-    definition "to lay aside the instruments of war, and make peace; -- a phrase used in allusion to the custom observed by the North American Indians, of burying a tomahawk when they conclude a peace. Syn: To intomb; inter; inhume; inurn; hide; cover; conceal; overwhelm; repress"
-  }
-
 }

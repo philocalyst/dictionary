@@ -1,19 +1,28 @@
 dictionary-entry headword="Avise" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*vise\"" region="General American"
-
-  etymology "F. aviser. See {Advise}, v. t."
-
-  part-of-speech pos="noun" {
-    sense definition="To look at; to view; to think of. [Obs.] --Chaucer" {
+  
+  etymology "[F. aviser. See Advise, transitive verb]"
+  pronunciation respelling="A-vise′" language="en" script="Latn"
+  pronunciation respelling="A-vise′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To look at; to view; to think of." {
     }
-
-    sense definition="To advise; to counsel. [Obs.] --Shak" {
+    
+    sense definition="To advise; to counsel." {
+      
+      example sentence="""
+Now therefore, if thou wilt enriched be,
+ Avise thee well, and change thy willful mood.
+""" {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="To avise one's self" {
-    definition "to consider with one's self, to reflect, to deliberate. --Chaucer. Now therefore, if thou wilt enriched be, Avise thee well, and change thy willful mood. --Spenser. Avise \\A*vise\"\\, v. i. To consider; to reflect. [Obs.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To consider; to reflect." {
+    }
   }
-
 }

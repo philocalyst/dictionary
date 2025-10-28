@@ -1,41 +1,49 @@
 dictionary-entry headword="Departure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*par\"ture" region="General American"
-
-  etymology "From {Depart}."
-
+  
+  etymology "[From Depart.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="De-par′ture " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Division; separation; putting away. [Obs.] No other remedy . . . but absolute departure. --Milton" {
+    
+    sense definition="Division; separation; putting away." {
+      
+      example sentence="No other remedy . . . but absolute departure." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Removal from the present life; death; decease. The time of my departure is at hand. --2 Tim. iv" {
+    
+    sense definition="Separation or removal from a place; the act or process of departing or going away." {
+      
+      example sentence="Departure from this happy place." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Removal from the present life; death; decease." {
+      
+      example sentence="The time of my departure is at hand." {
+        citation source="2 Tim. iv. 6."
+      }
+      
+      example sentence="His timely departure . . . barred him from the knowledge of his son’s miseries." {
+        citation source="Sir P. Sidney."
+      }
+    }
+    
+    sense definition="Deviation or abandonment, as from or of a rule or course of action, a plan, or a purpose." {
+      
+      example sentence="Any departure from a national standard." {
+        citation source="Prescott."
+      }
+    }
+    
+    sense definition="The desertion by a party to any pleading of the ground taken by him in his last antecedent pleading, and the adoption of another." {
+    }
+    
+    sense definition="The distance due east or west which a person or ship passes over in going along an oblique line." {
+      
+      label type="domain" value="Nav. & Surv."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Separation or removal from a place; the act or process of departing or going away. Departure from this happy place. --Milton" {
-    }
-
-    sense definition="Deviation or abandonment, as from or of a rule or course of action, a plan, or a purpose. Any departure from a national standard. --Prescott" {
-    }
-
-    sense definition="The desertion by a party to any pleading of the ground taken by him in his last antecedent pleading, and the adoption of another. --Bouvier" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="(Nav. & Surv.) The distance due east or west which a person or ship passes over in going along an oblique line. Note: Since the meridians sensibly converge, the departure in navigation is not measured from the beginning nor from the end of the ship's course, but is regarded as the total easting or westing made by the ship or person as he travels over the course" {
-    }
-
-  }
-
-  part-of-speech pos="pronoun" {
-    sense definition="His timely departure . . . barred him from the knowledge of his son's miseries. --Sir P. Sidney" {
-    }
-
-  }
-
-  phrase key="To take a departure" {
-    definition "(Nav. & Surv.), to ascertain, usually by taking bearings from a landmark, the position of a vessel at the beginning of a voyage as a point from which to begin her dead reckoning; as, the ship took her departure from Sandy Hook. Syn: Death; demise; release. See"
-  }
-
 }

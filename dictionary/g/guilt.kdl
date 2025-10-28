@@ -1,11 +1,25 @@
 dictionary-entry headword="Guilt" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="The criminality and consequent exposure to punishment resulting from willful disobedience of law, or from morally wrong action; the state of one who has broken a moral or political law; crime; criminality; offense against right. Satan had not answer, but stood struck With guilt of his own sin. --Milton" {
+  
+  etymology "[OE. gilt, gult, AS. gylt, crime; probably originally signifying, the fine or mulct paid for an offence, and afterward the offense itself, and akin to AS. gieldan to pay, E. yield. See Yield, transitive verb]"
+  pronunciation respelling="(gĭlt)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The criminality and consequent exposure to punishment resulting from willful disobedience of law, or from morally wrong action; the state of one who has broken a moral or political law; crime; criminality; offense against right." {
+      
+      example sentence="""
+Satan had not answer, but stood struck
+ With guilt of his own sin.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Exposure to any legal penalty or forfeiture. A ship incurs guilt by the violation of a blockade. --Kent" {
+    
+    sense definition="Exposure to any legal penalty or forfeiture." {
+      
+      example sentence="A ship incurs guilt by the violation of a blockade." {
+        citation source="Kent."
+      }
     }
-
   }
-
 }

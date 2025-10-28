@@ -1,26 +1,50 @@
 dictionary-entry headword="Comply" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*ply\"" region="General American"
-
-  etymology "imp. & p. p. {Complied}; p. pr. & vb. n. {Complying}."
-
-  part-of-speech pos="noun" {
-    sense definition="To yield assent; to accord; agree, or acquiesce; to adapt one's self; to consent or conform; -- usually followed by with. Yet this be sure, in nothing to comply, Scandalous or forbidden in our law. --Milton. They did servilely comply with the people in worshiping God by sensible images. --Tillotson. He that complies against his will Is of his own opinion still. --Hudibras" {
+  
+  etymology "[Perh. formed fr. compliment, influenced by ply, pliant, which are of different origin: cf. It. complire to compliment, finish, suit. See Compliment, Complete.]"
+  pronunciation respelling="(kŏm-plī′)" language="en" script="Latn"
+  pronunciation respelling="Com-ply′ " language="en" script="Latn"
+  pronunciation respelling="Com-ply′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To yield assent; to accord; agree, or acquiesce; to adapt one’s self; to consent or conform; – usually followed by with." {
+      
+      example sentence="""
+Yet this be sure, in nothing to comply,
+ Scandalous or forbidden in our law.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="They did servilely comply with the people in worshiping God by sensible images." {
+        citation source="Tillotson."
+      }
+      
+      example sentence="""
+He that complies against his will
+ Is of his own opinion still.
+""" {
+        citation source="Hudibras."
+      }
     }
-
-    sense definition="To fulfill; to accomplish. [Obs.] --Chapman" {
+    
+    sense definition="To be ceremoniously courteous; to make one's compliments." {
     }
-
-    sense definition="[Cf. L. complicare to fold up. See .] To infold; to embrace. [Obs.] Seemed to comply, Cloudlike, the daintie deitie. --Herrick" {
-      cross-reference type="related term" target="Ply"
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To be ceremoniously courteous; to make one's compliments. [Obs.] --Shak. Comply \\Com*ply\"\\, v. t. [See , v. i.]" {
-      cross-reference type="related term" target="comply"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fulfill; to accomplish." {
     }
-
+    
+    sense definition="To infold; to embrace." {
+      
+      example sentence="""
+Seemed to comply,
+ Cloudlike, the daintie deitie.
+""" {
+        citation source="Herrick."
+      }
+    }
   }
-
 }

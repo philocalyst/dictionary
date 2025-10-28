@@ -1,39 +1,67 @@
 dictionary-entry headword="Constant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con\"stant" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A number whose value, when ascertained (as by observation) and substituted in a general mathematical formula expressing an astronomical law, completely determines that law and enables predictions to be made of its effect in particular cases" {
-      label type="domain" value="Astron"
+  
+  etymology "[L. onstans, -antis, p. pr. of constare to stand firm, to be consistent; con- + stare to stand: cf. F. constant. See Stand and cf. Cost, transitive verb]"
+  pronunciation respelling="(kŏn′stant)" language="en" script="Latn"
+  pronunciation respelling="Con′stant " language="en" script="Latn"
+  pronunciation respelling="Con′stant" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Firm; solid; fixed; immovable; – opposed to fluid." {
+      
+      example sentence="If . . . you mix them, you may turn these two fluid liquors into a constant body." {
+        citation source="Boyle."
+      }
     }
-
-    sense definition="A number expressing some property or condition of a substance or of an instrument of precision; as, the dielectric constant of quartz; the collimation constant of a transit instrument" {
+    
+    sense definition="Not liable, or given, to change; permanent; regular; continuous; continually recurring; steadfast; faithful; not fickle. Opposite of changeable and variable." {
+      
+      example sentence="Both loving one fair maid, they yet remained constant friends." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="I am constant to my purposes." {
+        citation source="Shak."
+      }
+      
+      example sentence="His gifts, his constant courtship, nothing gained." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Onward the constant current sweeps." {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="Remaining unchanged or invariable, as a quantity, force, law, etc." {
+    }
+    
+    sense definition="Consistent; logical." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is not subject to change; that which is invariable." {
+    }
+    
+    sense definition="A quantity that does not change its value; – used in countradistinction to variable." {
+    }
+    
+    sense definition="A number whose value, when ascertained (as by observation) and substituted in a general mathematical formula expressing an astronomical law, completely determines that law and enables predictions to be made of its effect in particular cases." {
+    }
+    
+    sense definition="A number expressing some property or condition of a substance or of an instrument of precision; as, the dielectric constant of quartz; the collimation constant of a transit instrument." {
+      
+      label type="domain" value="Astron."
+      
+      label type="domain" value="Math."
+      
       label type="domain" value="Physics"
+      
+      label type="domain" value="Astron."
+      
+      label type="domain" value="Math."
     }
-
   }
-
-  phrase key="Aberration constant" {
-    definition "or , a number which by substitution in the general formula for aberration enables a prediction to be made of the effect of aberration on a star anywhere situated. Its value is 20.47"
-  }
-
-  phrase key="Constant of integration" {
-    definition "an undetermined constant added to every result of integration"
-  }
-
-  phrase key="Gravitation constant" {
-    definition "the acceleration per unit of time produced by the attraction of a unit of mass at unit distance. When this is known the acceleration produced at any distance can be calculated"
-  }
-
-  phrase key="Solar constant" {
-    definition "Firm; solid; fixed; immovable; -- opposed to fluid. [Obs.] If . . . you mix them, you may turn these two fluid liquors into a constant body. --Boyle"
-  }
-
-  phrase key="Absolute constant" {
-    definition "one whose value is absolutely the same under all circumstances, as the number 10, or any numeral"
-  }
-
-  phrase key="Arbitrary constant" {
-    definition "an undetermined constant in a differential equation having the same value during all changes in the values of the variables"
-  }
-
 }

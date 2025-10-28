@@ -1,15 +1,38 @@
 dictionary-entry headword="Frush" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. froisser to bruise. Cf. {Froise}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The frog of a horse's foot" {
-      label type="domain" value="Far"
+  
+  etymology "[F. froisser to bruise. Cf. Froise.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To batter; to break in pieces." {
+      
+      example sentence="""
+I like thine armor well;
+ I’ll frush it and unlock the rivets all.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A discharge of a fetid or ichorous matter from the frog of a horse's foot; -- also caled" {
-      cross-reference type="related term" target="thrush."
-    }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Easily broken; brittle; crisp." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Noise; clatter; crash." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The frog of a horse's foot." {
+    }
+    
+    sense definition="A discharge of a fetid or ichorous matter from the frog of a horse's foot; – also called thrush." {
+    }
+  }
 }

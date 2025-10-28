@@ -1,18 +1,35 @@
 dictionary-entry headword="Dye" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Dye , n. Same as , a lot. --Spenser. Dye \\Dye\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Die"
-      cross-reference type="related term" target="Dyed"
+  
+  etymology "[OE. deyan, dyen, AS. deágian.]"
+  pronunciation respelling="(dī)" language="en" script="Latn"
+  pronunciation respelling="(dīd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stain; to color; to give a new and permanent color to, as by the application of dyestuffs." {
+      
+      example sentence="Cloth to be dyed of divers colors." {
+        citation source="Trench."
+      }
+      
+      example sentence="The soul is dyed by its thoughts." {
+        citation source="Lubbock."
+      }
     }
-
   }
-
-  phrase key="Dyeing" {
-    definition "] gian.] To stain; to color; to give a new and permanent color to, as by the application of dyestuffs. Cloth to be dyed of divers colors. --Trench. The soul is dyed by its thoughts. --Lubbock"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Color produced by dyeing." {
+    }
+    
+    sense definition="Material used for dyeing; a dyestuff." {
+    }
   }
-
-  phrase key="To dye in the grain" {
-    definition "Color produced by dyeing"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Same as Die, a lot." {
+    }
   }
-
 }

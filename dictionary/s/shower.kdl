@@ -1,37 +1,74 @@
 dictionary-entry headword="Shower" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Show\"er" region="General American"
-
-  etymology "imp. & p. p. {Showered}; p. pr. & vb. n. {Showering}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To water with a shower; to ??t copiously with rain. Lest it again dissolve and shower the earth. --Milton" {
-    }
-
-    sense definition="That which shows; a mirror. [Obs.] --Wyclif. Shower \\Show\"er\\, n. [OE. shour, schour, AS. se?r; akin to D. schoer, G. schauer, OHG. sc?r, Icel. sk?r, Sw. skur, Goth. sk?ra windis a storm of wind; of uncertain origin.]" {
-    }
-
-    sense definition="A fall or rain or hail of short duration; sometimes, but rarely, a like fall of snow. In drought or else showers. --Chaucer. Or wet the thirsty earth with falling showers. --Milton" {
-    }
-
-    sense definition="That which resembles a shower in falling or passing through the air copiously and rapidly. With showers of stones he drives them far away. --Pope" {
-    }
-
-    sense definition="A copious supply bestowed. [R.] He and myself Have travail'd in the great shower of your gifts. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OE. shour, schour, AS. se�r; akin to D. schoer, G. schauer, OHG. sc�r, Icel. sk�r, Sw. skur, Goth. sk�ra windis a storm of wind; of uncertain origin.]"
+  pronunciation respelling="Show′er" language="en" script="Latn"
+  pronunciation respelling="Show′er" language="en" script="Latn"
+  pronunciation respelling="Show′er" language="en" script="Latn"
+  pronunciation respelling="Show′er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To bestow liberally; to destribute or scatter in ?undance; to rain. --Shak. C?sar's favor, That showers down greatness on his friends. --Addison. Shower \\Show\"er\\, v. i. To rain in showers; to fall, as in a hower or showers. --Shak. Shower \\Show\"er\\, n" {
+    
+    sense definition="One who shows or exhibits." {
     }
-
-    sense definition="One who shows or exhibits" {
+    
+    sense definition="That which shows; a mirror." {
     }
-
   }
-
-  phrase key="Shower bath" {
-    definition "a bath in which water is showered from above, and sometimes from the sides also"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A fall or rain or hail of short duration; sometimes, but rarely, a like fall of snow." {
+      
+      example sentence="In drought or else showers." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Or wet the thirsty earth with falling showers." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="That which resembles a shower in falling or passing through the air copiously and rapidly." {
+      
+      example sentence="With showers of stones he drives them far away." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A copious supply bestowed." {
+      
+      example sentence="""
+He and myself
+ Have travail’d in the great shower of your gifts.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To water with a shower; to wet copiously with rain." {
+      
+      example sentence="Lest it again dissolve and shower the earth." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To bestow liberally; to distribute or scatter in abundance; to rain." {
+      
+      example sentence="""
+Caesar's favor,
+ That showers down greatness on his friends.
+""" {
+        citation source="Addison."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To rain in showers; to fall, as in a shower or showers." {
+    }
+  }
 }

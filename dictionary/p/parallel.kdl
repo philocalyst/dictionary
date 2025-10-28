@@ -1,74 +1,135 @@
 dictionary-entry headword="Parallel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Par\"al*lel" region="General American"
-
-  etymology "F. parall[`e"
-
-  part-of-speech pos="noun" {
-    sense definition="Extended in the same direction, and in all parts equally distant; as, parallel lines; parallel planes. Revolutions . . . parallel to the equinoctial. --Hakluyt. Note: Curved lines or curved planes are said to be parallel when they are in all parts equally distant" {
-      label type="domain" value="Geom"
-    }
-
-    sense definition="Having the same direction or tendency; running side by side; being in accordance (with); tending to the same result; -- used with to and with. When honor runs parallel with the laws of God and our country, it can not be too much cherished. --Addison" {
-    }
-
-  }
-
+  
+  etymology "[F. parallèle, L. parallelus, fr. Gr. �; παρά beside + � of one another, fr. � other, akin to L. alius. See Alien.]"
+  pronunciation respelling="Par′al-lel" language="en" script="Latn"
+  pronunciation respelling="Par′al-lel" language="en" script="Latn"
+  pronunciation respelling="Par′al-lel" language="en" script="Latn"
+  pronunciation respelling="Par′al-lel" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Continuing a resemblance through many particulars; applicable in all essential parts; like; similar; as, a parallel case; a parallel passage. --Addison" {
+    
+    sense definition="Extended in the same direction, and in all parts equally distant; as, parallel lines; parallel planes." {
+      
+      example sentence="Revolutions . . . parallel to the equinoctial." {
+        citation source="Hakluyt."
+      }
     }
-
+    
+    sense definition="Having the same direction or tendency; running side by side; being in accordance (with); tending to the same result; – used with to and with." {
+      
+      example sentence="When honor runs parallel with the laws of God and our country, it can not be too much cherished." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Continuing a resemblance through many particulars; applicable in all essential parts; like; similar; as, a parallel case; a parallel passage." {
+      
+      label type="domain" value="Steam Eng."
+      
+      label type="domain" value="Printing"
+      
+      label type="domain" value="Mech."
+      
+      label type="domain" value="Mach."
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Locomotive Eng."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Astron. & Geog."
+    }
   }
-
-  phrase key="Parallel bar" {
-    definition "A rod in a parallel motion which is parallel with the working beam. (b) One of a pair of bars raised about five feet above the floor or ground, and parallel to each other, -- used for gymnastic exercises"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A line which, throughout its whole extent, is equidistant from another line; a parallel line, a parallel plane, etc." {
+      
+      example sentence="""
+Who made the spider parallels design,
+ Sure as De Moivre, without rule or line ?
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Direction conformable to that of another line," {
+      
+      example sentence="Lines that from their parallel decline." {
+        citation source="Garth."
+      }
+    }
+    
+    sense definition="Conformity continued through many particulars or in all essential points; resemblance; similarity." {
+      
+      example sentence="""
+Twixt earthly females and the moon
+ All parallels exactly run.
+""" {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="A comparison made; elaborate tracing of similarity; as, Johnson’s parallel between Dryden and Pope." {
+    }
+    
+    sense definition="Anything equal to, or resembling, another in all essential particulars; a counterpart." {
+      
+      example sentence="None but thyself can be thy parallel." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="One of the imaginary circles on the surface of the earth, parallel to the equator, marking the latitude; also, the corresponding line on a globe or map; as, the counry was divided into North and South at the 38th parallel." {
+    }
+    
+    sense definition="One of a series of long trenches constructed before a besieged fortress, by the besieging force, as a cover for troops supporting the attacking batteries. They are roughly parallel to the line of outer defenses of the fortress." {
+    }
+    
+    sense definition="A character consisting of two parallel vertical lines (thus, ‖) used in the text to direct attention to a similarly marked note in the margin or at the foot of a page." {
+    }
+    
+    sense definition="That arrangement of an electrical system in which all positive poles, electrodes, terminals, etc., are joined to one conductor, and all negative poles, etc., to another conductor; – called also multiple. Opposed to series." {
+    }
   }
-
-  phrase key="Parallel circles of a sphere" {
-    definition "those circles of the sphere whose planes are parallel to each other"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To place or set so as to be parallel; to place so as to be parallel to, or to conform in direction with, something else." {
+      
+      example sentence="The needle . . . doth parallel and place itself upon the true meridian." {
+        citation source="Sir T. Browne."
+      }
+    }
+    
+    sense definition="Fig.: To make to conform to something else in character, motive, aim, or the like." {
+      
+      example sentence="""
+His life is paralleled
+ Even with the stroke and line of his great justice.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To equal; to match; to correspond to." {
+    }
+    
+    sense definition="To produce or adduce as a parallel." {
+      
+      example sentence="""
+My young remembrance can not parallel
+ A fellow to it.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Parallel columns" {
-    definition "or , two or more passages of reading matter printed side by side, for the purpose of emphasizing the similarity or discrepancy between them"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be parallel; to correspond; to be like." {
+    }
   }
-
-  phrase key="Parallel forces" {
-    definition "forces which act in directions parallel to each other"
-  }
-
-  phrase key="Parallel motion" {
-    definition "A jointed system of links, rods, or bars, by which the motion of a reciprocating piece, as a piston rod, may be guided, either approximately or exactly in a straight line. --Rankine. (b) The ascending or descending of two or more parts at fixed intervals, as thirds or sixths"
-  }
-
-  phrase key="Parallel rod" {
-    definition "a metal rod that connects the crank pins of two or more driving wheels; -- called also , in distinction from the connecting rod. See Illust. of , in App. -- , an instrument for drawing parallel lines, so constructed as to have the successive positions of the ruling edge parallel to each other; also, one consisting of two movable parts, the opposite edges of which are always parallel"
-  }
-
-  phrase key="Parallel sailing" {
-    definition "sailing on a parallel of latitude"
-  }
-
-  phrase key="Parallel sphere" {
-    definition "(Astron. & Geog.), that position of the sphere in which the circles of daily motion are parallel to the horizon, as to an observer at either pole"
-  }
-
-  phrase key="Parallel vise" {
-    definition "A line which, throughout its whole extent, is equidistant from another line; a parallel line, a parallel plane, etc. Who made the spider parallels design, Sure as De Moivre, without rule or line ? --Pope"
-  }
-
-  phrase key="Limiting parallels" {
-    definition "See under , v. t"
-  }
-
-  phrase key="Parallel of altitude" {
-    definition "one of the small circles of the sphere, parallel to the horizon; an almucantar"
-  }
-
-  phrase key="Parallel of declination" {
-    definition "one of the small circles of the sphere, parallel to the equator"
-  }
-
-  phrase key="Parallel of latitude" {
-    definition "To place or set so as to be parallel; to place so as to be parallel to, or to conform in direction with, something else. The needle . . . doth parallel and place itself upon the true meridian. --Sir T. Browne"
-  }
-
 }

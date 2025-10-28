@@ -1,29 +1,36 @@
 dictionary-entry headword="Infectious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*fec\"tious" region="General American"
-
-  etymology "Cf. F. infectieux."
-
-  part-of-speech pos="noun" {
-    sense definition="Having qualities that may infect; communicable or caused by infection; pestilential; epidemic; as, an infectious fever; infectious clothing; infectious air; infectious vices. Where the infectious pestilence. --Shak" {
+  
+  etymology "[Cf. F. infectieux.]"
+  pronunciation respelling="In-fec′tious" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Having qualities that may infect; communicable or caused by infection; pestilential; epidemic; as, an infectious fever; infectious clothing; infectious water; infectious vices." {
+      
+      example sentence="Where the infectious pestilence." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Corrupting, or tending to corrupt or contaminate; vitiating; demoralizing. It [the court] is necessary for the polishing of manners . . . but it is infectious even to the best morals to live always in it. --Dryden" {
+    
+    sense definition="Corrupting, or tending to corrupt or contaminate; vitiating; demoralizing." {
+      
+      example sentence="It [the court] is necessary for the polishing of manners . . . but it is infectious even to the best morals to live always in it." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Contaminating with illegality; exposing to seizure and forfeiture. Contraband articles are said to be of an infectious nature. --Kent" {
-      label type="domain" value="Law"
+    
+    sense definition="Contaminating with illegality; exposing to seizure and forfeiture." {
+      
+      example sentence="Contraband articles are said to be of an infectious nature." {
+        citation source="Kent."
+      }
     }
-
-    sense definition="Capable of being easily diffused or spread; sympathetic; readily communicated; as, infectious mirth. The laughter was so genuine as to be infectious. --W. Black. Syn: See . Parotitis \\Par`o*ti\"tis\\, n. [NL. See , and .] Inflammation of the parotid glands" {
-      cross-reference type="related term" target="Contagious"
-      cross-reference type="related term" target="Parotid"
-      cross-reference type="related term" target="-itis"
+    
+    sense definition="Capable of being easily diffused or spread; sympathetic; readily communicated; as, infectious mirth." {
+      
+      example sentence="The laughter was so genuine as to be infectious." {
+        citation source="W. Black."
+      }
     }
-
   }
-
-  phrase key="Epidemic" {
-    definition "or , , mumps"
-  }
-
 }

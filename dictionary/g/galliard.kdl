@@ -1,20 +1,33 @@
 dictionary-entry headword="Galliard" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gal\"liard" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[OE., fr. F. gaillard, perh. of Celtic origin; cf. Ir. & Gael. galach valiant, or AS. gagol, geagl, wanton, lascivious.]"
+  pronunciation respelling="Gal′liard" language="en" script="Latn"
+  pronunciation respelling="Gal′liard" language="en" script="Latn"
+  pronunciation respelling="Gal′liard" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Gay; brisk; active." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Galliard , n. A brisk, gay man. Selden is a galliard by himself. --Cleveland. Galliard \\Gal\"liard\\, n. [F. gaillarde, cf. Sp. gallarda. See" {
+    
+    sense definition="A brisk, gay man." {
+      
+      example sentence="Selden is a galliard by himself." {
+        citation source="Cleveland."
+      }
     }
-
-    sense definition="Cinque-pace , n. A lively dance (called also ), the steps of which were regulated by the number five. [Obs.] --Nares. Shak" {
-      cross-reference type="related term" target="galliard"
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A gay, lively dance. Cf. Gailliarde." {
+      
+      example sentence="Never a hall such a galliard did grace." {
+        citation source="Sir. W. Scott."
+      }
     }
-
   }
-
-  phrase key="Galliard" {
-    definition "a.] A gay, lively dance. Cf. . Never a hall such a galliard did grace. --Sir. W. Scott. Galliard \\Gal\"liard\\, a. Gay; brisk; active. [Obs.]"
-  }
-
 }

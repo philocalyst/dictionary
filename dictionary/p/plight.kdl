@@ -1,18 +1,60 @@
 dictionary-entry headword="Plight" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Plight , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Plighted"
+  
+  etymology "[OE. pliten; probably through Old French, fr. LL. plectare, L. plectere. See Plait, Ply.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To weave; to braid; to fold; to plait." {
+      
+      example sentence="A plighted garment of divers colors." {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Plighting" {
-    definition "] rplikta, Dan. forpligte. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A network; a plait; a fold; rarely a garment." {
+    }
   }
-
-  phrase key="Plight" {
-    definition "To pledge; to give as a pledge for the performance of some act; as, to plight faith, honor, word; -- never applied to property or goods. --Piers Plowman. He plighted his right hand Unto another love, and to another land. --Spenser. Here my inviolable faith I plight. --Dryden"
-    example "To do them plighte their troth."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is exposed to risk; that which is plighted or pledged; security; a gage; a pledge." {
+    }
+    
+    sense definition="Condition; state; – risk, or exposure to danger, often being implied; as, a luckless plight." {
+      
+      example sentence="To bring our craft all in another plight" {
+        citation source="Chaucer."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To pledge; to give as a pledge for the performance of some act; as, to plight faith, honor, word; – never applied to property or goods." {
+      
+      example sentence="""
+He plighted his right hand
+ Unto another love, and to another land.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Here my inviolable faith I plight." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To promise; to engage; to betroth." {
+      
+      example sentence="""
+Before its setting hour, divide
+ The bridegroom from the plighted bride.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
+  }
 }

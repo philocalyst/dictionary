@@ -1,55 +1,78 @@
 dictionary-entry headword="Dig" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Dial. Eng."
-
-  part-of-speech pos="adjective" {
-    sense definition="A tool for digging" {
+  
+  etymology "[OE. diggen, perh. the same word as diken, dichen (see Dike, Ditch); cf. Dan. dige to dig, dige a ditch; or (?) akin to E. 1st dag. √67.]"
+  pronunciation respelling="(dĭg)" language="en" script="Latn"
+  pronunciation respelling="(dŭg)" language="en" script="Latn"
+  pronunciation respelling="(dĭgd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To turn up, or delve in, (earth) with a spade or a hoe; to open, loosen, or break up (the soil) with a spade, or other sharp instrument; to pierce, open, or loosen, as if with a spade." {
+      
+      example sentence="Be first to dig the ground." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Of a tool: To cut deeply into the work because ill set, held at a wrong angle, or the like, as when a lathe tool is set too low and so sprung into the work" {
-      label type="domain" value="Mach"
+    
+    sense definition="To get by digging; as, to dig potatoes, or gold." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="An act of digging" {
+    
+    sense definition="To hollow out, as a well; to form, as a ditch, by removing earth; to excavate; as, to dig a ditch or a well." {
     }
-
-    sense definition="An amount to be dug" {
+    
+    sense definition="To thrust; to poke." {
+      
+      example sentence="You should have seen children . . . dig and push their mothers under the sides, saying thus to them: Look, mother, how great a lubber doth yet wear pearls." {
+        citation source="Robynson (More’s Utopia)."
+      }
     }
-
-    sense definition="To work hard or drudge; specif. : To study ploddingly and laboriously. [Colloq.] Peter dug at his books all the harder. --Paul L. Ford" {
-      label type="domain" value="U. S"
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To work with a spade or other like implement; to do servile work; to delve." {
+      
+      example sentence="Dig for it more than for hid treasures." {
+        citation source="Job iii. 21."
+      }
+      
+      example sentence="I can not dig; to beg I am ashamed." {
+        citation source="Luke xvi. 3."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="= . Dig \\Dig\\, v. i" {
-      label type="domain" value="Mining"
-      cross-reference type="related term" target="Gouge"
+    
+    sense definition="To take ore from its bed, in distinction from making excavations in search of ore." {
     }
-
+    
+    sense definition="To work hard or drudge;" {
+    }
+    
+    sense definition="To study ploddingly and laboriously." {
+      
+      example sentence="Peter dug at his books all the harder." {
+        citation source="Paul L. Ford."
+      }
+    }
+    
+    sense definition="Of a tool: To cut deeply into the work because ill set, held at a wrong angle, or the like, as when a lathe tool is set too low and so sprung into the work." {
+    }
   }
-
-  phrase key="To dig out" {
-    definition "to depart; to leave, esp. hastily; decamp. Dig \\Dig\\, v. t. [imp. & p. p. or ; p. pr. & vb. n"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A plodding and laborious student." {
+    }
+    
+    sense definition="A tool for digging." {
+    }
+    
+    sense definition="An act of digging." {
+    }
+    
+    sense definition="An amount to be dug." {
+    }
+    
+    sense definition="same as Gouge." {
+    }
   }
-
-  phrase key="Digging" {
-    definition "To turn up, or delve in, (earth) with a spade or a hoe; to open, loosen, or break up (the soil) with a spade, or other sharp instrument; to pierce, open, or loosen, as if with a spade. Be first to dig the ground. --Dryden"
-  }
-
-  phrase key="To dig down" {
-    definition "to undermine and cause to fall by digging; as, to dig down a wall"
-  }
-
-  phrase key="To dig from" {
-    definition "or , to get out or obtain by digging; as, to dig coal from or out of a mine; to dig out fossils; to dig up a tree. The preposition is often omitted; as, the men are digging coal, digging iron ore, digging potatoes"
-  }
-
-  phrase key="To dig in" {
-    definition "A thrust; a punch; a poke; as, a dig in the side or the ribs. See , v. t., 4"
-  }
-
 }

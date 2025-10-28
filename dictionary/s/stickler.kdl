@@ -1,11 +1,33 @@
 dictionary-entry headword="Stickler" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Stic\"kler" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Stickler (stk\"kl[~e]r), n. [See , v. t.] One who stickles. Specifically: One who arbitrates a duel; a sidesman to a fencer; a second; an umpire. [Obs.] Basilius, the judge, appointed sticklers and trumpets whom the others should obey. --Sir P. Sidney. Our former chiefs, like sticklers of the war, First sought to inflame the parties, then to poise. --Dryden. (b) One who pertinaciously contends for some trifling things, as a point of etiquette; an unreasonable, obstinate contender; as, a stickler for ceremony. The Tory or High-church were the greatest sticklers against the exorbitant proceedings of King James II. --Swift" {
-      cross-reference type="related term" target="Stickle"
+  
+  etymology "[See Stickle, transitive verb]"
+  pronunciation respelling="(stĭk′klẽr)" language="en" script="Latn"
+  pronunciation respelling="Stic′kler " language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="One who stickles." {
     }
-
+    
+    sense definition="One who arbitrates a duel; a sidesman to a fencer; a second; an umpire." {
+      
+      example sentence="Basilius, the judge, appointed sticklers and trumpets whom the others should obey." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="""
+Our former chiefs, like sticklers of the war,
+ First sought to inflame the parties, then to poise.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="One who pertinaciously contends for some trifling things, as a point of etiquette; an unreasonable, obstinate contender; as, a stickler for ceremony." {
+      
+      example sentence="The Tory or High-church were the greatest sticklers against the exorbitant proceedings of King James II." {
+        citation source="Swift."
+      }
+    }
   }
-
 }

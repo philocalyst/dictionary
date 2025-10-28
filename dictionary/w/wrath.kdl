@@ -1,14 +1,45 @@
 dictionary-entry headword="Wrath" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wrathe, wra[thorn"
-
-  part-of-speech pos="noun" {
-    sense definition="Wrath (?; 277), n. [thorn]e, wrethe, wr[ae][eth][eth]e, AS. wr[=ae][eth][eth]o, fr. wr[=a][eth] wroth; akin to Icel. rei[eth]i wrath. See" {
+  
+  etymology "[OE. wrathe, wraþþe, wrethe, wræððe, AS. wrǣððo, fr. wrāð wroth; akin to Icel. reiði wrath. See Wroth, adjective]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Violent anger; vehement exasperation; indignation; rage; fury; ire." {
+      
+      example sentence="Wrath is a fire, and jealousy a weed." {
+        citation source="Spenser."
+      }
+      
+      example sentence="When the wrath of king Ahasuerus was appeased." {
+        citation source="Esther ii. 1."
+      }
+      
+      example sentence="""
+Now smoking and frothing
+ Its tumult and wrath in.
+""" {
+        citation source="Southey."
+      }
     }
-
+    
+    sense definition="The effects of anger or indignation; the just punishment of an offense or a crime." {
+    }
   }
-
-  phrase key="Wroth" {
-    definition "Violent anger; vehement exasperation; indignation; rage; fury; ire. Wrath is a fire, and jealousy a weed. --Spenser. When the wrath of king Ahasuerus was appeased. --Esther ii"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="See Wroth." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To anger; to enrage; – also used impersonally." {
+      
+      example sentence="If him wratheth, be ywar and his way shun." {
+        citation source="Piers Plowman."
+      }
+    }
+  }
 }

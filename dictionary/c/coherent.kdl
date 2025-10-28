@@ -1,24 +1,28 @@
 dictionary-entry headword="Coherent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Co*her\"ent" region="General American"
-
-  etymology "L. cohaerens, p. pr. See {Cohere}."
-
-  part-of-speech pos="noun" {
-    sense definition="Sticking together; cleaving; as the parts of bodies; solid or fluid. --Arbuthnot" {
-    }
-
-    sense definition="Suitable or suited; adapted; accordant. [Obs.] Instruct my daughter how she shall persever, That time and place, with this deceit so lawful, May prove coherent. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[L. cohaerens, p. pr. See Cohere.]"
+  pronunciation respelling="Co-her′ent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Composed of mutually dependent parts; making a logical whole; consistent; as, a coherent plan, argument, or discourse" {
+    
+    sense definition="Sticking together; cleaving; as the parts of bodies; solid or fluid." {
     }
-
-    sense definition="Logically consistent; -- applied to persons; as, a coherent thinker. --Watts" {
+    
+    sense definition="Composed of mutually dependent parts; making a logical whole; consistent; as, a coherent plan, argument, or discourse." {
     }
-
+    
+    sense definition="Logically consistent; – applied to persons; as, a coherent thinker." {
+    }
+    
+    sense definition="Suitable or suited; adapted; accordant." {
+      
+      example sentence="""
+Instruct my daughter how she shall persever,
+ That time and place, with this deceit so lawful,
+ May prove coherent.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

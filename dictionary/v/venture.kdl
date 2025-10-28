@@ -1,38 +1,69 @@
 dictionary-entry headword="Venture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ven\"ture" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="To expose to hazard; to risk; to hazard; as, to venture one's person in a balloon. I am afraid; and yet I'll venture it. --Shak" {
-    }
-
-    sense definition="To put or send on a venture or chance; as, to venture a horse to the West Indies" {
-    }
-
-    sense definition="To confide in; to rely on; to trust. A man would be well enough pleased to buy silks of one whom he would not venture to feel his pulse. --Addison. Venture \\Ven\"ture\\ (?; 135), n. [Aphetic form of OE. aventure. See .]" {
-      cross-reference type="related term" target="Adventure"
-    }
-
-    sense definition="An undertaking of chance or danger; the risking of something upon an event which can not be foreseen with certainty; a hazard; a risk; a speculation. I, in this venture, double gains pursue. --Dryden" {
-    }
-
-    sense definition="The thing put to hazard; a stake; a risk; especially, something sent to sea in trade. My ventures are not in one bottom trusted. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[Aphetic form of OE. aventure. See Adventure.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Ven′ture " language="en" script="Latn"
+  pronunciation respelling="Ven′ture" language="en" script="Latn"
+  pronunciation respelling="Ven′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An event that is not, or can not be, foreseen; an accident; chance; hap; contingency; luck. --Bacon" {
+    
+    sense definition="An undertaking of chance or danger; the risking of something upon an event which can not be foreseen with certainty; a hazard; a risk; a speculation." {
+      
+      example sentence="I, in this venture, double gains pursue." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="An event that is not, or can not be, foreseen; an accident; chance; hap; contingency; luck." {
+    }
+    
+    sense definition="The thing put to hazard; a stake; a risk; especially, something sent to sea in trade." {
+      
+      example sentence="My ventures are not in one bottom trusted." {
+        citation source="Shak."
+      }
+      
+      example sentence="A certain man drew a bow at a venture." {
+        citation source="1 Kings xxii. 34."
+      }
+      
+      example sentence="A bargain at a venture made." {
+        citation source="Hudibras."
+      }
+    }
   }
-
-  phrase key="At a venture" {
-    definition "To hazard one's self; to have the courage or presumption to do, undertake, or say something; to dare. --Bunyan"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To hazard one’s self; to have the courage or presumption to do, undertake, or say something; to dare." {
+    }
+    
+    sense definition="To make a venture; to run a hazard or risk; to take the chances." {
+      
+      example sentence="Who freights a ship to venture on the seas." {
+        citation source="J. Dryden, Jr."
+      }
+    }
   }
-
-  phrase key="To venture at" {
-    definition "or or , to dare to engage in; to attempt without any certainty of success; as, it is rash to venture upon such a project. --Waller"
-    example "When I venture at the comic style."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To expose to hazard; to risk; to hazard; as, to venture one's person in a balloon." {
+      
+      example sentence="I am afraid; and yet I'll venture it." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To put or send on a venture or chance; as, to venture a horse to the West Indies." {
+    }
+    
+    sense definition="To confide in; to rely on; to trust." {
+      
+      example sentence="A man would be well enough pleased to buy silks of one whom he would not venture to feel his pulse." {
+        citation source="Addison."
+      }
+    }
   }
-
 }

@@ -1,29 +1,21 @@
 dictionary-entry headword="Grayling" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gray\"ling" region="General American"
-
-  etymology "From {Gray}, a."
-
+  
+  etymology "[From Gray, adjective]"
+  pronunciation respelling="Gray′ling" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="(Zo[\"o]l.) A European fish (), allied to the trout, but having a very broad dorsal fin; -- called also . It inhabits cold mountain streams, and is valued as a game fish. And here and there a lusty trout, And here and there a grayling. --Tennyson" {
-      cross-reference type="related term" target="Thymallus vulgaris"
-      cross-reference type="related term" target="umber"
+    
+    sense definition="A European fish (Thymallus vulgaris), allied to the trout, but having a very broad dorsal fin; – called also umber. It inhabits cold mountain streams, and is valued as a game fish." {
+      
+      example sentence="""
+And here and there a lusty trout,
+ And here and there a grayling.
+""" {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="An American fish of the genus Thymallus, having similar habits to the above; one species (T. Ontariensis), inhabits several streams in Michigan; another (T. montanus), is found in the Yellowstone region." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) An American fish of the genus , having similar habits to the above; one species (), inhabits several streams in Michigan; another (), is found in the Yellowstone region" {
-      cross-reference type="related term" target="Thymallus"
-      cross-reference type="related term" target="T. Ontariensis"
-      cross-reference type="related term" target="T. montanus"
-    }
-
-    sense definition="Upokororo , n. (Zo[\"o]l.) An edible fresh-water New Zealand fish () of the family . In general appearance and habits, it resembles the northern lake whitefishes and trout. Called also" {
-      cross-reference type="related term" target="Prototroctes oxyrhynchus"
-      cross-reference type="related term" target="Haplochitonid[ae]"
-      cross-reference type="related term" target="grayling"
-    }
-
-  }
-
 }

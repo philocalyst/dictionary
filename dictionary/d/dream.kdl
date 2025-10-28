@@ -1,12 +1,75 @@
 dictionary-entry headword="Dream" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Dream , v. t. To have a dream of; to see, or have a vision of, in sleep, or in idle fancy; -- often followed by an objective clause. Your old men shall dream dreams. --Acts ii. 17. At length in sleep their bodies they compose, And dreamt the future fight. --Dryden. And still they dream that they shall still succeed. --Cowper" {
+  
+  etymology "[Akin to OS. drōm, D. droom, G. traum, Icel. draumr, Dan. & Sw. dröm; cf. G. trügen to deceive, Skr. druh to harm, hurt, try to hurt. AS. dreám joy, gladness, and OS. drōm joy are, perh., different words; cf. Gr. θρῦλοσ noise.]"
+  pronunciation respelling="(drēm)" language="en" script="Latn"
+  pronunciation respelling="(drēmd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The thoughts, or series of thoughts, or imaginary transactions, which occupy the mind during sleep; a sleeping vision." {
+      
+      example sentence="Dreams are but interludes which fancy makes." {
+        citation source="Dryden."
+      }
+      
+      example sentence="I had a dream which was not all a dream." {
+        citation source="Byron."
+      }
     }
-
+    
+    sense definition="A visionary scheme; a wild conceit; an idle fancy; a vagary; a revery; – in this sense, applied to an imaginary or anticipated state of happiness; as, a dream of bliss; the dream of his youth." {
+      
+      example sentence="""
+There sober thought pursued the amusing theme,
+ Till Fancy colored it and formed a dream.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="It is not them a mere dream, but a very real aim which they propose." {
+        citation source="J. C. Shairp."
+      }
+    }
   }
-
-  phrase key="To dream" {
-    definition "The thoughts, or series of thoughts, or imaginary transactions, which occupy the mind during sleep; a sleeping vision. Dreams are but interludes which fancy makes. --Dryden. I had a dream which was not all a dream. --Byron"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To have ideas or images in the mind while in the state of sleep; to experience sleeping visions; – often with of; as, to dream of a battle, or of an absent friend." {
+    }
+    
+    sense definition="To let the mind run on in idle revery or vagary; to anticipate vaguely as a coming and happy reality; to have a visionary notion or idea; to imagine." {
+      
+      example sentence="""
+Here may we sit and dream
+ Over the heavenly theme
+""" {
+        citation source="Keble."
+      }
+      
+      example sentence="They dream on in a constant course of reading, but not digesting" {
+        citation source="Locke."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To have a dream of; to see, or have a vision of, in sleep, or in idle fancy; – often followed by an objective clause." {
+      
+      example sentence="Your old men shall dream dreams" {
+        citation source="Acts ii. 17."
+      }
+      
+      example sentence="""
+At length in sleep their bodies they compose,
+ And dreamt the future fight
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="And still they dream that they shall still succeed" {
+        citation source="Cowper."
+      }
+    }
+  }
 }

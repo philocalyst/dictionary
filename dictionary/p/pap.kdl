@@ -1,26 +1,35 @@
 dictionary-entry headword="Pap" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. OSw. papp. Cf. {Pap} soft food."
-
-  part-of-speech pos="adjective" {
-    sense definition="A nipple; a mammilla; a teat. --Dryden. The paps which thou hast sucked. --Luke xi. 27" {
-      label type="domain" value="Anat"
-    }
-
-    sense definition="A rounded, nipplelike hill or peak; anything resembling a nipple in shape; a mamelon. --Macaulay. Pap \\Pap\\, n. [Cf. D. pap, G. pappe, both perh. fr. L. papa, pappa, the word with which infants call for food: cf. It. pappa.]" {
-    }
-
-    sense definition="A soft food for infants, made of bread boiled or softtened in milk or water" {
-    }
-
-  }
-
+  
+  etymology "[Cf. OSw. papp. Cf. Pap soft food.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Nourishment or support from official patronage; as, treasury pap. [Colloq. & Contemptuous]" {
+    
+    sense definition="A nipple; a mammilla; a teat." {
+      
+      example sentence="The paps which thou hast sucked." {
+        citation source="Luke xi. 27."
+      }
     }
-
-    sense definition="The pulp of fruit. --Ainsworth" {
+    
+    sense definition="A rounded, nipplelike hill or peak; anything resembling a nipple in shape; a mamelon." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A soft food for infants, made of bread boiled or softened in milk or water." {
+    }
+    
+    sense definition="Nourishment or support from official patronage; as, treasury pap." {
+    }
+    
+    sense definition="The pulp of fruit." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To feed with pap." {
+    }
+  }
 }

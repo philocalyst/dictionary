@@ -1,37 +1,52 @@
 dictionary-entry headword="Harp" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. harpe, AS. hearpe; akin to D. harp, G. harfe, OHG. harpha, Dan. harpe, Icel. & Sw. harpa."
-
-  part-of-speech pos="adjective" {
-    sense definition="A musical instrument consisting of a triangular frame furnished with strings and sometimes with pedals, held upright, and played with the fingers" {
+  
+  etymology "[OE. harpe, AS. hearpe; akin to D. harp, G. harfe, OHG. harpha, Dan. harpe, Icel. & Sw. harpa.]"
+  pronunciation respelling="(härp)" language="en" script="Latn"
+  pronunciation respelling="(härpt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A musical instrument consisting of a triangular frame furnished with strings and sometimes with pedals, held upright, and played with the fingers." {
     }
-
-    sense definition="A constellation; Lyra, or the Lyre" {
-      label type="domain" value="Astron"
+    
+    sense definition="A constellation; Lyra, or the Lyre." {
     }
-
-    sense definition="A grain sieve. [Scot.]" {
+    
+    sense definition="A grain sieve." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="[AE]olian harp" {
-    definition "See under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To play on the harp." {
+      
+      example sentence="I heard the voice of harpers, harping with their harps." {
+        citation source="Rev. xiv. 2."
+      }
+    }
+    
+    sense definition="To dwell on or recur to a subject tediously or monotonously in speaking or in writing; to refer to something repeatedly or continually; – usually with on or upon." {
+      
+      example sentence="""
+Harping on what I am,
+ Not what he knew I was.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Harp seal" {
-    definition "an arctic seal (). The adult males have a light-colored body, with a harp-shaped mark of black on each side, and the face and throat black. Called also , and"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To play on, as a harp; to play (a tune) on the harp; to develop or give expression to by skill and art; to sound forth as from a harp; to hit upon." {
+      
+      example sentence="Thou ’st harped my fear aright." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="saddleback" {
-    definition "The immature ones are called . Harp \\Harp\\, v. i. [imp. & p. p. p. pr. & vb. n"
-  }
-
-  phrase key="Harping" {
-    definition "To play on the harp. I heard the voice of harpers, harping with their harps. --Rev. xiv. 2"
-  }
-
-  phrase key="To harp on one string" {
-    definition "to dwell upon one subject with disagreeable or wearisome persistence. Harp \\Harp\\, v. t. To play on, as a harp; to play (a tune) on the harp; to develop or give expression to by skill and art; to sound forth as from a harp; to hit upon. Thou 'harped my fear aright. --Shak"
-  }
-
 }

@@ -1,17 +1,45 @@
 dictionary-entry headword="Reply" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*ply\"" region="General American"
-
-  etymology "imp. & p. p. {Replied} (-pl?d\"); p. pr. & vb. n. {Replying}."
-
-  part-of-speech pos="verb" {
-    sense definition="Reply (r?-pl?\"), v. i. [OE. replien, OF. replier, F. r['e]pliquer, fr. L. replicare to fold back, make a reply; pref. re- re- + plicare to fold. See , and cf" {
-      cross-reference type="related term" target="Ply"
+  
+  etymology "[OE. replien, OF. replier, F. répliquer, fr. L. replicare to fold back, make a reply; pref. re- re- + plicare to fold. See Ply, and cf. Replica.]"
+  pronunciation respelling="(r?-pl?′)" language="en" script="Latn"
+  pronunciation respelling="(-pl?d′)" language="en" script="Latn"
+  pronunciation respelling="(-pl�z′)" language="en" script="Latn"
+  pronunciation respelling="Re-ply′ " language="en" script="Latn"
+  pronunciation respelling="Re-ply′" language="en" script="Latn"
+  pronunciation respelling="Re-ply′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a return in words or writing; to respond; to answer." {
+      
+      example sentence="O man, who art thou that repliest against God?" {
+        citation source="Rom. ix. 20."
+      }
     }
-
+    
+    sense definition="To answer a defendant’s plea." {
+    }
+    
+    sense definition="Figuratively, to do something in return for something done; as, to reply to a signal; to reply to the fire of a battery." {
+    }
   }
-
-  phrase key="Replica" {
-    definition "To make a return in words or writing; to respond; to answer. O man, who art thou that repliest against God? --Rom. ix. 20"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To return for an answer." {
+      
+      example sentence="""
+Lords, vouchsafe
+ To give me hearing what I shall reply.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="That which is said, written, or done in answer to what is said, written, or done by another; an answer; a response." {
+    }
+  }
 }

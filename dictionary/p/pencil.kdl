@@ -1,30 +1,43 @@
 dictionary-entry headword="Pencil" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pen\"cil" region="General American"
-
+  
+  etymology "[OF. pincel, F. pinceau, L. penicillum, penicillus, equiv. to peniculus, dim. of penis a tail. Cf. Penicil.]"
+  pronunciation respelling="Pen′cil" language="en" script="Latn"
+  pronunciation respelling="Pen′cil" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pencil , n. [OF. pincel, F. pinceau, L. penicillum, penicillus, equiv. to peniculus, dim. of penis a tail. Cf" {
+    
+    sense definition="A small, fine brush of hair or bristles used by painters for laying on colors." {
+      
+      example sentence="With subtile pencil depainted was this storie." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="A slender cylinder or strip of black lead, graphite, colored chalk, slate etc., or such a cylinder or strip inserted in a small wooden rod intended to be pointed, or in a case, which forms a handle, – used for drawing or writing. See Graphite." {
+    }
+    
+    sense definition="Hence, figuratively, an artist’s ability or peculiar manner; also, in general, the act or occupation of the artist, descriptive writer, etc." {
+    }
+    
+    sense definition="An aggregate or collection of rays of light, especially when diverging from, or converging to, a point." {
+    }
+    
+    sense definition="A number of lines that intersect in one point, the point of intersection being called the pencil point." {
+    }
+    
+    sense definition="A small medicated bougie." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Penicil" {
-    definition "A small, fine brush of hair or bristles used by painters for laying on colors. With subtile pencil depainted was this storie. --Chaucer"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To write or mark with a pencil; to paint or to draw." {
+      
+      example sentence="Where nature pencils butterflies on flowers." {
+        citation source="Harte."
+      }
+    }
   }
-
-  phrase key="Graphite" {
-    definition "Hence, figuratively, an artist's ability or peculiar manner; also, in general, the act or occupation of the artist, descriptive writer, etc"
-  }
-
-  phrase key="Pencil case" {
-    definition "a holder for pencil lead"
-  }
-
-  phrase key="Pencil flower" {
-    definition "an American perennial leguminous herb ()"
-  }
-
-  phrase key="Pencil lead" {
-    definition "a slender rod of black lead, or the like, adapted for insertion in a holder. Pencil \\Pen\"cil\\, v. t. To write or mark with a pencil; to paint or to draw. --Cowper. Where nature pencils butterflies on flowers. --Harte"
-  }
-
 }

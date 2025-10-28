@@ -1,27 +1,37 @@
 dictionary-entry headword="Recusant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*cu\"sant" region="General American"
-
-  etymology "L. recusans, -antis, p. pr. of recure to refuse, to oject to; pref. re- re + causa a cause, pretext: cf. F. r['e"
-
-  part-of-speech pos="noun" {
-    sense definition="One who is obstinate in refusal; one standing out stubbornly against general practice or opinion. The last rebellious recusants among the European family of nations. --De Quincey" {
-    }
-
-  }
-
+  
+  etymology "[L. recusans, -antis, p. pr. of recure to refuse, to oject to; pref. re- re + causa a cause, pretext: cf. F. récusant. See Cause, and cf. Ruse.]"
+  pronunciation respelling="(-zat; 277)" language="en" script="Latn"
+  pronunciation respelling="Re-cu′sant " language="en" script="Latn"
+  pronunciation respelling="Re-cu′sant" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A person who refuses to acknowledge the supremacy of the king in matters of religion; as, a Roman Catholic recusant, who acknowledges the supremacy of the pope. --Brande & C" {
-      label type="domain" value="Eng. Hist"
+    
+    sense definition="Obstinate in refusal; specifically, in English history, refusing to acknowledge the supremacy of the king in the church, or to conform to the established rites of the church; as, a recusant lord." {
+      
+      example sentence="It stated him to have placed his son in the household of the Countess of Derby, a recusant papist." {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="One who refuses communion with the Church of England; a nonconformist. All that are recusants of holy rites. --Holyday. Recusant \\Re*cu\"sant\\ (-zat; 277), a.cusant. See , and cf" {
-      cross-reference type="related term" target="Cause"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who is obstinate in refusal; one standing out stubbornly against general practice or opinion." {
+      
+      example sentence="The last rebellious recusants among the European family of nations." {
+        citation source="De Quincey."
+      }
     }
-
+    
+    sense definition="A person who refuses to acknowledge the supremacy of the king in matters of religion; as, a Roman Catholic recusant, who acknowledges the supremacy of the pope." {
+    }
+    
+    sense definition="One who refuses communion with the Church of England; a nonconformist." {
+      
+      example sentence="All that are recusants of holy rites." {
+        citation source="Holyday."
+      }
+    }
   }
-
-  phrase key="Ruse" {
-    definition "] Obstinate in refusal; specifically, in English history, refusing to acknowledge the supremacy of the king in the churc, or to conform to the established rites of the church; as, a recusant lord. It stated him to have placed his son in the household of the Countess of Derby, a recusant papist. --Sir W. Scott"
-  }
-
 }

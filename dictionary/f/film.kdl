@@ -1,17 +1,38 @@
 dictionary-entry headword="Film" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. film skin, fr. fell skin; akin to fylmen membrane, OFries. filmene skin. See Fell skin.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Film , n. The layer, usually of gelatin or collodion, containing the sensitive salts of photographic plates; also, the flexible sheet of celluloid or the like on which this layer is sometimes mounted" {
-      label type="domain" value="Photog"
+    
+    sense definition="A thin skin; a pellicle; a membranous covering, causing opacity." {
+      
+      example sentence="He from thick films shall purge the visual ray." {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="hence, any thin layer covering a surface." {
+    }
+    
+    sense definition="A slender thread, as that of a cobweb." {
+      
+      example sentence="Her whip of cricket’s bone, the lash of film." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Photog."
+      
+      label type="domain" value="Photog."
+    }
   }
-
-  phrase key="Celluloid film" {
-    definition "a thin flexible sheet of celluloid, coated with a sensitized emulsion of gelatin, and used as a substitute for photographic plates"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cover with a thin skin or pellicle." {
+      
+      example sentence="It will but skin and film the ulcerous place." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Cut film" {
-    definition "A thin skin; a pellicle; a membranous covering, causing opacity; hence, any thin, slight covering. He from thick films shall purge the visual ray. --Pope"
-  }
-
 }

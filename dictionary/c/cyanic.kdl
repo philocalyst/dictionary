@@ -1,26 +1,19 @@
 dictionary-entry headword="Cyanic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cy*an\"ic" region="General American"
-
-  etymology "Gr. ky`anos a dark blue substance: cf. F. cyanique. Cf. {Kyanite}."
-
-  part-of-speech pos="noun" {
-    sense definition="Pertaining to, or containing, cyanogen" {
-    }
-
-  }
-
+  
+  etymology "[Gr. κύανοσ a dark blue substance: cf. F. cyanique. Cf. Kyanite.]"
+  pronunciation respelling="(s?-?n′?k)" language="en" script="Latn"
+  pronunciation respelling="Cy-an′ic " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to a blue color" {
+    
+    sense definition="Pertaining to, or containing, cyanogen." {
     }
-
+    
+    sense definition="Of or pertaining to a blue color." {
+      
+      label type="domain" value="Chem."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Cyanic acid" {
-    definition "an acid, , derived from cyanogen, well known in its salts, but never isolated in the free state"
-  }
-
-  phrase key="Cyanic colors" {
-    definition "those colors (of flowers) having some tinge of blue; -- opposed to . A color of either series may pass into red or white, but not into the opposing color. Red and pure white are more common among flowers of cyanic tendency than in those of the other class"
-  }
-
 }

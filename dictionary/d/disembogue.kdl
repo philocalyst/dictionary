@@ -1,18 +1,32 @@
 dictionary-entry headword="Disembogue" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis`em*bogue\"" region="General American"
-
-  etymology "imp. & p. p. {Disembogued}; p. pr. & vb. n. {Disemboguing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To pour out or discharge at the mouth, as a stream; to vent; to discharge into an ocean, a lake, etc. Rolling down, the steep Timavus raves, And through nine channels disembogues his waves. --Addison" {
+  
+  etymology "[Sp. desembocar; pref. des- (L. dis-) + embocar to put into the mouth, fr. en (L. in) + boca mouth, fr. L. bucca cheek. Cf. Debouch, Embogue.]"
+  pronunciation respelling="Disˊem-bogue′" language="en" script="Latn"
+  pronunciation respelling="Disˊem-bogue′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pour out or discharge at the mouth, as a stream; to vent; to discharge into an ocean, a lake, etc." {
+      
+      example sentence="""
+Rolling down, the steep Timavus raves,
+ And through nine channels disembogues his waves.
+""" {
+        citation source="Addison."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To eject; to cast forth. [R.] --Swift. Disembogue \\Dis`em*bogue\"\\, v. i. To become discharged; to flow out; to find vent; to pour out contents. Volcanos bellow ere they disembogue. --Young" {
+    
+    sense definition="To eject; to cast forth." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become discharged; to flow out; to find vent; to pour out contents." {
+      
+      example sentence="Volcanos bellow ere they disembogue." {
+        citation source="Young."
+      }
+    }
+  }
 }

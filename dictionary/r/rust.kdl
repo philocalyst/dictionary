@@ -1,37 +1,71 @@
 dictionary-entry headword="Rust" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L., iron rust, fr. ferrum iron."
-
-  part-of-speech pos="verb" {
-    sense definition="Rust , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Rusted"
-    }
-
-  }
-
+  
+  etymology "[AS. rust; akin to D. roest, G. & Sw. rost, Icel. ryð; – named from its color, and akin to E. red. √113. See Red.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Ferrugo , n. A disease of plants caused by fungi, commonly called the" {
+    
+    sense definition="The reddish yellow coating formed on iron when exposed to moist air, consisting of ferric oxide or hydroxide; hence, by extension, any metallic film of corrosion." {
     }
-
+    
+    sense definition="A minute mold or fungus forming reddish or rusty spots on the leaves and stems of cereal and other grasses (Trichobasis Rubigo-vera), now usually believed to be a form or condition of the corn mildew (Puccinia graminis). As rust, it has solitary reddish spores; as corn mildew, the spores are double and blackish." {
+    }
+    
+    sense definition="That which resembles rust in appearance or effects." {
+    }
+    
+    sense definition="A composition used in making a rust joint. See Rust joint, below." {
+    }
+    
+    sense definition="Foul matter arising from degeneration; as, rust on salted meat." {
+    }
+    
+    sense definition="Corrosive or injurious accretion or influence." {
+      
+      example sentence="Sacred truths cleared from all rust and dross of human mixtures." {
+        citation source="Eikon Basilike."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Rusting" {
-    definition "To contract rust; to be or become oxidized. If gold ruste, what shall iron do? --Chaucer. Our armors now may rust. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To contract rust; to be or become oxidized." {
+      
+      example sentence="If gold ruste, what shall iron do?" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Our armors now may rust." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To be affected with the parasitic fungus called rust; also, to acquire a rusty appearance, as plants." {
+    }
+    
+    sense definition="To degenerate in idleness; to become dull or impaired by inaction." {
+      
+      example sentence="""
+Must I rust in Egypt? never more
+ Appear in arms, and be the chief of Greece?
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Uredo" {
-    definition "That which resembles rust in appearance or effects. Specifically: A composition used in making a rust joint. See , below. (b) Foul matter arising from degeneration; as, rust on salted meat. (c) Corrosive or injurious accretion or influence. Sacred truths cleared from all rust and dross of human mixtures. --Eikon Basilike. Note: Rust is used in the formation of compounds of obvious meaning; as, rust-colored, rust-consumed, rust-eaten, and the like"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to contract rust; to corrode with rust; to affect with rust of any kind." {
+      
+      example sentence="Keep up your bright swords, for the dew will rust them." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To impair by time and inactivity." {
+    }
   }
-
-  phrase key="Rust joint" {
-    definition "a joint made between surfaces of iron by filling the space between them with a wet mixture of cast-iron borings, sal ammoniac, and sulphur, which by oxidation becomes hard, and impervious to steam, water, etc"
-  }
-
-  phrase key="Rust mite" {
-    definition "To cause to contract rust; to corrode with rust; to affect with rust of any kind. Keep up your bright swords, for the dew will rust them. --Shak"
-  }
-
-  phrase key="rust" {
-    definition "from its resemblance to iron rust in color"
-  }
-
 }

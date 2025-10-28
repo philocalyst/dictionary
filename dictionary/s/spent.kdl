@@ -1,19 +1,23 @@
 dictionary-entry headword="Spent" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Exhausted; worn out; having lost energy or motive force. Now thou seest me Spent, overpowered, despairing of success. --Addison. Heaps of spent arrows fall and strew the ground. --Dryden" {
+  pronunciation respelling="(spĕnt)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Exhausted; worn out; having lost energy or motive force." {
+      
+      example sentence="""
+Now thou seest me
+ Spent, overpowered, despairing of success.
+""" {
+        citation source="Addison."
+      }
+      
+      example sentence="Heaps of spent arrows fall and strew the ground." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="(Zo[\"o]l.) Exhausted of spawn or sperm; -- said especially of fishes" {
+    
+    sense definition="Exhausted of spawn or sperm; – said especially of fishes." {
     }
-
   }
-
-  phrase key="Spent ball" {
-    definition "a ball shot from a firearm, which reaches an object without having sufficient force to penetrate it. Spend \\Spend\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Spending" {
-    definition "To weigh or lay out; to dispose of; to part with; as, to spend money for clothing. Spend thou that in the town. --Shak. Wherefore do ye spend money for that which is not bread? --Isa. lv. 2"
-  }
-
 }

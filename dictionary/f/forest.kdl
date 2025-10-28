@@ -1,26 +1,30 @@
 dictionary-entry headword="Forest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="For\"est" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Forest , a. Of or pertaining to a forest; sylvan" {
+  
+  etymology "[OF. forest, F. forêt, LL. forestis, also, forestus, forestum, foresta, prop., open ground reserved for the chase, fr. L. foris, foras, out of doors, abroad. See Foreign.]"
+  pronunciation respelling="For′est" language="en" script="Latn"
+  pronunciation respelling="For′est" language="en" script="Latn"
+  pronunciation respelling="For′est" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An extensive wood; a large tract of land covered with trees; in the United States, a wood of native growth, or a tract of woodland which has never been cultivated." {
     }
-
+    
+    sense definition="A large extent or precinct of country, generally waste and woody, belonging to the sovereign, set apart for the keeping of game for his use, not inclosed, but distinguished by certain limits, and protected by certain laws, courts, and officers of its own." {
+    }
   }
-
-  phrase key="Forest fly" {
-    definition "One of numerous species of blood-sucking flies, of the family , which attack both men and beasts. See . (b) A fly of the genus , esp. . See"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to a forest; sylvan." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Forest glade" {
-    definition "a grassy space in a forest. --Thomson"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cover with trees or wood." {
+    }
   }
-
-  phrase key="Forest laws" {
-    definition "laws for the protection of game, preservation of timber, etc., in forests"
-  }
-
-  phrase key="Forest tree" {
-    definition "An extensive wood; a large tract of land covered with trees; in the United States, a wood of native growth, or a tract of woodland which has never been cultivated"
-  }
-
 }

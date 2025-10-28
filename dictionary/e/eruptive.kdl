@@ -1,20 +1,31 @@
 dictionary-entry headword="Eruptive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*rup\"tive" region="General American"
-
-  etymology "Cf. F. ['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Breaking out or bursting forth. The sudden glance Appears far south eruptive through the cloud. --Thomson" {
+  
+  etymology "[Cf. F. éruptif.]"
+  pronunciation respelling="E-rup′tive" language="en" script="Latn"
+  pronunciation respelling="E-rup′tive" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Breaking out or bursting forth." {
+      
+      example sentence="""
+The sudden glance
+ Appears far south eruptive through the cloud.
+""" {
+        citation source="Thomson."
+      }
     }
-
-    sense definition="Attended with eruption or efflorescence, or producing it; as, an eruptive fever" {
-      label type="domain" value="Medicine"
+    
+    sense definition="Attended with eruption or efflorescence, or producing it; as, an eruptive fever." {
     }
-
-    sense definition="Produced by eruption; as, eruptive rocks, such as the igneous or volcanic" {
-      label type="domain" value="Geol"
+    
+    sense definition="Produced by eruption; as, eruptive rocks, such as the igneous or volcanic." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An eruptive rock." {
+    }
+  }
 }

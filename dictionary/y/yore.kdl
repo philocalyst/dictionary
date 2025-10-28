@@ -1,17 +1,26 @@
 dictionary-entry headword="Yore" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. ȝore, yare, ȝare, AS. geára;akin to geár a year, E. year. √204. See Year.]"
+  pronunciation respelling="(yōr)" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Yore (yr), adv. [OE. [yogh]ore, yare, [yogh]are, AS. ge['a]ra;akin to ge['a]r a year, E. year. [root]204. See" {
+    
+    sense definition="In time long past; in old time; long since." {
+      
+      example sentence="As it hath been of olde times yore." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+Which though he hath polluted oft and yore,
+ Yet I to them for judgment just do fly.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Where Abraham fed his flock of yore." {
+        citation source="Keble."
+      }
     }
-
   }
-
-  phrase key="Year" {
-    definition "] In time long past; in old time; long since. As it hath been of olde times yore. --Chaucer. Which though he hath polluted oft and yore, Yet I to them for judgment just do fly. --Spenser"
-  }
-
-  phrase key="Of yore" {
-    definition "of old time; long ago; as, in times or days of yore. --Pope. Where Abraham fed his flock of yore. --Keble"
-    example "But Satan now is wiser than of yore."
-  }
-
 }

@@ -1,30 +1,46 @@
 dictionary-entry headword="Portal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Por\"tal" region="General American"
-
-  etymology "OF. portal, F. portail, LL. portale, fr. L. porta a gate. See {Port} a gate."
-
-  part-of-speech pos="adjective" {
-    sense definition="A door or gate; hence, a way of entrance or exit, especially one that is grand and imposing. Thick with sparkling orient gems The portal shone. --Milton. From out the fiery portal of the east. --Shak" {
-    }
-
-    sense definition="The lesser gate, where there are two of different dimensions. (b) Formerly, a small square corner in a room separated from the rest of the apartment by wainscoting, forming a short passage to another apartment. (c) By analogy with the French portail, used by recent writers for the whole architectural composition which surrounds and includes the doorways and porches of a church" {
-      label type="domain" value="Arch"
-    }
-
-    sense definition="A prayer book or breviary; a portass. [Obs.]" {
-    }
-
-  }
-
+  
+  etymology "[OF. portal, F. portail, LL. portale, fr. L. porta a gate. See Port a gate.]"
+  pronunciation respelling="Por′tal" language="en" script="Latn"
+  pronunciation respelling="Por′tal" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The space, at one end, between opposite trusses when these are terminated by inclined braces" {
+    
+    sense definition="A door or gate; hence, a way of entrance or exit, especially one that is grand and imposing." {
+      
+      example sentence="""
+Thick with sparkling orient gems
+ The portal shone.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="From out the fiery portal of the east." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The lesser gate, where there are two of different dimensions." {
+    }
+    
+    sense definition="Formerly, a small square corner in a room separated from the rest of the apartment by wainscoting, forming a short passage to another apartment." {
+    }
+    
+    sense definition="By analogy with the French portail, used by recent writers for the whole architectural composition which surrounds and includes the doorways and porches of a church." {
+    }
+    
+    sense definition="The space, at one end, between opposite trusses when these are terminated by inclined braces." {
+    }
+    
+    sense definition="A prayer book or breviary; a portass." {
+      
       label type="domain" value="Bridge Building"
     }
-
   }
-
-  phrase key="Portal bracing" {
-    definition "a combination of struts and ties which lie in the plane of the inclined braces at a portal, serving to transfer wind pressure from the upper parts of the trusses to an abutment or pier of the bridge. Portal \\Por\"tal\\, a. Of or pertaining to a porta, especially the porta of the liver; as, the portal vein, which enters the liver at the porta, and divides into capillaries after the manner of an artery. Note: Portal is applied to other veins which break up into capillaries; as, the renal portal veins in the frog"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to a porta, especially the porta of the liver; as, the portal vein, which enters the liver at the porta, and divides into capillaries after the manner of an artery." {
+    }
   }
-
 }

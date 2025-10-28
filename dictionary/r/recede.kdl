@@ -1,19 +1,34 @@
 dictionary-entry headword="Recede" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*cede\"" region="General American"
-
-  etymology "imp. & p. p. {Receded}; p. pr. & vb. n. {Receding}."
-
-  part-of-speech pos="noun" {
-    sense definition="To move back; to retreat; to withdraw. Like the hollow roar Of tides receding from the instituted shore. --Dryden. All bodies moved circularly endeavor to recede from the center. --Bentley" {
+  
+  etymology "[L. recedere, recessum; pref. re- re- + cedere to go, to go along: cf. F. recéder. See Cede.]"
+  pronunciation respelling="(rē̍-sēd′)" language="en" script="Latn"
+  pronunciation respelling="(rē-sēd′)" language="en" script="Latn"
+  pronunciation respelling="Re-cede′ " language="en" script="Latn"
+  pronunciation respelling="Re-cede′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move back; to retreat; to withdraw." {
+      
+      example sentence="""
+Like the hollow roar
+ Of tides receding from the insulted shore.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="All bodies moved circularly endeavor to recede from the center." {
+        citation source="Bentley."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To withdraw a claim or pretension; to desist; to relinquish what had been proposed or asserted; as, to recede from a demand or proposition. Syn: To retire; retreat; return; retrograde; withdraw; desist. Recede \\Re*cede\"\\, v. t. [Pref. re- + cede. Cf. , v. t.] To cede back; to grant or yield again to a former possessor; as, to recede conquered territory" {
-      cross-reference type="related term" target="Recede"
+    
+    sense definition="To withdraw a claim or pretension; to desist; to relinquish what had been proposed or asserted; as, to recede from a demand or proposition." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To cede back; to grant or yield again to a former possessor; as, to recede conquered territory." {
+    }
+  }
 }

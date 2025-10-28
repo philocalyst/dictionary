@@ -1,22 +1,43 @@
 dictionary-entry headword="Sallow" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sal\"low" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The willow; willow twigs. [Poetic] --Tennyson. And bend the pliant sallow to a shield. --Fawkes. The sallow knows the basketmaker's thumb. --Emerson" {
+  
+  etymology "[OE. salwe, AS. sealh; akin to OHG. salaha, G. salweide, Icel. selja, L. salix, Ir. sail, saileach, Gael. seileach, W. helyg, Gr. ἑλίκη.]"
+  pronunciation respelling="(săl′lō̍)" language="en" script="Latn"
+  pronunciation respelling="Sal′low " language="en" script="Latn"
+  pronunciation respelling="Sal′low" language="en" script="Latn"
+  pronunciation respelling="Sal′low" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The willow; willow twigs." {
+      
+      example sentence="And bend the pliant sallow to a shield." {
+        citation source="Fawkes."
+      }
+      
+      example sentence="The sallow knows the basketmaker’s thumb." {
+        citation source="Emerson."
+      }
     }
-
-    sense definition="A name given to certain species of willow, especially those which do not have flexible shoots, as" {
-      label type="domain" value="Botany"
+    
+    sense definition="A name given to certain species of willow, especially those which do not have flexible shoots, as Salix caprea, Salix cinerea, etc." {
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Salix caprea" {
-    definition "etc"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having a yellowish color; of a pale, sickly color, tinged with yellow; as, a sallow skin." {
+    }
   }
-
-  phrase key="Sallow thorn" {
-    definition "a European thorny shrub () much like an Elagnus. The yellow berries are sometimes used for making jelly, and the plant affords a yellow dye. Sallow \\Sal\"low\\, a. [Compar. ; superl. .] [AS. salu; akin to D. zaluw, OHG. salo, Icel. s[\"o]lr yellow.] Having a yellowish color; of a pale, sickly color, tinged with yellow; as, a sallow skin. --Shak. Sallow \\Sal\"low\\, v. t. To tinge with sallowness. [Poetic] July breathes hot, sallows the crispy fields. --Lowell"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To tinge with sallowness." {
+      
+      example sentence="July breathes hot, sallows the crispy fields." {
+        citation source="Lowell."
+      }
+    }
   }
-
 }

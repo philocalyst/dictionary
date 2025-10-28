@@ -1,16 +1,23 @@
 dictionary-entry headword="Womanhood" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wom\"an*hood" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The state of being a woman; the distinguishing character or qualities of a woman, or of womankind. Unspotted faith, and comely womanhood. --Spenser. Perhaps the smile and the tender tone Came out of her pitying womanhood. --Tennyson" {
-    }
-
-  }
-
+  pronunciation respelling="Wom′an-hood" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Women, collectively; womankind" {
+    
+    sense definition="The state of being a woman; the distinguishing character or qualities of a woman, or of womankind." {
+      
+      example sentence="Unspotted faith, and comely womanhood." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Perhaps the smile and the tender tone
+ Came out of her pitying womanhood.
+""" {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="Women, collectively; womankind." {
+    }
   }
-
 }

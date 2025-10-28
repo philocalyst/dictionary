@@ -1,22 +1,32 @@
 dictionary-entry headword="Underworld" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un\"der*world`" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The lower of inferior world; the world which is under the heavens; the earth. That overspreads (with such a reverence) This underworld. --Daniel" {
-    }
-
-    sense definition="The portion of the world which is below the horizon; the opposite side of the world; the antipodes. Fresh as the first beam glittering on a sail, That brings our friends up from the underworld. --Tennyson" {
-    }
-
-  }
-
+  pronunciation respelling="Un′der-worldˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The mythological place of departed souls; Hades" {
+    
+    sense definition="The lower of inferior world; the world which is under the heavens; the earth." {
+      
+      example sentence="""
+That overspreads (with such a reverence)
+ This underworld.
+""" {
+        citation source="Daniel."
+      }
     }
-
-    sense definition="The inferior part of mankind. [R.] --Atterbury" {
+    
+    sense definition="The mythological place of departed souls; Hades." {
     }
-
+    
+    sense definition="The portion of the world which is below the horizon; the opposite side of the world; the antipodes." {
+      
+      example sentence="""
+Fresh as the first beam glittering on a sail,
+ That brings our friends up from the underworld.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="The inferior part of mankind." {
+    }
   }
-
 }

@@ -1,25 +1,28 @@
 dictionary-entry headword="Passant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pas\"sant" region="General American"
-
-  etymology "F., p. pr. of passer. See {Pass}, v. i."
-
-  part-of-speech pos="noun" {
-    sense definition="Passing from one to another; in circulation; current. [Obs.] Many opinions are passant. --Sir T. Browne" {
+  
+  etymology "[F., p. pr. of passer. See Pass, intransitive verb]"
+  pronunciation respelling="Pas′sant" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Passing from one to another; in circulation; current." {
+      
+      example sentence="Many opinions are passant." {
+        citation source="Sir T. Browne."
+      }
     }
-
-    sense definition="Surpassing; excelling. [Obs.] --Chaucer" {
+    
+    sense definition="Cursory, careless." {
+      
+      example sentence="On a passant rewiew of what I wrote to the bishop." {
+        citation source="Sir P. Pett."
+      }
     }
-
-    sense definition="Walking; -- said of any animal on an escutcheon, which is represented as walking with the dexter paw raised" {
-      label type="domain" value="Heraldry"
+    
+    sense definition="Surpassing; excelling." {
     }
-
+    
+    sense definition="Walking; – said of any animal on an escutcheon, which is represented as walking with the dexter paw raised." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Curs?ry, careless. [Obs.] On a passant rewiew of what I wrote to the bishop. --Sir P. Pett" {
-    }
-
-  }
-
 }

@@ -1,12 +1,40 @@
 dictionary-entry headword="Cark" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Cark , v. t. To vex; to worry; to make by anxious care or worry. Nor can a man, independently . . . of God's blessing, care and cark himself one penny richer. --South. Cark \\Cark\\, n. [OE. cark, fr. a dialectic form of F. charge; cf. W. carc anxiety, care, Arm karg charge, burden. See" {
+  
+  etymology "[OE. cark, fr. a dialectic form of F. charge; cf. W. carc anxiety, care, Arm karg charge, burden. See Charge, and cf. Cargo.]"
+  pronunciation respelling="(kärk)" language="en" script="Latn"
+  pronunciation respelling="(kärk)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A noxious or corroding care; solicitude; worry." {
+      
+      example sentence="His heavy head, devoid of careful cark." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Fling cark and care aside." {
+        citation source="Motherwell."
+      }
+      
+      example sentence="Freedom from the cares of money and the cark of fashion." {
+        citation source="R. D. Blackmore."
+      }
     }
-
   }
-
-  phrase key="Charge" {
-    definition "and cf. .] A noxious or corroding care; solicitude; worry. His heavy head, devoid of careful cark. --Spenser. Fling cark and care aside. --Motherwell. Freedom from the cares of money and the cark of fashion. --R. D. Blackmore. Cark \\Cark\\, v. i. To be careful, anxious, solicitous, or troubles in mind; to worry or grieve. [R.] --Beau. & Fl"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be careful, anxious, solicitous, or troubled in mind; to worry or grieve." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To vex; to worry; to make by anxious care or worry." {
+      
+      example sentence="Nor can a man, independently . . . of God’s blessing, care and cark himself one penny richer." {
+        citation source="South."
+      }
+    }
+  }
 }

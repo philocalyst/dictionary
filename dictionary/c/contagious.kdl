@@ -1,24 +1,25 @@
 dictionary-entry headword="Contagious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*ta\"gious" region="General American"
-
-  etymology "L. contagiosus: cf. F. contagieux."
-
+  
+  etymology "[L. contagiosus: cf. F. contagieux.]"
+  pronunciation respelling="Con-ta′gious" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Communicable by contact, by a virus, or by a bodily exhalation; catching; as, a contagious disease" {
-      label type="domain" value="Medicine"
+    
+    sense definition="Communicable by contact, by a virus, or by a bodily exhalation; catching; as, a contagious disease." {
     }
-
+    
+    sense definition="Conveying or generating disease; pestilential; poisonous; as, contagious air." {
+    }
+    
+    sense definition="Spreading or communicable from one to another; exciting similar emotions or conduct in others." {
+      
+      example sentence="His genius rendered his courage more contagious." {
+        citation source="Wirt."
+      }
+      
+      example sentence="The spirit of imitation is contagious." {
+        citation source="Ames."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Conveying or generating disease; pestilential; poisonous; as, contagious air" {
-    }
-
-    sense definition="Spreading or communicable from one to another; exciting similar emotions or conduct in others. His genius rendered his courage more contagious. --Wirt. The spirit of imitation is contagious. --Ames. Syn: , . Usage: These words have been used in very diverse senses; but, in general, a contagious disease has been considered as one which is caught from another by contact, by the breath, by bodily effluvia, etc.; while an infectious disease supposes some entirely different cause acting by a hidden influence, like the miasma of prison ships, of marshes, etc., infecting the system with disease. ``This distinction, though not universally admitted by medical men, as to the literal meaning of the words, certainly applies to them in their figurative use. Thus we speak of the contagious influence of evil associates; their contagion of bad example, the contagion of fear, etc., when we refer to transmission by proximity or contact. On the other hand, we speak of infection by bad principles, etc., when we consider anything as diffused by some hidden influence" {
-      cross-reference type="related term" target="Contagious"
-      cross-reference type="related term" target="Infectious"
-    }
-
-  }
-
 }

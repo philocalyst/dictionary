@@ -1,14 +1,45 @@
 dictionary-entry headword="Swink" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. {Swank}, {Swonk}; p. p. {Swonken}; p. pr. & vb. n. {Swinking}."
-
-  part-of-speech pos="verb" {
-    sense definition="Swink , v. i. [AS. swincan, akin to swingan. See" {
+  
+  etymology "[AS. swincan, akin to swingan. See Swing.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To labor; to toil; to salve." {
+      
+      example sentence="Or swink with his hands and labor." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="For which men swink and sweat incessantly." {
+        citation source="Spenser."
+      }
+      
+      example sentence="The swinking crowd at every stroke pant “Ho.”" {
+        citation source="Sir Samuel Freguson."
+      }
     }
-
   }
-
-  phrase key="Swing" {
-    definition "To cause to toil or drudge; to tire or exhaust with labor. [Obs.] And the swinked hedger at his supper sat. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to toil or drudge; to tire or exhaust with labor." {
+      
+      example sentence="And the swinked hedger at his supper sat." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To acquire by labor." {
+      
+      example sentence="To devour all that others swink." {
+        citation source="Chaucer."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Labor; toil; drudgery." {
+    }
+  }
 }

@@ -1,10 +1,24 @@
 dictionary-entry headword="Parle" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. parler. See {Parley}."
-
-  part-of-speech pos="verb" {
-    sense definition="Parle , v. i. To talk; to converse; to parley. [Obs.] --Shak. Finding himself too weak, began to parle. --Milton. Parle \\Parle\\, n. Conversation; talk; parley. [Obs.] They ended parle, and both addressed for fight. --Milton" {
+  
+  etymology "[F. parler. See Parley.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To talk; to converse; to parley." {
+      
+      example sentence="Finding himself too weak, began to parle." {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Conversation; talk; parley." {
+      
+      example sentence="They ended parle, and both addressed for fight." {
+        citation source="Milton."
+      }
+    }
+  }
 }

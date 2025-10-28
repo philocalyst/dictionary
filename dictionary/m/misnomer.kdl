@@ -1,16 +1,26 @@
 dictionary-entry headword="Misnomer" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mis*no\"mer" region="General American"
-
+  
+  etymology "[OF. pref. mes- amiss, wrong (L. minus less) + F. nommer to name, L. nominare, fr. nomen name. See Name.]"
+  pronunciation respelling="Mis-no′mer" language="en" script="Latn"
+  pronunciation respelling="Mis-no′mer" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Misnomer , n. [OF. pref. mes- amiss, wrong (L. minus less) + F. nommer to name, L. nominare, fr. nomen name. See" {
+    
+    sense definition="The misnaming of a person in a legal instrument, as in a complaint or indictment; any misnaming of a person or thing; a wrong or inapplicable name or title." {
+      
+      example sentence="Many of the changes, by a great misnomer, called parliamentary “reforms”." {
+        citation source="Burke."
+      }
+      
+      example sentence="The word “synonym” is fact a misnomer." {
+        citation source="Whately."
+      }
     }
-
   }
-
-  phrase key="Name" {
-    definition "] The misnaming of a person in a legal instrument, as in a complaint or indictment; any misnaming of a person or thing; a wrong or inapplicable name or title. Many of the changes, by a great misnomer, called parliamentary . --Burke. The word is fact a misnomer. --Whatel?. Misnomer \\Mis*no\"mer\\, v. t. To misname"
-    example "reforms"
-    example "synonym"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To misname." {
+    }
   }
-
 }

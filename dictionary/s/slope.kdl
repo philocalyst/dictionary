@@ -1,26 +1,57 @@
 dictionary-entry headword="Slope" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Formed (like abode fr. abide) from OE. slipen. See {Slip}, v. i."
-
+  
+  etymology "[Formed (like abode fr. abide) from OE. slipen. See Slip, intransitive verb]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="An oblique direction; a line or direction including from a horizontal line or direction; also, sometimes, an inclination, as of one line or surface to another." {
+    }
+    
+    sense definition="Any ground whose surface forms an angle with the plane of the horizon." {
+      
+      example sentence="buildings the summit and slope of a hill." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Under the slopes of Pisgah." {
+        citation source="Deut. iv. 49. (Rev. Ver.)."
+      }
+    }
+    
+    sense definition="The part of a continent descending toward, and draining to, a particular ocean; as, the Pacific slope." {
+      
+      label type="domain" value="Geom."
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="An oblique direction; a line or direction including from a horizontal line or direction; also, sometimes, an inclination, as of one line or surface to another" {
+    
+    sense definition="Sloping." {
+      
+      example sentence="A bank not steep, but gently slope." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Any ground whose surface forms an angle with the plane of the horizon. buildings the summit and slope of a hill. --Macaulay. Under the slopes of Pisgah. --Deut. iv" {
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a sloping manner." {
     }
-
-    sense definition="Note: A slope, considered as descending, is a declivity; considered as ascending, an acclivity" {
-      label type="domain" value="Rev. Ver"
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form with a slope; to give an oblique or slanting direction to; to direct obliquely; to incline; to slant; as, to slope the ground in a garden; to slope a piece of cloth in cutting a garment." {
     }
-
   }
-
-  phrase key="Slope of a plane" {
-    definition "the direction of the plane; as, parallel planes have the same slope. Slope \\Slope\\, a. Sloping. --Milton. A bank not steep, but gently slope. --Bacon. Slope \\Slope\\, adv. In a sloping manner. --Milton. Slope \\Slope\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-    example "Down the slope hills."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take an oblique direction; to be at an angle with the plane of the horizon; to incline; as, the ground slopes." {
+    }
+    
+    sense definition="To depart; to disappear suddenly." {
+    }
   }
-
-  phrase key="Sloping" {
-    definition "To take an oblique direction; to be at an angle with the plane of the horizon; to incline; as, the ground slopes"
-  }
-
 }

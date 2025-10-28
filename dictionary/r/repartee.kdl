@@ -1,15 +1,27 @@
 dictionary-entry headword="Repartee" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rep`ar*tee\"" region="General American"
-
-  etymology "F. repartie, fr. repartir to reply, depart again; pref. re- re- partir to part, depart. See {Part}."
-
-  part-of-speech pos="pronoun" {
-    sense definition="Repartee (r?p`3r-t?\"), n. A smart, ready, and witty reply. Cupid was as bad as he; Hear but the youngster's repartee. --Prior. Syn: Retort; reply. See . Repartee \\Rep`ar*tee\"\\, v. i. [imp. & p. p. (-t?d\"); p. pr. & vb. n. .] To make smart and witty replies. [R.] --Prior" {
-      cross-reference type="related term" target="Retort"
-      cross-reference type="related term" target="Reparteed"
-      cross-reference type="related term" target="Reparteeing"
+  
+  etymology "[F. repartie, fr. repartir to reply, depart again; pref. re- re- partir to part, depart. See Part.]"
+  pronunciation respelling="(r?pˊ3r-t?′)" language="en" script="Latn"
+  pronunciation respelling="(-t?d′)" language="en" script="Latn"
+  pronunciation respelling="Repˊar-tee′ " language="en" script="Latn"
+  pronunciation respelling="Repˊar-tee′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A smart, ready, and witty reply." {
+      
+      example sentence="""
+Cupid was as bad as he;
+ Hear but the youngster’s repartee.
+""" {
+        citation source="Prior."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make smart and witty replies." {
+    }
+  }
 }

@@ -1,17 +1,26 @@
 dictionary-entry headword="Natal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Na\"tal" region="General American"
-
-  etymology "L. natalis, fr. natus, p. p. of nasci to be born: cf. F. natal. See {Nation}, and cf. {Noel}."
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to one's birth; accompying or dating from one's birth; native. Princes' children took names from their natal places. --Camden. Propitious star, whose sacred power Presided o'er the monarch's natal hour. --Prior" {
+  
+  etymology "[L. natalis, fr. natus, p. p. of nasci to be born: cf. F. natal. See Nation, and cf. Noel.]"
+  pronunciation respelling="(nā′tal)" language="en" script="Latn"
+  pronunciation respelling="Na′tal " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to one’s birth; accompanying or dating from one's birth; native." {
+      
+      example sentence="Princes' children took names from their natal places." {
+        citation source="Camden."
+      }
+      
+      example sentence="""
+Propitious star, whose sacred power
+ Presided o'er the monarch's natal hour.
+""" {
+        citation source="Prior."
+      }
     }
-
-    sense definition="Presiding over nativity; as, natal Jove. Syn: Native, natural. See" {
-      label type="domain" value="Actrol"
-      cross-reference type="related term" target="Native"
+    
+    sense definition="Presiding over nativity; as, natal Jove." {
     }
-
   }
-
 }

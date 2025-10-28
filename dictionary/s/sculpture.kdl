@@ -1,23 +1,32 @@
 dictionary-entry headword="Sculpture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sculp\"ture" region="General American"
-
-  etymology "L. sculptura: cf. F. sculpture."
-
+  
+  etymology "[L. sculptura: cf. F. sculpture.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Sculp′ture " language="en" script="Latn"
+  pronunciation respelling="Sculp′ture " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The art of carving, cutting, or hewing wood, stone, metal, etc., into statues, ornaments, etc., or into figures, as of men, or other things; hence, the art of producing figures and groups, whether in plastic or hard materials" {
+    
+    sense definition="The art of carving, cutting, or hewing wood, stone, metal, etc., into statues, ornaments, etc., or into figures, as of men, or other things; hence, the art of producing figures and groups, whether in plastic or hard materials." {
     }
-
-    sense definition="Carved work modeled of, or cut upon, wood, stone, metal, etc. There, too, in living sculpture, might be seen The mad affection of the Cretan queen. --Dryden. Sculpture \\Sculp\"ture\\ (?; 135), v. t. [imp. & p. p" {
+    
+    sense definition="Carved work modeled of, or cut upon, wood, stone, metal, etc." {
+      
+      example sentence="""
+There, too, in living sculpture, might be seen
+ The mad affection of the Cretan queen.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Sculptured" {
-    definition "p. pr. & vb. n. .] To form with the chisel on, in, or from, wood, stone, or metal; to carve; to engrave"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form with the chisel on, in, or from, wood, stone, or metal; to carve; to engrave." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Sculptured tortoise" {
-    definition "a common North American wood tortoise (). The shell is marked with strong grooving and ridges which resemble sculptured figures"
-  }
-
 }

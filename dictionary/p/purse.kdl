@@ -1,45 +1,60 @@
 dictionary-entry headword="Purse" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Purse , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pursed"
+  
+  etymology "[OE. purs, pors, OF. burse, borse, bourse, F. bourse, LL. bursa, fr. Gr. � hide, skin, leather. Cf. Bourse, Bursch, Bursar, Buskin.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small bag or pouch, the opening of which is made to draw together closely, used to carry money in; by extension, any receptacle for money carried on the person; a wallet; a pocketbook; a portemonnaie." {
+      
+      example sentence="Who steals my purse steals trash." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Hence, a treasury; finances; as, the public purse." {
+    }
+    
+    sense definition="A sum of money offered as a prize, or collected as a present; as, to win the purse; to make up a purse." {
+    }
+    
+    sense definition="A specific sum of money" {
+    }
+    
+    sense definition="In Turkey, the sum of 500 piasters." {
+    }
+    
+    sense definition="In Persia, the sum of 50 tomans." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Pursing" {
-    definition "To put into a purse. I will go and purse the ducats straight. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put into a purse." {
+      
+      example sentence="I will go and purse the ducats straight." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To draw up or contract into folds or wrinkles, like the mouth of a purse; to pucker; to knit." {
+      
+      example sentence="Thou . . . didst contract and purse thy brow." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Bourse" {
-    definition "A small bag or pouch, the opening of which is made to draw together closely, used to carry money in; by extension, any receptacle for money carried on the person; a wallet; a pocketbook; a portemonnaie. --Chaucer. Who steals my purse steals trash. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To steal purses; to rob." {
+      
+      example sentence="I’ll purse: . . . I'll bet at bowling alleys." {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  phrase key="Light purse" {
-    definition "or , poverty or want of resources"
-  }
-
-  phrase key="Long purse" {
-    definition "or , wealth; riches"
-  }
-
-  phrase key="Purse crab" {
-    definition "any land crab of the genus , allied to the hermit crabs. They sometimes weigh twenty pounds or more, and are very strong, being able to crack cocoanuts with the large claw. They chiefly inhabit the tropical islands of the Pacific and Indian Oceans, living in holes and feeding upon fruit. Called also"
-  }
-
-  phrase key="Purse net" {
-    definition "a fishing net, the mouth of which may be closed or drawn together like a purse. --Mortimer"
-  }
-
-  phrase key="Purse pride" {
-    definition "pride of money; insolence proceeding from the possession of wealth. --Bp. Hall"
-  }
-
-  phrase key="Purse rat" {
-    definition "See , under"
-  }
-
-  phrase key="Sword and purse" {
-    definition "the military power and financial resources of a nation. Purse \\Purse\\, v. i. To steal purses; to rob. I'll purse: . . . I'll bet at bowling alleys. --Beau. & Fl"
-  }
-
 }

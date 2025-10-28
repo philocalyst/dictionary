@@ -1,28 +1,53 @@
 dictionary-entry headword="Condense" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*dense\"" region="General American"
-
-  etymology "imp. & p. p. {Condensed}; p. pr. & vb. n. {Condensing}."
-
+  
+  etymology "[L. condensare; con- + densare to make thick or dense, densus thick, dense: cf. F. condenser. See Dense, and cf. Condensate.]"
+  pronunciation respelling="Con-dense′" language="en" script="Latn"
+  pronunciation respelling="Con-dense′" language="en" script="Latn"
+  pronunciation respelling="Con-dense′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make more close, compact, or dense; to compress or concentrate into a smaller compass; to consolidate; to abridge; to epitomize." {
+      
+      example sentence="""
+In what shape they choose,
+ Dilated or condensed, bright or obscure.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The secret course pursued at Brussels and at Madrid may be condensed into the usual formula, dissimulation, procrastination, and again dissimulation." {
+        citation source="Motley."
+      }
+    }
+    
+    sense definition="To reduce into another and denser form, as by cold or pressure; as, to condense gas into a liquid form, or steam into water." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become more compact; to be reduced into a denser form." {
+      
+      example sentence="Nitrous acid is gaseous at ordinary temperatures, but condenses into a very volatile liquid at the zero of Fahrenheit." {
+        citation source="H. Spencer."
+      }
+    }
+    
+    sense definition="To combine or unite (as two chemical substances) with or without separation of some unimportant side products." {
+    }
+    
+    sense definition="To undergo polymerization." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="To become more compact; to be reduced into a denser form. Nitrous acid is gaseous at ordinary temperatures, but condenses into a very volatile liquid at the zero of Fahrenheit. --H. Spencer" {
+    
+    sense definition="Condensed; compact; dense." {
+      
+      example sentence="The huge condense bodies of planets." {
+        citation source="Bentley."
+      }
     }
-
-    sense definition="To combine or unite (as two chemical substances) with or without separation of some unimportant side products. (b) To undergo polymerization. Condense \\Con*dense\"\\, v. t. [L. condensare; con- + densare to make thick or dense, densus thick, dense: cf. F. condenser. See" {
-      label type="domain" value="Chemistry"
-    }
-
   }
-
-  phrase key="Dense" {
-    definition "To make more close, compact, or dense; to compress or concentrate into a smaller compass; to consolidate; to abridge; to epitomize. In what shape they choose, Dilated or condensed, bright or obscure. --Milton. The secret course pursued at Brussels and at Madrid may be condensed into the usual formula, dissimulation, procrastination, and again dissimulation. --Motley"
-  }
-
-  phrase key="Condensed milk" {
-    definition "milk reduced to the consistence of very thick cream by evaporation (usually with addition of sugar) for preservation and transportation"
-  }
-
-  phrase key="Condensing engine" {
-    definition "a steam engine in which the steam is condensed after having exerted its force on the piston. Syn: To compress; contract; crowd; thicken; concentrate; abridge; epitomize; reduce. Condense \\Con*dense\"\\, a. Condensed; compact; dense. [R.] The huge condense bodies of planets. --Bentley"
-  }
-
 }

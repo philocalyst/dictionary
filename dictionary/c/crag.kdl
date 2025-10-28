@@ -1,22 +1,31 @@
 dictionary-entry headword="Crag" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A steep, rugged rock; a rough, broken cliff, or point of a rock, on a ledge. From crag to crag the signal flew. --Sir W. Scott" {
-    }
-
-    sense definition="A partially compacted bed of gravel mixed with shells, of the Tertiary age. Crag \\Crag\\, n. [A form of craw: cf. D. kraag neck, collar, G. kragen. See .]" {
-      label type="domain" value="Geol"
-      cross-reference type="related term" target="Craw"
-    }
-
-  }
-
+  
+  etymology "[W. craig; akin to Gael. creag, Corn. karak, Armor. karrek.]"
+  pronunciation respelling="(krăg)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The neck or throat [Obs.] And bear the crag so stiff and so state. --Spenser" {
+    
+    sense definition="A steep, rugged rock; a rough, broken cliff, or point of a rock, on a ledge." {
+      
+      example sentence="From crag to crag the signal flew." {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="The neck piece or scrag of mutton. --Johnson" {
+    
+    sense definition="A partially compacted bed of gravel mixed with shells, of the Tertiary age." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The neck or throat" {
+      
+      example sentence="And bear the crag so stiff and so state." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="The neck piece or scrag of mutton." {
+    }
+  }
 }

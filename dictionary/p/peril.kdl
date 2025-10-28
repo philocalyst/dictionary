@@ -1,20 +1,36 @@
 dictionary-entry headword="Peril" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Per\"il" region="General American"
-
-  etymology "F. p['e"
-
+  
+  etymology "[F. péril, fr. L. periculum, periclum, akin to peritus experienced, skilled, and E. fare. See Fare, and cf. Experience.]"
+  pronunciation respelling="Per′il" language="en" script="Latn"
+  pronunciation respelling="Per′il" language="en" script="Latn"
+  pronunciation respelling="Per′il" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Peril , n. ril, fr. L. periculum, periclum, akin to peritus experienced, skilled, and E. fare. See" {
+    
+    sense definition="Danger; risk; hazard; jeopardy; exposure of person or property to injury, loss, or destruction." {
+      
+      example sentence="In perils of waters, in perils of robbers." {
+        citation source="2 Cor. xi. 26."
+      }
+      
+      example sentence="""
+Adventure hard
+ With peril great achieved.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Fare" {
-    definition "Adventure hard With peril great achieved. --Milton"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To expose to danger; to hazard; to risk; as, to peril one's life." {
+    }
   }
-
-  phrase key="At" {
-    definition "or , , with risk or danger to one; at the hazard of. ``On thy soul's peril.'' --Shak. Syn: Hazard; risk; jeopardy. See . Peril \\Per\"il\\, v. t. To expose to danger; to hazard; to risk; as, to peril one's life. Peril \\Per\"il\\, v. i. To be in danger. [Obs.] --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be in danger." {
+    }
   }
-
 }

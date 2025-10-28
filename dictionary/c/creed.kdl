@@ -1,20 +1,32 @@
 dictionary-entry headword="Creed" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="A definite summary of what is believed; esp., a summary of the articles of Christian faith; a confession of faith for public use; esp., one which is brief and comprehensive. In the Protestant system the creed is not co[\"o]rdinate with, but always subordinate to, the Bible. --Schaff-Herzog Encyc" {
+  
+  etymology "[OE. credo, crede, AS. creda, fr. L. credo I believe, at the beginning of the Apostles’ creed, fr. credere to believe; akin to OIr. cretim I believe, and Skr. çraddadhāmi; çrat trust + dhā to put. See Do, transitive verb, and cf. Credo, Grant.]"
+  pronunciation respelling="(krēd)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A definite summary of what is believed; esp., a summary of the articles of Christian faith; a confession of faith for public use; esp., one which is brief and comprehensive." {
+      
+      example sentence="In the Protestant system the creed is not coordinate with, but always subordinate to, the Bible." {
+        citation source="Schaff-Herzog Encyc."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Any summary of principles or opinions professed or adhered to. I love him not, nor fear him; there's my creed. --Shak" {
+    
+    sense definition="Any summary of principles or opinions professed or adhered to." {
+      
+      example sentence="I love him not, nor fear him; there's my creed." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Apostles' creed" {
-    definition "See under"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To believe; to credit." {
+      
+      example sentence="That part which is so creeded by the people." {
+        citation source="Milton."
+      }
+    }
   }
-
 }

@@ -1,34 +1,46 @@
-dictionary-entry headword="Frail" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. fraiel, fraile, OF. fraiel, freel, frael, fr. LL. fraellum."
-
-  part-of-speech pos="adjective" {
-    sense definition="The quantity of raisins -- about thirty-two, fifty-six, or seventy-five pounds, -- contained in a frail" {
-    }
-
-    sense definition="A rush for weaving baskets. --Johnson. Frail \\Frail\\, a. [Compar. ; superl. .] [OE. frele, freile, OF. fraile, frele, F. fr[^e]le, fr. L. fragilis. See .]" {
-      cross-reference type="related term" target="Frailer"
-      cross-reference type="related term" target="Frailest"
-      cross-reference type="related term" target="Fragile"
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Easily broken; fragile; not firm or durable; liable to fail and perish; easily destroyed; not tenacious of life; weak; infirm. That I may know how frail I am. --Ps. xxxix" {
-    }
-
-  }
-
+dictionary-entry headword="frail" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. fraiel, fraile, OF. fraiel, freel, frael, fr. LL. fraellum.]"
+  pronunciation respelling="(frāl)" language="en" script="Latn"
+  pronunciation respelling="(frāl′ẽr)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An old bent man, worn and frail. --Lowell" {
+    
+    sense definition="A basket made of rushes, used chiefly for containing figs and raisins." {
     }
-
-    sense definition="Tender. [Obs.] Deep indignation and compassion. --Spenser" {
+    
+    sense definition="The quantity of raisins – about thirty-two, fifty-six, or seventy-five pounds, – contained in a frail." {
     }
-
-    sense definition="Liable to fall from virtue or be led into sin; not strong against temptation; weak in resolution; also, unchaste; -- often applied to fallen women. Man is frail, and prone to evil. --Jer. Taylor" {
+    
+    sense definition="A rush for weaving baskets." {
     }
-
   }
-
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Easily broken; fragile; not firm or durable; liable to fail and perish; easily destroyed; not tenacious of life; weak; infirm." {
+      
+      example sentence="That I may know how frail I am." {
+        citation source="Ps. xxxix. 4."
+      }
+      
+      example sentence="An old bent man, worn and frail." {
+        citation source="Lowell."
+      }
+    }
+    
+    sense definition="Tender." {
+      
+      example sentence="Deep indignation and compassion frail." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Liable to fall from virtue or be led into sin; not strong against temptation; weak in resolution; also, unchaste; – often applied to fallen women." {
+      
+      example sentence="Man is frail, and prone to evil." {
+        citation source="Jer. Taylor."
+      }
+    }
+  }
 }

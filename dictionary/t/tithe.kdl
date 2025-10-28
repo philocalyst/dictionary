@@ -1,35 +1,43 @@
 dictionary-entry headword="Tithe" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="Tithe , a. Tenth. Every tithe soul, 'mongst many thousand. --Shak. Tithe \\Tithe\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tithed"
+  
+  etymology "[OE. tithe, tethe, properly an adj., tenth, AS. teó�a the tenth; akin to tién, t�n, tēn, ten, G. zehnte, adj., tenth, n., a tithe, Icel. tīund the tenth; tithe, Goth. taíhunda tenth. See Ten, and cf. Tenth, Teind.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tenth; the tenth part of anything; specifically, the tenthpart of the increase arising from the profits of land and stock, allotted to the clergy for their support, as in England, or devoted to religious or charitable uses. Almost all the tithes of England and Wales are commuted by law into rent charges." {
+      
+      example sentence="The tithes of the corn, the new wine, and the oil." {
+        citation source="Neh. xiii. 5."
+      }
     }
-
+    
+    sense definition="Hence, a small part or proportion." {
+    }
   }
-
-  phrase key="Tithing" {
-    definition "] ?ian.] To levy a tenth part on; to tax to the amount of a tenth; to pay tithes on. Ye tithe mint and rue. --Luke xi. 42. Tithe \\Tithe\\, v. i. Tp pay tithes. [R.] --Tusser. Tithe \\Tithe\\, n. [OE. tithe, tethe, properly an adj., tenth, AS. te['o]?a the tenth; akin to ti['e]n, t?n, t[=e]n, ten, G. zehnte, adj., tenth, n., a tithe, Icel. t[=i]und the tenth; tithe, Goth. ta['i]hunda tenth. See , and cf"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Tenth." {
+      
+      example sentence="Every tithe soul, ’mongst many thousand." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Teind" {
-    definition "A tenth; the tenth part of anything; specifically, the tenthpart of the increase arising from the profits of land and stock, allotted to the clergy for their support, as in England, or devoted to religious or charitable uses. Almost all the tithes of England and Wales are commuted by law into rent charges. The tithes of the corn, the new wine, and the oil. --Neh. xiii"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To levy a tenth part on; to tax to the amount of a tenth; to pay tithes on." {
+      
+      example sentence="Ye tithe mint and rue." {
+        citation source="Luke xi. 42."
+      }
+    }
   }
-
-  phrase key="Great tithes" {
-    definition "tithes of corn, hay, and wood"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Tp pay tithes." {
+    }
   }
-
-  phrase key="Mixed tithes" {
-    definition "tithes of wool, milk, pigs, etc"
-  }
-
-  phrase key="Small tithes" {
-    definition "personal and mixed tithes"
-  }
-
-  phrase key="Tithe commissioner" {
-    definition "one of a board of officers appointed by the government for arranging propositions for commuting, or compounding for, tithes. --Simmonds"
-  }
-
 }

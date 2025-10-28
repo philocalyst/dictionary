@@ -1,20 +1,30 @@
 dictionary-entry headword="Own" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. owen, awen, auen, aughen, AS. [=a"
-
-  part-of-speech pos="adjective" {
-    sense definition="Own , a. gen, p. p. of [=a]gan to possess; akin to OS. [=e]gan, G. & D. eigen, Icel. eiginn, Sw. & Dan. egen. [root]110. See .] Belonging to; belonging exclusively or especially to; peculiar; -- most frequently following a possessive pronoun, as my, our, thy, your, his, her, its, their, in order to emphasize or intensify the idea of property, peculiar interest, or exclusive ownership; as, my own father; my own composition; my own idea; at my own price. --Shak" {
-      example "No man was his own [i. e., no man was master of himself, or in possession of his senses]."
-      cross-reference type="related term" target="Owe"
+  
+  etymology "[OE. unnen to grant, permit, be pleased with, AS. unnan to grant; akin to OS. giunnan, G. gönnen, Icel. unna; of uncertain origin. This word has been confused with own to possess.]"
+  pronunciation respelling="(ōn)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To grant; to acknowledge; to admit to be true; to confess; to recognize in a particular character; as, we own that we have forfeited your love." {
+      
+      example sentence="""
+The wakeful bloodhound rose, and shook his hide;
+ But his sagacious eye an inmate owns.
+""" {
+        citation source="Keats."
+      }
     }
-
   }
-
-  phrase key="To hold one's own" {
-    definition "to keep or maintain one's possessions; to yield nothing; esp., to suffer no loss or disadvantage in a contest. --Shak. Own \\Own\\ , v. t. [OE. unnen to grant, permit, be pleased with, AS. unnan to grant; akin to OS. giunnan, G. g[\"o]nnen, Icel. unna; of uncertain origin. This word has been confused with own to possess.] To grant; to acknowledge; to admit to be true; to confess; to recognize in a particular character; as, we own that we have forfeited your love. The wakeful bloodhound rose, and shook his hide; But his sagacious eye an inmate owns. --Keats. Own \\Own\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Belonging to; belonging exclusively or especially to; peculiar; – most frequently following a possessive pronoun, as my, our, thy, your, his, her, its, their, in order to emphasize or intensify the idea of property, peculiar interest, or exclusive ownership; as, my own father; my own composition; my own idea; at my own price." {
+    }
   }
-
-  phrase key="Owning" {
-    definition "] gnian, fr. [=a]gen own, a. See , a.] To hold as property; to have a legal or rightful title to; to be the proprietor or possessor of; to possess; as, to own a house"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To hold as property; to have a legal or rightful title to; to be the proprietor or possessor of; to possess; as, to own a house." {
+    }
   }
-
 }

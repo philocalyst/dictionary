@@ -1,37 +1,76 @@
 dictionary-entry headword="Debate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*bate\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="To engage in strife or combat; to fight. --Chaucer. Well could he tourney and in lists debate. --Spenser" {
+  
+  etymology "[OF. debatre, F. débattre; L. de + batuere to beat. See Batter, transitive verb, and cf. Abate.]"
+  pronunciation respelling="De-bate′" language="en" script="Latn"
+  pronunciation respelling="De-bate′" language="en" script="Latn"
+  pronunciation respelling="De-bate′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To engage in combat for; to strive for." {
+      
+      example sentence="Volunteers . . . thronged to serve under his banner, and the cause of religion was debated with the same ardor in Spain as on the plains of Palestine." {
+        citation source="Prescott."
+      }
     }
-
-    sense definition="To contend in words; to dispute; hence, to deliberate; to consider; to discuss or examine different arguments in the mind; -- often followed by on or upon. He presents that great soul debating upon the subject of life and death with his intimate friends. --Tatler. Debate \\De*bate\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [OF. debatre, F. d['e]battre; L. de + batuere to beat. See , v. t., and cf. .]" {
-      cross-reference type="related term" target="Debated"
-      cross-reference type="related term" target="Debating"
-      cross-reference type="related term" target="Batter"
-      cross-reference type="related term" target="Abate"
+    
+    sense definition="To contend for in words or arguments; to strive to maintain by reasoning; to dispute; to contest; to discuss; to argue for and against." {
+      
+      example sentence="A wise council . . . that did debate this business." {
+        citation source="Shak."
+      }
+      
+      example sentence="Debate thy cause with thy neighbor himself." {
+        citation source="Prov. xxv. 9."
+      }
     }
-
-    sense definition="To engage in combat for; to strive for. Volunteers . . . thronged to serve under his banner, and the cause of religion was debated with the same ardor in Spain as on the plains of Palestine. --Prescott" {
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To engage in strife or combat; to fight." {
+      
+      example sentence="Well could he tourney and in lists debate." {
+        citation source="Spenser."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To contend for in words or arguments; to strive to maintain by reasoning; to dispute; to contest; to discuss; to argue for and against. A wise council . . . that did debate this business. --Shak. Debate thy cause with thy neighbor himself. --Prov. xxv. 9. Syn: To argue; discuss; dispute; controvert. See , and" {
-      cross-reference type="related term" target="Argue"
+    
+    sense definition="To contend in words; to dispute; hence, to deliberate; to consider; to discuss or examine different arguments in the mind; – often followed by on or upon." {
+      
+      example sentence="He presents that great soul debating upon the subject of life and death with his intimate friends." {
+        citation source="Tatler."
+      }
     }
-
   }
-
-  phrase key="Discuss" {
-    definition "Debate \\De*bate\"\\, n. bat, fr. d['e]battre. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A fight or fighting; contest; strife." {
+      
+      example sentence="On the day of the Trinity next ensuing was a great debate . . . and in that murder there were slain . . . fourscore." {
+        citation source="R. of Gloucester."
+      }
+      
+      example sentence="""
+But question fierce and proud reply
+ Gave signal soon of dire debate.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="Contention in words or arguments; discussion for the purpose of elucidating truth or influencing action; strife in argument; controversy; as, the debates in Parliament or in Congress." {
+      
+      example sentence="Heard, noted, answer’d, as in full debate." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Subject of discussion." {
+      
+      example sentence="Statutes and edicts concerning this debate." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Debate" {
-    definition "A fight or fighting; contest; strife. On the day of the Trinity next ensuing was a great debate . . . and in that murder there were slain . . . fourscore. --R. of Gloucester. But question fierce and proud reply Gave signal soon of dire debate. --Sir W. Scott"
-  }
-
 }

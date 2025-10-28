@@ -1,17 +1,48 @@
 dictionary-entry headword="Teach" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Teach , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Taught"
+  
+  etymology "[OE. techen, imp. taughte, tahte, AS. tǣcean, imp. tǣhte, to show, teach, akin to tācn token. See Token.]"
+  pronunciation respelling="(tēch)" language="en" script="Latn"
+  pronunciation respelling="(ta̤t)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To impart the knowledge of; to give intelligence concerning; to impart, as knowledge before unknown, or rules for practice; to inculcate as true or important; to exhibit impressively; as, to teach arithmetic, dancing, music, or the like; to teach morals." {
+      
+      example sentence="If some men teach wicked things, it must be that others should practice them." {
+        citation source="South."
+      }
     }
-
+    
+    sense definition="To direct, as an instructor; to manage, as a preceptor; to guide the studies of; to instruct; to inform; to conduct through a course of studies; as, to teach a child or a class." {
+      
+      example sentence="The village master taught his little school." {
+        citation source="Goldsmith."
+      }
+    }
+    
+    sense definition="To accustom; to guide; to show; to admonish." {
+      
+      example sentence="I shall myself to herbs teach you." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="They have taught their tongue to speak lies." {
+        citation source="Jer. ix. 5."
+      }
+    }
   }
-
-  phrase key="Teaching" {
-    definition "] cn token. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To give instruction; to follow the business, or to perform the duties, of a preceptor." {
+      
+      example sentence="And gladly would he learn, and gladly teach." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="The priests thereof teach for hire." {
+        citation source="Micah iii. 11."
+      }
+    }
   }
-
-  phrase key="Token" {
-    definition "To impart the knowledge of; to give intelligence concerning; to impart, as knowledge before unknown, or rules for practice; to inculcate as true or important; to exhibit impressively; as, to teach arithmetic, dancing, music, or the like; to teach morals. If some men teach wicked things, it must be that others should practice them. --South"
-  }
-
 }

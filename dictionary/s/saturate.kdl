@@ -1,19 +1,43 @@
 dictionary-entry headword="Saturate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sat\"u*rate" region="General American"
-
-  etymology "imp. & p. p. {Saturated}; p. pr. & vb. n. {Saturating}."
-
-  part-of-speech pos="noun" {
-    sense definition="To cause to become completely penetrated, impregnated, or soaked; to fill fully; to sate. Innumerable flocks and herds covered that vast expanse of emerald meadow saturated with the moisture of the Atlantic. --Macaulay. Fill and saturate each kind With good according to its mind. --Emerson" {
+  
+  etymology "[L. saturatus, p. p. of saturare to saturate, fr. satur full of food, sated. See Satire.]"
+  pronunciation respelling="Sat′u-rate" language="en" script="Latn"
+  pronunciation respelling="Sat′u-rate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause to become completely penetrated, impregnated, or soaked; to fill fully; to sate." {
+      
+      example sentence="Innumerable flocks and herds covered that vast expanse of emerald meadow saturated with the moisture of the Atlantic." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="""
+Fill and saturate each kind
+ With good according to its mind.
+""" {
+        citation source="Emerson."
+      }
     }
-
-  }
-
-  part-of-speech pos="pronoun" {
-    sense definition="To satisfy the affinity of; to cause to become inert by chemical combination with all that it can hold; as, to saturate phosphorus with chlorine. Saturate \\Sat\"u*rate\\, p. a. [L. saturatus, p. p.] Filled to repletion; saturated; soaked. Dries his feathers saturate with dew. --Cowper. The sand beneath our feet is saturate With blood of martyrs. --Longfellow" {
-      label type="domain" value="Chemistry"
+    
+    sense definition="To satisfy the affinity of; to cause to become inert by chemical combination with all that it can hold; as, to saturate phosphorus with chlorine." {
     }
-
   }
-
+  
+  part-of-speech pos="participial adjective" {
+    
+    sense definition="Filled to repletion; saturated; soaked." {
+      
+      example sentence="Dries his feathers saturate with dew." {
+        citation source="Cowper."
+      }
+      
+      example sentence="""
+The sand beneath our feet is saturate
+ With blood of martyrs.
+""" {
+        citation source="Longfellow."
+      }
+    }
+  }
 }

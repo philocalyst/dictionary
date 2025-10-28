@@ -1,15 +1,34 @@
 dictionary-entry headword="Pend" language="en" script="Latn" is-multiword-expression=false {
-  etymology "India"
-
+  
+  etymology "[L. pendere.]"
+  pronunciation respelling="(pĕnd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pend , n. Oil cake; penock. Pend \\Pend\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pended"
+    
+    sense definition="Oil cake; penock." {
     }
-
   }
-
-  phrase key="Pending" {
-    definition "To hang; to depend. [R.] Pending upon certain powerful motions. --I. Taylor"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To hang; to depend." {
+      
+      example sentence="Pending upon certain powerful motions." {
+        citation source="I. Taylor."
+      }
+    }
+    
+    sense definition="To be undecided, or in process of adjustment." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pen; to confine." {
+      
+      example sentence="ended within the limits . . . of Greece." {
+        citation source="Udall."
+      }
+    }
+  }
 }

@@ -1,14 +1,25 @@
 dictionary-entry headword="Cleanse" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Cleansed}; p. pr. & vb. n. {Cleansing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Cleanse , v. t. [AS. cl[=ae]nsian, fr. cl[=ae]ne clean. See" {
+  
+  etymology "[AS. clǣnsian, fr. clǣne clean. See Clean.]"
+  pronunciation respelling="(klĕnz)" language="en" script="Latn"
+  pronunciation respelling="(klĕnzd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To render clean; to free from filth, pollution, infection, guilt, etc.; to clean." {
+      
+      example sentence="If we walk in the light . . . the blood of Jesus Christ his son cleanseth us from all sin." {
+        citation source="1 John i. 7."
+      }
+      
+      example sentence="""
+Can’st thou not minister to a mind diseased,
+ And with some sweet oblivious antidote
+ Cleanse the suffed bosom of that perilous stuff
+ Which weighs upon the heart?
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Clean" {
-    definition "] To render clean; to free from fith, pollution, infection, guilt, etc.; to clean. If we walk in the light . . . the blood of Jesus Christ his son cleanseth us from all sin. --1 John i. 7. Can'st thou not minister to a mind diseased, And with some sweet oblivious antidote Cleanse the suffed bosom of that perilous stuff Which weighs upon the heart? --Shak"
-  }
-
 }

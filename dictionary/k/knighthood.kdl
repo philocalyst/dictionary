@@ -1,20 +1,25 @@
 dictionary-entry headword="Knighthood" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Knight\"hood" region="General American"
-
-  etymology "Knight + hood: cf. AS. chihth[=a"
-
-  part-of-speech pos="adjective" {
-    sense definition="The character, dignity, or condition of a knight, or of knights as a class; hence, chivalry. --Shak. If you needs must write, write C[ae]sar's praise; You 'll gain at least a knighthood, or the bays. --Pope" {
-      example "O shame to knighthood."
-    }
-
-  }
-
+  
+  etymology "[Knight + hood: cf. AS. chihthād youth.]"
+  pronunciation respelling="Knight′hood" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The whole body of knights. The knighthood nowadays are nothing like the knighthood of old time. --Chapman. Note: --Brande & C" {
-      example "When the order of knighthood was conferred with full solemnity in the leisure of a court or court or city, imposing preliminary ceremonies were required of the candidate. He prepared himself by prayer and fasting, watched his arms at night in a chapel, and was then admitted with the performance of religious rites. Knighthood was conferred by the accolade, which, from the derivation of the name, would appear to have been originally an embrace; but afterward consisted, as it still does, in a blow of the flat of a sword on the back of the kneeling candidate."
+    
+    sense definition="The character, dignity, or condition of a knight, or of knights as a class; hence, chivalry." {
+      
+      example sentence="""
+If you needs must write, write Caesar’s praise;
+ You 'll gain at least a knighthood, or the bays.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="The whole body of knights." {
+      
+      example sentence="The knighthood nowadays are nothing like the knighthood of old time." {
+        citation source="Chapman."
+      }
+    }
   }
-
 }

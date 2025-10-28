@@ -1,25 +1,30 @@
-dictionary-entry headword="Background" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Back\"ground`" region="General American"
-
-  etymology "Back, a. + ground."
-
+dictionary-entry headword="background" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Back, a. + ground.]"
+  pronunciation respelling="back′groundˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Ground in the rear or behind, or in the distance, as opposed to the foreground, or the ground in front" {
+    
+    sense definition="Ground in the rear or behind, or in the distance, as opposed to the foreground, or the ground in front." {
     }
-
+    
+    sense definition="The space which is behind and subordinate to a portrait or group of figures." {
+    }
+    
+    sense definition="Anything behind, serving as a foil; as, the statue had a background of red hangings." {
+    }
+    
+    sense definition="A place in obscurity or retirement, or out of sight." {
+      
+      example sentence="I fancy there was a background of grinding and waiting before Miss Torry could produce this highly finished . . . performance." {
+        citation source="Mrs. Alexander."
+      }
+      
+      example sentence="A husband somewhere in the background." {
+        citation source="Thackeray."
+      }
+      
+      label type="domain" value="Journalism"
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The space which is behind and subordinate to a portrait or group of figures. Note: The distance in a picture is usually divided into foreground, middle distance, and background. --Fairholt" {
-      label type="domain" value="Paint"
-    }
-
-    sense definition="Anything behind, serving as a foil; as, the statue had a background of red hangings" {
-    }
-
-    sense definition="A place in obscurity or retirement, or out of sight. I fancy there was a background of grinding and waiting before Miss Torry could produce this highly finished . . . performance. --Mrs. Alexander. A husband somewhere in the background. --Thackeray" {
-    }
-
-  }
-
 }

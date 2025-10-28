@@ -1,14 +1,35 @@
 dictionary-entry headword="Spectacle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Spec\"ta*cle" region="General American"
-
+  
+  etymology "[F., fr. L. spectaculum, fr. spectare to look at, to behold, v. intens. fr. specere. See Spy.]"
+  pronunciation respelling="Spec′ta-cle" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Spectacle , n. [F., fr. L. spectaculum, fr. spectare to look at, to behold, v. intens. fr. specere. See" {
+    
+    sense definition="Something exhibited to view; usually, something presented to view as extraordinary, or as unusual and worthy of special notice; a remarkable or noteworthy sight; a show; a pageant; a gazingstock." {
+      
+      example sentence="O, piteous spectacle? O, bloody times!" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A spy-glass; a looking-glass." {
+      
+      example sentence="""
+Poverty a spectacle is, as thinketh me,
+ Through which he may his very friends see.
+""" {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="An optical instrument consisting of two lenses set in a light frame, and worn to assist sight, to obviate some defect in the organs of vision, or to shield the eyes from bright light." {
+    }
+    
+    sense definition="Fig.: An aid to the intellectual sight." {
+      
+      example sentence="Shakespeare . . . needed not the spectacles of books to read nature." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Spy" {
-    definition "Something exhibited to view; usually, something presented to view as extraordinary, or as unusual and worthy of special notice; a remarkable or noteworthy sight; a show; a pageant; a gazingstock. O, piteous spectacle? O, bloody times! --Shak"
-  }
-
 }

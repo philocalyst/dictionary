@@ -1,15 +1,33 @@
 dictionary-entry headword="Dialogue" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di\"a*logue" region="General American"
-
-  etymology "OE. dialogue, L. dialogus, fr. Gr. ?, fr. ? to converse, dia` through + ? to speak: cf. F. dialogue. See {Legend}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A conversation between two or more persons; particularly, a formal conservation in theatrical performances or in scholastic exercises" {
+  
+  etymology "[OE. dialogue, L. dialogus, fr. Gr. �, fr. � to converse, διά through + � to speak: cf. F. dialogue. See Legend.]"
+  pronunciation respelling="(?; 115)" language="en" script="Latn"
+  pronunciation respelling="Di′a-logue " language="en" script="Latn"
+  pronunciation respelling="Di′a-logue" language="en" script="Latn"
+  pronunciation respelling="Di′a-logue" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A conversation between two or more persons; particularly, a formal conservation in theatrical performances or in scholastic exercises." {
     }
-
-    sense definition="A written composition in which two or more persons are represented as conversing or reasoning on some topic; as, the Dialogues of Plato. Dialogue \\Di\"a*logue\\, v. i. [Cf. F. dialoguer.] To take part in a dialogue; to dialogize. [R.] --Shak. Dialogue \\Di\"a*logue\\, v. t. To express as in dialogue. [R.] And dialogued for him what he would say. --Shak" {
+    
+    sense definition="A written composition in which two or more persons are represented as conversing or reasoning on some topic; as, the Dialogues of Plato." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take part in a dialogue; to dialogize." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To express as in dialogue." {
+      
+      example sentence="And dialogued for him what he would say." {
+        citation source="Shak."
+      }
+    }
+  }
 }

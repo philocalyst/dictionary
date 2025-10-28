@@ -1,38 +1,49 @@
 dictionary-entry headword="Barren" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bar\"ren" region="General American"
-
-  etymology "OE. barein, OF. brehaing, fem. brehaigne, baraigne, F. br['e"
-
+  
+  etymology "[OE. barein, OF. brehaing, fem. brehaigne, baraigne, F. bréhaigne; of uncertain origin; cf. Arm. brékhañ, markhañ, sterile; LL. brana a sterile mare, principally in Aquitanian and Spanish documents; Bisc. barau, baru, fasting.]"
+  pronunciation respelling="(băr′ren)" language="en" script="Latn"
+  pronunciation respelling="Bar′ren " language="en" script="Latn"
+  pronunciation respelling="Bar′ren" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Incapable of producing offspring; producing no young; sterile; – said of women and female animals." {
+      
+      example sentence="She was barren of children." {
+        citation source="Bp. Hall."
+      }
+    }
+    
+    sense definition="Not producing vegetation, or useful vegetation; sterile." {
+    }
+    
+    sense definition="Unproductive; fruitless; unprofitable; empty." {
+      
+      example sentence="Brilliant but barren reveries." {
+        citation source="Prescott."
+      }
+      
+      example sentence="Some schemes will appear barren of hints and matter." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Mentally dull; stupid." {
+      
+      label type="domain" value="Geog."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Incapable of producing offspring; producing no young; sterile; -- said of women and female animals. She was barren of children. --Bp. Hall" {
+    
+    sense definition="A tract of barren land." {
     }
-
-    sense definition="Not producing vegetation, or useful vegetation; ?rile. --Macaulay" {
-      example "Barren mountain tracts."
+    
+    sense definition="Elevated lands or plains on which grow small trees, but not timber; as, pine barrens; oak barrens. They are not necessarily sterile, and are often fertile." {
     }
-
-    sense definition="Unproductive; fruitless; unprofitable; empty. Brilliant but barren reveries. --Prescott. Some schemes will appear barren of hints and matter. --Swift" {
-    }
-
-    sense definition="Mentally dull; stupid. --Shak" {
-    }
-
   }
-
-  phrase key="Barren flower" {
-    definition "a flower which has only stamens without a pistil, or which as neither stamens nor pistils"
-  }
-
-  phrase key="Barren Grounds" {
-    definition "a vast tract in British America northward of the forest regions"
-  }
-
-  phrase key="Barren Ground bear" {
-    definition "a peculiar bear, inhabiting the Barren Grounds, now believed to be a variety of the brown bear of Europe"
-  }
-
-  phrase key="Barren Ground caribou" {
-    definition "A tract of barren land"
-  }
-
 }

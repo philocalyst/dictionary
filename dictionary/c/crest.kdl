@@ -1,48 +1,105 @@
 dictionary-entry headword="Crest" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A tuft, or other excrescence or natural ornament, growing on an animal's head; the comb of a cock; the swelling on the head of a serpent; the lengthened feathers of the crown or nape of bird, etc. --Darwin. [Attack] his rising crest, and drive the serpent back. --C. Pitt" {
+  
+  etymology "[OF. creste, F. crête, L. crista.]"
+  pronunciation respelling="(krĕst)" language="en" script="Latn"
+  pronunciation respelling="(krĕst)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tuft, or other excrescence or natural ornament, growing on an animal’s head; the comb of a cock; the swelling on the head of a serpent; the lengthened feathers of the crown or nape of bird, etc." {
+      
+      example sentence="[Attack] his rising crest, and drive the serpent back." {
+        citation source="C. Pitt."
+      }
     }
-
-    sense definition="The plume of feathers, or other decoration, worn on a helmet; the distinctive ornament of a helmet, indicating the rank of the wearer; hence, also, the helmet. Stooping low his lofty crest. --Sir W. Scott. And on his head there stood upright A crest, in token of a knight. --Gower" {
+    
+    sense definition="The plume of feathers, or other decoration, worn on a helmet; the distinctive ornament of a helmet, indicating the rank of the wearer; hence, also, the helmet." {
+      
+      example sentence="Stooping low his lofty crest." {
+        citation source="Sir W. Scott."
+      }
+      
+      example sentence="""
+And on his head there stood upright
+ A crest, in token of a knight.
+""" {
+        citation source="Gower."
+      }
     }
-
-    sense definition="A bearing worn, not upon the shield, but usually above it, or separately as an ornament for plate, liveries, and the like. It is a relic of the ancient cognizance. See , 4" {
-      label type="domain" value="Heraldry"
-      cross-reference type="related term" target="Cognizance"
+    
+    sense definition="A bearing worn, not upon the shield, but usually above it, or separately as an ornament for plate, liveries, and the like. It is a relic of the ancient cognizance. See Cognizance, 4." {
     }
-
-    sense definition="The upper curve of a horse's neck. Throwing the base thong from his bending crest. --Shak" {
+    
+    sense definition="The upper curve of a horse's neck." {
+      
+      example sentence="Throwing the base thong from his bending crest." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The ridge or top of a wave. Like wave with crest of sparkling foam. --Sir W. Scott" {
+    
+    sense definition="The ridge or top of a wave." {
+      
+      example sentence="Like wave with crest of sparkling foam." {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="The summit of a hill or mountain ridge" {
+    
+    sense definition="The summit of a hill or mountain ridge." {
     }
-
-    sense definition="The helm or head, as typical of a high spirit; pride; courage. Now the time is come That France must vail her lofty plumed crest. --Shak" {
+    
+    sense definition="The helm or head, as typical of a high spirit; pride; courage." {
+      
+      example sentence="""
+Now the time is come
+ That France must vail her lofty plumed crest.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The ornamental finishing which surmounts the ridge of a roof, canopy, etc. The finials of gables and pinnacles are sometimes called crests. --Parker" {
-      label type="domain" value="Arch"
+    
+    sense definition="The ornamental finishing which surmounts the ridge of a roof, canopy, etc." {
+      
+      example sentence="The finials of gables and pinnacles are sometimes called crests." {
+        citation source="Parker."
+      }
     }
-
-    sense definition="The top line of a slope or embankment" {
-      label type="domain" value="Engin"
+    
+    sense definition="The top line of a slope or embankment." {
+      
+      label type="domain" value="Fort."
     }
-
   }
-
-  phrase key="Crest tile" {
-    definition "a tile made to cover the ridge of a roof, fitting upon it like a saddle"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish with, or surmount as, a crest; to serve as a crest for." {
+      
+      example sentence="""
+His legs bestrid the ocean, his reared arm
+ Crested the world.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Mid groves of clouds that crest the mountain's brow." {
+        citation source="Wordsworth."
+      }
+    }
+    
+    sense definition="To mark with lines or streaks, like, or regarded as like, waving plumes." {
+      
+      example sentence="""
+Like as the shining sky in summer's night, . . . 
+ Is crested with lines of fiery light.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Interior crest" {
-    definition "the highest line of the parapet. Crest \\Crest\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form a crest." {
+    }
   }
-
-  phrase key="Cresting" {
-    definition "To furnish with, or surmount as, a crest; to serve as a crest for. Crest \\Crest\\ (krst), v. i. To form a crest"
-  }
-
 }

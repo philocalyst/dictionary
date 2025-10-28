@@ -1,12 +1,25 @@
 dictionary-entry headword="Comfit" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"fit" region="General American"
-
-  etymology "F. confit, prop. a p. p., fr. confire to preserve, pickle, fr. L. conficere to prepare; con- + facere to make. See {Fact}, and cf. {Confect}."
-
+  
+  etymology "[F. confit, prop. a p. p., fr. confire to preserve, pickle, fr. L. conficere to prepare; con- + facere to make. See Fact, and cf. Confect.]"
+  pronunciation respelling="Com′fit" language="en" script="Latn"
+  pronunciation respelling="Com′fit" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Comfit , n. A dry sweetmeat; any kind of fruit, root, or seed preserved with sugar and dried; a confection. Comfit \\Com\"fit\\, v. t. To preserve dry with sugar. The fruit which does so quickly waste, . . . Thou comfitest in sweets to make it last. --Cowley" {
+    
+    sense definition="A dry sweetmeat; any kind of fruit, root, or seed preserved with sugar and dried; a confection." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To preserve dry with sugar." {
+      
+      example sentence="""
+The fruit which does so quickly waste, . . . 
+ Thou comfitest in sweets to make it last.
+""" {
+        citation source="Cowley."
+      }
+    }
+  }
 }

@@ -1,26 +1,33 @@
 dictionary-entry headword="Parliament" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Par\"lia*ment" region="General American"
-
+  
+  etymology "[OE. parlement, F. parlement, fr. parler to speak; cf. LL. parlamentum, parliamentum. See Parley.]"
+  pronunciation respelling="Par′lia-ment" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Parliament , n. [OE. parlement, F. parlement, fr. parler to speak; cf. LL. parlamentum, parliamentum. See" {
+    
+    sense definition="A parleying; a discussion; a conference." {
+      
+      example sentence="But first they held their parliament." {
+        citation source="Rom. of R."
+      }
     }
-
+    
+    sense definition="A formal conference on public affairs; a general council;" {
+    }
+    
+    sense definition="an assembly of representatives of a nation or people having authority to make laws." {
+      
+      example sentence="They made request that it might be lawful for them to summon a parliament of Gauls." {
+        citation source="Golding."
+      }
+    }
+    
+    sense definition="The assembly of the three estates of the United Kingdom of Great Britain and Ireland, viz., the lords spiritual, lords temporal, and the representatives of the commons, sitting in the House of Lords and the House of Commons, constituting the legislature, when summoned by the royal authority to consult on the affairs of the nation, and to enact and repeal laws." {
+    }
+    
+    sense definition="In France, before the Revolution of 1789, one of the several principal judicial courts." {
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Parley" {
-    definition "A parleying; a discussion; a conference. But first they held their parliament. --Rom. of R"
-  }
-
-  phrase key="Parliament heel" {
-    definition "the inclination of a ship when made to careen by shifting her cargo or ballast"
-  }
-
-  phrase key="Parliament hinge" {
-    definition "a hinge with so great a projection from the wall or frame as to allow a door or shutter to swing back flat against the wall"
-  }
-
-  phrase key="Long Parliament" {
-    definition "See under , and"
-  }
-
 }

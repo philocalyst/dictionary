@@ -1,29 +1,60 @@
 dictionary-entry headword="Mellow" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mel\"low" region="General American"
-
-  etymology "Compar. {Mellower}; superl. {Mellowest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Soft or tender by reason of ripeness; having a tender pulp; as, a mellow apple" {
+  
+  etymology "[OE. melwe; cf. AS. mearu soft, D. murw, Prov. G. mollig soft, D. malsch, and E. meal flour.]"
+  pronunciation respelling="Mel′low" language="en" script="Latn"
+  pronunciation respelling="Mel′low" language="en" script="Latn"
+  pronunciation respelling="Mel′low" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Soft or tender by reason of ripeness; having a tender pulp; as, a mellow apple." {
     }
-
-    sense definition="Hence: Easily worked or penetrated; not hard or rigid; as, a mellow soil. --Drayton (b) Not coarse, rough, or harsh; subdued; soft; rich; delicate; -- said of sound, color, flavor, style, etc. --Wordsworth. --Thomson. The tender flush whose mellow stain imbues Heaven with all freaks of light. --Percival" {
-      example "Mellow glebe."
-      example "The mellow horn."
-      example "The mellow-tasted Burgundy."
+    
+    sense definition="Easily worked or penetrated; not hard or rigid; as, a mellow soil." {
     }
-
-    sense definition="Well matured; softened by years; genial; jovial. May health return to mellow age. --Wordsworth. As merry and mellow an old bachelor as ever followed a hound. --W. Irving" {
+    
+    sense definition="Not coarse, rough, or harsh; subdued; soft; rich; delicate; – said of sound, color, flavor, style, etc." {
+      
+      example sentence="""
+The tender flush whose mellow stain imbues
+ Heaven with all freaks of light.
+""" {
+        citation source="Percival."
+      }
     }
-
+    
+    sense definition="Well matured; softened by years; genial; jovial." {
+      
+      example sentence="May health return to mellow age." {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="As merry and mellow an old bachelor as ever followed a hound." {
+        citation source="W. Irving."
+      }
+    }
+    
+    sense definition="Warmed by liquor; slightly intoxicated." {
+    }
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Warmed by liquor; slightly intoxicated. --Addison. Mellow \\Mel\"low\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To make mellow. --Shak. If the Weather prove frosty to mellow it [the ground], they do not plow it again till April. --Mortimer. The fervor of early feeling is tempered and mellowed by the ripeness of age. --J. C. Shairp" {
-      cross-reference type="related term" target="Mellowed"
-      cross-reference type="related term" target="Mellowing"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make mellow." {
+      
+      example sentence="If the Weather prove frosty to mellow it [the ground], they do not plow it again till April." {
+        citation source="Mortimer."
+      }
+      
+      example sentence="The fervor of early feeling is tempered and mellowed by the ripeness of age." {
+        citation source="J. C. Shairp."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become mellow; as, ripe fruit soon mellows." {
+    }
+  }
 }

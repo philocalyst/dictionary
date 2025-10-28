@@ -1,26 +1,34 @@
 dictionary-entry headword="Conquest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con\"quest" region="General American"
-
-  etymology "OF. conquest, conqueste, F. conqu[^e"
-
+  
+  etymology "[OF. conquest, conqueste, F. conquête, LL. conquistum, conquista, prop. p. p. from L. conquirere. See Conquer.]"
+  pronunciation respelling="Con′quest" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act or process of conquering, or acquiring by force; the act of overcoming or subduing opposition by force, whether physical or moral; subjection; subjugation; victory. In joys of conquest he resigns his breath. --Addison. Three years sufficed for the conquest of the country. --Prescott" {
+    
+    sense definition="The act or process of conquering, or acquiring by force; the act of overcoming or subduing opposition by force, whether physical or moral; subjection; subjugation; victory." {
+      
+      example sentence="In joys of conquest he resigns his breath." {
+        citation source="Addison."
+      }
+      
+      example sentence="Three years sufficed for the conquest of the country." {
+        citation source="Prescott."
+      }
     }
-
-    sense definition="That which is conquered; possession gained by force, physical or moral. Wherefore rejoice? What conquest brings he home? --Shak" {
+    
+    sense definition="That which is conquered; possession gained by force, physical or moral." {
+      
+      example sentence="Wherefore rejoice? What conquest brings he home?" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The acquiring of property by other means than by inheritance; acquisition. --Blackstone" {
-      label type="domain" value="Feudal Law"
+    
+    sense definition="The acquiring of property by other means than by inheritance; acquisition." {
     }
-
-    sense definition="The act of gaining or regaining by successful struggle; as, the conquest of liberty or peace" {
+    
+    sense definition="The act of gaining or regaining by successful struggle; as, the conquest of liberty or peace." {
+      
+      label type="domain" value="Eng. Hist."
     }
-
   }
-
-  phrase key="The Conquest" {
-    definition "the subjugation of England by William of Normandy in 1066"
-  }
-
 }

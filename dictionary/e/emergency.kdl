@@ -1,15 +1,30 @@
 dictionary-entry headword="Emergency" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*mer\"gen*cy" region="General American"
-
+  
+  etymology "[See Emergence.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="E-mer′gen-cy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Emergency , n.; pl. . [See" {
-      cross-reference type="related term" target="Emergencies"
+    
+    sense definition="Sudden or unexpected appearance; an unforeseen occurrence; a sudden occasion." {
+      
+      example sentence="Most our rarities have been found out by casual emergency." {
+        citation source="Glanvill."
+      }
     }
-
+    
+    sense definition="An unforeseen occurrence or combination of circumstances which calls for immediate action or remedy; pressing necessity; exigency." {
+      
+      example sentence="""
+To whom she might her doubts propose,
+ On all emergencies that rose.
+""" {
+        citation source="Swift."
+      }
+      
+      example sentence="A safe counselor in most difficult emergencies." {
+        citation source="Brougham."
+      }
+    }
   }
-
-  phrase key="Emergence" {
-    definition "Sudden or unexpected appearance; an unforeseen occurrence; a sudden occasion. Most our rarities have been found out by casual emergency. --Glanvill"
-  }
-
 }

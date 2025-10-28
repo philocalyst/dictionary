@@ -1,30 +1,47 @@
 dictionary-entry headword="Torpedo" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tor*pe\"do" region="General American"
-
-  etymology "Cant"
-
+  
+  etymology "[L. torpedo, -inis, from torpere to be stiff, numb, or torpid. See Torpid.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Tor-pe′do" language="en" script="Latn"
+  pronunciation respelling="Tor-pe′do" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) Any one of numerous species of elasmobranch fishes belonging to and allied genera. They are related to the rays, but have the power of giving electrical shocks. Called also , and" {
-      cross-reference type="related term" target="Torpedo"
-      cross-reference type="related term" target="crampfish"
+    
+    sense definition="Any one of numerous species of elasmobranch fishes belonging to Torpedo and allied genera. They are related to the rays, but have the power of giving electrical shocks. Called also crampfish, and numbfish. See Electrical fish, under Electrical." {
     }
-
+    
+    sense definition="An engine or machine for destroying ships by blowing them up; a mine{4}." {
+    }
+    
+    sense definition="A quantity of explosives anchored in a channel, beneath the water, or set adrift in a current, and so designed that they will explode when touched or approached by a vessel, or when an electric circuit is closed by an operator on shore; now called marine mine." {
+      
+      example sentence="Damn the torpedoes – full speed ahead!" {
+        citation source="Adm. David Glasgow Farragut (At the battle of Mobile Bay, 1864)."
+      }
+    }
+    
+    sense definition="A kind of small submarine boat carrying an explosive charge, and projected from a ship against another ship at a distance, or made self-propelling, and otherwise automatic in its action against a distant ship." {
+    }
+    
+    sense definition="A kind of shell or cartridge buried in earth, to be exploded by electricity or by stepping on it; now called land mine." {
+    }
+    
+    sense definition="A kind of detonating cartridge or shell placed on a rail, and exploded when crushed under the locomotive wheels, – used as an alarm signal." {
+    }
+    
+    sense definition="An explosive cartridge or shell lowered or dropped into a bored oil well, and there exploded, to clear the well of obstructions or to open communication with a source of supply of oil." {
+    }
+    
+    sense definition="A kind of firework in the form of a small ball, or pellet, which explodes when thrown upon a hard object." {
+    }
+    
+    sense definition="An automobile with a torpedo body." {
+    }
   }
-
-  phrase key="numbfish" {
-    definition "An engine or machine for destroying ships by blowing them up. Specifically: A quantity of explosives anchored in a channel, beneath the water, or set adrift in a current, and so arranged that they will be exploded when touched by a vessel, or when an electric circuit is closed by an operator on shore. (b) A kind of small submarine boat carrying an explosive charge, and projected from a ship against another ship at a distance, or made self-propelling, and otherwise automatic in its action against a distant ship"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="to destroy by, or subject to the action of, a torpedo." {
+    }
   }
-
-  phrase key="Fish torpedo" {
-    definition "a spindle-shaped, or fish-shaped, self-propelling submarine torpedo"
-  }
-
-  phrase key="Spar torpedo" {
-    definition "a canister or other vessel containing an explosive charge, and attached to the end of a long spar which projects from a ship or boat and is thrust against an enemy's ship, exploding the torpedo"
-  }
-
-  phrase key="Torpedo boat" {
-    definition "a vessel adapted for carrying, launching, operating, or otherwise making use of, torpedoes against an enemy's ship. Torpedo \\Tor*pe\"do\\, v. t. to destroy by, or subject to the action of, a torpedo. --London Spectator"
-  }
-
 }

@@ -1,18 +1,38 @@
 dictionary-entry headword="Detect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*tect\"" region="General American"
-
+  
+  etymology "[L. detectus, p. p. of detegere to uncover, detect; de + tegere to cover. See Tegument.]"
+  pronunciation respelling="(dē̍-tĕkt′)" language="en" script="Latn"
+  pronunciation respelling="(dē̍-tĕkt′)" language="en" script="Latn"
+  pronunciation respelling="De-tect′ " language="en" script="Latn"
+  pronunciation respelling="De-tect′ " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Detect (d*t[e^]kt\"), a. [L. detectus, p. p. of detegere to uncover, detect; de + tegere to cover. See" {
+    
+    sense definition="Detected." {
     }
-
   }
-
-  phrase key="Tegument" {
-    definition "] Detected. --Fabyan. Detect \\De*tect\"\\ (d[-e]*t[e^]kt\"), v. t. [imp. & p. p"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To uncover; to discover; to find out; to bring to light; as, to detect a crime or a criminal; to detect a mistake in an account." {
+      
+      example sentence="Plain good intention . . . is as easily discovered at the first view, as fraud is surely detected at last." {
+        citation source="Burke."
+      }
+      
+      example sentence="""
+Like following life through creatures you dissect,
+ You lose it in the moment you detect.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To inform against; to accuse." {
+      
+      example sentence="He was untruly judged to have preached such articles as he was detected of." {
+        citation source="Sir T. More."
+      }
+    }
   }
-
-  phrase key="Detected" {
-    definition "To uncover; to discover; to find out; to bring to light; as, to detect a crime or a criminal; to detect a mistake in an account. Plain good intention . . . is as easily discovered at the first view, as fraud is surely detected at last. --Burke. Like following life through creatures you dissect, You lose it in the moment you detect. --Pope"
-  }
-
 }

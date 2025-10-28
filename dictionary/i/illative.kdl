@@ -1,20 +1,22 @@
 dictionary-entry headword="Illative" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Il\"la*tive" region="General American"
-
-  etymology "L. illativus: cf. F. illatif."
-
+  
+  etymology "[L. illativus: cf. F. illatif.]"
+  pronunciation respelling="Il′la-tive" language="en" script="Latn"
+  pronunciation respelling="Il′la-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Illative , a. Relating to, dependent on, or denoting, illation; inferential; conclusive; as, an illative consequence or proposition; an illative word, as then, therefore, etc" {
+    
+    sense definition="Relating to, dependent on, or denoting, illation; inferential; conclusive; as, an illative consequence or proposition; an illative word, as then, therefore, etc." {
+      
+      label type="domain" value="Logic"
+      
+      label type="domain" value="Metaph."
     }
-
   }
-
-  phrase key="Illative conversion" {
-    definition "a converse or reverse statement of a proposition which in that form must be true because the original proposition is true"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An illative particle, as for, because." {
+    }
   }
-
-  phrase key="Illative sense" {
-    definition "the faculty of the mind by which it apprehends the conditions and determines upon the correctness of inferences. Illative \\Il\"la*tive\\, n. An illative particle, as for, because"
-  }
-
 }

@@ -1,25 +1,36 @@
 dictionary-entry headword="Contemplation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con`tem*pla\"tion" region="General American"
-
-  etymology "F. contemplation, L. contemplatio."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of the mind in considering with attention; continued attention of the mind to a particular subject; meditation; musing; study. In contemplation of created things, By steps we may ascend to God. --Milton. Contemplation is keeping the idea which is brought into the mind for some time actually in view. --Locke" {
-    }
-
-  }
-
+  
+  etymology "[F. contemplation, L. contemplatio.]"
+  pronunciation respelling="Conˊtem-pla′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Holy meditation. [Obs.] To live in prayer and contemplation. --Shak" {
+    
+    sense definition="The act of the mind in considering with attention; continued attention of the mind to a particular subject; meditation; musing; study." {
+      
+      example sentence="""
+In contemplation of created things,
+ By steps we may ascend to God.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Contemplation is keeping the idea which is brought into the mind for some time actually in view." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="The act of looking forward to an event as about to happen; expectation; the act of intending or purposing. In contemplation of returning at an early date, he left. --Reid" {
+    
+    sense definition="Holy meditation." {
+      
+      example sentence="To live in prayer and contemplation." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The act of looking forward to an event as about to happen; expectation; the act of intending or purposing." {
+      
+      example sentence="In contemplation of returning at an early date, he left." {
+        citation source="Reid."
+      }
+    }
   }
-
-  phrase key="To have in contemplation" {
-    definition "to inted or purpose, or to have under consideration"
-  }
-
 }

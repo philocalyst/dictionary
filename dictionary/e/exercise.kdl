@@ -1,35 +1,126 @@
 dictionary-entry headword="Exercise" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"er*cise" region="General American"
-
-  etymology "F. exercice, L. exercitium, from exercere, exercitum, to drive on, keep, busy, prob. orig., to thrust or drive out of the inclosure; ex out + arcere to shut up, inclose. See {Ark}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of exercising; a setting in action or practicing; employment in the proper mode of activity; exertion; application; use; habitual activity; occupation, in general; practice. exercise of the important function confided by the constitution to the legislature. --Jefferson. O we will walk this world, Yoked in all exercise of noble end. --Tennyson" {
-    }
-
-    sense definition="Bodily exertion for the sake of keeping the organs and functions in a healthy state; hygienic activity; as, to take exercise on horseback. The wise for cure on exercise depend. --Dryden" {
-    }
-
-    sense definition="The performance of an office, a ceremony, or a religious duty. Lewis refused even those of the church of England . . . the public exercise of their religion. --Addison. To draw him from his holy exercise. --Shak" {
-    }
-
-    sense definition="That which gives practice; a trial; a test. Patience is more oft the exercise Of saints, the trial of their fortitude. --Milton" {
-    }
-
-  }
-
+  
+  etymology "[F. exercice, L. exercitium, from exercere, exercitum, to drive on, keep, busy, prob. orig., to thrust or drive out of the inclosure; ex out + arcere to shut up, inclose. See Ark.]"
+  pronunciation respelling="Ex′er-cise" language="en" script="Latn"
+  pronunciation respelling="Ex′er-cise" language="en" script="Latn"
+  pronunciation respelling="Ex′er-cise" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Exertion for the sake of training or improvement whether physical, intellectual, or moral; practice to acquire skill, knowledge, virtue, perfectness, grace, etc. --Spenser. An exercise of the eyes and memory. --Locke" {
-      example "Desire of knightly exercise."
+    
+    sense definition="The act of exercising; a setting in action or practicing; employment in the proper mode of activity; exertion; application; use; habitual activity; occupation, in general; practice." {
+      
+      example sentence="exercise of the important function confided by the constitution to the legislature." {
+        citation source="Jefferson."
+      }
+      
+      example sentence="""
+O we will walk this world,
+ Yoked in all exercise of noble end.
+""" {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="That which is done for the sake of exercising, practicing, training, or promoting skill, health, mental, improvement, moral discipline, etc.; that which is assigned or prescribed for such ends; hence, a disquisition; a lesson; a task; as, military or naval exercises; musical exercises; an exercise in composition. The clumsy exercises of the European tourney. --Prescott. He seems to have taken a degree, and performed public exercises in Cambridge, in 1565. --Brydges" {
+    
+    sense definition="Exertion for the sake of training or improvement whether physical, intellectual, or moral; practice to acquire skill, knowledge, virtue, perfectness, grace, etc." {
+      
+      example sentence="An exercise of the eyes and memory." {
+        citation source="Locke."
+      }
     }
-
+    
+    sense definition="Bodily exertion for the sake of keeping the organs and functions in a healthy state; hygienic activity; as, to take exercise on horseback; to exercise on a treadmill or in a gym." {
+      
+      example sentence="The wise for cure on exercise depend." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="The performance of an office, a ceremony, or a religious duty." {
+      
+      example sentence="Lewis refused even those of the church of England . . . the public exercise of their religion." {
+        citation source="Addison."
+      }
+      
+      example sentence="To draw him from his holy exercise." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="That which is done for the sake of exercising, practicing, training, or promoting skill, health, mental, improvement, moral discipline, etc.; that which is assigned or prescribed for such ends; hence, a disquisition; a lesson; a task; as, military or naval exercises; musical exercises; an exercise in composition; arithmetic exercises." {
+      
+      example sentence="The clumsy exercises of the European tourney." {
+        citation source="Prescott."
+      }
+      
+      example sentence="He seems to have taken a degree, and performed public exercises in Cambridge, in 1565." {
+        citation source="Brydges."
+      }
+    }
+    
+    sense definition="That which gives practice; a trial; a test." {
+      
+      example sentence="""
+Patience is more oft the exercise
+ Of saints, the trial of their fortitude.
+""" {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Exercise bone" {
-    definition "To set in action; to cause to act, move, or make exertion; to give employment to; to put in action habitually or constantly; to school or train; to exert repeatedly; to busy. Herein do I Exercise myself, to have always a conscience void of offence. --Acts xxiv"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set in action; to cause to act, move, or make exertion; to give employment to; to put in action habitually or constantly; to school or train; to exert repeatedly; to busy." {
+      
+      example sentence="Herein do I Exercise myself, to have always a conscience void of offence." {
+        citation source="Acts xxiv. 16."
+      }
+    }
+    
+    sense definition="To exert for the sake of training or improvement; to practice in order to develop; hence, also, to improve by practice; to discipline, and to use or to for the purpose of training; as, to exercise arms; to exercise one’s self in music; to exercise troops." {
+      
+      example sentence="""
+About him exercised heroic games
+ The unarmed youth.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To occupy the attention and effort of; to task; to tax, especially in a painful or vexatious manner; harass; to vex; to worry or make anxious; to affect; to discipline; as, exercised with pain." {
+      
+      example sentence="""
+Where pain of unextinguishable fire
+ Must exercise us without hope of end.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To put in practice; to carry out in action; to perform the duties of; to use; to employ; to practice; as, to exercise authority; to exercise an office." {
+      
+      example sentence="I am the Lord which exercise loving-kindness, judgment, and righteousness in the earth." {
+        citation source="Jer. ix. 24."
+      }
+      
+      example sentence="The people of the land have used oppression and exercised robbery." {
+        citation source="Ezek. xxii. 29."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To exercise one's self, as under military training; to drill; to take exercise; to use action or exertion; to practice gymnastics; as, to exercise for health or amusement." {
+      
+      example sentence="""
+I wear my trusty sword,
+ When I do exercise.
+""" {
+        citation source="Cowper."
+      }
+    }
+  }
 }

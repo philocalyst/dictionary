@@ -1,37 +1,63 @@
 dictionary-entry headword="Dump" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Dumpling}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A car or boat for dumping refuse, etc" {
-    }
-
-    sense definition="A ground or place for dumping ashes, refuse, etc" {
-    }
-
-    sense definition="A pile of ore or rock. Dump \\Dump\\, n. A thick, ill-shapen piece; a clumsy leaden counter used by boys in playing chuck farthing. [Eng.] --Smart. Dump \\Dump\\, n. [Cf. dial. Sw. dumpin melancholy, Dan. dump dull, low, D. dompig damp, G. dumpf damp, dull, gloomy, and E. damp, or rather perh. dump, v. t. Cf. , or , v. t.]" {
-      label type="domain" value="Mining"
-      cross-reference type="related term" target="Damp"
-      cross-reference type="related term" target="Dump"
-    }
-
-    sense definition="A dull, gloomy state of the mind; sadness; melancholy; low spirits; despondency; ill humor; -- now used only in the plural. March slowly on in solemn dump. --Hudibras. Doleful dumps the mind oppress. --Shak. I was musing in the midst of my dumps. --Bunyan. Dump \\Dump\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Dumped"
-    }
-
-  }
-
+  
+  etymology "[See Dumpling.]"
+  pronunciation respelling="(dŭmp)" language="en" script="Latn"
+  pronunciation respelling="(dŭmp)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is dumped" {
+    
+    sense definition="A thick, ill-shapen piece; a clumsy leaden counter used by boys in playing chuck farthing." {
     }
-
   }
-
-  phrase key="Dumping" {
-    definition "To knock heavily; to stump. [Prov. Eng.] --Halliwell"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A dull, gloomy state of the mind; sadness; melancholy; low spirits or a mild depression; despondency; ill humor; – now used only in the plural." {
+      
+      example sentence="March slowly on in solemn dump." {
+        citation source="Hudibras."
+      }
+      
+      example sentence="Doleful dumps the mind oppress." {
+        citation source="Shak."
+      }
+      
+      example sentence="I was musing in the midst of my dumps." {
+        citation source="Bunyan."
+      }
+    }
+    
+    sense definition="Absence of mind; revery." {
+    }
+    
+    sense definition="A melancholy strain or tune in music; any tune." {
+    }
+    
+    sense definition="An old kind of dance." {
+    }
   }
-
-  phrase key="Dumping car" {
-    definition "or , a railway car, or a cart, the body of which can be tilted to empty the contents; -- called also , or"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To knock heavily; to stump." {
+    }
+    
+    sense definition="To put or throw down with more or less of violence; hence, to unload from a cart by tilting it; as, to dump sand, coal, etc." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A car or boat for dumping refuse, etc." {
+    }
+    
+    sense definition="A ground or place for dumping ashes, refuse, etc." {
+    }
+    
+    sense definition="That which is dumped." {
+    }
+    
+    sense definition="A pile of ore or rock." {
+    }
+  }
 }

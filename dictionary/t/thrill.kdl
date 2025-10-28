@@ -1,19 +1,87 @@
 dictionary-entry headword="Thrill" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[See Trill.]"
+  pronunciation respelling="(thrĭl)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Thrill (thrl), n. [See .] A warbling; a trill. Thrill \\Thrill\\, n. [AS. [thorn]yrel an aperture. See , v. t.] A breathing place or hole; a nostril, as of a bird. Thrill \\Thrill\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Trill"
-      cross-reference type="related term" target="Thrill"
-      cross-reference type="related term" target="Thrilled"
+    
+    sense definition="A warbling; a trill." {
     }
-
   }
-
-  phrase key="Thrilling" {
-    definition "] irlen, [thorn]urlen, to pierce; all probably fr. AS. [thorn]yrlian, [thorn]yrelian, Fr. [thorn]yrel pierced; as a noun, a hole, fr. [thorn]urh through; probably akin to D. drillen to drill, to bore. [root]53. See , and cf. to bore"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A breathing place or hole; a nostril, as of a bird." {
+    }
   }
-
-  phrase key="Trill" {
-    definition "To perforate by a pointed instrument; to bore; to transfix; to drill. He pierced through his chafed chest With thrilling point of deadly iron brand. --Spenser"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To perforate by a pointed instrument; to bore; to transfix; to drill." {
+      
+      example sentence="""
+He pierced through his chafed chest
+ With thrilling point of deadly iron brand.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Hence, to affect, as if by something that pierces or pricks; to cause to have a shivering, throbbing, tingling, or exquisite sensation; to pierce; to penetrate." {
+      
+      example sentence="""
+To bathe in flery floods, or to reside
+ In thrilling region of thick-ribbed ice.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Vivid and picturesque turns of expression which thrill the reader with sudden delight." {
+        citation source="M. Arnold."
+      }
+      
+      example sentence="""
+The cruel word her tender heart so thrilled,
+ That sudden cold did run through every vein.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To hurl; to throw; to cast." {
+      
+      example sentence="I’ll thrill my javelin." {
+        citation source="Heywood."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pierce, as something sharp; to penetrate; especially, to cause a tingling sensation that runs through the system with a slight shivering; as, a sharp sound thrills through the whole frame." {
+      
+      example sentence="I have a faint cold fear thrills through my veins." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To feel a sharp, shivering, tingling, or exquisite sensation, running through the body." {
+      
+      example sentence="""
+To seek sweet safety out
+ In vaults and prisons, and to thrill and shake.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A drill. See 3d Drill, 1." {
+    }
+    
+    sense definition="A sensation as of being thrilled; a tremulous excitement; as, a thrill of horror; a thrill of joy." {
+    }
+  }
 }

@@ -1,14 +1,34 @@
 dictionary-entry headword="Pierce" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Pierce , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Pierced"
+  
+  etymology "[OE. percen, F. percer, OF. percier, perchier, parchier; perh. fr. (assumed) LL. pertusiare for pertusare, fr. L. pertundere, pertusum, to beat, push, bore through; per through + tundere to beat: cf. OF. pertuisier to pierce, F. pertuis a hole. Cf. Contuse, Parch, Pertuse.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To thrust into, penetrate, or transfix, with a pointed instrument." {
     }
-
+    
+    sense definition="To penetrate; to enter; to force a way into or through; to pass into or through; as, to pierce the enemy’s line; a shot pierced the ship." {
+    }
+    
+    sense definition="Fig.: To penetrate; to affect deeply; as, to pierce a mystery." {
+      
+      example sentence="Can no prayers pierce thee?" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Piercing" {
-    definition "To thrust into, penetrate, or transfix, with a pointed instrument. --Dryden"
-    example "I pierce . . . her tender side."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To enter; to penetrate; to make a way into or through something, as a pointed instrument does; – used literally and figuratively." {
+      
+      example sentence="And pierced to the skin, but bit no more." {
+        citation source="Spenser."
+      }
+      
+      example sentence="She would not pierce further into his meaning." {
+        citation source="Sir P. Sidney."
+      }
+    }
   }
-
 }

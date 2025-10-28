@@ -1,15 +1,34 @@
 dictionary-entry headword="Gnar" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. knarre, gnarre, akin to OD. knor, G. knorren. Cf. {Knar}, {Knur}, {Gnarl}."
-
+  
+  etymology "[OE. knarre, gnarre, akin to OD. knor, G. knorren. Cf. Knar, Knur, Gnarl.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Gnar , n. A knot or gnarl in wood; hence, a tough, thickset man; -- written also gnarr. [Archaic] He was . . . a thick gnarre. --Chaucer. Gnar \\Gnar\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Gnarred"
+    
+    sense definition="A knot or gnarl in wood; hence, a tough, thickset man; – written also gnarr." {
+      
+      example sentence="He was . . . a thick gnarre." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  phrase key="Gnarring" {
-    definition "] To gnarl; to snarl; to growl; -- written also gnarr. [Archaic] At them he gan to rear his bristles strong, And felly gnarre. --Spenser. A thousand wants Gnarr at the heels of men. --Tennison"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To gnarl; to snarl; to growl; – written also gnarr." {
+      
+      example sentence="""
+At them he gan to rear his bristles strong,
+ And felly gnarre.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+A thousand wants
+ Gnarr at the heels of men.
+""" {
+        citation source="Tennison."
+      }
+    }
   }
-
 }

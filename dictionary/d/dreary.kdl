@@ -1,17 +1,23 @@
 dictionary-entry headword="Dreary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Drear\"y" region="General American"
-
-  etymology "Compar. {Drearier}; superl. {Dreariest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Dreary , a. [OE. dreori, dreri, AS. dre['o]rig, sad; akin to G. traurig, and prob. to AS. dre['o]san to fall, Goth. driusan. Cf" {
+  
+  etymology "[OE. dreori, dreri, AS. dreórig, sad; akin to G. traurig, and prob. to AS. dreósan to fall, Goth. driusan. Cf. Dross, Drear, Drizzle, Drowse.]"
+  pronunciation respelling="(drēr′y̆)" language="en" script="Latn"
+  pronunciation respelling="Drear′y " language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Sorrowful; distressful." {
     }
-
+    
+    sense definition="Exciting cheerless sensations, feelings, or associations; comfortless; dismal; gloomy." {
+      
+      example sentence="Full many a dreary anxious hour." {
+        citation source="Keble."
+      }
+      
+      example sentence="Johnson entered on his vocation in the most dreary part of that dreary interval which separated two ages of prosperity." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Dross" {
-    definition "Sorrowful; distressful. --Spenser"
-    example "Dreary shrieks."
-  }
-
 }

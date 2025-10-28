@@ -1,37 +1,78 @@
 dictionary-entry headword="Trench" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. trenche, F. tranch['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A long, narrow cut in the earth; a ditch; as, a trench for draining land. --Mortimer" {
+  
+  etymology "[OF. trenchier to cut, F. trancher; akin to Pr. trencar, trenchar, Sp. trinchar, It. trinciare; of uncertain origin.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cut; to form or shape by cutting; to make by incision, hewing, or the like." {
+      
+      example sentence="""
+The wide wound that the boar had trenched
+ In his soft flank.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+This weak impress of love is as a figure
+ Trenched in ice, which with an hour’s heat
+ Dissolves to water, and doth lose its form.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="An alley; a narrow path or walk cut through woods, shrubbery, or the like. [Obs.] In a trench, forth in the park, goeth she. --Chaucer" {
+    
+    sense definition="To fortify by cutting a ditch, and raising a rampart or breastwork with the earth thrown out of the ditch; to intrench." {
+      
+      example sentence="No more shall trenching war channel her fields." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="An excavation made during a siege, for the purpose of covering the troops as they advance toward the besieged place. The term includes the parallels and the approaches" {
-      label type="domain" value="Fort"
+    
+    sense definition="To cut furrows or ditches in; as, to trench land for the purpose of draining it." {
     }
-
+    
+    sense definition="To dig or cultivate very deeply, usually by digging parallel contiguous trenches in succession, filling each from the next; as, to trench a garden for certain crops." {
+    }
   }
-
-  phrase key="To open the trenches" {
-    definition "to begin to dig or to form the lines of approach"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To encroach; to intrench." {
+      
+      example sentence="Does it not seem as if for a creature to challenge to itself a boundless attribute, were to trench upon the prerogative of the divine nature?" {
+        citation source="I. Taylor."
+      }
+    }
+    
+    sense definition="To have direction; to aim or tend." {
+      
+      example sentence="""
+Like powerful armies, trenching at a town
+ By slow and silent, but resistless, sap.
+""" {
+        citation source="Young."
+      }
+    }
   }
-
-  phrase key="Trench cavalier" {
-    definition "an elevation constructed (by a besieger) of gabions, fascines, earth, and the like, about half way up the glacis, in order to discover and enfilade the covered way"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A long, narrow cut in the earth; a ditch; as, a trench for draining land." {
+    }
+    
+    sense definition="An alley; a narrow path or walk cut through woods, shrubbery, or the like." {
+      
+      example sentence="In a trench, forth in the park, goeth she." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="An excavation made during a siege, for the purpose of covering the troops as they advance toward the besieged place. The term includes the parallels and the approaches." {
+      
+      label type="domain" value="Mil."
+      
+      label type="domain" value="Fort."
+    }
   }
-
-  phrase key="Trench plow" {
-    definition "or , a kind of plow for opening land to a greater depth than that of common furrows. Trench \\Trench\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Trenching" {
-    definition "To cut; to form or shape by cutting; to make by incision, hewing, or the like. The wide wound that the boar had trenched In his soft flank. --Shak. This weak impress of love is as a figure Trenched in ice, which with an hour's heat Dissolves to water, and doth lose its form. --Shak"
-  }
-
-  phrase key="To trench at" {
-    definition "to make trenches against; to approach by trenches, as a town in besieging it. Like powerful armies, trenching at a town By slow and silent, but resistless, sap. --Young"
-  }
-
 }

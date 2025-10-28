@@ -1,21 +1,69 @@
 dictionary-entry headword="Shy" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Shy , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Shied"
+  
+  etymology "[OE. schey, skey, sceouh, AS. sceóh; akin to Dan. sky, Sw. skygg, D. schuw, MHG. schiech, G. scheu, OHG. sciuhen to be or make timid. Cf. Eschew.]"
+  pronunciation respelling="(shī)" language="en" script="Latn"
+  pronunciation respelling="(shī′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Easily frightened; timid; as, a shy bird." {
+      
+      example sentence="The horses of the army . . . were no longer shy, but would come up to my very feet without starting." {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="Reserved; coy; disinclined to familiar approach." {
+      
+      example sentence="What makes you so shy, my good friend? There’s nobody loves you better than I." {
+        citation source="Arbuthnot."
+      }
+      
+      example sentence="""
+The embarrassed look of shy distress
+ And maidenly shamefacedness.
+""" {
+        citation source="Wordsworth."
+      }
+    }
+    
+    sense definition="Cautious; wary; suspicious." {
+      
+      example sentence="I am very shy of using corrosive liquors in the preparation of medicines." {
+        citation source="Boyle."
+      }
+      
+      example sentence="Princes are, by wisdom of state, somewhat shy of thier successors." {
+        citation source="Sir H. Wotton."
+      }
+    }
+    
+    sense definition="Inadequately supplied; short; lacking; as, the team is shy two players." {
+    }
   }
-
-  phrase key="Shying" {
-    definition "A sudden start aside, as by a horse"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To start suddenly aside through fright or suspicion; – said especially of horses." {
+    }
   }
-
-  phrase key="Eschew" {
-    definition "Easily frightened; timid; as, a shy bird. The horses of the army . . . were no longer shy, but would come up to my very feet without starting. --Swift"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To throw sidewise with a jerk; to fling; as, to shy a stone; to shy a slipper." {
+    }
   }
-
-  phrase key="To fight shy" {
-    definition "See under , v. i. Shy \\Shy\\, a. Inadequately supplied; short; lacking; as, the team is shy two players"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sudden start aside, as by a horse." {
+    }
+    
+    sense definition="A side throw; a throw; a fling." {
+      
+      example sentence="If Lord Brougham gets a stone in his hand, he must, it seems, have a shy at somebody." {
+        citation source="Punch."
+      }
+    }
   }
-
 }

@@ -1,20 +1,69 @@
 dictionary-entry headword="Since" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="From a definite past time until now; as, he went a month ago, and I have not seen him since. [1913 Webster] We since become the slaves to one man's lust. --B. Jonson" {
+  
+  etymology "[For sins, contr. fr. OE. sithens, sithenes, formed by an adverbial ending (cf. Besides) from OE. sithen, also shortened into sithe, sin, AS. siððan, syððan, seoððan, afterward, then, since, after; properly, after that; fr. sīð after, later, adv. and prep. (originally a comparative adv., akin to OS. sīð afterward, since, OHG. sīd, G. seit since, Goth. seiþus late, ni þanaseiþs no longer) + ðon instrumental of the demonstrative and article. See That.]"
+  pronunciation respelling="(sĭns)" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="From a definite past time until now; as, he went a month ago, and I have not seen him since." {
+      
+      example sentence="We since become the slaves to one man’s lust." {
+        citation source="B. Jonson."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="In the time past, counting backward from the present; before this or now; ago. How many ages since has Virgil writ? --Roscommon. About two years since, it so fell out, that he was brought to a great lady's house. --Sir P. Sidney" {
+    
+    sense definition="In the time past, counting backward from the present; before this or now; ago." {
+      
+      example sentence="How many ages since has Virgil writ?" {
+        citation source="Roscommon."
+      }
+      
+      example sentence="About two years since, it so fell out, that he was brought to a great lady's house." {
+        citation source="Sir P. Sidney."
+      }
     }
-
+    
+    sense definition="When or that." {
+      
+      example sentence="Do you remember since we lay all night in the windmill in St. George's field?" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
   part-of-speech pos="preposition" {
-    sense definition="When or that. [Obs.] Do you remember since we lay all night in the windmill in St. George's field? --Shak. Since \\Since\\, prep. From the time of; in or during the time subsequent to; subsequently to; after; -- usually with a past event or time for the object. The Lord hath blessed thee, since my coming. --Gen. xxx. 30. I have a model by which he build a nobler poem than any extant since the ancients. --Dryden. Since \\Since\\, conj. Seeing that; because; considering; -- formerly followed by that. Since that my penitence comes after all, Imploring pardon. --Shak. Since truth and constancy are vain, Since neither love, nor sense of pain, Nor force of reason, can persuade, Then let example be obeyed. --Granville. Syn: Because; for; as; inasmuch as; considering. See" {
+    
+    sense definition="From the time of; in or during the time subsequent to; subsequently to; after; – usually with a past event or time for the object." {
+      
+      example sentence="The Lord hath blessed thee, since my coming." {
+        citation source="Gen. xxx. 30."
+      }
+      
+      example sentence="I have a model by which he build a nobler poem than any extant since the ancients." {
+        citation source="Dryden."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="conjunction" {
+    
+    sense definition="Seeing that; because; considering; – formerly followed by that." {
+      
+      example sentence="""
+Since that my penitence comes after all,
+ Imploring pardon.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Since truth and constancy are vain,
+ Since neither love, nor sense of pain,
+ Nor force of reason, can persuade,
+ Then let example be obeyed.
+""" {
+        citation source="Granville."
+      }
+    }
+  }
 }

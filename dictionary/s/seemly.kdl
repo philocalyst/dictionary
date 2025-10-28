@@ -1,15 +1,44 @@
 dictionary-entry headword="Seemly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Seem\"ly" region="General American"
-
-  part-of-speech pos="adverb" {
-    sense definition="Seemly , adv. [Compar. ; superl" {
-      cross-reference type="related term" target="Seemlier"
+  
+  etymology "[Icel. sæmiligr, fr. sæmr becoming, fit; akin to samr same, E. same; the sense being properly, the same or like, hence, fitting. See Seem, intransitive verb]"
+  pronunciation respelling="(sēm′ly̆)" language="en" script="Latn"
+  pronunciation respelling="(sēm′lĭ-ẽr)" language="en" script="Latn"
+  pronunciation respelling="(sēm′ly̆)" language="en" script="Latn"
+  pronunciation respelling="Seem′ly " language="en" script="Latn"
+  pronunciation respelling="Seem′ly " language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Suited to the object, occasion, purpose, or character; suitable; fit; becoming; comely; decorous." {
+      
+      example sentence="He had a seemly nose." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+I am a woman, lacking wit
+ To make a seemly answer to such persons.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Suspense of judgment and exercise of charity were safer and seemlier for Christian men than the hot pursuit of these controversies." {
+        citation source="Hooker."
+      }
     }
-
   }
-
-  phrase key="Seemliest" {
-    definition "] In a decent or suitable manner; becomingly. Suddenly a men before him stood, Not rustic as before, but seemlier clad, As one in city or court or place bred. --Milton. Seemly \\Seem\"ly\\, a. [Icel. s?miligr, fr. s?mr becoming, fit; akin to samr same, E. same; the sense being properly, the same or like, hence, fitting. See , v. i.] Suited to the object, occasion, purpose, or character; suitable; fit; becoming; comely; decorous. He had a seemly nose. --Chaucer. I am a woman, lacking wit To make a seemly answer to such persons. --Shak. Suspense of judgment and exercise of charity were safer and seemlier for Christian men than the hot pursuit of these controversies. --Hooker. Syn: Becoming; fit; suitable; proper; appropriate; congruous; meet; decent; decorous"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="In a decent or suitable manner; becomingly." {
+      
+      example sentence="""
+Suddenly a men before him stood,
+ Not rustic as before, but seemlier clad,
+ As one in city or court or place bred.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

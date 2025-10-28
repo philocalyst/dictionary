@@ -1,15 +1,29 @@
 dictionary-entry headword="Exemplar" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*em\"plar" region="General American"
-
-  etymology "L. exemplar, exemplum: cf. F. exemplaire. See {Example}, and cf. {Examper}, {Sampler}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A model, original, or pattern, to be copied or imitated; a specimen; sometimes; an ideal model or type, as that which an artist conceives. Such grand exemplar as make their own abilities the sole measure of what is fit or unfit. --South" {
+  
+  etymology "[L. exemplar, exemplum: cf. F. exemplaire. See Example, and cf. Examper, Sampler.]"
+  pronunciation respelling="Ex-em′plar" language="en" script="Latn"
+  pronunciation respelling="Ex-em′plar" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A model, original, or pattern, to be copied or imitated; a specimen; sometimes; an ideal model or type, as that which an artist conceives." {
+      
+      example sentence="Such grand exemplar as make their own abilities the sole measure of what is fit or unfit." {
+        citation source="South."
+      }
     }
-
-    sense definition="A copy of a book or writing. [Obs.] --Udall. Exemplar \\Ex*em\"plar\\, a. Exemplary. [Obs.] The exemplar piety of the father of a family. --Jer. Taylor" {
+    
+    sense definition="A copy of a book or writing." {
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Exemplary." {
+      
+      example sentence="The exemplar piety of the father of a family." {
+        citation source="Jer. Taylor."
+      }
+    }
+  }
 }

@@ -1,39 +1,57 @@
 dictionary-entry headword="Hag" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Hag , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Hagged"
-    }
-
-  }
-
+  
+  etymology "[OE. hagge, hegge, witch, hag, AS. hægtesse; akin to OHG. hagazussa, G. hexe, D. heks, Dan. hex, Sw. häxa. The first part of the word is prob. the same as E. haw, hedge, and the orig. meaning was perh., wood woman, wild woman. √12.]"
+  pronunciation respelling="(hăg)" language="en" script="Latn"
+  pronunciation respelling="(hăgd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Hagdon , n. One of several species of sea birds of the genus ; esp., , the greater shearwarter, and , the black hagdon or sooty shearwater; -- called also , , and . See" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="Puffinus"
-      cross-reference type="related term" target="P. major"
-      cross-reference type="related term" target="P. Stricklandi"
-      cross-reference type="related term" target="hagdown"
-      cross-reference type="related term" target="haglin"
-      cross-reference type="related term" target="hag"
-      cross-reference type="related term" target="Shearwater"
+    
+    sense definition="A witch, sorceress, or enchantress; also, a wizard." {
     }
-
+    
+    sense definition="An ugly old woman." {
+    }
+    
+    sense definition="A fury; a she-monster." {
+    }
+    
+    sense definition="An eel-like marine marsipobranch (Myxine glutinosa), allied to the lamprey. It has a suctorial mouth, with labial appendages, and a single pair of gill openings. It is the type of the order Hyperotreta. Called also hagfish, borer, slime eel, sucker, and sleepmarken." {
+    }
+    
+    sense definition="The hagdon or shearwater." {
+    }
+    
+    sense definition="An appearance of light and fire on a horse’s mane or a man's hair." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Hagging" {
-    definition "A small wood, or part of a wood or copse, which is marked off or inclosed for felling, or which has been felled. This said, he led me over hoults and hags; Through thorns and bushes scant my legs I drew. --Fairfax"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To harass; to weary with vexation." {
+      
+      example sentence="How are superstitious men hagged out of their wits with the fancy of omens." {
+        citation source="L'Estrange."
+      }
+    }
   }
-
-  phrase key="sleepmarken" {
-    definition "The hagdon or shearwater"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small wood, or part of a wood or copse, which is marked off or inclosed for felling, or which has been felled." {
+      
+      example sentence="""
+This said, he led me over hoults and hags;
+ Through thorns and bushes scant my legs I drew.
+""" {
+        citation source="Fairfax."
+      }
+    }
+    
+    sense definition="A quagmire; mossy ground where peat or turf has been cut." {
+    }
   }
-
-  phrase key="Hag moth" {
-    definition "a moth (), the larva of which has curious side appendages, and feeds on fruit trees"
-  }
-
-  phrase key="Hag's tooth" {
-    definition "an ugly irregularity in the pattern of matting or pointing"
-  }
-
 }

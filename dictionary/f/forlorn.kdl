@@ -1,21 +1,54 @@
 dictionary-entry headword="Forlorn" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="For*lese\"" region="General American"
-
-  etymology "p. p. {Forlore}, {Forlorn}."
-
-  part-of-speech pos="verb" {
-    sense definition="Forlese , v. t. [OE. forlesen. See .] To lose utterly. [Obs.] --haucer. Forlorn \\For*lorn\"\\, a. [OE., p. p. of forlesen to lose utterly, AS. forle['o]san (p. p. forloren); pref. for- + le['o]san (in comp.) to lose; cf. D. verliezen to lose, G. verlieren, Sw. f[\"o]rlora, Dan. forloren, Goth. fraliusan to lose. See" {
-      cross-reference type="related term" target="Forlorn"
+  
+  etymology "[OE., p. p. of forlesen to lose utterly, AS. forleósan (p. p. forloren); pref. for- + leósan (in comp.) to lose; cf. D. verliezen to lose, G. verlieren, Sw. förlora, Dan. forloren, Goth. fraliusan to lose. See For-, and Lorn, adjective, Lose, transitive verb]"
+  pronunciation respelling="For-lorn′" language="en" script="Latn"
+  pronunciation respelling="For-lorn′" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Deserted; abandoned; lost." {
+      
+      example sentence="Of fortune and of hope at once forlorn." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Some say that ravens foster forlorn children." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Destitute; helpless; in pitiful plight; wretched; miserable; almost hopeless; desperate." {
+      
+      example sentence="For here forlorn and lost I tread." {
+        citation source="Goldsmith."
+      }
+      
+      example sentence="The condition of the besieged in the mean time was forlorn in the extreme." {
+        citation source="Prescott."
+      }
+      
+      example sentence="She cherished the forlorn hope that he was still living." {
+        citation source="Thomson."
+      }
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="For-" {
-    definition "Deserted; abandoned; lost. Of fortune and of hope at once forlorn. --Spenser. Some say that ravens foster forlorn children. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A lost, forsaken, or solitary person." {
+      
+      example sentence="Forced to live in Scotland a forlorn." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A forlorn hope; a vanguard." {
+      
+      example sentence="Our forlorn of horse marched within a mile of the enemy." {
+        citation source="Oliver Cromvell."
+      }
+    }
   }
-
-  phrase key="A forlorn hope" {
-    definition "A lost, forsaken, or solitary person. Forced to live in Scotland a forlorn. --Shak"
-  }
-
 }

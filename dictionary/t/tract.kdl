@@ -1,44 +1,69 @@
 dictionary-entry headword="Tract" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[Abbrev.fr. tractate.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Something drawn out or extended; expanse. --Milton" {
-      example "The deep tract of hell."
+    
+    sense definition="A written discourse or dissertation, generally of short extent; a short treatise, especially on practical religion." {
+      
+      example sentence="The church clergy at that time writ the best collection of tracts against popery that ever appeared." {
+        citation source="Swift."
+      }
     }
-
-    sense definition="Track; trace. [Obs.] Efface all tract of its traduction. --Sir T. Browne. But flies an eagle flight, bold, and forthon, Leaving no tract behind. --Shak" {
-    }
-
-    sense definition="Treatment; exposition. [Obs.] --Shak" {
-    }
-
-    sense definition="Continuity or extension of anything; as, the tract of speech. [Obs.] --Older" {
-    }
-
-    sense definition="Continued or protracted duration; length; extent. --Milton" {
-      example "Improved by tract of time."
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A region or quantity of land or water, of indefinite extent; an area; as, an unexplored tract of sea. A very high mountain joined to the mainland by a narrow tract of earth. --Addison" {
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Something drawn out or extended; expanse." {
     }
-
-    sense definition="Traits; features; lineaments. [Obs.] The discovery of a man's self by the tracts of his countenance is a great weakness. --Bacon" {
+    
+    sense definition="A region or quantity of land or water, of indefinite extent; an area; as, an unexplored tract of sea." {
+      
+      example sentence="A very high mountain joined to the mainland by a narrow tract of earth." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="The footprint of a wild beast. [Obs.] --Dryden" {
+    
+    sense definition="Traits; features; lineaments." {
+      
+      example sentence="The discovery of a man’s self by the tracts of his countenance is a great weakness." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Verses of Scripture sung at Mass, instead of the Alleluia, from Septuagesima Sunday till the Saturday befor Easter; -- so called because sung tractim, or without a break, by one voice, instead of by many as in the antiphons. Syn: Region; district; quarter; essay; treatise; dissertation. Tract \\Tract\\, n. [Abbrev.fr. tractate.] A written discourse or dissertation, generally of short extent; a short treatise, especially on practical religion. The church clergy at that time writ the best collection of tracts against popery that ever appeared. --Swift" {
-      label type="domain" value="R. C. Ch"
+    
+    sense definition="The footprint of a wild beast." {
     }
-
+    
+    sense definition="Track; trace." {
+      
+      example sentence="Efface all tract of its traduction." {
+        citation source="Sir T. Browne."
+      }
+      
+      example sentence="""
+But flies an eagle flight, bold, and forthon,
+ Leaving no tract behind.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Treatment; exposition." {
+    }
+    
+    sense definition="Continuity or extension of anything; as, the tract of speech." {
+    }
+    
+    sense definition="Continued or protracted duration; length; extent." {
+    }
+    
+    sense definition="Verses of Scripture sung at Mass, instead of the Alleluia, from Septuagesima Sunday till the Saturday befor Easter; – so called because sung tractim, or without a break, by one voice, instead of by many as in the antiphons." {
+    }
   }
-
-  phrase key="Tracts for the Times" {
-    definition "See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To trace out; to track; also, to draw out; to protact." {
+    }
   }
-
 }

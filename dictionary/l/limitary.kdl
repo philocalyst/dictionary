@@ -1,29 +1,37 @@
 dictionary-entry headword="Limitary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lim\"i*ta*ry" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Placed at the limit, as a guard. --Milton" {
-      example "Proud limitary cherub."
+  
+  etymology "[L. limitaris. See Limit , transitive verb]"
+  pronunciation respelling="(lĭm′ĭ-tā̍-ry̆)" language="en" script="Latn"
+  pronunciation respelling="(lĭm′ĭ-tā̍-rĭz)" language="en" script="Latn"
+  pronunciation respelling="Lim′i-ta-ry " language="en" script="Latn"
+  pronunciation respelling="Lim′i-ta-ry" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Placed at the limit, as a guard." {
     }
-
-    sense definition="Confined within limits; limited in extent, authority, power, etc. --Trench. The poor, limitary creature calling himself a man of the world. --De Quincey" {
-      example "The limitary ocean."
+    
+    sense definition="Confined within limits; limited in extent, authority, power, etc." {
+      
+      example sentence="The poor, limitary creature calling himself a man of the world." {
+        citation source="De Quincey."
+      }
     }
-
-    sense definition="That which serves to limit; a boundary; border land. [Obs.] --Fuller" {
+    
+    sense definition="Limiting, or tending to limit; restrictive." {
+      
+      example sentence="Doctrines limitary, if not subversive of the papal power." {
+        citation source="Milman."
+      }
     }
-
-    sense definition="A limiter. See , 2" {
-      cross-reference type="related term" target="Limiter"
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Limiting, or tending to limit; restrictive. Doctrines limitary, if not subversive of the papal power. --Milman. Limitary \\Lim\"i*ta*ry\\, n.; pl. (-r[i^]z)" {
-      cross-reference type="related term" target="-ries"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which serves to limit; a boundary; border land." {
     }
-
+    
+    sense definition="A limiter. See Limiter, 2." {
+    }
   }
-
 }

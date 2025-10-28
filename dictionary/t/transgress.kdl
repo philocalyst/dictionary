@@ -1,16 +1,46 @@
 dictionary-entry headword="Transgress" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Trans*gress\"" region="General American"
-
-  etymology "imp. & p. p. {Transgressed}; p. pr. & vb. n. {Transgressing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Transgress \\Trans*gress\"\\, v. t. [Cf. F. transgresser. See" {
+  
+  etymology "[Cf. F. transgresser. See Transgression.]"
+  pronunciation respelling="Trans-gress′" language="en" script="Latn"
+  pronunciation respelling="Trans-gress′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pass over or beyond; to surpass." {
+      
+      example sentence="Surpassing common faith, transgressing nature’s law." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Hence, to overpass, as any prescribed as the limit of duty; to break or violate, as a law, civil or moral." {
+      
+      example sentence="""
+For man will hearken to his glozing lies,
+ And easily transgress the sole command.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To offend against; to vex." {
+      
+      example sentence="""
+Why give you peace to this imperate beast
+ That hath so long transgressed you ?
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  phrase key="Transgression" {
-    definition "To pass over or beyond; to surpass. Surpassing common faith, transgressing nature's law. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To offend against the law; to sin." {
+      
+      example sentence="Who transgressed in the thing accursed." {
+        citation source="I Chron. ii. 7."
+      }
+    }
   }
-
 }

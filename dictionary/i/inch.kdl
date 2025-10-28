@@ -1,17 +1,65 @@
 dictionary-entry headword="Inch" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Inch , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Inched"
+  
+  etymology "[Gael. inis.]"
+  pronunciation respelling="(ĭnch)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An island; – often used in the names of small islands off the coast of Scotland, as in Inchcolm, Inchkeith, etc." {
     }
-
   }
-
-  phrase key="Inching" {
-    definition "To drive by inches, or small degrees. He gets too far into the soldier's grace And inches out my master. --Dryden"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A measure of length, the twelfth part of a foot, commonly subdivided into halves, quarters, eights, sixteenths, etc., as among mechanics. It was also formerly divided into twelve parts, called lines, and originally into three parts, called barleycorns, its length supposed to have been determined from three grains of barley placed end to end lengthwise. It is also sometimes called a prime (´), composed of twelve seconds (´´), as in the duodecimal system of arithmetic." {
+      
+      example sentence="12 seconds (´´) make 1 inch or prime. 12 inches or primes (´) make 1 foot." {
+        citation source="B. Greenleaf."
+      }
+    }
+    
+    sense definition="A small distance or degree, whether of time or space; hence, a critical moment; also used metaphorically of minor concessions in bargaining; as, he won’t give an inch; give him an inch and he'll take a mile." {
+      
+      example sentence="Beldame, I think we watched you at an inch." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Hydraulic Mining"
+    }
   }
-
-  phrase key="Inch stuff" {
-    definition "boards, etc., sawed one inch thick"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To drive by inches, or small degrees." {
+      
+      example sentence="""
+He gets too far into the soldier's grace
+ And inches out my master.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To deal out by inches; to give sparingly." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To advance or retire by inches or small degrees; to move slowly; as, to inch forward." {
+      
+      example sentence="""
+With slow paces measures back the field,
+ And inches to the walls.
+""" {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Measuring an inch in any dimension, whether length, breadth, or thickness; – used in composition; as, a two-inch cable; a four-inch plank." {
+    }
+  }
 }

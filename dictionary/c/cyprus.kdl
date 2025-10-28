@@ -1,12 +1,19 @@
 dictionary-entry headword="Cyprus" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cy\"prus" region="General American"
-
-  etymology "OE. cipres, cypirs; perh. so named as being first manufactured in Cyprus. Cf. {Cipers}."
-
+  
+  etymology "[OE. cipres, cypirs; perh. so named as being first manufactured in Cyprus. Cf. Cipers.]"
+  pronunciation respelling="(s?′pr?s)" language="en" script="Latn"
+  pronunciation respelling="Cy′prus " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Cyprus (s?\"pr?s), n. A thin, transparent stuff, the same as, or corresponding to, crape. It was either white or black, the latter being most common, and used for mourning. [Obs.] Lawn as white as driven snow, Cyprus black as e'er was crow. --Shak" {
+    
+    sense definition="A thin, transparent stuff, the same as, or corresponding to, crape. It was either white or black, the latter being most common, and used for mourning." {
+      
+      example sentence="""
+Lawn as white as driven snow,
+ Cyprus black as e’er was crow.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

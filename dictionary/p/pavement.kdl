@@ -1,17 +1,24 @@
 dictionary-entry headword="Pavement" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pave\"ment" region="General American"
-
-  etymology "F., fr. LL. pavamentum, L. pavimentum. See {Pave}."
-
+  
+  etymology "[F., fr. LL. pavamentum, L. pavimentum. See Pave.]"
+  pronunciation respelling="Pave′ment" language="en" script="Latn"
+  pronunciation respelling="Pave′ment" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Pavement , n. That with which anythingis paved; a floor or covering of solid material, laid so as to make a hard and convenient surface for travel; a paved road or sidewalk; a decorative interior floor of tiles or colored bricks. The riches of heaven's pavement, trodden gold. --Milton" {
+    
+    sense definition="That with which anything is paved; a floor or covering of solid material, laid so as to make a hard and convenient surface for travel; a paved road or sidewalk; a decorative interior floor of tiles or colored bricks." {
+      
+      example sentence="The riches of heaven’s pavement, trodden gold." {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Pavement teeth" {
-    definition "flattened teeth which in certain fishes, as the skates and cestracionts, are arranged side by side, like tiles in a pavement. Pavement \\Pave\"ment\\, v. t. To furnish with a pavement; to pave. [Obs.] --Bp. Hall"
-    example "How richly pavemented!"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To furnish with a pavement; to pave." {
+    }
   }
-
 }

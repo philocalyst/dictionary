@@ -1,14 +1,26 @@
 dictionary-entry headword="Remotion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*mo\"tion" region="General American"
-
+  
+  etymology "[L. remotio. See Remove.]"
+  pronunciation respelling="(r?-m?′sh?n)" language="en" script="Latn"
+  pronunciation respelling="Re-mo′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Remotion (r?-m?\"sh?n), n. [L. remotio. See" {
+    
+    sense definition="The act of removing; removal." {
+      
+      example sentence="""
+This remotion of the duke and her
+ Is practice only.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The state of being remote; remoteness." {
+      
+      example sentence="The whitish gleam [of the stars] was the mask conferred by the enormity of their remotion." {
+        citation source="De Quincey."
+      }
+    }
   }
-
-  phrase key="Remove" {
-    definition "The act of removing; removal. This remotion of the duke and her Is practice only. --Shak"
-  }
-
 }

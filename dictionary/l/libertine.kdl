@@ -1,31 +1,42 @@
 dictionary-entry headword="Libertine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lib\"er*tine" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A manumitted slave; a freedman; also, the son of a freedman" {
-      label type="domain" value="Rom. Antiq"
-    }
-
-    sense definition="One of a sect of Anabaptists, in the fifteenth and early part of the sixteenth century, who rejected many of the customs and decencies of life, and advocated a community of goods and of women" {
-      label type="domain" value="Eccl. Hist"
-    }
-
-    sense definition="One free from restraint; one who acts according to his impulses and desires; now, specifically, one who gives rein to lust; a rake; a debauchee. Like a puffed and reckless libertine, Himself the primrose path of dalliance treads. --Shak" {
-    }
-
-    sense definition="A defamatory name for a freethinker. [Obsoles.] Libertine \\Lib\"er*tine\\, a. [L. libertinus of a freedman: cf. F. libertin. See , n. ]" {
-      cross-reference type="related term" target="Libertine"
-    }
-
-  }
-
+  
+  etymology "[L. libertinus freedman, from libertus one made free, fr. liber free: cf. F. libertin. See Liberal.]"
+  pronunciation respelling="(-tĭn)" language="en" script="Latn"
+  pronunciation respelling="Lib′er-tine " language="en" script="Latn"
+  pronunciation respelling="Lib′er-tine" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Free from restraint; uncontrolled. [Obs.] You are too much libertine. --Beau. & Fl" {
+    
+    sense definition="A manumitted slave; a freedman; also, the son of a freedman." {
     }
-
-    sense definition="Dissolute; licentious; profligate; loose in morals; as, libertine principles or manners. --Bacon" {
+    
+    sense definition="One of a sect of Anabaptists, in the fifteenth and early part of the sixteenth century, who rejected many of the customs and decencies of life, and advocated a community of goods and of women." {
     }
-
+    
+    sense definition="One free from restraint; one who acts according to his impulses and desires; now, specifically, one who gives rein to lust; a rake; a debauchee." {
+      
+      example sentence="""
+Like a puffed and reckless libertine,
+ Himself the primrose path of dalliance treads.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A defamatory name for a freethinker." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Free from restraint; uncontrolled." {
+      
+      example sentence="You are too much libertine." {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="Dissolute; licentious; profligate; loose in morals; as, libertine principles or manners." {
+    }
+  }
 }

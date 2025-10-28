@@ -1,25 +1,38 @@
 dictionary-entry headword="Octave" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Oc\"tave" region="General American"
-
+  
+  etymology "[F., fr. L. octava an eighth, fr. octavus eighth, fr. octo eight. See Eight, and cf. Octavo, Utas.]"
+  pronunciation respelling="Oc′tave" language="en" script="Latn"
+  pronunciation respelling="Oc′tave" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Octave , n. [F., fr. L. octava an eighth, fr. octavus eighth, fr. octo eight. See , and cf" {
-      cross-reference type="related term" target="Eight"
-      cross-reference type="related term" target="Octavo"
+    
+    sense definition="The eighth day after a church festival, the festival day being included; also, the week following a church festival." {
     }
-
+    
+    sense definition="The eighth tone in the scale; the interval between one and eight of the scale, or any interval of equal length; an interval of five tones and two semitones." {
+    }
+    
+    sense definition="The whole diatonic scale itself." {
+    }
+    
+    sense definition="The first two stanzas of a sonnet, consisting of four verses each; a stanza of eight lines." {
+      
+      example sentence="With mournful melody it continued this octave." {
+        citation source="Sir P. Sidney."
+      }
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Mus."
+    }
+    
+    sense definition="A small cask of wine, the eighth part of a pipe." {
+    }
   }
-
-  phrase key="Utas" {
-    definition "The eighth day after a church festival, the festival day being included; also, the week following a church festival. --Jer. Taylor"
-    example "The octaves of Easter."
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Consisting of eight; eight." {
+    }
   }
-
-  phrase key="Double octave" {
-    definition "See under"
-  }
-
-  phrase key="Octave flute" {
-    definition "A small cask of wine, the eighth part of a pipe. Octave \\Oc\"tave\\, a. Consisting of eight; eight. --Dryden"
-  }
-
 }

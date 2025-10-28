@@ -1,13 +1,41 @@
 dictionary-entry headword="Gibe" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Gibe , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Gibed"
+  
+  etymology "[Cf. Prov. F. giber, equiv. to F. jouer to play, Icel. geipa to talk nonsense, E. jabber.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cast reproaches and sneering expressions; to rail; to utter taunting, sarcastic words; to flout; to fleer; to scoff." {
+      
+      example sentence="Fleer and gibe, and laugh and flout." {
+        citation source="Swift."
+      }
     }
-
   }
-
-  phrase key="Gibing" {
-    definition "] To cast reproaches and sneering expressions; to rail; to utter taunting, sarcastic words; to flout; to fleer; to scoff. Fleer and gibe, and laugh and flout. --Swift. Gibe \\Gibe\\, v. i. To reproach with contemptuous words; to deride; to scoff at; to mock. Draw the beasts as I describe them, From their features, while I gibe them. --Swift. Gibe \\Gibe\\, n. An expression of sarcastic scorn; a sarcastic jest; a scoff; a taunt; a sneer. Mark the fleers, the gibes, and notable scorns. --Shak. With solemn gibe did Eustace banter me. --Tennyson"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To reproach with contemptuous words; to deride; to scoff at; to mock." {
+      
+      example sentence="""
+Draw the beasts as I describe them,
+ From their features, while I gibe them.
+""" {
+        citation source="Swift."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An expression of sarcastic scorn; a sarcastic jest; a scoff; a taunt; a sneer." {
+      
+      example sentence="Mark the fleers, the gibes, and notable scorns." {
+        citation source="Shak."
+      }
+      
+      example sentence="With solemn gibe did Eustace banter me." {
+        citation source="Tennyson."
+      }
+    }
+  }
 }

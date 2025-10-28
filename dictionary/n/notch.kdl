@@ -1,16 +1,35 @@
 dictionary-entry headword="Notch" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Akin to nock; cf. OD. nock, OSw. nocka. Cf. Nick a notch.]"
+  pronunciation respelling="(nŏch)" language="en" script="Latn"
+  pronunciation respelling="(nŏcht)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Notch , n. [Akin to nock; cf. OD. nock, OSw. nocka. Cf" {
+    
+    sense definition="A hollow cut in anything; a nick; an indentation." {
+      
+      example sentence="And on the stick ten equal notches makes." {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="A narrow passage between two elevations; a deep, close pass; a defile; as, the notch of a mountain." {
+    }
   }
-
-  phrase key="Nick" {
-    definition "A hollow cut in anything; a nick; an indentation. And on the stick ten equal notches makes. --Swift"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cut or make notches in; to indent; also, to score by notches; as, to notch a stick." {
+    }
+    
+    sense definition="To fit the notch of (an arrow) to the string." {
+      
+      example sentence="""
+God is all sufferance; here he doth show
+ No arrow notched, only a stringless bow.
+""" {
+        citation source="Herrick."
+      }
+    }
   }
-
-  phrase key="Notching" {
-    definition "To cut or make notches in; to indent; also, to score by notches; as, to notch a stick"
-  }
-
 }

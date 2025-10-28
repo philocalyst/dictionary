@@ -1,23 +1,27 @@
 dictionary-entry headword="Exaltation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex`al*ta\"tion" region="General American"
-
-  etymology "L. exaltatio: cf. F. exaltation."
-
+  
+  etymology "[L. exaltatio: cf. F.exaltation.]"
+  pronunciation respelling="Exˊal-ta′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of exalting or raising high; also, the state of being exalted; elevation. Wondering at my flight, and change To this high exaltation. --Milton" {
+    
+    sense definition="The act of exalting or raising high; also, the state of being exalted; elevation." {
+      
+      example sentence="""
+Wondering at my flight, and change
+ To this high exaltation.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="The refinement or subtilization of a body, or the increasing of its virtue or principal property." {
+    }
+    
+    sense definition="That place of a planet in the zodiac in which it was supposed to exert its strongest influence." {
+    }
+    
+    sense definition="An abnormal sense of personal well-being, power, or importance, – a symptom observed in various forms of insanity." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The refinement or subtilization of a body, or the increasing of its virtue or principal property" {
-      label type="domain" value="Alchem"
-    }
-
-    sense definition="That place of a planet in the zodiac in which it was supposed to exert its strongest influence" {
-      label type="domain" value="Astrol"
-    }
-
-  }
-
 }

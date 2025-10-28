@@ -1,17 +1,40 @@
 dictionary-entry headword="Null" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. nullus not any, none; ne not + ullus any, a dim. of unus one; cf. F. nul. See No, and One, and cf. None.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="Null , a. [L. nullus not any, none; ne not + ullus any, a dim. of unus one; cf. F. nul. See , and , and cf" {
-      cross-reference type="related term" target="One"
+    
+    sense definition="Of no legal or binding force or validity; of no efficacy; invalid; void; nugatory; useless." {
+      
+      example sentence="""
+Faultily faultless, icily regular, splendidly null,
+ Dead perfection; no more.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="None" {
-    definition "Something that has no force or meaning"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something that has no force or meaning." {
+    }
+    
+    sense definition="That which has no value; a cipher; zero." {
+      
+      label type="domain" value="Physics."
+    }
   }
-
-  phrase key="Null method" {
-    definition "a zero method. See under . Null \\Null\\, v. t. To annul. [Obs.] --Milton. Null \\Null\\, n. [Etymol. uncertain.] One of the beads in nulled work"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To annul." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One of the beads in nulled work." {
+    }
+  }
 }

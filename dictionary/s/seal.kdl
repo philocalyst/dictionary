@@ -1,63 +1,91 @@
 dictionary-entry headword="Seal" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. seel, OF. seel, F. sceau, fr. L. sigillum a little figure or image, a seal, dim. of signum a mark, sign, figure, or image. See {Sign}, n., and cf. {Sigil}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An engraved or inscribed stamp, used for marking an impression in wax or other soft substance, to be attached to a document, or otherwise used by way of authentication or security" {
+  
+  etymology "[OE. sele, AS. seolh; akin to OHG. selah, Dan. sael, Sw. själ, Icel. selr.]"
+  pronunciation respelling="(sēl)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any aquatic carnivorous mammal of the families Phocidae and Otariidae." {
+      
+      label type="domain" value="Zool."
     }
-
-    sense definition="Wax, wafer, or other tenacious substance, set to an instrument, and impressed or stamped with a seal; as, to give a deed under hand and seal. Till thou canst rail the seal from off my bond Thou but offend;st thy lungs to speak so loud. --Shak" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An engraved or inscribed stamp, used for marking an impression in wax or other soft substance, to be attached to a document, or otherwise used by way of authentication or security." {
     }
-
-    sense definition="That which seals or fastens; esp., the wax or wafer placed on a letter or other closed paper, etc., to fasten it" {
+    
+    sense definition="Wax, wafer, or other tenacious substance, set to an instrument, and impressed or stamped with a seal; as, to give a deed under hand and seal." {
+      
+      example sentence="""
+Till thou canst rail the seal from off my bond
+ Thou but offend’st thy lungs to speak so loud.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="That which confirms, ratifies, or makes stable; that which authenticates; that which secures; assurance. --Milton. Like a red seal is the setting sun On the good and the evil men have done. --Lonfellow" {
-      example "under the seal of silence."
+    
+    sense definition="That which seals or fastens; esp., the wax or wafer placed on a letter or other closed paper, etc., to fasten it." {
     }
-
-    sense definition="An arrangement for preventing the entrance or return of gas or air into a pipe, by which the open end of the pipe dips beneath the surface of water or other liquid, or a deep bend or sag in the pipe is filled with the liquid; a draintrap" {
+    
+    sense definition="That which confirms, ratifies, or makes stable; that which authenticates; that which secures; assurance." {
+      
+      example sentence="""
+Like a red seal is the setting sun
+ On the good and the evil men have done.
+""" {
+        citation source="Longfellow."
+      }
     }
-
-    sense definition="Center , or Centre \\Cen\"tre\\, seal \\seal\\ . A compound hydraulic valve for regulating the passage of the gas through a set of purifiers so as to cut out each one in turn for the renewal of the lime" {
-      label type="domain" value="Gas Manuf"
+    
+    sense definition="An arrangement for preventing the entrance or return of gas or air into a pipe, by which the open end of the pipe dips beneath the surface of water or other liquid, or a deep bend or sag in the pipe is filled with the liquid; a draintrap." {
     }
-
   }
-
-  phrase key="Great seal" {
-    definition "See under"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set or affix a seal to; hence, to authenticate; to confirm; to ratify; to establish; as, to seal a deed." {
+      
+      example sentence="And with my hand I seal my true heart's love." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To mark with a stamp, as an evidence of standard exactness, legal size, or merchantable quality; as, to seal weights and measures; to seal silverware." {
+    }
+    
+    sense definition="To fasten with a seal; to attach together with a wafer, wax, or other substance causing adhesion; as, to seal a letter." {
+    }
+    
+    sense definition="Hence, to shut close; to keep close; to make fast; to keep secure or secret." {
+      
+      example sentence="Seal up your lips, and give no words but “mum”." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To fix, as a piece of iron in a wall, with cement, plaster, or the like." {
+    }
+    
+    sense definition="To close by means of a seal; as, to seal a drainpipe with water. See 2d Seal, 5." {
+    }
+    
+    sense definition="Among the Mormons, to confirm or set apart as a second or additional wife." {
+      
+      example sentence="If a man once married desires a second helpmate . . . she is sealed to him under the solemn sanction of the church." {
+        citation source="H. Stansbury."
+      }
+    }
   }
-
-  phrase key="Privy seal" {
-    definition "See under , a"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To affix one's seal, or a seal." {
+      
+      example sentence="I will seal unto this bond." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Seal lock" {
-    definition "a lock in which the keyhole is covered by a seal in such a way that the lock can not be opened without rupturing the seal"
-  }
-
-  phrase key="Seal manual" {
-    definition "See under , a"
-  }
-
-  phrase key="Seal ring" {
-    definition "a ring having a seal engraved on it, or ornamented with a device resembling a seal; a signet ring. --Shak. Seal \\Seal\\ (sl), n. [OE. sele, AS. seolh; akin to OHG. selah, Dan. s[ae]l, Sw. sj[\"a]l, Icel. selr.] (Zo[\"o]l.) Any aquatic carnivorous mammal of the families and . Note: Seals inhabit seacoasts, and are found principally in the higher latitudes of both hemispheres. There are numerous species, bearing such popular names as , , , or"
-  }
-
-  phrase key="fur seal" {
-    definition "and . The bearded seal (), the hooded seal (), and the ringed seal (), are northern species. See also , , and , under , , , and . Seals are much hunted for their skins and fur, and also for their oil, which in some species is very abundant"
-  }
-
-  phrase key="Harbor seal" {
-    definition "the common seal (). It inhabits both the North Atlantic and the North Pacific Ocean, and often ascends rivers; -- called also"
-  }
-
-  phrase key="ranger" {
-    definition "Seal \\Seal\\, v. i. To affix one's seal, or a seal. I will seal unto this bond. --Shak. Seal \\Seal\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Skaling" {
-    definition "To set or affix a seal to; hence, to authenticate; to confirm; to ratify; to establish; as, to seal a deed. And with my hand I seal my true heart's love. --Shak"
-  }
-
 }

@@ -1,15 +1,22 @@
 dictionary-entry headword="Unlock" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un*lock\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Unlock , v. t. [Cf. AS. unl?can. See 1st , and" {
-      cross-reference type="related term" target="Un-"
+  
+  etymology "[Cf. AS. unl�can. See 1st Un-, and Lock, transitive verb]"
+  pronunciation respelling="Un-lock′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To unfasten, as what is locked; as, to unlock a door or a chest." {
     }
-
+    
+    sense definition="To open, in general; to lay open; to undo." {
+      
+      example sentence="Unlock your springs, and open all your shades." {
+        citation source="Pope."
+      }
+      
+      example sentence="[Lord] unlock the spell of sin." {
+        citation source="J. H. Newman."
+      }
+    }
   }
-
-  phrase key="Lock" {
-    definition "To unfasten, as what is locked; as, to unlock a door or a chest"
-  }
-
 }

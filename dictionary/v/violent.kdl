@@ -1,29 +1,81 @@
 dictionary-entry headword="Violent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vi\"o*lent" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[F., from L. violentus, from vis strength, force; probably akin to Gr. � a muscle, strength.]"
+  pronunciation respelling="Vi′o-lent" language="en" script="Latn"
+  pronunciation respelling="Vi′o-lent" language="en" script="Latn"
+  pronunciation respelling="Vi′o-lent" language="en" script="Latn"
+  pronunciation respelling="Vi′o-lent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Moving or acting with physical strength; urged or impelled with force; excited by strong feeling or passion; forcible; vehement; impetuous; fierce; furious; severe; as, a violent blow; the violent attack of a disease. Float upon a wild and violent sea. --Shak. A violent cross wind from either coast. --Milton" {
+    
+    sense definition="Moving or acting with physical strength; urged or impelled with force; excited by strong feeling or passion; forcible; vehement; impetuous; fierce; furious; severe; as, a violent blow; the violent attack of a disease." {
+      
+      example sentence="Float upon a wild and violent sea." {
+        citation source="Shak."
+      }
+      
+      example sentence="A violent cross wind from either coast." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Acting, characterized, or produced by unjust or improper force; outrageous; unauthorized; as, a violent attack on the right of free speech. To bring forth more violent deeds. --Milton. Some violent hands were laid on Humphrey's life. --Shak" {
+    
+    sense definition="Acting, characterized, or produced by unjust or improper force; outrageous; unauthorized; as, a violent attack on the right of free speech." {
+      
+      example sentence="To bring forth more violent deeds." {
+        citation source="Milton."
+      }
+      
+      example sentence="Some violent hands were laid on Humphrey’s life." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Produced or effected by force; not spontaneous; unnatural; abnormal." {
+      
+      example sentence="These violent delights have violent ends." {
+        citation source="Shak."
+      }
+      
+      example sentence="No violent state can be perpetual." {
+        citation source="T. Burnet."
+      }
+      
+      example sentence="""
+Ease would recant
+ Vows made in pain, as violent and void.
+""" {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Scots Law"
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Produced or effected by force; not spontaneous; unnatural; abnormal. These violent delights have violent ends. --Shak. No violent state can be perpetual. --T. Burnet. Ease would recant Vows made in pain, as violent and void. --Milton" {
+    
+    sense definition="An assailant." {
     }
-
   }
-
-  phrase key="Violent presumption" {
-    definition "presumption of a fact that arises from proof of circumstances which necessarily attend such facts"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To urge with violence." {
+    }
   }
-
-  phrase key="Violent profits" {
-    definition "rents or profits of an estate obtained by a tenant wrongfully holding over after warning. They are recoverable in a process of removing. Syn: Fierce; vehement; outrageous; boisterous; turbulent; impetuous; passionate; severe; extreme. Violent \\Vi\"o*lent\\, v. t. To urge with violence. [Obs.] --Fuller. Violent \\Vi\"o*lent\\, v. i. To be violent; to act violently. [Obs.] The grief is fine, full, perfect, that I taste, And violenteth in a sense as strong As that which causeth it. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be violent; to act violently." {
+      
+      example sentence="""
+The grief is fine, full, perfect, that I taste,
+ And violenteth in a sense as strong
+ As that which causeth it.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

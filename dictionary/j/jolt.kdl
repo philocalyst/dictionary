@@ -1,10 +1,27 @@
 dictionary-entry headword="Jolt" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Jolt (jlt), v. i. [imp. & p. p. ; p. pr. & vb. n. Jolting.] [Prob. fr. jole, joll, jowl, and originally meaning, to knock on the head. See .] To shake with short, abrupt risings and fallings, as a carriage moving on rough ground; as, the coach jolts. Jolt \\Jolt\\, v. t. To cause to shake with a sudden up and down motion, as in a carriage going over rough ground, or on a high-trotting horse; as, the horse jolts the rider; fast driving jolts the carriage and the passengers. Jolt \\Jolt\\, n. A sudden shock or jerk; a jolting motion, as in a carriage moving over rough ground. The first jolt had like to have shaken me out. --Swift" {
-      cross-reference type="related term" target="Jolted"
-      cross-reference type="related term" target="Jowl"
+  
+  etymology "[Prob. fr. jole, joll, jowl, and orig. meaning, to knock on the head. See Jowl.]"
+  pronunciation respelling="(jōlt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shake with short, abrupt risings and fallings, as a carriage moving on rough ground; as, the coach jolts." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to move with a sudden motion, especially an up and down motion, as in a carriage going over rough ground, or on a high-trotting horse; as, the horse jolts the rider; fast driving jolts the carriage and the passengers." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sudden shock or jerk; a jolting motion, as in a carriage moving over rough ground." {
+      
+      example sentence="The first jolt had like to have shaken me out." {
+        citation source="Swift."
+      }
+    }
+  }
 }

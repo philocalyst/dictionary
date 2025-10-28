@@ -1,18 +1,32 @@
 dictionary-entry headword="Submerge" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sub*merge\"" region="General American"
-
-  etymology "imp. & p. p. {Submerged}; p. pr. & vb. n. {Submerging}."
-
-  part-of-speech pos="noun" {
-    sense definition="To put under water; to plunge" {
+  
+  etymology "[L. submergere, submersum; sub under + mergere to plunge: cf. F. submerger. See Merge.]"
+  pronunciation respelling="Sub-merge′" language="en" script="Latn"
+  pronunciation respelling="Sub-merge′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put under water; to plunge." {
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To cover or overflow with water; to inundate; to flood; to drown. I would thou didst, So half my Egypt were submerged. --Shak. Submerge \\Sub*merge\"\\, v. i. To plunge into water or other fluid; to be buried or covered, as by a fluid; to be merged; hence, to be completely included. Some say swallows submerge in ponds. --Gent. Mag" {
+    
+    sense definition="To cover or overflow with water; to inundate; to flood; to drown." {
+      
+      example sentence="""
+I would thou didst,
+ So half my Egypt were submerged.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To plunge into water or other fluid; to be buried or covered, as by a fluid; to be merged; hence, to be completely included." {
+      
+      example sentence="Some say swallows submerge in ponds." {
+        citation source="Gent. Mag."
+      }
+    }
+  }
 }

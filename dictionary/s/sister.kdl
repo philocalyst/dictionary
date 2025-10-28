@@ -1,37 +1,32 @@
 dictionary-entry headword="Sister" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sis\"ter" region="General American"
-
-  etymology "OE. sister, fr. Icel. systir; also suster, from AS. sweostor, sweoster, swuster, akin to OFries. sweester, suster, LG. s[\"u"
-
-  part-of-speech pos="adjective" {
-    sense definition="A female who has the same parents with another person, or who has one of them only. In the latter case, she is more definitely called a half sister. The correlative of brother. I am the sister of one Claudio. --Shak" {
-    }
-
-    sense definition="A woman who is closely allied to, or assocciated with, another person, as in the sdame faith, society, order, or community. --James ii. 15" {
-    }
-
-  }
-
+  
+  etymology "[OE. sister, fr. Icel. systir; also suster, from AS. sweostor, sweoster, swuster, akin to OFries. sweester, suster, LG. süster, suster, D. zuster, OS. & OHG. swestar, G. schwester, Icel. systir, Sw. syster, Dan. söster, Goth. swistar, Lith. ses�, Russ. sestra, Pol. siostra, L. soror, Skr. svasr. √298. Cf. Cousin.]"
+  pronunciation respelling="Sis′ter" language="en" script="Latn"
+  pronunciation respelling="Sis′ter" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One of the same kind, or of the same condition; -- generally used adjectively; as, sister fruits. --Pope" {
+    
+    sense definition="A female who has the same parents with another person, or who has one of them only. In the latter case, she is more definitely called a half sister. The correlative of brother." {
+      
+      example sentence="I am the sister of one Claudio." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A woman who is closely allied to, or associated with, another person, as in the sister faith, society, order, or community." {
+    }
+    
+    sense definition="One of the same kind, or of the same condition; – generally used adjectively; as, sister fruits." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="R. C. Ch."
+    }
   }
-
-  phrase key="Sister Block" {
-    definition "a tackle block having two sheaves, one above the other"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To be sister to; to resemble closely." {
+    }
   }
-
-  phrase key="Sister hooks" {
-    definition "a pair of hooks fitted together, the shank of one forming a mousing for the other; -- called also"
-  }
-
-  phrase key="Sister of charity" {
-    definition "See under"
-  }
-
-  phrase key="Charity" {
-    definition "and . Sister \\Sis\"ter\\, v. t. To be sister to; to resemble closely. --Shak"
-  }
-
 }

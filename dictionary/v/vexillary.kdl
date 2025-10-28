@@ -1,20 +1,24 @@
 dictionary-entry headword="Vexillary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vex\"il*lar" region="General American"
-
-  etymology "Cf. F. vexillaire, L. vexillarius a standard bearer."
-
+  
+  etymology "[Cf. F. vexillaire, L. vexillarius a standard bearer.]"
+  pronunciation respelling="Vex′il-lar" language="en" script="Latn"
+  pronunciation respelling="Vex′il-la-ry" language="en" script="Latn"
+  pronunciation respelling="Vex′il-la-ry" language="en" script="Latn"
+  
+  part-of-speech pos="unknown" {
+    
+    sense definition="Of or pertaining to an ensign or standard." {
+    }
+    
+    sense definition="Of or pertaining to the vexillum, or upper petal of papilionaceous flowers." {
+      
+      label type="domain" value="Bot."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to an ensign or standard" {
+    
+    sense definition="A standard bearer." {
     }
-
-    sense definition="Of or pertaining to the vexillum, or upper petal of papilionaceous flowers" {
-      label type="domain" value="Botany"
-    }
-
   }
-
-  phrase key="Vexilary [ae]stivation" {
-    definition "a mode of stivation in which one large upper petal folds over, and covers, the other smaller petals, as in most papilionaceous plants. Vexillary \\Vex\"il*la*ry\\, n. [L. vexillarius: cf. F. vexillaire.] A standard bearer. --Tennyson"
-  }
-
 }

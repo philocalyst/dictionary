@@ -1,12 +1,16 @@
 dictionary-entry headword="Conductance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*duct\"ance" region="General American"
-
+  
+  etymology "[Conduct, v. + -ance.]"
+  pronunciation respelling="(kŏn-dŭk′tans)" language="en" script="Latn"
+  pronunciation respelling="Con-duct′ance " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Conductance (kn*d[u^]k\"tans), n. [Conduct, v. + -ance.] Conducting power; -- the reciprocal of . A suggested unit is the mho, the reciprocal of the ohm. Conductance is an attribute of any specified conductor, and refers to its shape, length, and other factors. Conductivity is an attribute of any specified material without direct reference to its shape or other factors. --Sloane's Elec. Dict" {
-      label type="domain" value="Elec"
-      cross-reference type="related term" target="resistance"
+    
+    sense definition="Conducting power; – the reciprocal of resistance. A suggested unit is the mho, the reciprocal of the ohm." {
+      
+      example sentence="Conductance is an attribute of any specified conductor, and refers to its shape, length, and other factors. Conductivity is an attribute of any specified material without direct reference to its shape or other factors." {
+        citation source="Sloane’s Elec. Dict."
+      }
     }
-
   }
-
 }

@@ -1,35 +1,39 @@
 dictionary-entry headword="Corrosive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cor*ro\"sive" region="General American"
-
-  etymology "Corrosives"
-
-  part-of-speech pos="noun" {
-    sense definition="That which has the quality of eating or wearing away gradually. act either directly, by chemically destroying the part, or indirectly by causing inflammation and gangrene. --Dunglison" {
-    }
-
-    sense definition="Having the quality of fretting or vexing. Care is no cure, but corrosive. --Shak" {
-    }
-
-  }
-
-  part-of-speech pos="adverb" {
-    sense definition="That which has the power of fretting or irritating. Such speeches . . . are grievous corrosives. --Hooker. -- , adv. -- , n. Corrosive \\Cor*ro\"sive\\ (k?r-r?\"s?v), a. [Cf. F. corrosif.]" {
-      cross-reference type="related term" target="Cor*ro\"sive*ly"
-      cross-reference type="related term" target="Cor*ro\"sive*ness"
-    }
-
-  }
-
+  
+  etymology "[Cf. F. corrosif.]"
+  pronunciation respelling="(k?r-r?′s?v)" language="en" script="Latn"
+  pronunciation respelling="Cor-ro′sive " language="en" script="Latn"
+  pronunciation respelling="Cor-ro′sive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Eating away; having the power of gradually wearing, changing, or destroying the texture or substance of a body; as, the corrosive action of an acid. --Grew. --Thomson" {
-      example "Corrosive liquors."
-      example "Corrosive famine."
+    
+    sense definition="Eating away; having the power of gradually wearing, changing, or destroying the texture or substance of a body; as, the corrosive action of an acid." {
     }
-
+    
+    sense definition="Having the quality of fretting or vexing." {
+      
+      example sentence="Care is no cure, but corrosive." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Chem."
+    }
   }
-
-  phrase key="Corrosive sublimate" {
-    definition "mercuric chloride, ; so called because obtained by sublimation, and because of its harsh irritating action on the body tissue. Usually it is in the form of a heavy, transparent, crystalline substance, easily soluble, and of an acrid, burning taste. It is a virulent poison, a powerful antiseptic, and an excellent antisyphilitic; called also . It is to be carefully distinguished from calomel, the mild chloride of mercury"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which has the quality of eating or wearing away gradually." {
+      
+      example sentence="[Corrosives] act either directly, by chemically destroying the part, or indirectly by causing inflammation and gangrene." {
+        citation source="Dunglison."
+      }
+    }
+    
+    sense definition="That which has the power of fretting or irritating." {
+      
+      example sentence="Such speeches . . . are grievous corrosives." {
+        citation source="Hooker."
+      }
+    }
   }
-
 }

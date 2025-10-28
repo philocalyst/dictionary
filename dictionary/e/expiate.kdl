@@ -1,18 +1,33 @@
 dictionary-entry headword="Expiate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"pi*ate" region="General American"
-
-  etymology "L. expiatus,p. p"
-
+  
+  etymology "[L. expiatus, p. p. of expiare to expiate; ex out + piare to seek to appease, to purify with sacred rites, fr. pius pious. See Pious.]"
+  pronunciation respelling="Ex′pi-ate" language="en" script="Latn"
+  pronunciation respelling="Ex′pi-ate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To extinguish the guilt of by sufferance of penalty or some equivalent; to make complete satisfaction for; to atone for; to make amends for; to make expiation for; as, to expiate a crime, a guilt, or sin." {
+      
+      example sentence="To expiate his treason, hath naught left." {
+        citation source="Milton."
+      }
+      
+      example sentence="The Treasurer obliged himself to expiate the injury." {
+        citation source="Clarendon."
+      }
+    }
+    
+    sense definition="To purify with sacred rites." {
+      
+      example sentence="Neither let there be found among you any one that shall expiate his son or daughter, making them to pass through the fire." {
+        citation source="Deut. xviii. 10 (Douay version)"
+      }
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="To extinguish the guilt of by sufferance of penalty or some equivalent; to make complete satisfaction for; to atone for; to make amends for; to make expiation for; as, to expiate a crime, a guilt, or sin. To expiate his treason, hath naught left. --Milton. The Treasurer obliged himself to expiate the injury. --Clarendon" {
+    
+    sense definition="Terminated." {
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To purify with sacred rites. [Obs.] Neither let there be found among you any one that shall expiate his son or daughter, making them to pass through the fire. --Deut. xviii. 10 (Douay version)" {
-    }
-
-  }
-
 }

@@ -1,21 +1,54 @@
 dictionary-entry headword="Rob" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F.; cf. Sp. rob, It. rob, robbo, Pg. robe, arrobe, Ar. rubb, robb, Per. rub."
-
-  part-of-speech pos="verb" {
-    sense definition="Rob , v. i. To take that which belongs to another, without right or permission, esp. by violence. I am accursed to rob in that thief's company. --Shak. Rob \\Rob\\, n. The inspissated juice of ripe fruit, obtained by evaporation of the juice over a fire till it acquires the consistence of a sirup. It is sometimes mixed with honey or sugar. [Written also , and .] Rob \\Rob\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="rhob"
-      cross-reference type="related term" target="rohob"
-      cross-reference type="related term" target="Robbed"
+  
+  etymology "[F.; cf. Sp. rob, It. rob, robbo, Pg. robe, arrobe, Ar. rubb, robb, Per. rub.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The inspissated juice of ripe fruit, obtained by evaporation of the juice over a fire till it acquires the consistence of a sirup. It is sometimes mixed with honey or sugar." {
     }
-
   }
-
-  phrase key="Robbing" {
-    definition "] 114. See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take (something) away from by force; to strip by stealing; to plunder; to pillage; to steal from." {
+      
+      example sentence="""
+Who would rob a hermit of his weeds,
+ His few books, or his beads, or maple dish?
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+He that is robbed, not wanting what is stolen,
+ Let him not know it, and he’s not robbed at all.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="To be executed for robbing a church." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To take the property of (any one) from his person, or in his presence, feloniously, and against his will, by violence or by putting him in fear." {
+    }
+    
+    sense definition="To deprive of, or withhold from, unjustly or injuriously; to defraud; as, to rob one of his rest, or of his good name; a tree robs the plants near it of sunlight." {
+      
+      example sentence="I never robbed the soldiers of their pay." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Reave" {
-    definition "To take (something) away from by force; to strip by stealing; to plunder; to pillage; to steal from. Who would rob a hermit of his weeds, His few books, or his beads, or maple dish? --Milton. He that is robbed, not wanting what is stolen, Let him not know it, and he's not robbed at all. --Shak. To be executed for robbing a church. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take that which belongs to another, without right or permission, esp. by violence." {
+      
+      example sentence="I am accursed to rob in that thief's company." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

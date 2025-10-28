@@ -1,27 +1,28 @@
 dictionary-entry headword="Aliment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al\"i*ment" region="General American"
-
-  etymology "L. alimentum, fr. alere to nourish; akin to Goth. alan to grow, Icel. ala to nourish: cf. F. aliment. See {Old}."
-
-  part-of-speech pos="adjective" {
-    sense definition="That which nourishes; food; nutriment; anything which feeds or adds to a substance in natural growth. Hence: The necessaries of life generally: sustenance; means of support. Aliments of their sloth and weakness. --Bacon" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="An allowance for maintenance. [Scot.] Aliment \\Al\"i*ment\\, v. t" {
-    }
-
-  }
-
+  
+  etymology "[L. alimentum, fr. alere to nourish; akin to Goth. alan to grow, Icel. ala to nourish: cf. F. aliment. See Old.]"
+  pronunciation respelling="Al′i-ment" language="en" script="Latn"
+  pronunciation respelling="Al′i-ment" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To nourish; to support" {
+    
+    sense definition="That which nourishes; food; nutriment; anything which feeds or adds to a substance in natural growth. Hence: The necessaries of life generally: sustenance; means of support." {
+      
+      example sentence="Aliments of their sloth and weakness." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="To provide for the maintenance of. [Scot.]" {
+    
+    sense definition="An allowance for maintenance." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To nourish; to support." {
+    }
+    
+    sense definition="To provide for the maintenance of." {
+    }
+  }
 }

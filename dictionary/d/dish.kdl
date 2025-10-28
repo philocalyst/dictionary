@@ -1,25 +1,48 @@
 dictionary-entry headword="Dish" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Dish , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Dished"
+  
+  etymology "[AS. disc, L. discus dish, disc, quoit, fr. Gr. δίσκοσ quoit, fr. δικεῖν to throw. Cf. Dais, Desk, Disc, Discus.]"
+  pronunciation respelling="(dĭsh)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A vessel, as a platter, a plate, a bowl, used for serving up food at the table." {
+      
+      example sentence="She brought forth butter in a lordly dish." {
+        citation source="Judg. v. 25."
+      }
     }
-
+    
+    sense definition="The food served in a dish; hence, any particular kind of food, especially prepared food; as, a cold dish; a warm dish; a delicious dish. “A dish fit for the gods.”" {
+      
+      example sentence="Home-home dishes that drive one from home." {
+        citation source="Hood."
+      }
+    }
+    
+    sense definition="The state of being concave, or like a dish, or the degree of such concavity; as, the dish of a wheel." {
+    }
+    
+    sense definition="A hollow place, as in a field." {
+    }
+    
+    sense definition="A trough about 28 inches long, 4 deep, and 6 wide, in which ore is measured." {
+    }
+    
+    sense definition="That portion of the produce of a mine which is paid to the land owner or proprietor." {
+    }
   }
-
-  phrase key="Dishing" {
-    definition "To put in a dish, ready for the table"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put in a dish, ready for the table." {
+    }
+    
+    sense definition="To make concave, or depress in the middle, like a dish; as, to dish a wheel by inclining the spokes." {
+    }
+    
+    sense definition="To frustrate; to beat; to ruin." {
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="To dish out" {
-    definition "To serve out of a dish; to distribute in portions at table"
-  }
-
-  phrase key="To dish up" {
-    definition "to take (food) from the oven, pots, etc., and put in dishes to be served at table. Dish \\Dish\\, n. [AS. disc, L. discus dish, disc, quoit, fr. Gr. ? quoit, fr. ? to throw. Cf"
-  }
-
-  phrase key="Discus" {
-    definition "A vessel, as a platter, a plate, a bowl, used for serving up food at the table. She brought forth butter in a lordly dish. --Judg. v. 25"
-  }
-
 }

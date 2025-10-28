@@ -1,19 +1,20 @@
 dictionary-entry headword="Seclude" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Se*clude" region="General American"
-
-  etymology "imp. & p. p. {Secluded}; p. pr. & vb. n. {Secluding}."
-
-  part-of-speech pos="noun" {
-    sense definition="To shut up apart from others; to withdraw into, or place in, solitude; to separate from society or intercourse with others. Let Eastern tyrants from the light of heaven Seclude their bosom slaves. --Thomson" {
+  
+  etymology "[L. secludere, seclusum; pref. se- aside + claudere to shut. See Close, transitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To shut up apart from others; to withdraw into, or place in, solitude; to separate from society or intercourse with others." {
+      
+      example sentence="""
+Let Eastern tyrants from the light of heaven
+ Seclude their bosom slaves.
+""" {
+        citation source="Thomson."
+      }
     }
-
-    sense definition="To shut or keep out; to exclude. [Obs.] --Evelyn. --" {
+    
+    sense definition="To shut or keep out; to exclude." {
     }
-
   }
-
-  phrase key="Se*clud\"ed*ly" {
-    definition "adv. -- , n"
-  }
-
 }

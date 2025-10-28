@@ -1,19 +1,50 @@
 dictionary-entry headword="Welk" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Welk , n. A pustule. See 2d . Welk \\Welk\\, n. A whelk. [R.] Welk \\Welk\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="Whelk"
-      cross-reference type="related term" target="Welked"
+  
+  etymology "[OE. welken; cf. D. & G. welken to wither, G. welk withered, OHG. welc moist. See Welkin, and cf. Wilt.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To wither; to fade; also, to decay; to decline; to wane." {
+      
+      example sentence="When ruddy Phoebus ’gins to welk in west." {
+        citation source="Spenser."
+      }
+      
+      example sentence="The church, that before by insensible degrees welked and impaired, now with large steps went down hill decaying." {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Welking" {
-    definition "] [OE. welken; cf. D. & G. welken to wither, G. welk withered, OHG. welc moist. See , and cf"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to wither; to wilt." {
+      
+      example sentence="Mot thy welked neck be to-broke [broken]." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="To contract; to shorten." {
+      
+      example sentence="Now sad winter welked hath the day." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To soak; also, to beat severely." {
+    }
   }
-
-  phrase key="Wilt" {
-    definition "To cause to wither; to wilt. [Obs.] Mot thy welked neck be to-broke [broken]. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pustule. See 2d Whelk." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A whelk." {
+    }
+  }
 }

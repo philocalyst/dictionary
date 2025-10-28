@@ -1,28 +1,55 @@
 dictionary-entry headword="Wattle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wat\"tle" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Wattle , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wattled"
+  
+  etymology "[AS. watel, watul, watol, hurdle, covering, wattle; cf. OE. watel a bag. Cf. Wallet.]"
+  pronunciation respelling="Wat′tle" language="en" script="Latn"
+  pronunciation respelling="Wat′tle" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A twig or flexible rod; hence, a hurdle made of such rods." {
+      
+      example sentence="""
+And there he built with wattles from the marsh
+ A little lonely church in days of yore.
+""" {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="A rod laid on a roof to support the thatch." {
+    }
+    
+    sense definition="A naked fleshy, and usually wrinkled and highly colored, process of the skin hanging from the chin or throat of a bird or reptile." {
+    }
+    
+    sense definition="Barbel of a fish." {
+    }
+    
+    sense definition="The astringent bark of several Australian trees of the genus Acacia, used in tanning; – called also wattle bark." {
+    }
+    
+    sense definition="Material consisting of wattled twigs, withes, etc., used for walls, fences, and the like." {
+    }
+    
+    sense definition="In Australasia, any tree of the genus Acacia; – so called from the wattles, or hurdles, which the early settlers made of the long, pliable branches or of the split stems of the slender species. The bark of such trees is also called wattle. See also Savanna wattle, under Savanna." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Wattling" {
-    definition "To bind with twigs"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bind with twigs." {
+    }
+    
+    sense definition="To twist or interweave, one with another, as twigs; to form a network with; to plat; as, to wattle branches." {
+    }
+    
+    sense definition="To form, by interweaving or platting twigs." {
+      
+      example sentence="The folded flocks, penned in their wattled cotes." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="wattle bark" {
-    definition "(b) The trees from which the bark is obtained. See"
-  }
-
-  phrase key="Savanna wattle" {
-    definition "under"
-  }
-
-  phrase key="Wattle turkey" {
-    definition "Material consisting of wattled twigs, withes, etc., used for walls, fences, and the like. --Frances Macnab"
-    example "The pailsade of wattle."
-  }
-
 }

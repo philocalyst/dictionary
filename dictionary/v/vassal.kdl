@@ -1,21 +1,32 @@
 dictionary-entry headword="Vassal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vas\"sal" region="General American"
-
-  etymology "F., fr. LL. vassallus, vassus; of Celtic origin; cf. W. & Corn. gwas a youth, page, servant, Arm. gwaz a man, a male. Cf. {Valet}, {Varlet}, {Vavasor}."
-
+  
+  etymology "[F., fr. LL. vassallus, vassus; of Celtic origin; cf. W. & Corn. gwas a youth, page, servant, Arm. gwaz a man, a male. Cf. Valet, Varlet, Vavasor.]"
+  pronunciation respelling="Vas′sal" language="en" script="Latn"
+  pronunciation respelling="Vas′sal" language="en" script="Latn"
+  pronunciation respelling="Vas′sal" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The grantee of a fief, feud, or fee; one who holds land of a superior, and who vows fidelity and homage to him; a feudatory; a feudal tenant." {
+    }
+    
+    sense definition="A subject; a dependent; a servant; a bondman; a slave." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="The grantee of a fief, feud, or fee; one who holds land of superior, and who vows fidelity and homage to him; a feudatory; a feudal tenant. --Burrill" {
-      label type="domain" value="Feud. Law"
+    
+    sense definition="Resembling a vassal; slavish; servile." {
+      
+      example sentence="The sun and every vassal star." {
+        citation source="Keble."
+      }
     }
-
-    sense definition="A subject; a dependent; a servant; a slave. --Milton" {
-      example "The vassals of his anger."
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To treat as a vassal; to subject to control; to enslave." {
     }
-
   }
-
-  phrase key="Rear vassal" {
-    definition "the vassal of a vassal; an arriere vassal. Vassal \\Vas\"sal\\, a. Resembling a vassal; slavish; servile. The sun and every vassal star. --Keble. Vassal \\Vas\"sal\\, v. t. To treat as a vassal; to subject to control; to enslave. --Beau. & Fl"
-  }
-
 }

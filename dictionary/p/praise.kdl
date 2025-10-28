@@ -1,14 +1,51 @@
 dictionary-entry headword="Praise" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Praise , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Praised"
+  
+  etymology "[OE. preisen, OF. preisier, prisier, F. priser, L. pretiare to prize, fr. pretium price. See Price, noun, and cf. Appreciate, Praise, noun, Prize, verb]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To commend; to applaud; to express approbation of; to laud; – applied to a person or his acts." {
+      
+      example sentence="Let her own works praise her in the gates." {
+        citation source="Prov. xxxi. 31."
+      }
+      
+      example sentence="""
+We praise not Hector, though his name, we know,
+ Is great in arms; ’t is hard to praise a foe.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To extol in words or song; to magnify; to glorify on account of perfections or excellent works; to do honor to; to display the excellence of; – applied especially to the Divine Being." {
+      
+      example sentence="Praise ye him, all his angels; praise ye him, all his hosts!" {
+        citation source="Ps. cxlviii. 2."
+      }
+    }
+    
+    sense definition="To value; to appraise." {
+    }
   }
-
-  phrase key="Praising" {
-    definition "To commend; to applaud; to express approbation of; to laud; -- applied to a person or his acts. --Chaucer. Let her own works praise her in the gates. --Prov. xxxi. 31. We praise not Hector, though his name, we know, Is great in arms; 't is hard to praise a foe. --Dryden"
-    example "I praise well thy wit."
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Commendation for worth; approval expressed; honor rendered because of excellence or worth; laudation; approbation." {
+      
+      example sentence="There are men who always confound the praise of goodness with the practice." {
+        citation source="Rambler."
+      }
+    }
+    
+    sense definition="Especially, the joyful tribute of gratitude or homage rendered to the Divine Being; the act of glorifying or extolling the Creator; worship, particularly worship by song, distinction from prayer and other acts of worship; as, a service of praise." {
+    }
+    
+    sense definition="The object, ground, or reason of praise." {
+      
+      example sentence="He is thy praise, and he is thy God." {
+        citation source="Deut. x. 21."
+      }
+    }
   }
-
 }

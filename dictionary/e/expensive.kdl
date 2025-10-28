@@ -1,20 +1,24 @@
 dictionary-entry headword="Expensive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*pen\"sive" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Occasioning expense; calling for liberal outlay; costly; dear; liberal; as, expensive dress; an expensive house or family. War is expensive, and peace desirable. --Burke" {
-    }
-
-  }
-
+  pronunciation respelling="Ex-pen′sive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Free in expending; very liberal; especially, in a bad scene; extravagant; lavish. An active, expensive, indefatigable goodness. --Sprat. The idle and expensive are dangerous. --Sir W. Temple. Syn: Costly; dear; high-priced; lavish; extravagant. --" {
+    
+    sense definition="Occasioning expense; calling for liberal outlay; costly; dear; liberal; as, expensive dress; an expensive house or family." {
+      
+      example sentence="War is expensive, and peace desirable." {
+        citation source="Burke."
+      }
     }
-
+    
+    sense definition="Free in expending; very liberal; especially, in a bad sense: extravagant; lavish." {
+      
+      example sentence="An active, expensive, indefatigable goodness." {
+        citation source="Sprat."
+      }
+      
+      example sentence="The idle and expensive are dangerous." {
+        citation source="Sir W. Temple."
+      }
+    }
   }
-
-  phrase key="Ex*pen\"sive*ly" {
-    definition "adv. -- , n"
-  }
-
 }

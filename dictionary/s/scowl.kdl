@@ -1,32 +1,48 @@
 dictionary-entry headword="Scowl" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Scowled} (skould); p. pr. & vb. n. {Scowling}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To wrinkle the brows, as in frowning or displeasure; to put on a frowning look; to look sour, sullen, severe, or angry. She scowled and frowned with froward countenance. --Spenser" {
+  
+  etymology "[Akin to Dan. skule; cf. Icel. skolla to skulk, LG. schulen to hide one’s self, D. schuilen, G. schielen to squint, Dan. skele, Sw. skela, AS. sceolh squinting. Cf. Skulk.]"
+  pronunciation respelling="(skoul)" language="en" script="Latn"
+  pronunciation respelling="(skould)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To wrinkle the brows, as in frowning or displeasure; to put on a frowning look; to look sour, sullen, severe, or angry." {
+      
+      example sentence="She scowled and frowned with froward countenance." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="To look at or repel with a scowl or a frown. --Milton" {
+    
+    sense definition="Hence, to look gloomy, dark, or threatening; to lower." {
     }
-
-    sense definition="To express by a scowl; as, to scowl defiance. Scowl \\Scowl\\, n" {
-    }
-
-    sense definition="Hence, gloom; dark or threatening aspect. --Burns. A ruddy storm, whose scowl Made heaven's radiant face look foul. --Crashaw" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Hence, to look gloomy, dark, or threatening; to lower. --Thomson. Scowl \\Scowl\\, v. t" {
-      example "The scowling heavens."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To look at or repel with a scowl or a frown." {
     }
-
+    
+    sense definition="To express by a scowl; as, to scowl defiance." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="The wrinkling of the brows or face in frowing; the expression of displeasure, sullenness, or discontent in the countenance; an angry frown. With solemn phiz, and critic scowl. --Lloyd" {
+    
+    sense definition="The wrinkling of the brows or face in frowing; the expression of displeasure, sullenness, or discontent in the countenance; an angry frown." {
+      
+      example sentence="With solemn phiz, and critic scowl." {
+        citation source="Lloyd."
+      }
     }
-
+    
+    sense definition="Hence, gloom; dark or threatening aspect." {
+      
+      example sentence="""
+A ruddy storm, whose scowl
+ Made heaven's radiant face look foul.
+""" {
+        citation source="Crashaw."
+      }
+    }
   }
-
 }

@@ -1,16 +1,44 @@
 dictionary-entry headword="Recline" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*cline\"" region="General American"
-
-  etymology "imp. & p. p. {Reclined}; p. pr. & vb. n. {Reclining}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To lean or incline; as, to recline against a wall" {
+  
+  etymology "[L. reclinare; pref. re- re- + clinare to lean, incline. See Incline, Lean to incline.]"
+  pronunciation respelling="(rē̍-klīn′)" language="en" script="Latn"
+  pronunciation respelling="(rē̍-klīnd′)" language="en" script="Latn"
+  pronunciation respelling="Re-cline′ " language="en" script="Latn"
+  pronunciation respelling="Re-cline′" language="en" script="Latn"
+  pronunciation respelling="Re-cline′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause or permit to lean, incline, rest, etc.; to place in a recumbent position; as, to recline the head on the hand." {
+      
+      example sentence="""
+The mother
+ Reclined her dying head upon his breast.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To assume, or to be in, a recumbent position; as, to recline on a couch. Recline \\Re*cline\"\\, a. [L. reclinis. See , v. t.] Having a reclining posture; leaning; reclining. [R.] They sat, recline On the soft downy bank, damasked with flowers. --Milton" {
-      cross-reference type="related term" target="Recline"
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lean or incline; as, to recline against a wall." {
+    }
+    
+    sense definition="To assume, or to be in, a recumbent position; as, to recline on a couch." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Having a reclining posture; leaning; reclining." {
+      
+      example sentence="""
+They sat, recline
+ On the soft downy bank, damasked with flowers.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

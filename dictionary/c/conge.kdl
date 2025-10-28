@@ -1,37 +1,41 @@
-dictionary-entry headword="Cong'e" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con`g['e]\"" region="General American"
-
-  etymology "F., leave, permission, fr. L. commeatus a going back and forth, a leave of absence, furlough, fr. commeare, -meatum, to go and come; com- + meare to go. Cf. {Permeate}."
-
+dictionary-entry headword="Conge" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F., leave, permission, fr. L. commeatus a going back and forth, a leave of absence, furlough, fr. commeare, -meatum, to go and come; com- + meare to go. Cf. Permeate.]"
+  pronunciation respelling="(kôNˊzhā̍′; E. kŏn′jē; 277)" language="en" script="Latn"
+  pronunciation respelling="(kŏn′jē)" language="en" script="Latn"
+  pronunciation respelling="(kŏn′jēd)" language="en" script="Latn"
+  pronunciation respelling="Conˊgé′ " language="en" script="Latn"
+  pronunciation respelling="Con′ge " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of taking leave; parting ceremony; farewell; also, dismissal. Should she pay off old Briggs and give her her cong['e]? --Thackeray" {
+    
+    sense definition="The act of taking leave; parting ceremony; farewell; also, dismissal." {
+      
+      example sentence="Should she pay off old Briggs and give her her congé?" {
+        citation source="Thackeray."
+      }
     }
-
-    sense definition="An apophyge. --Gwilt" {
-      label type="domain" value="Arch"
+    
+    sense definition="The customary act of civility on any occasion; a bow or a courtesy." {
+      
+      example sentence="The captain salutes you with congé profound." {
+        citation source="Swift."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The customary act of civility on any occasion; a bow or a courtesy. The captain salutes you with cong['e] profound. --Swift" {
+    
+    sense definition="An apophyge." {
+      
+      label type="domain" value="Eccl."
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Conge , v. i. [Imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Congeed"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To take leave with the customary civilities; to bow ceremoniously, or courtesy." {
+      
+      example sentence="I have congeed with the duke, done my adieu with his nearest." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Cong['e] d'['e]lire" {
-    definition "the sovereign's license or permission to a dean and chapter to choose as bishop the person nominated in the missive"
-  }
-
-  phrase key="Congeing" {
-    definition "] dier, fr. cong['e]. See , n.] To take leave with the customary civilities; to bow or courtesy. I have congeed with the duke, done my adieu with his nearest. --Shak"
-  }
-
 }

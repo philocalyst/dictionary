@@ -1,24 +1,41 @@
 dictionary-entry headword="Hive" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. hive, huve, AS. h?fe."
-
-  part-of-speech pos="adjective" {
-    sense definition="A box, basket, or other structure, for the reception and habitation of a swarm of honeybees. --Dryden" {
+  
+  etymology "[OE. hive, huve, AS. h�fe.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A box, basket, or other structure, for the reception and habitation of a swarm of honeybees." {
     }
-
-    sense definition="The bees of one hive; a swarm of bees. --Shak" {
+    
+    sense definition="The bees of one hive; a swarm of bees." {
     }
-
-    sense definition="A place swarming with busy occupants; a crowd. The hive of Roman liars. --Tennyson" {
+    
+    sense definition="A place swarming with busy occupants; a crowd." {
+      
+      example sentence="The hive of Roman liars." {
+        citation source="Tennyson."
+      }
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Hive bee" {
-    definition "the honeybee. Hive \\Hive\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To collect into a hive; to place in, or cause to enter, a hive; as, to hive a swarm of bees." {
+    }
+    
+    sense definition="To store up in a hive, as honey; hence, to gather and accumulate for future need; to lay up in store." {
+      
+      example sentence="Hiving wisdom with each studious year." {
+        citation source="Byron."
+      }
+    }
   }
-
-  phrase key="Hiving" {
-    definition "To collect into a hive; to place in, or cause to enter, a hive; as, to hive a swarm of bees"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take shelter or lodgings together; to reside in a collective body." {
+    }
   }
-
 }

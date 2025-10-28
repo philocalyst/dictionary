@@ -1,16 +1,40 @@
 dictionary-entry headword="Counterpoint" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Coun\"ter*point`" region="General American"
-
-  etymology "OF. contrepoincte, corruption of earlier counstepointe, countepointe, F. courtepointe, fr. L. culcita cushion, mattress (see {Quilt}, and cf. {Cushion}) + puncta, fem. p. p. of pungere to prick (see {Point}). The word properly meant a stitched quilt, with the colors broken one into another."
-
+  
+  etymology "[Counter- + point.]"
+  pronunciation respelling="(koun′t?r-pointˊ)" language="en" script="Latn"
+  pronunciation respelling="Coun′ter-pointˊ " language="en" script="Latn"
+  pronunciation respelling="Coun′ter-pointˊ" language="en" script="Latn"
+  pronunciation respelling="Coun′ter-pointˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Counterpoint , n. A coverlet; a cover for a bed, often stitched or broken into squares; a counterpane. See 1st . Embroidered coverlets or counterpoints of purple silk. --Sir T. North. Counterpoint \\Coun\"ter*point`\\ (koun\"t?r-point`), n. [Counter- + point.] An opposite point [Obs.] --Sir E. Sandys. Counterpoint \\Coun\"ter*point`\\, n. [F. contrepoint; cf. It. contrappunto. Cf. .] The setting of note against note in harmony; the adding of one or more parts to a given or melody. (b) The art of polyphony, or composite melody, i. e., melody not single, but moving attended by one or more related melodies. (c) Music in parts; part writing; harmony; polyphonic music. See . Counterpoint, an invention equivalent to a new creation of music. --Whewell" {
-      cross-reference type="related term" target="Counterpane"
-      cross-reference type="related term" target="Contrapuntal"
-      cross-reference type="related term" target="canto fermo"
-      cross-reference type="related term" target="Polyphony"
+    
+    sense definition="An opposite point" {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The setting of note against note in harmony; the adding of one or more parts to a given canto fermo or melody" {
+    }
+    
+    sense definition="The art of polyphony, or composite melody, i. e., melody not single, but moving attended by one or more related melodies." {
+    }
+    
+    sense definition="Music in parts; part writing; harmony; polyphonic music. See Polyphony." {
+      
+      example sentence="Counterpoint, an invention equivalent to a new creation of music." {
+        citation source="Whewell."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A coverlet; a cover for a bed, often stitched or broken into squares; a counterpane. See 1st Counterpane." {
+      
+      example sentence="Embroidered coverlets or counterpoints of purple silk." {
+        citation source="Sir T. North."
+      }
+    }
+  }
 }

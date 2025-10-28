@@ -1,28 +1,46 @@
 dictionary-entry headword="Temperament" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tem\"per*a*ment" region="General American"
-
-  etymology "L. temperamentum a mixing in due proportion, proper measure, temperament: cf. F. temp['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Internal constitution; state with respect to the relative proportion of different qualities, or constituent parts. The common law . . . has reduced the kingdom to its just state and temperament. --Sir M. Hale" {
+  
+  etymology "[L. temperamentum a mixing in due proportion, proper measure, temperament: cf. F. tempérament. See Temper, transitive verb]"
+  pronunciation respelling="Tem′per-a-ment" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Internal constitution; state with respect to the relative proportion of different qualities, or constituent parts." {
+      
+      example sentence="The common law . . . has reduced the kingdom to its just state and temperament." {
+        citation source="Sir M. Hale."
+      }
     }
-
-    sense definition="The act of tempering or modifying; adjustment, as of clashing rules, interests, passions, or the like; also, the means by which such adjustment is effected. Wholesome temperaments of the rashness of popular assemblies. --Sir J. Mackintosh" {
+    
+    sense definition="Due mixture of qualities; a condition brought about by mutual compromises or concessions." {
+      
+      example sentence="However, I forejudge not any probable expedient, any temperament that can be found in things of this nature, so disputable on their side." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Condition with regard to heat or cold; temperature. [Obs.] Bodies are denominated and in proportion to the present temperament of that part of our body to which they are applied. --Locke" {
+    
+    sense definition="The act of tempering or modifying; adjustment, as of clashing rules, interests, passions, or the like; also, the means by which such adjustment is effected." {
+      
+      example sentence="Wholesome temperaments of the rashness of popular assemblies." {
+        citation source="Sir J. Mackintosh."
+      }
     }
-
+    
+    sense definition="Condition with regard to heat or cold; temperature." {
+      
+      example sentence="Bodies are denominated “hot” and “cold” in proportion to the present temperament of that part of our body to which they are applied." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="A system of compromises in the tuning of organs, pianofortes, and the like, whereby the tones generated with the vibrations of a ground tone are mutually modified and in part canceled, until their number reduced to the actual practicable scale of twelve tones to the octave. This scale, although in so far artificial, is yet closely suggestive of its origin in nature, and this system of tuning, although not mathematically true, yet satisfies the ear, while it has the convenience that the same twelve fixed tones answer for every key or scale, C♯ becoming identical with D♭, and so on." {
+    }
+    
+    sense definition="The peculiar physical and mental character of an individual, in olden times erroneously supposed to be due to individual variation in the relations and proportions of the constituent parts of the body, especially of the fluids, as the bile, blood, lymph, etc. Hence the phrases, bilious or choleric temperament, sanguine temperament, etc., implying a predominance of one of these fluids and a corresponding influence on the temperament." {
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Mus."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Due mixture of qualities; a condition brought about by mutual compromises or concessions. [Obs.] However, I forejudge not any probable expedient, any temperament that can be found in things of this nature, so disputable on their side. --Milton" {
-    }
-
-    sense definition="A system of compromises in the tuning of organs, pianofortes, and the like, whereby the tones generated with the vibrations of a ground tone are mutually modified and in part canceled, until their number reduced to the actual practicable scale of twelve tones to the octave. This scale, although in so far artificial, is yet closely suggestive of its origin in nature, and this system of tuning, although not mathematically true, yet satisfies the ear, while it has the convenience that the same twelve fixed tones answer for every key or scale, C[sharp] becoming identical with D[flat], and so on" {
-      label type="domain" value="Music"
-    }
-
-  }
-
 }

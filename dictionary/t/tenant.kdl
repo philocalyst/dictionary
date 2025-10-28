@@ -1,22 +1,33 @@
 dictionary-entry headword="Tenant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ten\"ant" region="General American"
-
+  
+  etymology "[F. tenant, p. pr. of tenir to hold. See Tenable, and cf. Lieutenant.]"
+  pronunciation respelling="Ten′ant" language="en" script="Latn"
+  pronunciation respelling="Ten′ant" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Tenant , n. [F. tenant, p. pr. of tenir to hold. See" {
+    
+    sense definition="One who holds or possesses lands, or other real estate, by any kind of right, whether in fee simple, in common, in severalty, for life, for years, or at will; also, one who has the occupation or temporary possession of lands or tenements the title of which is in another; – correlative to landlord. See Citation from Blackstone, under Tenement, 2." {
     }
-
+    
+    sense definition="One who has possession of any place; a dweller; an occupant." {
+      
+      example sentence="The hhappy tenant of your shade." {
+        citation source="Cowley."
+      }
+      
+      example sentence="The sister tenants of the middle deep." {
+        citation source="Byron."
+      }
+    }
   }
-
-  phrase key="Tenable" {
-    definition "One who holds or possesses lands, or other real estate, by any kind of right, whether in fee simple, in common, in severalty, for life, for years, or at will; also, one who has the occupation or temporary possession of lands or tenements the title of which is in another; -- correlative to landlord. See Citation from --Blackstone, under , 2. --Blount. Wharton"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To hold, occupy, or possess as a tenant." {
+      
+      example sentence="Sir Roger’s estate is tenanted by persons who have served him or his ancestors." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Tenant in capite" {
-    definition "or , by the laws of England, one who holds immediately of the king. According to the feudal system, all lands in England are considered as held immediately or mediately of the king, who is styled lord paramount. Such tenants, however, are considered as having the fee of the lands and permanent possession. --Blackstone"
-  }
-
-  phrase key="Tenant in common" {
-    definition "See under . Tenant \\Ten\"ant\\, v. t. To hold, occupy, or possess as a tenant. Sir Roger's estate is tenanted by persons who have served him or his ancestors. --Addison"
-  }
-
 }

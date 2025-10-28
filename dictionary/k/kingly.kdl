@@ -1,18 +1,28 @@
 dictionary-entry headword="Kingly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="King\"ly" region="General American"
-
-  etymology "Compar. {Kinglier}; superl. {Kingliest}."
-
-  part-of-speech pos="adverb" {
-    sense definition="Kingly , adv. In a kingly or kinglike manner. --Shak. Low bowed the rest; he, kingly, did but nod. --Pore. Note: Although this citation, one from Paradise Lost, and one from Shakespeare's ll4th Sonnet are given by lexicographers as examples of adverbial use, it is by no means clear that the word is not an adjective in each instance. Kingly \\King\"ly\\, a. Belonging to, suitable to, or becoming, a king; characteristic of, resembling, a king; directed or administered by a king; monarchical; royal; sovereign; regal; august; noble; grand. --Sir P. Sidney. --Swift. --Shak. The kingliest kings are crowned with thorn. --G. Massey. Leave kingly backs to cope with kingly cares. --Cowper. Syn: Regal; royal; monarchical; imperial; august; sovereign; noble; splendid. Usage: , . Kingly is Anglo-Saxon, and refers especially to the character of a king; regal is Latin, and now relates more to his office. The former is chiefly used of dispositions, feelings, and purposes which are kinglike; as, kingly sentiments; kingly condescension; --Sir P. Sidney. The latter is oftener applied to external state, pomp, etc.; as, regal state, regal title, etc. This distinction is not observed by our early writers, but is gaining ground" {
-      example "Kingly magnificence."
-      example "A kingly government."
-      example "The kingly couch."
-      example "a kingly heart for enterprises."
-      cross-reference type="related term" target="Kingly"
-      cross-reference type="related term" target="Regal"
+  pronunciation respelling="King′ly" language="en" script="Latn"
+  pronunciation respelling="King′ly" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Belonging to, suitable to, or becoming, a king; characteristic of, or resembling, a king; directed or administered by a king; monarchical; royal; sovereign; regal; august; noble; grand." {
+      
+      example sentence="The kingliest kings are crowned with thorn." {
+        citation source="G. Massey."
+      }
+      
+      example sentence="Leave kingly backs to cope with kingly cares." {
+        citation source="Cowper."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a kingly or kinglike manner." {
+      
+      example sentence="Low bowed the rest; he, kingly, did but nod." {
+        citation source="Pore."
+      }
+    }
+  }
 }

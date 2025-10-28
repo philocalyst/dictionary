@@ -1,15 +1,29 @@
 dictionary-entry headword="Breviate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bre\"vi*ate" region="General American"
-
-  etymology "L. breviatus, p. p. of breviare to shorten, brevis short."
-
-  part-of-speech pos="adjective" {
-    sense definition="A short compend; a summary; a brief statement. I omit in this breviate to rehearse. --Hakluyt. The same little breviates of infidelity have . . . been published and dispersed with great activity. --Bp. Porteus" {
+  
+  etymology "[L. breviatus, p. p. of breviare to shorten, brevis short.]"
+  pronunciation respelling="Bre′vi-ate" language="en" script="Latn"
+  pronunciation respelling="Bre′vi-ate" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A short compend; a summary; a brief statement." {
+      
+      example sentence="I omit in this breviate to rehearse." {
+        citation source="Hakluyt."
+      }
+      
+      example sentence="The same little breviates of infidelity have . . . been published and dispersed with great activity." {
+        citation source="Bp. Porteus."
+      }
     }
-
-    sense definition="A lawyer's brief. [R.] --Hudibras. Breviate \\Bre\"vi*ate\\, v. t. To abbreviate. [Obs.]" {
+    
+    sense definition="A lawyer’s brief." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To abbreviate." {
+    }
+  }
 }

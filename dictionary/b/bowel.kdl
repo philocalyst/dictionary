@@ -1,32 +1,42 @@
 dictionary-entry headword="Bowel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bow\"el" region="General American"
-
-  etymology "OE. bouel, bouele, OF. boel, boele, F. boyau, fr. L. botellus a small sausage, in LL. also intestine, dim. of L. botulus sausage."
-
-  part-of-speech pos="adjective" {
-    sense definition="One of the intestines of an animal; an entrail, especially of man; a gut; -- generally used in the plural. He burst asunder in the midst, and all his bowels gushed out. --Acts i. 18" {
-    }
-
-    sense definition="pl. The seat of pity or kindness. Hence: Tenderness; compassion. --Shak. Bloody Bonner, that corpulent tyrant, full (as one said) of guts, and empty of bowels. --Fuller" {
-      example "Thou thing of no bowels."
-    }
-
-  }
-
+  
+  etymology "[OE. bouel, bouele, OF. boel, boele, F. boyau, fr. L. botellus a small sausage, in LL. also intestine, dim. of L. botulus sausage.]"
+  pronunciation respelling="Bow′el" language="en" script="Latn"
+  pronunciation respelling="Bow′el" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="pl. Hence, figuratively: The interior part of anything; as, the bowels of the earth. His soldiers . . . cried out amain, And rushed into the bowels of the battle. --Shak" {
+    
+    sense definition="One of the intestines of an animal; an entrail, especially of man; a gut; – generally used in the plural." {
+      
+      example sentence="He burst asunder in the midst, and all his bowels gushed out." {
+        citation source="Acts i. 18."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="pl. Offspring. [Obs.] --Shak. Bowel \\Bow\"el\\, v. t. [imp. & p. p. or ; p. pr. & vb. n. or .] To take out the bowels of; to eviscerate; to disembowel" {
-      cross-reference type="related term" target="Boweled"
-      cross-reference type="related term" target="Bowelled"
-      cross-reference type="related term" target="Boweling"
-      cross-reference type="related term" target="Bowelling"
+    
+    sense definition="Hence, figuratively: The interior part of anything; as, the bowels of the earth." {
+      
+      example sentence="""
+His soldiers . . . cried out amain,
+ And rushed into the bowels of the battle.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The seat of pity or kindness. Hence: Tenderness; compassion." {
+      
+      example sentence="Bloody Bonner, that corpulent tyrant, full (as one said) of guts, and empty of bowels." {
+        citation source="Fuller."
+      }
+    }
+    
+    sense definition="Offspring." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take out the bowels of; to eviscerate; to disembowel." {
+    }
+  }
 }

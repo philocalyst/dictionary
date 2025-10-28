@@ -1,34 +1,50 @@
 dictionary-entry headword="Hew" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[AS. heáwan; akin to D. houwen, OHG. houwan, G. hauen, Icel. höggva, Sw. hugga, Dan. hugge, Lith. kova battle, Russ. kovate to hammer, forge. Cf. Hay cut grass, Hoe.]"
+  pronunciation respelling="(hū)" language="en" script="Latn"
+  pronunciation respelling="(hūd)" language="en" script="Latn"
+  pronunciation respelling="(hūn)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To cut with an ax; to fell with a sharp instrument; – often with down, or off." {
+    }
+    
+    sense definition="To form or shape with a sharp instrument; to cut; hence, to form laboriously; – often with out; as, to hew out a sepulcher." {
+      
+      example sentence="Look unto the rock whence ye are hewn." {
+        citation source="Is. li. 1."
+      }
+      
+      example sentence="Rather polishing old works than hewing out new." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To cut in pieces; to chop; to hack." {
+      
+      example sentence="Hew them to pieces; hack their bones asunder." {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Hue; color. [Obs.] --Chaucer" {
+    
+    sense definition="Destruction by cutting down." {
+      
+      example sentence="Of whom he makes such havoc and such hew." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="To cut in pieces; to chop; to hack. Hew them to pieces; hack their bones asunder. --Shak" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Shape; form. [Obs.] --Spenser. Hew \\Hew\\, v. t. [imp. ; p. p. or ; p. pr. & vb. n. .] [AS. he['a]wan; akin to D. houwen, OHG. houwan, G. hauen, Icel. h[\"o]ggva, Sw. hugga, Dan. hugge, Lith. kova battle, Russ. kovate to hammer, forge. Cf. cut grass, .]" {
-      cross-reference type="related term" target="Hewed"
-      cross-reference type="related term" target="Hewed"
-      cross-reference type="related term" target="Hewn"
-      cross-reference type="related term" target="Hewing"
-      cross-reference type="related term" target="Hay"
-      cross-reference type="related term" target="Hoe"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Hue; color." {
     }
-
+    
+    sense definition="Shape; form." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To cut with an ax; to fell with a sharp instrument; -- often with down, or off. --Shak" {
-    }
-
-    sense definition="To form or shape with a sharp instrument; to cut; hence, to form laboriously; -- often with out; as, to hew out a sepulcher. Look unto the rock whence ye are hewn. --Is. li. 1. Rather polishing old works than hewing out new. --Pope" {
-    }
-
-  }
-
 }

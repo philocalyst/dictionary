@@ -1,30 +1,32 @@
 dictionary-entry headword="Group" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F groupe, It. gruppo, groppo, cluster, bunch, packet, group; of G. origin: cf. G. krepf craw, crop, tumor, bunch. See {Crop}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="A cluster, crowd, or throng; an assemblage, either of persons or things, collected without any regular form or arrangement; as, a group of men or of trees; a group of isles" {
+  
+  etymology "[F groupe, It. gruppo, groppo, cluster, bunch, packet, group; of G. origin: cf. G. kropf craw, crop, tumor, bunch. See Crop, noun]"
+  pronunciation respelling="(groo͞p)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A cluster, crowd, or throng; an assemblage, either of persons or things, collected without any regular form or arrangement; as, a group of men or of trees; a group of isles." {
     }
-
-    sense definition="An assemblage of objects in a certain order or relation, or having some resemblance or common characteristic; as, groups of strata" {
+    
+    sense definition="An assemblage of objects in a certain order or relation, or having some resemblance or common characteristic; as, groups of strata." {
     }
-
-    sense definition="A variously limited assemblage of animals or plants, having some resemblance, or common characteristics in form or structure. The term has different uses, and may be made to include certain species of a genus, or a whole genus, or certain genera, or even several orders" {
-      label type="domain" value="Biol"
+    
+    sense definition="A variously limited assemblage of animals or plants, having some resemblance, or common characteristics in form or structure. The term has different uses, and may be made to include certain species of a genus, or a whole genus, or certain genera, or even several orders." {
     }
-
-    sense definition="A number of eighth, sixteenth, etc., notes joined at the stems; -- sometimes rather indefinitely applied to any ornament made up of a few short notes. Group \\Group\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Music"
-      cross-reference type="related term" target="Grouped"
+    
+    sense definition="A number of eighth, sixteenth, etc., notes joined at the stems; – sometimes rather indefinitely applied to any ornament made up of a few short notes." {
     }
-
   }
-
-  phrase key="Grouping" {
-    definition "] To form a group of; to arrange or combine in a group or in groups, often with reference to mutual relation and the best effect; to form an assemblage of. The difficulty lies in drawing and disposing, or, as the painters term it, in grouping such a multitude of different objects. --Prior"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To form a group of; to arrange or combine in a group or in groups, often with reference to mutual relation and the best effect; to form an assemblage of." {
+      
+      example sentence="The difficulty lies in drawing and disposing, or, as the painters term it, in grouping such a multitude of different objects." {
+        citation source="Prior."
+      }
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Grouped columns" {
-    definition "three or more columns placed upon the same pedestal"
-  }
-
 }

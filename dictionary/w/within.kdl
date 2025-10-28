@@ -1,26 +1,65 @@
 dictionary-entry headword="Within" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="With*in\"" region="General American"
-
-  etymology "OE. withinne, withinnen, AS. wi[eth"
-
-  part-of-speech pos="noun" {
-    sense definition="In the inner or interior part of; inside of; not without; as, within doors. O, unhappy youth! Come not within these doors; within this roof The enemy of all your graces lives. --Shak. Till this be cured by religion, it is as impossible for a man to be happy -- that is, pleased and contented within himself -- as it is for a sick man to be at ease. --Tillotson" {
+  
+  etymology "[OE. withinne, withinnen, AS. wiðinnan; wið with, against, toward + innan in, inwardly, within, from in in. See With, preposition, In, preposition]"
+  pronunciation respelling="With-in′" language="en" script="Latn"
+  pronunciation respelling="With-in′" language="en" script="Latn"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="In the inner or interior part of; inside of; not without; as, within doors." {
+      
+      example sentence="""
+O, unhappy youth!
+ Come not within these doors; within this roof
+ The enemy of all your graces lives.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Till this be cured by religion, it is as impossible for a man to be happy – that is, pleased and contented within himself – as it is for a sick man to be at ease." {
+        citation source="Tillotson."
+      }
     }
-
-    sense definition="In the limits or compass of; not further in length than; as, within five miles; not longer in time than; as, within an hour; not exceeding in quantity; as, expenses kept within one's income. --Chaucer. Within these five hours lived Lord Hastings, Untainted, unexamined, free, at liberty. --Shak" {
-      example "That he repair should again within a little while."
+    
+    sense definition="In the limits or compass of; not further in length than; as, within five miles; not longer in time than; as, within an hour; not exceeding in quantity; as, expenses kept within one’s income." {
+      
+      example sentence="""
+Within these five hours lived Lord Hastings,
+ Untainted, unexamined, free, at liberty.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Hence, inside the limits, reach, or influence of; not going outside of; not beyond, overstepping, exceeding, or the like. Both he and she are still within my power. --Dryden. Within himself The danger lies, yet lies within his power. --Milton. Were every action concluded within itself, and drew no consequence after it, we should, undoubtedly, never err in our choice of good. --Locke. Within \\With*in\"\\, adv" {
+    
+    sense definition="Hence, inside the limits, reach, or influence of; not going outside of; not beyond, overstepping, exceeding, or the like." {
+      
+      example sentence="Both he and she are still within my power." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Within himself
+ The danger lies, yet lies within his power.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Were every action concluded within itself, and drew no consequence after it, we should, undoubtedly, never err in our choice of good." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="In the inner part; inwardly; internally. --Carew. Ills from within thy reason must prevent. --Dryden" {
-      example "The wound festers within."
-    }
-
-    sense definition="In the house; in doors; as, the master is within" {
-    }
-
   }
-
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In the inner part; inwardly; internally." {
+      
+      example sentence="Ills from within thy reason must prevent." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="In the house; in doors; as, the master is within." {
+    }
+  }
 }

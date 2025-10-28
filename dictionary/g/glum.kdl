@@ -1,10 +1,27 @@
 dictionary-entry headword="Glum" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Gloom}."
-
+  
+  etymology "[See Gloom.]"
+  pronunciation respelling="(glŭm)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Glum , n. Sullenness. [Obs.] --Skelton. Glum \\Glum\\, a. Moody; silent; sullen. I frighten people by my glun face. --Thackeray. Glum \\Glum\\, v. i. To look sullen; to be of a sour countenance; to be glum. [Obs.] --Hawes" {
+    
+    sense definition="Sullenness." {
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Moody; silent; sullen." {
+      
+      example sentence="I frighten people by my glun face." {
+        citation source="Thackeray."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To look sullen; to be of a sour countenance; to be glum." {
+    }
+  }
 }

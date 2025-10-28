@@ -1,12 +1,19 @@
 dictionary-entry headword="Rooky" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rook\"y" region="General American"
-
+  
+  etymology "[See Roky.]"
+  pronunciation respelling="(-y̆)" language="en" script="Latn"
+  pronunciation respelling="Rook′y " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Rooky (-), a. [See .] Misty; gloomy. [Obs.] Light thickens, and the crow Makes wing to the rooky wood. --Shak. Note: Some make this Shakespearean word mean" {
-      example "abounding in rooks."
-      cross-reference type="related term" target="Roky"
+    
+    sense definition="Misty; gloomy." {
+      
+      example sentence="""
+Light thickens, and the crow
+ Makes wing to the rooky wood.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

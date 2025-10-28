@@ -1,89 +1,133 @@
 dictionary-entry headword="Blank" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OE. blank, blonc, blaunc, blaunche, fr. F. blanc, fem. blanche, fr. OHG. blanch shining, bright, white, G. blank; akin to E. blink, cf. also AS. blanc white. �98. See Blink, and cf. 1st Blanch.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="Any void space; a void space on paper, or in any written instrument; an interval void of consciousness, action, result, etc; a void. I can not write a paper full, I used to do; and yet I will not forgive a blank of half an inch from you. --Swift. From this time there ensues a long blank in the history of French legislation. --Hallam. I was ill. I can't tell how long -- it was a blank. --G. Eliot" {
+    
+    sense definition="Of a white or pale color; without color." {
+      
+      example sentence="""
+To the blank moon
+ Her office they prescribed.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A lot by which nothing is gained; a ticket in a lottery on which no prize is indicated. In Fortune's lottery lies A heap of blanks, like this, for one small prize. --Dryden" {
+    
+    sense definition="Free from writing, printing, or marks; having an empty space to be filled in with some special writing; – said of checks, official documents, etc.; as, blank paper; a blank check; a blank ballot." {
     }
-
-    sense definition="A paper unwritten; a paper without marks or characters a blank ballot; -- especially, a paper on which are to be inserted designated items of information, for which spaces are left vacant; a bland form. The freemen signified their approbation by an inscribed vote, and their dissent by a blank. --Palfrey" {
+    
+    sense definition="Utterly confounded or discomfited." {
+      
+      example sentence="Adam . . . astonied stood, and blank." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A paper containing the substance of a legal instrument, as a deed, release, writ, or execution, with spaces left to be filled with names, date, descriptions, etc" {
+    
+    sense definition="Empty; void; without result; fruitless; as, a blank space; a blank day." {
     }
-
-    sense definition="The point aimed at in a target, marked with a white spot; hence, the object to which anything is directed. Let me still remain The true blank of thine eye. --Shak" {
+    
+    sense definition="Lacking characteristics which give variety; as, a blank desert; a blank wall; destitute of interests, affections, hopes, etc.; as, to live a blank existence; destitute of sensations; as, blank unconsciousness." {
     }
-
-    sense definition="A kind of base silver money, first coined in England by Henry V., and worth about 8 pence; also, a French coin of the seventeenth century, worth about 4 pence. --Nares" {
+    
+    sense definition="Lacking animation and intelligence, or their associated characteristics, as expression of face, look, etc.; expressionless; vacant." {
+      
+      example sentence="The blank . . . glance of a half returned consciousness." {
+        citation source="G. Eliot."
+      }
     }
-
-    sense definition="A piece of metal prepared to be made into something by a further operation, as a coin, screw, nuts" {
-      label type="domain" value="Mech"
+    
+    sense definition="Absolute; downright; unmixed; as, blank terror." {
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Arch."
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Print."
+      
+      label type="domain" value="Mech."
     }
-
-    sense definition="A piece or division of a piece, without spots; as, the ; the" {
-      label type="domain" value="Dominoes"
-      example "double blank"
-      example "six blank."
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any void space; a void space on paper, or in any written instrument; an interval void of consciousness, action, result, etc; a void." {
+      
+      example sentence="I can not write a paper full, I used to do; and yet I will not forgive a blank of half an inch from you." {
+        citation source="Swift."
+      }
+      
+      example sentence="From this time there ensues a long blank in the history of French legislation." {
+        citation source="Hallam."
+      }
+      
+      example sentence="I was ill. I can’t tell how long – it was a blank." {
+        citation source="G. Eliot."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Aim; shot; range. I have stood . . . within the blank of his displeasure For my free speech. --Shak" {
+    
+    sense definition="A lot by which nothing is gained; a ticket in a lottery on which no prize is indicated." {
+      
+      example sentence="""
+In Fortune's lottery lies
+ A heap of blanks, like this, for one small prize.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="A paper unwritten; a paper without marks or characters a blank ballot; – especially, a paper on which are to be inserted designated items of information, for which spaces are left vacant; a bland form." {
+      
+      example sentence="The freemen signified their approbation by an inscribed vote, and their dissent by a blank." {
+        citation source="Palfrey."
+      }
+    }
+    
+    sense definition="A paper containing the substance of a legal instrument, as a deed, release, writ, or execution, with spaces left to be filled with names, date, descriptions, etc." {
+    }
+    
+    sense definition="The point aimed at in a target, marked with a white spot; hence, the object to which anything is directed." {
+      
+      example sentence="""
+Let me still remain
+ The true blank of thine eye.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Aim; shot; range." {
+      
+      example sentence="""
+I have stood . . . within the blank of his displeasure
+ For my free speech.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A kind of base silver money, first coined in England by Henry V., and worth about 8 pence; also, a French coin of the seventeenth century, worth about 4 pence." {
+    }
+    
+    sense definition="A piece of metal prepared to be made into something by a further operation, as a coin, screw, nuts." {
+    }
+    
+    sense definition="A piece or division of a piece, without spots; as, the “double blank”; the “six blank.”" {
+    }
   }
-
-  phrase key="In blank" {
-    definition "Of a white or pale color; without color. To the blank moon Her office they prescribed. --Milton"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make void; to annul." {
+    }
+    
+    sense definition="To blanch; to make blank; to damp the spirits of; to dispirit or confuse." {
+      
+      example sentence="Each opposite that blanks the face of joy." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Blank bar" {
-    definition "a plea put in to oblige the plaintiff in an action of trespass to assign the certain place where the trespass was committed; -- called also"
-  }
-
-  phrase key="Blank cartridge" {
-    definition "a cartridge containing no ball"
-  }
-
-  phrase key="Blank deed" {
-    definition "See"
-  }
-
-  phrase key="Blank door" {
-    definition "or , a depression in a wall of the size of a door or window, either for symmetrical effect, or for the more convenient insertion of a door or window at a future time, should it be needed"
-  }
-
-  phrase key="Blank indorsement" {
-    definition "an indorsement which omits the name of the person in whose favor it is made; it is usually made by simply writing the name of the indorser on the back of the bill"
-  }
-
-  phrase key="Blank line" {
-    definition "a vacant space of the breadth of a line, on a printed page; a line of quadrats"
-  }
-
-  phrase key="Blank tire" {
-    definition "a tire without a flange"
-  }
-
-  phrase key="Blank tooling" {
-    definition "See , under"
-  }
-
-  phrase key="Blank verse" {
-    definition "See under"
-  }
-
-  phrase key="Blank wall" {
-    definition "a wall in which there is no opening; a dead wall. Blank \\Blank\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Blanking" {
-    definition "To make void; to annul. [Obs.] --Spenser"
-  }
-
 }

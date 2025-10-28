@@ -1,17 +1,41 @@
 dictionary-entry headword="Trine" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Trinal}."
-
-  part-of-speech pos="noun" {
-    sense definition="The aspect of planets distant from each other 120 degrees, or one third of the zodiac; trigon. In sextile, square, and trine. --Milton" {
-      label type="domain" value="Astrol"
-    }
-
-  }
-
+  
+  etymology "[See Trinal.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="A triad; trinity. [R.] A single trine of brazen tortoises. --Mrs. Browning. Eternal One, Almighty Trine! --Keble. Trine \\Trine\\, v. t. To put in the aspect of a trine. [R.] By fortune he [Saturn] was now to Venus trined. --Dryden" {
+    
+    sense definition="Threefold; triple; as, trine dimensions, or length, breadth, and thickness." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The aspect of planets distant from each other 120 degrees, or one third of the zodiac; trigon." {
+      
+      example sentence="In sextile, square, and trine." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A triad; trinity." {
+      
+      example sentence="A single trine of brazen tortoises." {
+        citation source="Mrs. Browning."
+      }
+      
+      example sentence="Eternal One, Almighty Trine!" {
+        citation source="Keble."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put in the aspect of a trine." {
+      
+      example sentence="By fortune he [Saturn] was now to Venus trined." {
+        citation source="Dryden."
+      }
+    }
+  }
 }

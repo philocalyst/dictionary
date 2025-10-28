@@ -1,25 +1,31 @@
 dictionary-entry headword="Expense" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*pense\"" region="General American"
-
-  etymology "L. expensa (sc. pecunia), or expensum, fr. expensus, p. p. of expendere. See {Expend}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A spending or consuming; disbursement; expenditure. Husband nature's riches from expense. --Shak" {
-    }
-
-    sense definition="Loss. [Obs.] --Shak. And moan the expense of many a vanished sight. --Spenser" {
-    }
-
-  }
-
+  
+  etymology "[L. expensa (sc. pecunia), or expensum, fr. expensus, p. p. of expendere. See Expend.]"
+  pronunciation respelling="Ex-pense′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which is expended, laid out, or consumed; cost; outlay; charge; -- sometimes with the notion of loss or damage to those on whom the expense falls; as, the expenses of war; an expense of time. Courting popularity at his party's expense. --Brougham" {
+    
+    sense definition="A spending or consuming; disbursement; expenditure." {
+      
+      example sentence="Husband nature’s riches from expense." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="That which is expended, laid out, or consumed; cost; outlay; charge; – sometimes with the notion of loss or damage to those on whom the expense falls; as, the expenses of war; an expense of time." {
+      
+      example sentence="Courting popularity at his party's expense." {
+        citation source="Brougham."
+      }
+    }
+    
+    sense definition="Loss." {
+      
+      example sentence="And moan the expense of many a vanished sight." {
+        citation source="Spenser."
+      }
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Expense magazine" {
-    definition "a small magazine containing ammunition for immediate use. --H. L. Scott"
-  }
-
 }

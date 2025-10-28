@@ -1,11 +1,28 @@
 dictionary-entry headword="Cheep" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Cheeped}."
-
-  part-of-speech pos="verb" {
-    sense definition="Cheep , v. i. [Cf. ]. To chirp, as a young bird. Cheep \\Cheep\\, v. t. To give expression to in a chirping tone. Cheep and twitter twenty million loves. --Tennyson. Cheep \\Cheep\\, n. A chirp, peep, or squeak, as of a young bird or mouse" {
-      cross-reference type="related term" target="Chirp"
+  
+  etymology "[Cf. Chirp]"
+  pronunciation respelling="(chēp)" language="en" script="Latn"
+  pronunciation respelling="(chēpt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To chirp, as a young bird." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To give expression to in a chirping tone." {
+      
+      example sentence="Cheep and twitter twenty million loves." {
+        citation source="Tennyson."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A chirp, peep, or squeak, as of a young bird or mouse." {
+    }
+  }
 }

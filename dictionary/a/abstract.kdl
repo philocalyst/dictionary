@@ -1,69 +1,115 @@
 dictionary-entry headword="Abstract" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ab\"stract`" region="General American"
-
-  etymology "L. abstractus, p. p. of abstrahere to draw from, separate; ab, abs + trahere to draw. See {Trace}."
-
-  part-of-speech pos="noun" {
-    sense definition="Withdraw; separate. [Obs.] The more abstract . . . we are from the body. --Norris" {
-    }
-
-  }
-
+  
+  etymology "[L. abstractus, p. p. of abstrahere to draw from, separate; ab, abs + trahere to draw. See Trace.]"
+  pronunciation respelling="(#; 277)" language="en" script="Latn"
+  pronunciation respelling="Ab′stractˊ " language="en" script="Latn"
+  pronunciation respelling="Ab-stract′" language="en" script="Latn"
+  pronunciation respelling="Ab-stract′" language="en" script="Latn"
+  pronunciation respelling="Ab′stractˊ" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Considered apart from any application to a particular object; separated from matter; existing in the mind only; as, abstract truth, abstract numbers. Hence: ideal; abstruse; difficult" {
+    
+    sense definition="Withdraw; separate." {
+      
+      example sentence="The more abstract . . . we are from the body." {
+        citation source="Norris."
+      }
     }
-
-    sense definition="Expressing a particular property of an object viewed apart from the other properties which constitute it; -- opposed to ; as, honesty is an abstract word. --J. S. Mill. (b) Resulting from the mental faculty of abstraction; general as opposed to particular; as, is an abstract or general name. --Locke. A concrete name is a name which stands for a thing; an abstract name which stands for an attribute of a thing. A practice has grown up in more modern times, which, if not introduced by Locke, has gained currency from his example, of applying the expression to all names which are the result of abstraction and generalization, and consequently to all general names, instead of confining it to the names of attributes. --J. S. Mill" {
-      label type="domain" value="Logic"
-      example "reptile"
-      example "abstract name"
-      cross-reference type="related term" target="concrete"
+    
+    sense definition="Considered apart from any application to a particular object; separated from matter; existing in the mind only; as, abstract truth, abstract numbers. Hence: ideal; abstruse; difficult." {
     }
-
-    sense definition="Abstracted; absent in mind. --Milton" {
-      example "Abstract, as in a trance."
+    
+    sense definition="Expressing a particular property of an object viewed apart from the other properties which constitute it; – opposed to concrete; as, honesty is an abstract word." {
     }
-
+    
+    sense definition="Resulting from the mental faculty of abstraction; general as opposed to particular; as, “reptile” is an abstract or general name." {
+      
+      example sentence="A concrete name is a name which stands for a thing; an abstract name which stands for an attribute of a thing. A practice has grown up in more modern times, which, if not introduced by Locke, has gained currency from his example, of applying the expression “abstract name” to all names which are the result of abstraction and generalization, and consequently to all general names, instead of confining it to the names of attributes." {
+        citation source="J. S. Mill."
+      }
+    }
+    
+    sense definition="Abstracted; absent in mind." {
+      
+      label type="domain" value="Metaph."
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="An abstract idea" {
-    definition "an idea separated from a complex object, or from other ideas which naturally accompany it; as the solidity of marble when contemplated apart from its color or figure"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To withdraw; to separate; to take away." {
+      
+      example sentence="He was incapable of forming any opinion or resolution abstracted from his own prejudices." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To draw off in respect to interest or attention; as, his was wholly abstracted by other objects." {
+      
+      example sentence="The young stranger had been abstracted and silent." {
+        citation source="Blackw. Mag."
+      }
+    }
+    
+    sense definition="To separate, as ideas, by the operation of the mind; to consider by itself; to contemplate separately, as a quality or attribute." {
+    }
+    
+    sense definition="To epitomize; to abridge." {
+    }
+    
+    sense definition="To take secretly or dishonestly; to purloin; as, to abstract goods from a parcel, or money from a till." {
+      
+      example sentence="Von Rosen had quietly abstracted the bearing-reins from the harness." {
+        citation source="W. Black."
+      }
+    }
+    
+    sense definition="To separate, as the more volatile or soluble parts of a substance, by distillation or other chemical processes. In this sense extract is now more generally used." {
+    }
   }
-
-  phrase key="Abstract terms" {
-    definition "those which express abstract ideas, as beauty, whiteness, roundness, without regarding any object in which they exist; or abstract terms are the names of orders, genera or species of things, in which there is a combination of similar qualities"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To perform the process of abstraction." {
+      
+      example sentence="I own myself able to abstract in one sense." {
+        citation source="Berkeley."
+      }
+    }
   }
-
-  phrase key="Abstract numbers" {
-    definition "numbers used without application to things, as 6, 8, 10; but when applied to any thing, as 6 feet, 10 men, they become concrete"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That which comprises or concentrates in itself the essential qualities of a larger thing or of several things. Specifically: A summary or an epitome, as of a treatise or book, or of a statement; a brief." {
+      
+      example sentence="An abstract of every treatise he had read." {
+        citation source="Watts."
+      }
+      
+      example sentence="""
+Man, the abstract
+ Of all perfection, which the workmanship
+ Of Heaven hath modeled.
+""" {
+        citation source="Ford."
+      }
+    }
+    
+    sense definition="A state of separation from other things; as, to consider a subject in the abstract, or apart from other associated things." {
+    }
+    
+    sense definition="An abstract term." {
+      
+      example sentence="The concretes “father” and “son” have, or might have, the abstracts “paternity” and “filiety.”" {
+        citation source="J. S. Mill."
+      }
+    }
+    
+    sense definition="A powdered solid extract of a vegetable substance mixed with lactose in such proportion that one part of the abstract represents two parts of the original substance." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Abstract" {
-    definition "Withdraw; separate. [Obs.] The more abstract . . . we are from the body. --Norris"
-  }
-
-  phrase key="An abstract idea" {
-    definition "an idea separated from a complex object, or from other ideas which naturally accompany it; as the solidity of marble when contemplated apart from its color or figure"
-  }
-
-  phrase key="Abstract terms" {
-    definition "those which express abstract ideas, as beauty, whiteness, roundness, without regarding any object in which they exist; or abstract terms are the names of orders, genera or species of things, in which there is a combination of similar qualities"
-  }
-
-  phrase key="Abstract numbers" {
-    definition "numbers used without application to things, as 6, 8, 10; but when applied to any thing, as 6 feet, 10 men, they become concrete"
-  }
-
-  phrase key="Abstract" {
-    definition "That which comprises or concentrates in itself the essential qualities of a larger thing or of several things. Specifically: A summary or an epitome, as of a treatise or book, or of a statement; a brief. An abstract of every treatise he had read. --Watts. Man, the abstract Of all perfection, which the workmanship Of Heaven hath modeled. --Ford"
-  }
-
-  phrase key="Abstract of title" {
-    definition "an epitome of the evidences of ownership. Syn: Abridgment; compendium; epitome; synopsis. See"
-  }
-
-  phrase key="Abridgment" {
-    definition "To withdraw; to separate; to take away. He was incapable of forming any opinion or resolution abstracted from his own prejudices. --Sir W. Scott"
-  }
-
 }

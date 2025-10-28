@@ -1,17 +1,28 @@
-dictionary-entry headword="Mutation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mu*ta\"tion" region="General American"
-
-  etymology "L. mutatio, fr. mutare to change: cf. F. mutation. See {Mutable}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Gradual definitely tending variation, such as may be observed in a group of organisms in the fossils of successive geological levels" {
-      label type="domain" value="Biol"
+dictionary-entry headword="mutation" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. mutatio, fr. mutare to change: cf. F. mutation. See Mutable.]"
+  pronunciation respelling="(mū̍-tā′shŭn)" language="en" script="Latn"
+  pronunciation respelling="mu-ta′tion " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Change; alteration, either in form or qualities." {
+      
+      example sentence="The vicissitude or mutations in the superior globe are no fit matter for this present argument." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="As now employed (first by de Vries), a sudden variation (the offspring differing from its parents in some well-marked character or characters) as distinguished from a gradual variations in which the new characters become fully developed only in the course of many generations. The occurrence of mutations, and the hereditary transmission, under some conditions, of the characters so appearing, are well-established facts; whether the process has played an important part in the evolution of the existing species and other groups of organisms is a disputed question. (b) The result of the above process; a suddenly produced variation" {
-      label type="domain" value="Biol"
+    
+    sense definition="Gradual definitely tending variation, such as may be observed in a group of organisms in the fossils of successive geological levels." {
     }
-
+    
+    sense definition="As now employed (first by de Vries), a cellular process resulting in a sudden inheritable variation (the offspring differing from its parents in some well-marked character or characters) as distinguished from a gradual variation in which the new characters become fully developed only in the course of many generations. The occurrence of mutations, the selection of strains carrying mutations permitting enhanced survival under prevailing conditions, and the mechanism of hereditary of the characters so appearing, are well-established facts; whether and to what extent the mutation process has played the most important part in the evolution of the existing species and other groups of organisms is an unresolved question." {
+    }
+    
+    sense definition="The result of the above process; a suddenly produced variation." {
+    }
+    
+    sense definition="a variant strain of an organism in which the hereditary variant property is caused by a mutation{3}." {
+    }
   }
-
 }

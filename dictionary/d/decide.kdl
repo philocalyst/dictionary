@@ -1,16 +1,43 @@
 dictionary-entry headword="Decide" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*cide\"" region="General American"
-
-  etymology "imp. & p. p. {Decided}; p. pr. & vb. n. {Deciding}."
-
-  part-of-speech pos="verb" {
-    sense definition="Decide , v. t. [L. dec[=i]dere; de- + caedere to cut, cut off; prob. akin to E. shed, v.: cf. F. d['e]cider. Cf" {
+  
+  etymology "[L. decīdere; de- + caedere to cut, cut off; prob. akin to E. shed, v.: cf. F. décider. Cf. Decision.]"
+  pronunciation respelling="De-cide′" language="en" script="Latn"
+  pronunciation respelling="De-cide′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cut off; to separate." {
+      
+      example sentence="""
+Our seat denies us traffic here;
+ The sea, too near, decides us from the rest.
+""" {
+        citation source="Fuller."
+      }
     }
-
+    
+    sense definition="To bring to a termination, as a question, controversy, struggle, by giving the victory to one side or party; to render judgment concerning; to determine; to settle." {
+      
+      example sentence="So shall thy judgment be; thyself hast decided it." {
+        citation source="1 Kings xx. 40."
+      }
+      
+      example sentence="""
+The quarrel toucheth none but us alone;
+ Betwixt ourselves let us decide it then.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Decision" {
-    definition "To cut off; to separate. Our seat denies us traffic here; The sea, too near, decides us from the rest. --Fuller"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To determine; to form a definite opinion; to come to a conclusion; to give decision; as, the court decided in favor of the defendant." {
+      
+      example sentence="Who shall decide, when doctors disagree?" {
+        citation source="Pope."
+      }
+    }
   }
-
 }

@@ -1,36 +1,38 @@
 dictionary-entry headword="Ideal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="I*de\"al" region="General American"
-
-  etymology "L. idealis: cf. F. id['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Existing in idea or thought; conceptional; intellectual; mental; as, ideal knowledge" {
-    }
-
-    sense definition="Existing in fancy or imagination only; visionary; unreal. --Southey" {
-      example "Planning ideal common wealth."
-    }
-
-    sense definition="Teaching the doctrine of idealism; as, the ideal theory or philosophy" {
-    }
-
-  }
-
+  
+  etymology "[L. idealis: cf. F. idéal.]"
+  pronunciation respelling="I-de′al" language="en" script="Latn"
+  pronunciation respelling="I-de′al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Reaching an imaginary standard of excellence; fit for a model; faultless; as, ideal beauty. --Byron. There will always be a wide interval between practical and ideal excellence. --Rambler" {
+    
+    sense definition="Existing in idea or thought; conceptional; intellectual; mental; as, ideal knowledge." {
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Imaginary. Syn: Intellectual; mental; visionary; fanciful; imaginary; unreal; impracticable; utopian. Ideal \\I*de\"al\\, n. A mental conception regarded as a standard of perfection; a model of excellence, beauty, etc. The ideal is to be attained by selecting and assembling in one whole the beauties and perfections which are usually seen in different individuals, excluding everything defective or unseemly, so as to form a type or model of the species. Thus, the Apollo Belvedere is the ideal of the beauty and proportion of the human frame. --Fleming" {
-      label type="domain" value="Math"
+    
+    sense definition="Reaching an imaginary standard of excellence; fit for a model; faultless; as, ideal beauty." {
+      
+      example sentence="There will always be a wide interval between practical and ideal excellence." {
+        citation source="Rambler."
+      }
     }
-
+    
+    sense definition="Existing in fancy or imagination only; visionary; unreal." {
+    }
+    
+    sense definition="Teaching the doctrine of idealism; as, the ideal theory or philosophy." {
+    }
+    
+    sense definition="Imaginary." {
+    }
   }
-
-  phrase key="Beau ideal" {
-    definition "See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mental conception regarded as a standard of perfection; a model of excellence, beauty, etc." {
+      
+      example sentence="The ideal is to be attained by selecting and assembling in one whole the beauties and perfections which are usually seen in different individuals, excluding everything defective or unseemly, so as to form a type or model of the species. Thus, the Apollo Belvedere is the ideal of the beauty and proportion of the human frame." {
+        citation source="Fleming."
+      }
+    }
   }
-
 }

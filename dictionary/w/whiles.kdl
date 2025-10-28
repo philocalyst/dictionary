@@ -1,17 +1,27 @@
 dictionary-entry headword="Whiles" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {While}, n., and {-wards}."
-
+  
+  etymology "[See While, noun, and -wards.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Meanwhile; meantime. [R.] The good knight whiles humming to himself the lay of some majored troubadour. --Sir. W. Scott" {
+    
+    sense definition="Meanwhile; meantime." {
+      
+      example sentence="The good knight whiles humming to himself the lay of some majored troubadour." {
+        citation source="Sir. W. Scott."
+      }
     }
-
-    sense definition="sometimes; at times. [Scot.] --Sir W. Scott" {
+    
+    sense definition="sometimes; at times." {
     }
-
   }
-
-  phrase key="The whiles" {
-    definition "See under , n. Whiles \\Whiles\\, conj. During the time that; while. --Chaucer. Fuller. Agree with thine adversary quickly, whiles thou art in the way with him. --Matt. v. 25"
+  
+  part-of-speech pos="conjunction" {
+    
+    sense definition="During the time that; while." {
+      
+      example sentence="Agree with thine adversary quickly, whiles thou art in the way with him." {
+        citation source="Matt. v. 25."
+      }
+    }
   }
-
 }

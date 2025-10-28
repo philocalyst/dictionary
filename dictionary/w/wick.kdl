@@ -1,14 +1,24 @@
-dictionary-entry headword="Wick" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. w[=i"
-
-  part-of-speech pos="adjective" {
-    sense definition="A street; a village; a castle; a dwelling; a place of work, or exercise of authority; -- now obsolete except in composition; as, bailiwick, Warwick, Greenwick. --Stow" {
+dictionary-entry headword="wick" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. wicke, weyke, weke, AS. weoca or wecca; cf. D. wiek a roll of lint, Prov. G. wicke, and wieche, OHG. wiohha, Sw. veke, Dan. væge; of uncertain origin.]"
+  pronunciation respelling="(wĭk)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bundle of fibers, or a loosely twisted or braided cord, tape, or tube, usually made of soft spun cotton threads, which by capillary attraction draws up a steady supply of the oil in lamps, the melted tallow or wax in candles, or other material used for illumination, in small successive portions, to be burned." {
+      
+      example sentence="""
+But true it is, that when the oil is spent
+ The light goes out, and wick is thrown away.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="A narrow port or passage in the rink or course, flanked by the stones of previous players. Wick \\Wick\\, n. [OE. wicke, weyke, weke, AS. weoca or wecca; cf. D. wiek a roll of lint, Prov. G. wicke, and wieche, OHG. wiohha, Sw. veke, Dan. v[ae]ge; of uncertain origin.] A bundle of fibers, or a loosely twisted or braided cord, tape, or tube, usually made of soft spun cotton threads, which by capillary attraction draws up a steady supply of the oil in lamps, the melted tallow or wax in candles, or other material used for illumination, in small successive portions, to be burned. But true it is, that when the oil is spent The light goes out, and wick is thrown away. --Spenser. Wick \\Wick\\, v. i. To strike a stone in an oblique direction. --Jamieson" {
-      label type="domain" value="Curling"
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To strike a stone in an oblique direction." {
+    }
+  }
 }

@@ -1,25 +1,23 @@
 dictionary-entry headword="Satellite" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sat\"el*lite" region="General American"
-
-  etymology "F., fr. L. satelles, -itis, an attendant."
-
+  
+  etymology "[F., fr. L. satelles, -itis, an attendant.]"
+  pronunciation respelling="Sat′el-lite" language="en" script="Latn"
+  pronunciation respelling="Sat′el-lite" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An attendant attached to a prince or other powerful person; hence, an obsequious dependent." {
+    }
+    
+    sense definition="A secondary planet which revolves about another planet; as, the moon is a satellite of the earth. See Solar system, under Solar." {
+      
+      label type="domain" value="Zool."
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="An attendant attached to a prince or other powerful person; hence, an obsequious dependent. --I. Disraeli" {
-      example "The satellites of power."
+    
+    sense definition="Situated near; accompanying; as, the satellite veins, those which accompany the arteries." {
     }
-
-    sense definition="A secondary planet which revolves about another planet; as, the moon is a satellite of the earth. See" {
-      label type="domain" value="Astron"
-    }
-
   }
-
-  phrase key="Solar system" {
-    definition "under"
-  }
-
-  phrase key="Satellite moth" {
-    definition "a handsome European noctuid moth (). Satellite \\Sat\"el*lite\\, a. Situated near; accompanying; as, the satellite veins, those which accompany the arteries"
-  }
-
 }

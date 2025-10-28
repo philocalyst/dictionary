@@ -1,19 +1,28 @@
 dictionary-entry headword="Steven" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ste\"ven" region="General American"
-
-  etymology "AS. stefn, stemn, voice; akin to D. stem, G. stimme, Goth. stibna."
-
-  part-of-speech pos="adjective" {
-    sense definition="Voice; speech; language. [Obs. or Scot.] Ye have as merry a steven As any angel hath that is in heaven. --Chaucer" {
+  
+  etymology "[AS. stefn, stemn, voice; akin to D. stem, G. stimme, Goth. stibna.]"
+  pronunciation respelling="Ste′ven" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Voice; speech; language." {
+      
+      example sentence="""
+Ye have as merry a steven
+ As any angel hath that is in heaven.
+""" {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="An outcry; a loud call; a clamor. [Obs.] --Spenser" {
+    
+    sense definition="An outcry; a loud call; a clamor." {
+      
+      example sentence="""
+They setten steven for to meet
+ To playen at the dice.
+""" {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  phrase key="To set steven" {
-    definition "to make an appointment. They setten steven for to meet To playen at the dice. --Chaucer"
-  }
-
 }

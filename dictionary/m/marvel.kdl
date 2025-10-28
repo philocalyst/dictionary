@@ -1,20 +1,47 @@
 dictionary-entry headword="Marvel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mar\"vel" region="General American"
-
+  
+  etymology "[OE. mervaile, F. merveille, fr. L. mirabilia wonderful things, pl., fr. mirabilis wonderful, fr. mirari to wonder or marvel at. See Admire, Smile, and cf. Miracle.]"
+  pronunciation respelling="Mar′vel" language="en" script="Latn"
+  pronunciation respelling="Mar′vel" language="en" script="Latn"
+  pronunciation respelling="Mar′vel" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Marvel , n. [OE. mervaile, F. merveille, fr. L. mirabilia wonderful things, pl., fr. mirabilis wonderful, fr. mirari to wonder or marvel at. See , , and cf" {
-      cross-reference type="related term" target="Admire"
-      cross-reference type="related term" target="Smile"
+    
+    sense definition="That which causes wonder; a prodigy; a miracle." {
+      
+      example sentence="I will do marvels such as have not been done." {
+        citation source="Ex. xxxiv. 10."
+      }
+      
+      example sentence="Nature’s sweet marvel undefiled." {
+        citation source="Emerson."
+      }
     }
-
+    
+    sense definition="Wonder." {
+    }
   }
-
-  phrase key="Miracle" {
-    definition "That which causes wonder; a prodigy; a miracle. I will do marvels such as have not been done. --Ex. xxxiv. 10. Nature's sweet marvel undefiled. --Emerson"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be struck with surprise, astonishment, or wonder; to wonder." {
+      
+      example sentence="Marvel not, my brethren, if the world hate you." {
+        citation source="1 john iii. 13."
+      }
+    }
   }
-
-  phrase key="Marvel of Peru" {
-    definition "To marvel at. [Obs.] --Wyclif"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To marvel at." {
+    }
+    
+    sense definition="To cause to marvel, or be surprised; – used impersonally." {
+      
+      example sentence="But much now me marveleth." {
+        citation source="Rich. the Redeless."
+      }
+    }
   }
-
 }

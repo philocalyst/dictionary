@@ -1,15 +1,35 @@
 dictionary-entry headword="Thrive" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imac"
-
-  part-of-speech pos="verb" {
-    sense definition="Thrive (thrv), v. i. [imp. (thr[=o]v) or" {
-      cross-reference type="related term" target="Throve"
+  
+  etymology "[OE. þriven, Icel. þrīfask; probably originally, to grasp for one’s self, from þrīfa to grasp; akin to Dan. trives to thrive, Sw. trifvas. Cf. Thrift.]"
+  pronunciation respelling="(thrīv)" language="en" script="Latn"
+  pronunciation respelling="(thrōv)" language="en" script="Latn"
+  pronunciation respelling="(thrīvd)" language="en" script="Latn"
+  pronunciation respelling="(thrĭv′’n)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To prosper by industry, economy, and good management of property; to increase in goods and estate; as, a farmer thrives by good husbandry." {
+      
+      example sentence="Diligence and humility is the way to thrive in the riches of the understanding, as well as in gold." {
+        citation source="I. Watts."
+      }
     }
-
+    
+    sense definition="To prosper in any business; to have increase or success." {
+      
+      example sentence="""
+O son, why sit we here, each other viewing
+ Idly, while Satan, our great author, thrives?
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="And so she throve and prospered." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To increase in bulk or stature; to grow vigorously or luxuriantly, as a plant; to flourish; as, young cattle thrive in rich pastures; trees thrive in a good soil." {
+    }
   }
-
-  phrase key="Thrived" {
-    definition "To prosper by industry, economy, and good management of property; to increase in goods and estate; as, a farmer thrives by good husbandry. Diligence and humility is the way to thrive in the riches of the understanding, as well as in gold. --I. Watts"
-  }
-
 }

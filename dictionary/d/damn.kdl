@@ -1,15 +1,40 @@
 dictionary-entry headword="Damn" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Damn (dm), v. t. [imp. & p. p. (d[a^]md or d[a^]m\"n[e^]d); p. pr. & vb. n. (d[a^]m\"[i^]ng or d[a^]m\"n[i^]ng).] [OE. damnen dampnen (with excrescent p), OF. damner, dampner, F. damner, fr. L. damnare, damnatum, to condemn, fr. damnum damage, a fine, penalty. Cf" {
-      cross-reference type="related term" target="Damned"
-      cross-reference type="related term" target="Damning"
-      cross-reference type="related term" target="Condemn"
+  
+  etymology "[OE. damnen dampnen (with excrescent p), OF. damner, dampner, F. damner, fr. L. damnare, damnatum, to condemn, fr. damnum damage, a fine, penalty. Cf. Condemn, Damage.]"
+  pronunciation respelling="(dăm)" language="en" script="Latn"
+  pronunciation respelling="(dămd or dăm′nĕd)" language="en" script="Latn"
+  pronunciation respelling="(dăm′ĭng or dăm′nĭng)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To condemn; to declare guilty; to doom; to adjudge to punishment; to sentence; to censure." {
+      
+      example sentence="He shall not live; look, with a spot I damn him." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To doom to punishment in the future world; to consign to perdition; to curse." {
+    }
+    
+    sense definition="To condemn as bad or displeasing, by open expression, as by denunciation, hissing, hooting, etc." {
+      
+      example sentence="You are not so arrant a critic as to damn them [the works of modern poets] . . . without hearing." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+Damn with faint praise, assent with civil leer,
+ And without sneering teach the rest to sneer.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Damage" {
-    definition "To condemn; to declare guilty; to doom; to adjudge to punishment; to sentence; to censure. He shall not live; look, with a spot I damn him. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To invoke damnation; to curse." {
+    }
   }
-
 }

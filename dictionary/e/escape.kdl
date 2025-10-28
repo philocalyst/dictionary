@@ -1,30 +1,85 @@
 dictionary-entry headword="Escape" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Es*cape\"" region="General American"
-
-  etymology "imp. & p. p. {Escaped}; p. pr. & vb. n. {Escaping}."
-
-  part-of-speech pos="noun" {
-    sense definition="Escape , n. A plant which has escaped from cultivation. Escape \\Es*cape\"\\, v. t. [OE. escapen, eschapen, OF. escaper, eschaper, F. echapper, fr. LL. ex cappa out of one's cape or cloak; hence, to slip out of one's cape and escape. See 3d" {
-      label type="domain" value="Botany"
+  
+  etymology "[OE. escapen, eschapen, OF. escaper, eschaper, F. echapper, fr. LL. ex cappa out of one’s cape or cloak; hence, to slip out of one's cape and escape. See 3d Cape, and cf. Scape, verb]"
+  pronunciation respelling="Es-cape′" language="en" script="Latn"
+  pronunciation respelling="Es-cape′" language="en" script="Latn"
+  pronunciation respelling="Es-cape′" language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="To flee from and avoid; to be saved or exempt from; to shun; to obtain security from; as, to escape danger." {
     }
-
+    
+    sense definition="To avoid the notice of; to pass unobserved by; to evade; as, the fact escaped our attention." {
+      
+      example sentence="They escaped the search of the enemy." {
+        citation source="Ludlow."
+      }
+    }
   }
-
-  phrase key="Cape" {
-    definition "To flee from and avoid; to be saved or exempt from; to shun; to obtain security from; as, to escape danger. --Shak"
-    example "Sailors that escaped the wreck."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To flee, and become secure from danger; – often followed by from or out of." {
+      
+      example sentence="Haste, for thy life escape, nor look behind��" {
+        citation source="Keble."
+      }
+    }
+    
+    sense definition="To get clear from danger or evil of any form; to be passed without harm." {
+      
+      example sentence="Such heretics . . . would have been thought fortunate, if they escaped with life." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="To get free from that which confines or holds; – used of persons or things; as, to escape from prison, from arrest, or from slavery; gas escapes from the pipes; electricity escapes from its conductors." {
+      
+      example sentence="To escape out of these meshes." {
+        citation source="Thackeray."
+      }
+    }
   }
-
-  phrase key="Escape pipe" {
-    definition "a pipe for carrying away steam that escapes through a safety valve"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of fleeing from danger, of evading harm, or of avoiding notice; deliverance from injury or any evil; flight; as, an escape in battle; a narrow escape; also, the means of escape; as, a fire escape." {
+      
+      example sentence="I would hasten my escape from the windy storm." {
+        citation source="Ps. lv. 8."
+      }
+    }
+    
+    sense definition="That which escapes attention or restraint; a mistake; an oversight; also, transgression." {
+      
+      example sentence="I should have been more accurate, and corrected all those former escapes." {
+        citation source="Burton."
+      }
+    }
+    
+    sense definition="A sally." {
+    }
+    
+    sense definition="The unlawful permission, by a jailer or other custodian, of a prisoner's departure from custody." {
+    }
+    
+    sense definition="A plant which has escaped from cultivation." {
+    }
+    
+    sense definition="An apophyge." {
+    }
+    
+    sense definition="Leakage or outflow, as of steam or a liquid." {
+    }
+    
+    sense definition="Leakage or loss of currents from the conducting wires, caused by defective insulation." {
+      
+      label type="domain" value="Steam Boilers"
+      
+      label type="domain" value="Steam Engine"
+      
+      label type="domain" value="Horol."
+    }
   }
-
-  phrase key="Escape valve" {
-    definition "a relief valve; a safety valve. See under , and"
-  }
-
-  phrase key="Escape wheel" {
-    definition "the wheel of an escapement"
-  }
-
 }

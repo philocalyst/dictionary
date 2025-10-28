@@ -1,18 +1,65 @@
 dictionary-entry headword="Host" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="An army; a number of men gathered for war. A host so great as covered all the field. --Dryden" {
+  
+  etymology "[LL. hostia sacrifice, victim, from hostire to strike.]"
+  pronunciation respelling="(hōst)" language="en" script="Latn"
+  pronunciation respelling="(hōst)" language="en" script="Latn"
+  pronunciation respelling="(hōst)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The consecrated wafer, believed to be the body of Christ, which in the Mass is offered as a sacrifice; also, the bread before consecration." {
     }
-
-    sense definition="Any great number or multitude; a throng. And suddenly there was with the angel a multitude of the heavenly host praising God. --Luke ii. 13. All at once I saw a crowd, A host, of golden daffodils. --Wordsworth. Host \\Host\\, n. [OE. host, ost, OF. hoste, oste, F. h[^o]te, from L. hospes a stranger who is treated as a guest, he who treats another as his guest, a hostl prob. fr. hostis stranger, enemy (akin to E. guest a visitor) + potis able; akin to Skr. pati master, lord. See an army" {
-      cross-reference type="related term" target="Host"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An army; a number of men gathered for war." {
+      
+      example sentence="A host so great as covered all the field." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Any great number or multitude; a throng." {
+      
+      example sentence="And suddenly there was with the angel a multitude of the heavenly host praising God." {
+        citation source="Luke ii. 13."
+      }
+      
+      example sentence="""
+All at once I saw a crowd,
+ A host, of golden daffodils.
+""" {
+        citation source="Wordsworth."
+      }
+    }
   }
-
-  phrase key="Possible" {
-    definition "and cf. , .] One who receives or entertains another, whether gratuitously or for compensation; one from whom another receives food, lodging, or entertainment; a landlord. --Chaucer. --Tennyson. Time is like a fashionable host, That slightly shakes his parting guest by the hand. --Shak. Host \\Host\\, v. t. To give entertainment to. --Spenser. Host \\Host\\, v. i. To lodge at an inn; to take up entertainment. [Obs.] --Shak"
-    example "Fair host and Earl."
-    example "Where you shall host."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who receives or entertains another, whether gratuitously or for compensation; one from whom another receives food, lodging, or entertainment; a landlord." {
+      
+      example sentence="""
+Time is like a fashionable host,
+ That slightly shakes his parting guest by the hand.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Any animal or plant affording lodgment or subsistence to a parasitic or commensal organism. Thus a tree is a host of an air plant growing upon it." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To give entertainment to." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lodge at an inn; to take up entertainment." {
+    }
+  }
 }

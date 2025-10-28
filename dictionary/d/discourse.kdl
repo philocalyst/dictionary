@@ -1,29 +1,101 @@
 dictionary-entry headword="Discourse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*course\"" region="General American"
-
-  etymology "imp. & p. p. {Discoursed}; p. pr. & vb. n. {Discoursing}."
-
+  
+  etymology "[L. discursus a running to and fro, discourse, fr. discurrere, discursum, to run to and fro, to discourse; dis- + currere to run: cf. F. discours. See Course.]"
+  pronunciation respelling="Dis-course′" language="en" script="Latn"
+  pronunciation respelling="Dis-course′" language="en" script="Latn"
+  pronunciation respelling="Dis-course′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To exercise reason; to employ the mind in judging and inferring; to reason. [Obs.] --Dryden" {
-      example "Have sense or can discourse."
+    
+    sense definition="The power of the mind to reason or infer by running, as it were, from one fact or reason to another, and deriving a conclusion; an exercise or act of this power; reasoning; range of reasoning faculty." {
+      
+      example sentence="Difficult, strange, and harsh to the discourses of natural reason." {
+        citation source="South."
+      }
+      
+      example sentence="""
+Sure he that made us with such large discourse,
+ Looking before and after, gave us not
+ That capability and godlike reason
+ To fust in us unused.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To relate something; to tell. --Shak" {
+    
+    sense definition="Conversation; talk." {
+      
+      example sentence="In their discourses after supper." {
+        citation source="Shak."
+      }
+      
+      example sentence="Filling the head with variety of thoughts, and the mouth with copious discourse." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="To treat of something in writing and formally. Discourse \\Dis*course\"\\, n. [L. discursus a running to and fro, discourse, fr. discurrere, discursum, to run to and fro, to discourse; dis- + currere to run: cf. F. discours. See" {
+    
+    sense definition="The art and manner of speaking and conversing." {
+      
+      example sentence="Of excellent breeding, admirable discourse." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Consecutive speech, either written or unwritten, on a given line of thought; speech; treatise; dissertation; sermon, etc.; as, the preacher gave us a long discourse on duty." {
+    }
+    
+    sense definition="Dealing; transaction." {
+      
+      example sentence="""
+Good Captain Bessus, tell us the discourse
+ Betwixt Tigranes and our king, and how
+ We got the victory.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To express one's self in oral discourse; to expose one's views; to talk in a continuous or formal manner; to hold forth; to speak; to converse. Bid me discourse, I will enchant thine ear. --Shak" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To exercise reason; to employ the mind in judging and inferring; to reason." {
     }
-
+    
+    sense definition="To express one’s self in oral discourse; to expose one's views; to talk in a continuous or formal manner; to hold forth; to speak; to converse." {
+      
+      example sentence="Bid me discourse, I will enchant thine ear." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To relate something; to tell." {
+    }
+    
+    sense definition="To treat of something in writing and formally." {
+    }
   }
-
-  phrase key="Course" {
-    definition "The power of the mind to reason or infer by running, as it were, from one fact or reason to another, and deriving a conclusion; an exercise or act of this power; reasoning; range of reasoning faculty. Difficult, strange, and harsh to the discourses of natural reason. --South. Sure he that made us with such large discourse, Looking before and after, gave us not That capability and godlike reason To fust in us unused. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To treat of; to expose or set forth in language." {
+      
+      example sentence="The life of William Tyndale . . . is sufficiently and at large discoursed in the book." {
+        citation source="Foxe."
+      }
+    }
+    
+    sense definition="To utter or give forth; to speak." {
+      
+      example sentence="It will discourse most eloquent music." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To talk to; to confer with." {
+      
+      example sentence="I have spoken to my brother, who is the patron, to discourse the minister about it." {
+        citation source="Evelyn."
+      }
+    }
   }
-
 }

@@ -1,22 +1,32 @@
 dictionary-entry headword="Hovel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hov\"el" region="General American"
-
-  etymology "imp. & p. p. {Hoveled}or {Hovelled}; p. pr. & vb. n. {Hoveling} or {Hovelling}."
-
+  
+  etymology "[OE. hovel, hovil, prob. a dim. fr. AS. hof house; akin to D. & G. hof court, yard, Icel. hof temple; cf. Prov. E. hove to take shelter, heuf shelter, home.]"
+  pronunciation respelling="Hov′el" language="en" script="Latn"
+  pronunciation respelling="Hov′el" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An open shed for sheltering cattle, or protecting produce, etc., from the weather. --Brande & C" {
+    
+    sense definition="An open shed for sheltering cattle, or protecting produce, etc., from the weather." {
     }
-
+    
+    sense definition="A poor cottage; a small, mean house; a hut." {
+    }
+    
+    sense definition="A large conical brick structure around which the firing kilns are grouped." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A poor cottage; a small, mean house; a hut" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put in a hovel; to shelter." {
+      
+      example sentence="To hovel thee with swine, and rogues forlon." {
+        citation source="Shak."
+      }
+      
+      example sentence="The poor are hoveled and hustled together." {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="A large conical brick structure around which the firing kilns are grouped. --Knight" {
-      label type="domain" value="Porcelain Manuf"
-    }
-
   }
-
 }

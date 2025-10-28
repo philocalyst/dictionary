@@ -1,10 +1,25 @@
 dictionary-entry headword="Ope" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Poetic"
-
+  
   part-of-speech pos="adjective" {
-    sense definition="Ope , a. Open. --Spenser. On Sunday heaven's gate stands ope. --Herbert. Ope \\Ope\\, v. t. & i. To open. [Poetic] Wilt thou not ope thy heart to know What rainbows teach and sunsets show? --Emerson" {
+    
+    sense definition="Open." {
+      
+      example sentence="On Sunday heaven’s gate stands ope." {
+        citation source="Herbert."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To open." {
+      
+      example sentence="""
+Wilt thou not ope thy heart to know
+ What rainbows teach and sunsets show?
+""" {
+        citation source="Emerson."
+      }
+    }
+  }
 }

@@ -1,24 +1,39 @@
 dictionary-entry headword="Idol" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="I\"dol" region="General American"
-
-  etymology "OE. idole, F. idole, L. idolum, fr. Gr. ?, fr. ? that which is seen, the form, shape, figure, fr. ? to see. See {Wit}, and cf. {Eidolon}."
-
+  
+  etymology "[OE. idole, F. idole, L. idolum, fr. Gr. �, fr. � that which is seen, the form, shape, figure, fr. � to see. See Wit, and cf. Eidolon.]"
+  pronunciation respelling="I′dol" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An image or representation of anything. [Obs.] Do her adore with sacred reverence, As th' idol of her maker's great magnificence. --Spenser" {
+    
+    sense definition="An image or representation of anything." {
+      
+      example sentence="""
+Do her adore with sacred reverence,
+ As th’ idol of her maker's great magnificence.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="An image of a divinity; a representation or symbol of a deity or any other being or thing, made or used as an object of worship; a similitude of a false god." {
+      
+      example sentence="That they should not worship devils, and idols of gold." {
+        citation source="Rev. ix. 20."
+      }
+    }
+    
+    sense definition="That on which the affections are strongly (often excessively) set; an object of passionate devotion; a person or thing greatly loved or adored." {
+      
+      example sentence="The soldier's god and people's idol." {
+        citation source="Denham."
+      }
+    }
+    
+    sense definition="A false notion or conception; a fallacy." {
+      
+      example sentence="The idols of preconceived opinion." {
+        citation source="Coleridge."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="An image of a divinity; a representation or symbol of a deity or any other being or thing, made or used as an object of worship; a similitude of a false god. That they should not worship devils, and idols of gold. --Rev. ix. 20" {
-    }
-
-    sense definition="That on which the affections are strongly (often excessively) set; an object of passionate devotion; a person or thing greatly loved or adored. The soldier's god and people's idol. --Denham" {
-    }
-
-    sense definition="A false notion or conception; a fallacy. --Bacon. The idols of preconceived opinion. --Coleridge" {
-    }
-
-  }
-
 }

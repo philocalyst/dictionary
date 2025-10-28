@@ -1,22 +1,16 @@
 dictionary-entry headword="Issuable" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Is\"su*a*ble" region="General American"
-
-  etymology "From {Issue}."
-
-  part-of-speech pos="noun" {
-    sense definition="Leading to, producing, or relating to, an issue; capable of being made an issue at law. --Burrill" {
-    }
-
-  }
-
+  
+  etymology "[From Issue.]"
+  pronunciation respelling="Is′su-a-ble" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Lawful or suitable to be issued; as, a writ issuable on these grounds" {
+    
+    sense definition="Leading to, producing, or relating to, an issue; capable of being made an issue at law." {
     }
-
+    
+    sense definition="Lawful or suitable to be issued; as, a writ issuable on these grounds." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Issuable plea" {
-    definition "a plea to the merits, on which the adverse party may take issue and proceed to trial"
-  }
-
 }

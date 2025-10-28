@@ -1,15 +1,24 @@
 dictionary-entry headword="Phlegm" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Phlegm , n. [F. phlegme, flegme, L. phlegma, fr. Gr. ? a flame, inflammation, phlegm, a morbid, clammy humor in the body, fr. ? to burn. Cf" {
-      cross-reference type="related term" target="Phlox"
-      cross-reference type="related term" target="Flagrant"
-      cross-reference type="related term" target="Flame"
+  
+  etymology "[F. phlegme, flegme, L. phlegma, fr. Gr. φλέγμα a flame, inflammation, phlegm, a morbid, clammy humor in the body, fr. φλέγειν to burn. Cf. Phlox, Flagrant, Flame, Bleak, adjective, and Fluminate.]"
+  pronunciation respelling="(flĕm)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="One of the four humors of which the ancients supposed the blood to be composed. See Humor." {
     }
-
+    
+    sense definition="Viscid mucus secreted in abnormal quantity in the respiratory and digestive passages." {
+    }
+    
+    sense definition="A watery distilled liquor, in distinction from a spirituous liquor." {
+    }
+    
+    sense definition="Sluggishness of temperament; dullness; want of interest; indifference; coldness." {
+      
+      example sentence="They judge with fury, but they write with phlegm." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Bleak" {
-    definition "One of the four humors of which the ancients supposed the blood to be composed. See . --Arbuthnot"
-  }
-
 }

@@ -1,30 +1,72 @@
 dictionary-entry headword="Fortune" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="For\"tune" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Fortune , v. t. [OF. fortuner, L. fortunare. See" {
+  
+  etymology "[F. fortune, L. fortuna; akin to fors, fortis, chance, prob. fr. ferre to bear, bring. See Bear to support, and cf. Fortuitous.]"
+  pronunciation respelling="(fôr′tū̍n; 135)" language="en" script="Latn"
+  pronunciation respelling="For′tune " language="en" script="Latn"
+  pronunciation respelling="For′tune" language="en" script="Latn"
+  pronunciation respelling="For′tune" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The arrival of something in a sudden or unexpected manner; chance; accident; luck; hap; also, the personified or deified power regarded as determining human success, apportioning happiness and unhappiness, and distributing arbitrarily or fortuitously the lots of life." {
+      
+      example sentence="’T is more by fortune, lady, than by merit." {
+        citation source="Shak."
+      }
+      
+      example sentence="O Fortune, Fortune, all men call thee fickle." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="That which befalls or is to befall one; lot in life, or event in any particular undertaking; fate; destiny; as, to tell one's fortune." {
+      
+      example sentence="You, who men's fortunes in their faces read." {
+        citation source="Cowley."
+      }
+    }
+    
+    sense definition="That which comes as the result of an undertaking or of a course of action; good or ill success; especially, favorable issue; happy event; success; prosperity as reached partly by chance and partly by effort." {
+      
+      example sentence="Our equal crimes shall equal fortune give." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+There is a tide in the affairs of men,
+ Which, taken at the flood, leads on to fortune.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="His father dying, he was driven to seek his fortune." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Wealth; large possessions; large estate; riches; as, a gentleman of fortune." {
+    }
   }
-
-  phrase key="Fortune" {
-    definition "To make fortunate; to give either good or bad fortune to. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To make fortunate; to give either good or bad fortune to." {
+    }
+    
+    sense definition="To provide with a fortune." {
+    }
+    
+    sense definition="To presage; to tell the fortune of." {
+    }
   }
-
-  phrase key="Fortune book" {
-    definition "a book supposed to reveal future events to those who consult it. --Crashaw"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fall out; to happen." {
+      
+      example sentence="It fortuned the same night that a Christian, serving a Turk in the camp, secretely gave the watchmen warning." {
+        citation source="Knolles."
+      }
+    }
   }
-
-  phrase key="Fortune hunter" {
-    definition "one who seeks to acquire wealth by marriage"
-  }
-
-  phrase key="Fortune teller" {
-    definition "one who professes to tell future events in the life of another"
-  }
-
-  phrase key="Fortune telling" {
-    definition "the practice or art of professing to reveal future events in the life of another"
-  }
-
 }

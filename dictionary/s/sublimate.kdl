@@ -1,19 +1,34 @@
 dictionary-entry headword="Sublimate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sub\"li*mate" region="General American"
-
-  etymology "LL. sublimatus."
-
+  
+  etymology "[L. sublimatus, p. p. of sublimare to raise, elevate, fr. sublimis high: cf. F. sublimer. See Sublime, adjective, and cf. Surlime, transitive verb]"
+  pronunciation respelling="Sub′li-mate" language="en" script="Latn"
+  pronunciation respelling="Sub′li-mate" language="en" script="Latn"
+  pronunciation respelling="Sub′li-mate" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To bring by heat into the state of vapor, which, on cooling, returns again to the solid state; as, to sublimate sulphur or camphor." {
+    }
+    
+    sense definition="To refine and exalt; to heighten; to elevate." {
+      
+      example sentence="The precepts of Christianity are . . . so apt to cleanse and sublimate the more gross and corrupt." {
+        citation source="Dr. H. More."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To bring by heat into the state of vapor, which, on cooling, returns again to the solid state; as, to sublimate sulphur or camphor" {
+    
+    sense definition="A product obtained by sublimation; hence, also, a purified product so obtained." {
+      
+      label type="domain" value="Chem."
     }
-
-    sense definition="To refine and exalt; to heighten; to elevate. The precepts of Christianity are . . . so apt to cleanse and sublimate the more gross and corrupt. --Dr. H. More. Sublimate \\Sub\"li*mate\\, n. [LL. sublimatum.] A product obtained by sublimation; hence, also, a purified product so obtained" {
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Brought into a state of vapor by heat, and again condensed as a solid." {
     }
-
   }
-
-  phrase key="Corrosive sublimate" {
-    definition "See under"
-  }
-
 }

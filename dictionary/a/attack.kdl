@@ -1,40 +1,54 @@
 dictionary-entry headword="Attack" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="At*tack\"" region="General American"
-
-  etymology "Cf. F. attaque."
-
+  
+  etymology "[F. attaquer, orig. another form of attacher to attack: cf. It. attacare to fasten, attack. See Attach, Tack a small nail.]"
+  pronunciation respelling="At-tack′" language="en" script="Latn"
+  pronunciation respelling="At-tack′" language="en" script="Latn"
+  pronunciation respelling="At-tack′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fall upon with force; to assail, as with force and arms; to assault." {
+    }
+    
+    sense definition="To assail with unfriendly speech or writing; to begin a controversy with; to attempt to overthrow or bring into disrepute, by criticism or satire; to censure; as, to attack a man, or his opinions, in a pamphlet." {
+    }
+    
+    sense definition="To set to work upon, as upon a task or problem, or some object of labor or investigation." {
+    }
+    
+    sense definition="To begin to affect; to begin to act upon, injuriously or destructively; to begin to decompose or waste." {
+      
+      example sentence="On the fourth of March he was attacked by fever." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Hydrofluoric acid . . . attacks the glass." {
+        citation source="B. Stewart."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make an onset or attack." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="The act of attacking, or falling on with force or violence; an onset; an assault; -- opposed to defense" {
+    
+    sense definition="The act of attacking, or falling on with force or violence; an onset; an assault; – opposed to defense." {
     }
-
-    sense definition="An assault upon one's feelings or reputation with unfriendly or bitter words" {
+    
+    sense definition="An assault upon one’s feelings or reputation with unfriendly or bitter words." {
     }
-
-    sense definition="Appel , n. A tap or stamp of the foot as a warning of intent to attack; -- called also" {
-      label type="domain" value="Fencing"
-      cross-reference type="related term" target="attack"
+    
+    sense definition="A setting to work upon some task, etc." {
     }
-
+    
+    sense definition="An access of disease; a fit of sickness." {
+    }
+    
+    sense definition="The beginning of corrosive, decomposing, or destructive action, by a chemical agent." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A setting to work upon some task, etc" {
-    }
-
-    sense definition="An access of disease; a fit of sickness" {
-    }
-
-    sense definition="The beginning of corrosive, decomposing, or destructive action, by a chemical agent. Attack \\At*tack\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. attaquer, orig. another form of attacher to attack: cf. It. attacare to fasten, attack. See" {
-      cross-reference type="related term" target="Attacked"
-      cross-reference type="related term" target="Attacking"
-      cross-reference type="related term" target="Attach"
-    }
-
-  }
-
-  phrase key="Tack" {
-    definition "To fall upon with force; to assail, as with force and arms; to assault. --Dryden"
-    example "Attack their lines."
-  }
-
 }

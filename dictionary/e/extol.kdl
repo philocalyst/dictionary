@@ -1,19 +1,28 @@
 dictionary-entry headword="Extol" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*tol\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Extol , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Extolled"
+  
+  etymology "[L. extollere; ex out + tollere to lift, take up, or raise: cf. OF. extoller. See Tollerate, and cf. Flate.]"
+  pronunciation respelling="Ex-tol′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To place on high; to lift up; to elevate." {
+      
+      example sentence="""
+Who extolled you in the half-crown boxes,
+ Where you might sit and muster all the beauties.
+""" {
+        citation source="Beau. & Fl."
+      }
     }
-
+    
+    sense definition="To elevate by praise; to eulogize; to praise; to magnify; as, to extol virtue; to extol an act or a person." {
+      
+      example sentence="""
+Wherein have I so deserved of you,
+ That you extol me thus?
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Extolling" {
-    definition "] [L. extollere; ex out + tollere to lift, take up, or raise: cf. OF. extoller. See , and cf"
-  }
-
-  phrase key="Flate" {
-    definition "To place on high; to lift up; to elevate. Who extolled you in the half-crown boxes, Where you might sit and muster all the beauties. --Beau.? Fl"
-  }
-
 }

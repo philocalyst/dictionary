@@ -1,16 +1,32 @@
 dictionary-entry headword="Barrack" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bar\"rack" region="General American"
-
-  etymology "F. baraque, fr. It. baracca (cf. Sp. barraca), from LL. barra bar. See {Bar}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="A building for soldiers, especially when in garrison. Commonly in the pl., originally meaning temporary huts, but now usually applied to a permanent structure or set of buildings. He lodged in a miserable hut or barrack, composed of dry branches and thatched with straw. --Gibbon" {
-      label type="domain" value="Military"
+  
+  etymology "[F. baraque, fr. It. baracca (cf. Sp. barraca), from LL. barra bar. See Bar, noun]"
+  pronunciation respelling="Bar′rack" language="en" script="Latn"
+  pronunciation respelling="Bar′rack" language="en" script="Latn"
+  pronunciation respelling="Bar′rack" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A building for soldiers, especially when in garrison. Commonly in the pl., originally meaning temporary huts, but now usually applied to a permanent structure or set of buildings." {
+      
+      example sentence="He lodged in a miserable hut or barrack, composed of dry branches and thatched with straw." {
+        citation source="Gibbon."
+      }
     }
-
-    sense definition="A movable roof sliding on four posts, to cover hay, straw, etc. [Local, U.S.] Barrack \\Bar\"rack\\, v. t. To supply with barracks; to establish in barracks; as, to barrack troops. Barrack \\Bar\"rack\\, v. i. To live or lodge in barracks" {
+    
+    sense definition="A movable roof sliding on four posts, to cover hay, straw, etc." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To supply with barracks; to establish in barracks; as, to barrack troops." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To live or lodge in barracks." {
+    }
+  }
 }

@@ -1,15 +1,48 @@
 dictionary-entry headword="Ken" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Perh. from kennel."
-
+  
+  etymology "[Perh. from kennel.]"
+  pronunciation respelling="(kĕn)" language="en" script="Latn"
+  pronunciation respelling="(kĕnd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Ken , n. A house; esp., one which is a resort for thieves. [Slang, Eng.] Ken \\Ken\\, n. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Kenned"
+    
+    sense definition="A house; esp., one which is a resort for thieves." {
     }
-
   }
-
-  phrase key="Kenning" {
-    definition "To know; to understand; to take cognizance of. [Archaic or Scot.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To know; to understand; to take cognizance of." {
+    }
+    
+    sense definition="To recognize; to descry; to discern." {
+      
+      example sentence="’T is he. I ken the manner of his gait." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To look around." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Cognizance; view; especially, reach of sight or knowledge." {
+      
+      example sentence="Above the reach and ken of a mortal apprehension." {
+        citation source="South."
+      }
+      
+      example sentence="""
+It was relief to quit the ken
+ And the inquiring looks of men.
+""" {
+        citation source="Trench."
+      }
+    }
+  }
 }

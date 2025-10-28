@@ -1,39 +1,71 @@
 dictionary-entry headword="Cunning" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cun\"ning" region="General American"
-
+  
+  etymology "[AS. cunnan to know, to be able. See 1st Con, Can.]"
+  pronunciation respelling="(kŭn′nĭng)" language="en" script="Latn"
+  pronunciation respelling="Cun′ning " language="en" script="Latn"
+  pronunciation respelling="Cun′ning" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Knowing; skillful; dexterous. -- Ex. xxxviii. 23. ``Tis beauty truly blent, whose red and white Nature's own sweet and cunning hand laid on. --Shak. Esau was a cunning hunter. --Gen xxv. 27" {
-      example "A cunning workman."
+    
+    sense definition="Knowing; skillful; dexterous." {
+      
+      example sentence="""
+“Tis beauty truly blent, whose red and white
+ Nature’s own sweet and cunning hand laid on.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Esau was a cunning hunter." {
+        citation source="Gen xxv. 27."
+      }
     }
-
-    sense definition="Pretty or pleasing; as, a cunning little boy. [Colloq. U.S.] --Barlett. Syn: , , , , . Usage: These epithets agree in expressing an aptitude for attaining some end by peculiar and secret means. Cunning is usually low; as, a cunning trick. Artful is more ingenious and inventive; as, an artful device. Sly implies a turn for what is double or concealed; as, sly humor; a sly evasion. Crafty denotes a talent for dexterously deceiving; as, a crafty manager. Wily describes a talent for the use of stratagems; as, a wily politician. --Crabb. Cunning \\Cun\"ning\\, n. [AS. cunnung trial, or Icel. kunnandi knowledge. See , a.]" {
-      example "Acunning man often shows his dexterity in simply concealing. An artful man goes further, and exerts his ingenuity in misleading. A crafty man mingles cunning with art, and so shapes his actions as to lull suspicions. The young may be cunning, but the experienced only can be crafty. Slyness is a vulgar kind of cunning; the sly man goes cautiously and silently to work. Wiliness is a species of cunning or craft applicable only to cases of attack and defense."
-      cross-reference type="related term" target="Cunning"
-      cross-reference type="related term" target="Artful"
-      cross-reference type="related term" target="Sly"
-      cross-reference type="related term" target="Wily"
-      cross-reference type="related term" target="Crafty"
-      cross-reference type="related term" target="Cunning"
+    
+    sense definition="Wrought with, or exhibiting, skill or ingenuity; ingenious; curious; as, cunning work." {
+      
+      example sentence="Over them Arachne high did lift"
+      
+      example sentence="Her cunning web." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="A carpenter's desert Stands more in cunning than in power. --Chapman" {
+    
+    sense definition="Crafty; sly; artful; designing; deceitful." {
+      
+      example sentence="They are resolved to be cunning; let others run the hazard of being sincere." {
+        citation source="South."
+      }
     }
-
-    sense definition="The faculty or act of using stratagem to accomplish a purpose; fraudulent skill or dexterity; deceit; craft. Discourage cunning in a child; cunning is the ape of wisdom. --Locke. We take cunning for a sinister or crooked wisdom. --Bacon" {
+    
+    sense definition="Pretty or pleasing; as, a cunning little boy." {
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Wrought with, or exhibiting, skill or ingenuity; ingenious; curious; as, cunning work. Over them Arachne high did lift Her cunning web. --Spenser" {
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Knowledge; art; skill; dexterity." {
+      
+      example sentence="Let my right hand forget her cunning." {
+        citation source="Ps. cxxxvii. 5."
+      }
+      
+      example sentence="""
+A carpenter's desert
+ Stands more in cunning than in power.
+""" {
+        citation source="Chapman."
+      }
     }
-
-    sense definition="Crafty; sly; artful; designing; deceitful. They are resolved to be cunning; let others run the hazard of being sincere. --South" {
+    
+    sense definition="The faculty or act of using stratagem to accomplish a purpose; fraudulent skill or dexterity; deceit; craft." {
+      
+      example sentence="Discourage cunning in a child; cunning is the ape of wisdom." {
+        citation source="Locke."
+      }
+      
+      example sentence="We take cunning for a sinister or crooked wisdom." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Knowledge; art; skill; dexterity. [Archaic] Let my right hand forget her cunning. --Ps. cxxxvii" {
-    }
-
   }
-
 }

@@ -1,24 +1,29 @@
 dictionary-entry headword="Big" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. biggen, fr. Icel. byggja to inhabit, to build, b?a (neut.) to dwell (active) to make ready. See {Boor}, and {Bound}."
-
-  part-of-speech pos="noun" {
-    sense definition="Having largeness of size; of much bulk or magnitude; of great size; large. ``He's too big to go in there.'' --Shak" {
+  
+  etymology "[Perh. from Celtic; cf. W. beichiog, beichiawg, pregnant, with child, fr. baich burden, Arm. beac’h; or cf. OE. bygly, Icel. biggiligr, (properly) habitable; (then) magnigicent, excellent, fr. OE. biggen, Icel. byggja, to dwell, build, akin to E. be.]"
+  pronunciation respelling="(bĭg)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having largeness of size; of much bulk or magnitude; of great size; large." {
     }
-
-    sense definition="Great with young; pregnant; swelling; ready to give birth or produce; -- often figuratively. [Day] big with the fate of Cato and of Rome. --Addison" {
+    
+    sense definition="Great with young; pregnant; swelling; ready to give birth or produce; – often figuratively." {
+      
+      example sentence="[Day] big with the fate of Cato and of Rome." {
+        citation source="Addison."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Having greatness, fullness, importance, inflation, distention, etc., whether in a good or a bad sense; as, a big heart; a big voice; big looks; to look big. As applied to looks, it indicates haughtiness or pride. God hath not in heaven a bigger argument. --Jer. Taylor. Note: Big is often used in self-explaining compounds; as, big-boned; big-sounding; big-named; big-voiced" {
+    
+    sense definition="Having greatness, fullness, importance, inflation, distention, etc., whether in a good or a bad sense; as, a big heart; a big voice; big looks; to look big. As applied to looks, it indicates haughtiness or pride." {
+      
+      example sentence="God hath not in heaven a bigger argument." {
+        citation source="Jer. Taylor."
+      }
+      
+      example sentence="I talked big to them at first." {
+        citation source="De Foe."
+      }
     }
-
   }
-
-  phrase key="To talk big" {
-    definition "to talk loudly, arrogantly, or pretentiously. I talked big to them at first. --De Foe. Syn: Bulky; large; great; massive; gross. Big \\Big\\, Bigg \\Bigg\\, n. Barley, especially the hardy four-rowed kind. --New English Dict"
-    example "Bear interchanges in local use, now with barley, now with bigg."
-  }
-
 }

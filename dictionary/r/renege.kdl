@@ -1,14 +1,29 @@
 dictionary-entry headword="Renege" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*nege\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Renege (r?-n?j\" or r?-n?g\"), v. t. [LL. renegare. See" {
+  
+  etymology "[LL. renegare. See Renegade.]"
+  pronunciation respelling="(r?-n?j′ or r?-n?g′)" language="en" script="Latn"
+  pronunciation respelling="Re-nege′ " language="en" script="Latn"
+  pronunciation respelling="Re-nege′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To deny; to disown." {
+      
+      example sentence="""
+All Europe high (all sorts of rights reneged)
+ Against the truth and thee unholy leagued.
+""" {
+        citation source="Sylvester."
+      }
     }
-
   }
-
-  phrase key="Renegade" {
-    definition "To deny. [Obs.] --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To deny." {
+    }
+    
+    sense definition="To revoke; to play a card that cannot legally be played according to the rules." {
+    }
   }
-
 }

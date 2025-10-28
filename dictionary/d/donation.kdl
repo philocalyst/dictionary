@@ -1,23 +1,26 @@
 dictionary-entry headword="Donation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Do*na\"tion" region="General American"
-
-  etymology "L. donatio; cf. F. donation."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of giving or bestowing; a grant. After donation there an absolute change and alienation of the property of the thing given. --South" {
+  
+  etymology "[L. donatio; cf. F. donation.]"
+  pronunciation respelling="Do-na′tion" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of giving or bestowing; a grant." {
+      
+      example sentence="After donation there is an absolute change and alienation of the property of the thing given."
     }
-
-    sense definition="That which is given as a present; that which is transferred to another gratuitously; a gift. And some donation freely to estate On the bless'd lovers. --Shak" {
+    
+    sense definition="That which is given as a present; that which is transferred to another gratuitously; a gift." {
+      
+      example sentence="""
+And some donation freely to estate
+ On the bless’d lovers.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The act or contract by which a person voluntarily transfers the title to a thing of which be is the owner, from himself to another, without any consideration, as a free gift. --Bouvier" {
-      label type="domain" value="Law"
+    
+    sense definition="The act or contract by which a person voluntarily transfers the title to a thing of which be is the owner, from himself to another, without any consideration, as a free gift." {
     }
-
   }
-
-  phrase key="Donation party" {
-    definition "a party assembled at the house of some one, as of a clergyman, each one bringing some present. --Bartlett. Syn: Gift; present; benefaction; grant. See"
-  }
-
 }

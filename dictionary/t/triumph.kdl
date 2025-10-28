@@ -1,18 +1,95 @@
 dictionary-entry headword="Triumph" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tri\"umph" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Triumph , v. t. To obtain a victory over; to prevail over; to conquer. Also, to cause to triumph. Two and thirty legions that awe All nations of the triumphed word. --Massinger. Triumph \\Tri\"umph\\, v. i. [imp. & p. p. ; p. pr. & vb. n. .] [L. triumphare: cf. F. triompher. See" {
-      cross-reference type="related term" target="Triumphed"
-      cross-reference type="related term" target="Triumphing"
+  
+  etymology "[L. triumphus, OL. triumpus; of uncertain origin; cf. Gr. � a procession in honor of Bacchus: cf. F. triomphe. Cf. Trump at cards.]"
+  pronunciation respelling="Tri′umph" language="en" script="Latn"
+  pronunciation respelling="Tri′umph" language="en" script="Latn"
+  pronunciation respelling="Tri′umph" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A magnificent and imposing ceremonial performed in honor of a general who had gained a decisive victory over a foreign enemy." {
     }
-
+    
+    sense definition="Hence, any triumphal procession; a pompous exhibition; a stately show or pageant." {
+      
+      example sentence="""
+Our daughter,
+ In honor of whose birth these triumphs are,
+ Sits here, like beauty’s child.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A state of joy or exultation for success." {
+      
+      example sentence="Great triumph and rejoicing was in heaven." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Hercules from Spain
+ Arrived in triumph, from Geryon slain.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Success causing exultation; victory; conquest; as, the triumph of knowledge." {
+    }
+    
+    sense definition="A trump card; also, an old game at cards." {
+    }
   }
-
-  phrase key="Triumph" {
-    definition "To celebrate victory with pomp; to rejoice over success; to exult in an advantage gained; to exhibit exultation. How long shall the wicked triumph? --Ps. xciv. 3. Sorrow on thee and all the pack of you That triumph thus upon my misery! --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To celebrate victory with pomp; to rejoice over success; to exult in an advantage gained; to exhibit exultation." {
+      
+      example sentence="How long shall the wicked triumph?" {
+        citation source="Ps. xciv. 3."
+      }
+      
+      example sentence="""
+Sorrow on thee and all the pack of you
+ That triumph thus upon my misery!
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To obtain victory; to be successful; to prevail." {
+      
+      example sentence="Triumphing over death, and chance, and thee, O Time." {
+        citation source="Milton."
+      }
+      
+      example sentence="On this occasion, however, genius triumphed." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="To be prosperous; to flourish." {
+      
+      example sentence="Where commerce triumphed on the favoring gales." {
+        citation source="Trumbull."
+      }
+    }
+    
+    sense definition="To play a trump card." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To obtain a victory over; to prevail over; to conquer. Also, to cause to triumph." {
+      
+      example sentence="""
+Two and thirty legions that awe
+ All nations of the triumphed word.
+""" {
+        citation source="Massinger."
+      }
+    }
+  }
 }

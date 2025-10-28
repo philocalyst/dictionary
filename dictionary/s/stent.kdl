@@ -1,14 +1,37 @@
 dictionary-entry headword="Stent" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs. imp. {Stente}; obs. p. p. {Stent}."
-
-  part-of-speech pos="verb" {
-    sense definition="Stent , v. t. [See .] To keep within limits; to restrain; to cause to stop, or cease; to stint. Then would he weep, he might not be stent. --Chaucer. Yet n'ould she stent Her bitter railing and foul revilement. --Spenser. Stent \\Stent\\, v. t. [Obs. imp. ; obs. p. p. .] [See .] To keep within limits; to restrain; to cause to stop, or cease; to stint. Then would he weep, he might not be stent. --Chaucer. Yet n'ould she stent Her bitter railing and foul revilement. --Spenser. Stent \\Stent\\, v. i. To stint; to stop; to cease. And of this cry they would never stenten. --Chaucer. Stent \\Stent\\, n. An allotted portion; a stint. ``Attain'd his journey's stent.'' --Mir. for Mag" {
-      cross-reference type="related term" target="Stint"
-      cross-reference type="related term" target="Stente"
-      cross-reference type="related term" target="Stent"
-      cross-reference type="related term" target="Stint"
+  
+  etymology "[See Stint.]"
+  
+  part-of-speech pos="obsolete imperfect" {
+    
+    sense definition="To keep within limits; to restrain; to cause to stop, or cease; to stint." {
+      
+      example sentence="Then would he weep, he might not be stent." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+Yet n’ould she stent
+ Her bitter railing and foul revilement.
+""" {
+        citation source="Spenser."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To stint; to stop; to cease." {
+      
+      example sentence="And of this cry they would never stenten." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An allotted portion; a stint." {
+    }
+  }
 }

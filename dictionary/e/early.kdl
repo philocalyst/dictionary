@@ -1,27 +1,53 @@
 dictionary-entry headword="Early" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ear\"ly" region="General American"
-
+  
+  etymology "[OE. erli, erliche, AS. ǣrlīce; ǣr sooner + līc like. See Ere, and Like.]"
+  pronunciation respelling="(ẽr′ly̆)" language="en" script="Latn"
+  pronunciation respelling="(ẽr′lĭ-ẽr)" language="en" script="Latn"
+  pronunciation respelling="Ear′ly " language="en" script="Latn"
+  pronunciation respelling="Ear′ly" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Early (r\"l[y^]), adv. [OE. erli, erliche, AS. [=ae]rl[=i]ce; [=ae]r sooner + l[=i]c like. See , and" {
-      cross-reference type="related term" target="Ere"
+    
+    sense definition="Soon; in good season; seasonably; betimes; as, come early." {
+      
+      example sentence="Those that me early shall find me." {
+        citation source="Prov. viii. 17."
+      }
+      
+      example sentence="You must wake and call me early." {
+        citation source="Tennyson."
+      }
     }
-
   }
-
-  phrase key="Like" {
-    definition "You must wake and call me early. --Tennyson. Early \\Ear\"ly\\, a. r\"l[i^]*[~e]r); superl. .] [OE. earlich. [root]204. See , adv.]"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In advance of the usual or appointed time; in good season; prior in time; among or near the first; – opposed to late; as, the early bird; an early spring; early fruit." {
+      
+      example sentence="Early and provident fear is the mother of safety." {
+        citation source="Burke."
+      }
+      
+      example sentence="The doorsteps and threshold with the early grass springing up about them." {
+        citation source="Hawthorne."
+      }
+    }
+    
+    sense definition="Coming in the first part of a period of time, or among the first of successive acts, events, etc." {
+      
+      example sentence="Seen in life’s early morning sky." {
+        citation source="Keble."
+      }
+      
+      example sentence="The forms of its earlier manhood." {
+        citation source="Longfellow."
+      }
+      
+      example sentence="The earliest poem he composed was in his seventeenth summer." {
+        citation source="J. C. Shairp."
+      }
+      
+      label type="domain" value="Philol."
+    }
   }
-
-  phrase key="late" {
-    definition "Coming in the first part of a period of time, or among the first of successive acts, events, etc. Seen in life's early morning sky. --Keble. The forms of its earlier manhood. --Longfellow. The earliest poem he composed was in his seventeenth summer. --J. C. Shairp"
-  }
-
-  phrase key="Early English" {
-    definition "See the Note under"
-  }
-
-  phrase key="Early English architecture" {
-    definition "the first of the pointed or Gothic styles used in England, succeeding the Norman style in the 12th and 13th centuries. Syn: Forward; timely; not late; seasonable"
-  }
-
 }

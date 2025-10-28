@@ -1,26 +1,35 @@
 dictionary-entry headword="Penance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pen\"ance" region="General American"
-
-  etymology "OF. penance, peneance, L. paenitentia repentance. See {Penitence}."
-
+  
+  etymology "[OF. penance, peneance, L. paenitentia repentance. See Penitence.]"
+  pronunciation respelling="Pen′ance" language="en" script="Latn"
+  pronunciation respelling="Pen′ance" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Repentance. [Obs.] --Wyclif (Luke xv. 7)" {
+    
+    sense definition="Repentance." {
     }
-
-    sense definition="Pain; sorrow; suffering. [Obs.] --Chaucer" {
-      example "Joy or penance he feeleth none."
+    
+    sense definition="Pain; sorrow; suffering." {
     }
-
+    
+    sense definition="A means of repairing a sin committed, and obtaining pardon for it, consisting partly in the performance of expiatory rites, partly in voluntary submission to a punishment corresponding to the transgression, imposed by a confessor or other ecclesiastical authority. Penance is the fourth of seven sacraments in the Roman Catholic Church." {
+      
+      example sentence="And bitter penance, with an iron whip." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Quoth he, “The man hath penance done,
+ And penance more will do.”
+""" {
+        citation source="Coleridge."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A means of repairing a sin committed, and obtaining pardon for it, consisting partly in the performance of expiatory rites, partly in voluntary submission to a punishment corresponding to the transgression. Penance is the fourth of seven sacraments in the Roman Catholic Church. --Schaff-Herzog Encyc. And bitter penance, with an iron whip. --Spenser. Quoth he, --Coleridge. Penance \\Pen\"ance\\, v. t. [imp. & p. p. .] To impose penance; to punish. --Keats" {
-      label type="domain" value="Eccl"
-      example "The man hath penance done, And penance more will do."
-      example "Some penanced lady elf."
-      cross-reference type="related term" target="Penanced"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To impose penance; to punish." {
     }
-
   }
-
 }

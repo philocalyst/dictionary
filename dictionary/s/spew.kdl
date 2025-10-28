@@ -1,17 +1,32 @@
 dictionary-entry headword="Spew" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Spew , n. That which is vomited; vomit. Spew \\Spew\\, v. t. [imp. & p. p. ; p. pr.& vb. n" {
-      cross-reference type="related term" target="Spewed"
+  
+  etymology "[OE. spewen, speowen, AS. spīwan;n to D. spuwen to spit. OS & OHG. spīwan, G. speien, Icel. sp�ja to spew, Sw. spy, Dan. spye, Goth. spiewan, th. spjauti, L. spuere to split, Gr. ���, Skr. shtiv, shthīv. Cf. Pyke, Spit.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To eject from the stomach; to vomit." {
     }
-
+    
+    sense definition="To cast forth with abhorrence or disgust; to eject." {
+      
+      example sentence="Because thou art lukewarm, and neither hot nor cold, I will spew thee out of my mouth." {
+        citation source="Rev. ii. 16."
+      }
+    }
   }
-
-  phrase key="Spewing" {
-    definition "] wan;n to D. spuwen to spit. OS & OHG. sp[=i]wan, G. speien, Icel. sp?ja to spew, Sw. spy, Dan. spye, Goth. spiewan, th. spjauti, L. spuere to split, Gr. ???, Skr. shtiv, shth[=i]v. Cf"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To vomit." {
+    }
+    
+    sense definition="To eject seed, as wet land swollen with frost." {
+    }
   }
-
-  phrase key="Spit" {
-    definition "To eject from the stomach; to vomit"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is vomited; vomit." {
+    }
   }
-
 }

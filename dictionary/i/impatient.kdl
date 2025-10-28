@@ -1,18 +1,44 @@
 dictionary-entry headword="Impatient" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*pa\"tient" region="General American"
-
-  etymology "OE. impacient, F. impatient, fr. L. impatiens; pref. im- not + patiens patient. See {Patient}."
-
-  part-of-speech pos="noun" {
-    sense definition="Not patient; not bearing with composure; intolerant; uneasy; fretful; restless, because of pain, delay, or opposition; eager for change, or for something expected; hasty; passionate; -- often followed by at, for, of, and under. A violent, sudden, and impatient necessity. --Jer. Taylor. Fame, impatient of extremes, decays Not more by envy than excess of praise. --Pope. The impatient man will not give himself time to be informed of the matter that lies before him. --Addison. Dryden was poor and impatient of poverty. --Macaulay" {
+  
+  etymology "[OE. impacient, F. impatient, fr. L. impatiens; pref. im- not + patiens patient. See Patient.]"
+  pronunciation respelling="(ĭm-pā′shent)" language="en" script="Latn"
+  pronunciation respelling="Im-pa′tient " language="en" script="Latn"
+  pronunciation respelling="Im-pa′tient" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Not patient; not bearing with composure; intolerant; uneasy; fretful; restless, because of pain, delay, or opposition; eager for change, or for something expected; hasty; passionate; – often followed by at, for, of, and under." {
+      
+      example sentence="A violent, sudden, and impatient necessity." {
+        citation source="Jer. Taylor."
+      }
+      
+      example sentence="""
+Fame, impatient of extremes, decays
+ Not more by envy than excess of praise.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="The impatient man will not give himself time to be informed of the matter that lies before him." {
+        citation source="Addison."
+      }
+      
+      example sentence="Dryden was poor and impatient of poverty." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="Not to be borne; unendurable. [Obs.] --Spenser" {
+    
+    sense definition="Not to be borne; unendurable." {
     }
-
-    sense definition="Prompted by, or exhibiting, impatience; as, impatient speeches or replies. --Shak. Syn: Restless; uneasy; changeable; hot; eager; fretful; intolerant; passionate. Impatient \\Im*pa\"tient\\, n. One who is impatient. [R.]" {
+    
+    sense definition="Prompted by, or exhibiting, impatience; as, impatient speeches or replies." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who is impatient." {
+    }
+  }
 }

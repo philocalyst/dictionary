@@ -1,42 +1,94 @@
 dictionary-entry headword="Wrong" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wrong, wrang, a. & n., AS. wrang, n.; originally, awry, wrung, fr. wringan to wring; akin to D. wrang bitter, Dan. vrang wrong, Sw. vr[*a"
-
+  
+  etymology "[OE. wrong, wrang, a. & n., AS. wrang, n.; originally, awry, wrung, fr. wringan to wring; akin to D. wrang bitter, Dan. vrang wrong, Sw. vrång, Icel. rangr awry, wrong. See Wring.]"
+  pronunciation respelling="(?; 115)" language="en" script="Latn"
+  pronunciation respelling="(?; 115)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Twisted; wry; as, a wrong nose. [Obs.] --Wyclif (Lev. xxi. 19)" {
+    
+    sense definition="Twisted; wry; as, a wrong nose." {
     }
-
-    sense definition="Not fit or suitable to an end or object; not appropriate for an intended use; not according to rule; unsuitable; improper; incorrect; as, to hold a book with the wrong end uppermost; to take the wrong way. I have deceived you both; I have directed you to wrong places. --Shak" {
+    
+    sense definition="Not according to the laws of good morals, whether divine or human; not suitable to the highest and best end; not morally right; deviating from rectitude or duty; not just or equitable; not true; not legal; as, a wrong practice; wrong ideas; wrong inclinations and desires." {
     }
-
-    sense definition="Not according to truth; not conforming to fact or intent; not right; mistaken; erroneous; as, a wrong statement" {
+    
+    sense definition="Not fit or suitable to an end or object; not appropriate for an intended use; not according to rule; unsuitable; improper; incorrect; as, to hold a book with the wrong end uppermost; to take the wrong way." {
+      
+      example sentence="I have deceived you both; I have directed you to wrong places." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Designed to be worn or placed inward; as, the wrong side of a garment or of a piece of cloth. Syn: Injurious; unjust; faulty; detrimental; incorrect; erroneous; unfit; unsuitable. Wrong \\Wrong\\, adv. In a wrong manner; not rightly; amiss; morally ill; erroneously; wrongly. Ten censure wrong for one that writes amiss. --Pope. Wrong \\Wrong\\, n. [AS. wrang. See , a.] That which is not right. Specifically: Nonconformity or disobedience to lawful authority, divine or human; deviation from duty; -- the opposite of moral" {
-      cross-reference type="related term" target="Wrong"
+    
+    sense definition="Not according to truth; not conforming to fact or intent; not right; mistaken; erroneous; as, a wrong statement." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Not according to the laws of good morals, whether divine or human; not suitable to the highest and best end; not morally right; deviating from rectitude or duty; not just or equitable; not true; not legal; as, a wrong practice; wrong ideas; wrong inclinations and desires" {
+    
+    sense definition="Designed to be worn or placed inward; as, the wrong side of a garment or of a piece of cloth." {
     }
-
   }
-
-  phrase key="right" {
-    definition "As the king of England can do no wrong, so neither can he do right but in his courts and by his courts. --Milton. The obligation to redress a wrong is at least as binding as that of paying a debt. --E. Evereth. Note: Wrongs, legally, are private or public. Private wrongs are civil injuries, immediately affecting individuals; public wrongs are crimes and misdemeanors which affect the community. --Blackstone. Wrong \\Wrong\\ (?; 115), v. t"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a wrong manner; not rightly; amiss; morally ill; erroneously; wrongly." {
+      
+      example sentence="Ten censure wrong for one that writes amiss." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Private nuisance" {
-    definition "or . See"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That which is not right." {
+    }
+    
+    sense definition="Nonconformity or disobedience to lawful authority, divine or human; deviation from duty; – the opposite of moral right." {
+      
+      example sentence="When I had wrong and she the right." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="One spake much of right and wrong." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Deviation or departure from truth or fact; state of falsity; error; as, to be in the wrong." {
+    }
+    
+    sense definition="Whatever deviates from moral rectitude; usually, an act that involves evil consequences, as one which inflicts injury on a person; any injury done to, or received from; another; a trespass; a violation of right." {
+      
+      example sentence="Friend, I do thee no wrong." {
+        citation source="Matt. xx. 18."
+      }
+      
+      example sentence="As the king of England can do no wrong, so neither can he do right but in his courts and by his courts." {
+        citation source="Milton."
+      }
+      
+      example sentence="The obligation to redress a wrong is at least as binding as that of paying a debt." {
+        citation source="E. Evereth."
+      }
+    }
   }
-
-  phrase key="Private soldier" {
-    definition "See , n., 5"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To treat with injustice; to deprive of some right, or to withhold some act of justice from; to do undeserved harm to; to deal unjustly with; to injure." {
+      
+      example sentence="He that sinneth . . . wrongeth his own soul." {
+        citation source="Prov. viii. 36."
+      }
+    }
+    
+    sense definition="To impute evil to unjustly; as, if you suppose me capable of a base act, you wrong me." {
+      
+      example sentence="""
+I rather choose
+ To wrong the dead, to wrong myself and you,
+ Than I will wrong such honorable men.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Private way" {
-    definition "a right of private passage over another man's ground"
-  }
-
 }

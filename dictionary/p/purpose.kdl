@@ -1,32 +1,57 @@
 dictionary-entry headword="Purpose" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pur\"pose" region="General American"
-
-  etymology "imp. & p. p. {Purposed}; p. pr. & vb. n. {Purposing}."
-
+  
+  etymology "[OF. purpos, pourpos, propos, L. propositum. See Propound.]"
+  pronunciation respelling="Pur′pose" language="en" script="Latn"
+  pronunciation respelling="Pur′pose" language="en" script="Latn"
+  pronunciation respelling="Pur′pose" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To set forth; to bring forward. [Obs.]" {
+    
+    sense definition="That which a person sets before himself as an object to be reached or accomplished; the end or aim to which the view is directed in any plan, measure, or exertion; view; aim; design; intention; plan." {
+      
+      example sentence="He will his firste purpos modify." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="As my eternal purpose hath decreed." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+The flighty purpose never is o’ertook
+ Unless the deed go with it.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To propose, as an aim, to one's self; to determine upon, as some end or object to be accomplished; to intend; to design; to resolve; -- often followed by an infinitive or dependent clause. --Chaucer. Did nothing purpose against the state. -- Shak. I purpose to write the history of England from the accession of King James the Second down to a time which is within the memory of men still living. --Macaulay. Purpose \\Pur\"pose\\, n. [OF. purpos, pourpos, propos, L. propositum. See .]" {
-      cross-reference type="related term" target="Propound"
+    
+    sense definition="Proposal to another; discourse." {
     }
-
-    sense definition="Proposal to another; discourse. [Obs.] --Spenser" {
+    
+    sense definition="Instance; example." {
     }
-
-    sense definition="Instance; example. [Obs.] --L'Estrange" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which a person sets before himself as an object to be reached or accomplished; the end or aim to which the view is directed in any plan, measure, or exertion; view; aim; design; intention; plan. He will his firste purpos modify. --Chaucer. As my eternal purpose hath decreed. -- Milton. The flighty purpose never is o'ertook Unless the deed go with it. --Shak" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set forth; to bring forward." {
     }
-
+    
+    sense definition="To propose, as an aim, to one's self; to determine upon, as some end or object to be accomplished; to intend; to design; to resolve; – often followed by an infinitive or dependent clause." {
+      
+      example sentence="Did nothing purpose against the state." {
+        citation source="Shak."
+      }
+      
+      example sentence="I purpose to write the history of England from the accession of King James the Second down to a time which is within the memory of men still living." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="In purpose" {
-    definition "with previous design; with the mind directed to that object; intentionally. On purpose is the form now generally used. Syn: design; end; intention; aim. See . Purpose \\Pur\"pose\\, v. i. To have a purpose or intention; to discourse. --Spenser"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have a purpose or intention; to discourse." {
+    }
   }
-
 }

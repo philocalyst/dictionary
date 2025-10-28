@@ -1,55 +1,71 @@
 dictionary-entry headword="Imperial" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*pe\"ri*al" region="General American"
-
-  etymology "OE. emperial, OF. emperial, F. imp['e"
-
+  
+  etymology "[OE. emperial, OF. emperial, F. impérial, fr. L. imperialis, fr. imperium command, sovereignty, empire. See Empire.]"
+  pronunciation respelling="Im-pe′ri-al" language="en" script="Latn"
+  pronunciation respelling="Im-pe′ri-al" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of or pertaining to an empire, or to an emperor; as, an imperial government; imperial authority or edict." {
+      
+      example sentence="""
+The last
+ That wore the imperial diadem of Rome.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Belonging to, or suitable to, supreme authority, or one who wields it; royal; sovereign; supreme." {
+      
+      example sentence="""
+Who, as Ulysses says, opinion crowns
+ With an imperial voice.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+To tame the proud, the fetter’d slave to free,
+ These are imperial arts, and worthy thee.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="He sounds his imperial clarion along the whole line of battle." {
+        citation source="E. Everett."
+      }
+    }
+    
+    sense definition="Of superior or unusual size or excellence; as, imperial paper; imperial tea, etc." {
+      
+      label type="domain" value="Manuf."
+      
+      label type="domain" value="Zool."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to an empire, or to an emperor; as, an imperial government; imperial authority or edict. The last That wore the imperial diadem of Rome. --Shak" {
+    
+    sense definition="The tuft of hair on a man's lower lip and chin; – so called from the style of beard of Napoleon III." {
     }
-
-    sense definition="Belonging to, or suitable to, supreme authority, or one who wields it; royal; sovereign; supreme. --Mitford. Who, as Ulysses says, opinion crowns With an imperial voice. --Shak. To tame the proud, the fetter'd slave to free, These are imperial arts, and worthy thee. --Dryden. He sounds his imperial clarion along the whole line of battle. --E. Everett" {
-      example "The imperial democracy of Athens."
+    
+    sense definition="An outside seat on a diligence." {
     }
-
-    sense definition="Of superior or unusual size or excellence; as, imperial paper; imperial tea, etc" {
+    
+    sense definition="A luggage case on the top of a coach." {
     }
-
+    
+    sense definition="Anything of unusual size or excellence, as a large decanter, a kind of large photograph, a large sheet of drawing, printing, or writing paper, etc." {
+    }
+    
+    sense definition="A gold coin of Russia worth ten rubles, or about eight dollars." {
+    }
+    
+    sense definition="A kind of fine cloth brought into England from Greece. or other Eastern countries, in the Middle Ages." {
+    }
+    
+    sense definition="A game at cards differing from piquet in some minor details, and in having a trump; also, any one of several combinations of cards which score in this game." {
+    }
   }
-
-  phrase key="Imperial bushel" {
-    definition "etc. See , , etc"
-  }
-
-  phrase key="Imperial chamber" {
-    definition "the, the sovereign court of the old German empire"
-  }
-
-  phrase key="Imperial city" {
-    definition "under the first German empire, a city having no head but the emperor"
-  }
-
-  phrase key="Imperial diet" {
-    definition "an assembly of all the states of the German empire"
-  }
-
-  phrase key="Imperial drill" {
-    definition "See under 8th"
-  }
-
-  phrase key="Imperial eagle" {
-    definition "See"
-  }
-
-  phrase key="Imperial green" {
-    definition "See , under"
-  }
-
-  phrase key="Imperial guard" {
-    definition "the royal guard instituted by Napoleon I"
-  }
-
-  phrase key="Imperial weights and measures" {
-    definition "The tuft of hair on a man's lower lip and chin; -- so called from the style of beard of Napoleon III"
-  }
-
 }

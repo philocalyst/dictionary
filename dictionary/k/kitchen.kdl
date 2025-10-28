@@ -1,27 +1,30 @@
 dictionary-entry headword="Kitchen" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Kitch\"en" region="General American"
-
+  
+  etymology "[OE. kichen, kichene, kuchene, AS. cycene, L. coquina, equiv. to culina a kitchen, fr. coquinus pertaining to cooking, fr. coquere to cook. See Cook to prepare food, and cf. Cuisine.]"
+  pronunciation respelling="(kĭch′ĕn)" language="en" script="Latn"
+  pronunciation respelling="Kitch′en " language="en" script="Latn"
+  pronunciation respelling="Kitch′en" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Kitchen (kch\"[e^]n), n. [OE. kichen, kichene, kuchene, AS. cycene, L. coquina, equiv. to culina a kitchen, fr. coquinus pertaining to cooking, fr. coquere to cook. See" {
+    
+    sense definition="A room equipped for cooking food; the room of a house, restaurant, or other building appropriated to cookery." {
+      
+      example sentence="Cool was his kitchen, though his brains were hot." {
+        citation source="Dryden."
+      }
+      
+      example sentence="A fat kitchen makes a lean will." {
+        citation source="Franklin."
+      }
     }
-
+    
+    sense definition="A utensil for roasting meat; as, a tin kitchen." {
+    }
   }
-
-  phrase key="Cook" {
-    definition "A cookroom; the room of a house appropriated to cookery. Cool was his kitchen, though his brains were hot. --Dryden. A fat kitchen makes a lean will. --Franklin"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To furnish food to; to entertain with the fare of the kitchen." {
+    }
   }
-
-  phrase key="Kitchen garden" {
-    definition "See under"
-  }
-
-  phrase key="Kitchen lee" {
-    definition "dirty soapsuds. --Ford"
-    example "A brazen tub of kitchen lee."
-  }
-
-  phrase key="Kitchen stuff" {
-    definition "fat collected from pots and pans. --Donne. Kitchen \\Kitch\"en\\, v. t. To furnish food to; to entertain with the fare of the kitchen. --Shak"
-  }
-
 }

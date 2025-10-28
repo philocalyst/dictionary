@@ -1,22 +1,26 @@
-dictionary-entry headword="Acme" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac\"me" region="General American"
-
-  etymology "Gr. ? point, top."
-
-  part-of-speech pos="adjective" {
-    sense definition="The top or highest point; the culmination. The very acme and pitch of life for epic poetry. --Pope. The moment when a certain power reaches the acme of its supremacy. --I. Taylor" {
-    }
-
-    sense definition="The crisis or height of a disease" {
-      label type="domain" value="Medicine"
-    }
-
-  }
-
+dictionary-entry headword="acme" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Gr. ἀκμή point, top.]"
+  pronunciation respelling="(ăk′mē̍)" language="en" script="Latn"
+  pronunciation respelling="ac′me " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Mature age; full bloom of life. --B. Jonson" {
+    
+    sense definition="The top or highest point; the culmination." {
+      
+      example sentence="The very acme and pitch of life for epic poetry." {
+        citation source="Pope."
+      }
+      
+      example sentence="The moment when a certain power reaches the acme of its supremacy." {
+        citation source="I. Taylor."
+      }
     }
-
+    
+    sense definition="The crisis or height of a disease." {
+    }
+    
+    sense definition="Mature age; full bloom of life." {
+    }
   }
-
 }

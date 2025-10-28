@@ -1,18 +1,73 @@
 dictionary-entry headword="Reflect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*flect\"" region="General American"
-
+  
+  etymology "[L. reflectere, reflexum; pref. re- re- + flectere to bend or turn. See Flexible, and cf. Reflex, verb]"
+  pronunciation respelling="(r?-fl?kt′)" language="en" script="Latn"
+  pronunciation respelling="Re-flect′ " language="en" script="Latn"
+  pronunciation respelling="Re-flect′ " language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="Reflect (r?*fl?kt\"), v. t. [imp. & p. p" {
+    
+    sense definition="To bend back; to give a backward turn to; to throw back; especially, to cause to return after striking upon any surface; as, a mirror reflects rays of light; polished metals reflect heat." {
+      
+      example sentence="Let me mind the reader to reflect his eye on our quotations." {
+        citation source="Fuller."
+      }
+      
+      example sentence="Bodies close together reflect their own color." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To give back an image or likeness of; to mirror." {
+      
+      example sentence="""
+Nature is the glass reflecting God,
+ As by the sea reflected is the sun.
+""" {
+        citation source="Young."
+      }
+    }
   }
-
-  phrase key="Reflected" {
-    definition "p. pr. & vb. n. .] [L. reflectere, reflexum; pref. re- re- + flectere to bend or turn. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To throw back light, heat, or the like; to return rays or beams." {
+    }
+    
+    sense definition="To be sent back; to rebound as from a surface; to revert; to return." {
+      
+      example sentence="""
+Whose virtues will, I hope,
+ Reflect on Rome, as Titan’s rays on earth.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To throw or turn back the thoughts upon anything; to contemplate. Specifically: To attend earnestly to what passes within the mind; to attend to the facts or phenomena of consciousness; to use attention or earnest thought; to meditate; especially, to think in relation to moral truth or rules." {
+      
+      example sentence="We can not be said to reflect upon any external object, except so far as that object has been previously perceived, and its image become part and parcel of our intellectual furniture." {
+        citation source="Sir W. Hamilton."
+      }
+      
+      example sentence="All men are concious of the operations of their own minds, at all times, while they are awake, but there few who reflect upon them, or make them objects of thought." {
+        citation source="Reid."
+      }
+      
+      example sentence="As I much reflected, much I mourned." {
+        citation source="Prior."
+      }
+    }
+    
+    sense definition="To cast reproach; to cause censure or dishonor." {
+      
+      example sentence="Errors of wives reflect on husbands still." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Neither do I reflect in the least upon the memory of his late majesty." {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="Flexible" {
-    definition "To bend back; to give a backwa?d turn to; to throw back; especially, to cause to return after striking upon any surface; as, a mirror reflects rays of light; polished metals reflect heat. Let me mind the reader to reflect his eye on our quotations. --Fuller. Bodies close together reflect their own color. --Dryden"
-  }
-
 }

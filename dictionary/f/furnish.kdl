@@ -1,18 +1,37 @@
 dictionary-entry headword="Furnish" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fur\"nish" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="To supply with anything necessary, useful, or appropriate; to provide; to equip; to fit out, or fit up; to adorn; as, to furnish a family with provisions; to furnish one with arms for defense; to furnish a Cable; to furnish the mind with ideas; to furnish one with knowledge or principles; to furnish an expedition or enterprise, a room or a house. That the man of God may be perfect, thoroughly furnished unto all good works. --2 Tim. iii. 17" {
+  
+  etymology "[OF. furnir, fornir, to furnish, finish, F. fournir; akin to Pr. formir, furmir, fromir, to accomplish, satisfy, fr. OHG. frumjan to further, execute, do, akin to E. frame. See Frame, transitive verb, and -ish.]"
+  pronunciation respelling="(fûr′nĭsh)" language="en" script="Latn"
+  pronunciation respelling="Fur′nish " language="en" script="Latn"
+  pronunciation respelling="Fur′nish" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To supply with anything necessary, useful, or appropriate; to provide; to equip; to fit out, or fit up; to adorn; as, to furnish a family with provisions; to furnish one with arms for defense; to furnish a Cable; to furnish the mind with ideas; to furnish one with knowledge or principles; to furnish an expedition or enterprise, a room or a house." {
+      
+      example sentence="""
+That the man of God may be perfect, thoroughly furnished
+ unto all good works.
+""" {
+        citation source="2 Tim. iii. 17,"
+      }
     }
-
+    
+    sense definition="To offer for use; to provide (something); to give (something); to afford; as, to furnish food to the hungry: to furnish arms for defense." {
+      
+      example sentence="Ye are they . . . that furnish the drink offering unto that number." {
+        citation source="Is. lxv. 11."
+      }
+      
+      example sentence="His writings and his life furnish abundant proofs that he was not a man of strong sense." {
+        citation source="Macaulay."
+      }
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To offer for use; to provide (something); to give (something); to afford; as, to furnish food to the hungry: to furnish arms for defense. Ye are they . . . that furnish the drink offering unto that number. --Is. lxv. 11. His writings and his life furnish abundant proofs that he was not a man of strong sense. --Macaulay" {
+    
+    sense definition="That which is furnished as a specimen; a sample; a supply." {
     }
-
   }
-
 }

@@ -1,12 +1,22 @@
 dictionary-entry headword="Crypt" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A vault wholly or partly under ground; especially, a vault under a church, whether used for burial purposes or for a subterranean chapel or oratory. Priesthood works out its task age after age, . . . treasuring in convents and crypts the few fossils of antique learning. --Motley. My knees are bowed in crypt and shrine. --Tennyson" {
+  
+  etymology "[L. crypta vault, crypt, Gr. κρύπτη, fr. κρύπτειν to hide. See Grot, Grotto.]"
+  pronunciation respelling="(krĭpt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A vault wholly or partly under ground; especially, a vault under a church, whether used for burial purposes or for a subterranean chapel or oratory." {
+      
+      example sentence="Priesthood works out its task age after age, . . . treasuring in convents and crypts the few fossils of antique learning." {
+        citation source="Motley."
+      }
+      
+      example sentence="My knees are bowed in crypt and shrine." {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="A simple gland, glandular cavity, or tube; a follicle; as, the crypts of Lieberk[\"u]hn, the simple tubular glands of the small intestines" {
-      label type="domain" value="Anat"
+    
+    sense definition="A simple gland, glandular cavity, or tube; a follicle; as, the crypts of Lieberkühn, the simple tubular glands of the small intestines." {
     }
-
   }
-
 }

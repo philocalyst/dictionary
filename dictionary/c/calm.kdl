@@ -1,19 +1,60 @@
 dictionary-entry headword="Calm" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. calme, F. calme, fr. It. or Sp. calma (cf. Pg. calma heat), prob. fr. LL. cauma heat, fr. Gr. καῦμα burning heat, fr. καίειν to burn; either because during a great heat there is generally also a calm, or because the hot time of the day obliges us seek for shade and quiet; cf. Caustic]"
+  pronunciation respelling="(käm)" language="en" script="Latn"
+  pronunciation respelling="(kämd)" language="en" script="Latn"
+  pronunciation respelling="(käm)" language="en" script="Latn"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  pronunciation respelling="(-ĕst)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Calm (km), n. [OE. calme, F. calme, fr. It. or Sp. calma (cf. Pg. calma heat), prob. fr. LL. cauma heat, fr. Gr. kay^ma burning heat, fr. kai`ein to burn; either because during a great heat there is generally also a calm, or because the hot time of the day obliges us seek for shade and quiet; cf. ] Freedom from motion, agitation, or disturbance; a cessation or absence of that which causes motion or disturbance, as of winds or waves; tranquility; stillness; quiet; serenity. The wind ceased, and there was a great calm. --Mark. iv. 39. A calm before a storm is commonly a peace of a man's own making. --South. Calm \\Calm\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Caustic"
-      cross-reference type="related term" target="Calmed"
+    
+    sense definition="Freedom from motion, agitation, or disturbance; a cessation or absence of that which causes motion or disturbance, as of winds or waves; tranquility; stillness; quiet; serenity." {
+      
+      example sentence="The wind ceased, and there was a great calm." {
+        citation source="Mark. iv. 39."
+      }
+      
+      example sentence="A calm before a storm is commonly a peace of a man’s own making." {
+        citation source="South."
+      }
     }
-
   }
-
-  phrase key="Calming" {
-    definition "To make calm; to render still or quiet, as elements; as, to calm the winds. To calm the tempest raised by Eolus. --Dryden"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To make calm; to render still or quiet, as elements; as, to calm the winds." {
+      
+      example sentence="To calm the tempest raised by Eolus." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To deliver from agitation or excitement; to still or soothe, as the mind or passions." {
+      
+      example sentence="Passions which seem somewhat calmed." {
+        citation source="Atterbury."
+      }
+    }
   }
-
-  phrase key="Calmest" {
-    definition "Not stormy; without motion, as of winds or waves; still; quiet; serene; undisturbed. --Spenser. Now all is calm, and fresh, and still. --Bryant"
-    example "Calm was the day."
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Not stormy; without motion, as of winds or waves; still; quiet; serene; undisturbed." {
+      
+      example sentence="Now all is calm, and fresh, and still." {
+        citation source="Bryant."
+      }
+    }
+    
+    sense definition="Undisturbed by passion or emotion; not agitated or excited; tranquil; quiet in act or speech." {
+      
+      example sentence="""
+Such calm old age as conscience pure
+ And self-commanding hearts ensure.
+""" {
+        citation source="Keble."
+      }
+    }
   }
-
 }

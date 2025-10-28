@@ -1,12 +1,34 @@
 dictionary-entry headword="Steem" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Steem , n. & v. See . --Spenser. Steem \\Steem\\, n. & v. See 1st and 2nd . [Obs.] --Chaucer. Stem \\Stem\\, Steem \\Steem\\, v. i. To gleam. [Obs.] His head bald, that shone as any glass, . . . [And] stemed as a furnace of a leed [caldron]. --Chaucer. Stem \\Stem\\, Steem \\Steem\\, n. A gleam of light; flame. [Obs.]" {
-      cross-reference type="related term" target="Esteem"
-      cross-reference type="related term" target="Stem"
+  pronunciation respelling="(stēm)" language="en" script="Latn"
+  
+  part-of-speech pos="verb or noun" {
+    
+    sense definition="See Esteem." {
     }
-
   }
-
+  
+  part-of-speech pos="verb or noun" {
+    
+    sense definition="See 1st and 2nd Stem." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To gleam." {
+      
+      example sentence="""
+His head bald, that shone as any glass, . . . 
+ [And] stemed as a furnace of a leed [caldron].
+""" {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A gleam of light; flame." {
+    }
+  }
 }

@@ -1,15 +1,26 @@
 dictionary-entry headword="Boundary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bound\"a*ry" region="General American"
-
-  etymology "From {Bound} a limit; cf. LL. bonnarium piece of land with fixed limits."
-
+  
+  etymology "[From Bound a limit; cf. LL. bonnarium piece of land with fixed limits.]"
+  pronunciation respelling="Bound′a-ry" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Boundary , n.; pl. That which indicates or fixes a limit or extent, or marks a bound, as of a territory; a bounding or separating line; a real or imaginary limit. But still his native country lies Beyond the boundaries of the skies. --N. Cotton. That bright and tranquil stream, the boundary of Louth and Meath. --Macaulay. Sensation and reflection are the boundaries of our thoughts. --Locke. Syn: Limit; bound; border; term; termination; barrier; verge; confines; precinct. Usage: , . Boundary, in its original and strictest sense, is a visible object or mark indicating a limit. Bound is the limit itself. But in ordinary usage the two words are made interchangeable" {
-      cross-reference type="related term" target="Boundaries"
-      cross-reference type="related term" target="Bound"
-      cross-reference type="related term" target="Boundary"
+    
+    sense definition="That which indicates or fixes a limit or extent, or marks a bound, as of a territory; a bounding or separating line; a real or imaginary limit." {
+      
+      example sentence="""
+But still his native country lies
+ Beyond the boundaries of the skies.
+""" {
+        citation source="N. Cotton."
+      }
+      
+      example sentence="That bright and tranquil stream, the boundary of Louth and Meath." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Sensation and reflection are the boundaries of our thoughts." {
+        citation source="Locke."
+      }
     }
-
   }
-
 }

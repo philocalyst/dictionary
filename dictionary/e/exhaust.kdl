@@ -1,51 +1,61 @@
 dictionary-entry headword="Exhaust" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*haust\"" region="General American"
-
-  etymology "L. exhaustus, p. p."
-
+  
+  etymology "[L. exhaustus, p. p. of exhaurire; ex out + haurire, haustum, to draw, esp. water; perhaps akin to Icel. asua to sprinkle, pump.]"
+  pronunciation respelling="Ex-haust′" language="en" script="Latn"
+  pronunciation respelling="Ex-haust′" language="en" script="Latn"
+  pronunciation respelling="Ex-haust′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To draw or let out wholly; to drain off completely; as, to exhaust the water of a well; the moisture of the earth is exhausted by evaporation." {
+    }
+    
+    sense definition="To empty by drawing or letting out the contents; as, to exhaust a well, or a treasury." {
+    }
+    
+    sense definition="To drain, metaphorically; to use or expend wholly, or till the supply comes to an end; to deprive wholly of strength; to use up; to weary or tire out; to wear out; as, to exhaust one’s strength, patience, or resources." {
+      
+      example sentence="A decrepit, exhausted old man at fifty-five." {
+        citation source="Motley."
+      }
+    }
+    
+    sense definition="To bring out or develop completely; to discuss thoroughly; as, to exhaust a subject." {
+    }
+    
+    sense definition="To subject to the action of various solvents in order to remove all soluble substances or extractives; as, to exhaust a drug successively with water, alcohol, and ether." {
+      
+      label type="domain" value="Physics"
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Drained; exhausted; having expended or lost its energy." {
+    }
+    
+    sense definition="Pertaining to steam, air, gas, etc., that is released from the cylinder of an engine after having preformed its work." {
+      
+      label type="domain" value="Steam Engine"
+      
+      label type="domain" value="Steam Engine"
+      
+      label type="domain" value="Steam Engine"
+      
+      label type="domain" value="Milling"
+      
+      label type="domain" value="Steam Engine"
+      
+      label type="domain" value="Steam Engine"
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Drained; exhausted; having expended or lost its energy" {
+    
+    sense definition="The steam let out of a cylinder after it has done its work there." {
     }
-
-    sense definition="Pertaining to steam, air, gas, etc., that is released from the cylinder of an engine after having preformed its work" {
+    
+    sense definition="The foul air let out of a room through a register or pipe provided for the purpose." {
     }
-
   }
-
-  phrase key="Exhaust draught" {
-    definition "a forced draught produced by drawing air through a place, as through a furnace, instead of blowing it through"
-  }
-
-  phrase key="Exhaust fan" {
-    definition "a fan blower so arranged as to produce an exhaust draught, or to draw air or gas out of a place, as out of a room in ventilating it"
-  }
-
-  phrase key="Exhaust nozzle" {
-    definition "the blast orifice or nozzle"
-  }
-
-  phrase key="Exhaust pipe" {
-    definition "the pipe that conveys exhaust steam from the cylinder to the atmosphere or to the condenser"
-  }
-
-  phrase key="Exhaust port" {
-    definition "the opening, in the cylinder or valve, by which the exhaust steam escapes"
-  }
-
-  phrase key="Exhaust purifier" {
-    definition "a machine for sorting grains, or purifying middlings by an exhaust draught. --Knight"
-  }
-
-  phrase key="Exhaust steam" {
-    definition "steam which is allowed to escape from the cylinder after having been employed to produce motion of the piston"
-  }
-
-  phrase key="Exhaust valve" {
-    definition "To draw or let out wholly; to drain off completely; as, to exhaust the water of a well; the moisture of the earth is exhausted by evaporation"
-  }
-
-  phrase key="Exhausted receiver" {
-    definition "The steam let out of a cylinder after it has done its work there"
-  }
-
 }

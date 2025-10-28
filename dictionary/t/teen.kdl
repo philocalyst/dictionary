@@ -1,13 +1,29 @@
 dictionary-entry headword="Teen" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. te['o"
-
-  part-of-speech pos="verb" {
-    sense definition="Teen , v. t. nian, t?nan, to slander, vex. [root]64. See , n.] To excite; to provoke; to vex; to affict; to injure. [Obs.] --Piers Plowman. Teen \\Teen\\, v. t. [See to shut.] To hedge or fence in; to inclose. [Prov. Eng.] --Halliwell. Teen \\Teen\\, n. [OE. tene, AS. te['o]na reproach, wrong, fr. te['o]n to accuse; akin to G. zeihen, Goth. gateihan to tell, announce, L. dicere to say. See .] Grief; sorrow; affiction; pain. [Archaic] --Chaucer. Spenser. With public toil and private teen Thou sank'st alone. --M. Arnold" {
-      cross-reference type="related term" target="Teen"
-      cross-reference type="related term" target="Tine"
-      cross-reference type="related term" target="Token"
+  
+  etymology "[OE. tene, AS. teóna reproach, wrong, fr. teón to accuse; akin to G. zeihen, Goth. gateihan to tell, announce, L. dicere to say. See Token.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Grief; sorrow; affiction; pain." {
+      
+      example sentence="""
+With public toil and private teen
+ Thou sank’st alone.
+""" {
+        citation source="M. Arnold."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To excite; to provoke; to vex; to affict; to injure." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To hedge or fence in; to inclose." {
+    }
+  }
 }

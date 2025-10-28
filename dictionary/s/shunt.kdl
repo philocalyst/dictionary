@@ -1,29 +1,43 @@
 dictionary-entry headword="Shunt" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Shunt , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Shunted"
+  
+  etymology "[Prov. E., to move from, to put off, fr. OE. shunten, schunten, schounten; cf. D. schuinte a slant, slope, Icel. skunda to hasten. Cf. Shun.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shun; to move from." {
     }
-
+    
+    sense definition="To cause to move suddenly; to give a sudden start to; to shove." {
+    }
+    
+    sense definition="To turn off to one side; especially, to turn off, as a grain or a car upon a side track; to switch off; to shift." {
+      
+      example sentence="For shunting your late partner on to me." {
+        citation source="T. Hughes."
+      }
+    }
+    
+    sense definition="To provide with a shunt; as, to shunt a galvanometer." {
+    }
   }
-
-  phrase key="Shunting" {
-    definition "To shun; to move from. [Obs. or Prov. Eng.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To go aside; to turn off." {
+    }
   }
-
-  phrase key="Shunt" {
-    definition "A turning off to a side or short track, that the principal track may be left free"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A turning off to a side or short track, that the principal track may be left free." {
+    }
+    
+    sense definition="A conducting circuit joining two points in a conductor, or the terminals of a galvanometer or dynamo, so as to form a parallel or derived circuit through which a portion of the current may pass, for the purpose of regulating the amount passing in the main circuit." {
+    }
+    
+    sense definition="The shifting of the studs on a projectile from the deep to the shallow sides of the grooves in its discharge from a shunt gun." {
+      
+      label type="domain" value="Elec."
+    }
   }
-
-  phrase key="Shunt dynamo" {
-    definition "a dynamo in which the field circuit is connected with the main circuit so as to form a shunt to the letter, thus employing a portion of the current from the armature to maintain the field"
-  }
-
-  phrase key="Shunt gun" {
-    definition "a firearm having shunt rifling. See under"
-  }
-
-  phrase key="Rifling" {
-    definition "Shunt \\Shunt\\, v. i. To go aside; to turn off"
-  }
-
 }

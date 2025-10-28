@@ -1,21 +1,45 @@
 dictionary-entry headword="Genial" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ge*ni\"al" region="General American"
-
+  
+  etymology "[L. genialis: cf. OF. genial. See Genius.]"
+  pronunciation respelling="Ge-ni′al" language="en" script="Latn"
+  pronunciation respelling="Gen′ial" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Genial , a. Same as . Genial \\Gen\"ial\\, a. [L. genialis: cf. OF. genial. See" {
-      label type="domain" value="Anat"
-      cross-reference type="related term" target="Genian"
+    
+    sense definition="Same as Genian." {
     }
-
   }
-
-  phrase key="Genius" {
-    definition "Contributing to, or concerned in, propagation or production; generative; procreative; productive. --Milton. Creator Venus, genial power of love. --Dryden"
-    example "The genial bed."
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Contributing to, or concerned in, propagation or production; generative; procreative; productive." {
+      
+      example sentence="Creator Venus, genial power of love." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Contributing to, and sympathizing with, the enjoyment of life; sympathetically cheerful and cheering; jovial and inspiring joy or happiness; exciting pleasure and sympathy; enlivening; kindly; as, she was of a cheerful and genial disposition." {
+      
+      example sentence="So much I feel my genial spirits droop." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Belonging to one’s genius or natural character; native; natural; inborn." {
+      
+      example sentence="Natural incapacity and genial indisposition." {
+        citation source="Sir T. Browne."
+      }
+    }
+    
+    sense definition="Denoting or marked with genius; belonging to the higher nature." {
+      
+      example sentence="Men of genius have often attached the highest value to their less genial works." {
+        citation source="Hare."
+      }
+      
+      label type="domain" value="Pagan Mythol."
+    }
   }
-
-  phrase key="Genial gods" {
-    definition "the powers supposed to preside over marriage and generation"
-  }
-
 }

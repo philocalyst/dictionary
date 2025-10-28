@@ -1,16 +1,29 @@
 dictionary-entry headword="Surname" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sur\"name`" region="General American"
-
+  
+  etymology "[Pref. sur + name; really a substitution for OE. sournoun, from F. surnom. See Sur-, and Noun, Name.]"
+  pronunciation respelling="Sur′nameˊ" language="en" script="Latn"
+  pronunciation respelling="Sur-name′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Surname , n. [Pref. sur + name; really a substitution for OE. sournoun, from F. surnom. See , and" {
-      cross-reference type="related term" target="Sur-"
-      cross-reference type="related term" target="Noun"
+    
+    sense definition="A name or appellation which is added to, or over and above, the baptismal or Christian name, and becomes a family name." {
     }
-
+    
+    sense definition="An appellation added to the original name; an agnomen." {
+    }
   }
-
-  phrase key="Name" {
-    definition "A name or appellation which is added to, or over and above, the baptismal or Christian name, and becomes a family name. Note: Surnames originally designated occupation, estate, place of residence, or some particular thing or event that related to the person; thus, Edmund Ironsides; Robert Smith, or the smith; William Turner. Surnames are often also patronymics; as, John Johnson"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To name or call by an appellation added to the original name; to give a surname to." {
+      
+      example sentence="Another shall subscribe with his hand unto the Lord, and surname himself by the name of Israel." {
+        citation source="Isa. xliv. 5."
+      }
+      
+      example sentence="And Simon he surnamed Peter." {
+        citation source="Mark iii. 16."
+      }
+    }
   }
-
 }

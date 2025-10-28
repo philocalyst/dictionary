@@ -1,27 +1,53 @@
 dictionary-entry headword="Disclose" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*close\"" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[OE. desclosen, disclosen, fr. disclos, desclos, not shut in, open, OF. desclos, p. p. of desclore to open, F. déclore; pref. des- (L. dis-) + clore to shut, fr. L. claudere to shut. See Close, and cf. Disclusion.]"
+  pronunciation respelling="Dis-close′" language="en" script="Latn"
+  pronunciation respelling="Dis-close′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To unclose; to open; – applied esp. to eggs in the sense of to hatch." {
+      
+      example sentence="The ostrich layeth her eggs under sand, where the heat of the discloseth them." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To remove a cover or envelope from;; to set free from inclosure; to uncover." {
+      
+      example sentence="The shells being broken, . . . the stone included in them is thereby disclosed and set at liberty." {
+        citation source="Woodward."
+      }
+    }
+    
+    sense definition="To lay open or expose to view; to cause to appear; to bring to light; to reveal." {
+      
+      example sentence="""
+How softly on the Spanish shore she plays,
+ Disclosing rock, and slope, and forest brown!
+""" {
+        citation source="Byron."
+      }
+      
+      example sentence="Her lively looks a sprightly mind disclose." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To make known, as that which has been kept secret or hidden; to reveal; to expose; as, events have disclosed his designs." {
+      
+      example sentence="""
+If I disclose my passion,
+ Our friendship ’s an end.
+""" {
+        citation source="Addison."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To unclose; to open; -- applied esp. to eggs in the sense of to hatch. The ostrich layeth her eggs under sand, where the heat of the discloseth them. --Bacon" {
+    
+    sense definition="Disclosure." {
     }
-
-    sense definition="To lay open or expose to view; to cause to appear; to bring to light; to reveal. How softly on the Spanish shore she plays, Disclosing rock, and slope, and forest brown! --Byron. Her lively looks a sprightly mind disclose. --Pope" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To remove a cover or envelope from;; to set free from inclosure; to uncover. The shells being broken, . . . the stone included in them is thereby disclosed and set at liberty. --Woodward" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To make known, as that which has been kept secret or hidden; to reveal; to expose; as, events have disclosed his designs. If I disclose my passion, Our friendship 's an end. --Addison. Syn: To uncover; open; unveil; discover; reveal; divulge; tell; utter" {
-    }
-
-  }
-
 }

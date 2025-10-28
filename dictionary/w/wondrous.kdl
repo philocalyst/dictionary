@@ -1,14 +1,36 @@
 dictionary-entry headword="Wondrous" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Won\"drous" region="General American"
-
-  etymology "OE. wonders, adv. (later also adj.). See {Wonder}, n., and cf. {-wards}."
-
-  part-of-speech pos="adverb" {
-    sense definition="Wondrous , adv. In a wonderful or surprising manner or degree; wonderfully. For sylphs, yet mindful of their ancient race, Are, as when women, wondrous fond of place. --Pope. And now there came both mist and snow, And it grew wondrous cold. --Coleridge. Wondrous \\Won\"drous\\, a. Wonderful; astonishing; admirable; marvelous; such as excite surprise and astonishment; strange. That I may . . . tell of all thy wondrous works. --Ps. xxvi. 7. -- , adv. -- , n. Chloe complains, and wondrously's aggrieved. --Granville" {
-      cross-reference type="related term" target="Won\"drous*ly"
-      cross-reference type="related term" target="Won\"drous*ness"
+  
+  etymology "[OE. wonders, adv. (later also adj.). See Wonder, noun, and cf. -wards.]"
+  pronunciation respelling="Won′drous" language="en" script="Latn"
+  pronunciation respelling="Won′drous" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="In a wonderful or surprising manner or degree; wonderfully." {
+      
+      example sentence="""
+For sylphs, yet mindful of their ancient race,
+ Are, as when women, wondrous fond of place.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+And now there came both mist and snow,
+ And it grew wondrous cold.
+""" {
+        citation source="Coleridge."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Wonderful; astonishing; admirable; marvelous; such as excite surprise and astonishment; strange." {
+      
+      example sentence="That I may . . . tell of all thy wondrous works." {
+        citation source="Ps. xxvi. 7."
+      }
+    }
+  }
 }

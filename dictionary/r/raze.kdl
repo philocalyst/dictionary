@@ -1,19 +1,29 @@
 dictionary-entry headword="Raze" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Rack}."
-
+  
+  etymology "[See Race.]"
+  pronunciation respelling="(rāz)" language="en" script="Latn"
+  pronunciation respelling="(rāzd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Raze , n. A Shakespearean word (used once) supposed to mean the same as race, a root. Raze \\Raze\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Razed"
+    
+    sense definition="A Shakespearean word (used once) supposed to mean the same as race, a root." {
     }
-
   }
-
-  phrase key="Razing" {
-    definition "] [Written also"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To erase; to efface; to obliterate." {
+      
+      example sentence="Razing the characters of your renown." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To subvert from the foundation; to lay level with the ground; to overthrow; to destroy; to demolish." {
+      
+      example sentence="The royal hand that razed unhappy Troy." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="rase" {
-    definition "To erase; to efface; to obliterate. Razing the characters of your renown. --Shak"
-  }
-
 }

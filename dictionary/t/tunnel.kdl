@@ -1,49 +1,44 @@
 dictionary-entry headword="Tunnel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tun\"nel" region="General American"
-
-  etymology "F. tonnelle a semicircular, wagon-headed vault, a tunnel net, an arbor, OF. also tonnel; dim. of tonne a tun; -- so named from its resemblance to a tun in shape. See {Ton}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A vessel with a broad mouth at one end, a pipe or tube at the other, for conveying liquor, fluids, etc., into casks, bottles, or other vessels; a funnel" {
-    }
-
-    sense definition="The opening of a chimney for the passage of smoke; a flue; a funnel. And one great chimney, whose long tunnel thence The smoke forth threw. --Spenser" {
-    }
-
-    sense definition="A level passage driven across the measures, or at right angles to veins which it is desired to reach; -- distinguished from the drift, or gangway, which is led along the vein when reached by the tunnel" {
-      label type="domain" value="Mining"
-    }
-
-    sense definition="An entrance or passage. Specifically: The nearly horizontal opening by which a mine is entered, or by which water and ores are carried away; -- called also and" {
-      cross-reference type="related term" target="drift"
-      cross-reference type="related term" target="tunnel"
-    }
-
-  }
-
+  
+  etymology "[F. tonnelle a semicircular, wagon-headed vault, a tunnel net, an arbor, OF. also tonnel; dim. of tonne a tun; – so named from its resemblance to a tun in shape. See Ton.]"
+  pronunciation respelling="(tŭn′nĕl)" language="en" script="Latn"
+  pronunciation respelling="(tŭn′nĕld)" language="en" script="Latn"
+  pronunciation respelling="Tun′nel " language="en" script="Latn"
+  pronunciation respelling="Tun′nel" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An artificial passage or archway for conducting canals or railroads under elevated ground, for the formation of roads under rivers or canals, and the construction of sewers, drains, and the like" {
+    
+    sense definition="A vessel with a broad mouth at one end, and a pipe or tube at the other, for conveying liquor, fluids, etc., into casks, bottles, or other vessels; a funnel." {
     }
-
-    sense definition="Admission; approach; access. [R.] Yourself and yours shall have Free adit. --Tennyson" {
+    
+    sense definition="The opening of a chimney for the passage of smoke; a flue; a funnel." {
+      
+      example sentence="""
+And one great chimney, whose long tunnel thence
+ The smoke forth threw.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="An artificial passage or archway for conducting canals, roads, or railroads under elevated ground, for the formation of roads under rivers or canals, and the construction of sewers, drains, and the like." {
+    }
+    
+    sense definition="A level passage driven across the measures, or at right angles to veins which it is desired to reach; – distinguished from the drift, or gangway, which is led along the vein when reached by the tunnel." {
+      
+      label type="domain" value="Metal."
+    }
   }
-
-  phrase key="Tunnel head" {
-    definition "the top of a smelting furnace where the materials are put in"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form into a tunnel, or funnel, or to form like a tunnel; as, to tunnel fibrous plants into nests." {
+    }
+    
+    sense definition="To catch in a tunnel net." {
+    }
+    
+    sense definition="To make an opening, or a passageway, through or under; as, to tunnel a mountain; to tunnel a river." {
+    }
   }
-
-  phrase key="Tunnel kiln" {
-    definition "a limekiln in which coal is burned, as distinguished from a flame kiln, in which wood or peat is used"
-  }
-
-  phrase key="Tunnel net" {
-    definition "a net with a wide mouth at one end and narrow at the other"
-  }
-
-  phrase key="Tunnel pit" {
-    definition "To form into a tunnel, or funnel, or to form like a tunnel; as, to tunnel fibrous plants into nests. --Derham"
-  }
-
 }

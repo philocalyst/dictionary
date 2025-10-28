@@ -1,36 +1,39 @@
 dictionary-entry headword="Himself" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Him*self\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="An emphasized form of the third person masculine pronoun; -- used as a subject usually with he; as, he himself will bear the blame; used alone in the predicate, either in the nominative or objective case; as, it is himself who saved himself. But he himself returned from the quarries. --Judges iii. 19. David hid himself in the field. --1 Sam. xx" {
+  pronunciation respelling="Him-self′" language="en" script="Latn"
+  
+  part-of-speech pos="pronoun" {
+    
+    sense definition="An emphasized form of the third person masculine pronoun; – used as a subject usually with he; as, he himself will bear the blame; used alone in the predicate, either in the nominative or objective case; as, it is himself who saved himself." {
+      
+      example sentence="But he himself returned from the quarries." {
+        citation source="Judges iii. 19."
+      }
+      
+      example sentence="David hid himself in the field." {
+        citation source="1 Sam. xx. 24."
+      }
+      
+      example sentence="The Lord himself shall give you a sign." {
+        citation source="Is. vii. 14."
+      }
+      
+      example sentence="Who gave himself for us, that he might . . . purify unto himself a peculiar people." {
+        citation source="Titus ii. 14."
+      }
+      
+      example sentence="""
+With shame remembers, while himself was one
+ Of the same herd, himself the same had done.
+""" {
+        citation source="Denham."
+      }
+      
+      example sentence="It comprehendeth in himself all good." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="The Lord himself shall give you a sign. --Is. vii" {
+    
+    sense definition="One’s true or real character; one's natural temper and disposition; the state of being in one's right or sane mind (after unconsciousness, passion, delirium, or abasement); as, the man has come to himself." {
     }
-
-    sense definition="Who gave himself for us, that he might . . . purify unto himself a peculiar people. --Titus ii" {
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="With shame remembers, while himself was one Of the same herd, himself the same had done. --Denham. Note: Himself was formerly used instead of itself. See Note under . It comprehendeth in himself all good. --Chaucer" {
-      cross-reference type="related term" target="Him"
-    }
-
-    sense definition="One's true or real character; one's natural temper and disposition; the state of being in one's right or sane mind (after unconsciousness, passion, delirium, or abasement); as, the man has come to himself" {
-    }
-
-  }
-
-  phrase key="By himself" {
-    definition "alone; unaccompanied; apart; sequestered; as, he sits or studies by himself"
-  }
-
-  phrase key="To leave one to himself" {
-    definition "to withdraw from him; to let him take his own course"
-  }
-
 }

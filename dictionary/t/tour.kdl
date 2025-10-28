@@ -1,23 +1,32 @@
 dictionary-entry headword="Tour" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. tour. See {Tower}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A going round; a circuit; hence, a journey in a circuit; a prolonged circuitous journey; a comprehensive excursion; as, the tour of Europe; the tour of France or England. The bird of Jove stooped from his airy tour. --Milton" {
+  
+  etymology "[F. tour. See Tower.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tower." {
     }
-
-    sense definition="A turn; a revolution; as, the tours of the heavenly bodies. [Obs.] --Blackmore" {
-    }
-
-    sense definition="anything done successively, or by regular order; a turn; as, a tour of duty. Syn: Journey; excursion. See . Tour \\Tour\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Military"
-      cross-reference type="related term" target="Journey"
-      cross-reference type="related term" target="Toured"
-    }
-
   }
-
-  phrase key="Touring" {
-    definition "] To make a tourm; as, to tour throught a country. --T. Hughes"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A going round; a circuit; hence, a journey in a circuit; a prolonged circuitous journey; a comprehensive excursion; as, the tour of Europe; the tour of France or England." {
+      
+      example sentence="The bird of Jove stooped from his airy tour." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A turn; a revolution; as, the tours of the heavenly bodies." {
+    }
+    
+    sense definition="anything done successively, or by regular order; a turn; as, a tour of duty." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a tourm; as, to tour throught a country." {
+    }
+  }
 }

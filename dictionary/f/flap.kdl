@@ -1,25 +1,51 @@
 dictionary-entry headword="Flap" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. flappe, flap, blow, bly-flap; cf. D. flap, and E. flap, verb]"
+  
   part-of-speech pos="verb" {
-    sense definition="Flap , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Flapped"
+    
+    sense definition="Anything broad and limber that hangs loose, or that is attached by one side or end and is easily moved; as, the flap of a garment." {
+      
+      example sentence="A cartilaginous flap upon the opening of the larynx." {
+        citation source="Sir T. Browne."
+      }
     }
-
+    
+    sense definition="A hinged leaf, as of a table or shutter." {
+    }
+    
+    sense definition="The motion of anything broad and loose, or a stroke or sound made with it; as, the flap of a sail or of a wing." {
+    }
+    
+    sense definition="A disease in the lips of horses." {
+      
+      label type="domain" value="Mech."
+    }
   }
-
-  phrase key="Flapping" {
-    definition "To beat with a flap; to strike. Yet let me flap this bug with gilded wings. --Pope"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To beat with a flap; to strike." {
+      
+      example sentence="Yet let me flap this bug with gilded wings." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To move, as something broad and flaplike; as, to flap the wings; to let fall, as the brim of a hat." {
+    }
   }
-
-  phrase key="To flap in the mouth" {
-    definition "To move as do wings, or as something broad or loose; to fly with wings beating the air. The crows flapped over by twos and threes. --Lowell"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To move as do wings, or as something broad or loose; to fly with wings beating the air." {
+      
+      example sentence="The crows flapped over by twos and threes." {
+        citation source="Lowell."
+      }
+    }
+    
+    sense definition="To fall and hang like a flap, as the brim of a hat, or other broad thing." {
+    }
   }
-
-  phrase key="Flap tile" {
-    definition "a tile with a bent up portion, to turn a corner or catch a drip"
-  }
-
-  phrase key="Flap valve" {
-    definition "a valve which opens and shuts upon one hinged side; a clack valve"
-  }
-
 }

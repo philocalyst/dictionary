@@ -1,101 +1,112 @@
 dictionary-entry headword="Port" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. port, L. portus: cf. F. port. See {Farm}, v., {Ford}, and 1st, 3d, & 4h {Port}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A place where ships may ride secure from storms; a sheltered inlet, bay, or cove; a harbor; a haven. Used also figuratively. Port \\Port\\, n. [F. porte, L. porta, akin to portus; cf. AS. porte, fr. L. porta. See a harbor, and cf. .]" {
-      cross-reference type="related term" target="Port"
-      cross-reference type="related term" target="Porte"
-    }
-
-    sense definition="A passageway; an opening or entrance to an inclosed place; a gate; a door; a portal. [Archaic] Him I accuse The city ports by this hath entered. --Shak. Form their ivory port the cherubim Forth issuing. --Milton" {
-    }
-
-    sense definition="An opening in the side of a vessel; an embrasure through which cannon may be discharged; a porthole; also, the shutters which close such an opening. Her ports being within sixteen inches of the water. --Sir W. Raleigh" {
-      label type="domain" value="Nautical"
-    }
-
-    sense definition="A passageway in a machine, through which a fluid, as steam, water, etc., may pass, as from a valve to the interior of the cylinder of a steam engine; an opening in a valve seat, or valve face" {
-      label type="domain" value="Mach"
-    }
-
-  }
-
+  
+  etymology "[From Oporto, in Portugal, i. e., � porto the port, L. portus. See Port harbor.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Induction , n. [L. inductio: cf. F. induction. See" {
+    
+    sense definition="A dark red or purple astringent wine made in Portugal. It contains a large percentage of alcohol." {
     }
-
   }
-
-  phrase key="Air port" {
-    definition "etc. See under , , etc"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A place where ships may ride secure from storms; a sheltered inlet, bay, or cove; a harbor; a haven. Used also figuratively." {
+      
+      example sentence="Peering in maps for ports and piers and roads." {
+        citation source="Shak."
+      }
+      
+      example sentence="We are in port if we have Thee." {
+        citation source="Keble."
+      }
+    }
+    
+    sense definition="In law and commercial usage, a harbor where vessels are admitted to discharge and receive cargoes, from whence they depart and where they finish their voyages." {
+      
+      label type="domain" value="Naut,"
+      
+      label type="domain" value="Com."
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Port bar" {
-    definition "a bar to secure the ports of a ship in a gale"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A passageway; an opening or entrance to an inclosed place; a gate; a door; a portal." {
+      
+      example sentence="""
+Him I accuse
+ The city ports by this hath entered.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Form their ivory port the cherubim
+ Forth issuing.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="An opening in the side of a vessel; an embrasure through which cannon may be discharged; a porthole; also, the shutters which close such an opening." {
+      
+      example sentence="Her ports being within sixteen inches of the water." {
+        citation source="Sir W. Raleigh."
+      }
+    }
+    
+    sense definition="A passageway in a machine, through which a fluid, as steam, water, etc., may pass, as from a valve to the interior of the cylinder of a steam engine; an opening in a valve seat, or valve face." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Steam Engine"
+    }
   }
-
-  phrase key="Port lid" {
-    definition "a lid or hanging for closing the portholes of a vessel"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To carry; to bear; to transport." {
+      
+      example sentence="They are easily ported by boat into other shires." {
+        citation source="Fuller."
+      }
+    }
+    
+    sense definition="To throw, as a musket, diagonally across the body, with the lock in front, the right hand grasping the small of the stock, and the barrel sloping upward and crossing the point of the left shoulder; as, to port arms." {
+      
+      example sentence="Began to hem him round with ported spears." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Steam port" {
-    definition "& , the ports of the cylinder communicating with the valve or valves, for the entrance or exit of the steam, respectively. Port \\Port\\, n. A dark red or purple astringent wine made in Portugal. It contains a large percentage of alcohol. Port \\Port\\, v. t. To turn or put to the left or larboard side of a ship; -- said of the helm, and used chiefly in the imperative, as a command; as, port your helm. Port \\Port\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The manner in which a person bears himself; deportment; carriage; bearing; demeanor; hence, manner or style of living; as, a proud port." {
+      
+      example sentence="And of his port as meek as is a maid." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="The necessities of pomp, grandeur, and a suitable port in the world." {
+        citation source="South."
+      }
+    }
   }
-
-  phrase key="Porting" {
-    definition "To carry; to bear; to transport. [Obs.] They are easily ported by boat into other shires. --Fuller"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The larboard or left side of a ship (looking from the stern toward the bow); as, a vessel heels to port. See Note under Larboard. Also used adjectively." {
+    }
   }
-
-  phrase key="Port arms" {
-    definition "a position in the manual of arms, executed as above. Port \\Port\\, n. [F. port, fr. porter to carry, L. portare, prob. akin to E. fare, v. See harbor, and cf"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To turn or put to the left or larboard side of a ship; – said of the helm, and used chiefly in the imperative, as a command; as, port your helm." {
+    }
   }
-
-  phrase key="Export" {
-    definition "] The manner in which a person bears himself; deportment; carriage; bearing; demeanor; hence, manner or style of living; as, a proud port. --Spenser. And of his port as meek as is a maid. --Chaucer. The necessities of pomp, grandeur, and a suitable port in the world. --South. Port \\Port\\, n. The larboard or left side of a ship (looking from the stern toward the bow); as, a vessel heels to port. See under"
-  }
-
-  phrase key="Larboard" {
-    definition "Also used adjectively"
-  }
-
-  phrase key="Induct" {
-    definition "The act or process of inducting or bringing in; introduction; entrance; beginning; commencement. I know not you; nor am I well pleased to make this time, as the affair now stands, the induction of your acquaintance. --Beau. & Fl. These promises are fair, the parties sure, And our induction dull of prosperous hope. --Shak"
-  }
-
-  phrase key="Electro-dynamic induction" {
-    definition "the action by which a variable or interrupted current of electricity excites another current in a neighboring conductor forming a closed circuit"
-  }
-
-  phrase key="Electro-magnetic induction" {
-    definition "the influence by which an electric current produces magnetic polarity in certain bodies near or around which it passes"
-  }
-
-  phrase key="Electro-static induction" {
-    definition "the action by which a body possessing a charge of statical electricity develops a charge of statical electricity of the opposite character in a neighboring body"
-  }
-
-  phrase key="Induction coil" {
-    definition "an apparatus producing induced currents of great intensity. It consists of a coil or helix of stout insulated copper wire, surrounded by another coil of very fine insulated wire, in which a momentary current is induced, when a current (as from a voltaic battery), passing through the inner coil, is made, broken, or varied. The inner coil has within it a core of soft iron, and is connected at its terminals with a condenser; -- called also , and"
-  }
-
-  phrase key="Induction pipe" {
-    definition "or , a pipe, passageway, or valve, for leading or admitting a fluid to a receiver, as steam to an engine cylinder, or water to a pump"
-  }
-
-  phrase key="Magnetic induction" {
-    definition "the action by which magnetic polarity is developed in a body susceptible to magnetic effects when brought under the influence of a magnet"
-  }
-
-  phrase key="Magneto-electric induction" {
-    definition "the influence by which a magnet excites electric currents in closed circuits"
-  }
-
-  phrase key="Logical induction" {
-    definition "an act or method of reasoning from all the parts separately to the whole which they constitute, or into which they may be united collectively; the operation of discovering and proving general propositions; the scientific method"
-  }
-
-  phrase key="Philosophical induction" {
-    definition "the inference, or the act of inferring, that what has been observed or established in respect to a part, individual, or species, may, on the ground of analogy, be affirmed or received of the whole to which it belongs. This last is the inductive method of Bacon. It ascends from the parts to the whole, and forms, from the general analogy of nature, or special presumptions in the case, conclusions which have greater or less degrees of force, and which may be strengthened or weakened by subsequent experience and experiment. It relates to actual existences, as in physical science or the concerns of life. Logical induction is founded on the necessary laws of thought; philosophical induction, on the interpretation of the indications or analogy of nature"
-  }
-
 }

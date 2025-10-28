@@ -1,19 +1,37 @@
 dictionary-entry headword="Magnitude" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mag\"ni*tude" region="General American"
-
-  etymology "L. magnitudo, from magnus great. See {Master}, and cf. {Maxim}."
-
+  
+  etymology "[L. magnitudo, from magnus great. See Master, and cf. Maxim.]"
+  pronunciation respelling="Mag′ni-tude" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Extent of dimensions; size; -- applied to things that have length, breath, and thickness. Conceive those particles of bodies to be so disposed amongst themselves, that the intervals of empty spaces between them may be equal in magnitude to them all. --Sir I. Newton" {
+    
+    sense definition="Extent of dimensions; size; – applied to things that have length, breadth, and thickness." {
+      
+      example sentence="Conceive those particles of bodies to be so disposed amongst themselves, that the intervals of empty spaces between them may be equal in magnitude to them all." {
+        citation source="Sir I. Newton."
+      }
     }
-
-    sense definition="That which has one or more of the three dimensions, length, breadth, and thickness" {
-      label type="domain" value="Geom"
+    
+    sense definition="That which has one or more of the three dimensions, length, breadth, and thickness." {
     }
-
-    sense definition="Anything of which greater or less can be predicated, as time, weight, force, and the like" {
+    
+    sense definition="Anything of which greater or less can be predicated, as time, weight, force, and the like." {
     }
-
+    
+    sense definition="Greatness; grandeur." {
+    }
+    
+    sense definition="Greatness, in reference to influence or effect; importance; as, an affair of magnitude." {
+      
+      example sentence="The magnitude of his designs." {
+        citation source="Bp. Horsley."
+      }
+      
+      label type="domain" value="Opt."
+      
+      label type="domain" value="Astron."
+      
+      label type="domain" value="Astron."
+    }
   }
-
 }

@@ -1,33 +1,84 @@
 dictionary-entry headword="Lurch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[L. lurcare, lurcari.]"
+  pronunciation respelling="(lûrch)" language="en" script="Latn"
+  pronunciation respelling="(lûrcht)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To swallow or eat greedily; to devour; hence, to swallow up." {
+      
+      example sentence="Too far off from great cities, which may hinder business; too near them, which lurcheth all provisions, and maketh everything dear." {
+        citation source="Bacon."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To leave in the lurch; to cheat. Never deceive or lurch the sincere communicant. --South" {
+    
+    sense definition="An old game played with dice and counters; a variety of the game of tables." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To steal; to rob. [Obs.] And in the brunt of seventeen battles since He lurched all swords of the garland. --Shak. Lurch \\Lurch\\, v. i. [L. lurcare, lurcari.] To swallow or eat greedily; to devour; hence, to swallow up. [Obs.] Too far off from great cities, which may hinder business; too near them, which lurcheth all provisions, and maketh everything dear. --Bacon. Lurch \\Lurch\\, n. [OF. lourche name of a game; as adj., deceived, embarrassed.]" {
+    
+    sense definition="A double score in cribbage for the winner when his adversary has been left in the lurch." {
+      
+      example sentence="Lady –- has cried her eyes out on losing a lurch." {
+        citation source="Walpole."
+      }
+      
+      example sentence="""
+But though thou'rt of a different church,
+ I will not leave thee in the lurch.
+""" {
+        citation source="Hudibras."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="An old game played with dice and counters; a variety of the game of tables" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To leave in the lurch; to cheat." {
+      
+      example sentence="Never deceive or lurch the sincere communicant." {
+        citation source="South."
+      }
     }
-
-    sense definition="A double score in cribbage for the winner when his adversary has been left in the lurch. Lady --- has cried her eyes out on losing a lurch. --Walpole" {
+    
+    sense definition="To steal; to rob." {
+      
+      example sentence="""
+And in the brunt of seventeen battles since
+ He lurched all swords of the garland.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="To leave one in the lurch" {
-    definition "In the game of cribbage, to leave one's adversary so far behind that the game is won before he has scored thirty-one. (b) To leave one behind; hence, to abandon, or fail to stand by, a person in a difficulty. --Denham. But though thou'rt of a different church, I will not leave thee in the lurch. --Hudibras. Lurch \\Lurch\\, n. A sudden roll of a ship to one side, as in heavy weather; hence, a swaying or staggering movement to one side, as that by a drunken man. Fig.: A sudden and capricious inclination of the mind. Lurch \\Lurch\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sudden roll of a ship to one side, as in heavy weather; hence, a swaying or staggering movement to one side, as that by a drunken man." {
+    }
+    
+    sense definition="A sudden and capricious inclination of the mind." {
+    }
   }
-
-  phrase key="Lurching" {
-    definition "To withdraw to one side, or to a private place; to lurk. --L'Estrange"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To roll or sway suddenly to one side, as a ship or a drunken man; to move forward while lurching." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To withdraw to one side, or to a private place; to lurk." {
+    }
+    
+    sense definition="To dodge; to shift; to play tricks." {
+      
+      example sentence="I . . . am fain to shuffle, to hedge, and to lurch." {
+        citation source="Shak."
+      }
+    }
+  }
 }

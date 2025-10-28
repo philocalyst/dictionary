@@ -1,14 +1,43 @@
 dictionary-entry headword="Defect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*fect\"" region="General American"
-
+  
+  etymology "[L. defectus, fr. deficere, defectum, to desert, fail, be wanting; de- + facere to make, do. See Fact, Feat, and cf. Deficit.]"
+  pronunciation respelling="De-fect′" language="en" script="Latn"
+  pronunciation respelling="De-fect′" language="en" script="Latn"
+  pronunciation respelling="De-fect′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Defect , n. [L. defectus, fr. deficere, defectum, to desert, fail, be wanting; de- + facere to make, do. See" {
+    
+    sense definition="Want or absence of something necessary for completeness or perfection; deficiency; – opposed to superfluity." {
+      
+      example sentence="Errors have been corrected, and defects supplied." {
+        citation source="Davies."
+      }
     }
-
+    
+    sense definition="Failing; fault; imperfection, whether physical or moral; blemish; as, a defect in the ear or eye; a defect in timber or iron; a defect of memory or judgment." {
+      
+      example sentence="""
+Trust not yourself; but, your defects to know,
+ Make use of every friend – and every foe.
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="Among boys little tenderness is shown to personal defects." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Fact" {
-    definition "Want or absence of something necessary for completeness or perfection; deficiency; -- opposed to superfluity. Errors have been corrected, and defects supplied. --Davies"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fail; to become deficient." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To injure; to damage." {
+    }
+  }
 }

@@ -1,13 +1,33 @@
 dictionary-entry headword="Inroad" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*road\"" region="General American"
-
-  etymology "imp. & p. p. {Inroaded}; p. pr. & vb. n. {Inroading}."
-
-  part-of-speech pos="verb" {
-    sense definition="Inroad , v. t. To make an inroad into; to invade. [Obs.] The Saracens . . . conquered Spain, inroaded Aquitaine. --Fuller. Inroad \\In\"road`\\, n. The entrance of an enemy into a country with purposes of hostility; a sudden or desultory incursion or invasion; raid; encroachment. The loss of Shrewsbury exposed all North Wales to the daily inroads of the enemy. --Clarendon. With perpetual inroads to alarm, Though inaccessible, his fatal throne. --Milton. Syn: Invasion; incursion; irruption. See" {
-      cross-reference type="related term" target="Invasion"
+  pronunciation respelling="(ĭn′rōdˊ)" language="en" script="Latn"
+  pronunciation respelling="(ĭn-rōd′)" language="en" script="Latn"
+  pronunciation respelling="In′roadˊ " language="en" script="Latn"
+  pronunciation respelling="In-road′ " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The entrance of an enemy into a country with purposes of hostility; a sudden or desultory incursion or invasion; raid; encroachment." {
+      
+      example sentence="The loss of Shrewsbury exposed all North Wales to the daily inroads of the enemy." {
+        citation source="Clarendon."
+      }
+      
+      example sentence="""
+With perpetual inroads to alarm,
+ Though inaccessible, his fatal throne.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make an inroad into; to invade." {
+      
+      example sentence="The Saracens . . . conquered Spain, inroaded Aquitaine." {
+        citation source="Fuller."
+      }
+    }
+  }
 }

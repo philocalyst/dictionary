@@ -1,20 +1,25 @@
 dictionary-entry headword="Remanent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rem\"a*nent" region="General American"
-
-  etymology "See {Remanent}, a."
-
-  part-of-speech pos="noun" {
-    sense definition="Remanent (-nent), n. That which remains; a remnant; a residue. Remanent \\Rem\"a*nent\\, a. [L. remanens, p. pr. of remanere. See" {
+  
+  etymology "[See Remanent, adjective]"
+  pronunciation respelling="(-nent)" language="en" script="Latn"
+  pronunciation respelling="Rem′a-nent " language="en" script="Latn"
+  pronunciation respelling="Rem′a-nent" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That which remains; a remnant; a residue." {
     }
-
   }
-
-  phrase key="Remain" {
-    definition "and cf. .] Remaining; residual. That little hope that is remanent hath its degree according to the infancy or growth of the habit. --Jer. Taylor"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Remaining; residual." {
+      
+      example sentence="That little hope that is remanent hath its degree according to the infancy or growth of the habit." {
+        citation source="Jer. Taylor."
+      }
+      
+      label type="domain" value="Physics"
+    }
   }
-
-  phrase key="Remanent magnetism" {
-    definition "magnetism which remains in a body that has little coercive force after the magnetizing force is withdrawn, as soft iron; -- called also"
-  }
-
 }

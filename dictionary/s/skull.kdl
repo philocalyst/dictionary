@@ -1,23 +1,39 @@
 dictionary-entry headword="Skull" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {School} a multitude."
-
-  part-of-speech pos="adjective" {
-    sense definition="The skeleton of the head of a vertebrate animal, including the brain case, or cranium, and the bones and cartilages of the face and mouth. See Illusts. of" {
-      label type="domain" value="Anat"
+  
+  etymology "[See School a multitude.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A school, company, or shoal." {
+      
+      example sentence="A knavish skull of boys and girls did pelt at him."
+      
+      example sentence="These fishes enter in great flotes and skulls." {
+        citation source="Holland."
+      }
     }
-
   }
-
-  phrase key="Carnivora" {
-    definition "of under , and of"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The skeleton of the head of a vertebrate animal, including the brain case, or cranium, and the bones and cartilages of the face and mouth. See Illusts. of Carnivora, of Facial angles under Facial, and of Skeleton, in Appendix." {
+    }
+    
+    sense definition="The head or brain; the seat of intelligence; mind." {
+      
+      example sentence="Skulls that can not teach, and will not learn." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="A covering for the head; a skullcap." {
+      
+      example sentence="Let me put on my skull first." {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="A sort of oar. See Scull." {
+    }
   }
-
-  phrase key="Skeleton" {
-    definition "The head or brain; the seat of intelligence; mind. Skulls that can not teach, and will not learn. --Cowper"
-  }
-
-  phrase key="Skull and crossbones" {
-    definition "a symbol of death. See"
-  }
-
 }

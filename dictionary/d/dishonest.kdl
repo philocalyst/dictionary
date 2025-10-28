@@ -1,30 +1,54 @@
 dictionary-entry headword="Dishonest" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*hon\"est" region="General American"
-
-  etymology "Pref. dis- + honest: cf. F. d['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Dishonorable; shameful; indecent; unchaste; lewd. [Obs.] Inglorious triumphs and dishonest scars. --Pope. Speak no foul or dishonest words before them [the women]. --Sir T. North" {
-    }
-
-    sense definition="Dishonored; disgraced; disfigured. [Obs.] Dishonest with lopped arms the youth appears, Spoiled of his nose and shortened of his ears. --Dryden" {
-    }
-
-  }
-
+  
+  etymology "[Pref. dis- + honest: cf. F. déshonnête, OF. deshoneste.]"
+  pronunciation respelling="Dis-hon′est" language="en" script="Latn"
+  pronunciation respelling="Dis-hon′est" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Wanting in honesty; void of integrity; faithless; disposed to cheat or defraud; not trustworthy; as, a dishonest man" {
+    
+    sense definition="Dishonorable; shameful; indecent; unchaste; lewd." {
+      
+      example sentence="Inglorious triumphs and dishonest scars." {
+        citation source="Pope."
+      }
+      
+      example sentence="Speak no foul or dishonest words before them [the women]." {
+        citation source="Sir T. North."
+      }
     }
-
-    sense definition="Characterized by fraud; indicating a want of probity; knavish; fraudulent; unjust. To get dishonest gain. --Ezek. xxii" {
+    
+    sense definition="Dishonored; disgraced; disfigured." {
+      
+      example sentence="""
+Dishonest with lopped arms the youth appears,
+ Spoiled of his nose and shortened of his ears.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Wanting in honesty; void of integrity; faithless; disposed to cheat or defraud; not trustworthy; as, a dishonest man." {
+    }
+    
+    sense definition="Characterized by fraud; indicating a want of probity; knavish; fraudulent; unjust." {
+      
+      example sentence="To get dishonest gain." {
+        citation source="Ezek. xxii. 27."
+      }
+      
+      example sentence="The dishonest profits of men in office." {
+        citation source="Bancroft."
+      }
+    }
   }
-
-  part-of-speech pos="verb" {
-    sense definition="The dishonest profits of men in office. --Bancroft. Dishonest \\Dis*hon\"est\\, v. t. [Cf. OF. deshonester.] To disgrace; to dishonor; as, to dishonest a maid. [Obs.] I will no longer dishonest my house. --Chapman" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To disgrace; to dishonor; as, to dishonest a maid." {
+      
+      example sentence="I will no longer dishonest my house." {
+        citation source="Chapman."
+      }
     }
-
   }
-
 }

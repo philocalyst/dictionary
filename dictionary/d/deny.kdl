@@ -1,23 +1,54 @@
 dictionary-entry headword="Deny" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*ny\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Deny \\De*ny\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Denied"
+  
+  etymology "[OE. denien, denaien, OF. denier, deneer, F. dénier, fr. L. denegare; de- + negare to say no, deny. See Negation.]"
+  pronunciation respelling="De-ny′" language="en" script="Latn"
+  pronunciation respelling="De-ny′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To declare not to be true; to gainsay; to contradict; – opposed to affirm, allow, or admit." {
     }
-
+    
+    sense definition="To refuse (to do something or to accept something); to reject; to decline; to renounce." {
+    }
+    
+    sense definition="To refuse to grant; to withhold; to refuse to gratify or yield to; as, to deny a request." {
+      
+      example sentence="""
+Who finds not Providence all good and wise,
+ Alike in what it gives, and what denies?
+""" {
+        citation source="Pope."
+      }
+      
+      example sentence="To some men, it is more agreeable to deny a vicious inclination, than to gratify it." {
+        citation source="J. Edwards."
+      }
+    }
+    
+    sense definition="To disclaim connection with, responsibility for, and the like; to refuse to acknowledge; to disown; to abjure; to disavow." {
+      
+      example sentence="The falsehood of denying his opinion." {
+        citation source="Bancroft."
+      }
+      
+      example sentence="Thou thrice denied, yet thrice beloved." {
+        citation source="Keble."
+      }
+      
+      example sentence="Let him deny himself, and take up his cross." {
+        citation source="Matt. xvi. 24."
+      }
+    }
   }
-
-  phrase key="Denying" {
-    definition "] nier, fr. L. denegare; de- + negare to say no, deny. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To answer in the negative; to declare an assertion not to be true." {
+      
+      example sentence="Then Sarah denied, saying, I laughed not; for she was afraid." {
+        citation source="Gen. xviii. 15."
+      }
+    }
   }
-
-  phrase key="Negation" {
-    definition "To declare not to be true; to gainsay; to contradict; -- opposed to affirm, allow, or admit. Note: We deny what another says, or we deny the truth of an assertion, the force of it, or the assertion itself"
-  }
-
-  phrase key="To deny one's self" {
-    definition "to decline the gratification of appetites or desires; to practice self-denial. Let him deny himself, and take up his cross. --Matt. xvi. 24"
-  }
-
 }

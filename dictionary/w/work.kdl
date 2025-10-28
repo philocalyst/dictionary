@@ -1,67 +1,276 @@
 dictionary-entry headword="Work" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. work, werk, weork, AS. weorc, worc; akin to OFries. werk, wirk, OS., D., & G. werk, OHG. werc, werah, Icel. & Sw. verk, Dan. v[ae"
-
+  
+  etymology "[OE. work, werk, weorc, AS. weorc, worc; akin to OFries. werk, wirk, OS., D., & G. werk, OHG. werc, werah, Icel. & Sw. verk, Dan. værk, Goth. gawaúrki, Gr. ἔργον, ϝέργον, work, ῥέζειν to do, ὄργανον an instrument, ὄργια secret rites, Zend verez to work. √145. Cf. Bulwark, Energy, Erg, Georgic, Liturgy, Metallurgy, Organ, Orgy, Surgeon, Wright.]"
+  pronunciation respelling="(wûrk)" language="en" script="Latn"
+  pronunciation respelling="(wûrk)" language="en" script="Latn"
+  pronunciation respelling="(wûrkt)" language="en" script="Latn"
+  pronunciation respelling="(ra̤t)" language="en" script="Latn"
+  pronunciation respelling="(wûrk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Work , n. rk, Goth. gawa['u]rki, Gr. ?, ?, work, ? to do, ? an instrument, ? secret rites, Zend verez to work. ????. Cf" {
-      cross-reference type="related term" target="Bulwark"
-      cross-reference type="related term" target="Energy"
-      cross-reference type="related term" target="Erg"
-      cross-reference type="related term" target="Georgic"
+    
+    sense definition="Exertion of strength or faculties; physical or intellectual effort directed to an end; industrial activity; toil; employment; sometimes, specifically, physical labor." {
+      
+      example sentence="""
+Man hath his daily work of body or mind
+ Appointed.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="The matter on which one is at work; that upon which one spends labor; material for working upon; subject of exertion; the thing occupying one; business; duty; as, to take up one’s work; to drop one's work." {
+      
+      example sentence="""
+Come on, Nerissa; I have work in hand
+ That you yet know not of.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="In every work that he began . . . he did it with all his heart, and prospered." {
+        citation source="2 Chron. xxxi. 21."
+      }
+    }
+    
+    sense definition="That which is produced as the result of labor; anything accomplished by exertion or toil; product; performance; fabric; manufacture; in a more general sense, act, deed, service, effect, result, achievement, feat." {
+      
+      example sentence="To leave no rubs or blotches in the work." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+The work some praise,
+ And some the architect.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Fancy . . . 
+ Wild work produces oft, and most in dreams.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The composition or dissolution of mixed bodies . . . is the chief work of elements." {
+        citation source="Sir K. Digby."
+      }
+    }
+    
+    sense definition="Specifically: (a) That which is produced by mental labor; a composition; a book; as, a work, or the works, of Addison. (b) Flowers, figures, or the like, wrought with the needle; embroidery." {
+      
+      example sentence="""
+I am glad I have found this napkin; . . . 
+ I'll have the work ta'en out,
+ And give 't Iago.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Structures in civil, military, or naval engineering, as docks, bridges, embankments, trenches, fortifications, and the like; also, the structures and grounds of a manufacturing establishment; as, iron works; locomotive works; gas works." {
+    }
+    
+    sense definition="The moving parts of a mechanism; as, the works of a watch." {
+    }
+    
+    sense definition="Manner of working; management; treatment; as, unskillful work spoiled the effect." {
+    }
+    
+    sense definition="The causing of motion against a resisting force. The amount of work is proportioned to, and is measured by, the product of the force into the amount of motion along the direction of the force. See Conservation of energy, under Conservation, Unit of work, under Unit, also Foot pound, Horse power, Poundal, and Erg." {
+      
+      example sentence="Energy is the capacity of doing work . . . Work is the transference of energy from one system to another." {
+        citation source="Clerk Maxwell."
+      }
+    }
+    
+    sense definition="Ore before it is dressed." {
+    }
+    
+    sense definition="Performance of moral duties; righteous conduct." {
+      
+      example sentence="He shall reward every man according to his works." {
+        citation source="Matt. xvi. 27."
+      }
+      
+      example sentence="Faith, if it hath not works, is dead." {
+        citation source="James ii. 17."
+      }
+    }
+    
+    sense definition="Break; twist." {
+    }
+    
+    sense definition="The causing of motion against a resisting force, measured by the product of the force into the component of the motion resolved along the direction of the force." {
+      
+      example sentence="Energy is the capacity of doing work. . . . Work is the transference of energy from one system to another." {
+        citation source="Clerk Maxwell."
+      }
+    }
+    
+    sense definition="Ore before it is dressed." {
+      
+      label type="domain" value="Physiol."
+    }
   }
-
-  phrase key="Liturgy" {
-    definition "Exertion of strength or faculties; physical or intellectual effort directed to an end; industrial activity; toil; employment; sometimes, specifically, physically labor. Man hath his daily work of body or mind Appointed. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To exert one's self for a purpose; to put forth effort for the attainment of an object; to labor; to be engaged in the performance of a task, a duty, or the like." {
+      
+      example sentence="""
+O thou good Kent, how shall I live and work,
+ To match thy goodness?
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Go therefore now, and work; for there shall no straw be given you." {
+        citation source="Ex. v. 18."
+      }
+      
+      example sentence="""
+Whether we work or play, or sleep or wake,
+ Our life doth pass.
+""" {
+        citation source="Sir J. Davies."
+      }
+    }
+    
+    sense definition="Hence, in a general sense, to operate; to act; to perform; as, a machine works well." {
+      
+      example sentence="We bend to that the working of the heart." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Hence, figuratively, to be effective; to have effect or influence; to conduce." {
+      
+      example sentence="We know that all things work together for good to them that love God." {
+        citation source="Rom. viii. 28."
+      }
+      
+      example sentence="This so wrought upon the child, that afterwards he desired to be taught." {
+        citation source="Locke."
+      }
+      
+      example sentence="She marveled how she could ever have been wrought upon to marry him." {
+        citation source="Hawthorne."
+      }
+    }
+    
+    sense definition="To carry on business; to be engaged or employed customarily; to perform the part of a laborer; to labor; to toil." {
+      
+      example sentence="They that work in fine flax . . . shall be confounded." {
+        citation source="Isa. xix. 9."
+      }
+    }
+    
+    sense definition="To be in a state of severe exertion, or as if in such a state; to be tossed or agitated; to move heavily; to strain; to labor; as, a ship works in a heavy sea." {
+      
+      example sentence="Confused with working sands and rolling waves." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To make one's way slowly and with difficulty; to move or penetrate laboriously; to proceed with effort; – with a following preposition, as down, out, into, up, through, and the like; as, scheme works out by degrees; to work into the earth." {
+      
+      example sentence="""
+Till body up to spirit work, in bounds
+ Proportioned to each kind.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To ferment, as a liquid." {
+      
+      example sentence="The working of beer when the barm is put in." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To act or operate on the stomach and bowels, as a cathartic." {
+      
+      example sentence="Purges . . . work best, that is, cause the blood so to do, . . . in warm weather or in a warm room." {
+        citation source="Grew."
+      }
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Foot pound" {
-    definition "Ore before it is dressed. --Raymond"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To labor or operate upon; to give exertion and effort to; to prepare for use, or to utilize, by labor." {
+      
+      example sentence="He could have told them of two or three gold mines, and a silver mine, and given the reason why they forbare to work them at that time." {
+        citation source="Sir W. Raleigh."
+      }
+    }
+    
+    sense definition="To produce or form by labor; to bring forth by exertion or toil; to accomplish; to originate; to effect; as, to work wood or iron into a form desired, or into a utensil; to work cotton or wool into cloth." {
+      
+      example sentence="Each herb he knew, that works or good or ill." {
+        citation source="Harte."
+      }
+    }
+    
+    sense definition="To produce by slow degrees, or as if laboriously; to bring gradually into any state by action or motion." {
+      
+      example sentence="""
+So the pure, limpid stream, when foul with stains
+ Of rushing torrents and descending rains,
+ Works itself clear, and as it runs, refines,
+ Till by degrees the floating mirror shines.
+""" {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To influence by acting upon; to prevail upon; to manage; to lead." {
+    }
+    
+    sense definition="To form with a needle and thread or yarn; especially, to embroider; as, to work muslin." {
+    }
+    
+    sense definition="To set in motion or action; to direct the action of; to keep at work; to govern; to manage; as, to work a machine." {
+      
+      example sentence="Knowledge in building and working ships." {
+        citation source="Arbuthnot."
+      }
+      
+      example sentence="""
+Now, Marcus, thy virtue's the proof;
+ Put forth thy utmost strength, work every nerve.
+""" {
+        citation source="Addison."
+      }
+      
+      example sentence="""
+The mariners all 'gan work the ropes,
+ Where they were wont to do.
+""" {
+        citation source="Coleridge."
+      }
+    }
+    
+    sense definition="To cause to ferment, as liquor." {
+      
+      example sentence="""
+Tears of joy for your returning spilt,
+ Work out and expiate our former guilt.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+The sun, that rolls his chariot o'er their heads,
+ Works up more fire and color in their cheeks.
+""" {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Muscular work" {
-    definition "the work done by a muscle through the power of contraction"
-  }
-
-  phrase key="To go to work" {
-    definition "to begin laboring; to commence operations; to contrive; to manage. ``I 'll go another way to work with him.'' --Shak"
-  }
-
-  phrase key="To set on work" {
-    definition "to cause to begin laboring; to set to work. --Hooker"
-  }
-
-  phrase key="To set to work" {
-    definition "To labor or operate upon; to give exertion and effort to; to prepare for use, or to utilize, by labor. He could have told them of two or three gold mines, and a silver mine, and given the reason why they forbare to work them at that time. --Sir W. Raleigh"
-  }
-
-  phrase key="To work a passage" {
-    definition "to pay for a passage by doing work"
-  }
-
-  phrase key="To work double tides" {
-    definition "to perform the labor of three days in two; -- a phrase which alludes to a practice of working by the night tide as well as by the day"
-  }
-
-  phrase key="To work in" {
-    definition "to insert, introduce, mingle, or interweave by labor or skill"
-  }
-
-  phrase key="To work into" {
-    definition "to force, urge, or insinuate into; as, to work one's self into favor or confidence"
-  }
-
-  phrase key="To work off" {
-    definition "to remove gradually, as by labor, or a gradual process; as, beer works off impurities in fermenting"
-  }
-
-  phrase key="To work out" {
-    definition "To effect by labor and exertion. --Phil. ii. 12. (b) To erase; to efface. Tears of joy for your returning spilt, Work out and expiate our former guilt. --Dryden. (c) To solve, as a problem. (d) To exhaust, as a mine, by working"
-    example "Work out your own salvation with fear and trembling."
-  }
-
-  phrase key="To work up" {
-    definition "To exert one's self for a purpose; to put forth effort for the attainment of an object; to labor; to be engaged in the performance of a task, a duty, or the like. O thou good Kent, how shall I live and work, To match thy goodness? --Shak. Go therefore now, and work; for there shall no straw be given you. --Ex. v. 18. Whether we work or play, or sleep or wake, Our life doth pass. --Sir J. Davies"
-  }
-
 }

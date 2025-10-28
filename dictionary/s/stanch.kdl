@@ -1,38 +1,76 @@
 dictionary-entry headword="Stanch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OF. estanchier, F. étancher to stop a liquid from flowing; akin to Pr., Sp., & Pg. estancar, It. stancare to weary, LL. stancare, stagnare, to stanch, fr. L. stagnare to be or make stagnant. See Stagnate.]"
+  pronunciation respelling="(stȧnch)" language="en" script="Latn"
+  pronunciation respelling="(stȧncht)" language="en" script="Latn"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stop the flowing of, as blood; to check; also, to stop the flowing of blood from; as, to stanch a wound." {
+      
+      example sentence="Iron or a stone laid to the neck doth stanch the bleeding of the nose." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To extinguish; to quench, as fire or thirst." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To cease, as the flowing of blood." {
+      
+      example sentence="Immediately her issue of blood stanched." {
+        citation source="Luke viii. 44."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="That which stanches or checks" {
+    
+    sense definition="That which stanches or checks." {
     }
-
+    
+    sense definition="A flood gate by which water is accumulated, for floating a boat over a shallow part of a stream by its release." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A flood gate by which water is accumulated, for floating a boat over a shallow part of a stream by its release. --Knight. Stanch \\Stanch\\, a. [Compar. ; superl. .] [From , v. t., and hence literally signifying, stopped or stayed; cf. Sp. estanco stopped, tight, not leaky, as a ship. See , v. t.] [Written also .]" {
-      cross-reference type="related term" target="Stancher"
-      cross-reference type="related term" target="Stanchest"
-      cross-reference type="related term" target="Stanch"
-      cross-reference type="related term" target="Stanch"
-      cross-reference type="related term" target="staunch"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Strong and tight; sound; firm; as, a stanch ship." {
+      
+      example sentence="One of the closets is parqueted with plain deal, set in diamond, exceeding stanch and pretty." {
+        citation source="Evelyn."
+      }
     }
-
-    sense definition="Strong and tight; sound; firm; as, a stanch ship. One of the closets is parqueted with plain deal, set in diamond, exceeding stanch and pretty. --Evelyn" {
+    
+    sense definition="Firm in principle; constant and zealous; loyal; hearty; steady; steadfast; as, a stanch churchman; a stanch friend or adherent." {
+      
+      example sentence="In politics I hear you ’re stanch." {
+        citation source="Prior."
+      }
     }
-
-    sense definition="Firm in principle; constant and zealous; loyal; hearty; steady; steadfast; as, a stanch churchman; a stanch friend or adherent. --V. Knox. In politics I hear you 're stanch. --Prior" {
+    
+    sense definition="Close; secret; private." {
+      
+      example sentence="This is to be kept stanch." {
+        citation source="Locke."
+      }
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Close; secret; private. [Obs.] This to be kept stanch. --Locke. Stanch \\Stanch\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Stanched"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To prop; to make stanch, or strong." {
+      
+      example sentence="""
+His gathered sticks to stanch the wall
+ Of the snow tower when snow should fall.
+""" {
+        citation source="Emerson."
+      }
     }
-
   }
-
-  phrase key="Stanching" {
-    definition "To stop the flowing of, as blood; to check; also, to stop the flowing of blood from; as, to stanch a wound. [Written also .] Iron or a stone laid to the neck doth stanch the bleeding of the nose. --Bacon"
-  }
-
 }

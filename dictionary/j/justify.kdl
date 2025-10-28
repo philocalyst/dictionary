@@ -1,17 +1,63 @@
 dictionary-entry headword="Justify" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Jus\"ti*fy" region="General American"
-
-  etymology "imp. & p. p. {Justified}; p. pr. & vb. n. {Justifying}."
-
-  part-of-speech pos="verb" {
-    sense definition="Justify , v. t. [F. justifier, L. justificare; justus just + -ficare (in comp.) to make. See , a., and" {
-      cross-reference type="related term" target="Just"
+  
+  etymology "[F. justifier, L. justificare; justus just + -ficare (in comp.) to make. See Just, adjective, and -fy.]"
+  pronunciation respelling="Jus′ti-fy" language="en" script="Latn"
+  pronunciation respelling="Jus′ti-fy" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To prove or show to be just; to vindicate; to maintain or defend as conformable to law, right, justice, propriety, or duty." {
+      
+      example sentence="""
+That to the height of this great argument
+ I may assert eternal providence,
+ And justify the ways of God to men.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Unless the oppression is so extreme as to justify revolution, it would not justify the evil of breaking up a government." {
+        citation source="E. Everett."
+      }
     }
-
+    
+    sense definition="To pronounce free from guilt or blame; to declare or prove to have done that which is just, right, proper, etc.; to absolve; to exonerate; to clear." {
+      
+      example sentence="I can not justify whom the law condemns." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To treat as if righteous and just; to pardon; to exculpate; to absolve." {
+      
+      example sentence="By him all that believe are justified from all things, from which ye could not be justified by the law of Moses." {
+        citation source="Acts xiii. 39."
+      }
+    }
+    
+    sense definition="To prove; to ratify; to confirm." {
+    }
+    
+    sense definition="To make even or true, as lines of type, by proper spacing; to align (text) at the left (left justify) or right (right justify) margins of a column or page, or at both margins; to adjust, as type. See Justification, 4." {
+    }
+    
+    sense definition="To show (a person) to have had a sufficient legal reason for an act that has been made the subject of a charge or accusation." {
+    }
+    
+    sense definition="To qualify (one’s self) as a surety by taking oath to the ownership of sufficient property." {
+      
+      example sentence="The production of bail in court, who there justify themselves against the exception of the plaintiff." {
+        citation source="Bouvier's Law Dict."
+      }
+    }
   }
-
-  phrase key="-fy" {
-    definition "To prove or show to be just; to vindicate; to maintain or defend as conformable to law, right, justice, propriety, or duty. That to the height of this great argument I may assert eternal providence, And justify the ways of God to men. --Milton. Unless the oppression is so extreme as to justify revolution, it would not justify the evil of breaking up a government. --E. Everett"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form an even surface or true line with something else; to fit exactly." {
+    }
+    
+    sense definition="To take oath to the ownership of property sufficient to qualify one's self as bail or surety." {
+    }
   }
-
 }

@@ -1,20 +1,26 @@
 dictionary-entry headword="Across" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*cross\"" region="General American"
-
-  etymology "Pref. a- + cross: cf. F. en croix. See Cross, n."
-
-  part-of-speech pos="preposition" {
-    sense definition="Across (#; 115), prep. From side to side; athwart; crosswise, or in a direction opposed to the length; quite over; as, a bridge laid across a river. --Dryden" {
+  
+  etymology "[Pref. a- + cross: cf. F. en croix. See Cross, noun]"
+  pronunciation respelling="(#; 115)" language="en" script="Latn"
+  pronunciation respelling="A-cross′ " language="en" script="Latn"
+  pronunciation respelling="A-cross′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="From side to side; athwart; crosswise, or in a direction opposed to the length; quite over; as, a bridge laid across a river." {
     }
-
   }
-
-  phrase key="To come across" {
-    definition "to come upon or meet incidentally. --Freeman"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="From side to side; crosswise; as, with arms folded across." {
+    }
+    
+    sense definition="Obliquely; athwart; amiss; awry." {
+      
+      example sentence="The squint-eyed Pharisees look across at all the actions of Christ." {
+        citation source="Bp. Hall."
+      }
+    }
   }
-
-  phrase key="To go across the country" {
-    definition "From side to side; crosswise; as, with arms folded across. --Shak"
-  }
-
 }

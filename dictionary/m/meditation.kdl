@@ -1,18 +1,25 @@
 dictionary-entry headword="Meditation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Med`i*ta\"tion" region="General American"
-
-  etymology "OE. meditacioun, F. m['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of meditating; close or continued thought; the turning or revolving of a subject in the mind; serious contemplation; reflection; musing. Let the words of my mouth and the meditation of my heart be acceptable in thy sight. --Ps. xix. 14" {
-    }
-
-  }
-
+  
+  etymology "[OE. meditacioun, F. méditation, fr. L. meditatio.]"
+  pronunciation respelling="Medˊi-ta′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Thought; -- without regard to kind. [Obs.] With wings as swift As meditation or the thoughts of love. --Shak" {
+    
+    sense definition="The act of meditating; close or continued thought; the turning or revolving of a subject in the mind; serious contemplation; reflection; musing." {
+      
+      example sentence="Let the words of my mouth and the meditation of my heart be acceptable in thy sight." {
+        citation source="Ps. xix. 14."
+      }
     }
-
+    
+    sense definition="Thought; – without regard to kind." {
+      
+      example sentence="""
+With wings as swift
+ As meditation or the thoughts of love.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

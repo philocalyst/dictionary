@@ -1,16 +1,49 @@
 dictionary-entry headword="Forecast" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fore*cast\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="To plan beforehand; to scheme; to project. He shall forecast his devices against the strongholds. --Dan. xi. 24" {
+  pronunciation respelling="Fore-cast′" language="en" script="Latn"
+  pronunciation respelling="Fore-cast′" language="en" script="Latn"
+  pronunciation respelling="Fore′cast" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To plan beforehand; to scheme; to project." {
+      
+      example sentence="He shall forecast his devices against the strongholds." {
+        citation source="Dan. xi. 24."
+      }
     }
-
-    sense definition="To foresee; to calculate beforehand, so as to provide for. It is wisdom to consider the end of things before we embark, and to forecast consequences. --L'Estrange. Forecast \\Fore*cast\"\\, v. i. To contrive or plan beforehand. If it happen as I did forecast. --Milton. Forecast \\Fore\"cast\\, n. Previous contrivance or determination; predetermination. He makes this difference to arise from the forecast and predetermination of the gods themselves. --Addison" {
+    
+    sense definition="To foresee; to calculate beforehand, so as to provide for; as, to forecast the weather; to forecast prices." {
+      
+      example sentence="It is wisdom to consider the end of things before we embark, and to forecast consequences." {
+        citation source="L’Estrange."
+      }
     }
-
-    sense definition="Foresight of consequences, and provision against them; prevision; premeditation. His calm, deliberate forecast better fitted him for the council than the camp. --Prescott" {
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To contrive or plan beforehand." {
+      
+      example sentence="If it happen as I did forecast." {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Previous contrivance or determination; predetermination." {
+      
+      example sentence="He makes this difference to arise from the forecast and predetermination of the gods themselves." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="A calculation predicting future events; the foresight of consequences, and provision against them; prevision; premeditation; as, the weather forecast." {
+      
+      example sentence="His calm, deliberate forecast better fitted him for the council than the camp." {
+        citation source="Prescott."
+      }
+    }
+  }
 }

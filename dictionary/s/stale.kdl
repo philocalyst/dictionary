@@ -1,21 +1,99 @@
 dictionary-entry headword="Stale" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Stale , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Staled"
+  
+  etymology "[OE. stale, stele, AS. stael, stel; akin to LG. & D. steel, G. stiel; cf. L. stilus stake, stalk, stem, Gr. στελεόν a handle, and E. stall, stalk, n.]"
+  pronunciation respelling="(stāl)" language="en" script="Latn"
+  pronunciation respelling="(stāld)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The stock or handle of anything; as, the stale of a rake." {
+      
+      example sentence="""
+But seeing the arrow’s stale without, and that the head did go
+ No further than it might be seen.
+""" {
+        citation source="Chapman."
+      }
     }
-
   }
-
-  phrase key="Staling" {
-    definition "Vapid or tasteless from age; having lost its life, spirit, and flavor, from being long kept; as, stale beer"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Vapid or tasteless from age; having lost its life, spirit, and flavor, from being long kept; as, stale beer." {
+    }
+    
+    sense definition="Not new; not freshly made; as, stale bread." {
+    }
+    
+    sense definition="Having lost the life or graces of youth; worn out; decayed." {
+    }
+    
+    sense definition="Worn out by use or familiarity; having lost its novelty and power of pleasing; trite; common." {
+      
+      example sentence="Wit itself, if stale is less pleasing." {
+        citation source="Grew."
+      }
+      
+      example sentence="""
+How weary, stale flat, and unprofitable
+ Seem to me all the uses of this world!
+""" {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Stale affidavit" {
-    definition "an affidavit held above a year. --Craig"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make vapid or tasteless; to destroy the life, beauty, or use of; to wear out." {
+      
+      example sentence="""
+Age can not wither her, nor custom stale
+ Her infinite variety.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Stale demand" {
-    definition "That which is stale or worn out by long keeping, or by use. [Obs.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To make water; to discharge urine; – said especially of horses and cattle." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That which is stale or worn out by long keeping, or by use." {
+    }
+    
+    sense definition="A prostitute." {
+    }
+    
+    sense definition="Urine, esp. that of beasts." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something set, or offered to view, as an allurement to draw others to any place or purpose; a decoy; a stool pigeon." {
+      
+      example sentence="Still, as he went, he crafty stales did lay." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A stalking-horse." {
+    }
+    
+    sense definition="A stalemate." {
+    }
+    
+    sense definition="A laughingstock; a dupe." {
+    }
+  }
 }

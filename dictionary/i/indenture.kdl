@@ -1,33 +1,40 @@
 dictionary-entry headword="Indenture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*den\"ture" region="General American"
-
-  etymology "imp. & p. p. {Indentured}; p. pr. & vb. n. {Indenturing}."
-
+  
+  etymology "[OE. endenture, OF. endenture, LL. indentura a deed in duplicate, with indented edges. See the Note below. See Indent.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="In-den′ture " language="en" script="Latn"
+  pronunciation respelling="In-den′ture" language="en" script="Latn"
+  pronunciation respelling="In-den′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To indent; to make hollows, notches, or wrinkles in; to furrow. Though age may creep on, and indenture the brow. --Woty" {
+    
+    sense definition="The act of indenting, or state of being indented." {
     }
-
-    sense definition="The act of indenting, or state of being indented" {
+    
+    sense definition="A mutual agreement in writing between two or more parties, whereof each party has usually a counterpart or duplicate, sometimes with the edges indented for purpose of identification; sometimes in the pl., a short form for indentures of apprenticeship, the contract by which a youth is bound apprentice to a master." {
+      
+      example sentence="The law is the best expositor of the gospel; they are like a pair of indentures: they answer in every part." {
+        citation source="C. Leslie."
+      }
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To bind by indentures or written contract; as, to indenture an apprentice. Indenture \\In*den\"ture\\, v. i. To run or wind in and out; to be cut or notched; to indent. --Heywood. Indenture \\In*den\"ture\\ (?; 135), n. [OE. endenture, OF. endenture, LL. indentura a deed in duplicate, with indented edges. See the Note below. See .]" {
-      cross-reference type="related term" target="Indent"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To indent; to make hollows, notches, or wrinkles in; to furrow." {
+      
+      example sentence="Though age may creep on, and indenture the brow." {
+        citation source="Woty."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A mutual agreement in writing between two or more parties, whereof each party has usually a counterpart or duplicate; sometimes in the pl., a short form for" {
-      label type="domain" value="Law"
+    
+    sense definition="To bind by indentures or written contract; as, to indenture an apprentice." {
     }
-
   }
-
-  phrase key="indentures of apprenticeship" {
-    definition "the contract by which a youth is bound apprentice to a master"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To run or wind in and out; to be cut or notched; to indent." {
+    }
   }
-
 }

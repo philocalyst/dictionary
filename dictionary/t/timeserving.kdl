@@ -1,12 +1,28 @@
 dictionary-entry headword="Timeserving" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Time\"serv`ing" region="General American"
-
+  pronunciation respelling="Time′servˊing" language="en" script="Latn"
+  pronunciation respelling="Time′servˊing" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Timeserving , a. Obsequiously complying with the spirit of the times, or the humors of those in power. Timeserving \\Time\"serv`ing\\, n. An obsequious compliance with the spirit of the times, or the humors of those in power, which implies a surrender of one's independence, and sometimes of one's integrity. Syn: Temporizing. Usage: , . Both these words are applied to the conduct of one who adapts himself servilely to times and seasons. A timeserver is rather active, and a temporizer, passive. One whose policy is timeserving comes forward to act upon principles or opinions which may promote his advancement; one who is temporizing yields to the current of public sentiment or prejudice, and shrinks from a course of action which might injure him with others. The former is dishonest; the latter is weak; and both are contemptible. Trimming and timeserving, which are but two words for the same thing, . . . produce confusion. --South. pronounce thee . . . a hovering temporizer, that Canst with thine eyes at once see good and evil, Inclining to them both. --Shak" {
-      cross-reference type="related term" target="Timeserving"
-      cross-reference type="related term" target="Temporizing"
+    
+    sense definition="Obsequiously complying with the spirit of the times, or the humors of those in power." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An obsequious compliance with the spirit of the times, or the humors of those in power, which implies a surrender of one’s independence, and sometimes of one's integrity." {
+      
+      example sentence="Trimming and timeserving, which are but two words for the same thing, . . . produce confusion." {
+        citation source="South."
+      }
+      
+      example sentence="""
+[I] pronounce thee . . . a hovering temporizer, that
+ Canst with thine eyes at once see good and evil,
+ Inclining to them both.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
 }

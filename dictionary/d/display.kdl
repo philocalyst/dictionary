@@ -1,44 +1,73 @@
 dictionary-entry headword="Display" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*play\"" region="General American"
-
-  etymology "imp. & p. p. {Displayed}; p. pr. & vb. n. {Displaying}."
-
+  
+  etymology "[OE. displaien, desplaien, OF. despleier, desploier, F. déployer; pref. des- (L. dis-) + pleier, ploier, plier, F. ployer, plier, to fold, bend, L. plicare. See Ply, and cf. Deploy, Splay.]"
+  pronunciation respelling="Dis-play′" language="en" script="Latn"
+  pronunciation respelling="Dis-play′" language="en" script="Latn"
+  pronunciation respelling="Dis-play′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To unfold; to spread wide; to expand; to stretch out; to spread." {
+      
+      example sentence="The northern wind his wings did broad display." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To extend the front of (a column), bringing it into line." {
+    }
+    
+    sense definition="To spread before the view; to show; to exhibit to the sight, or to the mind; to make manifest." {
+      
+      example sentence="His statement . . . displays very clearly the actual condition of the army." {
+        citation source="Burke."
+      }
+    }
+    
+    sense definition="To make an exhibition of; to set in view conspicuously or ostentatiously; to exhibit for the sake of publicity; to parade." {
+      
+      example sentence="Proudly displaying the insignia of their order." {
+        citation source="Prescott."
+      }
+    }
+    
+    sense definition="To make conspicuous by large or prominent type." {
+    }
+    
+    sense definition="To discover; to descry." {
+      
+      example sentence="""
+And from his seat took pleasure to display
+ The city so adorned with towers.
+""" {
+        citation source="Chapman."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a display; to act as one making a show or demonstration." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="An opening or unfolding; exhibition; manifestation. Having witnessed displays of his power and grace. --Trench" {
+    
+    sense definition="An opening or unfolding; exhibition; manifestation." {
+      
+      example sentence="Having witnessed displays of his power and grace." {
+        citation source="Trench."
+      }
     }
-
-    sense definition="To unfold; to spread wide; to expand; to stretch out; to spread. The northern wind his wings did broad display. --Spenser" {
+    
+    sense definition="Ostentatious show; exhibition for effect; parade." {
+      
+      example sentence="""
+He died, as erring man should die,
+ Without display, without parade.
+""" {
+        citation source="Byron."
+      }
     }
-
-    sense definition="To spread before the view; to show; to exhibit to the sight, or to the mind; to make manifest. His statement . . . displays very clearly the actual condition of the army. --Burke" {
-    }
-
-    sense definition="To make an exhibition of; to set in view conspicuously or ostentatiously; to exhibit for the sake of publicity; to parade. Proudly displaying the insignia of their order. --Prescott" {
-    }
-
-    sense definition="To make conspicuous by large or prominent type" {
-      label type="domain" value="Print"
-    }
-
-    sense definition="To discover; to descry. [Obs.] And from his seat took pleasure to display The city so adorned with towers. --Chapman. Syn: To exhibit; show; manifest; spread out; parade; expand; flaunt. Display \\Dis*play\"\\, v. i. To make a display; to act as one making a show or demonstration. --Shak" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Ostentatious show; exhibition for effect; parade. He died, as erring man should die, Without display, without parade. --Byron. Display \\Dis*play\"\\, v. t. [OE. displaien, desplaien, OF. despleier, desploier, F. d['e]ployer; pref. des- (L. dis-) + pleier, ploier, plier, F. ployer, plier, to fold, bend, L. plicare. See , and cf. , .]" {
-      cross-reference type="related term" target="Ply"
-      cross-reference type="related term" target="Deploy"
-      cross-reference type="related term" target="Splay"
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To extend the front of (a column), bringing it into line. --Farrow" {
-      label type="domain" value="Military"
-    }
-
-  }
-
 }

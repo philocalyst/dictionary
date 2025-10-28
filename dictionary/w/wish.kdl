@@ -1,29 +1,87 @@
 dictionary-entry headword="Wish" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="To desire; to long for; to hanker after; to have a mind or disposition toward. I would not wish Any companion in the world but you. --Shak. I wish above all things that thou mayest prosper. --3. John 2" {
+  
+  etymology "[OE. wischen, weschen, wuschen, AS. w�scan; akin to D. wenschen, G. wünschen, Icel. æeskja, Dan. önske, Sw. önska; from AS. w�sc a wish; akin to OD. & G. wunsch, OHG. wunsc, Icel. �sk, Skr. vā�chā a wish, vā�ch to wish; also to Skr. van to like, to wish. �. See Winsome, Win, transitive verb, and cf. Wistful.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To have a desire or yearning; to long; to hanker." {
+      
+      example sentence="They cast four anchors out of the stern, and wished for the day." {
+        citation source="Acts xxvii. 29."
+      }
+      
+      example sentence="This is as good an argument as an antiquary could wish for." {
+        citation source="Arbuthnot."
+      }
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To frame or express desires concerning; to invoke in favor of, or against, any one; to attribute, or cal down, in desire; to invoke; to imprecate. I would not wish them to a fairer death. --Shak. I wish it may not prove some ominous foretoken of misfortune to have met with such a miser as I am. --Sir P. Sidney. Let them be driven backward, and put to shame, that wish me evil. --Ps. xl. 14" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To desire; to long for; to hanker after; to have a mind or disposition toward." {
+      
+      example sentence="""
+I would not wish
+ Any companion in the world but you.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="I wish above all things that thou mayest prosper." {
+        citation source="3. John 2."
+      }
     }
-
-    sense definition="To recommend; to seek confidence or favor in behalf of. --Shak. I would be glad to thrive, sir, And I was wished to your worship by a gentleman. --B. Jonson. Syn: See . Wish \\Wish\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Desire"
-      cross-reference type="related term" target="Wished"
+    
+    sense definition="To frame or express desires concerning; to invoke in favor of, or against, any one; to attribute, or cal down, in desire; to invoke; to imprecate." {
+      
+      example sentence="I would not wish them to a fairer death." {
+        citation source="Shak."
+      }
+      
+      example sentence="I wish it may not prove some ominous foretoken of misfortune to have met with such a miser as I am." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="Let them be driven backward, and put to shame, that wish me evil." {
+        citation source="Ps. xl. 14."
+      }
     }
-
+    
+    sense definition="To recommend; to seek confidence or favor in behalf of." {
+      
+      example sentence="""
+I would be glad to thrive, sir,
+ And I was wished to your worship by a gentleman.
+""" {
+        citation source="B. Jonson."
+      }
+    }
   }
-
-  phrase key="Wishing" {
-    definition "] nschen, Icel. [ae]eskja, Dan. [\"o]nske, Sw. [\"o]nska; from AS. w?sc a wish; akin to OD. & G. wunsch, OHG. wunsc, Icel. ?sk, Skr. v[=a]?ch[=a] a wish, v[=a]?ch to wish; also to Skr. van to like, to wish. ?. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Desire; eager desire; longing." {
+      
+      example sentence="Behold, I am according to thy wish in God a stead." {
+        citation source="Job xxxiii. 6."
+      }
+    }
+    
+    sense definition="Expression of desire; request; petition; hence, invocation or imprecation." {
+      
+      example sentence="Blistered be thy tongue for such a wish." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A thing desired; an object of desire." {
+      
+      example sentence="""
+Will he, wise, let loose at once his ire . . . 
+ To give his enemies their wish!
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Winsome" {
-    definition "To have a desire or yearning; to long; to hanker. They cast four anchors out of the stern, and wished for the day. --Acts xxvii"
-  }
-
 }

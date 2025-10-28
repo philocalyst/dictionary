@@ -1,20 +1,36 @@
 dictionary-entry headword="Suppliant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sup\"pli*ant" region="General American"
-
-  etymology "F., p. pr. of supplier to entreat, L. supplicare. See {Supplicate}, and cf. {Supplicant}."
-
+  
+  etymology "[F., p. pr. of supplier to entreat, L. supplicare. See Supplicate, and cf. Supplicant.]"
+  pronunciation respelling="Sup′pli-ant" language="en" script="Latn"
+  pronunciation respelling="Sup′pli-ant" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Asking earnestly and submissively; entreating; beseeching; supplicating." {
+      
+      example sentence="The rich grow suppliant, and the poor grow proud." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Manifesting entreaty; expressive of supplication." {
+      
+      example sentence="""
+To bow and sue for grace
+ With suppliant knee.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Asking earnestly and submissively; entreating; beseeching; supplicating. The rich grow suppliant, and the poor grow proud. --Dryden" {
+    
+    sense definition="One who supplicates; a humble petitioner; one who entreats submissively." {
+      
+      example sentence="Hear thy suppliant’s prayer." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Manifesting entreaty; expressive of supplication. To bow and sue for grace With suppliant knee. --Milton. Syn: Entreating; beseeching; suing; begging; supplicating; imploring. -- , adv. --" {
-      cross-reference type="related term" target="Sup\"pli*ant*ly"
-    }
-
   }
-
-  phrase key="Sup\"pli*ant*ness" {
-    definition "n"
-  }
-
 }

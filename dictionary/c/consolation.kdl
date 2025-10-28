@@ -1,13 +1,22 @@
 dictionary-entry headword="Consolation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con`so*la\"tion" region="General American"
-
-  etymology "L. consolatio: cf. F. consolation."
-
+  
+  etymology "[L. consolatio: cf. F. consolation.]"
+  pronunciation respelling="Conˊso-la′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Syn: Comfort; solace; allevation. See" {
-      cross-reference type="related term" target="Comfort"
+    
+    sense definition="The act of consoling; the state of being consoled; alleviation of misery or distress of mind; refreshment of spirit; comfort; that which consoles or comforts the spirit." {
+      
+      example sentence="""
+Against such cruelties
+ With inward consolations recompensed.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Are the consolations of God small with thee?" {
+        citation source="Job xv. 11."
+      }
     }
-
   }
-
 }

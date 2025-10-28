@@ -1,10 +1,30 @@
 dictionary-entry headword="Firk" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. OE. ferken to proceed, hasten, AS. fercian to bring, assist; perh. akin to faran to go, E. fare."
-
-  part-of-speech pos="verb" {
-    sense definition="Firk , v. t. To beat; to strike; to chastise. [Obs.] I'll fer him, and firk him, and ferret him. --Shak. Firk \\Firk\\, v. i. To fly out; to turn out; to go off. [Obs.] A wench is a rare bait, with which a man No sooner's taken but he straight firks mad.B.Jonson. Firk \\Firk\\, n. A freak; trick; quirk. [Obs.] --Ford" {
+  
+  etymology "[Cf. OE. ferken to proceed, hasten, AS. fercian to bring, assist; perh. akin to faran to go, E. fare.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To beat; to strike; to chastise." {
+      
+      example sentence="I’ll fer him, and firk him, and ferret him." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fly out; to turn out; to go off." {
+      
+      example sentence="A wench is a rare bait, with which a man"
+      
+      example sentence="No sooner's taken but he straight firks mad.B.Jonson."
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A freak; trick; quirk." {
+    }
+  }
 }

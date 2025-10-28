@@ -1,28 +1,38 @@
 dictionary-entry headword="Nucleus" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Nu\"cle*us" region="General American"
-
-  etymology "L., a kernel, dim. fr. nux, nucis, nut. Cf. {Newel} post."
-
-  part-of-speech pos="adjective" {
-    sense definition="A kernel; hence, a central mass or point about which matter is gathered, or to which accretion is made; the central or material portion; -- used both literally and figuratively. It must contain within itself a nucleus of truth. --I. Taylor" {
+  
+  etymology "[L., a kernel, dim. fr. nux, nucis, nut. Cf. Newel post.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Nu′cle-us" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A kernel; hence, a central mass or point about which matter is gathered, or to which accretion is made; the central or material portion; – used both literally and figuratively." {
+      
+      example sentence="It must contain within itself a nucleus of truth." {
+        citation source="I. Taylor."
+      }
     }
-
-    sense definition="The body or the head of a comet" {
-      label type="domain" value="Astron"
+    
+    sense definition="The body or the head of a comet." {
     }
-
-    sense definition="An incipient ovule of soft cellular tissue. (b) A whole seed, as contained within the seed coats" {
-      label type="domain" value="Botany"
+    
+    sense definition="An incipient ovule of soft cellular tissue." {
     }
-
-    sense definition="A body, usually spheroidal, in a cell or a protozoan, distinguished from the surrounding protoplasm by a difference in refrangibility and in behavior towards chemical reagents. It is more or less protoplasmic, and consists of a clear fluid (achromatin) through which extends a network of fibers (chromatin) in which may be suspended a second rounded body, the nucleolus (see" {
-      label type="domain" value="Biol"
+    
+    sense definition="A whole seed, as contained within the seed coats." {
     }
-
+    
+    sense definition="A body, usually spheroidal, in a eukaryotic cell, distinguished from the surrounding protoplasm by a difference in refrangibility and in behavior towards chemical reagents, which contains the chromosomal genetic material, including the chromosomal DNA. It is more or less protoplasmic, and consists of a clear fluid (achromatin) through which extends a network of fibers (chromatin) in which may be suspended a second rounded body, the nucleolus (see Nucleoplasm). See Cell division, under Division." {
+    }
+    
+    sense definition="The tip, or earliest part, of a univalve or bivalve shell." {
+    }
+    
+    sense definition="The central part around which additional growths are added, as of an operculum." {
+    }
+    
+    sense definition="A visceral mass, containing the stomach and other organs, in Tunicata and some mollusks." {
+    }
   }
-
-  phrase key="Nucleoplasm" {
-    definition "). See , under"
-  }
-
 }

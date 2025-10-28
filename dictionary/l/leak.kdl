@@ -1,26 +1,33 @@
 dictionary-entry headword="Leak" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Akin to D. lek leaky, a leak, G. leck, Icel. lekr leaky, Dan. l[ae"
-
+  
+  etymology "[Akin to D. lek leaky, a leak, G. leck, Icel. lekr leaky, Dan. læk leaky, a leak, Sw. läck; cf. AS. hlec full of cracks or leaky. Cf. Leak, verb]"
+  pronunciation respelling="(lēk)" language="en" script="Latn"
+  pronunciation respelling="(lēkt)" language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="A crack, crevice, fissure, or hole which admits water or other fluid, or lets it escape; as, a leak in a roof; a leak in a boat; a leak in a gas pipe." {
+    }
+    
+    sense definition="The entrance or escape of a fluid through a crack, fissure, or other aperture; as, the leak gained on the ship’s pumps." {
+    }
+    
+    sense definition="A loss of electricity through imperfect insulation; also, the point at which such loss occurs." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A crack, crevice, fissure, or hole which admits water or other fluid, or lets it escape; as, a leak in a roof; a leak in a boat; a leak in a gas pipe. --Bunyan" {
-      example "One leak will sink a ship."
+    
+    sense definition="Leaky." {
     }
-
-    sense definition="The entrance or escape of a fluid through a crack, fissure, or other aperture; as, the leak gained on the ship's pumps" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To let water or other fluid in or out through a hole, crevice, etc.; as, the cask leaks; the roof leaks; the boat leaks." {
     }
-
+    
+    sense definition="To enter or escape, as a fluid, through a hole, crevice, etc.; to pass gradually into, or out of, something; – usually with in or out." {
+    }
   }
-
-  phrase key="To spring a leak" {
-    definition "to open or crack so as to let in water; to begin to let in water; as, the ship sprung a leak. Leak \\Leak\\, a. Leaky. --Spenser. Leak \\Leak\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Leaking" {
-    definition "To let water or other fluid in or out through a hole, crevice, etc.; as, the cask leaks; the roof leaks; the boat leaks"
-  }
-
-  phrase key="To leak out" {
-    definition "to be divulged gradually or clandestinely; to become public; as, the facts leaked out. Leak \\Leak\\, n. A loss of electricity through imperfect insulation; also, the point at which such loss occurs"
-  }
-
 }

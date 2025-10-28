@@ -1,25 +1,39 @@
 dictionary-entry headword="Snub" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Snub , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Snubbed"
+  
+  etymology "[Cf. D. snuiven to snort, to pant, G. schnauben, MHG. snūben, Prov. G. schnupfen, to sob, and E. snuff, v.t.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To sob with convulsions." {
     }
-
   }
-
-  phrase key="Snubbing" {
-    definition "To clip or break off the end of; to check or stunt the growth of; to nop"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To clip or break off the end of; to check or stunt the growth of; to nop." {
+    }
+    
+    sense definition="To check, stop, or rebuke, with a tart, sarcastic reply or remark; to reprimand; to check." {
+    }
+    
+    sense definition="To treat with contempt or neglect, as a forward or pretentious person; to slight designedly." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="To snub a cable" {
-    definition "A knot; a protuberance; a song. [A club] with ragged snubs and knotty grain. --Spenser"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A knot; a protuberance; a song." {
+      
+      example sentence="[A club] with ragged snubs and knotty grain." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A check or rebuke; an intended slight." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Snub nose" {
-    definition "a short or flat nose"
-  }
-
-  phrase key="Snub post" {
-    definition "or , a post on a dock or shore, around which a rope is thrown to check the motion of a vessel. Snub \\Snub\\, v. i. ben, Prov. G. schnupfen, to sob, and E. snuff, v.t.] To sob with convulsions. [Obs.] --Bailey"
-  }
-
 }

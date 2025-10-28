@@ -1,74 +1,122 @@
 dictionary-entry headword="Rank" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Ranker}; superl. {Rankest}."
-
-  part-of-speech pos="verb" {
-    sense definition="Rank , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Ranked"
+  
+  etymology "[AS. ranc strong, proud; cf. D. rank slender, Dan. rank upright, erect, Prov. G. rank slender, Icel. rakkr slender, bold. The meaning seems to have been influenced by L. rancidus, E. rancid.]"
+  pronunciation respelling="(răṉk)" language="en" script="Latn"
+  pronunciation respelling="(răṉk′ẽr)" language="en" script="Latn"
+  pronunciation respelling="(răṉkt)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Luxuriant in growth; of vigorous growth; exuberant; grown to immoderate height; as, rank grass; rank weeds." {
+      
+      example sentence="And, behold, seven ears of corn came up upon one stalk, rank and good." {
+        citation source="Gen. xli. 5."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Luxuriant in growth; of vigorous growth; exuberant; grown to immoderate height; as, rank grass; rank weeds. And, behold, seven ears of corn came up upon one stalk, rank and good. --Gen. xli. 5" {
+    
+    sense definition="Raised to a high degree; violent; extreme; gross; utter; as, rank heresy." {
     }
-
-    sense definition="Causing vigorous growth; producing luxuriantly; very rich and fertile; as, rank land. --Mortimer" {
+    
+    sense definition="Causing vigorous growth; producing luxuriantly; very rich and fertile; as, rank land." {
     }
-
-    sense definition="Strong to the taste. --Boyle" {
-      example "Divers sea fowls taste rank of the fish on which they feed."
+    
+    sense definition="Strong-scented; rancid; musty; as, oil of a rank smell; rank-smelling rue." {
     }
-
-    sense definition="Inflamed with venereal appetite. [Obs.] --Shak" {
+    
+    sense definition="Strong to the taste." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Raised to a high degree; violent; extreme; gross; utter; as, rank heresy. --Hare. --Shak" {
-      example "Rank nonsense."
-      example "I do forgive thy rankest fault."
+    
+    sense definition="Inflamed with venereal appetite." {
+      
+      label type="domain" value="Law"
     }
-
-    sense definition="Strong-scented; rancid; musty; as, oil of a rank smell; rank-smelling rue. --Spenser" {
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Rankly; stoutly; violently." {
+      
+      example sentence="That rides so rank and bends his lance so fell." {
+        citation source="Fairfax."
+      }
     }
-
   }
-
-  phrase key="Ranking" {
-    definition "To place abreast, or in a line"
+  
+  part-of-speech pos="noun or verb" {
+    
+    sense definition="A row or line; a range; an order; a tier; as, a rank of osiers." {
+      
+      example sentence="""
+Many a mountain nigh
+ Rising in lofty ranks, and loftier still.
+""" {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="A line of soldiers ranged side by side; – opposed to file. See 1st File, 1 (a)." {
+      
+      example sentence="""
+Fierce, fiery warriors fought upon the clouds,
+ In ranks and squadrons and right form of war.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Grade of official standing, as in the army, navy, or nobility; as, the rank of general; the rank of admiral." {
+    }
+    
+    sense definition="An aggregate of individuals classed together; a permanent social class; an order; a division; as, ranks and orders of men; the highest and the lowest ranks of men, or of other intelligent beings." {
+    }
+    
+    sense definition="Degree of dignity, eminence, or excellence; position in civil or social life; station; degree; grade; as, a writer of the first rank; a lawyer of high rank." {
+      
+      example sentence="These all are virtues of a meaner rank." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Elevated grade or standing; high degree; high social position; distinction; eminence; as, a man of rank." {
+      
+      label type="domain" value="Mil."
+    }
   }
-
-  phrase key="Rank modus" {
-    definition "an excessive and unreasonable modus. See"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To place abreast, or in a line." {
+    }
+    
+    sense definition="To range in a particular class, order, or division; to class; also, to dispose methodically; to place in suitable classes or order; to classify." {
+      
+      example sentence="Ranking all things under general and special heads." {
+        citation source="I. Watts."
+      }
+      
+      example sentence="Poets were ranked in the class of philosophers." {
+        citation source="Broome."
+      }
+      
+      example sentence="Heresy is ranked with idolatry and witchcraft." {
+        citation source="Dr. H. More."
+      }
+    }
+    
+    sense definition="To take rank of; to outrank." {
+    }
   }
-
-  phrase key="Modus" {
-    definition "3"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be ranged; to be set or disposed, as in a particular degree, class, order, or division." {
+      
+      example sentence="Let that one article rank with the rest." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To have a certain grade or degree of elevation in the orders of civil or military life; to have a certain degree of esteem or consideration; as, he ranks with the first class of poets; he ranks high in public estimation." {
+    }
   }
-
-  phrase key="To set" {
-    definition "(the iron of a plane, etc.) , to set so as to take off a thick shaving. --Moxon. Rank \\Rank\\, adv. Rankly; stoutly; violently. That rides so rank and bends his lance so fell. --Fairfax. Rank \\Rank\\, n. [OE. renk, reng, OF. renc, F. rang, fr. OHG. hring a circle, a circular row, G. ring. See , and cf"
-  }
-
-  phrase key="Range" {
-    definition "A row or line; a range; an order; a tier; as, a rank of osiers. Many a mountain nigh Rising in lofty ranks, and loftier still. --Byron"
-  }
-
-  phrase key="Rank and file" {
-    definition "To be ranged; to be set or disposed, an in a particular degree, class, order, or division. Let that one article rank with the rest. --Shak"
-  }
-
-  phrase key="Rank modus" {
-    definition "an excessive and unreasonable modus. See"
-  }
-
-  phrase key="Modus" {
-    definition "3"
-  }
-
-  phrase key="To set" {
-    definition "(the iron of a plane, etc.) , to set so as to take off a thick shaving. --Moxon"
-  }
-
 }

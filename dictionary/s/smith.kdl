@@ -1,15 +1,28 @@
 dictionary-entry headword="Smith" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="One who forges with the hammer; one who works in metals; as, a blacksmith, goldsmith, silversmith, and the like. --Piers Plowman. Nor yet the smith hath learned to form a sword. --Tate" {
+  
+  etymology "[AS. smið; akin to D. smid, G. schmied, OHG. smid, Icel. smiðr, Dan. & Sw. smed, Goth. smiþa (in comp.); cf. Gr. σμίλη a sort of knife, σμινύη a hoe, mattock.]"
+  pronunciation respelling="(smĭth)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who forges with the hammer; one who works in metals; as, a blacksmith, goldsmith, silversmith, and the like." {
+      
+      example sentence="Nor yet the smith hath learned to form a sword." {
+        citation source="Tate."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="One who makes or effects anything. [R.] --Dryden. Smith \\Smith\\, v. t. [AS. smi[eth]ian. See , n.] To beat into shape; to forge. [Obs.] --Chaucer. What smith that any [weapon] smitheth. --Piers Plowman" {
-      cross-reference type="related term" target="Smith"
+    
+    sense definition="One who makes or effects anything." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To beat into shape; to forge." {
+      
+      example sentence="What smith that any [weapon] smitheth." {
+        citation source="Piers Plowman."
+      }
+    }
+  }
 }

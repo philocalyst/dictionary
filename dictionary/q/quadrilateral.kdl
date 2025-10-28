@@ -1,21 +1,23 @@
 dictionary-entry headword="Quadrilateral" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Quad`ri*lat\"er*al" region="General American"
-
-  etymology "L. quadrilaterus: cf. F. quadrilat[`e"
-
+  
+  etymology "[L. quadrilaterus: cf. F. quadrilatère, quadrilatéral. See Quadri- and Lateral.]"
+  pronunciation respelling="Quadˊri-lat′er-al" language="en" script="Latn"
+  pronunciation respelling="Quadˊri-lat′er-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Quadrilateral , a. re, quadrilat['e]ral. See and" {
-      cross-reference type="related term" target="Quadri-"
+    
+    sense definition="Having four sides, and consequently four angles; quadrangular." {
     }
-
   }
-
-  phrase key="Lateral" {
-    definition "A plane figure having four sides, and consequently four angles; a quadrangular figure; any figure formed by four lines"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A plane figure having four sides, and consequently four angles; a quadrangular figure; any figure formed by four lines." {
+    }
+    
+    sense definition="An area defended by four fortresses supporting each other; as, the Venetian quadrilateral, comprising Mantua, Peschiera, Verona, and Legnano." {
+      
+      label type="domain" value="Geom."
+    }
   }
-
-  phrase key="Complete quadrilateral" {
-    definition "the figure made up of the six straight lines that can be drawn through four points, A, B, C, I, the lines being supposed to be produced indefinitely"
-  }
-
 }

@@ -1,18 +1,25 @@
-dictionary-entry headword="Witchcraft" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Witch\"craft`" region="General American"
-
-  etymology "AS. wiccecr[ae"
-
+dictionary-entry headword="witchcraft" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. wiccecræft.]"
+  pronunciation respelling="(wĭch′krăft)" language="en" script="Latn"
+  pronunciation respelling="witch′craftˊ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The practices or art of witches; sorcery; enchantments; intercourse with evil spirits" {
+    
+    sense definition="The practices or art of witches." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Power more than natural; irresistible influence. He hath a witchcraft Over the king in 's tongue. --Shak" {
+    
+    sense definition="Sorcery; enchantments; intercourse with evil spirits." {
     }
-
+    
+    sense definition="Power more than natural; irresistible influence." {
+      
+      example sentence="""
+He hath a witchcraft
+ Over the king in ’s tongue.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

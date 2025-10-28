@@ -1,28 +1,32 @@
 dictionary-entry headword="Agrarian" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*gra\"ri*an" region="General American"
-
-  etymology "L. agrarius, fr. ager field."
-
-  part-of-speech pos="pronoun" {
-    sense definition="Pertaining to fields, or lands, or their tenure; esp., relating to an equal or equitable division of lands; as, the agrarian laws of Rome, which distributed the conquered and other public lands among citizens. His Grace's landed possessions are irresistibly inviting to an agrarian experiment. --Burke" {
-    }
-
-  }
-
+  
+  etymology "[L. agrarius, fr. ager field.]"
+  pronunciation respelling="A-gra′ri-an" language="en" script="Latn"
+  pronunciation respelling="A-gra′ri-an" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Wild; -- said of plants growing in the fields. Agrarian \\A*gra\"ri*an\\, n" {
-      label type="domain" value="Botany"
+    
+    sense definition="Pertaining to fields, or lands, or their tenure; esp., relating to an equal or equitable division of lands; as, the agrarian laws of Rome, which distributed the conquered and other public lands among citizens." {
+      
+      example sentence="His Grace’s landed possessions are irresistibly inviting to an agrarian experiment." {
+        citation source="Burke."
+      }
     }
-
+    
+    sense definition="Wild; – said of plants growing in the fields." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="One in favor of an equal division of landed property" {
+    
+    sense definition="One in favor of an equal division of landed property." {
     }
-
-    sense definition="An agrarian law. [R.] An equal agrarian is perpetual law. --Harrington" {
+    
+    sense definition="An agrarian law." {
+      
+      example sentence="An equal agrarian is perpetual law." {
+        citation source="Harrington."
+      }
     }
-
   }
-
 }

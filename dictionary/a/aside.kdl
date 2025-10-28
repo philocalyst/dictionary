@@ -1,26 +1,42 @@
 dictionary-entry headword="Aside" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*side\"" region="General American"
-
-  etymology "Pref. a- + side."
-
-  part-of-speech pos="adjective" {
-    sense definition="On, or to, one side; out of a straight line, course, or direction; at a little distance from the rest; out of the way; apart. Thou shalt set aside that which is full. --2 Kings iv. 4. But soft! but soft! aside: here comes the king. --Shak. The flames were blown aside. --Dryden" {
+  
+  etymology "[Pref. a- + side.]"
+  pronunciation respelling="A-side′" language="en" script="Latn"
+  pronunciation respelling="A-side′" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="On, or to, one side; out of a straight line, course, or direction; at a little distance from the rest; out of the way; apart." {
+      
+      example sentence="Thou shalt set aside that which is full." {
+        citation source="2 Kings iv. 4."
+      }
+      
+      example sentence="But soft! but soft! aside: here comes the king." {
+        citation source="Shak."
+      }
+      
+      example sentence="The flames were blown aside." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Out of one’s thoughts; off; away; as, to put aside gloomy thoughts." {
+    }
+    
+    sense definition="So as to be heard by others; privately." {
+      
+      example sentence="Then lords and ladies spake aside." {
+        citation source="Sir W. Scott."
+      }
+      
+      label type="domain" value="Law"
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Out of one's thoughts; off; away; as, to put aside gloomy thoughts. --Heb. xii. 1" {
-      example "Lay aside every weight."
+    
+    sense definition="Something spoken aside; as, a remark made by a stageplayer which the other players are not supposed to hear." {
     }
-
-    sense definition="So as to be heard by others; privately. Then lords and ladies spake aside. --Sir W. Scott" {
-    }
-
   }
-
-  phrase key="To set aside" {
-    definition "to annul or defeat the effect or operation of, by a subsequent decision of the same or of a superior tribunal; to declare of no authority; as, to set aside a verdict or a judgment"
-  }
-
 }

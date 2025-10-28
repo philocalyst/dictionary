@@ -1,34 +1,22 @@
 dictionary-entry headword="Always" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al\"ways" region="General American"
-
-  etymology "All + way. The s is an adverbial (orig. a genitive) ending."
-
-  part-of-speech pos="noun" {
-    sense definition="At all times; ever; perpetually; throughout all time; continually; as, God is always the same. Even in Heaven his [Mammon's] looks and thoughts. --Milton" {
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Constancy during a certain period, or regularly at stated intervals; invariably; uniformly; -- opposed to" {
-    }
-
-  }
-
+  
+  etymology "[All + way. The s is an adverbial (orig. a genitive) ending.]"
+  pronunciation respelling="Al′ways" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Aye , Ay \\Ay\\, adv. , [=a]wa, always, Goth. aiws an age, Icel. [ae]fi, OHG, ?wa, L. aevum, Gr. ? an age, ?, ?, ever, always, G. je, Skr. ?va course. ?,?. Cf. , v., , a., , conj.] Always; ever; continually; for an indefinite time. For his mercies aye endure. --Milton" {
-      cross-reference type="related term" target="Age"
-      cross-reference type="related term" target="Either"
+    
+    sense definition="At all times; ever; perpetually; throughout all time; continually; as, God is always the same." {
+      
+      example sentence="Even in Heaven his [Mammon’s] looks and thoughts." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Constancy during a certain period, or regularly at stated intervals; invariably; uniformly; – opposed to sometimes or occasionally." {
+      
+      example sentence="He always rides a black galloway." {
+        citation source="Bulwer."
+      }
+    }
   }
-
-  phrase key="sometimes" {
-    definition "or . He always rides a black galloway. --Bulwer"
-  }
-
-  phrase key="For aye" {
-    definition "forever; eternally"
-  }
-
 }

@@ -1,18 +1,50 @@
 dictionary-entry headword="Punt" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. ponter, or It. puntare, fr. L. punctum point. See {Point}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To boat or hunt in a punt" {
+  
+  etymology "[F. ponter, or It. puntare, fr. L. punctum point. See Point.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To play at basset, baccara, faro. or omber; to gamble." {
+      
+      example sentence="She heard . . . of his punting at gaming tables." {
+        citation source="Thackeray."
+      }
     }
-
-    sense definition="To punt a football. Punt \\Punt\\, n. The act of punting the ball. Punt \\Punt\\, v. i. To play at basset, baccara, faro. or omber; to gamble. She heard . . . of his punting at gaming tables. --Thackeray. Punt \\Punt\\, n. Act of playing at basset, baccara, faro, etc. Punt \\Punt\\, n. [AS., fr. L. ponto punt, pontoon. See" {
-      label type="domain" value="Football"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Act of playing at basset, baccara, faro, etc." {
     }
-
   }
-
-  phrase key="Pontoon" {
-    definition "To propel, as a boat in shallow water, by pushing with a pole against the bottom; to push or propel (anything) with exertion. --Livingstone"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A flat-bottomed boat with square ends. It is adapted for use in shallow waters." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To propel, as a boat in shallow water, by pushing with a pole against the bottom; to push or propel (anything) with exertion." {
+    }
+    
+    sense definition="To kick (the ball) before it touches the ground, when let fall from the hands." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of punting the ball." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To boat or hunt in a punt." {
+    }
+    
+    sense definition="To punt a football." {
+    }
+  }
 }

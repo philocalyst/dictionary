@@ -1,58 +1,80 @@
 dictionary-entry headword="Mass" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Mass , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Massed"
+  
+  etymology "[OE. masse, messe, AS. maesse. LL. missa, from L. mittere, missum, to send, dismiss: cf. F. messe. In the ancient churches, the public services at which the catechumens were permitted to be present were called missa catechumenorum, ending with the reading of the Gospel. Then they were dismissed with these words : “Ite, missa est” [sc. ecclesia], the congregation is dismissed. After that the sacrifice proper began. At its close the same words were said to those who remained. So the word gave the name of Mass to the sacrifice in the Catholic Church. See Missile, and cf. Christmas, Lammas, Mess a dish, Missal.]"
+  pronunciation respelling="(mȧs)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The sacrifice in the sacrament of the Eucharist, or the consecration and oblation of the host." {
     }
-
+    
+    sense definition="The portions of the Mass usually set to music, considered as a musical composition; – namely, the Kyrie, the Gloria, the Credo, the Sanctus, and the Agnus Dei, besides sometimes an Offertory and the Benedictus." {
+    }
   }
-
-  phrase key="Massing" {
-    definition "A quantity of matter cohering together so as to make one body, or an aggregation of particles or things which collectively make one body or quantity, usually of considerable size; as, a mass of ore, metal, sand, or water. If it were not for these principles, the bodies of the earth, planets, comets, sun, and all things in them, would grow cold and freeze, and become inactive masses. --Sir I. Newton. A deep mass of continual sea is slower stirred To rage. --Savile"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To celebrate Mass." {
+    }
   }
-
-  phrase key="Blue mass" {
-    definition "See under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A quantity of matter cohering together so as to make one body, or an aggregation of particles or things which collectively make one body or quantity, usually of considerable size; as, a mass of ore, metal, sand, or water." {
+      
+      example sentence="If it were not for these principles, the bodies of the earth, planets, comets, sun, and all things in them, would grow cold and freeze, and become inactive masses." {
+        citation source="Sir I. Newton."
+      }
+      
+      example sentence="""
+A deep mass of continual sea is slower stirred
+ To rage.
+""" {
+        citation source="Savile."
+      }
+    }
+    
+    sense definition="A medicinal substance made into a cohesive, homogeneous lump, of consistency suitable for making pills; as, blue mass." {
+    }
+    
+    sense definition="A large quantity; a sum." {
+      
+      example sentence="All the mass of gold that comes into Spain." {
+        citation source="Sir W. Raleigh."
+      }
+      
+      example sentence="He had spent a huge mass of treasure." {
+        citation source="Sir J. Davies."
+      }
+    }
+    
+    sense definition="Bulk; magnitude; body; size." {
+      
+      example sentence="This army of such mass and charge." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The principal part; the main body." {
+      
+      example sentence="Night closed upon the pursuit, and aided the mass of the fugitives in their escape." {
+        citation source="Jowett (Thucyd.)."
+      }
+    }
+    
+    sense definition="The quantity of matter which a body contains, irrespective of its bulk or volume." {
+      
+      label type="domain" value="Geom."
+    }
   }
-
-  phrase key="Mass center" {
-    definition "the center of gravity of a triangle"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To form or collect into a mass; to form into a collective body; to bring together into masses; to assemble." {
+      
+      example sentence="But mass them together and they are terrible indeed." {
+        citation source="Coleridge."
+      }
+    }
   }
-
-  phrase key="Mass copper" {
-    definition "native copper in a large mass"
-  }
-
-  phrase key="Mass meeting" {
-    definition "a large or general assembly of people, usually a meeting having some relation to politics"
-  }
-
-  phrase key="The masses" {
-    definition "the great body of the people, as contrasted with the higher classes; the populace. Mass \\Mass\\, n. sse. LL. missa, from L. mittere, missum, to send, dismiss: cf. F. messe. In the ancient churches, the public services at which the catechumens were permitted to be present were called missa catechumenorum, ending with the reading of the Gospel. Then they were dismissed with these words : [sc. ecclesia], the congregation is dismissed. After that the sacrifice proper began. At its close the same words were said to those who remained. So the word gave the name of Mass to the sacrifice in the Catholic Church. See , and cf"
-    example "Ite, missa est"
-  }
-
-  phrase key="Christmas" {
-    definition "The sacrifice in the sacrament of the Eucharist, or the consecration and oblation of the host"
-  }
-
-  phrase key="Canon of the Mass" {
-    definition "See"
-  }
-
-  phrase key="High Mass" {
-    definition "Mass with incense, music, the assistance of a deacon, subdeacon, etc"
-  }
-
-  phrase key="Low Mass" {
-    definition "Mass which is said by the priest through-out, without music"
-  }
-
-  phrase key="Mass bell" {
-    definition "the sanctus bell. See"
-  }
-
-  phrase key="Mass book" {
-    definition "the missal or Roman Catholic service book. Mass \\Mass\\, v. t. To form or collect into a mass; to form into a collective body; to bring together into masses; to assemble. But mass them together and they are terrible indeed. --Coleridge"
-  }
-
 }

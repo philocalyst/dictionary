@@ -1,27 +1,19 @@
 dictionary-entry headword="Sagittal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sag\"it*tal" region="General American"
-
-  etymology "L. sagitta an arrow: cf. F. sagittal."
-
-  part-of-speech pos="noun" {
-    sense definition="Of or pertaining to an arrow; resembling an arrow; furnished with an arrowlike appendage" {
-    }
-
-  }
-
+  
+  etymology "[L. sagitta an arrow: cf. F. sagittal.]"
+  pronunciation respelling="Sag′it-tal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to the sagittal suture; in the region of the sagittal suture; rabdoidal; as, the sagittal furrow, or groove, on the inner surface of the roof of the skull. (b) In the mesial plane; mesial; as, a sagittal section of an animal" {
-      label type="domain" value="Anat"
+    
+    sense definition="Of or pertaining to an arrow; resembling an arrow; furnished with an arrowlike appendage." {
     }
-
+    
+    sense definition="Of or pertaining to the sagittal suture; in the region of the sagittal suture; rhabdoidal; as, the sagittal furrow, or groove, on the inner surface of the roof of the skull." {
+    }
+    
+    sense definition="In the mesial plane; mesial; as, a sagittal section of an animal." {
+      
+      label type="domain" value="Anat."
+    }
   }
-
-  phrase key="Sagittal suture" {
-    definition "the suture between the two parietal bones in the top of the skull; -- called also"
-  }
-
-  phrase key="rabdoidal suture" {
-    definition "and"
-  }
-
 }

@@ -1,14 +1,27 @@
 dictionary-entry headword="Wive" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Wive , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wived"
+  
+  etymology "[AS. wīfian, gewīfian. See Wite.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To marry, as a man; to take a wife." {
+      
+      example sentence="Wherefore we pray you hastily to wive." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  phrase key="Wiving" {
-    definition "To match to a wife; to provide with a wife. --Shak"
-    example "An I could get me but a wife . . . I were manned, horsed, and wived."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To match to a wife; to provide with a wife." {
+    }
+    
+    sense definition="To take for a wife; to marry." {
+      
+      example sentence="I have wived his sister." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
 }

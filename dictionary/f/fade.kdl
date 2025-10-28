@@ -1,20 +1,51 @@
 dictionary-entry headword="Fade" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F., prob. fr. L. vapidus vapid, or possibly fr,fatuus foolish, insipid."
-
+  
+  etymology "[F., prob. fr. L. vapidus vapid, or possibly fr,fatuus foolish, insipid.]"
+  
   part-of-speech pos="adjective" {
-    sense definition="Fade a. Weak; insipid; tasteless; commonplace. [R.] --Jeffrey. His masculine taste gave him a sense of something fade and ludicrous. --De Quincey. Fade \\Fade\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      example "Passages that are somewhat fade."
-      cross-reference type="related term" target="Faded"
+    
+    sense definition="Weak; insipid; tasteless; commonplace." {
+      
+      example sentence="His masculine taste gave him a sense of something fade and ludicrous." {
+        citation source="De Quincey."
+      }
     }
-
   }
-
-  phrase key="Fading" {
-    definition "] [OE. faden, vaden, prob. fr. fade, a.; cf. Prov. D. vadden to fade, wither, vaddigh languid, torpid. Cf"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To become fade; to grow weak; to lose strength; to decay; to perish gradually; to wither, as a plant." {
+      
+      example sentence="The earth mourneth and fadeth away." {
+        citation source="Is. xxiv. 4."
+      }
+    }
+    
+    sense definition="To lose freshness, color, or brightness; to become faint in hue or tint; hence, to be wanting in color." {
+    }
+    
+    sense definition="To sink away; to disappear gradually; to grow dim; to vanish." {
+      
+      example sentence="The stars shall fade away." {
+        citation source="Addison"
+      }
+      
+      example sentence="""
+He makes a swanlike end,
+ Fading in music.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Fade" {
-    definition "To become fade; to grow weak; to lose strength; to decay; to perish gradually; to wither, as a plant. The earth mourneth and fadeth away. --Is. xxiv. 4"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to wither; to deprive of freshness or vigor; to wear away." {
+      
+      example sentence="No winter could his laurels fade." {
+        citation source="Dryden."
+      }
+    }
   }
-
 }

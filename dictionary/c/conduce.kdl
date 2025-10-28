@@ -1,14 +1,33 @@
 dictionary-entry headword="Conduce" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*duce\"" region="General American"
-
-  etymology "imp. & p. p. {Conduced}; p. pr. & vb. n. {Conducing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Conduce , v. i. [L. conducere to bring together, conduce, hire; con- + ducere to lead. See and cf. Conduct, n., .] To lead or tend, esp. with reference to a favorable or desirable result; to contribute; -- usually followed by to or toward. He was sensible how much such a union would conduce to the happiness of both. --Macaulay. The reasons you allege do more conduce To the hot passion of distemper'd blood. --Shak. Syn: To contribute; aid; assist; tend; subserve. Conduce \\Con*duce\"\\, v. t. To conduct; to lead; to guide. [Obs.] He was sent to conduce hither the princess. --Sir H. Wotton" {
-      cross-reference type="related term" target="Duke"
-      cross-reference type="related term" target="Cond"
+  
+  etymology "[L. conducere to bring together, conduce, hire; con- + ducere to lead. See Duke and cf. Conduct, noun, Cond.]"
+  pronunciation respelling="Con-duce′" language="en" script="Latn"
+  pronunciation respelling="Con-duce′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To lead or tend, esp. with reference to a favorable or desirable result; to contribute; – usually followed by to or toward." {
+      
+      example sentence="He was sensible how much such a union would conduce to the happiness of both." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="""
+The reasons you allege do more conduce
+ To the hot passion of distemper’d blood.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To conduct; to lead; to guide." {
+      
+      example sentence="He was sent to conduce hither the princess." {
+        citation source="Sir H. Wotton."
+      }
+    }
+  }
 }

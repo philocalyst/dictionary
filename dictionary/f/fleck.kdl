@@ -1,16 +1,34 @@
 dictionary-entry headword="Fleck" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[Cf. Icel. flekkr; akin to Sw. fläck, D. vlek, G. fleck, and perh. to E. flitch.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Fleck , n. A flake; also, a lock, as of wool. --J. Martin. Fleck \\Fleck\\, n. [Cf. Icel. flekkr; akin to Sw. fl[\"a]ck, D. vlek, G. fleck, and perh. to E. flitch.] A spot; a streak; a speckle. --Longfellow. Life is dashed with flecks of sin. --tennyson. Fleck \\Fleck\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      example "A sunny fleck."
-      cross-reference type="related term" target="Flecked"
+    
+    sense definition="A flake; also, a lock, as of wool." {
     }
-
   }
-
-  phrase key="Flecking" {
-    definition "] cka, D. vlekken, vlakken, G. flecken. See , n.] To spot; to streak or stripe; to variegate; to dapple. Both flecked with white, the true Arcadian strain. --Dryden. A bird, a cloud, flecking the sunny air. --Trench"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A spot; a streak; a speckle." {
+      
+      example sentence="Life is dashed with flecks of sin." {
+        citation source="tennyson."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To spot; to streak or stripe; to variegate; to dapple." {
+      
+      example sentence="Both flecked with white, the true Arcadian strain." {
+        citation source="Dryden."
+      }
+      
+      example sentence="A bird, a cloud, flecking the sunny air." {
+        citation source="Trench."
+      }
+    }
+  }
 }

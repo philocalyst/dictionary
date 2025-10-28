@@ -1,26 +1,39 @@
 dictionary-entry headword="Wreath" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wrethe, AS. wr[=ae"
-
+  
+  etymology "[OE. wrethe, AS. wrǣð a twisted band, fr. wrīðan to twist. See Writhe.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Wreath (?; 277), n.; pl. . [eth] a twisted band, fr. wr[=i][eth]an to twist. See" {
-      cross-reference type="related term" target="Wreaths"
+    
+    sense definition="Something twisted, intertwined, or curled; as, a wreath of smoke; a wreath of flowers." {
+      
+      example sentence="""
+[He] of his tortuous train
+ Curled many a wanton wreath.
+""" {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Wreathe , v. t. [See" {
+    
+    sense definition="A garland; a chaplet, esp. one given to a victor." {
+      
+      example sentence="""
+Conquest doth grant
+ He dear wreath to the Grecian combatant.
+""" {
+        citation source="Chapman."
+      }
+      
+      example sentence="""
+Far back in the ages,
+ The plow with wreaths was crowned.
+""" {
+        citation source="Bryant."
+      }
     }
-
+    
+    sense definition="An appendage to the shield, placed above it, and supporting the crest (see Illust. of Crest). It generally represents a twist of two cords of silk, one tinctured like the principal metal, the other like the principal color in the arms." {
+    }
   }
-
-  phrase key="Writhe" {
-    definition "Something twisted, intertwined, or curled; as, a wreath of smoke; a wreath of flowers. --Chaucer. of his tortuous train Curled many a wanton wreath. --Milton"
-    example "A wrethe of gold."
-  }
-
-  phrase key="Wreath" {
-    definition "To cause to revolve or writhe; to twist about; to turn. [Obs.] And from so heavy sight his head did wreathe. --Spenser"
-  }
-
 }

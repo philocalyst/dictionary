@@ -1,28 +1,39 @@
 dictionary-entry headword="Transform" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Trans*form\"" region="General American"
-
-  etymology "imp. & p. p. {Transformed}; p. pr. & vb. n. {Transforming}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To change the form of; to change in shape or appearance; to metamorphose; as, a caterpillar is ultimately transformed into a butterfly. Love may transform me to an oyster. --Shak" {
+  
+  etymology "[L. transformare, transformatum; trans across, over + formare to from: cf. F. transformer. See Form, transitive verb]"
+  pronunciation respelling="Trans-form′" language="en" script="Latn"
+  pronunciation respelling="Trans-form′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To change the form of; to change in shape or appearance; to metamorphose; as, a caterpillar is ultimately transformed into a butterfly." {
+      
+      example sentence="Love may transform me to an oyster." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To change into another substance; to transmute; as, the alchemists sought to transform lead into gold." {
+    }
+    
+    sense definition="To change in nature, disposition, heart, character, or the like; to convert." {
+      
+      example sentence="Be ye transformed by the renewing of your mind." {
+        citation source="Rom. xii. 2."
+      }
+    }
+    
+    sense definition="To change, as an algebraic expression or geometrical figure, into another from without altering its value." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To change into another substance; to transmute; as, the alchemists sought to transform lead into gold" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be changed in form; to be metamorphosed." {
+      
+      example sentence="His hair transforms to down." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="To change in nature, disposition, heart, character, or the like; to convert. Be ye transformed by the renewing of your mind. --Rom. xii. 2" {
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To change, as an algebraic expression or geometrical figure, into another from without altering its value. Transform \\Trans*form\"\\, v. i. To be changed in form; to be metamorphosed. [R.] His hair transforms to down. --Addison" {
-      label type="domain" value="Math"
-    }
-
-  }
-
 }

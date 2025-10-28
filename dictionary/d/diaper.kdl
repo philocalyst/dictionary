@@ -1,26 +1,52 @@
 dictionary-entry headword="Diaper" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Di\"a*per" region="General American"
-
-  etymology "OF. diaspre, diapre, diaspe, sort of figured cloth, It. diaspro jasper, diaspo figured cloth, from L. jaspis a green-colored precious stone. See {Jasper}."
-
+  
+  etymology "[OF. diaspre, diapre, diaspe, sort of figured cloth, It. diaspro jasper, diaspo figured cloth, from L. jaspis a green-colored precious stone. See Jasper.]"
+  pronunciation respelling="(dī′ȧ-pẽr)" language="en" script="Latn"
+  pronunciation respelling="Di′a-per " language="en" script="Latn"
+  pronunciation respelling="Di′a-per" language="en" script="Latn"
+  pronunciation respelling="Di′a-per" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Any textile fabric (esp. linen or cotton toweling) woven in diaper pattern. See 2" {
+    
+    sense definition="Any textile fabric (esp. linen or cotton toweling) woven in diaper pattern. See 2." {
     }
-
-    sense definition="To ornament with figures, etc., arranged in the pattern called diaper, as cloth in weaving. --H. Van Laun. Engarlanded and diapered With in wrought flowers. --Tennyson" {
-      example "Diapered light."
+    
+    sense definition="Surface decoration of any sort which consists of the constant repetition of one or more simple figures or units of design evenly spaced." {
     }
-
+    
+    sense definition="A towel or napkin for wiping the hands, etc." {
+      
+      example sentence="""
+Let one attend him with a silver basin, . . . 
+ Another bear the ewer, the third a diaper.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="An infant’s breechcloth." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Surface decoration of any sort which consists of the constant repetition of one or more simple figures or units of design evenly spaced. Diaper \\Di\"a*per\\, v. t" {
-      label type="domain" value="Fine Arts"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To ornament with figures, etc., arranged in the pattern called diaper, as cloth in weaving." {
+      
+      example sentence="""
+Engarlanded and diapered
+ With in wrought flowers.
+""" {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="To put a diaper on (a child)" {
+    
+    sense definition="To put a diaper on (a child)." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To draw flowers or figures, as upon cloth." {
+    }
+  }
 }

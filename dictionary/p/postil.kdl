@@ -1,20 +1,36 @@
 dictionary-entry headword="Postil" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pos\"til" region="General American"
-
-  etymology "F. postille, apostille, LL. postilla, probably from L. post illa (sc. verba) after those (words). Cf. {Apostil}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Originally, an explanatory note in the margin of the Bible, so called because written after the text; hence, a marginal note; a comment. Langton also made postils upon the whole Bible. --Foxe" {
+  
+  etymology "[F. postille, apostille, LL. postilla, probably from L. post illa (sc. verba) after those (words). Cf. Apostil.]"
+  pronunciation respelling="Pos′til" language="en" script="Latn"
+  pronunciation respelling="Pos′til" language="en" script="Latn"
+  pronunciation respelling="Pos′til" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Originally, an explanatory note in the margin of the Bible, so called because written after the text; hence, a marginal note; a comment." {
+      
+      example sentence="Langton also made postils upon the whole Bible." {
+        citation source="Foxe."
+      }
     }
-
-    sense definition="(R. C. Ch. & Luth. Ch.) A short homily or commentary on a passage of Scripture; as, the first postils were composed by order of Charlemagne. Postil \\Pos\"til\\, v. t. [Cf. LL. postillare.] To write marginal or explanatory notes on; to gloss. --Bacon. Postil \\Pos\"til\\, v. i. [imp. & p. p. (?) or" {
-      cross-reference type="related term" target="Postiled"
+    
+    sense definition="A short homily or commentary on a passage of Scripture; as, the first postils were composed by order of Charlemagne." {
     }
-
   }
-
-  phrase key="Postilled" {
-    definition "p. pr. & vb. n. or .] To write postils, or marginal notes; to comment; to postillate. Postiling and allegorizing on Scripture. --J. H. Newman"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To write marginal or explanatory notes on; to gloss." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To write postils, or marginal notes; to comment; to postillate." {
+      
+      example sentence="Postiling and allegorizing on Scripture." {
+        citation source="J. H. Newman."
+      }
+    }
+  }
 }

@@ -1,22 +1,41 @@
 dictionary-entry headword="Crystalline" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Crys\"tal*line" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Crystalline (kr?s\"tal-l?n or -l?n; 277), a. [L. crystallinus, from Gr. ????: cf. F. cristallin. See" {
+  
+  etymology "[L. crystallinus, from Gr. ����: cf. F. cristallin. See Crystal.]"
+  pronunciation respelling="(kr?s′tal-l?n or -l?n; 277)" language="en" script="Latn"
+  pronunciation respelling="Crys′tal-line " language="en" script="Latn"
+  pronunciation respelling="Crys′tal-line" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Consisting, or made, of crystal." {
+      
+      example sentence="Mount, eagle, to my palace crystalline." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Formed by crystallization; like crystal in texture." {
+      
+      example sentence="Their crystalline structure." {
+        citation source="Whewell."
+      }
+    }
+    
+    sense definition="Imperfectly crystallized; as, granite is only crystalline, while quartz crystal is perfectly crystallized." {
+    }
+    
+    sense definition="Fig.: Resembling crystal; pure; transparent; pellucid." {
+      
+      label type="domain" value="Anat."
+    }
   }
-
-  phrase key="Crystal" {
-    definition "Consisting, or made, of crystal. Mount, eagle, to my palace crystalline. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A crystalline substance." {
+    }
+    
+    sense definition="See Aniline." {
+    }
   }
-
-  phrase key="Crystalline heavens" {
-    definition "or , in the Ptolemaic system of astronomy, two transparent spheres imagined to exist between the region of the fixed stars and the primum mobile (or outer circle of the heavens, which by its motion was supposed to carry round all those within it), in order to explain certain movements of the heavenly bodies"
-  }
-
-  phrase key="Crystalline lens" {
-    definition "A crystalline substance"
-  }
-
 }

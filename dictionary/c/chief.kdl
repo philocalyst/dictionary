@@ -1,17 +1,39 @@
 dictionary-entry headword="Chief" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. chief, chef, OF. chief, F. chef, fr. L. caput head, possibly akin to E. head. Cf. Captain, Chapter]"
+  pronunciation respelling="(chēn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Chief (chn), n. [OE. chief, chef, OF. chief, F. chef, fr. L. caput head, possibly akin to E. head. Cf" {
+    
+    sense definition="The head or leader of any body of men; a commander, as of an army; a head man, as of a tribe, clan, or family; a person in authority who directs the work of others; the principal actor or agent." {
     }
-
+    
+    sense definition="The principal part; the most valuable portion." {
+      
+      example sentence="The chief of the things which should be utterly destroyed." {
+        citation source="1 Sam. xv. 21"
+      }
+    }
+    
+    sense definition="The upper third part of the field. It is supposed to be composed of the dexter, sinister, and middle chiefs." {
+      
+      label type="domain" value="Eng. Law"
+    }
   }
-
-  phrase key="Captain" {
-    definition "The head or leader of any body of men; a commander, as of an army; a head man, as of a tribe, clan, or family; a person in authority who directs the work of others; the principal actor or agent"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Highest in office or rank; principal; head." {
+    }
+    
+    sense definition="Principal or most eminent in any quality or action; most distinguished; having most influence; taking the lead; most important; as, the chief topic of conversation; the chief interest of man." {
+    }
+    
+    sense definition="Very intimate, near, or close." {
+      
+      example sentence="A whisperer separateth chief friends." {
+        citation source="Prov. xvi. 28."
+      }
+    }
   }
-
-  phrase key="In chief" {
-    definition "Highest in office or rank; principal; head. --John. xii. 42"
-    example "Chief rulers."
-  }
-
 }

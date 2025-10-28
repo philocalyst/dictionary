@@ -1,14 +1,22 @@
 dictionary-entry headword="Clan" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Gael. clann offspring, descendants; akin to Ir. clann, cland, offspring, tribe, family; perh. from L. plania scion, slip, cutting. Cf. {Plant}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="A tribe or collection of families, united under a chieftain, regarded as having the same common ancestor, and bearing the same surname; as, the clan of Macdonald. --Campbell" {
-      example "I have marshaled my clan."
+  
+  etymology "[Gael. clann offspring, descendants; akin to Ir. clann, cland, offspring, tribe, family; perh. from L. plania scion, slip, cutting. Cf. Plant, noun]"
+  pronunciation respelling="(klăn)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tribe or collection of families, united under a chieftain, regarded as having the same common ancestor, and bearing the same surname; as, the clan of Macdonald." {
     }
-
-    sense definition="A clique; a sect, society, or body of persons; esp., a body of persons united by some common interest or pursuit; -- sometimes used contemptuously. Partidge and the rest of his clan may hoot me. --Smolett. The whole clan of the enlightened among us. --Burke" {
+    
+    sense definition="A clique; a sect, society, or body of persons; esp., a body of persons united by some common interest or pursuit; – sometimes used contemptuously." {
+      
+      example sentence="Partidge and the rest of his clan may hoot me." {
+        citation source="Smolett."
+      }
+      
+      example sentence="The whole clan of the enlightened among us." {
+        citation source="Burke."
+      }
     }
-
   }
-
 }

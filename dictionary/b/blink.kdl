@@ -1,33 +1,72 @@
 dictionary-entry headword="Blink" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. blink. See {Blink}, v. i."
-
-  part-of-speech pos="adjective" {
-    sense definition="A glimpse or glance. This is the first blink that ever I had of him. --Bp. Hall" {
+  
+  etymology "[OE. blenken; akin to dan. blinke, Sw. blinka, G. blinken to shine, glance, wink, twinkle, D. blinken to shine; and prob. to D. blikken to glance, twinkle, G. blicken to look, glance, AS. blīcan to shine, E. bleak. √98. See Bleak; cf. 1st Blench.]"
+  pronunciation respelling="(blĭṉk)" language="en" script="Latn"
+  pronunciation respelling="(blĭṉkt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To wink; to twinkle with, or as with, the eye." {
+      
+      example sentence="One eye was blinking, and one leg was lame." {
+        citation source="Pope"
+      }
     }
-
-    sense definition="Gleam; glimmer; sparkle. --Sir W. Scott. Not a blink of light was there. --Wordsworth" {
+    
+    sense definition="To see with the eyes half shut, or indistinctly and with frequent winking, as a person with weak eyes." {
+      
+      example sentence="Show me thy chink, to blink through with mine eyne." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="The dazzling whiteness about the horizon caused by the reflection of light from fields of ice at sea; ice blink" {
-      label type="domain" value="Nautical"
+    
+    sense definition="To shine, esp. with intermittent light; to twinkle; to flicker; to glimmer, as a lamp." {
+      
+      example sentence="The dew was falling fast, the stars began to blink." {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="The sun blinked fair on pool and stream ." {
+        citation source="Sir W. Scott."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="pl. [Cf. .] Boughs cast where deer are to pass, to turn or check them. [Prov. Eng.] Blink \\Blink\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Sporting"
-      cross-reference type="related term" target="Blencher"
-      cross-reference type="related term" target="Blinked"
+    
+    sense definition="To turn slightly sour, as beer, mild, etc." {
     }
-
   }
-
-  phrase key="Blinking" {
-    definition "To wink; to twinkle with, or as with, the eye. One eye was blinking, and one leg was lame. --Pope"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To shut out of sight; to avoid, or purposely evade; to shirk; as, to blink the question." {
+    }
+    
+    sense definition="To trick; to deceive." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A glimpse or glance." {
+      
+      example sentence="This is the first blink that ever I had of him." {
+        citation source="Bp. Hall."
+      }
+    }
+    
+    sense definition="Gleam; glimmer; sparkle." {
+      
+      example sentence="Not a blink of light was there." {
+        citation source="Wordsworth."
+      }
+    }
+    
+    sense definition="The dazzling whiteness about the horizon caused by the reflection of light from fields of ice at sea; ice blink." {
+    }
+  }
+  
+  part-of-speech pos="plural" {
+    
+    sense definition="Boughs cast where deer are to pass, to turn or check them." {
+    }
+  }
 }

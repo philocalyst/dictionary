@@ -1,16 +1,39 @@
 dictionary-entry headword="Tawdry" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Taw\"dry" region="General American"
-
-  etymology "Compar. {Tawdrier}; superl. {Tawdriest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Bought at the festival of St. Audrey. [Obs.] And gird in your waist, For more fineness, with a tawdry lace. --Spenser" {
+  
+  etymology "[Said to be corrupted from Saint Audrey, or Auldrey, meaning Saint Ethelreda, implying therefore, originally, bought at the fair of St. Audrey, where laces and gay toys of all sorts were sold. This fair was held in Isle Ely, and probably at other places, on the day of the saint, which was the 17th of October.]"
+  pronunciation respelling="Taw′dry" language="en" script="Latn"
+  pronunciation respelling="Taw′dry" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Bought at the festival of St. Audrey." {
+      
+      example sentence="""
+And gird in your waist,
+ For more fineness, with a tawdry lace.
+""" {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Very fine and showy in colors, without taste or elegance; having an excess of showy ornaments without grace; cheap and gaudy; as, a tawdry dress; tawdry feathers; tawdry colors. Tawdry \\Taw\"dry\\, n.; pl. . A necklace of a rural fashion, bought at St. Audrey's fair; hence, a necklace in general. [Obs.] Of which the Naiads and the blue Nereids make Them tawdries for their necks. --Drayton" {
-      cross-reference type="related term" target="Tawdries"
+    
+    sense definition="Very fine and showy in colors, without taste or elegance; having an excess of showy ornaments without grace; cheap and gaudy; as, a tawdry dress; tawdry feathers; tawdry colors." {
+      
+      example sentence="He rails from morning to night at essenced fops and tawdry courtiers." {
+        citation source="Spectator."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A necklace of a rural fashion, bought at St. Audrey’s fair; hence, a necklace in general." {
+      
+      example sentence="""
+Of which the Naiads and the blue Nereids make
+ Them tawdries for their necks.
+""" {
+        citation source="Drayton."
+      }
+    }
+  }
 }

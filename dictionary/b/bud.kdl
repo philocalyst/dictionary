@@ -1,28 +1,38 @@
 dictionary-entry headword="Bud" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. budde; cf. D. bot, G. butze, butz, the core of a fruit, bud, LG. butte in hagebutte, hainbutte, a hip of the dog-rose, or OF. boton, F. bouton, bud, button, OF. boter to bud, push; all akin to E. beat. See {Button}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A small protuberance on the stem or branches of a plant, containing the rudiments of future leaves, flowers, or stems; an undeveloped branch or flower" {
-      label type="domain" value="Botany"
+  
+  etymology "[OE. budde; cf. D. bot, G. butze, butz, the core of a fruit, bud, LG. butte in hagebutte, hainbutte, a hip of the dog-rose, or OF. boton, F. bouton, bud, button, OF. boter to bud, push; all akin to E. beat. See Button.]"
+  pronunciation respelling="(bŭd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small protuberance on the stem or branches of a plant, containing the rudiments of future leaves, flowers, or stems; an undeveloped branch or flower." {
     }
-
-    sense definition="A small protuberance on certain low forms of animals and vegetables which develops into a new organism, either free or attached. See" {
-      label type="domain" value="Biol"
-      cross-reference type="related term" target="Hydra"
+    
+    sense definition="A small protuberance on certain low forms of animals and vegetables which develops into a new organism, either free or attached. See Hydra." {
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Bud moth" {
-    definition "a lepidopterous insect of several species, which destroys the buds of fruit trees; esp"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put forth or produce buds, as a plant; to grow, as a bud does, into a flower or shoot." {
+    }
+    
+    sense definition="To begin to grow, or to issue from a stock in the manner of a bud, as a horn." {
+    }
+    
+    sense definition="To be like a bud in respect to youth and freshness, or growth and promise; as, a budding virgin." {
+    }
   }
-
-  phrase key="Tmetocera ocellana" {
-    definition "and on the apple tree. Bud \\Bud\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To graft, as a plant with another or into another, by inserting a bud from the one into an opening in the bark of the other, in order to raise, upon the budded stock, fruit different from that which it would naturally bear." {
+      
+      example sentence="The apricot and the nectarine may be, and usually are, budded upon the peach; the plum and the peach are budded on each other." {
+        citation source="Farm. Dict."
+      }
+    }
   }
-
-  phrase key="Budding" {
-    definition "To put forth or produce buds, as a plant; to grow, as a bud does, into a flower or shoot"
-  }
-
 }

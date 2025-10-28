@@ -1,40 +1,78 @@
 dictionary-entry headword="Sore" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. sor, sar, AS. s[=a"
-
+  
+  etymology "[F. saure, sore, sor; faucon sor a sore falcon. See Sorrel, noun]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Reddish brown; sorrel." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A young hawk or falcon in the first year." {
+    }
+    
+    sense definition="A young buck in the fourth year. See the Note under Buck." {
+    }
+  }
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Tender to the touch; susceptible of pain from pressure; inflamed; painful; – said of the body or its parts; as, a sore hand." {
+    }
+    
+    sense definition="Fig.: Sensitive; tender; easily pained, grieved, or vexed; very susceptible of irritation." {
+      
+      example sentence="Malice and hatred are very fretting and vexatious, and apt to make our minds sore and uneasy." {
+        citation source="Tillotson."
+      }
+    }
+    
+    sense definition="Severe; afflictive; distressing; as, a sore disease; sore evil or calamity." {
+    }
+    
+    sense definition="Criminal; wrong; evil." {
+      
+      label type="domain" value="Med."
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A place in an animal body where the skin and flesh are ruptured or bruised, so as to be tender or painful; a painful or diseased place, such as an ulcer or a boil. The dogs came and licked his sores. --Luke xvi" {
+    
+    sense definition="A place in an animal body where the skin and flesh are ruptured or bruised, so as to be tender or painful; a painful or diseased place, such as an ulcer or a boil." {
+      
+      example sentence="The dogs came and licked his sores." {
+        citation source="Luke xvi. 21."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="2. Fig.: Grief; affliction; trouble; difficulty. --Chaucer. I see plainly where his sore lies. --Sir W. Scott" {
+    
+    sense definition="Fig.: Grief; affliction; trouble; difficulty." {
+      
+      example sentence="I see plainly where his sore lies." {
+        citation source="Sir W. Scott."
+      }
     }
-
   }
-
-  phrase key="Gold sore" {
-    definition "See under , n. Sore \\Sore\\, a. Reddish brown; sorrel. [R.]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="In a sore manner; with pain; grievously." {
+      
+      example sentence="Thy hand presseth me sore." {
+        citation source="Ps. xxxviii. 2."
+      }
+    }
+    
+    sense definition="Greatly; violently; deeply." {
+      
+      example sentence="[Hannah] prayed unto the Lord and wept sore." {
+        citation source="1 Sam. i. 10."
+      }
+      
+      example sentence="Sore sighed the knight, who this long sermon heard." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Sore falcon" {
-    definition "(Zo[\"o]l.) A young buck in the fourth year. See the Note under . Sore \\Sore\\, adv. [AS. s[=a]re. See , a.]"
-  }
-
-  phrase key="Sorry" {
-    definition "Tender to the touch; susceptible of pain from pressure; inflamed; painful; -- said of the body or its parts; as, a sore hand"
-  }
-
-  phrase key="Sore throat" {
-    definition "inflammation of the throat and tonsils; pharyngitis. See"
-  }
-
-  phrase key="Malignant" {
-    definition "or , . See"
-  }
-
-  phrase key="Angina" {
-    definition "and under"
-  }
-
 }

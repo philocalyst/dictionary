@@ -1,37 +1,38 @@
 dictionary-entry headword="Foreign" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="For\"eign" region="General American"
-
+  
+  etymology "[OE. forein, F. forain, LL. foraneus, fr. L. foras, foris, out of doors, abroad, without; akin to fores doors, and E. door. See Door, and cf. Foreclose, Forfeit, Forest, Forum.]"
+  pronunciation respelling="For′eign" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Foreign , a. [OE. forein, F. forain, LL. foraneus, fr. L. foras, foris, out of doors, abroad, without; akin to fores doors, and E. door. See , and cf" {
-      cross-reference type="related term" target="Door"
-      cross-reference type="related term" target="Foreclose"
+    
+    sense definition="Outside; extraneous; separated; alien; as, a foreign country; a foreign government." {
     }
-
+    
+    sense definition="Not native or belonging to a certain country; born in or belonging to another country, nation, sovereignty, or locality; as, a foreign language; foreign fruits." {
+      
+      example sentence="""
+Hail, foreign wonder!
+ Whom certain these rough shades did never breed.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Remote; distant; strange; not belonging; not connected; not pertaining or pertient; not appropriate; not harmonious; not agreeable; not congenial; – with to or from; as, foreign to the purpose; foreign to one’s nature." {
+      
+      example sentence="This design is not foreign from some people's thoughts." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Held at a distance; excluded; exiled." {
+      
+      example sentence="""
+Kept him a foreign man still; which so grieved him,
+ That he ran mad and died.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Forfeit" {
-    definition "Outside; extraneous; separated; alien; as, a foreign country; a foreign government. --Milton"
-    example "Foreign worlds."
-  }
-
-  phrase key="Foreign attachment" {
-    definition "a process by which the property of a foreign or absent debtor is attached for the satisfaction of a debt due from him to the plaintiff; an attachment of the goods, effects, or credits of a debtor in the hands of a third person; -- called in some States trustee, in others factorizing, and in others garnishee process. --Kent. --Tomlins. --Cowell"
-  }
-
-  phrase key="Foreign bill" {
-    definition "a bill drawn in one country, and payable in another, as distinguished from an inland bill, which is one drawn and payable in the same country. In this latter, as well as in several other points of view, the different States of the United States are foreign to each other. See"
-  }
-
-  phrase key="Exchange" {
-    definition "n., 4. --Kent. --Story"
-  }
-
-  phrase key="Foreign body" {
-    definition "a substance occurring in any part of the body where it does not belong, and usually introduced from without"
-  }
-
-  phrase key="Foreign office" {
-    definition "that department of the government of Great Britain which has charge British interests in foreign countries"
-  }
-
 }

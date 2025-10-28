@@ -1,19 +1,86 @@
 dictionary-entry headword="Scout" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Icel. sk[=u"
-
+  
+  etymology "[Icel. skūta a small craft or cutter.]"
+  pronunciation respelling="(skout)" language="en" script="Latn"
+  pronunciation respelling="(skout)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Scout (skout), n. ta a small craft or cutter.] A swift sailing boat. [Obs.] So we took a scout, very much pleased with the manner and conversation of the passengers. --Pepys. Scout \\Scout\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Scouted"
+    
+    sense definition="A swift sailing boat." {
+      
+      example sentence="So we took a scout, very much pleased with the manner and conversation of the passengers." {
+        citation source="Pepys."
+      }
     }
-
   }
-
-  phrase key="Scouting" {
-    definition "To observe, watch, or look for, as a scout; to follow for the purpose of observation, as a scout. Take more men, And scout him round. --Beau. & Fl"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A projecting rock." {
+    }
   }
-
-  phrase key="Auscultation" {
-    definition "A person sent out to gain and bring in tidings; especially, one employed in war to gain information of the movements and condition of an enemy. Scouts each coast light-armd scour, Each quarter, to descry the distant foe. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To reject with contempt, as something absurd; to treat with ridicule; to flout; as, to scout an idea or an apology." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A person sent out to gain and bring in tidings; especially, one employed in war to gain information of the movements and condition of an enemy." {
+      
+      example sentence="""
+Scouts each coast light-armèd scour,
+ Each quarter, to descry the distant foe.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A college student's or undergraduate's servant; – so called in Oxford, England; at Cambridge called a gyp; and at Dublin, a skip." {
+    }
+    
+    sense definition="A fielder in a game for practice." {
+    }
+    
+    sense definition="The act of scouting or reconnoitering." {
+      
+      example sentence="While the rat is on the scout." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="A boy scout or girl scout (which see, above)." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To observe, watch, or look for, as a scout; to follow for the purpose of observation, as a scout." {
+      
+      example sentence="""
+Take more men,
+ And scout him round.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="To pass over or through, as a scout; to reconnoiter; as, to scout a country." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To go on the business of scouting, or watching the motions of an enemy; to act as a scout." {
+      
+      example sentence="""
+With obscure wing
+ Scout far and wide into the realm of night.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

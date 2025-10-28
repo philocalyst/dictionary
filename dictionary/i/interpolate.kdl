@@ -1,18 +1,29 @@
 dictionary-entry headword="Interpolate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*ter\"po*late" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Interpolate , v. t. [imp. & p. p" {
+  
+  etymology "[L. interpolatus, p. p. of interpolare to form anew, to interpolate, fr. interpolus, interpolis, falsified, vamped up, polished up; inter between + polire to polish. See Polish, transitive verb]"
+  pronunciation respelling="In-ter′po-late" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To renew; to carry on with intermission." {
+      
+      example sentence="Motion . . . partly continued and unintermitted, . . . partly interpolated and interrupted." {
+        citation source="Sir M. Hale."
+      }
     }
-
+    
+    sense definition="To alter or corrupt by the insertion of new or foreign matter; especially, to change, as a book or text, by the insertion of matter that is new, or foreign to the purpose of the author." {
+      
+      example sentence="How strangely Ignatius is mangled and interpolated, you may see by the vast difference of all copies and editions." {
+        citation source="Bp. Barlow."
+      }
+      
+      example sentence="The Athenians were put in possession of Salamis by another law, which was cited by Solon, or, as some think, interpolated by him for that purpose." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To fill up intermediate terms of, as of a series, according to the law of the series; to introduce, as a number or quantity, in a partial series, according to the law of that part of the series; to estimate a value at a point intermediate between points of knwon value. Compare extrapolate." {
+    }
   }
-
-  phrase key="Interpolated" {
-    definition "p. pr. & vb. n. .] [L. interpolatus, p. p. of interpolare to form anew, to interpolate, fr. interpolus, interpolis, falsified, vamped up, polished up; inter between + polire to polish. See"
-  }
-
-  phrase key="Polish" {
-    definition "To renew; to carry on with intermission. Motion . . . partly continued and unintermitted, . . . partly interpolated and interrupted. --Sir M. Hale"
-  }
-
 }

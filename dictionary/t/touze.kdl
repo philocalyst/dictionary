@@ -1,16 +1,23 @@
 dictionary-entry headword="Touze" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Touse" region="General American"
-
-  etymology "imp. & p. p. {Toused}; p. pr. & vb. n. {Tousing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Touse , Touze \\Touze\\, v. t. & i. [OE. tosen [root]64. See , and cf. , . ] To pull; to haul; to tear; to worry. [Prov. Eng.] --Shak. As a bear, whom angry curs have touzed. --Spenser. Touze \\Touze\\, v.t & i. See . [Prov. Eng.]" {
-      cross-reference type="related term" target="tease"
-      cross-reference type="related term" target="Tose"
-      cross-reference type="related term" target="Toze"
-      cross-reference type="related term" target="Touse"
+  
+  etymology "[OE. tosen. √64. See tease, and cf. Tose, Toze.]"
+  pronunciation respelling="(touz)" language="en" script="Latn"
+  pronunciation respelling="(touzd)" language="en" script="Latn"
+  pronunciation respelling="(touz)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pull; to haul; to tear; to worry." {
+      
+      example sentence="As a bear, whom angry curs have touzed." {
+        citation source="Spenser."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="See Touse." {
+    }
+  }
 }

@@ -1,13 +1,34 @@
 dictionary-entry headword="Yelp" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Yelp , n. A sharp, quick cry; a bark. --Chaucer. Yelp \\Yelp\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Yelped"
+  
+  etymology "[OE. yelpen, ȝelpen, to boast, boast noisily, AS. gielpan, gilpan, gylpan; akin to OHG. gelph arrogant: cf. Icel. gjālpa to yelp. Cf. Yap.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To boast." {
+      
+      example sentence="I keep [care] not of armes for to yelpe." {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="To utter a sharp, quick cry, as a hound; to bark shrilly with eagerness, pain, or fear; to yaup." {
+      
+      example sentence="""
+A little herd of England’s timorous deer,
+ Mazed with a yelping kennel of French curs?
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="At the least flourish of a broomstick or ladle, he would fly to the door with a yelping precipitation." {
+        citation source="W. Irving."
+      }
+    }
   }
-
-  phrase key="Yelping" {
-    definition "To boast. [Obs.] I keep [care] not of armes for to yelpe. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sharp, quick cry; a bark." {
+    }
   }
-
 }

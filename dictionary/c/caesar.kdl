@@ -1,12 +1,16 @@
-dictionary-entry headword="Caesar" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="C[ae]\"sar" region="General American"
-
+dictionary-entry headword="caesar" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L.]"
+  pronunciation respelling="(sē′zẽr)" language="en" script="Latn"
+  pronunciation respelling="cæ′sar " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Caesar , n. A Roman emperor, as being the successor of Augustus C[ae]sar. Hence, a kaiser, or emperor of Germany, or any emperor or powerful ruler. See , . Malborough anticipated the day when he would be servilely flattered and courted by C[ae]sar on one side and by Louis the Great on the other. --Macaulay" {
-      cross-reference type="related term" target="Kaiser"
-      cross-reference type="related term" target="Kesar"
+    
+    sense definition="A Roman emperor, as being the successor of Augustus Cæsar. Hence, a kaiser, or emperor of Germany, or any emperor or powerful ruler. See Kaiser, Kesar, Tsar." {
+      
+      example sentence="Marlborough anticipated the day when he would be servilely flattered and courted by Cæsar on one side and by Louis the Great on the other." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
 }

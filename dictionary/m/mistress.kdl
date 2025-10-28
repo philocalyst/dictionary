@@ -1,37 +1,55 @@
 dictionary-entry headword="Mistress" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mis\"tress" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="A woman having power, authority, or ownership; a woman who exercises authority, is chief, etc.; the female head of a family, a school, etc. The late queen's gentlewoman! a knight's daughter! To be her mistress' mistress! --Shak" {
-    }
-
-    sense definition="A woman well skilled in anything, or having the mastery over it. A letter desires all young wives to make themselves mistresses of Wingate's Arithmetic. --Addison" {
-    }
-
-    sense definition="A woman regarded with love and devotion; she who has command over one's heart; a beloved object; a sweetheart. [Poetic] --Clarendon" {
-    }
-
-    sense definition="A woman filling the place, but without the rights, of a wife; a concubine; a loose woman with whom one consorts habitually. --Spectator" {
-    }
-
-    sense definition="A title of courtesy formerly prefixed to the name of a woman, married or unmarried, but now superseded by the contracted forms, Mrs., for a married, and Miss, for an unmarried, woman. Now Mistress Gilpin (careful soul). --Cowper" {
-    }
-
-    sense definition="A married woman; a wife. [Scot.] Several of the neighboring mistresses had assembled to witness the event of this memorable evening. --Sir W. Scott" {
-    }
-
-  }
-
+  
+  etymology "[OE. maistress, OF. maistresse, F. maîtresse, LL. magistrissa, for L. magistra, fem. of magister. See Master, Mister, and cf. Miss a young woman.]"
+  pronunciation respelling="Mis′tress" language="en" script="Latn"
+  pronunciation respelling="Mis′tress" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The old name of the jack at bowls. --Beau. & Fl" {
+    
+    sense definition="A woman having power, authority, or ownership; a woman who exercises authority, is chief, etc.; the female head of a family, a school, etc." {
+      
+      example sentence="""
+The late queen’s gentlewoman! a knight's daughter!
+ To be her mistress' mistress!
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A woman well skilled in anything, or having the mastery over it." {
+      
+      example sentence="A letter desires all young wives to make themselves mistresses of Wingate's Arithmetic." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="A woman regarded with love and devotion; she who has command over one's heart; a beloved object; a sweetheart." {
+    }
+    
+    sense definition="A woman filling the place, but without the rights, of a wife; a woman having an ongoing usually exclusive sexual relationship with a man, who may provide her with financial support in return; a concubine; a loose woman with whom one consorts habitually; as, both his wife and his mistress attended his funeral." {
+    }
+    
+    sense definition="A title of courtesy formerly prefixed to the name of a woman, married or unmarried, but now superseded by the contracted forms, Mrs., for a married, and Miss, for an unmarried, woman." {
+      
+      example sentence="Now Mistress Gilpin (careful soul)." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="A married woman; a wife." {
+      
+      example sentence="Several of the neighboring mistresses had assembled to witness the event of this memorable evening." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="The old name of the jack at bowls." {
+    }
   }
-
-  phrase key="To be one's own mistress" {
-    definition "to be exempt from control by another person"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To wait upon a mistress; to be courting." {
+    }
   }
-
 }

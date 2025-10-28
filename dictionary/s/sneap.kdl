@@ -1,13 +1,27 @@
 dictionary-entry headword="Sneap" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. Icel. sneypa to dishonor, disgrace, chide, but also E. snip, and snub."
-
-  part-of-speech pos="noun" {
-    sense definition="To check; to reprimand; to rebuke; to chide. [Obs.] --Bp. Hall" {
+  
+  etymology "[Cf. Icel. sneypa to dishonor, disgrace, chide, but also E. snip, and snub.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To check; to reprimand; to rebuke; to chide." {
     }
-
-    sense definition="To nip; to blast; to blight. [Obs.] Biron is like an envious, sneaping frost. --Shak. Sneap \\Sneap\\, n. A reprimand; a rebuke. [Obs.] My lord, I will not undergo this sneap without reply. --Shak" {
+    
+    sense definition="To nip; to blast; to blight." {
+      
+      example sentence="Biron is like an envious, sneaping frost." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A reprimand; a rebuke." {
+      
+      example sentence="My lord, I will not undergo this sneap without reply." {
+        citation source="Shak."
+      }
+    }
+  }
 }

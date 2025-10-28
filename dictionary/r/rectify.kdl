@@ -1,23 +1,28 @@
 dictionary-entry headword="Rectify" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rec\"ti*fy" region="General American"
-
-  etymology "imp. & p. p. {Rectified} (-f?d); p. pr. & vb. n. {Rectifying} (-f?`?ng)."
-
-  part-of-speech pos="adjective" {
-    sense definition="To make or set right; to correct from a wrong, erroneous, or false state; to amend; as, to rectify errors, mistakes, or abuses; to rectify the will, the judgment, opinions; to rectify disorders. I meant to rectify my conscience. --Shak. This was an error of opinion which a conflicting opinion would have rectified. --Burke" {
+  
+  etymology "[F. rectifier, LL. rectificare; L. rectus right + -ficare (in comp.) to make. See Right, and -fy.]"
+  pronunciation respelling="(-f?)" language="en" script="Latn"
+  pronunciation respelling="(-f?d)" language="en" script="Latn"
+  pronunciation respelling="(-f?ˊ?ng)" language="en" script="Latn"
+  pronunciation respelling="Rec′ti-fy " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make or set right; to correct from a wrong, erroneous, or false state; to amend; as, to rectify errors, mistakes, or abuses; to rectify the will, the judgment, opinions; to rectify disorders." {
+      
+      example sentence="I meant to rectify my conscience." {
+        citation source="Shak."
+      }
+      
+      example sentence="This was an error of opinion which a conflicting opinion would have rectified." {
+        citation source="Burke."
+      }
     }
-
-    sense definition="To refine or purify by repeated distillation or sublimation, by which the fine parts of a substance are separated from the grosser; as, to rectify spirit of wine" {
-      label type="domain" value="Chemistry"
+    
+    sense definition="To refine or purify by repeated distillation or sublimation, by which the fine parts of a substance are separated from the grosser; as, to rectify spirit of wine." {
     }
-
+    
+    sense definition="To produce ( as factitious gin or brandy) by redistilling low wines or ardent spirits (whisky, rum, etc.), flavoring substances, etc., being added." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To produce ( as factitious gin or brandy) by redistilling low wines or ardent spirits (whisky, rum, etc.), flavoring substances, etc., being added" {
-      label type="domain" value="Com"
-    }
-
-  }
-
 }

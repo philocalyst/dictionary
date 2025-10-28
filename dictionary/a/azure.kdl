@@ -1,16 +1,44 @@
 dictionary-entry headword="Azure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Az\"ure" region="General American"
-
-  etymology "F. & OSp. azur, Sp. azul, through Ar. from Per. l[=a"
-
-  part-of-speech pos="verb" {
-    sense definition="Azure , v. t. To color blue. Azure \\Az\"ure\\ (?; 277), a. jaward, or l[=a]juward, lapis lazuli, a blue color, l[=a]jaward[=i], l[=a]juward[=i], azure, cerulean, the initial l having been dropped, perhaps by the influence of the Ar. azr-aq azure, blue. Cf. G. lasur, lasurstein, azure color, azure stone, and NL. lapis lazuli.] Sky-blue; resembling the clear blue color of the unclouded sky; cerulean; also, cloudless" {
+  
+  etymology "[F. & OSp. azur, Sp. azul, through Ar. from Per. lājaward, or lājuward, lapis lazuli, a blue color, lājawardī, lājuwardī, azure, cerulean, the initial l having been dropped, perhaps by the influence of the Ar. azr-aq azure, blue. Cf. G. lasur, lasurstein, azure color, azure stone, and NL. lapis lazuli.]"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Az′ure " language="en" script="Latn"
+  pronunciation respelling="Az′ure" language="en" script="Latn"
+  pronunciation respelling="Az′ure" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Sky-blue; resembling the clear blue color of the unclouded sky; cerulean; also, cloudless." {
+      
+      label type="domain" value="Min."
     }
-
   }
-
-  phrase key="Azure stone" {
-    definition "The lapis lazuli"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The lapis lazuli." {
+    }
+    
+    sense definition="The clear blue color of the sky; also, a pigment or dye of this color." {
+    }
+    
+    sense definition="The blue vault above; the unclouded sky." {
+      
+      example sentence="""
+Not like those steps
+ On heaven’s azure.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A blue color, represented in engraving by horizontal parallel lines." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To color blue." {
+    }
+  }
 }

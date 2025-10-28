@@ -1,27 +1,49 @@
 dictionary-entry headword="Vomit" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vom\"it" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Vomit , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Vomited"
+  
+  etymology "[Cf. L. vomere, vomitum, and v. freq. vomitare. See Vomit, noun]"
+  pronunciation respelling="Vom′it" language="en" script="Latn"
+  pronunciation respelling="Vom′it" language="en" script="Latn"
+  pronunciation respelling="Vom′it" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To eject the contents of the stomach by the mouth; to puke; to spew." {
     }
-
   }
-
-  phrase key="Vomiting" {
-    definition "To throw up; to eject from the stomach through the mouth; to disgorge; to puke; to spew out; -- often followed by up or out. The fish . . . vomited out Jonah upon the dry land. --Jonah ii"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To throw up; to eject from the stomach through the mouth; to disgorge; to puke; to spew out; – often followed by up or out." {
+      
+      example sentence="The fish . . . vomited out Jonah upon the dry land." {
+        citation source="Jonah ii. 10."
+      }
+    }
+    
+    sense definition="Hence, to eject from any hollow place; to belch forth; to emit; to throw forth; as, volcanoes vomit flame, stones, etc." {
+      
+      example sentence="Like the sons of Vulcan, vomit smoke." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Vomito" {
-    definition "Matter that is vomited; esp., matter ejected from the stomach through the mouth. Like vomit from his yawning entrails poured. --Sandys"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Matter that is vomited; esp., matter ejected from the stomach through the mouth." {
+      
+      example sentence="Like vomit from his yawning entrails poured." {
+        citation source="Sandys."
+      }
+    }
+    
+    sense definition="That which excites vomiting; an emetic." {
+      
+      example sentence="He gives your Hollander a vomit." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Black vomit" {
-    definition "See in the Vocabulary"
-  }
-
-  phrase key="Vomit nut" {
-    definition "nux vomica"
-  }
-
 }

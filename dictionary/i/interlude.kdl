@@ -1,19 +1,24 @@
 dictionary-entry headword="Interlude" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In`ter*lude" region="General American"
-
-  etymology "OE. enterlude, LL. interludium; LL. inter between + ludus play, fr. ludere to play: cf. F. interlude. See {Ludicrous}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A short entertainment exhibited on the stage between the acts of a play, or between the play and the afterpiece, to relieve the tedium of waiting. Dreams are but interludes, which fancy makes When monarch reason sleeps. --Dryden" {
+  
+  etymology "[OE. enterlude, LL. interludium; LL. inter between + ludus play, fr. ludere to play: cf. F. interlude. See Ludicrous.]"
+  pronunciation respelling="Inˊter-lude" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A short entertainment exhibited on the stage between the acts of a play, or between the play and the afterpiece, to relieve the tedium of waiting." {
+      
+      example sentence="""
+Dreams are but interludes, which fancy makes
+ When monarch reason sleeps.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="A form of English drama or play, usually short, merry, and farcical, which succeeded the Moralities or Moral Plays in the transition to the romantic or Elizabethan drama" {
+    
+    sense definition="A form of English drama or play, usually short, merry, and farcical, which succeeded the Moralities or Moral Plays in the transition to the romantic or Elizabethan drama." {
     }
-
-    sense definition="A short piece of instrumental music played between the parts of a song or cantata, or the acts of a drama; especially, in church music, a short passage played by the organist between the stanzas of a hymn, or in German chorals after each line" {
-      label type="domain" value="Music"
+    
+    sense definition="A short piece of instrumental music played between the parts of a song or cantata, or the acts of a drama; especially, in church music, a short passage played by the organist between the stanzas of a hymn, or in German chorals after each line." {
     }
-
   }
-
 }

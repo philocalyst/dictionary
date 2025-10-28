@@ -1,21 +1,17 @@
-dictionary-entry headword="Massive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mass\"ive" region="General American"
-
-  etymology "F. massif."
-
+dictionary-entry headword="massive" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. massif.]"
+  pronunciation respelling="(mȧs′ĭv)" language="en" script="Latn"
+  pronunciation respelling="mass′ive " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Forming, or consisting of, a large mass; compacted; weighty; heavy; massy. --Dr. H. More" {
-      example "Massive armor."
+    
+    sense definition="Forming, or consisting of, a large mass; compacted; weighty; heavy; massy." {
     }
-
-    sense definition="In mass; not necessarily without a crystalline structure, but having no regular form; as, a mineral occurs massive" {
-      label type="domain" value="Min"
+    
+    sense definition="In mass; not necessarily without a crystalline structure, but having no regular form; as, a mineral occurs massive." {
+      
+      label type="domain" value="Geol."
     }
-
   }
-
-  phrase key="Massive rock" {
-    definition "a compact crystalline rock not distinctly schistone, as granite; also, with some authors, an eruptive rock"
-  }
-
 }

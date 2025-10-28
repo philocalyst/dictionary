@@ -1,58 +1,74 @@
 dictionary-entry headword="Spoon" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Colloq."
-
-  part-of-speech pos="adjective" {
-    sense definition="To fish with a spoon bait" {
+  
+  etymology "[OE. spon, AS. spōn, a chip; akin to D. spaan, G. span, Dan. spaan, Sw. spån, Icel. spánn, spónn, a chip, a spoon. √170. Cf. Span-new.]"
+  pronunciation respelling="(spoo͞n)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="See Spoom." {
+      
+      example sentence="We might have spooned before the wind as well as they." {
+        citation source="Pepys."
+      }
     }
-
-    sense definition="In croquet, golf, etc., to spoon a ball. Spoon \\Spoon\\, n. A wooden club with a lofted face. --Encyc. of Sport. Spoon \\Spoon\\, v. t" {
-      label type="domain" value="Golf"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An implement consisting of a small bowl (usually a shallow oval) with a handle, used especially in preparing or eating food." {
+      
+      example sentence="""
+“Therefore behoveth him a full long spoon
+ That shall eat with a fiend,” thus heard I say.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="He must have a long spoon that must eat with the devil." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To catch by fishing with a spoon bait. He had with him all the tackle necessary for spooning pike. --Mrs. Humphry Ward" {
+    
+    sense definition="Anything which resembles a spoon in shape; esp. (Fishing), a spoon bait." {
+    }
+    
+    sense definition="Fig.: A simpleton; a spooney." {
+    }
+    
+    sense definition="A wooden club with a lofted face." {
+      
       label type="domain" value="Fishing"
     }
-
-    sense definition="In croquet, golf, etc., to push or shove (a ball) with a lifting motion, instead of striking with an audible knock. Spoon \\Spoon\\, v. t. To take up in, or as in, a spoon. Spoon \\Spoon\\, v. i. To act with demonstrative or foolish fondness, as one in love. Spoon \\Spoon\\ (sp[=oo]n), v. i. See . [Obs.] We might have spooned before the wind as well as they. --Pepys. Spoon \\Spoon\\, n. [OE. spon, AS. sp[=o]n, a chip; akin to D. spaan, G. span, Dan. spaan, Sw. sp[*a]n, Icel. sp['a]nn, sp['o]nn, a chip, a spoon. [root]170. Cf. .]" {
-      cross-reference type="related term" target="Spoom"
-      cross-reference type="related term" target="Span-new"
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To take up in, or as in, a spoon." {
     }
-
-    sense definition="An implement consisting of a small bowl (usually a shallow oval) with a handle, used especially in preparing or eating food. thus heard I say. --Chaucer. He must have a long spoon that must eat with the devil. --Shak" {
-      example "Therefore behoveth him a full long spoon That shall eat with a fiend,"
+    
+    sense definition="To catch by fishing with a spoon bait." {
+      
+      example sentence="He had with him all the tackle necessary for spooning pike." {
+        citation source="Mrs. Humphry Ward."
+      }
     }
-
-    sense definition="Anything which resembles a spoon in shape; esp. , a spoon bait" {
-      label type="domain" value="Fishing"
+    
+    sense definition="In croquet, golf, etc., to push or shove (a ball) with a lifting motion, instead of striking with an audible knock." {
     }
-
-    sense definition="Fig.: A simpleton; a spooney. [Slang] --Hood" {
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To act with demonstrative or foolish fondness, as one in love." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Spoom , v. i. To be driven steadily and swiftly, as before a strong wind; to be driven before the wind without any sail, or with only a part of the sails spread; to scud under bare poles. [Written also .] When virtue spooms before a prosperous gale, My heaving wishes help to fill the sail. --Dryden" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="spoon"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To fish with a spoon bait." {
     }
-
+    
+    sense definition="In croquet, golf, etc., to spoon a ball." {
+    }
   }
-
-  phrase key="Spoon bait" {
-    definition "a lure used in trolling, consisting of a glistening metallic plate shaped like the bowl of a spoon with a fishhook attached"
-  }
-
-  phrase key="Spoon bit" {
-    definition "a bit for boring, hollowed or furrowed along one side"
-  }
-
-  phrase key="Spoon net" {
-    definition "a net for landing fish"
-  }
-
-  phrase key="Spoon oar" {
-    definition "see under"
-  }
-
 }

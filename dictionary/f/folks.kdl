@@ -1,28 +1,29 @@
 dictionary-entry headword="Folks" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Folk" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="In Anglo-Saxon times, the people of a group of townships or villages; a community; a tribe. [Obs.] The organization of each folk, as such, sprang mainly from war. --J. R. Green" {
-      label type="domain" value="Eng. Hist"
+  
+  etymology "[AS. folc; akin to D. volk, OS. & OHG. folk, G. volk, Icel. fōlk, Sw. & Dan. folk, Lith. pulkas crowd, and perh. to E. follow.]"
+  pronunciation respelling="(fōk)" language="en" script="Latn"
+  pronunciation respelling="(fōks)" language="en" script="Latn"
+  
+  part-of-speech pos="collective or plural noun" {
+    
+    sense definition="In Anglo-Saxon times, the people of a group of townships or villages; a community; a tribe." {
+      
+      example sentence="The organization of each folk, as such, sprang mainly from war." {
+        citation source="J. R. Green."
+      }
     }
-
-    sense definition="People in general, or a separate class of people; -- generally used in the plural form, and often with a qualifying adjective; as, the old folks; poor folks. [Colloq.] In winter's tedious nights, sit by the fire With good old folks, and let them tell thee tales. --Shak" {
+    
+    sense definition="People in general, or a separate class of people; – generally used in the plural form, and often with a qualifying adjective; as, the old folks; poor folks." {
+      
+      example sentence="""
+In winter’s tedious nights, sit by the fire
+ With good old folks, and let them tell thee tales.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="The persons of one's own family; as, our folks are all well. [Colloq. New Eng.] --Bartlett" {
+    
+    sense definition="The persons of one's own family; as, our folks are all well." {
     }
-
   }
-
-  phrase key="Folk song" {
-    definition "one of a class of songs long popular with the common people"
-  }
-
-  phrase key="Folk speech" {
-    definition "the speech of the common people, as distinguished from that of the educated class"
-  }
-
 }

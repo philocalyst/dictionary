@@ -1,32 +1,75 @@
 dictionary-entry headword="Hail" language="en" script="Latn" is-multiword-expression=false {
-  etymology "See {Hail}, v. t."
-
-  part-of-speech pos="interjection" {
-    sense definition="Hail , interj. An exclamation of respectful or reverent salutation, or, occasionally, of familiar greeting. --Shak" {
-      example "Hail, brave friend."
+  
+  etymology "[OE. hail, haȝel, AS. hægel, hagol; akin to D., G., Dan., & Sw. hagel; Icel. hagl; cf. Gr. κάχληξ pebble.]"
+  pronunciation respelling="(hāl)" language="en" script="Latn"
+  pronunciation respelling="(hāld)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Small roundish masses of ice precipitated from the clouds, where they are formed by the congelation of vapor. The separate masses or grains are called hailstones." {
+      
+      example sentence="""
+Thunder mixed with hail,
+ Hail mixed with fire, must rend the Egyptian sky.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pour down particles of ice, or frozen vapors." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pour forcibly down, as hail." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="Hale (hl), a. [Written also .] [OE. heil, Icel. heill; akin to E. whole. See .] Sound; entire; healthy; robust; not impaired; as, a hale body. Last year we thought him strong and hale. --Swift" {
-      cross-reference type="related term" target="hail"
-      cross-reference type="related term" target="Whole"
+    
+    sense definition="Healthy. See Hale (the preferable spelling)." {
     }
-
   }
-
-  phrase key="All hail" {
-    definition "See in the Vocabulary"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To call loudly to, or after; to accost; to salute; to address." {
+    }
+    
+    sense definition="To name; to designate; to call." {
+      
+      example sentence="And such a son as all men hailed me happy." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Hail Mary" {
-    definition "a form of prayer made use of in the Roman Catholic Church in invocation of the Virgin. See . Hail \\Hail\\, n. A wish of health; a salutation; a loud call. --M. Arnold. The angel hail bestowed. --Milton. Hail \\Hail\\ (hl), n. [OE. hail, ha[yogh]el, AS. h[ae]gel; akin to D., G., Dan., & Sw. hagel; Icel. hagl; cf. Gr. ka`chlhx pebble.] Small roundish masses of ice precipitated from the clouds, where they are formed by the congelation of vapor. The separate masses or grains are called hailstones. Thunder mixed with hail, Hail mixed with fire, must rend the Egyptian sky. --Milton. Hail \\Hail\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-    example "Their puissant hail."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To declare, by hailing, the port from which a vessel sails or where she is registered; hence, to sail; to come; – used with from; as, the steamer hails from New York." {
+    }
+    
+    sense definition="To report as one’s home or the place from whence one comes; to come; – with from." {
+    }
   }
-
-  phrase key="Halting" {
-    definition "To call loudly to, or after; to accost; to salute; to address"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="An exclamation of respectful or reverent salutation, or, occasionally, of familiar greeting." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wish of health; a salutation; a loud call." {
+      
+      example sentence="The angel hail bestowed." {
+        citation source="Milton."
+      }
+    }
+  }
 }

@@ -1,34 +1,88 @@
 dictionary-entry headword="Power" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pow\"er" region="General American"
-
+  
+  etymology "[OE. pouer, poer, OF. poeir, pooir, F. pouvoir, n. & v., fr. LL. potere, for L. posse, potesse, to be able, to have power. See Possible, Potent, and cf. Posse comitatus.]"
+  pronunciation respelling="Pow′er" language="en" script="Latn"
+  pronunciation respelling="Pow′er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Power , n. Same as , the fish. Power \\Pow\"er\\, n. [OE. pouer, poer, OF. poeir, pooir, F. pouvoir, n. & v., fr. LL. potere, for L. posse, potesse, to be able, to have power. See , , and cf" {
-      label type="domain" value="Zol"
-      cross-reference type="related term" target="Poor"
-      cross-reference type="related term" target="Possible"
-      cross-reference type="related term" target="Potent"
+    
+    sense definition="Same as Poor, the fish." {
     }
-
-    sense definition="The act of accumulating, the state of being accumulated, or that which is accumulated; as, an accumulation of earth, of sand, of evils, of wealth, of honors" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Ability to act, regarded as latent or inherent; the faculty of doing or performing something; capacity for action or performance; capability of producing an effect, whether physical or moral: potency; might; as, a man of great power; the power of capillary attraction; money gives power." {
     }
-
-    sense definition="The concurrence of several titles to the same proof" {
-      label type="domain" value="Law"
+    
+    sense definition="Ability, regarded as put forth or exerted; strength, force, or energy in action; as, the power of steam in moving an engine; the power of truth, or of argument, in producing conviction; the power of enthusiasm." {
     }
-
+    
+    sense definition="Capacity of undergoing or suffering; fitness to be acted upon; susceptibility; – called also passive power; as, great power of endurance." {
+      
+      example sentence="Power, then, is active and passive; faculty is active power or capacity; capacity is passive power." {
+        citation source="Sir W. Hamilton."
+      }
+    }
+    
+    sense definition="The exercise of a faculty; the employment of strength; the exercise of any kind of control; influence; dominion; sway; command; government." {
+      
+      example sentence="Power is no blessing in itself but when it is employed to protect the innocent." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="The agent exercising an ability to act; an individual invested with authority; an institution, or government, which exercises control; as, the great powers of Europe; hence, often, a superhuman agent; a spirit; a divinity." {
+      
+      example sentence="And the powers of the heavens shall be shaken." {
+        citation source="Matt. xxiv. 29."
+      }
+    }
+    
+    sense definition="A military or naval force; an army or navy; a great host." {
+      
+      example sentence="""
+Never such a power . . . 
+ Was levied in the body of a land.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A large quantity; a great number; as, a power o� good things." {
+    }
+    
+    sense definition="The rate at which mechanical energy is exerted or mechanical work performed, as by an engine or other machine, or an animal, working continuously; as, an engine of twenty horse power." {
+    }
+    
+    sense definition="A mechanical agent; that from which useful mechanical energy is derived; as, water power; steam power; hand power, etc." {
+    }
+    
+    sense definition="Applied force; force producing motion or pressure; as, the power applied at one and of a lever to lift a weight at the other end." {
+    }
+    
+    sense definition="A machine acted upon by an animal, and serving as a motor to drive other machinery; as, a dog power." {
+    }
+    
+    sense definition="The product arising from the multiplication of a number into itself; as, a square is the second power, and a cube is third power, of a number." {
+    }
+    
+    sense definition="Mental or moral ability to act; one of the faculties which are possessed by the mind or soul; as, the power of thinking, reasoning, judging, willing, fearing, hoping, etc." {
+      
+      example sentence="The guiltiness of my mind, the sudden surprise of my powers, drove the grossness . . . into a received belief." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The degree to which a lens, mirror, or any optical instrument, magnifies; in the telescope, and usually in the microscope, the number of times it multiplies, or augments, the apparent diameter of an object; sometimes, in microscopes, the number of times it multiplies the apparent surface." {
+    }
+    
+    sense definition="An authority enabling a person to dispose of an interest vested either in himself or in another person; ownership by appointment." {
+    }
+    
+    sense definition="Hence, vested authority to act in a given case; as, the business was referred to a committee with power." {
+      
+      label type="domain" value="Geom."
+    }
   }
-
-  phrase key="Posse comitatus" {
-    definition "Ability to act, regarded as latent or inherent; the faculty of doing or performing something; capacity for action or performance; capability of producing an effect, whether physical or moral: potency; might; as, a man of great power; the power of capillary attraction; money gives power. --Milton"
-    example "One next himself in power, and next in crime."
-  }
-
-  phrase key="Accumulation of energy" {
-    definition "or , the storing of energy by means of weights lifted or masses put in motion; electricity stored"
-  }
-
-  phrase key="An accumulation of degrees" {
-    definition "the taking of several together, or at smaller intervals than usual or than is allowed by the rules"
-  }
-
 }

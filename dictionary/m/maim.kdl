@@ -1,17 +1,44 @@
 dictionary-entry headword="Maim" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Maim , v. t. [imp. & p. p. ;p. pr. & vb. n" {
-      cross-reference type="related term" target="Maimed"
+  
+  etymology "[OE. maimen, OF. mahaignier, mehaignier, meshaignier, cf. It. magagnare, LL. mahemiare, mahennare; perh. of Celtic origin; cf. Armor. mac’haña to mutilate, māc'ha to crowd, press; or cf. OHG. mangōn to lack, perh. akin to E. mangle to lacerate. Cf. Mayhem.]"
+  pronunciation respelling="(mām)" language="en" script="Latn"
+  pronunciation respelling="(māmd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To deprive of the use of a limb, so as to render a person in fighting less able either to defend himself or to annoy his adversary." {
+      
+      example sentence="By the ancient law of England he that maimed any man whereby he lost any part of his body, was sentenced to lose the like part." {
+        citation source="Blackstone."
+      }
     }
-
+    
+    sense definition="To mutilate; to cripple; to injure; to disable; to impair." {
+      
+      example sentence="My late maimed limbs lack wonted might." {
+        citation source="Spenser."
+      }
+      
+      example sentence="You maimed the jurisdiction of all bishops." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Maiming" {
-    definition "To deprive of the use of a limb, so as to render a person on fighting less able either to defend himself or to annoy his adversary. By the ancient law of England he that maimed any man whereby he lost any part of his body, was sentenced to lose the like part. --Blackstone"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="The privation of the use of a limb or member of the body, by which one is rendered less able to defend himself or to annoy his adversary." {
+    }
+    
+    sense definition="The privation of any necessary part; a crippling; mutilation; injury; deprivation of something essential. See Mayhem." {
+      
+      example sentence="Surely there is more cause to fear lest the want there of be a maim than the use of it a blemish." {
+        citation source="Hooker."
+      }
+      
+      example sentence="A noble author esteems it to be a maim in history that the acts of Parliament should not be recited." {
+        citation source="Hayward."
+      }
+    }
   }
-
-  phrase key="mayhem" {
-    definition "The privation of the use of a limb or member of the body, by which one is rendered less able to defend himself or to annoy his adversary"
-  }
-
 }

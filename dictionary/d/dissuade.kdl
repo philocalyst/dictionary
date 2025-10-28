@@ -1,16 +1,29 @@
 dictionary-entry headword="Dissuade" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*suade\"" region="General American"
-
-  etymology "imp. & p. p. {Dissuaded}; p. pr. & vb. n. {Dissuading}."
-
-  part-of-speech pos="verb" {
-    sense definition="Dissuade , v. t. [L. dissuadere, dissuasum; dis- + suadere to advise, persuade: cf. F. dissuader. See" {
+  
+  etymology "[L. dissuadere, dissuasum; dis- + suadere to advise, persuade: cf. F. dissuader. See Suasion.]"
+  pronunciation respelling="Dis-suade′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To advise or exhort against; to try to persuade (one from a course)." {
+      
+      example sentence="Mr. Burchell, on the contrary, dissuaded her with great ardor: and I stood neuter." {
+        citation source="Goldsmith."
+      }
+      
+      example sentence="""
+War, therefore, open or concealed, alike
+ My voice dissuades.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To divert by persuasion; to turn from a purpose by reasons or motives; – with from; as, I could not dissuade him from his purpose." {
+      
+      example sentence="I have tried what is possible to dissuade him." {
+        citation source="Mad. D’ Arblay."
+      }
+    }
   }
-
-  phrase key="Suasion" {
-    definition "To advise or exhort against; to try to persuade (one from a course). Mr. Burchell, on the contrary, dissuaded her with great ardor: and I stood neuter. --Goldsmith. War, therefore, open or concealed, alike My voice dissuades. --Milton"
-  }
-
 }

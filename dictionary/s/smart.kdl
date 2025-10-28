@@ -1,38 +1,97 @@
 dictionary-entry headword="Smart" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Smarter}; superl. {Smartest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Causing a smart; pungent; pricking; as, a smart stroke or taste. How smart lash that speech doth give my conscience. --Shak" {
+  
+  etymology "[OE. smarten, AS. smeortan; akin to D. smarten, smerten, G. schmerzen, OHG. smerzan, Dan. smerte, Sw. smärta, D. smart, smert, a pain, G. schmerz, OHG. smerzo, and probably to L. mordere to bite; cf. Gr. σμερδνός, σμερδαλέος, terrible, fearful, Skr. mṛd to rub, crush. Cf. Morsel.]"
+  pronunciation respelling="(smärt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To feel a lively, pungent local pain; – said of some part of the body as the seat of irritation; as, my finger smarts; these wounds smart." {
     }
-
-    sense definition="Marked by acuteness or shrewdness; quick in suggestion or reply; vivacious; witty; as, a smart reply; a smart saying. Who, for the poor renown of being smart Would leave a sting within a brother's heart? --Young. A sentence or two, . . . which I thought very smart. --Addison" {
+    
+    sense definition="To feel a pungent pain of mind; to feel sharp pain or grief; to suffer; to feel the sting of evil; as, the team is still smarting from its loss of the championship." {
+      
+      example sentence="No creature smarts so little as a fool." {
+        citation source="Pope."
+      }
+      
+      example sentence="He that is surety for a stranger shall smart for it." {
+        citation source="Prov. xi. 15."
+      }
     }
-
-    sense definition="Pretentious; showy; spruce; as, a smart gown. Smart \\Smart\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Smarted"
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Keen; severe; poignant; as, smart pain" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause a smart in." {
     }
-
-    sense definition="Vigorous; sharp; severe. --Clarendon" {
-      example "Smart skirmishes, in which many fell."
-    }
-
-    sense definition="Accomplishing, or able to accomplish, results quickly; active; sharp; clever. [Colloq.]" {
-    }
-
-    sense definition="Efficient; vigorous; brilliant. --Dryden" {
-      example "The stars shine smarter."
-    }
-
   }
-
-  phrase key="Smarting" {
-    definition "To feel a lively, pungent local pain; -- said of some part of the body as the seat of irritation; as, my finger smarts; these wounds smart. --Chaucer. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Quick, pungent, lively pain; a pricking local pain, as the pain from puncture by nettles." {
+    }
+    
+    sense definition="Severe, pungent pain of mind; pungent grief; as, the smart of affliction." {
+      
+      example sentence="To stand 'twixt us and our deserved smart." {
+        citation source="Milton."
+      }
+      
+      example sentence="Counsel mitigates the greatest smart." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="A fellow who affects smartness, briskness, and vivacity; a dandy." {
+    }
+    
+    sense definition="Smart money (see below)." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Causing a smart; pungent; pricking; as, a smart stroke or taste." {
+      
+      example sentence="How smart lash that speech doth give my conscience." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Keen; severe; poignant; as, smart pain." {
+    }
+    
+    sense definition="Vigorous; sharp; severe." {
+    }
+    
+    sense definition="Accomplishing, or able to accomplish, results quickly; active; sharp; clever." {
+    }
+    
+    sense definition="Efficient; vigorous; brilliant." {
+    }
+    
+    sense definition="Marked by acuteness or shrewdness; quick in suggestion or reply; vivacious; witty; as, a smart reply; a smart saying." {
+      
+      example sentence="""
+Who, for the poor renown of being smart
+ Would leave a sting within a brother's heart?
+""" {
+        citation source="Young."
+      }
+      
+      example sentence="A sentence or two, . . . which I thought very smart." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="Pretentious; showy; spruce; as, a smart gown." {
+    }
+    
+    sense definition="Brisk; fresh; as, a smart breeze." {
+      
+      label type="domain" value="Mil."
+      
+      label type="domain" value="Law"
+    }
+  }
 }

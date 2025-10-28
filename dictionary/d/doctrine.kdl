@@ -1,23 +1,32 @@
-dictionary-entry headword="Doctrine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Doc\"trine" region="General American"
-
-  etymology "F. doctrine, L. doctrina, fr. doctor. See {Doctor}."
-
+dictionary-entry headword="doctrine" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. doctrine, L. doctrina, fr. doctor. See Doctor.]"
+  pronunciation respelling="(dŏk′trĭn)" language="en" script="Latn"
+  pronunciation respelling="doc′trine " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Teaching; instruction. He taught them many things by parables, and said unto them in his doctrine, Hearken. -- Mark iv. 2" {
+    
+    sense definition="Teaching; instruction." {
+      
+      example sentence="He taught them many things by parables, and said unto them in his doctrine, Hearken." {
+        citation source="Mark iv. 2."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which is taught; what is held, put forth as true, and supported by a teacher, a school, or a sect; a principle or position, or the body of principles, in any branch of knowledge; any tenet or dogma; a principle of faith; as, the doctrine of atoms; the doctrine of chances. --I. Watts. Articles of faith and doctrine. -- Hooker" {
-      example "The doctrine of gravitation."
+    
+    sense definition="That which is taught; what is held, put forth as true, and supported by a teacher, a school, or a sect; a principle or position, or the body of principles, in any branch of knowledge; any tenet or dogma; a principle of faith; as, the doctrine of atoms; the doctrine of chances." {
+      
+      example sentence="Articles of faith and doctrine." {
+        citation source="Hooker."
+      }
+      
+      example sentence="""
+Unpracticed he to fawn or seek for power
+ By doctrines fashioned to the varying hour.
+""" {
+        citation source="Goldsmith."
+      }
+      
+      label type="domain" value="Politics"
     }
-
   }
-
-  phrase key="The Monroe doctrine" {
-    definition "a policy enunciated by President Monroe (Message, Dec. 2, 1823), the essential feature of which is that the United States will regard as an unfriendly act any attempt on the part of European powers to extend their systems on this continent, or any interference to oppress, or in any manner control the destiny of, governments whose independence had been acknowledged by the United States. Syn: Precept; tenet; principle; maxim; dogma. Usage: -- , . Doctrine denotes whatever is recommended as a speculative truth to the belief of others. Precept is a rule down to be obeyed. Doctrine supposes a teacher; precept supposes a superior, with a right to command. The doctrines of the Bible; the precepts of our holy religion. Unpracticed he to fawn or seek for power By doctrines fashioned to the varying hour. -- Goldsmith"
-  }
-
 }

@@ -1,29 +1,70 @@
 dictionary-entry headword="Ignorant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ig\"no*rant" region="General American"
-
-  etymology "F., fr. L. ignorans, -antis, p. pr. of ignorare to be ignorant. See {Ignore}."
-
+  
+  etymology "[F., fr. L. ignorans, -antis, p. pr. of ignorare to be ignorant. See Ignore.]"
+  pronunciation respelling="Ig′no-rant" language="en" script="Latn"
+  pronunciation respelling="Ig′no-rant" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Destitute of knowledge; uninstructed or uninformed; untaught; unenlightened." {
+      
+      example sentence="He that doth not know those things which are of use for him to know, is but an ignorant man, whatever he may know besides." {
+        citation source="Tillotson."
+      }
+    }
+    
+    sense definition="Unacquainted with; unconscious or unaware; – used with of." {
+      
+      example sentence="Ignorant of guilt, I fear not shame." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Unknown; undiscovered." {
+      
+      example sentence="Ignorant concealment." {
+        citation source="Shak."
+      }
+      
+      example sentence="Alas, what ignorant sin have I committed?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Resulting from ignorance; foolish; silly." {
+      
+      example sentence="""
+His shipping,
+ Poor ignorant baubles! – on our terrible seas,
+ Like eggshells moved.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+In such business
+ Action is eloquence, and the eyes of the ignorant
+ More learned than the ears.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="In the first ages of Christianity, not only the learned and the wise, but the ignorant and illiterate, embraced torments and death." {
+        citation source="Tillotson."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Destitute of knowledge; uninstructed or uninformed; untaught; unenlightened. He that doth not know those things which are of use for him to know, is but an ignorant man, whatever he may know besides. --Tillotson" {
+    
+    sense definition="A person untaught or uninformed; one unlettered or unskilled; an ignoramous." {
+      
+      example sentence="""
+Did I for this take pains to teach
+ Our zealous ignorants to preach?
+""" {
+        citation source="Denham."
+      }
     }
-
-    sense definition="Resulting from ignorance; foolish; silly. His shipping, Poor ignorant baubles! -- on our terrible seas, Like eggshells moved. --Shak. Syn: Uninstructed; untaught; unenlightened; uninformed; unlearned; unlettered; illiterate. --" {
-      cross-reference type="related term" target="Ignorant"
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Unacquainted with; unconscious or unaware; -- used with of. Ignorant of guilt, I fear not shame. --Dryden" {
-    }
-
-    sense definition="Unknown; undiscovered. [Obs.] Ignorant concealment. --Shak. Alas, what ignorant sin have I committed? --Shak" {
-    }
-
-  }
-
-  phrase key="Illiterate" {
-    definition "Ignorant denotes want of knowledge, either as to single subject or information in general; illiterate refers to an ignorance of letters, or of knowledge acquired by reading and study. In the Middle Ages, a great proportion of the higher classes were illiterate, and yet were far from being ignorant, especially in regard to war and other active pursuits. In such business Action is eloquence, and the eyes of the ignorant More learned than the ears. --Shak. In the first ages of Christianity, not only the learned and the wise, but the ignorant and illiterate, embraced torments and death. --Tillotson. Ignorant \\Ig\"no*rant\\, n. A person untaught or uninformed; one unlettered or unskilled; an ignoramous. Did I for this take pains to teach Our zealous ignorants to preach? --Denham"
-  }
-
 }

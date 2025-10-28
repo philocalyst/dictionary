@@ -1,40 +1,111 @@
 dictionary-entry headword="Hit" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Hit , pron. It. --Chaucer. Hit \\Hit\\, 3d pers. sing. pres. of , contracted from hideth. [Obs.] --Chaucer. Hit \\Hit\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Hide"
-      cross-reference type="related term" target="Hit"
+  
+  etymology "[OE. hitten, hutten, of Scand. origin; cf. Dan. hitte to hit, find, Sw. & Icel. hitta.]"
+  
+  part-of-speech pos="pronoun" {
+    
+    sense definition="It." {
     }
-
   }
-
-  phrase key="Hitting" {
-    definition "To reach with a stroke or blow; to strike or touch, usually with force; especially, to reach or touch (an object aimed at). I think you have hit the mark. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To reach with a stroke or blow; to strike or touch, usually with force; especially, to reach or touch (an object aimed at)." {
+      
+      example sentence="I think you have hit the mark." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To reach or attain exactly; to meet according to the occasion; to perform successfully; to attain to; to accord with; to be conformable to; to suit." {
+      
+      example sentence="Birds learning tunes, and their endeavors to hit the notes right." {
+        citation source="Locke."
+      }
+      
+      example sentence="There you hit him; . . . that argument never fails with him." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Whose saintly visage is too bright
+ To hit the sense of human sight.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="He scarcely hit my humor." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To guess; to light upon or discover." {
+    }
+    
+    sense definition="To take up, or replace by a piece belonging to the opposing player; – said of a single unprotected piece on a point." {
+    }
   }
-
-  phrase key="To hit off" {
-    definition "to describe with quick characteristic strokes; as, to hit off a speaker. --Sir W. Temple"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To meet or come in contact; to strike; to clash; – followed by against or on." {
+      
+      example sentence="If bodies be extension alone, how can they move and hit one against another?" {
+        citation source="Locke."
+      }
+      
+      example sentence="Corpuscles, meeting with or hitting on those bodies, become conjoined with them." {
+        citation source="Woodward."
+      }
+    }
+    
+    sense definition="To meet or reach what was aimed at or desired; to succeed, – often with implied chance, or luck." {
+      
+      example sentence="""
+And oft it hits
+ Where hope is coldest and despair most fits.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="And millions miss for one that hits." {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="To hit out" {
-    definition "to perform by good luck. --Spenser. Hit \\Hit\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A striking against; the collision of one body against another; the stroke that touches anything." {
+      
+      example sentence="""
+So he the famed Cilician fencer praised,
+ And, at each hit, with wonder seems amazed.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A stroke of success in an enterprise, as by a fortunate chance; as, he made a hit;" {
+    }
+    
+    sense definition="A performance, as a musical recording, movie, or play, which achieved great popularity or acclaim; also used of books or objects of commerce which become big sellers; as, the new notebook computer was a big hit with business travellers." {
+      
+      example sentence="""
+What late he called a blessing, now was wit,
+ And God’s good providence, a lucky hit.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A peculiarly apt expression or turn of thought; a phrase which hits the mark; as, a happy hit." {
+    }
+    
+    sense definition="A game won at backgammon after the adversary has removed some of his men. It counts less than a gammon." {
+    }
+    
+    sense definition="A striking of the ball; as, a safe hit; a foul hit; – sometimes used specifically for a base hit." {
+    }
   }
-
-  phrase key="Hitting" {
-    definition "To reach with a stroke or blow; to strike or touch, usually with force; especially, to reach or touch (an object aimed at). I think you have hit the mark. --Shak"
-  }
-
-  phrase key="To hit off" {
-    definition "to describe with quick characteristic strokes; as, to hit off a speaker. --Sir W. Temple"
-  }
-
-  phrase key="To hit out" {
-    definition "To meet or come in contact; to strike; to clash; -- followed by against or on. If bodies be extension alone, how can they move and hit one against another? --Locke. Corpuscles, meeting with or hitting on those bodies, become conjoined with them. --Woodward"
-  }
-
-  phrase key="To hit on" {
-    definition "A striking against; the collision of one body against another; the stroke that touches anything. So he the famed Cilician fencer praised, And, at each hit, with wonder seems amazed. --Dryden"
-  }
-
 }

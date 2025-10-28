@@ -1,32 +1,58 @@
 dictionary-entry headword="Damask" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dam\"ask" region="General American"
-
+  
+  etymology "[From the city Damascus, L. Damascus, Gr. Δαμασκός, Heb. Dammesq, Ar. Daemeshq; cf. Heb. d’meseq damask; cf. It. damasco, Sp. damasco, F. damas. Cf. Damascene, Damassé.]"
+  pronunciation respelling="(dăm′ask)" language="en" script="Latn"
+  pronunciation respelling="Dam′ask " language="en" script="Latn"
+  pronunciation respelling="Dam′ask" language="en" script="Latn"
+  pronunciation respelling="Dam′ask" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Damask (dm\"ask), n. [From the city Damascus, L. Damascus, Gr. Damasko`s, Heb. Dammesq, Ar. Daemeshq; cf. Heb. d'meseq damask; cf. It. damasco, Sp. damasco, F. damas. Cf" {
+    
+    sense definition="Damask silk; silk woven with an elaborate pattern of flowers and the like." {
     }
-
+    
+    sense definition="Linen so woven that a pattern in produced by the different directions of the thread, without contrast of color." {
+    }
+    
+    sense definition="A heavy woolen or worsted stuff with a pattern woven in the same way as the linen damask; – made for furniture covering and hangings." {
+    }
+    
+    sense definition="Damask or Damascus steel; also, the peculiar markings or “water” of such steel." {
+    }
+    
+    sense definition="A deep pink or rose color." {
+    }
   }
-
-  phrase key="Damascene" {
-    definition "Damask silk; silk woven with an elaborate pattern of flowers and the like. --W. Irving"
-    example "A bed of ancient damask."
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Pertaining to, or originating at, the city of Damascus; resembling the products or manufactures of Damascus." {
+    }
+    
+    sense definition="Having the color of the damask rose." {
+      
+      example sentence="""
+But let concealment, like a worm i' the bud,
+ Feed on her damask cheek.
+""" {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Damask color" {
-    definition "a deep rose-color like that of the damask rose"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To decorate in a way peculiar to Damascus or attributed to Damascus; particularly: (a) with flowers and rich designs, as silk; (b) with inlaid lines of gold, etc., or with a peculiar marking or “water,” as metal. See Damaskeen." {
+      
+      example sentence="Mingled metal damasked o'er with gold." {
+        citation source="Dryden."
+      }
+      
+      example sentence="On the soft, downy bank, damasked with flowers." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Damask plum" {
-    definition "a small dark-colored plum, generally called damson"
-  }
-
-  phrase key="Damask rose" {
-    definition "a large, pink, hardy, and very fragrant variety of rose () from Damascus. --Bacon"
-    example "Damask roses have not been known in England above one hundred years."
-  }
-
-  phrase key="Damask steel" {
-    definition "or , steel of the kind originally made at Damascus, famous for its hardness, and its beautiful texture, ornamented with waving lines; especially, that which is inlaid with damaskeening; -- formerly much valued for sword blades, from its great flexibility and tenacity"
-  }
-
 }

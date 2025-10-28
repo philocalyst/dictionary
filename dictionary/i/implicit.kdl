@@ -1,18 +1,30 @@
 dictionary-entry headword="Implicit" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*plic\"it" region="General American"
-
+  
+  etymology "[L. implicitus, p. p. of implicare to entwine, entangle, attach closely: cf. F. implicite. See Implicate.]"
+  pronunciation respelling="Im-plic′it" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Implicit , a. [L. implicitus, p. p. of implicare to entwine, entangle, attach closely: cf. F. implicite. See" {
+    
+    sense definition="Infolded; entangled; complicated; involved." {
+      
+      example sentence="""
+In his woolly fleece
+ I cling implicit.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="Tacitly comprised; fairly to be understood, though not expressed in words; implied; as, an implicit contract or agreement." {
+    }
+    
+    sense definition="Resting on another; trusting in the word or authority of another, without doubt or reserve; unquestioning; complete; as, implicit confidence; implicit obedience." {
+      
+      example sentence="Back again to implicit faith I fall." {
+        citation source="Donne."
+      }
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="Implicate" {
-    definition "Infolded; entangled; complicated; involved. --Milton. In his woolly fleece I cling implicit. --Pope"
-  }
-
-  phrase key="Implicit function" {
-    definition "See under"
-  }
-
 }

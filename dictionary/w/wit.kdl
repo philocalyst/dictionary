@@ -1,49 +1,96 @@
 dictionary-entry headword="Wit" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Wit , v. t. & i. [inf. ; pres. sing. ; pl" {
-      label type="domain" value="To"
-      cross-reference type="related term" target="Wit"
-      cross-reference type="related term" target="Wot"
+  
+  etymology "[OE. witen, pres. ich wot, wat, I know (wot), imp. wiste, AS. witan, pres. wāt, imp. wiste, wisse; akin to OFries. wita, OS. witan, D. weten, G. wissen, OHG. wizzan, Icel. vita, Sw. veta, Dan. vide, Goth. witan to observe, wait I know, Russ. vidiete to see, L. videre, Gr. �, Skr. vid to know, learn; cf. Skr. vid to find. ����. Cf. History, Idea, Idol, -oid, Twit, Veda, Vision, Wise, adjective & noun, Wot.]"
+  pronunciation respelling="(wĭt)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To know; to learn." {
+      
+      example sentence="Brethren, we do you to wit [make you to know] of the grace of God bestowed on the churches of Macedonia." {
+        citation source="2 Cor. viii. 1."
+      }
+      
+      example sentence="Thou wost full little what thou meanest." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="We witen not what thing we prayen here." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="When that the sooth in wist." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  phrase key="Wite" {
-    definition "imp. ; p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Mind; intellect; understanding; sense." {
+      
+      example sentence="Who knew the wit of the Lord? or who was his counselor?" {
+        citation source="Wyclif (Rom. xi. 34)."
+      }
+      
+      example sentence="""
+A prince most prudent, of an excellent
+ And unmatched wit and judgment.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Will puts in practice what wit deviseth." {
+        citation source="Sir J. Davies."
+      }
+      
+      example sentence="He wants not wit the dander to decline." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A mental faculty, or power of the mind; – used in this sense chiefly in the plural, and in certain phrases; as, to lose one’s wits; at one's wits' end, and the like." {
+      
+      example sentence="I will stare him out of his wits." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Felicitous association of objects not usually connected, so as to produce a pleasant surprise; also. the power of readily combining objects in such a manner." {
+      
+      example sentence="The definition of wit is only this, that it is a propriety of thoughts and words; or, in other terms, thoughts and words elegantly adapted to the subject." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Wit which discovers partial likeness hidden in general diversity." {
+        citation source="Coleridge."
+      }
+      
+      example sentence="Wit lying most in the assemblage of ideas, and putting those together with quickness and variety wherein can be found any resemblance or congruity, thereby to make up pleasant pictures in the fancy." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="A person of eminent sense or knowledge; a man of genius, fancy, or humor; one distinguished for bright or amusing sayings, for repartee, and the like." {
+      
+      example sentence="In Athens, where books and wits were ever busier than in any other part of Greece, I find but only two sorts of writings which the magistrate cared to take notice of; those either blasphemous and atheistical, or libelous." {
+        citation source="Milton."
+      }
+      
+      example sentence="Intemperate wits will spare neither friend nor foe." {
+        citation source="L'Estrange."
+      }
+      
+      example sentence="A wit herself, Amelia weds a wit." {
+        citation source="Young."
+      }
+      
+      example sentence="""
+But my five wits nor my five senses can
+ Dissuade one foolish heart from serving thee.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Wit(t)ing" {
-    definition "See the Note below.] t, imp. wiste, wisse; akin to OFries. wita, OS. witan, D. weten, G. wissen, OHG. wizzan, Icel. vita, Sw. veta, Dan. vide, Goth. witan to observe, wait I know, Russ. vidiete to see, L. videre, Gr. ?, Skr. vid to know, learn; cf. Skr. vid to find. ????. Cf"
-  }
-
-  phrase key="Vision" {
-    definition "a. & n., .] To know; to learn. --Chaucer. Wit \\Wit\\, v. t. & i. [inf. ; pres. sing. ; pl"
-    example "I wot and wist alway."
-  }
-
-  phrase key="Wite" {
-    definition "imp. ; p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Wit(t)ing" {
-    definition "See the Note below.] t, imp. wiste, wisse; akin to OFries. wita, OS. witan, D. weten, G. wissen, OHG. wizzan, Icel. vita, Sw. veta, Dan. vide, Goth. witan to observe, wait I know, Russ. vidiete to see, L. videre, Gr. ?, Skr. vid to know, learn; cf. Skr. vid to find. ????. Cf"
-  }
-
-  phrase key="Vision" {
-    definition "a. & n., .] To know; to learn. --Chaucer. Wit \\Wit\\, n. , Icel. vit, Dan. vid, Sw. vett. [root]133. See"
-    example "I wot and wist alway."
-  }
-
-  phrase key="Wit" {
-    definition "Mind; intellect; understanding; sense. Who knew the wit of the Lord? or who was his counselor? --Wyclif (Rom. xi. 34). A prince most prudent, of an excellent And unmatched wit and judgment. --Shak. Will puts in practice what wit deviseth. --Sir J. Davies. He wants not wit the dander to decline. --Dryden"
-  }
-
-  phrase key="The five wits" {
-    definition "the five senses; also, sometimes, the five qualities or faculties, common wit, imagination, fantasy, estimation, and memory. --Chaucer. Nares. But my five wits nor my five senses can Dissuade one foolish heart from serving thee. --Shak. Syn: Ingenuity; humor; satire; sarcasm; irony; burlesque. Usage: , . Wit primarily meant mind; and now denotes the power of seizing on some thought or occurrence, and, by a sudden turn, presenting it under aspects wholly new and unexpected -- apparently natural and admissible, if not perfectly just, and bearing on the subject, or the parties concerned, with a laughable keenness and force. said a pompous orator, aiming at his antagonist, was the whispered reply. The pleasure we find in wit arises from the ingenuity of the turn, the sudden surprise it brings, and the patness of its application to the case, in the new and ludicrous relations thus flashed upon the view. Humor is a quality more congenial to the English mind than wit. It consists primarily in taking up the peculiarities of a humorist (or eccentric person) and drawing them out, as Addison did those of Sir Roger de Coverley, so that we enjoy a hearty, good-natured laugh at his unconscious manifestation of whims and oddities. From this original sense the term has been widened to embrace other sources of kindly mirth of the same general character. In a well-known caricature of English reserve, an Oxford student is represented as standing on the brink of a river, greatly agitated at the sight of a drowning man before him, and crying out, of Ben Jonson is one of the most humorous productions, in the original sense of the term, which we have in our language"
-    example "What I want,"
-    example "is common sense."
-    example "Exactly!"
-    example "O that I had been introduced to this gentleman, that I might save his life! The, ``Silent Woman"
-  }
-
 }

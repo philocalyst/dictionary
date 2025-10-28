@@ -1,72 +1,35 @@
 dictionary-entry headword="Harmony" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Har\"mo*ny" region="General American"
-
-  etymology "F. harmonic, L. harmonia, Gr. ? joint, proportion, concord, fr. ? a fitting or joining. See {Article}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The just adaptation of parts to each other, in any system or combination of things, or in things, or things intended to form a connected whole; such an agreement between the different parts of a design or composition as to produce unity of effect; as, the harmony of the universe" {
-    }
-
-    sense definition="A literary work which brings together or arranges systematically parallel passages of historians respecting the same events, and shows their agreement or consistency; as, a harmony of the Gospels" {
-    }
-
-    sense definition="A succession of chords according to the rules of progression and modulation. (b) The science which treats of their construction and progression. Ten thousand harps, that tuned Angelic harmonies. --Milton" {
-      label type="domain" value="Music"
-    }
-
-    sense definition="Thorough bass The representation of chords by figures placed under the base; figured bass; basso continuo; -- sometimes used as synonymous with . the motion of the point A, of the foot of the perpendicular PA, when P moves uniformly in the circumference of a circle, and PA is drawn perpendicularly upon a fixed diameter of the circle. This is simple harmonic motion. The combinations, in any way, of two more simple harmonic motions, make other kinds of harmonic motion. The motion of the pendulum bob of a clock is approximately simple harmonic motion" {
-      label type="domain" value="Music"
-      cross-reference type="related term" target="harmony"
-    }
-
-  }
-
+  
+  etymology "[F. harmonie, L. harmonia, Gr. ἁρμονία joint, proportion, concord, fr. ἁρμόσ a fitting or joining. See Article.]"
+  pronunciation respelling="(här′mō̍-ny̆)" language="en" script="Latn"
+  pronunciation respelling="(-nĭz)" language="en" script="Latn"
+  pronunciation respelling="Har′mo-ny " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Concord or agreement in facts, opinions, manners, interests, etc.; good correspondence; peace and friendship; as, good citizens live in harmony" {
+    
+    sense definition="The just adaptation of parts to each other, in any system or combination of things, or in things intended to form a connected whole; such an agreement between the different parts of a design or composition as to produce unity of effect; as, the harmony of the universe." {
     }
-
-    sense definition="See , under" {
-      label type="domain" value="Anat"
-      cross-reference type="related term" target="Harmonic suture"
-      cross-reference type="related term" target="Harmonic"
+    
+    sense definition="Concord or agreement in facts, opinions, manners, interests, etc.; good correspondence; peace and friendship; as, good citizens live in harmony." {
     }
-
+    
+    sense definition="A literary work which brings together or arranges systematically parallel passages of historians respecting the same events, and shows their agreement or consistency; as, a harmony of the Gospels." {
+    }
+    
+    sense definition="A succession of chords according to the rules of progression and modulation." {
+    }
+    
+    sense definition="The science which treats of their construction and progression." {
+      
+      example sentence="""
+Ten thousand harps, that tuned
+ Angelic harmonies.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="See Harmonic suture, under Harmonic." {
+    }
   }
-
-  phrase key="Close harmony" {
-    definition "etc. See under"
-  }
-
-  phrase key="Dispersed" {
-    definition "etc"
-  }
-
-  phrase key="Harmony of the spheres" {
-    definition "See , under"
-  }
-
-  phrase key="Music" {
-    definition "Syn: , . Usage: Harmony results from the concord of two or more strains or sounds which differ in pitch and quality. Melody denotes the pleasing alternation and variety of musical and measured sounds, as they succeed each other in a single verse or strain"
-  }
-
-  phrase key="Harmonic proportion" {
-    definition "See under"
-  }
-
-  phrase key="Harmonic series" {
-    definition "or . See under"
-  }
-
-  phrase key="Spherical harmonic analysis" {
-    definition "a mathematical method, sometimes referred to as that of Laplace's Coefficients, which has for its object the expression of an arbitrary, periodic function of two independent variables, in the proper form for a large class of physical problems, involving arbitrary data, over a spherical surface, and the deduction of solutions for every point of space. The functions employed in this method are called spherical harmonic functions. --Thomson & Tait"
-  }
-
-  phrase key="Harmonic suture" {
-    definition "an articulation by simple apposition of comparatively smooth surfaces or edges, as between the two superior maxillary bones in man; -- called also , and"
-  }
-
-  phrase key="Harmonic triad" {
-    definition "the chord of a note with its third and fifth; the common chord"
-  }
-
 }

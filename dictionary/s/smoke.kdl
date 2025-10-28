@@ -1,80 +1,96 @@
 dictionary-entry headword="Smoke" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Old Slang"
-
+  
+  etymology "[AS. smoca, fr. smeócan to smoke; akin to LG. & D. smook smoke, Dan. smög, G. schmauch, and perh. to Gr. ��� to burn in a smoldering fire; cf. Lith. smaugti to choke.]"
+  pronunciation respelling="(smōk)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To apply smoke to; to hang in smoke; to disinfect, to cure, etc., by smoke; as, to smoke or fumigate infected clothing; to smoke beef or hams for preservation" {
+    
+    sense definition="The visible exhalation, vapor, or substance that escapes, or expelled, from a burning body, especially from burning vegetable matter, as wood, coal, peat, or the like." {
     }
-
-    sense definition="To fill or scent with smoke; hence, to fill with incense; to perfume. --Chaucer" {
-      example "Smoking the temple."
+    
+    sense definition="That which resembles smoke; a vapor; a mist." {
     }
-
-    sense definition="To ridicule to the face; to quiz" {
+    
+    sense definition="Anything unsubstantial, as idle talk." {
     }
-
-    sense definition="Anything unsubstantial, as idle talk. --Shak" {
+    
+    sense definition="The act of smoking, esp. of smoking tobacco; as, to have a smoke." {
+      
+      label type="domain" value="Mil."
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To smell out; to hunt out; to find out; to detect. I alone Smoked his true person, talked with him. --Chapman. He was first smoked by the old Lord Lafeu. --Shak. Upon that . . . I began to smoke that they were a parcel of mummers. --Addison" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To emit smoke; to throw off volatile matter in the form of vapor or exhalation; to reek." {
+      
+      example sentence="Hard by a cottage chimney smokes." {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To inhale and puff out the smoke of, as tobacco; to burn or use in smoking; as, to smoke a pipe or a cigar" {
+    
+    sense definition="Hence, to burn; to be kindled; to rage." {
+      
+      example sentence="The anger of the Lord and his jealousy shall smoke agains. that man." {
+        citation source="Deut. xxix. 20."
+      }
     }
-
-    sense definition="To subject to the operation of smoke, for the purpose of annoying or driving out; -- often with out; as, to smoke a woodchuck out of his burrow. Smoke \\Smoke\\, n. [AS. smoca, fr. sme['o]can to smoke; akin to LG. & D. smook smoke, Dan. sm[\"o]g, G. schmauch, and perh. to Gr. ??? to burn in a smoldering fire; cf. Lith. smaugti to choke.]" {
+    
+    sense definition="To raise a dust or smoke by rapid motion." {
+      
+      example sentence="Proud of his steeds, he smokes along the field." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="The visible exhalation, vapor, or substance that escapes, or expelled, from a burning body, especially from burning vegetable matter, as wood, coal, peat, or the like. Note: The gases of hydrocarbons, raised to a red heat or thereabouts, without a mixture of air enough to produce combustion, disengage their carbon in a fine powder, forming smoke. The disengaged carbon when deposited on solid bodies is soot" {
+    
+    sense definition="To draw into the mouth the smoke of tobacco burning in a pipe or in the form of a cigar, cigarette, etc.; to habitually use tobacco in this manner." {
     }
-
-    sense definition="That which resembles smoke; a vapor; a mist" {
+    
+    sense definition="To suffer severely; to be punished." {
+      
+      example sentence="Some of you shall smoke for it in Rome." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The act of smoking, esp. of smoking tobacco; as, to have a smoke. [Colloq.] Note: Smoke is sometimes joined with other word. forming self-explaining compounds; as, smoke-consuming, smoke-dried, smoke-stained, etc" {
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To apply smoke to; to hang in smoke; to disinfect, to cure, etc., by smoke; as, to smoke or fumigate infected clothing; to smoke beef or hams for preservation." {
     }
-
+    
+    sense definition="To fill or scent with smoke; hence, to fill with incense; to perfume." {
+    }
+    
+    sense definition="To smell out; to hunt out; to find out; to detect." {
+      
+      example sentence="""
+I alone
+ Smoked his true person, talked with him.
+""" {
+        citation source="Chapman."
+      }
+      
+      example sentence="He was first smoked by the old Lord Lafeu." {
+        citation source="Shak."
+      }
+      
+      example sentence="Upon that . . . I began to smoke that they were a parcel of mummers." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To ridicule to the face; to quiz." {
+    }
+    
+    sense definition="To inhale and puff out the smoke of, as tobacco; to burn or use in smoking; as, to smoke a pipe or a cigar." {
+    }
+    
+    sense definition="To subject to the operation of smoke, for the purpose of annoying or driving out; – often with out; as, to smoke a woodchuck out of his burrow." {
+    }
   }
-
-  phrase key="Smoke arch" {
-    definition "the smoke box of a locomotive"
-  }
-
-  phrase key="Smoke ball" {
-    definition "a ball or case containing a composition which, when it burns, sends forth thick smoke"
-  }
-
-  phrase key="Smoke black" {
-    definition "lampblack"
-  }
-
-  phrase key="Smoke board" {
-    definition "a board suspended before a fireplace to prevent the smoke from coming out into the room"
-  }
-
-  phrase key="Smoke box" {
-    definition "a chamber in a boiler, where the smoke, etc., from the furnace is collected before going out at the chimney"
-  }
-
-  phrase key="Smoke sail" {
-    definition "a small sail in the lee of the galley stovepipe, to prevent the smoke from annoying people on deck"
-  }
-
-  phrase key="Smoke tree" {
-    definition "a shrub () in which the flowers are mostly abortive and the panicles transformed into tangles of plumose pedicels looking like wreaths of smoke"
-  }
-
-  phrase key="To end in smoke" {
-    definition "to burned; hence, to be destroyed or ruined; figuratively, to come to nothing. Smoke \\Smoke\\, v. i. [imp. & p. p. ; p. pr. & vb n"
-  }
-
-  phrase key="Smoking" {
-    definition "To emit smoke; to throw off volatile matter in the form of vapor or exhalation; to reek. Hard by a cottage chimney smokes. --Milton"
-  }
-
 }

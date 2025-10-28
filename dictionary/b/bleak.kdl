@@ -1,23 +1,38 @@
 dictionary-entry headword="Bleak" language="en" script="Latn" is-multiword-expression=false {
-  etymology "From {Bleak}, a., cf. {Blay}."
-
-  part-of-speech pos="noun" {
-    sense definition="Without color; pale; pallid. [Obs.] When she came out she looked as pale and as bleak as one that were laid out dead. --Foxe" {
-    }
-
-    sense definition="Desolate and exposed; swept by cold winds. Wastes too bleak to rear The common growth of earth, the foodful ear. --Wordsworth. At daybreak, on the bleak sea beach. --Longfellow" {
-    }
-
-  }
-
+  
+  etymology "[OE. blac, bleyke, bleche, AS. blāc, blǣc, pale, wan; akin to Icel. bleikr, Sw. blek, Dan. bleg, OS. blēk, D. bleek, OHG. pleih, G. bleich; all from the root of AS. blīcan to shine; akin to OHG. blīchen to shine; cf. L. flagrare to burn, Gr. φλέγειν to burn, shine, Skr. bhrāj to shine, and E. flame. √98. Cf. Bleach, Blink, Flame.]"
+  pronunciation respelling="(blēk)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Cold and cutting; cheerless; as, a bleak blast. --" {
+    
+    sense definition="Without color; pale; pallid." {
+      
+      example sentence="When she came out she looked as pale and as bleak as one that were laid out dead." {
+        citation source="Foxe."
+      }
     }
-
+    
+    sense definition="Desolate and exposed; swept by cold winds." {
+      
+      example sentence="""
+Wastes too bleak to rear
+ The common growth of earth, the foodful ear.
+""" {
+        citation source="Wordsworth."
+      }
+      
+      example sentence="At daybreak, on the bleak sea beach." {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="Cold and cutting; cheerless; as, a bleak blast." {
+    }
   }
-
-  phrase key="Bleak\"ish" {
-    definition "a. -- , adv. -- , n"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A small European river fish (Leuciscus alburnus), of the family Cyprinidæ; the blay." {
+    }
   }
-
 }

@@ -1,27 +1,36 @@
 dictionary-entry headword="Err" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Erred}; p. pr. & vb. n. {Erring} (?; 277, 85)."
-
-  part-of-speech pos="adjective" {
-    sense definition="To wander; to roam; to stray. [Archaic] --Keble. What seemeth to you, if there were to a man an hundred sheep and one of them hath erred. --Wyclif (Matt. xviii. 12)" {
-      example "Why wilt thou err from me?"
+  
+  etymology "[F. errer, L. errare; akin to G. irren, OHG. irran, v. t., irrōn, v. i., OS. irrien, Sw. irra, Dan. irre, Goth, aírzjan to lead astray, airzise astray.]"
+  pronunciation respelling="(ẽr)" language="en" script="Latn"
+  pronunciation respelling="(?; 277, 85)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To wander; to roam; to stray." {
+      
+      example sentence="What seemeth to you, if there were to a man an hundred sheep and one of them hath erred." {
+        citation source="Wyclif (Matt. xviii. 12)."
+      }
     }
-
-    sense definition="To deviate morally from the right way; to go astray, in a figurative sense; to do wrong; to sin. Do they not err that devise evil? --Prov. xiv" {
+    
+    sense definition="To deviate from the true course; to miss the thing aimed at." {
     }
-
+    
+    sense definition="To miss intellectual truth; to fall into error; to mistake in judgment or opinion; to be mistaken." {
+      
+      example sentence="The man may err in his judgment of circumstances." {
+        citation source="Tillotson."
+      }
+    }
+    
+    sense definition="To deviate morally from the right way; to go astray, in a figurative sense; to do wrong; to sin." {
+      
+      example sentence="Do they not err that devise evil?" {
+        citation source="Prov. xiv. 22."
+      }
+    }
+    
+    sense definition="To offend, as by erring." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To deviate from the true course; to miss the thing aimed at. --Shak" {
-      example "My jealous aim might err."
-    }
-
-    sense definition="To miss intellectual truth; to fall into error; to mistake in judgment or opinion; to be mistaken. The man may err in his judgment of circumstances. --Tillotson" {
-    }
-
-    sense definition="5. To offend, as by erring" {
-    }
-
-  }
-
 }

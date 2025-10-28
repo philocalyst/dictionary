@@ -1,28 +1,43 @@
 dictionary-entry headword="Assumption" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="As*sump\"tion" region="General American"
-
-  etymology "OE. assumpcioun a taking up into heaven, L. assumptio a taking, fr. assumere: cf. F. assomption. See {Assume}."
-
+  
+  etymology "[OE. assumpcioun a taking up into heaven, L. assumptio a taking, fr. assumere: cf. F. assomption. See Assume.]"
+  pronunciation respelling="(?; 215)" language="en" script="Latn"
+  pronunciation respelling="As-sump′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of assuming, or taking to or upon one's self; the act of taking up or adopting. The assumption of authority. --Whewell" {
+    
+    sense definition="The act of assuming, or taking to or upon one’s self; the act of taking up or adopting." {
+      
+      example sentence="The assumption of authority." {
+        citation source="Whewell."
+      }
     }
-
+    
+    sense definition="The act of taking for granted, or supposing a thing without proof; supposition; unwarrantable claim." {
+      
+      example sentence="This gives no sanction to the unwarrantable assumption that the soul sleeps from the period of death to the resurrection of the body." {
+        citation source="Thodey."
+      }
+      
+      example sentence="That calm assumption of the virtues." {
+        citation source="W. Black."
+      }
+    }
+    
+    sense definition="The thing supposed; a postulate, or proposition assumed; a supposition." {
+      
+      example sentence="Hold! says the Stoic; your assumption's wrong." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="The minor or second proposition in a categorical syllogism." {
+    }
+    
+    sense definition="The taking of a person up into heaven." {
+    }
+    
+    sense definition="A festival in honor of the ascent of the Virgin Mary into heaven." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of taking for granted, or supposing a thing without proof; supposition; unwarrantable claim. This gives no sanction to the unwarrantable assumption that the soul sleeps from the period of death to the resurrection of the body. --Thodey. That calm assumption of the virtues. --W. Black" {
-    }
-
-    sense definition="The thing supposed; a postulate, or proposition assumed; a supposition. Hold! says the Stoic; your assumption's wrong. --Dryden" {
-    }
-
-    sense definition="The minor or second proposition in a categorical syllogism" {
-      label type="domain" value="Logic"
-    }
-
-    sense definition="The taking of a person up into heaven. Hence: (Rom. Cath. & Greek Churches) A festival in honor of the ascent of the Virgin Mary into heaven" {
-    }
-
-  }
-
 }

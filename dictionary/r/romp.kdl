@@ -1,17 +1,26 @@
 dictionary-entry headword="Romp" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Romp , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Romped"
+  
+  etymology "[A variant of ramp. See Ramp to leap, Rampallian.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To play rudely and boisterously; to leap and frisk about in play." {
     }
-
   }
-
-  phrase key="Romping" {
-    definition "] [A variant of ramp. See to leap"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A girl who indulges in boisterous play." {
+    }
+    
+    sense definition="Rude, boisterous play or frolic; rough sport." {
+      
+      example sentence="""
+While romp-loving miss
+ Is hauled about in gallantry robust.
+""" {
+        citation source="Thomson."
+      }
+    }
   }
-
-  phrase key="Rampallian" {
-    definition "A girl who indulges in boisterous play"
-  }
-
 }

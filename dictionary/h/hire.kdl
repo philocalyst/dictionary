@@ -1,24 +1,36 @@
 dictionary-entry headword="Hire" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="The price, reward, or compensation paid, or contracted to be paid, for the temporary use of a thing or a place, for personal service, or for labor; wages; rent; pay. The laborer is worthy of his hire. --Luke x. 7" {
+  
+  etymology "[OE. hire, hure, AS. hȳr; akin to D. huur, G. heuer, Dan. hyre, Sw. hyra.]"
+  pronunciation respelling="(hẽr)" language="en" script="Latn"
+  pronunciation respelling="(hīr)" language="en" script="Latn"
+  pronunciation respelling="(hīrd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The price, reward, or compensation paid, or contracted to be paid, for the temporary use of a thing or a place, for personal service, or for labor; wages; rent; pay." {
+      
+      example sentence="The laborer is worthy of his hire." {
+        citation source="Luke x. 7."
+      }
     }
-
-    sense definition="A bailment by which the use of a thing, or the services and labor of a person, are contracted for at a certain price or reward. --Story. Syn: Wages; salary; stipend; allowance; pay. Hire \\Hire\\, v. t. [imp. & p. p. (h[imac]rd); p. pr. & vb. n. .] [OE. hiren, huren, AS. h[=y]rian; akin to D. huren, G. heuern, Dan. hyre, Sw. hyra. See , n.]" {
-      label type="domain" value="Law"
-      cross-reference type="related term" target="Hired"
-      cross-reference type="related term" target="Hiring"
-      cross-reference type="related term" target="Hire"
+    
+    sense definition="A bailment by which the use of a thing, or the services and labor of a person, are contracted for at a certain price or reward." {
     }
-
-    sense definition="To procure (any chattel or estate) from another person, for temporary use, for a compensation or equivalent; to purchase the use or enjoyment of for a limited time; as, to hire a farm for a year; to hire money" {
-    }
-
-    sense definition="To engage or purchase the service, labor, or interest of (any one) for a specific purpose, by payment of wages; as, to hire a servant, an agent, or an advocate" {
-    }
-
-    sense definition="To grant the temporary use of, for compensation; to engage to give the service of, for a price; to let; to lease; -- now usually with out, and often reflexively; as, he has hired out his horse, or his time. They . . . have hired out themselves for bread. --1 Sam. ii. 5" {
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To procure (any chattel or estate) from another person, for temporary use, for a compensation or equivalent; to purchase the use or enjoyment of for a limited time; as, to hire a farm for a year; to hire money." {
+    }
+    
+    sense definition="To engage or purchase the service, labor, or interest of (any one) for a specific purpose, by payment of wages; as, to hire a servant, an agent, or an advocate." {
+    }
+    
+    sense definition="To grant the temporary use of, for compensation; to engage to give the service of, for a price; to let; to lease; – now usually with out, and often reflexively; as, he has hired out his horse, or his time." {
+      
+      example sentence="They . . . have hired out themselves for bread." {
+        citation source="1 Sam. ii. 5."
+      }
+    }
+  }
 }

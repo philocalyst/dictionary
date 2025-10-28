@@ -1,22 +1,79 @@
 dictionary-entry headword="Ware" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. w[=a"
-
-  part-of-speech pos="verb" {
-    sense definition="Ware , v. t. To wear, or veer. See . Ware \\Ware\\, obs. imp. of . Wore. Ware \\Ware\\, n. r.] Seaweed. [Obs. or Prov. Eng.]" {
-      label type="domain" value="Nautical"
-      cross-reference type="related term" target="Wear"
-      cross-reference type="related term" target="Wear"
+  
+  etymology "[AS. wār.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="Wore." {
     }
-
   }
-
-  phrase key="Ware goose" {
-    definition "the brant; -- so called because it feeds on ware, or seaweed. [Prov. Eng.] Ware \\Ware\\, n. [OE. ware, AS. waru; akin to D. waar, G. waare, Icel. & Sw. vara, Dan. vare; and probably to E. worth, a. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To wear, or veer. See Wear." {
+    }
   }
-
-  phrase key="Worth" {
-    definition "He is ware enough; he is wily and circumspect for stirring up any sedition. --Latimer. The only good that grows of passed fear Is to be wise, and ware of like again. --Spenser. Ware \\Ware\\, n. [AS. waru caution.] The state of being ware or aware; heed. [Obs.] --Wyclif. Ware \\Ware\\, v. t. [As. warian.] To make ware; to warn; to take heed of; to beware of; to guard against. --Chaucer. God . . . ware you for the sin of avarice. --Chaucer. Then ware a rising tempest on the main. --Dryden"
-    example "Ware that I say."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Seaweed." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Articles of merchandise; the sum of articles of a particular kind or class; style or class of manufactures; especially, in the plural, goods; commodities; merchandise." {
+      
+      example sentence="It the people of the land bring ware or any victuals on the Sabbath day to sell, that we would not buy it of them on the Sabbath, or on the holy day." {
+        citation source="Neh. x. 31."
+      }
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A ware; taking notice; hence, wary; cautious; on one’s guard. See Beware." {
+      
+      example sentence="She was ware and knew it bet [better] than he." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Of whom be thou ware also." {
+        citation source="2. Tim. iv. 15."
+      }
+      
+      example sentence="He is ware enough; he is wily and circumspect for stirring up any sedition." {
+        citation source="Latimer."
+      }
+      
+      example sentence="""
+The only good that grows of passed fear
+ Is to be wise, and ware of like again.
+""" {
+        citation source="Spenser."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The state of being ware or aware; heed." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make ware; to warn; to take heed of; to beware of; to guard against." {
+      
+      example sentence="God . . . ware you for the sin of avarice." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Then ware a rising tempest on the main." {
+        citation source="Dryden."
+      }
+    }
+  }
 }

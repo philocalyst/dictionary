@@ -1,28 +1,42 @@
 dictionary-entry headword="Composure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*po\"sure" region="General American"
-
-  etymology "From {Compose}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of composing, or that which is composed; a composition. [Obs.] Signor Pietro, who had an admirable way both of composure [in music] and teaching. --Evelyn" {
-    }
-
-    sense definition="A settled state; calmness; sedateness; tranquillity; repose. --Milton. When the passions . . . are all silent, the mind enjoys its most perfect composure. --I. Watts" {
-      example "We seek peace and composure."
-    }
-
-    sense definition="A combination; a union; a bond. [Obs.] --Shak" {
-    }
-
-  }
-
+  
+  etymology "[From Compose.]"
+  pronunciation respelling="Com-po′sure" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Orderly adjustment; disposition. [Obs.] Various composures and combinations of these corpuscles. --Woodward" {
+    
+    sense definition="The act of composing, or that which is composed; a composition." {
+      
+      example sentence="Signor Pietro, who had an admirable way both of composure [in music] and teaching." {
+        citation source="Evelyn."
+      }
     }
-
-    sense definition="Frame; make; temperament. [Obs.] His composure must be rare indeed Whom these things can not blemish. --Shak" {
+    
+    sense definition="Orderly adjustment; disposition." {
+      
+      example sentence="Various composures and combinations of these corpuscles." {
+        citation source="Woodward."
+      }
     }
-
+    
+    sense definition="Frame; make; temperament." {
+      
+      example sentence="""
+His composure must be rare indeed
+ Whom these things can not blemish.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A settled state; calmness; sedateness; tranquillity; repose." {
+      
+      example sentence="When the passions . . . are all silent, the mind enjoys its most perfect composure." {
+        citation source="I. Watts."
+      }
+    }
+    
+    sense definition="A combination; a union; a bond." {
+    }
   }
-
 }

@@ -1,30 +1,41 @@
 dictionary-entry headword="Glaze" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="The vitreous coating of pottery or porcelain; anything used as a coating or color in glazing. See , v. t" {
-      cross-reference type="related term" target="Glaze"
+  
+  etymology "[OE. glasen, glazen, fr. glas. See Glass.]"
+  pronunciation respelling="(glāz)" language="en" script="Latn"
+  pronunciation respelling="(glāzd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish (a window, a house, a sash, a case, etc.) with glass." {
+      
+      example sentence="Two cabinets daintily paved, richly handed, and glazed with crystalline glass." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Broth reduced by boiling to a gelatinous paste, and spread thinly over braised dishes" {
-      label type="domain" value="Cookery"
+    
+    sense definition="To incrust, cover, or overlay with a thin surface, consisting of, or resembling, glass; as, to glaze earthenware; hence, to render smooth, glasslike, or glossy; as, to glaze paper, gunpowder, and the like." {
+      
+      example sentence="Sorrow’s eye glazed with blinding tears." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A glazing oven. See" {
-      cross-reference type="related term" target="Glost oven"
+    
+    sense definition="To apply thinly a transparent or semitransparent color to (another color), to modify the effect." {
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="--Ure" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become glazed of glassy." {
     }
-
-    sense definition="Glost oven An oven in which glazed pottery is fired; -- also called" {
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Broth reduced by boiling to a gelatinous paste, and spread thinly over braised dishes." {
     }
-
+    
+    sense definition="A glazing oven. See Glost oven." {
+    }
   }
-
-  phrase key="glaze kiln" {
-    definition "or"
-  }
-
 }

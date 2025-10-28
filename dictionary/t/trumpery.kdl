@@ -1,16 +1,32 @@
 dictionary-entry headword="Trumpery" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Trump\"er*y" region="General American"
-
-  etymology "F. tromperie deceit, fr. tromper to deceive. See {Trump} to trick."
-
+  
+  etymology "[F. tromperie deceit, fr. tromper to deceive. See Trump to trick.]"
+  pronunciation respelling="Trump′er-y" language="en" script="Latn"
+  pronunciation respelling="Trump′er-y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Deceit; fraud. [Obs.] --Grenewey" {
+    
+    sense definition="Deceit; fraud." {
     }
-
-    sense definition="Something serving to deceive by false show or pretense; falsehood; deceit; worthless but showy matter; hence, things worn out and of no value; rubbish. The trumpery in my house, go bring it hither, for state to catch these thieves. --Shak. Upon the coming of Christ, very much, though not all, of this idolatrous trumpery and superstition was driven out of the world. --South. Trumpery \\Trump\"er*y\\, a. Worthless or deceptive in character. --Thackeray" {
-      example "A trumpery little ring."
+    
+    sense definition="Something serving to deceive by false show or pretense; falsehood; deceit; worthless but showy matter; hence, things worn out and of no value; rubbish." {
+      
+      example sentence="""
+The trumpery in my house, go bring it hither,
+ for state to catch these thieves.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Upon the coming of Christ, very much, though not all, of this idolatrous trumpery and superstition was driven out of the world." {
+        citation source="South."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Worthless or deceptive in character." {
+    }
+  }
 }

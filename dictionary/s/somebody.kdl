@@ -1,20 +1,28 @@
 dictionary-entry headword="Somebody" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Some\"bod*y" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A person unknown or uncertain; a person indeterminate; some person. Jesus said, Somebody hath touched me. --Luke viii" {
-    }
-
-    sense definition="A person of consideration or importance. Before these days rose up Theudas, boasting himself to be somebody. --Acts v. 36" {
-    }
-
-  }
-
+  pronunciation respelling="(sŭm′bŏd-y̆)" language="en" script="Latn"
+  pronunciation respelling="Some′bod-y " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="We must draw in somebody that may stand --Denham" {
-      example "Twixt us and danger."
+    
+    sense definition="A person unknown or uncertain; a person indeterminate; some person." {
+      
+      example sentence="Jesus said, Somebody hath touched me." {
+        citation source="Luke viii. 46."
+      }
+      
+      example sentence="""
+We must draw in somebody that may stand
+ ’Twixt us and danger.
+""" {
+        citation source="Denham."
+      }
     }
-
+    
+    sense definition="A person of consideration or importance." {
+      
+      example sentence="Before these days rose up Theudas, boasting himself to be somebody." {
+        citation source="Acts v. 36."
+      }
+    }
   }
-
 }

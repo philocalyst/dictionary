@@ -1,22 +1,31 @@
-dictionary-entry headword="Fizzle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fiz\"zle" region="General American"
-
-  etymology "Colloq."
-
-  part-of-speech pos="noun" {
-    sense definition="Fizzle , n. A failure or abortive effort. Fizzle \\Fiz\"zle\\ (f[i^]z\"z'l), v. i. [imp. & p. p. (-z'ld); p. pr. & vb. n. (-zl[i^]ng).] [See" {
-      cross-reference type="related term" target="Fizzled"
-      cross-reference type="related term" target="Fizzling"
+dictionary-entry headword="fizzle" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[See Fizz.]"
+  pronunciation respelling="(fĭz′z’l)" language="en" script="Latn"
+  pronunciation respelling="(fĭz′z’ld)" language="en" script="Latn"
+  pronunciation respelling="(fĭz′zlĭng)" language="en" script="Latn"
+  pronunciation respelling="fiz′zle " language="en" script="Latn"
+  pronunciation respelling="fiz′zle" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a hissing sound." {
+      
+      example sentence="""
+It is the easiest thing, sir, to be done,
+ As plain as fizzling.
+""" {
+        citation source="B. Jonson."
+      }
     }
-
+    
+    sense definition="To make a ridiculous failure in an undertaking, especially after a good start; to achieve nothing." {
+    }
   }
-
-  phrase key="Fizz" {
-    definition "To make a hissing sound. It is the easiest thing, sir, to be done, As plain as fizzling. --B. Jonson"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A failure or abortive effort; a fiasco." {
+    }
   }
-
-  phrase key="To fizzle out" {
-    definition "to burn with a hissing noise and then go out, like wet gunpowder; hence, to fail completely and ridiculously; to prove a failure"
-  }
-
 }

@@ -1,29 +1,50 @@
 dictionary-entry headword="Convent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*vent\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="A coming together; a meeting. [Obs.] A usual ceremony at their [the witches] convents or meetings. --B. Jonson" {
+  
+  etymology "[L. conventus a meeting, LL. also, a convent. See Convene, intransitive verb]"
+  pronunciation respelling="Con′vent" language="en" script="Latn"
+  pronunciation respelling="Con-vent′" language="en" script="Latn"
+  pronunciation respelling="Con-vent′" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A coming together; a meeting." {
+      
+      example sentence="A usual ceremony at their [the witches] convents or meetings." {
+        citation source="B. Jonson."
+      }
     }
-
-    sense definition="An association or community of recluses devoted to a religious life; a body of monks or nuns. One of our convent, and his [the duke's] confessor. --Shak" {
+    
+    sense definition="An association or community of recluses devoted to a religious life; a body of monks or nuns." {
+      
+      example sentence="One of our convent, and his [the duke’s] confessor." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A house occupied by a community of religious recluses; a monastery or nunnery. One seldom finds in Italy a spot of ground more agreeable than ordinary that is not covered with a convent. --Addison. Syn: Nunnery; monastery; abbey. See . Convent \\Con*vent\"\\, v. i. [L. conventus, p. p. of convenire. See , v. i.]" {
-      cross-reference type="related term" target="Cloister"
-      cross-reference type="related term" target="Convene"
+    
+    sense definition="A house occupied by a community of religious recluses; a monastery or nunnery." {
+      
+      example sentence="One seldom finds in Italy a spot of ground more agreeable than ordinary that is not covered with a convent." {
+        citation source="Addison."
+      }
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To meet together; to concur. [obs.] --Beau. & Fl" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To meet together; to concur." {
     }
-
-    sense definition="To be convenient; to serve. [Obs.] When that is known and golden time convents. --Shak" {
+    
+    sense definition="To be convenient; to serve." {
+      
+      example sentence="When that is known and golden time convents." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To call before a judge or judicature; to summon; to convene." {
+    }
+  }
 }

@@ -1,22 +1,35 @@
 dictionary-entry headword="Paw" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="The foot of a quadruped having claws, as the lion, dog, cat, etc" {
-    }
-
-  }
-
+  
+  etymology "[OE. pawe, poue, OF. poe: cf. patte, LG. pote, D. poot, G. pfote.]"
+  pronunciation respelling="(pa̤)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The hand. [Jocose] --Dryden" {
+    
+    sense definition="The foot of a quadruped having claws, as the lion, dog, cat, etc." {
     }
-
+    
+    sense definition="The hand." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Paw clam" {
-    definition "the tridacna; -- so called because shaped like an animal's paw. Paw \\Paw\\, v. i. To draw the forefoot along the ground; to beat or scrape with the forefoot. --Job xxxix. 21. Paw \\Paw\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To draw the forefoot along the ground; to beat or scrape with the forefoot." {
+    }
   }
-
-  phrase key="Pawing" {
-    definition "To pass the paw over; to stroke or handle with the paws; hence, to handle fondly or rudely"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pass the paw over; to stroke or handle with the paws; hence, to handle fondly or rudely." {
+    }
+    
+    sense definition="To scrape or beat with the forefoot." {
+      
+      example sentence="His hot courser pawed the Hungarian plane." {
+        citation source="Tickell."
+      }
+    }
   }
-
 }

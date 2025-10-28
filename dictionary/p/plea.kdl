@@ -1,18 +1,30 @@
 dictionary-entry headword="Plea" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. plee, plai, plait, fr. OF. plait, plaid, plet, LL. placitum judgment, decision, assembly, court, fr. L. placitum that which is pleasing, an opinion, sentiment, from placere to please. See Please, and cf. Placit, Plead.]"
+  pronunciation respelling="(plē)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Plea , n. [OE. plee, plai, plait, fr. OF. plait, plaid, plet, LL. placitum judgment, decision, assembly, court, fr. L. placitum that which is pleasing, an opinion, sentiment, from placere to please. See , and cf" {
-      cross-reference type="related term" target="Please"
-      cross-reference type="related term" target="Placit"
+    
+    sense definition="That which is alleged by a party in support of his cause; in a stricter sense, an allegation of fact in a cause, as distinguished from a demurrer; in a still more limited sense, and in modern practice, the defendant’s answer to the plaintiff's declaration and demand. That which the plaintiff alleges in his declaration is answered and repelled or justified by the defendant's plea. In chancery practice, a plea is a special answer showing or relying upon one or more things as a cause why the suit should be either dismissed, delayed, or barred. In criminal practice, the plea is the defendant's formal answer to the indictment or information presented against him." {
     }
-
+    
+    sense definition="A cause in court; a lawsuit; as, the Court of Common Pleas. See under Common." {
+      
+      example sentence="The Supreme Judicial Court shall have cognizance of pleas real, personal, and mixed." {
+        citation source="Laws of Massachusetts."
+      }
+    }
+    
+    sense definition="That which is alleged or pleaded, in defense or in justification; an excuse; an apology." {
+      
+      example sentence="No plea must serve; 't is cruelty to spare." {
+        citation source="Denham."
+      }
+    }
+    
+    sense definition="An urgent prayer or entreaty." {
+      
+      label type="domain" value="Eng. Law"
+    }
   }
-
-  phrase key="Plead" {
-    definition "That which is alleged by a party in support of his cause; in a stricter sense, an allegation of fact in a cause, as distinguished from a demurrer; in a still more limited sense, and in modern practice, the defendant's answer to the plaintiff's declaration and demand. That which the plaintiff alleges in his declaration is answered and repelled or justified by the defendant's plea. In chancery practice, a plea is a special answer showing or relying upon one or more things as a cause why the suit should be either dismissed, delayed, or barred. In criminal practice, the plea is the defendant's formal answer to the indictment or information presented against him"
-  }
-
-  phrase key="Pleas of the crown" {
-    definition "criminal actions"
-  }
-
 }

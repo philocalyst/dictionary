@@ -1,29 +1,25 @@
 dictionary-entry headword="Triton" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tri\"ton" region="General American"
-
-  etymology "L., fr. Gr.?."
-
-  part-of-speech pos="adjective" {
-    sense definition="(Zo[\"o]l.) Any one of many species of marine gastropods belonging to and allied genera, having a stout spiral shell, often handsomely colored and ornamented with prominent varices. Some of the species are among the largest of all gastropods. Called also , and" {
-      cross-reference type="related term" target="Triton"
-      cross-reference type="related term" target="trumpet shell"
-      cross-reference type="related term" target="sea trumpet"
-    }
-
-  }
-
+  
+  etymology "[L., fr. Gr. Τρίτων.]"
+  pronunciation respelling="(trī′tŏn)" language="en" script="Latn"
+  pronunciation respelling="Tri′ton " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) Any one of numerous species of aquatic salamanders. The common European species are" {
+    
+    sense definition="A fabled sea demigod, the son of Neptune and Amphitrite, and the trumpeter of Neptune. He is represented by poets and painters as having the upper part of his body like that of a man, and the lower part like that of a fish. He often has a trumpet made of a shell." {
+      
+      example sentence="""
+Have sight of Proteus rising from the sea,
+ Or hear old Triton blow his wreathed horn.
+""" {
+        citation source="Wordsworth."
+      }
     }
-
+    
+    sense definition="Any one of many species of marine gastropods belonging to Triton and allied genera, having a stout spiral shell, often handsomely colored and ornamented with prominent varices. Some of the species are among the largest of all gastropods. Called also trumpet shell, and sea trumpet." {
+    }
+    
+    sense definition="Any one of numerous species of aquatic salamanders. The common European species are Hemisalamandra cristata, Molge palmata, and Molge alpestris, a red-bellied species common in Switzerland. The most common species of the United States is Diemyctylus viridescens. See Illust. under Salamander." {
+    }
   }
-
-  phrase key="Hemisalamandra cristata" {
-    definition "and , a red-bellied species common in Switzerland. The most common species of the United States is"
-  }
-
-  phrase key="Diemyctylus viridescens" {
-    definition "See Illust. under"
-  }
-
 }

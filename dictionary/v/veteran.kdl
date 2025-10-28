@@ -1,12 +1,31 @@
 dictionary-entry headword="Veteran" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vet\"er*an" region="General American"
-
-  etymology "L. veteranus, from vetus, veteris, old; akin to Gr. ? year, Skr. vatsara. See {Wether}."
-
+  
+  etymology "[L. veteranus, from vetus, veteris, old; akin to Gr. ἔτοσ year, Skr. vatsara. See Wether.]"
+  pronunciation respelling="(vĕt′ẽr-an)" language="en" script="Latn"
+  pronunciation respelling="(vĕt′ẽr-an)" language="en" script="Latn"
+  pronunciation respelling="Vet′er-an " language="en" script="Latn"
+  pronunciation respelling="Vet′er-an " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Veteran , a. Long exercised in anything, especially in military life and the duties of a soldier; long practiced or experienced; as, a veteran officer or soldier; veteran skill. The insinuating eloquence and delicate flattery of veteran diplomatists and courtiers. --Macaulay. Veteran \\Vet\"er*an\\, n. [L. veteranus (sc. miles): cf. F. v['e]t['e]ran.] One who has been long exercised in any service or art, particularly in war; one who has had. Ensigns that pierced the foe's remotest lines, The hardy veteran with tears resigns. --Addison. Note: In the United States, during the civil war, soldiers who had served through one term of enlistment and had re[\"e]nlisted were specifically designated veterans" {
+    
+    sense definition="Long exercised in anything, especially in military life and the duties of a soldier; long practiced or experienced; as, a veteran officer or soldier; veteran skill." {
+      
+      example sentence="The insinuating eloquence and delicate flattery of veteran diplomatists and courtiers." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who has been long exercised in any service or art, particularly in war; one who has had much experience, or has grown old or decrepit in service." {
+      
+      example sentence="""
+Ensigns that pierced the foe’s remotest lines,
+ The hardy veteran with tears resigns.
+""" {
+        citation source="Addison."
+      }
+    }
+  }
 }

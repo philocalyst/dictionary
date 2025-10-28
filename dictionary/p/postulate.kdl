@@ -1,30 +1,42 @@
 dictionary-entry headword="Postulate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pos\"tu*late" region="General American"
-
-  etymology "L. postulatum a demand, request, prop. p. p. of postulare to demand, prob. a dim. of poscere to demand, prob. for porcscere; akin to G. forschen to search, investigate, Skr. prach to ask, and L. precari to pray: cf. F. postulat. See {Pray}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Something demanded or asserted; especially, a position or supposition assumed without proof, or one which is considered as self-evident; a truth to which assent may be demanded or challenged, without argument or evidence" {
-    }
-
-    sense definition="The enunciation of a self-evident problem, in distinction from an axiom, which is the enunciation of a self-evident theorem. The distinction between a postulate and an axiom lies in this, -- that the latter is admitted to be self-evident, while the former may be agreed upon between two reasoners, and admitted by both, but not as proposition which it would be impossible to deny. --Eng. Cyc. Postulate \\Pos\"tu*late\\, a. Postulated. [Obs.] --Hudibras. Postulate \\Pos\"tu*late\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      label type="domain" value="Geom"
-      cross-reference type="related term" target="Postulated"
-      cross-reference type="related term" target="Postulating"
-    }
-
-    sense definition="To take without express consent; to assume. The Byzantine emperors appear to have . . . postulated a sort of paramount supremacy over this nation. --W. Tooke" {
-    }
-
-  }
-
+  
+  etymology "[L. postulatum a demand, request, prop. p. p. of postulare to demand, prob. a dim. of poscere to demand, prob. for porcscere; akin to G. forschen to search, investigate, Skr. prach to ask, and L. precari to pray: cf. F. postulat. See Pray.]"
+  pronunciation respelling="Pos′tu-late" language="en" script="Latn"
+  pronunciation respelling="Pos′tu-late" language="en" script="Latn"
+  pronunciation respelling="Pos′tu-late" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To beg, or assume without proof; as, to postulate conclusions" {
+    
+    sense definition="Something demanded or asserted; especially, a position or supposition assumed without proof, or one which is considered as self-evident; a truth to which assent may be demanded or challenged, without argument or evidence." {
     }
-
-    sense definition="To invite earnestly; to solicit. [Obs.] --Bp. Burnet" {
+    
+    sense definition="The enunciation of a self-evident problem, in distinction from an axiom, which is the enunciation of a self-evident theorem." {
+      
+      example sentence="The distinction between a postulate and an axiom lies in this, – that the latter is admitted to be self-evident, while the former may be agreed upon between two reasoners, and admitted by both, but not as proposition which it would be impossible to deny." {
+        citation source="Eng. Cyc."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Postulated." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To beg, or assume without proof; as, to postulate conclusions." {
+    }
+    
+    sense definition="To take without express consent; to assume." {
+      
+      example sentence="The Byzantine emperors appear to have . . . postulated a sort of paramount supremacy over this nation." {
+        citation source="W. Tooke."
+      }
+    }
+    
+    sense definition="To invite earnestly; to solicit." {
+    }
+  }
 }

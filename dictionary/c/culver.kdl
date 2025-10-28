@@ -1,13 +1,26 @@
 dictionary-entry headword="Culver" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cul\"ver" region="General American"
-
-  etymology "AS. culfre, perh. fr. L. columba."
-
-  part-of-speech pos="verb" {
-    sense definition="Culver (k?\"v?r), n. A dove. ``Culver in the falcon's fist.'' --Spenser. Culver \\Cul\"ver\\, n. [Abbrev. fr. .] A culverin. Falcon and culver on each tower Stood prompt their deadly hail to shower. --Sir W. Scott" {
-      cross-reference type="related term" target="Culverin"
+  
+  etymology "[AS. culfre, perh. fr. L. columba.]"
+  pronunciation respelling="(k?′v?r)" language="en" script="Latn"
+  pronunciation respelling="Cul′ver " language="en" script="Latn"
+  pronunciation respelling="Cul′ver" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A dove." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A culverin." {
+      
+      example sentence="""
+Falcon and culver on each tower
+ Stood prompt their deadly hail to shower.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
+  }
 }

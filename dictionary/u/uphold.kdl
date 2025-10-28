@@ -1,19 +1,33 @@
 dictionary-entry headword="Uphold" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Up*hold\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="To hold up; to lift on high; to elevate. The mournful train with groans, and hands upheld. Besought his pity. --Dryden" {
+  pronunciation respelling="Up-hold′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To hold up; to lift on high; to elevate." {
+      
+      example sentence="""
+The mournful train with groans, and hands upheld.
+ Besought his pity.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To keep erect; to support; to sustain; to keep from falling; to maintain. Honor shall uphold the humble in spirit. --Prov. xxix 3. Faulconbridge, In spite of spite, alone upholds the day. --Shak" {
+    
+    sense definition="To keep erect; to support; to sustain; to keep from falling; to maintain." {
+      
+      example sentence="Honor shall uphold the humble in spirit." {
+        citation source="Prov. xxix 3."
+      }
+      
+      example sentence="""
+Faulconbridge,
+ In spite of spite, alone upholds the day.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To aid by approval or encouragement; to countenance; as, to uphold a person in wrongdoing." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To aid by approval or encouragement; to countenance; as, to uphold a person in wrongdoing" {
-    }
-
-  }
-
 }

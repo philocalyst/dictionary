@@ -1,19 +1,21 @@
 dictionary-entry headword="Accomplice" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*com\"plice" region="General American"
-
-  etymology "Ac- (perh. for the article a or for L. ad) + E. complice. See {Complice}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A cooperator. [R.] Success unto our valiant general, And happiness to his accomplices! --Shak" {
+  
+  etymology "[Ac- (perh. for the article a or for L. ad) + E. complice. See Complice.]"
+  pronunciation respelling="Ac-com′plice" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A cooperator." {
+      
+      example sentence="""
+Success unto our valiant general,
+ And happiness to his accomplices!
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="An associate in the commission of a crime; a participator in an offense, whether a principal or an accessory. --Johnson. Note: It is followed by with or of before a person and by in (or sometimes of) before the crime; as, A was an accomplice with B in the murder of C. Dryden uses it with to before a thing. --Dryden. Syn: Abettor; accessory; assistant; associate; confederate; coadjutor; ally; promoter. See" {
-      label type="domain" value="Law"
-      example "And thou, the cursed accomplice of his treason."
-      example "Suspected for accomplice to the fire."
-      cross-reference type="related term" target="Abettor"
+    
+    sense definition="An associate in the commission of a crime; a participator in an offense, whether a principal or an accessory." {
     }
-
   }
-
 }

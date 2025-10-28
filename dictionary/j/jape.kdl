@@ -1,10 +1,24 @@
 dictionary-entry headword="Jape" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Prob. from the same source as gab,influenced by F. japper to yelp. See {Gab} to deceive."
-
-  part-of-speech pos="verb" {
-    sense definition="Jape , v. i. To jest; to play tricks; to jeer. [Obs.] --Chaucer. Jape \\Jape\\, v. t. To mock; to trick. --Chaucer. I have not been putting a jape upon you. --Sir W. Scott. The coy giggle of the young lady to whom he has imparted his latest merry jape. --W. Besant" {
+  
+  etymology "[Prob. from the same source as gab, influenced by F. japper to yelp. See Gab to deceive.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To jest; to play tricks; to jeer." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To mock; to trick." {
+      
+      example sentence="I have not been putting a jape upon you." {
+        citation source="Sir W. Scott."
+      }
+      
+      example sentence="The coy giggle of the young lady to whom he has imparted his latest merry jape." {
+        citation source="W. Besant."
+      }
+    }
+  }
 }

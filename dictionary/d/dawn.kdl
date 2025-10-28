@@ -1,20 +1,51 @@
 dictionary-entry headword="Dawn" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. dawnen, dawen, dagen, daien, AS. dagian to become day, to dawn, fr. dæg day; akin to D. dagen, G. tagen, Icel. daga, Dan. dages, Sw. dagas. See Day. √71.]"
+  pronunciation respelling="(da̤n)" language="en" script="Latn"
+  pronunciation respelling="(da̤nd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To begin to grow light in the morning; to grow light; to break, or begin to appear; as, the day dawns; the morning dawns." {
+      
+      example sentence="In the end of the Sabbath, as it began to dawn toward the first day of the week, came Mary Magdalene . . . to see the sepulcher." {
+        citation source="Matt. xxviii. 1."
+      }
+    }
+    
+    sense definition="To began to give promise; to begin to appear or to expand." {
+      
+      example sentence="When life awakes, and dawns at every line." {
+        citation source="Pope."
+      }
+      
+      example sentence="Dawn on our darkness and lend us thine aid." {
+        citation source="Heber,"
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="The break of day; the first appearance of light in the morning; show of approaching sunrise. And oft at dawn, deep noon, or falling eve. --Thomson. No sun, no moon, no morn, no noon, No dawn, no dusk, no proper time of day. --Hood" {
+    
+    sense definition="The break of day; the first appearance of light in the morning; show of approaching sunrise." {
+      
+      example sentence="And oft at dawn, deep noon, or falling eve." {
+        citation source="Thomson."
+      }
+      
+      example sentence="""
+No sun, no moon, no morn, no noon,
+ No dawn, no dusk, no proper time of day.
+""" {
+        citation source="Hood."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="First opening or expansion; first appearance; beginning; rise. --Thomson. These tender circumstances diffuse a dawn of serenity over the soul. --Pope. Dawn \\Dawn\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      example "The dawn of time."
-      cross-reference type="related term" target="Dawned"
+    
+    sense definition="First opening or expansion; first appearance; beginning; rise." {
+      
+      example sentence="These tender circumstances diffuse a dawn of serenity over the soul." {
+        citation source="Pope."
+      }
     }
-
   }
-
-  phrase key="Dawning" {
-    definition "To begin to grow light in the morning; to grow light; to break, or begin to appear; as, the day dawns; the morning dawns. In the end of the Sabbath, as it began to dawn toward the first day of the week, came Mary Magdalene . . . to see the sepulcher. --Matt. xxviii. 1"
-  }
-
 }

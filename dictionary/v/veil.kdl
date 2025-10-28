@@ -1,46 +1,63 @@
 dictionary-entry headword="Veil" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Something hung up, or spread out, to intercept the view, and hide an object; a cover; a curtain; esp., a screen, usually of gauze, crape, or similar diaphnous material, to hide or protect the face. The veil of the temple was rent in twain. --Matt. xxvii. 51. She, as a veil down to the slender waist, Her unadorn['e]d golden tresses wore. --Milton" {
-    }
-
-    sense definition="A cover; disguise; a mask; a pretense. [I will] pluck the borrowed veil of modesty from the so seeming Mistress Page. --Shak" {
-    }
-
-    sense definition="The calyptra of mosses. (b) A membrane connecting the margin of the pileus of a mushroom with the stalk; -- called also" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="velum"
-    }
-
-    sense definition="A covering for a person or thing; as, a nun's veil; a paten veil; an altar veil" {
-      label type="domain" value="Eccl"
-    }
-
-    sense definition="To let fail; to allow or cause to sink. [Obs.] Vail your regard Upon a wronged, I would fain have said, a maid! --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OE. veile, OF. veile, F. voile, L. velum a sail, covering, curtain, veil, probably fr. vehere to bear, carry, and thus originally, that which bears the ship on. See Vehicle, and cf. Reveal.]"
+  pronunciation respelling="(vāl)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) Same as , 3" {
-      cross-reference type="related term" target="Velum"
+    
+    sense definition="Something hung up, or spread out, to intercept the view, and hide an object; a cover; a curtain; esp., a screen, usually of gauze, crape, or similar diaphanous material, to hide or protect the face." {
+      
+      example sentence="The veil of the temple was rent in twain." {
+        citation source="Matt. xxvii. 51."
+      }
+      
+      example sentence="""
+She, as a veil down to the slender waist,
+ Her unadornéd golden tresses wore.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To lower, or take off, in token of inferiority, reverence, submission, or the like. France must vail her lofty-plumed crest! --Shak. Without vailing his bonnet or testifying any reverence for the alleged sanctity of the relic. --Sir. W. Scott. Vail \\Vail\\, v. i. To yield or recede; to give place; to show respect by yielding, uncovering, or the like. [Written also , and" {
-      cross-reference type="related term" target="vale"
+    
+    sense definition="A cover; a disguise; a mask; a pretense." {
+      
+      example sentence="[I will] pluck the borrowed veil of modesty from the so seeming Mistress Page." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The calyptra of mosses." {
+    }
+    
+    sense definition="A membrane connecting the margin of the pileus of a mushroom with the stalk; – called also velum." {
+    }
+    
+    sense definition="A covering for a person or thing; as, a nun’s veil; a paten veil; an altar veil." {
+    }
+    
+    sense definition="Same as Velum, 3." {
+      
+      label type="domain" value="Eccl."
+    }
   }
-
-  phrase key="To take the veil" {
-    definition "to receive or be covered with, a veil, as a nun, in token of retirement from the world; to become a nun. Veil \\Veil\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To throw a veil over; to cover with a veil." {
+      
+      example sentence="""
+Her face was veiled; yet to my fancied sight,
+ Love, sweetness, goodness, in her person shined.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Fig.: To invest; to cover; to hide; to conceal." {
+      
+      example sentence="To keep your great pretenses veiled." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Veiling" {
-    definition "To throw a veil over; to cover with a veil. Her face was veiled; yet to my fancied sight, Love, sweetness, goodness, in her person shined. --Milton"
-  }
-
-  phrase key="veil" {
-    definition "] Thy convenience must vail to thy neighbor's necessity. --South"
-  }
-
 }

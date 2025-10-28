@@ -1,20 +1,44 @@
 dictionary-entry headword="Dissemble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*sem\"ble" region="General American"
-
-  etymology "imp. & p. p. {Dissembled}; p. pr. & vb. n. {Dissembling}."
-
-  part-of-speech pos="verb" {
-    sense definition="Dissemble , v. t. [OF. dissembler to be dissimilar; pref. dis- (L. dis-) + F. sembler to seem, L. simulare to simulate; cf. L. dissimulare to dissemble. See" {
+  
+  etymology "[OF. dissembler to be dissimilar; pref. dis- (L. dis-) + F. sembler to seem, L. simulare to simulate; cf. L. dissimulare to dissemble. See Simulate, and cf. Dissimulate.]"
+  pronunciation respelling="Dis-sem′ble" language="en" script="Latn"
+  pronunciation respelling="Dis-sem′ble" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To hide under a false semblance or seeming; to feign (something) not to be what it really is; to put an untrue appearance upon; to disguise; to mask." {
+      
+      example sentence="Dissemble all your griefs and discontents." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Perhaps it was right to dissemble your love,
+ But – why did you kick me down stairs?
+""" {
+        citation source="J. P. Kemble."
+      }
     }
-
+    
+    sense definition="To put on the semblance of; to make pretense of; to simulate; to feign." {
+      
+      example sentence="He soon dissembled a sleep." {
+        citation source="Tatler."
+      }
+    }
   }
-
-  phrase key="Simulate" {
-    definition "To hide under a false semblance or seeming; to feign (something) not to be what it really is; to put an untrue appearance upon; to disguise; to mask. Dissemble all your griefs and discontents. --Shak. Perhaps it was right to dissemble your love, But -- why did you kick me down stairs? --J. P. Kemble"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To conceal the real fact, motives, intention, or sentiments, under some pretense; to assume a false appearance; to act the hypocrite." {
+      
+      example sentence="He that hateth dissembleth with his lips." {
+        citation source="Prov. xxvi. 24."
+      }
+      
+      example sentence="He [an enemy] dissembles when he assumes an air of friendship." {
+        citation source="C. J. Smith."
+      }
+    }
   }
-
-  phrase key="Conceal" {
-    definition "He dissembles when he assumes an air of friendship. --C. J. Smith"
-  }
-
 }

@@ -1,18 +1,29 @@
 dictionary-entry headword="Console" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*sole\"" region="General American"
-
-  etymology "imp. & p. p. {Consoled}; p. pr. & vb. n. {Consoling}."
-
-  part-of-speech pos="verb" {
-    sense definition="Console , v. t. [L. consolari,. p. p. consolatus; con- + solari to console, comfort: cf. F. consoler. See .] To cheer in distress or depression; to alleviate the grief and raise the spirits of; to relieve; to comfort; to soothe. And empty heads console with empty sound. --Pope. I am much consoled by the reflection that the religion of Christ has been attacked in vain by all the wits and philosophers, and its triumph has been complete. --P. Henry. Syn: To comfort; solace; soothe; cheer; sustain; encourage; support. See . Console \\Con\"sole\\, n. [F.] A bracket whose projection is not more than half its height. (b) Any small bracket; also, a console table" {
-      cross-reference type="related term" target="Solace"
-      cross-reference type="related term" target="Comfort"
+  
+  etymology "[L. consolari,. p. p. consolatus; con- + solari to console, comfort: cf. F. consoler. See Solace.]"
+  pronunciation respelling="Con-sole′" language="en" script="Latn"
+  pronunciation respelling="Con′sole" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cheer in distress or depression; to alleviate the grief and raise the spirits of; to relieve; to comfort; to soothe." {
+      
+      example sentence="And empty heads console with empty sound." {
+        citation source="Pope."
+      }
+      
+      example sentence="I am much consoled by the reflection that the religion of Christ has been attacked in vain by all the wits and philosophers, and its triumph has been complete." {
+        citation source="P. Henry."
+      }
     }
-
   }
-
-  phrase key="Console table" {
-    definition "a table whose top is supported by two or more consoles instead of legs"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bracket whose projection is not more than half its height." {
+    }
+    
+    sense definition="Any small bracket; also, a console table." {
+    }
   }
-
 }

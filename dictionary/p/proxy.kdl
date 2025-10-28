@@ -1,37 +1,39 @@
 dictionary-entry headword="Proxy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Prox\"y" region="General American"
-
-  etymology "L. procuratio: cf. F. procuration. See {Procure}."
-
+  
+  etymology "[Contr. from procuracy. Cf. Proctor.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Prox′y" language="en" script="Latn"
+  pronunciation respelling="Prox′y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Proxy , n.; pl. . [Contr. from procuracy. Cf" {
-      cross-reference type="related term" target="Proxies"
+    
+    sense definition="The agency for another who acts through the agent; authority to act for another, esp. to vote in a legislative or corporate capacity." {
+      
+      example sentence="I have no man’s proxy: I speak only for myself." {
+        citation source="Burke."
+      }
     }
-
-    sense definition="The act of procuring; procurement" {
+    
+    sense definition="The person who is substituted or deputed to act or vote for another." {
+      
+      example sentence="Every peer . . . may make another lord of parliament his proxy, to vote for him in his absence." {
+        citation source="Blackstone."
+      }
     }
-
-    sense definition="The management of another's affairs" {
+    
+    sense definition="A writing by which one person authorizes another to vote in his stead, as in a corporation meeting." {
     }
-
+    
+    sense definition="The written appointment of a proctor in suits in the ecclesiastical courts." {
+    }
+    
+    sense definition="See Procuration." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The instrument by which a person is empowered to transact the affairs of another; a proxy" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To act or vote by proxy; to do anything by the agency of another." {
     }
-
-    sense definition="(Ch. of Eng.) A sum of money paid formerly to the bishop or archdeacon, now to the ecclesiastical commissioners, by an incumbent, as a commutation for entertainment at the time of visitation; -- called also" {
-      cross-reference type="related term" target="proxy"
-    }
-
   }
-
-  phrase key="Proctor" {
-    definition "The agency for another who acts through the agent; authority to act for another, esp. to vote in a legislative or corporate capacity. I have no man's proxy: I speak only for myself. --Burke"
-  }
-
-  phrase key="Procuration money" {
-    definition "money paid for procuring a loan. --Blackstone"
-  }
-
 }

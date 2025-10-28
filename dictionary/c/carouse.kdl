@@ -1,17 +1,52 @@
 dictionary-entry headword="Carouse" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ca*rouse\"" region="General American"
-
-  etymology "Archaic"
-
-  part-of-speech pos="verb" {
-    sense definition="Carouse v. t. To drink up; to drain; to drink freely or jovially. Guests carouse the sparkling tears of the rich grape. --Denham. Egypt's wanton queen, Carousing gems, herself dissolved in love. --Young. Carouse \\Ca*rouse\"\\ (k[.a]*rouz\"), n. [F. carrousse, earlier carous, fr. G. garaus finishing stroke, the entire emptying of the cup in drinking a health; gar entirely + aus out. See" {
+  
+  etymology "[F. carrousse, earlier carous, fr. G. garaus finishing stroke, the entire emptying of the cup in drinking a health; gar entirely + aus out. See Yare, and Out.]"
+  pronunciation respelling="(kȧ-rouz′)" language="en" script="Latn"
+  pronunciation respelling="Ca-rouse′ " language="en" script="Latn"
+  pronunciation respelling="Ca-rouse′" language="en" script="Latn"
+  pronunciation respelling="Ca-rouse′ " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A large draught of liquor." {
+      
+      example sentence="Drink carouses to the next day’s fate." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A drinking match; a carousal." {
+      
+      example sentence="The early feast and late carouse." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Yare" {
-    definition "A large draught of liquor. --Sir J. Davies. Drink carouses to the next day's fate. --Shak"
-    example "A full carouse of sack."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To drink deeply or freely in compliment; to take part in a carousal; to engage in drunken revels." {
+      
+      example sentence="He had been aboard, carousing to his mates." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To drink up; to drain; to drink freely or jovially." {
+      
+      example sentence="Guests carouse the sparkling tears of the rich grape." {
+        citation source="Denham."
+      }
+      
+      example sentence="""
+Egypt's wanton queen,
+ Carousing gems, herself dissolved in love.
+""" {
+        citation source="Young."
+      }
+    }
+  }
 }

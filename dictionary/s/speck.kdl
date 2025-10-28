@@ -1,18 +1,38 @@
 dictionary-entry headword="Speck" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Speck , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Specked"
+  
+  etymology "[Cf. Icel. spik blubber, AS. spic, D. spek, G. speck.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The blubber of whales or other marine mammals; also, the fat of the hippopotamus." {
+      
+      label type="domain" value="Naut."
     }
-
   }
-
-  phrase key="Specking" {
-    definition "] To cause the presence of specks upon or in, especially specks regarded as defects or blemishes; to spot; to speckle; as, paper specked by impurities in the water used in its manufacture. Carnation, purple, azure, or specked with gold. --Milton. Speck \\Speck\\, n. The blubber of whales or other marine mammals; also, the fat of the hippopotamus"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small discolored place in or on anything, or a small place of a color different from that of the main substance; a spot; a stain; a blemish; as, a speck on paper or loth; specks of decay in fruit." {
+    }
+    
+    sense definition="A very small thing; a particle; a mite; as, specks of dust; he has not a speck of money." {
+      
+      example sentence="Many bright specks bubble up along the blue Egean." {
+        citation source="Landor."
+      }
+    }
+    
+    sense definition="A small etheostomoid fish (Ulocentra stigmaea) common in the Eastern United States." {
+    }
   }
-
-  phrase key="Speck falls" {
-    definition "A small discolored place in or on anything, or a small place of a color different from that of the main substance; a spot; a stain; a blemish; as, a speck on paper or loth; specks of decay in fruit. --Anson"
-    example "Gray sand, with black specks."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause the presence of specks upon or in, especially specks regarded as defects or blemishes; to spot; to speckle; as, paper specked by impurities in the water used in its manufacture." {
+      
+      example sentence="Carnation, purple, azure, or specked with gold." {
+        citation source="Milton."
+      }
+    }
   }
-
 }

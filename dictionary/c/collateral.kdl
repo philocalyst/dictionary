@@ -1,35 +1,59 @@
 dictionary-entry headword="Collateral" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Col*lat\"er*al" region="General American"
-
-  etymology "LL. collateralis; col- + lateralis lateral. See {Lateral}."
-
-  part-of-speech pos="noun" {
-    sense definition="Coming from, being on, or directed toward, the side; as, collateral pressure. --Shak" {
-      example "Collateral light."
-    }
-
-    sense definition="Acting in an indirect way. If by direct or by collateral hand They find us touched, we will our kingdom give . . . To you in satisfaction. --Shak" {
-    }
-
-    sense definition="Tending toward the same conclusion or result as something else; additional; as, collateral evidence. Yet the attempt may give Collateral interest to this homely tale. --Wordsworth" {
-    }
-
-    sense definition="Descending from the same stock or ancestor, but not in the same line or branch or one from the other; -- opposed to lineal. Note: Lineal descendants proceed one from another in a direct line; collateral relations spring from a common ancestor, but from different branches of that common stirps or stock. Thus the children of brothers are collateral relations, having different fathers, but a common grandfather. --Blackstone. Collateral \\Col*lat\"er*al\\, n" {
-      label type="domain" value="Genealogy"
-    }
-
-    sense definition="Collateral security; that which is pledged or deposited as collateral security" {
-    }
-
-  }
-
+  
+  etymology "[LL. collateralis; col- + lateralis lateral. See Lateral.]"
+  pronunciation respelling="(kŏl-lăt′ẽr-al)" language="en" script="Latn"
+  pronunciation respelling="Col-lat′er-al " language="en" script="Latn"
+  pronunciation respelling="Col-lat′er-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Related to, but not strictly a part of, the main thing or matter under consideration; hence, subordinate; not chief or principal; as, collateral interest; collateral issues. That he [Attebury] was altogether in the wrong on the main question, and on all the collateral questions springing out of it, . . . is true. --Macaulay" {
+    
+    sense definition="Coming from, being on, or directed toward, the side; as, collateral pressure." {
     }
-
-    sense definition="A collateral relative. --Ayliffe" {
+    
+    sense definition="Acting in an indirect way." {
+      
+      example sentence="""
+If by direct or by collateral hand
+ They find us touched, we will our kingdom give . . . 
+ To you in satisfaction.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Related to, but not strictly a part of, the main thing or matter under consideration; hence, subordinate; not chief or principal; as, collateral interest; collateral issues." {
+      
+      example sentence="That he [Attebury] was altogether in the wrong on the main question, and on all the collateral questions springing out of it, . . . is true." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="Tending toward the same conclusion or result as something else; additional; as, collateral evidence." {
+      
+      example sentence="""
+Yet the attempt may give
+ Collateral interest to this homely tale.
+""" {
+        citation source="Wordsworth."
+      }
+    }
+    
+    sense definition="Descending from the same stock or ancestor, but not in the same line or branch or one from the other; – opposed to lineal." {
+      
+      label type="domain" value="Med. & Physiol."
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Mil."
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A collateral relative." {
+    }
+    
+    sense definition="Collateral security; that which is pledged or deposited as collateral security." {
+    }
+  }
 }

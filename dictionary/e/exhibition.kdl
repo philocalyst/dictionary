@@ -1,26 +1,34 @@
 dictionary-entry headword="Exhibition" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex`hi*bi\"tion" region="General American"
-
-  etymology "L. exhibitio a delivering: cf. F. exhibition."
-
+  
+  etymology "[L. exhibitio a delivering: cf. F. exhibition.]"
+  pronunciation respelling="Exˊhi-bi′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of exhibiting for inspection, or of holding forth to view; manifestation; display" {
+    
+    sense definition="The act of exhibiting for inspection, or of holding forth to view; manifestation; display." {
     }
-
-    sense definition="Sustenance; maintenance; allowance, esp. for meat and drink; pension. Specifically: Private benefaction for the maintenance of scholars. What maintenance he from his friends receives, Like exhibition thou shalt have from me. --Shak. I have given more exhibitions to scholars, in my days, than to the priests. --Tyndale" {
-      label type="domain" value="Eng. Univ"
+    
+    sense definition="That which is exhibited, held forth, or displayed; also, any public show; a display of works of art, or of feats of skill, or of oratorical or dramatic ability; as, an exhibition of animals; an exhibition of pictures, statues, etc.; an industrial exhibition." {
     }
-
+    
+    sense definition="Sustenance; maintenance; allowance, esp. for meat and drink; pension." {
+    }
+    
+    sense definition="Private benefaction for the maintenance of scholars." {
+      
+      example sentence="""
+What maintenance he from his friends receives,
+ Like exhibition thou shalt have from me.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="I have given more exhibitions to scholars, in my days, than to the priests." {
+        citation source="Tyndale."
+      }
+    }
+    
+    sense definition="The act of administering a remedy." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which is exhibited, held forth, or displayed; also, any public show; a display of works of art, or of feats of skill, or of oratorical or dramatic ability; as, an exhibition of animals; an exhibition of pictures, statues, etc.; an industrial exhibition" {
-    }
-
-    sense definition="The act of administering a remedy" {
-      label type="domain" value="Medicine"
-    }
-
-  }
-
 }

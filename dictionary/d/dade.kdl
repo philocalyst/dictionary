@@ -1,15 +1,27 @@
 dictionary-entry headword="Dade" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Dade , v. i. To walk unsteadily, as a child in leading strings, or just learning to walk; to move slowly. No sooner taught to dade, but from their mother trip. --Drayton. Dade \\Dade\\, v. t. [Of. uncertain origin. Cf" {
-      cross-reference type="related term" target="Dandle"
+  
+  etymology "[Of. uncertain origin. Cf. Dandle, Daddle.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To hold up by leading strings or by the hand, as a child while he toddles." {
+      
+      example sentence="""
+Little children when they learn to go
+ By painful mothers daded to and fro.
+""" {
+        citation source="Drayton."
+      }
     }
-
   }
-
-  phrase key="Daddle" {
-    definition "] To hold up by leading strings or by the hand, as a child while he toddles. Little children when they learn to go By painful mothers daded to and fro. --Drayton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To walk unsteadily, as a child in leading strings, or just learning to walk; to move slowly." {
+      
+      example sentence="No sooner taught to dade, but from their mother trip." {
+        citation source="Drayton."
+      }
+    }
   }
-
 }

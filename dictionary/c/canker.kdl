@@ -1,38 +1,80 @@
 dictionary-entry headword="Canker" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Can\"ker" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A corroding or sloughing ulcer; esp. a spreading gangrenous ulcer or collection of ulcers in or about the mouth; -- called also , , and" {
-      cross-reference type="related term" target="water canker"
-      cross-reference type="related term" target="canker of the mouth"
-      cross-reference type="related term" target="noma"
-    }
-
-    sense definition="A disease incident to trees, causing the bark to rot and fall off" {
-      label type="domain" value="Hort"
-    }
-
-    sense definition="An obstinate and often incurable disease of a horse's foot, characterized by separation of the horny portion and the development of fungoid growths; -- usually resulting from neglected thrush" {
-      label type="domain" value="Far"
-    }
-
-    sense definition="A kind of wild, worthless rose; the dog-rose. To put down Richard, that sweet lovely rose. And plant this thorm, this canker, Bolingbroke. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OE. canker, cancre, AS. cancer (akin to D. kanker, OHG chanchar.), fr. L. cancer a cancer; or if a native word, cf. Gr. � excrescence on tree, � gangrene. Cf. also OF. cancre, F. chancere, fr. L. cancer. See cancer, and cf. Chancre.]"
+  pronunciation respelling="(kăṉ′kẽr)" language="en" script="Latn"
+  pronunciation respelling="(kăṉ′kẽr)" language="en" script="Latn"
+  pronunciation respelling="(-kẽrd)" language="en" script="Latn"
+  pronunciation respelling="Can′ker " language="en" script="Latn"
+  pronunciation respelling="Can′ker " language="en" script="Latn"
+  pronunciation respelling="Can′ker" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Anything which corrodes, corrupts, or destroy. The cankers of envy and faction. --Temple" {
+    
+    sense definition="A corroding or sloughing ulcer; esp. a spreading gangrenous ulcer or collection of ulcers in or about the mouth; – called also water canker, canker of the mouth, and noma." {
     }
-
+    
+    sense definition="Anything which corrodes, corrupts, or destroy." {
+      
+      example sentence="The cankers of envy and faction." {
+        citation source="Temple."
+      }
+    }
+    
+    sense definition="A disease incident to trees, causing the bark to rot and fall off." {
+    }
+    
+    sense definition="An obstinate and often incurable disease of a horse’s foot, characterized by separation of the horny portion and the development of fungoid growths; – usually resulting from neglected thrush." {
+    }
+    
+    sense definition="A kind of wild, worthless rose; the dog-rose." {
+      
+      example sentence="""
+To put down Richard, that sweet lovely rose.
+ And plant this thorm, this canker, Bolingbroke.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Black canker" {
-    definition "See under . Canker \\Can\"ker\\ (k[ng]\"k[~e]r), v. t. [imp. & p. p"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To affect as a canker; to eat away; to corrode; to consume." {
+      
+      example sentence="No lapse of moons can canker Love." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To infect or pollute; to corrupt." {
+      
+      example sentence="A tithe purloined cankers the whole estate." {
+        citation source="Herbert."
+      }
+    }
   }
-
-  phrase key="Cankered" {
-    definition "To affect as a canker; to eat away; to corrode; to consume. No lapse of moons can canker Love. --Tennyson"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To waste away, grow rusty, or be oxidized, as a mineral." {
+      
+      example sentence="Silvering will sully and canker more than gliding." {
+        citation source="Bacom."
+      }
+    }
+    
+    sense definition="To be or become diseased, or as if diseased, with canker; to grow corrupt; to become venomous." {
+      
+      example sentence="Deceit and cankered malice." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+As with age his body uglier grows,
+ So his mind cankers.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

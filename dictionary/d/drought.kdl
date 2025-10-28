@@ -1,19 +1,29 @@
 dictionary-entry headword="Drought" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. droght, drougth, dru??, AS. druga?, from drugian to dry. See {Dry}, and cf. {Drouth}, which shows the original final sound."
-
+  
+  etymology "[OE. droght, drougth, druȝð, AS. drugað, from drugian to dry. See Dry, and cf. Drouth, which shows the original final sound.]"
+  pronunciation respelling="(drout)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dryness; want of rain or of water; especially, such dryness of the weather as affects the earth, and prevents the growth of plants; aridity. The drought of March hath pierced to the root. --Chaucer. In a drought the thirsty creatures cry. --Dryden" {
+    
+    sense definition="Dryness; want of rain or of water; especially, such dryness of the weather as affects the earth, and prevents the growth of plants; aridity." {
+      
+      example sentence="The drought of March hath pierced to the root." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="In a drought the thirsty creatures cry." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Thirst; want of drink. --Johnson" {
+    
+    sense definition="Thirst; want of drink." {
     }
-
+    
+    sense definition="Scarcity; lack." {
+      
+      example sentence="A drought of Christian writers caused a dearth of all history." {
+        citation source="Fuller."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Scarcity; lack. A drought of Christian writers caused a dearth of all history. --Fuller" {
-    }
-
-  }
-
 }

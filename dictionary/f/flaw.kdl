@@ -1,13 +1,63 @@
 dictionary-entry headword="Flaw" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Flaw , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Flawed"
+  
+  etymology "[OE. flai, flaw flake; cf. Sw. flaga flaw, crack, breach, flake, D. vlaag gust of wind, Norw. flage, flaag, and E. flag a flat stone.]"
+  pronunciation respelling="(fla̤)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A crack or breach; a gap or fissure; a defect of continuity or cohesion; as, a flaw in a knife or a vase." {
+      
+      example sentence="""
+This heart
+ Shall break into a hundered thousand flaws.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A defect; a fault; as, a flaw in reputation; a flaw in a will, in a deed, or in a statute." {
+      
+      example sentence="Has not this also its flaws and its dark side?" {
+        citation source="South."
+      }
+    }
+    
+    sense definition="A sudden burst of noise and disorder; a tumult; uproar; a quarrel." {
+      
+      example sentence="""
+And deluges of armies from the town
+ Came pouring in; I heard the mighty flaw.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A sudden burst or gust of wind of short duration." {
+      
+      example sentence="Snow, and hail, and stormy gust and flaw." {
+        citation source="Milton."
+      }
+      
+      example sentence="Like flaws in summer laying lusty corn." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Flawing" {
-    definition "To crack; to make flaws in. The brazen caldrons with the frosts are flawed. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To crack; to make flaws in." {
+      
+      example sentence="The brazen caldrons with the frosts are flawed." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To break; to violate; to make of no effect." {
+      
+      example sentence="France hath flawed the league." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

@@ -1,29 +1,72 @@
 dictionary-entry headword="Spend" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To expend money or any other possession; to consume, use, waste, or part with, anything; as, he who gets easily spends freely. He spends as a person who knows that he must come to a reckoning. --South" {
+  
+  etymology "[AS. spendan (in comp.), fr. L. expendere or dispendere to weigh out, to expend, dispense. See Pendant, and cf. Dispend, Expend, Spence, Spencer.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To weigh or lay out; to dispose of; to part with; as, to spend money for clothing." {
+      
+      example sentence="Spend thou that in the town." {
+        citation source="Shak."
+      }
+      
+      example sentence="Wherefore do ye spend money for that which is not bread?" {
+        citation source="Isa. lv. 2."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To waste or wear away; to be consumed; to lose force or strength; to vanish; as, energy spends in the using of it. The sound spendeth and is dissipated in the open air. --Bacon" {
+    
+    sense definition="To bestow; to employ; – often with on or upon." {
+      
+      example sentence="""
+I . . . am never loath
+ To spend my judgment.
+""" {
+        citation source="Herbert."
+      }
     }
-
-    sense definition="To be diffused; to spread. The vines that they use for wine are so often cut, that their sap spendeth into the grapes. --Bacon" {
+    
+    sense definition="To consume; to waste; to squander; to exhaust; as, to spend an estate in gaming or other vices." {
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To break ground; to continue working. Spend \\Spend\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Mining"
-      cross-reference type="related term" target="Spent"
+    
+    sense definition="To pass, as time; to suffer to pass away; as, to spend a day idly; to spend winter abroad." {
+      
+      example sentence="We spend our years as a tale that is told." {
+        citation source="Ps. xc. 9."
+      }
     }
-
+    
+    sense definition="To exhaust of force or strength; to waste; to wear away; as, the violence of the waves was spent." {
+      
+      example sentence="Their bodies spent with long labor and thirst." {
+        citation source="Knolles."
+      }
+    }
   }
-
-  phrase key="Spending" {
-    definition "To weigh or lay out; to dispose of; to part with; as, to spend money for clothing. Spend thou that in the town. --Shak. Wherefore do ye spend money for that which is not bread? --Isa. lv. 2"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To expend money or any other possession; to consume, use, waste, or part with, anything; as, he who gets easily spends freely." {
+      
+      example sentence="He spends as a person who knows that he must come to a reckoning." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="To waste or wear away; to be consumed; to lose force or strength; to vanish; as, energy spends in the using of it." {
+      
+      example sentence="The sound spendeth and is dissipated in the open air." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To be diffused; to spread." {
+      
+      example sentence="The vines that they use for wine are so often cut, that their sap spendeth into the grapes." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To break ground; to continue working." {
+    }
   }
-
 }

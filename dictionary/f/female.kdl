@@ -1,29 +1,42 @@
 dictionary-entry headword="Female" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fe\"male" region="General American"
-
-  etymology "OE. femel, femal, F. femelle, fr. L. femella, dim. of femina woman. See {Feminine}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An individual of the sex which conceives and brings forth young, or (in a wider sense) which has an ovary and produces ova. The male and female of each living thing. --Drayton" {
-    }
-
-    sense definition="A plant which produces only that kind of reproductive organs which are capable of developing into fruit after impregnation or fertilization; a pistillate plant. Female \\Fe\"male\\, a" {
-      label type="domain" value="Botany"
-    }
-
-    sense definition="Belonging to the sex which conceives and gives birth to young, or (in a wider sense) which produces ova; not male. As patient as the female dove When that her golden couplets are disclosed. --Shak" {
-    }
-
-    sense definition="Belonging to an individual of the female sex; characteristic of woman; feminine; as, female tenderness. ``Female usurpation.'b8 --Milton. To the generous decision of a female mind, we owe the discovery of America. --Belknap" {
-    }
-
-  }
-
+  
+  etymology "[OE. femel, femal, F. femelle, fr. L. femella, dim. of femina woman. See Feminine.]"
+  pronunciation respelling="Fe′male" language="en" script="Latn"
+  pronunciation respelling="Fe′male" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Having pistils and no stamens; pistillate; or, in cryptogamous plants, capable of receiving fertilization" {
-      label type="domain" value="Botany"
+    
+    sense definition="An individual of the sex which conceives and brings forth young, or (in a wider sense) which has an ovary and produces ova." {
+      
+      example sentence="The male and female of each living thing." {
+        citation source="Drayton."
+      }
     }
-
+    
+    sense definition="A plant which produces only that kind of reproductive organs which are capable of developing into fruit after impregnation or fertilization; a pistillate plant." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Belonging to the sex which conceives and gives birth to young, or (in a wider sense) which produces ova; not male." {
+      
+      example sentence="""
+As patient as the female dove
+ When that her golden couplets are disclosed.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Belonging to an individual of the female sex; characteristic of woman; feminine; as, female tenderness." {
+      
+      example sentence="To the generous decision of a female mind, we owe the discovery of America." {
+        citation source="Belknap."
+      }
+    }
+    
+    sense definition="Having pistils and no stamens; pistillate; or, in cryptogamous plants, capable of receiving fertilization." {
+    }
+  }
 }

@@ -1,14 +1,62 @@
 dictionary-entry headword="Quest" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. OF. quester, F. qu[^e"
-
-  part-of-speech pos="verb" {
-    sense definition="Quest , v. t. ter. See" {
+  
+  etymology "[OF. queste, F. quête, fr. L. quaerere, quaesitum, to seek for, to ask. Cf. Query, Question.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of seeking, or looking after anything; attempt to find or obtain; search; pursuit; as, to rove in quest of game, of a lost child, of property, etc." {
+      
+      example sentence="Upon an hard adventure yet in quest." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Cease your quest of love." {
+        citation source="Shak."
+      }
+      
+      example sentence="There ended was his quest, there ceased his care." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Request; desire; solicitation." {
+      
+      example sentence="""
+Gad not abroad at every quest and call
+ Of an untrained hope or passion.
+""" {
+        citation source="Herbert."
+      }
+    }
+    
+    sense definition="Those who make search or inquiry, taken collectively." {
+      
+      example sentence="The senate hath sent about three several quests to search you out." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Inquest; jury of inquest." {
+      
+      example sentence="What lawful quest have given their verdict ?" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Quest" {
-    definition "The act of seeking, or looking after anything; attempt to find or obtain; search; pursuit; as, to rove in quest of game, of a lost child, of property, etc. Upon an hard adventure yet in quest. --Spenser. Cease your quest of love. --Shak. There ended was his quest, there ceased his care. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To search for; to examine." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To go on a quest; to make a search; to go in pursuit; to beg." {
+      
+      example sentence="If his questing had been unsuccessful, he appeased the rage of hunger with some scraps of broken meat." {
+        citation source="Macaulay."
+      }
+    }
+  }
 }

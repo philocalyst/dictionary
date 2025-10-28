@@ -1,35 +1,35 @@
 dictionary-entry headword="Dirt" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. drit; kin to Icel. drit excrement, dr[=i"
-
-  part-of-speech pos="adjective" {
-    sense definition="Any foul of filthy substance, as excrement, mud, dust, etc.; whatever, adhering to anything, renders it foul or unclean; earth; as, a wagonload of dirt. Whose waters cast up mire and dirt. --Is. lvii" {
-    }
-
-  }
-
+  
+  etymology "[OE. drit; kin to Icel. drit excrement, drīta to dung, OD. drijten to dung, AS. gedrītan.]"
+  pronunciation respelling="(dẽrt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="2. Meanness; sordidness. Honors . . . thrown away upon dirt and infamy. --Melmoth" {
+    
+    sense definition="Any foul of filthy substance, as excrement, mud, dust, etc.; whatever, adhering to anything, renders it foul or unclean; earth; as, a wagonload of dirt." {
+      
+      example sentence="Whose waters cast up mire and dirt." {
+        citation source="Is. lvii. 20."
+      }
     }
-
-    sense definition="In placer mining, earth, gravel, etc., before washing" {
+    
+    sense definition="Meanness; sordidness." {
+      
+      example sentence="Honors . . . thrown away upon dirt and infamy." {
+        citation source="Melmoth."
+      }
     }
-
+    
+    sense definition="In placer mining, earth, gravel, etc., before washing." {
+      
+      label type="domain" value="Geom."
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Dirt bed" {
-    definition "a layer of clayey earth forming a stratum in a geological formation. Dirt beds are common among the coal measures"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make foul of filthy; to dirty." {
+    }
   }
-
-  phrase key="Dirt eating" {
-    definition "The use of certain kinds of clay for food, existing among some tribes of Indians; geophagism. --Humboldt. (b) Same as"
-  }
-
-  phrase key="Dirt pie" {
-    definition "clay or mud molded by children in imitation of pastry. --Otway (1684)"
-  }
-
-  phrase key="To eat dirt" {
-    definition "to submit in a meanly humble manner to insults; to eat humble pie. Dirt \\Dirt\\, v. t. To make foul of filthy; to dirty. --Swift"
-  }
-
 }

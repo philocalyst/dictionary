@@ -1,14 +1,29 @@
 dictionary-entry headword="Expletive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"ple*tive" region="General American"
-
-  etymology "L. expletivus, from expletus, p. p. of explere to fill up; ex out+plere to fill, akin to plenus full: cf. F. expl['e"
-
+  
+  etymology "[L. expletivus, from expletus, p. p. of explere to fill up; ex out+plere to fill, akin to plenus full: cf. F. explétif. See Full.]"
+  pronunciation respelling="Ex′ple-tive" language="en" script="Latn"
+  pronunciation respelling="Ex′ple-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Expletive , a. tif. See .] Filling up; hence, added merely for the purpose of filling up; superfluous. --Hallam. Expletive phrases to plump his speech. --Barrow. Expletive \\Ex\"ple*tive\\, n. A word, letter, or syllable not necessary to the sense, but inserted to fill a vacancy; an oath. While explectives their feeble aid to join, And ten low words oft creep in one dull line. --Pope" {
-      example "Expletive imagery."
-      cross-reference type="related term" target="Full"
+    
+    sense definition="Filling up; hence, added merely for the purpose of filling up; superfluous." {
+      
+      example sentence="Expletive phrases to plump his speech." {
+        citation source="Barrow."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A word, letter, or syllable not necessary to the sense, but inserted to fill a vacancy; an oath." {
+      
+      example sentence="""
+While explectives their feeble aid to join,
+ And ten low words oft creep in one dull line.
+""" {
+        citation source="Pope."
+      }
+    }
+  }
 }

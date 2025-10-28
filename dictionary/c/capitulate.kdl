@@ -1,16 +1,33 @@
 dictionary-entry headword="Capitulate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ca*pit\"u*late" region="General American"
-
+  
+  etymology "[LL. capitulatus, p. p. of capitulare to capitulate: cf. F. capituler. See Capitular, noun]"
+  pronunciation respelling="Ca-pit′u-late" language="en" script="Latn"
+  pronunciation respelling="Ca-pit′u-late" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To settle or draw up the heads or terms of an agreement, as in chapters or articles; to agree. [Obs.] There capitulates with the king . . . to take to wife his daughter Mary. --Heylin. There is no reason why the reducing of any agreement to certain heads or capitula should not be called to capitulate. --Trench" {
+    
+    sense definition="To settle or draw up the heads or terms of an agreement, as in chapters or articles; to agree." {
+      
+      example sentence="There capitulates with the king . . . to take to wife his daughter Mary." {
+        citation source="Heylin."
+      }
+      
+      example sentence="There is no reason why the reducing of any agreement to certain heads or capitula should not be called to capitulate." {
+        citation source="Trench."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To surrender on terms agreed upon (usually, drawn up under several heads); as, an army or a garrison capitulates. The Irish, after holding out a week, capitulated. --Macaulay" {
+    
+    sense definition="To surrender on terms agreed upon (usually, drawn up under several heads); as, an army or a garrison capitulates." {
+      
+      example sentence="The Irish, after holding out a week, capitulated." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To surrender or transfer, as an army or a fortress, on certain conditions." {
+    }
+  }
 }

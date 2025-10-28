@@ -1,41 +1,31 @@
 dictionary-entry headword="Scroll" language="en" script="Latn" is-multiword-expression=false {
-  etymology "A dim. of OE. scroue, scrowe (whence E. escrow), OF. escroe, escroue, F. ['e"
-
+  
+  etymology "[A dim. of OE. scroue, scrowe (whence E. escrow), OF. escroe, escroue, F. écrou entry in the jail book, LL. scroa scroll, probably of Teutonic origin; cf. OD. schroode a strip, shred, slip of paper, akin to E. shred. Cf. Shred, Escrow.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Scroll , n. crou entry in the jail book, LL. scroa scroll, probably of Teutonic origin; cf. OD. schroode a strip, shred, slip of paper, akin to E. shred. Cf" {
+    
+    sense definition="A roll of paper or parchment; a writing formed into a roll; a schedule; a list." {
+      
+      example sentence="The heavens shall be rolled together as a scroll." {
+        citation source="Isa. xxxiv. 4."
+      }
+      
+      example sentence="Here is the scroll of every man’s name." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="Rule , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Ruled"
+    
+    sense definition="An ornament formed of undulations giving off spirals or sprays, usually suggestive of plant form. Roman architectural ornament is largely of some scroll pattern." {
     }
-
+    
+    sense definition="A mark or flourish added to a person's signature, intended to represent a seal, and in some States allowed as a substitute for a seal." {
+    }
+    
+    sense definition="Same as Skew surface. See under Skew." {
+      
+      label type="domain" value="Arch."
+      
+      label type="domain" value="Mach."
+    }
   }
-
-  phrase key="Shred" {
-    definition "A roll of paper or parchment; a writing formed into a roll; a schedule; a list. The heavens shall be rolled together as a scroll. --Isa. xxxiv"
-  }
-
-  phrase key="Linen scroll" {
-    definition "See under"
-  }
-
-  phrase key="Scroll chuck" {
-    definition "an adjustable chuck, applicable to a lathe spindle, for centering and holding work, in which the jaws are adjusted and tightened simultaneously by turning a disk having in its face a spiral groove which is entered by teeth on the backs of the jaws"
-  }
-
-  phrase key="Scroll saw" {
-    definition "See under"
-  }
-
-  phrase key="Ruling" {
-    definition "To control the will and actions of; to exercise authority or dominion over; to govern; to manage. --Chaucer. A bishop then must be blameless; . . . one that ruleth well his own house, having his children in subjection. --1 Tim. iii. 2, 4"
-  }
-
-  phrase key="Ruled surface" {
-    definition "any surface that may be described by a straight line moving according to a given law; -- called also a"
-  }
-
 }

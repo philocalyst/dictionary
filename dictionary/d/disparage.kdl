@@ -1,14 +1,41 @@
 dictionary-entry headword="Disparage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*par\"age" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Disparage (?; 48), v. t. [imp. & p. p" {
+  
+  etymology "[OF. desparagier, F. déparager, to marry unequally; pref. des- (L. dis-) + F. parage extraction, lineage, from L. par equal, peer. See Peer.]"
+  pronunciation respelling="(?; 48)" language="en" script="Latn"
+  pronunciation respelling="Dis-par′age " language="en" script="Latn"
+  pronunciation respelling="Dis′pa-rageˊ" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To match unequally; to degrade or dishonor by an unequal marriage." {
+      
+      example sentence="""
+Alas! that any of my nation
+ Should ever so foul disparaged be.
+""" {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="To dishonor by a comparison with what is inferior; to lower in rank or estimation by actions or words; to speak slightingly of; to depreciate; to undervalue." {
+      
+      example sentence="Those forbidding appearances which sometimes disparage the actions of men sincerely pious." {
+        citation source="Bp. Atterbury."
+      }
+      
+      example sentence="Thou durst not thus disparage glorious arms." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Disparaged" {
-    definition "To match unequally; to degrade or dishonor by an unequal marriage. [Obs.] Alas! that any of my nation Should ever so foul disparaged be. --Chaucer"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Inequality in marriage; marriage with an inferior." {
+      
+      example sentence="Dissuaded her from such a disparage." {
+        citation source="Spenser."
+      }
+    }
   }
-
 }

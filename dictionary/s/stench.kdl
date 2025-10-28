@@ -1,16 +1,29 @@
 dictionary-entry headword="Stench" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Stench , n. [AS. stenc a strong smell, fr. stincan. See" {
+  
+  etymology "[AS. stenc a strong smell, fr. stincan. See Stink, intransitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To stanch." {
     }
-
   }
-
-  phrase key="Stink" {
-    definition "A smell; an odor. Clouds of savory stench involve the sky. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A smell; an odor." {
+      
+      example sentence="Clouds of savory stench involve the sky." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="An ill smell; an offensive odor; a stink." {
+    }
   }
-
-  phrase key="Stench trap" {
-    definition "a contrivance to prevent stench or foul air from rising from the openings of sewers, drains, etc. Stench \\Stench\\, v. t. To stanch. --Harvey. Stench \\Stench\\, v. t. [AS. stencan to emit a smell, fr. stincan to smell. See , n.] To cause to emit a disagreeable odor; to cause to stink. [Obs.] --Young"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To cause to emit a disagreeable odor; to cause to stink." {
+    }
   }
-
 }

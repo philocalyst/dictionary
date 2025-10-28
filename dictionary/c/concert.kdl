@@ -1,32 +1,66 @@
 dictionary-entry headword="Concert" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*cert\"" region="General American"
-
-  etymology "imp. & p. p. {Concerted}; p. pr. & vb. n. {Concerting}."
-
-  part-of-speech pos="noun" {
-    sense definition="To plan together; to settle or adjust by conference, agreement, or consultation. It was concerted to begin the siege in March. --Bp. Burnet" {
+  
+  etymology "[F. concerter, It. concertare, conertare, prob. from L. consertus, p. p. of conserere to join together; con- + serere to join together, influenced by concertare to contend; con- + centare to strive; properly, to try to decide; fr. cernere to distinguish. See Series, and cf. Concern.]"
+  pronunciation respelling="(kŏn′sẽrt)" language="en" script="Latn"
+  pronunciation respelling="Con-cert′" language="en" script="Latn"
+  pronunciation respelling="Con-cert′" language="en" script="Latn"
+  pronunciation respelling="Con′cert " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To plan together; to settle or adjust by conference, agreement, or consultation." {
+      
+      example sentence="It was concerted to begin the siege in March." {
+        citation source="Bp. Burnet."
+      }
     }
-
-    sense definition="Musical accordance or harmony; concord. Let us in concert to the season sing. --Cowper" {
+    
+    sense definition="To plan; to devise; to arrange." {
+      
+      example sentence="A commander had more trouble to concert his defense before the people than to plan . . . the campaign." {
+        citation source="Burke."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To plan; to devise; to arrange. A commander had more trouble to concert his defense before the people than to plan . . . the campaign. --Burke. Concert \\Con*cert\"\\, v. i. To act in harmony or conjunction; to form combined plans. The ministers of Denmark were appointed to concert with Talbot. --Bp. Burnet Concert \\Con\"cert\\ (k[o^]n\"s[~e]rt), n. [F. concert, It. concerto, conserto, fr. concertare. See , v. t.]" {
-      cross-reference type="related term" target="Concert"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To act in harmony or conjunction; to form combined plans." {
+      
+      example sentence="The ministers of Denmark were appointed to concert with Talbot." {
+        citation source="Bp. Burnet"
+      }
     }
-
-    sense definition="Agreement in a design or plan; union formed by mutual communication of opinions and views; accordance in a scheme; harmony; simultaneous action. All these discontents, how ruinous soever, have arisen from the want of a due communication and concert. --Swift" {
-    }
-
-    sense definition="A musical entertainment in which several voices or instruments take part. Visit by night your lady's chamber window With some sweet concert. --Shak. And boding screech owls make the concert full. --Shak" {
-    }
-
   }
-
-  phrase key="Concert pitch" {
-    definition "See under"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Agreement in a design or plan; union formed by mutual communication of opinions and views; accordance in a scheme; harmony; simultaneous action." {
+      
+      example sentence="All these discontents, how ruinous soever, have arisen from the want of a due communication and concert." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Musical accordance or harmony; concord." {
+      
+      example sentence="Let us in concert to the season sing." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="A musical entertainment in which several voices or instruments take part." {
+      
+      example sentence="""
+Visit by night your lady’s chamber window
+ With some sweet concert.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="And boding screech owls make the concert full." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

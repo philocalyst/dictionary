@@ -1,22 +1,58 @@
 dictionary-entry headword="Vaunt" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Vaunt , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Vaunted"
+  
+  etymology "[F. vanter, LL. vanitare, fr. L. vanus vain. See Vain.]"
+  pronunciation respelling="(vänt or va̤nt; 277)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To boast; to make a vain display of one’s own worth, attainments, decorations, or the like; to talk ostentatiously; to brag." {
+      
+      example sentence="Pride, which prompts a man to vaunt and overvalue what he is, does incline him to disvalue what he has." {
+        citation source="Gov. of Tongue."
+      }
     }
-
   }
-
-  phrase key="Vaunting" {
-    definition "] [F. vanter, LL. vanitare, fr. L. vanus vain. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To boast of; to make a vain display of; to display with ostentation. In the latter sense, the term usually used is flaunt." {
+      
+      example sentence="Charity vaunteth not itself, is not puffed up." {
+        citation source="1 Cor. xiii. 4."
+      }
+      
+      example sentence="My vanquisher, spoiled of his vaunted spoil." {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Vain" {
-    definition "] To boast; to make a vain display of one's own worth, attainments, decorations, or the like; to talk ostentatiously; to brag. Pride, which prompts a man to vaunt and overvalue what he is, does incline him to disvalue what he has. --Gov. of Tongue. Vaunt \\Vaunt\\, v. t. To boast of; to make a vain display of; to display with ostentation. Charity vaunteth not itself, is not puffed up. --1 Cor. xiii. 4. My vanquisher, spoiled of his vaunted spoil. --Milton. Vaunt \\Vaunt\\, n. A vain display of what one is, or has, or has done; ostentation from vanity; a boast; a brag. The spirits beneath, whom I seduced With other promises and other vaunts. --Milton. Vaunt \\Vaunt\\, n. [F. avant before, fore. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A vain display of what one is, or has, or has done; ostentation from vanity; a boast; a brag." {
+      
+      example sentence="""
+The spirits beneath, whom I seduced
+ With other promises and other vaunts.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Vanguard" {
-    definition "] The first part. --Shak. Vaunt \\Vaunt\\, v. t. [See , .] To put forward; to display. [Obs.] --Spenser. And what so else his person most may vaunt. --Spenser"
-    example "Vaunted spear."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The first part." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put forward; to display." {
+      
+      example sentence="And what so else his person most may vaunt." {
+        citation source="Spenser."
+      }
+    }
+  }
 }

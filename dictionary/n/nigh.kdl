@@ -1,15 +1,56 @@
 dictionary-entry headword="Nigh" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="preposition" {
-    sense definition="Nigh , prep. Near to; not remote or distant from. --Shak. Nigh \\Nigh\\, a. [Compar. ; superl. , or" {
-      example "was not this nigh shore?"
-      cross-reference type="related term" target="Nigher"
-      cross-reference type="related term" target="Nighest"
+  
+  etymology "[OE. nigh, neigh, neih, AS. neáh, nēh; akin to D. na, adv., OS. nāh, a., OHG. nāh, G. nah, a., nach to, after, Icel. nā (in comp.) nigh, Goth. nēhw, nēhwa, adv., nigh. Cf. Near, Neighbor, Next.]"
+  pronunciation respelling="(nī)" language="en" script="Latn"
+  pronunciation respelling="(nī′ẽr)" language="en" script="Latn"
+  pronunciation respelling="(nĕkst)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Not distant or remote in place or time; near." {
+      
+      example sentence="The loud tumult shows the battle nigh." {
+        citation source="Prior."
+      }
     }
-
+    
+    sense definition="Not remote in degree, kindred, circumstances, etc.; closely allied; intimate." {
+      
+      example sentence="Ye . . . are made nigh by the blood of Christ." {
+        citation source="Eph. ii. 13."
+      }
+    }
   }
-
-  phrase key="Next" {
-    definition "Not distant or remote in place or time; near. The loud tumult shows the battle nigh. --Prior"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="In a situation near in place or time, or in the course of events; near." {
+      
+      example sentence="He was sick, nigh unto death." {
+        citation source="Phil. ii. 27."
+      }
+      
+      example sentence="""
+He drew not nigh unheard; the angel bright,
+ Ere he drew nigh, his radiant visage turned.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Almost; nearly; as, he was nigh dead." {
+    }
   }
-
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To draw nigh (to); to approach; to come near." {
+    }
+  }
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="Near to; not remote or distant from." {
+    }
+  }
 }

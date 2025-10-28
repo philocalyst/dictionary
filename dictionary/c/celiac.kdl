@@ -1,19 +1,23 @@
 dictionary-entry headword="Celiac" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ce\"li*ac" region="General American"
-
+  
+  etymology "[L. coeliacus, Gr. �, fr. � belly, fr. κοῖλοσ hollow.]"
+  pronunciation respelling="Ce′li-ac" language="en" script="Latn"
+  pronunciation respelling="Cœ′li-ac" language="en" script="Latn"
+  pronunciation respelling="Ce′li-ac" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Celiac , a. See Cllac. Coeliac \\C[oe]\"li*ac\\, Celiac \\Ce\"li*ac\\, a. [L. coeliacus, Gr. ?, fr. ? belly, fr. ? hollow.] Relating to the abdomen, or to the cavity of the abdomen" {
-      label type="domain" value="Anat"
+    
+    sense definition="See Cœllac." {
     }
-
   }
-
-  phrase key="C[oe]liac artery" {
-    definition "the artery which issues from the aorta just below the diaphragm; -- called also"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Relating to the abdomen, or to the cavity of the abdomen." {
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="C[oe]liac flux" {
-    definition "a chronic flux or diarrhea of undigested food"
-  }
-
 }

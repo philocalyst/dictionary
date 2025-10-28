@@ -1,16 +1,30 @@
 dictionary-entry headword="Consummation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con`sum*ma\"tion" region="General American"
-
-  etymology "L. consummatio."
-
+  
+  etymology "[L. consummatio.]"
+  pronunciation respelling="(kŏnˊsŭm-mā′shŭn)" language="en" script="Latn"
+  pronunciation respelling="Conˊsum-ma′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Consummation , n. The act of consummating, or the state of being consummated; completed; completion; perfection; termination; end (as of the world or of life). ``Tis a consummation Devoutly to be wished. --Shak. From its original to its consummation. --Addison. Quiet consummation have, And renown['e]d be thy grave. --Shak" {
+    
+    sense definition="The act of consummating, or the state of being consummated; completion; perfection; termination; end (as of the world or of life)." {
+      
+      example sentence="""
+’T is a consummation
+ Devoutly to be wished.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="From its original to its consummation." {
+        citation source="Addison."
+      }
+      
+      example sentence="""
+Quiet consummation have,
+ And renownéd be thy grave.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Consummation of marrige" {
-    definition "completion of the connubial relation by actual cohabition"
-  }
-
 }

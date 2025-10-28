@@ -1,16 +1,37 @@
 dictionary-entry headword="Stunt" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. {Stint} a task."
-
-  part-of-speech pos="noun" {
-    sense definition="Stunt , n. A feat hard to perform; an act which is striking for the skill, strength, or the like, required to do it; a feat. [Colloq.] An extraordinary man does three or four different with remarkable dexterity. --The Bookman. He does not try to do stunts; and, above all, he does not care to go in swimming. --L. Hutton. Stunt \\Stunt\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      example "stunts"
-      cross-reference type="related term" target="Stunted"
+  
+  etymology "[See Stint.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To hinder from growing to the natural size; to prevent the growth of; to stint, to dwarf; as, to stunt a child; to stunt a plant." {
+      
+      example sentence="When, by a cold penury, I blast the abilities of a nation, and stunt the growth of its active energies, the ill or may do is beyond all calculation." {
+        citation source="Burke."
+      }
     }
-
   }
-
-  phrase key="Stunting" {
-    definition "A check in growth; also, that which has been checked in growth; a stunted animal or thing"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A check in growth; also, that which has been checked in growth; a stunted animal or thing." {
+    }
+    
+    sense definition="Specifically: A whale two years old, which, having been weaned, is lean, and yields but little blubber." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A feat hard to perform; an act which is striking for the skill, strength, or the like, required to do it; a feat." {
+      
+      example sentence="An extraordinary man does three or four different “stunts” with remarkable dexterity." {
+        citation source="The Bookman."
+      }
+      
+      example sentence="He does not try to do stunts; and, above all, he does not care to go in swimming." {
+        citation source="L. Hutton."
+      }
+    }
+  }
 }

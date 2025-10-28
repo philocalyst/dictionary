@@ -1,25 +1,55 @@
 dictionary-entry headword="Memorial" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Me*mo\"ri*al" region="General American"
-
-  etymology "F. m['e"
-
+  
+  etymology "[F. mémorial, L. memorialis, fr. memoria. See Memory.]"
+  pronunciation respelling="Me-mo′ri-al" language="en" script="Latn"
+  pronunciation respelling="Me-mo′ri-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Serving to preserve remembrance; commemorative; as, a memorial building. There high in air, memorial of my name, Fix the smooth oar, and bid me live to fame. --Pope" {
+    
+    sense definition="Serving to preserve remembrance; commemorative; as, a memorial building." {
+      
+      example sentence="""
+There high in air, memorial of my name,
+ Fix the smooth oar, and bid me live to fame.
+""" {
+        citation source="Pope."
+      }
     }
-
-    sense definition="Contained in memory; as, a memorial possession" {
+    
+    sense definition="Contained in memory; as, a memorial possession." {
     }
-
+    
+    sense definition="Mnemonic; assisting the memory." {
+      
+      example sentence="This succession of Aspirate, Soft, and Hard, may be expressed by the memorial word ASH." {
+        citation source="Skeat."
+      }
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Mnemonic; assisting the memory. This succession of Aspirate, Soft, and Hard, may be expressed by the memorial word ASH. --Skeat" {
+    
+    sense definition="Anything intended to preserve the memory of a person or event; something which serves to keep something else in remembrance; a monument." {
+      
+      example sentence="Churches have names; some as memorials of peace, some of wisdom, some in memory of the Trinity itself." {
+        citation source="Hooker."
+      }
     }
-
+    
+    sense definition="A memorandum; a record." {
+    }
+    
+    sense definition="A written representation of facts, addressed to the government, or to some branch of it, or to a society, etc., – often accompanied with a petition." {
+    }
+    
+    sense definition="Memory; remembrance." {
+      
+      example sentence="Precious is the memorial of the just." {
+        citation source="Evelyn."
+      }
+    }
+    
+    sense definition="A species of informal state paper, much used in negotiation." {
+    }
   }
-
-  phrase key="Memorial Day" {
-    definition "Anything intended to preserve the memory of a person or event; something which serves to keep something else in remembrance; a monument. --Macaulay. Churches have names; some as memorials of peace, some of wisdom, some in memory of the Trinity itself. --Hooker"
-  }
-
 }

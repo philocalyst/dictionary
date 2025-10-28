@@ -1,22 +1,30 @@
 dictionary-entry headword="Exemplary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex\"em*pla*ry" region="General American"
-
-  etymology "L. exemplaris, fr. exemplar: cf. F. exemplaire. See {Exemplar}."
-
+  
+  etymology "[L. exemplaris, fr. exemplar: cf. F. exemplaire. See Exemplar.]"
+  pronunciation respelling="Ex′em-pla-ry" language="en" script="Latn"
+  pronunciation respelling="Ex′em-pla-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Serving as a pattern; deserving to be proposed for imitation; commendable; as, an exemplary person; exemplary conduct. [Bishops'] lives and doctrines ought to be exemplary. --Bacon" {
+    
+    sense definition="Serving as a pattern; deserving to be proposed for imitation; commendable; as, an exemplary person; exemplary conduct." {
+      
+      example sentence="[Bishops’] lives and doctrines ought to be exemplary." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Serving as a warning; monitory; as, exemplary justice, punishment, or damages" {
+    
+    sense definition="Serving as a warning; monitory; as, exemplary justice, punishment, or damages." {
     }
-
-    sense definition="Illustrating as the proof of a thing. --Fuller" {
+    
+    sense definition="Illustrating as the proof of a thing." {
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Exemplary damages" {
-    definition "See under . Exemplary \\Ex\"em*pla*ry\\, n. An exemplar; also, a copy of a book or writing. --Donne"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An exemplar; also, a copy of a book or writing." {
+    }
   }
-
 }

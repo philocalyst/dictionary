@@ -1,29 +1,38 @@
 dictionary-entry headword="Clever" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Clev\"er" region="General American"
-
-  etymology "Origin uncertain. Cf. OE. cliver eager, AS. clyfer (in comp.) cloven; or clifer a claw, perh. connected with E. cleave to divide, split, the meaning of E. clever perh. coming from the idea of grasping, seizing (with the mind)."
-
-  part-of-speech pos="noun" {
-    sense definition="Possessing quickness of intellect, skill, dexterity, talent, or adroitness; expert. Though there were many clever men in England during the latter half of the seventeenth century, there were only two great creative minds. --Macaulay. Be good, sweet maid, and let who will be clever. --C. Kingsley" {
-    }
-
-    sense definition="Having fitness, propriety, or suitableness. ``T would sound more clever To me and to my heirs forever. --Swift" {
-    }
-
-    sense definition="Good-natured; obliging. [U. S.] Syn: See" {
-      cross-reference type="related term" target="Smart"
-    }
-
-  }
-
+  
+  etymology "[Origin uncertain. Cf. OE. cliver eager, AS. clyfer (in comp.) cloven; or clifer a claw, perh. connected with E. cleave to divide, split, the meaning of E. clever perh. coming from the idea of grasping, seizing (with the mind).]"
+  pronunciation respelling="Clev′er" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Showing skill or adroitness in the doer or former; as, a clever speech; a clever trick. --Byron" {
+    
+    sense definition="Possessing quickness of intellect, skill, dexterity, talent, or adroitness; expert." {
+      
+      example sentence="Though there were many clever men in England during the latter half of the seventeenth century, there were only two great creative minds." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Be good, sweet maid, and let who will be clever." {
+        citation source="C. Kingsley."
+      }
     }
-
-    sense definition="Well-shaped; handsome. --Arbuthnot" {
-      example "The girl was a tight, clever wench as any was."
+    
+    sense definition="Showing skill or adroitness in the doer or former; as, a clever speech; a clever trick." {
     }
-
+    
+    sense definition="Having fitness, propriety, or suitableness." {
+      
+      example sentence="""
+’T would sound more clever
+ To me and to my heirs forever.
+""" {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="Well-shaped; handsome." {
+    }
+    
+    sense definition="Good-natured; obliging." {
+    }
   }
-
 }

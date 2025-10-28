@@ -1,23 +1,37 @@
 dictionary-entry headword="Ten" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. t[=e"
-
-  part-of-speech pos="interjection" {
-    sense definition="The number greater by one than nine; the sum of five and five; ten units of objects. I will not destroy it for ten's sake. --Gen. xviii" {
-    }
-
-  }
-
+  
+  etymology "[AS. tēn, tién, tȳn, tēne; akin to OFries. tian, OS. tehan, D. tien, G. zehn, OHG. zehan, Icel. tīu, Sw. tio, Dan. ti, Goth. taíhun, Lith. deszimt, Russ. desiate, W. deg, Ir. & Gael. deich, L. decem, Gr. δέκα, Skr. daçan. √308. Cf. Dean, Decade, Decimal, December, Eighteen, Eighty, Teens, Tithe.]"
+  pronunciation respelling="(tĕn)" language="en" script="Latn"
+  pronunciation respelling="(tĕn)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="2. A symbol representing ten units, as 10, , or . Ten \\Ten\\, a. n, ti['e]n, t?n, t[=e]ne; akin to OFries. tian, OS. tehan, D. tien, G. zehn, OHG. zehan, Icel. t[=i]u, Sw. tio, Dan. ti, Goth. ta['i]hun, Lith. deszimt, Russ. desiate, W. deg, Ir. & Gael. deich, L. decem, Gr. ?, Skr. da[,c]an. [root]308. Cf" {
-      cross-reference type="related term" target="Dean"
-      cross-reference type="related term" target="Decade"
-      cross-reference type="related term" target="Decimal"
+    
+    sense definition="One more than nine; twice five." {
+      
+      example sentence="With twice ten sail I crossed the Phrygian Sea." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+There ’s a proud modesty in merit,
+ Averse from begging, and resolved to pay
+ Ten times the gift it asks.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="December" {
-    definition "] One more than nine; twice five. With twice ten sail I crossed the Phrygian Sea. --Dryden. Note: Ten is often used, indefinitely, for several, many, and other like words. There 's proud modesty in merit, Averse from begging, and resolved to pay Ten times the gift it asks. --Dryden"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The number greater by one than nine; the sum of five and five; ten units of objects." {
+      
+      example sentence="I will not destroy it for ten's sake." {
+        citation source="Gen. xviii. 32."
+      }
+    }
+    
+    sense definition="A symbol representing ten units, as 10, x, or X." {
+    }
   }
-
 }

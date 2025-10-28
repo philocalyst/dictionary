@@ -1,17 +1,29 @@
 dictionary-entry headword="Arrear" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ar*rear\"" region="General American"
-
-  etymology "OE. arere, OF. arere, ariere, F. arri[`e"
-
+  
+  etymology "[OE. arere, OF. arere, ariere, F. arrière, fr. L. ad + retro backward. See Rear.]"
+  pronunciation respelling="Ar-rear′" language="en" script="Latn"
+  pronunciation respelling="Ar-rear′" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Arrear , adv. re, fr. L. ad + retro backward. See .] To or in the rear; behind; backwards. [Obs.] --Spenser. Arrear \\Ar*rear\"\\, n. That which is behind in payment, or which remains unpaid, though due; esp. a remainder, or balance which remains due when some part has been paid; arrearage; -- commonly used in the plural, as, arrears of rent, wages, or taxes. --Locke. For much I dread due payment by the Greeks Of yesterday's arrear. --Cowper. I have a large arrear of letters to write. --J. D. Forbes" {
-      cross-reference type="related term" target="Rear"
+    
+    sense definition="To or in the rear; behind; backwards." {
     }
-
   }
-
-  phrase key="In arrear" {
-    definition "or , behind; backward; behindhand; in debt"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is behind in payment, or which remains unpaid, though due; esp. a remainder, or balance which remains due when some part has been paid; arrearage; – commonly used in the plural, as, arrears of rent, wages, or taxes." {
+      
+      example sentence="""
+For much I dread due payment by the Greeks
+ Of yesterday’s arrear.
+""" {
+        citation source="Cowper."
+      }
+      
+      example sentence="I have a large arrear of letters to write." {
+        citation source="J. D. Forbes."
+      }
+    }
   }
-
 }

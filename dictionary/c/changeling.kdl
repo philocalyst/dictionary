@@ -1,29 +1,43 @@
 dictionary-entry headword="Changeling" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Change\"ling" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="Taken or left in place of another; changed. --Shak" {
-      example "A little changeling boy."
-    }
-
-    sense definition="One who, or that which, is left or taken in the place of another, as a child exchanged by fairies. Such, men do changelings call, so changed by fairies' theft. --Spenser. The changeling [a substituted writing] never known. --Shak" {
-    }
-
-    sense definition="A simpleton; an idiot. --Macaulay. Changelings and fools of heaven, and thence shut out. Wildly we roam in discontent about. --Dryden" {
-    }
-
-    sense definition="One apt to change; a waverer. --Shak" {
-      example "Fickle changelings."
-    }
-
-  }
-
+  
+  etymology "[Change + -ling.]"
+  pronunciation respelling="Change′ling" language="en" script="Latn"
+  pronunciation respelling="Change′ling" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Given to change; inconstant. Some are so studiously changeling. --Boyle. Changeling \\Change\"ling\\, n. [Change + -ling.]" {
+    
+    sense definition="One who, or that which, is left or taken in the place of another, as a child exchanged by fairies." {
+      
+      example sentence="Such, men do changelings call, so changed by fairies’ theft." {
+        citation source="Spenser."
+      }
+      
+      example sentence="The changeling [a substituted writing] never known." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A simpleton; an idiot." {
+      
+      example sentence="Changelings and fools of heaven, and thence shut out."
+      
+      example sentence="Wildly we roam in discontent about."
+    }
+    
+    sense definition="One apt to change; a waverer." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Taken or left in place of another; changed." {
+    }
+    
+    sense definition="Given to change; inconstant." {
+      
+      example sentence="Some are so studiously changeling." {
+        citation source="Boyle."
+      }
+    }
+  }
 }

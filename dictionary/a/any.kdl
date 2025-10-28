@@ -1,20 +1,33 @@
 dictionary-entry headword="Any" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A\"ny" region="General American"
-
-  etymology "OE. [ae"
-
-  part-of-speech pos="noun" {
-    sense definition="One indifferently, out of an indefinite number; one indefinitely, whosoever or whatsoever it may be. Note: Any is often used in denying or asserting without limitation; as, this thing ought not be done at any time; I ask any one to answer my question. No man knoweth the Son, but the Father; neither knoweth any man the Father, save the Son. --Matt. xi. 27" {
+  
+  etymology "[OE. æniȝ, æni, eni, ani, oni, AS. ǣnig, fr. ān one. It is akin to OS. ēnig, OHG. einic, G. einig, D. eenig. See One.]"
+  pronunciation respelling="A′ny" language="en" script="Latn"
+  pronunciation respelling="A′ny" language="en" script="Latn"
+  
+  part-of-speech pos="adjective or pronoun" {
+    
+    sense definition="One indifferently, out of an indefinite number; one indefinitely, whosoever or whatsoever it may be." {
+      
+      example sentence="No man knoweth the Son, but the Father; neither knoweth any man the Father, save the Son." {
+        citation source="Matt. xi. 27."
+      }
     }
-
-    sense definition="Some, of whatever kind, quantity, or number; as, are there any witnesses present? are there any other houses like it? --Ps. iv. 6. Note: It is often used, either in the singular or the plural, as a pronoun, the person or thing being understood; anybody; anyone; (pl.) any persons. If any of you lack wisdom, let him ask of God, . . . and it shall be given him. --Jas. i. 5. That if he found any of this way, whether they were men or women, he might bring them bound unto Jerusalem. --Acts ix. 2" {
-      example "Who will show us any good?"
+    
+    sense definition="Some, of whatever kind, quantity, or number; as, are there any witnesses present? are there any other houses like it?" {
     }
-
   }
-
-  phrase key="At any rate" {
-    definition "whatever may be the state of affairs; anyhow. Any \\A\"ny\\, adv. To any extent; in any degree; at all. You are not to go loose any longer. --Shak. Before you go any farther. --Steele"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="To any extent; in any degree; at all." {
+      
+      example sentence="You are not to go loose any longer." {
+        citation source="Shak."
+      }
+      
+      example sentence="Before you go any farther." {
+        citation source="Steele."
+      }
+    }
   }
-
 }

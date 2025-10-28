@@ -1,44 +1,53 @@
 dictionary-entry headword="Cook" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Cook (kk), v. i. [Of imitative origin.] To make the noise of the cuckoo. [Obs. or R.] Constant cuckoos cook on every side. --The Silkworms (1599). Cook \\Cook\\ (k[oo^]k), v. t. [Etymol. unknown.] To throw. [Prov.Eng.] --Grose. Cook \\Cook\\ (k[oo^]k), n. [AS. c[=o]c, fr. l. cocus, coquus, coquus, fr. coquere to cook; akin to Gr. ?, Skr. pac, and to E. apricot, biscuit, concoct, dyspepsia, precocious. Cf" {
-      example "Cook me that ball."
+  
+  etymology "[Of imitative origin.]"
+  pronunciation respelling="(koo͞k)" language="en" script="Latn"
+  pronunciation respelling="(koo͝k)" language="en" script="Latn"
+  pronunciation respelling="(koo͝k)" language="en" script="Latn"
+  pronunciation respelling="(koo͝kt)" language="en" script="Latn"
+  pronunciation respelling="(koo͝k)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make the noise of the cuckoo." {
+      
+      example sentence="Constant cuckoos cook on every side." {
+        citation source="The Silkworms (1599)."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To throw." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) The male of any pheasant of the genus , of which at least two species are known, native of Southern Asia and the East Indies. Note: The upper tail coverts, which are long and capable of erection, are each marked with a black spot bordered by concentric bands of brilliant blue, green, and golden colors. The common domesticated species is . The Javan peacock () is more brilliantly colored than the common species" {
-      cross-reference type="related term" target="Pavo"
-      cross-reference type="related term" target="Pavo cristatus"
-      cross-reference type="related term" target="P. muticus"
+    
+    sense definition="One whose occupation is to prepare food for the table; one who dresses or cooks meat or vegetables for eating." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="In common usage, the species in general or collectively; a peafowl" {
+    
+    sense definition="A fish, the European striped wrasse." {
     }
-
   }
-
-  phrase key="Pumpkin" {
-    definition "One whose occupation is to prepare food for the table; one who dresses or cooks meat or vegetables for eating"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To prepare, as food, by boiling, roasting, baking, broiling, etc.; to make suitable for eating, by the agency of fire or heat." {
+    }
+    
+    sense definition="To concoct or prepare; hence, to tamper with or alter; to garble; – often with up; as, to cook up a story; to cook an account." {
+      
+      example sentence="They all of them receive the same advices from abroad, and very often in the same words; but their way of cooking it is so different." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Cooking" {
-    definition "To prepare, as food, by boiling, roasting, baking, broiling, etc.; to make suitable for eating, by the agency of fire or heat"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To prepare food for the table." {
+    }
   }
-
-  phrase key="Peacock butterfly" {
-    definition "a handsome European butterfly () having ocelli like those of peacock"
-  }
-
-  phrase key="Peacock fish" {
-    definition "the European blue-striped wrasse (); -- so called on account of its brilliant colors. Called also and"
-  }
-
-  phrase key="Peacock pheasant" {
-    definition "any one of several species of handsome Asiatic pheasants of the genus . They resemble the peacock in color"
-  }
-
 }

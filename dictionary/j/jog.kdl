@@ -1,17 +1,64 @@
 dictionary-entry headword="Jog" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Jog , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Jogged"
+  
+  etymology "[OE. joggen; cf. W. gogi to shake, and also E. shog, shock, v.]"
+  pronunciation respelling="(jŏg)" language="en" script="Latn"
+  pronunciation respelling="(jŏgd)" language="en" script="Latn"
+  pronunciation respelling="(jŏg′gĭng)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To push or shake with the elbow or hand; to jostle; esp., to push or touch, in order to give notice, to excite one’s attention, or to warn." {
+      
+      example sentence="""
+Now leaps he upright, jogs me, and cries: Do you see
+ Yonder well-favored youth?
+""" {
+        citation source="Donne."
+      }
+      
+      example sentence="""
+Sudden I jogged Ulysses, who was laid
+ Fast by my side.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="To suggest to; to notify; to remind; to call the attention of; as, to jog the memory." {
+    }
   }
-
-  phrase key="Jogging" {
-    definition "To push or shake with the elbow or hand; to jostle; esp., to push or touch, in order to give notice, to excite one's attention, or to warn. Now leaps he upright, jogs me, and cries: Do you see Yonder well-favored youth? --Donne. Sudden I jogged Ulysses, who was laid Fast by my side. --Pope"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To move by jogs or small shocks, like those of a slow trot; to move slowly, leisurely, or monotonously; – usually with on, sometimes with over." {
+      
+      example sentence="Jog on, jog on, the footpath way." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+So hung his destiny, never to rot,
+ While he might still jog on and keep his trot.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The good old ways our sires jogged safely over." {
+        citation source="R. Browning."
+      }
+    }
   }
-
-  phrase key="Jog trot" {
-    definition "a slow, regular, jolting gait; hence, a routine habit or method, persistently adhered to. --T. Hook"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A slight shake; a shake or push intended to give notice or awaken attention; a push; a jolt." {
+      
+      example sentence="To give them by turns an invisible jog." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="A rub; a slight stop; an obstruction; hence, an irregularity in motion of from; a hitch; a break in the direction of a line or the surface of a plane." {
+    }
   }
-
 }

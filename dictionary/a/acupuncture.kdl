@@ -1,13 +1,22 @@
 dictionary-entry headword="Acupuncture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac`u*punc\"ture" region="General American"
-
-  etymology "L. acus needle + punctura a pricking, fr. pungere to prick: cf. F. acuponcture."
-
+  
+  etymology "[L. acus needle + punctura a pricking, fr. pungere to prick: cf. F. acuponcture.]"
+  pronunciation respelling="(ăkˊū̍-pŭṉk′tū̍r or ăk′ū̍-pŭṉkˊchū̍r)" language="en" script="Latn"
+  pronunciation respelling="Acˊu-punc′ture " language="en" script="Latn"
+  pronunciation respelling="Acˊu-punc′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Acupuncture , n. Pricking with a needle; a needle prick. Specifically : The insertion of needles into the living tissues for remedial purposes. Acupuncture \\Ac`u*punc\"ture\\, v. t. To treat with acupuncture" {
-      label type="domain" value="Medicine"
+    
+    sense definition="Pricking with a needle; a needle prick." {
     }
-
+    
+    sense definition="The insertion of needles into the living tissues for remedial purposes, such as to relieve pain. It was first recorded as being practised in China, and the technique is believed to be over 2,000 years old." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To treat with acupuncture." {
+    }
+  }
 }

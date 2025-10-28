@@ -1,13 +1,77 @@
 dictionary-entry headword="Keen" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Keen (kn), a. [Compar. (-[~e]r); superl" {
-      cross-reference type="related term" target="Keener"
+  
+  etymology "[OE. kene sharp, bold, AS. cēne bold; akin to D. koen, OHG. kuoni, G. kühn, OSw. kyn, kön, Icel. kænn, for kœnn wise; perh. akin to E. ken, can to be able. √45.]"
+  pronunciation respelling="(kēn)" language="en" script="Latn"
+  pronunciation respelling="(kēn′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Sharp; having a fine edge or point; as, a keen razor, or a razor with a keen edge." {
+      
+      example sentence="A bow he bare and arwes [arrows] bright and kene." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="That my keen knife see not the wound it makes." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Acute of mind; sharp; penetrating; having or expressing mental acuteness; as, a man of keen understanding; a keen look; keen features." {
+      
+      example sentence="To make our wits more keen." {
+        citation source="Shak."
+      }
+      
+      example sentence="Before the keen inquiry of her thought." {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="Bitter; piercing; acrimonious; cutting; stinging; severe; as, keen satire or sarcasm." {
+      
+      example sentence="""
+Good father cardinal, cry thou amen
+ To my keen curses.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Piercing; penetrating; cutting; sharp; – applied to cold, wind, etc.; as, a keen wind; the cold is very keen." {
+      
+      example sentence="Breasts the keen air, and carols as he goes." {
+        citation source="Goldsmith."
+      }
+    }
+    
+    sense definition="Eager; vehement; fierce; as, a keen appetite." {
+      
+      example sentence="So keen and greedy to confound a man." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Keenest" {
-    definition "Sharp; having a fine edge or point; as, a keen razor, or a razor with a keen edge. A bow he bare and arwes [arrows] bright and kene. --Chaucer. That my keen knife see not the wound it makes. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To sharpen; to make cold." {
+      
+      example sentence="Cold winter keens the brightening flood." {
+        citation source="Thomson."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A prolonged wail for a deceased person. Cf. Coranach." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To wail as a keener does." {
+    }
+  }
 }

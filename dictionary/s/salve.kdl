@@ -1,17 +1,71 @@
 dictionary-entry headword="Salve" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Salve , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Salved"
+  
+  etymology "[L., hail, God save you, imperat. of salvere to be well. Cf. Salvo a volley.]"
+  pronunciation respelling="(? or ?)" language="en" script="Latn"
+  pronunciation respelling="(?; 277)" language="en" script="Latn"
+  pronunciation respelling="Sal′ve" language="en" script="Latn"
+  pronunciation respelling="Sal′ve " language="en" script="Latn"
+  
+  part-of-speech pos="interjection" {
+    
+    sense definition="Hail!" {
     }
-
   }
-
-  phrase key="Salving" {
-    definition "To heal by applications or medicaments; to cure by remedial treatment; to apply salve to; as, to salve a wound. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To say “Salve” to; to greet; to salute." {
+      
+      example sentence="""
+By this that stranger knight in presence came,
+ And goodly salved them.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="Salve bug" {
-    definition "a large, stout isopod crustacean (), parasitic on the halibut and codfish, -- used by fishermen in the preparation of a salve. It becomes about two inches in length"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An adhesive composition or substance to be applied to wounds or sores; a healing ointment." {
+    }
+    
+    sense definition="A soothing remedy or antidote." {
+      
+      example sentence="""
+Counsel or consolation we may bring.
+ Salve to thy sores.
+""" {
+        citation source="Milton."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To heal by applications or medicaments; to cure by remedial treatment; to apply salve to; as, to salve a wound." {
+    }
+    
+    sense definition="To heal; to remedy; to cure; to make good; to soothe, as with an ointment, especially by some device, trick, or quibble; to gloss over." {
+      
+      example sentence="""
+But Ebranck salved both their infamies
+ With noble deeds.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="What may we do, then, to salve this seeming inconsistence?" {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To save, as a ship or goods, from the perils of the sea." {
+    }
+  }
 }

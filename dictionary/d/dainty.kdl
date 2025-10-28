@@ -1,29 +1,104 @@
 dictionary-entry headword="Dainty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dain\"ty" region="General American"
-
-  etymology "Compar. {Daintier}; superl. {Daintiest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Rare; valuable; costly. [Obs.] Full many a deynt['e] horse had he in stable. --Chaucer. Note: Hence the proverb i. e., rarity makes a thing dear or precious" {
-      example "dainty maketh dearth,"
-    }
-
-    sense definition="Requiring dainties. Hence: Overnice; hard to please; fastidious; squeamish; scrupulous; ceremonious. Thew were a fine and dainty people. --Bacon. And let us not be dainty of leave-taking, But shift away. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OE. deinie, dainte, deintie, deyntee, OF. deintié delicacy, orig., dignity, honor, fr. L. dignitas, fr. dignus worthy. See Deign, and cf. Dignity.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Dain′ty" language="en" script="Latn"
+  pronunciation respelling="Dain′ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Delicious to the palate; toothsome. Dainty bits Make rich the ribs. --Shak" {
+    
+    sense definition="Value; estimation; the gratification or pleasure taken in anything." {
+      
+      example sentence="I ne told no deyntee of her love." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="Nice; delicate; elegant, in form, manner, or breeding; well-formed; neat; tender. Those dainty limbs which nature lent For gentle usage and soft delicacy. --Milton. I would be the girdle. About her dainty, dainty waist. --Tennyson" {
+    
+    sense definition="That which is delicious or delicate; a delicacy." {
+      
+      example sentence="""
+That precious nectar may the taste renew
+ Of Eden’s dainties, by our parents lost.
+""" {
+        citation source="Beau. & Fl."
+      }
     }
-
+    
+    sense definition="A term of fondness." {
+      
+      example sentence="""
+These delicacies
+ I mean of taste, sight, smell, herbs, fruits, and flowers,
+ Walks and the melody of birds.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+[A table] furnished plenteously with bread,
+ And dainties, remnants of the last regale.
+""" {
+        citation source="Cowper."
+      }
+    }
   }
-
-  phrase key="To make dainty" {
-    definition "Value; estimation; the gratification or pleasure taken in anything. [Obs.] I ne told no deyntee of her love. --Chaucer"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Rare; valuable; costly." {
+      
+      example sentence="Full many a deynté horse had he in stable." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="Delicious to the palate; toothsome." {
+      
+      example sentence="""
+Dainty bits
+ Make rich the ribs.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Nice; delicate; elegant, in form, manner, or breeding; well-formed; neat; tender." {
+      
+      example sentence="""
+Those dainty limbs which nature lent
+ For gentle usage and soft delicacy.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+I would be the girdle.
+ About her dainty, dainty waist.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="Requiring dainties. Hence: Overnice; hard to please; fastidious; squeamish; scrupulous; ceremonious." {
+      
+      example sentence="Thew were a fine and dainty people." {
+        citation source="Bacon."
+      }
+      
+      example sentence="""
+And let us not be dainty of leave-taking,
+ But shift away.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Ah ha, my mistresses! which of you all
+ Will now deny to dance? She that makes dainty,
+ She, I'll swear, hath corns.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

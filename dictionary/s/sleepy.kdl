@@ -1,28 +1,33 @@
 dictionary-entry headword="Sleepy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sleep\"y" region="General American"
-
-  etymology "Compar. {Sleepier}; superl. {Sleepiest}."
-
+  
+  etymology "[AS. sl�pig. See Sleep, noun]"
+  pronunciation respelling="Sleep′y" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Drowsy; inclined to, or overcome by, sleep. --Shak. She waked her sleepy crew. --Dryden" {
+    
+    sense definition="Drowsy; inclined to, or overcome by, sleep." {
+      
+      example sentence="She waked her sleepy crew." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Dull; lazy; heavy; sluggish. --Shak. 'Tis not sleepy business; But must be looked to speedily and strongly. --Shak" {
+    
+    sense definition="Tending to induce sleep; soporiferous; somniferous; as, a sleepy drink or potion." {
     }
-
-    sense definition="Characterized by an absence of watchfulness; as, sleepy security" {
+    
+    sense definition="Dull; lazy; heavy; sluggish." {
+      
+      example sentence="""
+’Tis not sleepy business;
+ But must be looked to speedily and strongly.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Characterized by an absence of watchfulness; as, sleepy security." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Tending to induce sleep; soporiferous; somniferous; as, a sleepy drink or potion. --Chaucer" {
-    }
-
-  }
-
-  phrase key="Sleepy duck" {
-    definition "the ruddy duck"
-  }
-
 }

@@ -1,28 +1,24 @@
 dictionary-entry headword="Pyramidal" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Py*ram\"i*dal" region="General American"
-
-  etymology "Cf. F. pyramidal."
-
+  
+  etymology "[Cf. F. pyramidal.]"
+  pronunciation respelling="Py-ramˊi-dal" language="en" script="Latn"
+  pronunciation respelling="Py-ram′i-dal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to a pyramid; in the form of a a pyramid; pyramidical; as, pyramidal cleavage. The mystic obelisks stand up Triangular, pyramidal. --Mrs. Browning" {
+    
+    sense definition="Of or pertaining to a pyramid; in the form of a a pyramid; pyramidical; as, pyramidal cleavage." {
+      
+      example sentence="""
+The mystic obelisks stand up
+ Triangular, pyramidal.
+""" {
+        citation source="Mrs. Browning."
+      }
     }
-
-    sense definition="One of the three tarsal bones supporting the first, second third metatarsals. They are usually designated as external, middle, and internal, or" {
-      label type="domain" value="Anat"
-      cross-reference type="related term" target="ectocuniform"
+    
+    sense definition="Same as Tetragonal." {
+      
+      label type="domain" value="Math."
     }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="The wedge-shaped characters used in ancient Persian and Assyrian inscriptions. --I. Taylor" {
-      label type="domain" value="The Alphabet"
-    }
-
-  }
-
-  phrase key="mesocuniform" {
-    definition "and , respectively. (b) One of the carpal bones usually articulating with the ulna; -- called also and"
-  }
-
 }

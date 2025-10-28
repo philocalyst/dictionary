@@ -1,21 +1,24 @@
 dictionary-entry headword="Porch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. porche, L. porticus, fr. porta a gate, entrance, or passage. See {Port} a gate, and cf. {Portico}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A covered and inclosed entrance to a building, whether taken from the interior, and forming a sort of vestibule within the main wall, or projecting without and with a separate roof. Sometimes the porch is large enough to serve as a covered walk. See also , under , and . The graceless Helen in the porch I spied Of Vesta's temple. --Dryden" {
-      label type="domain" value="Arch"
-      cross-reference type="related term" target="Carriage porch"
-      cross-reference type="related term" target="Carriage"
-      cross-reference type="related term" target="Loggia"
+  
+  etymology "[F. porche, L. porticus, fr. porta a gate, entrance, or passage. See Port a gate, and cf. Portico.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A covered and inclosed entrance to a building, whether taken from the interior, and forming a sort of vestibule within the main wall, or projecting without and with a separate roof. Sometimes the porch is large enough to serve as a covered walk. See also Carriage porch, under Carriage, and Loggia." {
+      
+      example sentence="""
+The graceless Helen in the porch I spied
+ Of Vesta’s temple.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="A portico; a covered walk. [Obs.] Repair to Pompey's porch, where you shall find find us. --Shak" {
+    
+    sense definition="A portico; a covered walk." {
+      
+      example sentence="Repair to Pompey's porch, where you shall find find us." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="The Porch" {
-    definition "a public portico, or great hall, in Athens, where Zeno, the philosopher, taught his disciples; hence, sometimes used as equivalent to the school of the Stoics. It was called \"h poiki`lh stoa`"
-  }
-
 }

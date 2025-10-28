@@ -1,27 +1,35 @@
 dictionary-entry headword="Empale" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Em*pale\"" region="General American"
-
-  etymology "Pref. em- (L. in) + pale: cf. OF. empalir."
-
-  part-of-speech pos="adjective" {
-    sense definition="To fence or fortify with stakes; to surround with a line of stakes for defense; to impale. All that dwell near enemies empale villages, to save themselves from surprise. --Sir W. Raleigh" {
+  
+  etymology "[Pref. em- (L. in) + pale: cf. OF. empalir.]"
+  pronunciation respelling="Em-pale′" language="en" script="Latn"
+  pronunciation respelling="Em-pale′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make pale." {
+      
+      example sentence="No bloodless malady empales their face." {
+        citation source="G. Fletcher."
+      }
     }
-
-    sense definition="To put to death by thrusting a sharpened stake through the body" {
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To inclose; to surround. See" {
-      cross-reference type="related term" target="Impale"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fence or fortify with stakes; to surround with a line of stakes for defense; to impale." {
+      
+      example sentence="All that dwell near enemies empale villages, to save themselves from surprise." {
+        citation source="Sir W. Raleigh."
+      }
     }
-
-    sense definition="Same as" {
-      label type="domain" value="Heraldry"
-      cross-reference type="related term" target="Impale"
+    
+    sense definition="To inclose; to surround. See Impale." {
     }
-
+    
+    sense definition="To put to death by thrusting a sharpened stake through the body." {
+    }
+    
+    sense definition="Same as Impale." {
+    }
   }
-
 }

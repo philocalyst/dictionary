@@ -1,10 +1,28 @@
 dictionary-entry headword="Dan" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. dan, danz, OF. danz (prop. only nom.), dan, master, fr. L. dominus. See {Dame}."
-
+  
+  etymology "[OE. dan, danz, OF. danz (prop. only nom.), dan, master, fr. L. dominus. See Dame.]"
+  pronunciation respelling="(dăn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Dan , n. A title of honor equivalent to master, or sir. [Obs.] Old Dan Geoffry, in gently spright The pure wellhead of poetry did dwell. --Spenser. What time Dan Abraham left the Chaldee land. --Thomson. Dan \\Dan\\, n. [Etymol. uncertain.] A small truck or sledge used in coal mines" {
+    
+    sense definition="A title of honor equivalent to master, or sir." {
+      
+      example sentence="""
+Old Dan Geoffry, in gently spright
+ The pure wellhead of poetry did dwell.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="What time Dan Abraham left the Chaldee land." {
+        citation source="Thomson."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small truck or sledge used in coal mines." {
+    }
+  }
 }

@@ -1,45 +1,36 @@
 dictionary-entry headword="Kingdom" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="King\"dom" region="General American"
-
-  etymology "AS. cyningd?m. See 2d {King}, and -{dom}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The rank, quality, state, or attributes of a king; royal authority; sovereign power; rule; dominion; monarchy. Thy kingdom is an everlasting kingdom. --Ps. cxiv" {
-    }
-
-    sense definition="The territory or country subject to a king or queen; the dominion of a monarch; the sphere in which one is king or has control. Unto the kingdom of perpetual night. --Shak. You're welcome, Most learned reverend sir, into our kingdom. --Shak" {
-    }
-
-    sense definition="An extensive scientific division distinguished by leading or ruling characteristics; a principal division; a department; as, the mineral kingdom. --Locke" {
-      example "The animal and vegetable kingdoms."
-    }
-
-  }
-
+  
+  etymology "[AS. cyningdōm. See 2d King, and -dom.]"
+  pronunciation respelling="King′dom" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="When Jehoram was risen up to the kingdom of his father, he strengthened himself. --2 Chron. xxi. 4" {
+    
+    sense definition="The rank, quality, state, or attributes of a king; royal authority; sovereign power; rule; dominion; monarchy." {
+      
+      example sentence="Thy kingdom is an everlasting kingdom." {
+        citation source="Ps. cxiv. 13."
+      }
+      
+      example sentence="When Jehoram was risen up to the kingdom of his father, he strengthened himself." {
+        citation source="2 Chron. xxi. 4."
+      }
     }
-
+    
+    sense definition="The territory or country subject to a king or queen; the dominion of a monarch; the sphere in which one is king or has control." {
+      
+      example sentence="Unto the kingdom of perpetual night." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+You’re welcome,
+ Most learned reverend sir, into our kingdom.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="An extensive scientific division distinguished by leading or ruling characteristics; a principal division; a department; as, the mineral kingdom. In modern biology, the division of life into five kingdoms is widely used for classification." {
+    }
   }
-
-  phrase key="Animal kingdom" {
-    definition "See under"
-  }
-
-  phrase key="Kingdom of God" {
-    definition "The universe. (b) That spiritual realm of which God is the acknowledged sovereign. (c) The authority or dominion of God"
-  }
-
-  phrase key="Mineral kingdom" {
-    definition "See under"
-  }
-
-  phrase key="United Kingdom" {
-    definition "See under"
-  }
-
-  phrase key="Vegetable kingdom" {
-    definition "See under . Syn: Realm; empire; dominion; monarchy; sovereignty; domain"
-  }
-
 }

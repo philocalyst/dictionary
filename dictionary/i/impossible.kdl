@@ -1,20 +1,32 @@
 dictionary-entry headword="Impossible" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*pos\"si*ble" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Without faith it is impossible to please him. --Heb. xi. 6" {
+  
+  etymology "[F., fr. L. impossibilis; pref. im- not + possibilis possible. See Possible.]"
+  pronunciation respelling="Im-pos′si-ble" language="en" script="Latn"
+  pronunciation respelling="Im-pos′si-ble" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Not possible; incapable of being done, of existing, etc.; unattainable in the nature of things, or by means at command; insuperably difficult under the circumstances; absurd or impracticable; not feasible." {
+      
+      example sentence="With men this is impossible; but with God all things are possible." {
+        citation source="Matt. xix. 26."
+      }
+      
+      example sentence="Without faith it is impossible to please him." {
+        citation source="Heb. xi. 6."
+      }
+      
+      label type="domain" value="Math."
     }
-
   }
-
-  phrase key="Impossible quantity" {
-    definition "an imagnary quantity. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An impossibility; as, he tried to do the impossible." {
+      
+      example sentence="“Madam,” quoth he, “this were an impossible!”" {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Imaginary" {
-    definition "Syn: See"
-  }
-
 }

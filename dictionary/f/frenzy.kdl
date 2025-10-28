@@ -1,17 +1,39 @@
 dictionary-entry headword="Frenzy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fren\"zy" region="General American"
-
-  etymology "OE. frenesie, fransey, F. fr['e"
-
+  
+  etymology "[OE. frenesie, fransey, F. frénésie, L. phrenesis, fr. Gr. φρένησισ for φρενῖτισ disease of the mind, phrenitis, fr. φρην mind. Cf. Frantic, Phrenitis.]"
+  pronunciation respelling="(frĕn′zy̆)" language="en" script="Latn"
+  pronunciation respelling="(frĕn′zĭz)" language="en" script="Latn"
+  pronunciation respelling="Fren′zy " language="en" script="Latn"
+  pronunciation respelling="Fren′zy" language="en" script="Latn"
+  pronunciation respelling="Fren′zy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Frenzy , n.; pl. . n['e]sie, L. phrenesis, fr. Gr. ? for ? disease of the mind, phrenitis, fr. ? mind. Cf. , .] Any violent agitation of the mind approaching to distraction; violent and temporary derangement of the mental faculties; madness; rage. All else is towering frenzy and distraction. --Addison. The poet's eye in a fine frenzy rolling. --Shak. Syn: Insanity; lunacy; madness; derangment; alienation; aberration; delirium. See . Frenzy \\Fren\"zy\\, a. Mad; frantic. [R.] They thought that some frenzy distemper had got into his head. --Bunyan. Frenzy \\Fren\"zy\\, v. t. To affect with frenzy; to drive to madness [R.] --Southey" {
-      example "Frenzying anguish."
-      cross-reference type="related term" target="Frenzies"
-      cross-reference type="related term" target="Frantic"
-      cross-reference type="related term" target="Phrenitis"
-      cross-reference type="related term" target="Insanity"
+    
+    sense definition="Any violent agitation of the mind approaching to distraction; violent and temporary derangement of the mental faculties; madness; rage." {
+      
+      example sentence="All else is towering frenzy and distraction." {
+        citation source="Addison."
+      }
+      
+      example sentence="The poet’s eye in a fine frenzy rolling." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Mad; frantic." {
+      
+      example sentence="They thought that some frenzy distemper had got into his head." {
+        citation source="Bunyan."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To affect with frenzy; to drive to madness" {
+    }
+  }
 }

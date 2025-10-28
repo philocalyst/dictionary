@@ -1,18 +1,27 @@
 dictionary-entry headword="Acceptation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac`cep*ta\"tion" region="General American"
-
-  etymology "Obs."
-
+  pronunciation respelling="Acˊcep-ta′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Acceptance; reception; favorable reception or regard; state of being acceptable. This is saying worthy of all acceptation. --1 Tim. i. 15. Some things . . . are notwithstanding of so great dignity and acceptation with God. --Hooker" {
+    
+    sense definition="Acceptance; reception; favorable reception or regard; state of being acceptable." {
+      
+      example sentence="This is saying worthy of all acceptation." {
+        citation source="1 Tim. i. 15."
+      }
+      
+      example sentence="Some things . . . are notwithstanding of so great dignity and acceptation with God." {
+        citation source="Hooker."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The meaning in which a word or expression is understood, or generally received; as, term is to be used according to its usual acceptation. My words, in common acceptation, Could never give this provocation. --Gay" {
+    
+    sense definition="The meaning in which a word or expression is understood, or generally received; as, term is to be used according to its usual acceptation." {
+      
+      example sentence="""
+My words, in common acceptation,
+ Could never give this provocation.
+""" {
+        citation source="Gay."
+      }
     }
-
   }
-
 }

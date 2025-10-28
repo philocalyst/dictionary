@@ -1,14 +1,31 @@
 dictionary-entry headword="Foe" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="One who entertains personal enmity, hatred, grudge, or malice, against another; an enemy. A man's foes shall be they of his own household. --Matt. x. 36" {
+  
+  etymology "[OE. fo, fa, AS. fāh hostile; prob. akin to E. fiend. √81. See Fiend, and cf. Feud a quarrel.]"
+  pronunciation respelling="(fō)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who entertains personal enmity, hatred, grudge, or malice, against another; an enemy." {
+      
+      example sentence="A man’s foes shall be they of his own household." {
+        citation source="Matt. x. 36"
+      }
     }
-
-    sense definition="An enemy in war; a hostile army" {
+    
+    sense definition="An enemy in war; a hostile army." {
     }
-
-    sense definition="One who opposes on principle; an opponent; an adversary; an ill-wisher; as, a foe to religion. A foe to received doctrines. --I. Watts Foe \\Foe\\, v. t. To treat as an enemy. [Obs.] --Spenser" {
+    
+    sense definition="One who opposes on principle; an opponent; an adversary; an ill-wisher; as, a foe to religion." {
+      
+      example sentence="A foe to received doctrines." {
+        citation source="I. Watts"
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To treat as an enemy." {
+    }
+  }
 }

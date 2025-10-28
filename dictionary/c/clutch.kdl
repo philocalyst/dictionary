@@ -1,33 +1,71 @@
 dictionary-entry headword="Clutch" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A gripe or clinching with, or as with, the fingers or claws; seizure; grasp. --Cowper. An expiring clutch at popularity. --Carlyle. But Age, with his stealing steps, Hath clawed me in his clutch. --Shak" {
-      example "The clutch of poverty."
+  
+  etymology "[OE. cloche, cloke, claw, Scot. clook, cleuck, also OE. cleche claw, clechen, cleken, to seize; cf. AS. gelæccan (where ge- is a prefix) to seize. Cf. Latch a catch.]"
+  pronunciation respelling="(klŭch; 224)" language="en" script="Latn"
+  pronunciation respelling="(klŭcht)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A gripe or clinching with, or as with, the fingers or claws; seizure; grasp." {
+      
+      example sentence="An expiring clutch at popularity." {
+        citation source="Carlyle."
+      }
+      
+      example sentence="""
+But Age, with his stealing steps,
+ Hath clawed me in his clutch.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A device which is used for coupling shafting, etc., so as to transmit motion, and which may be disengaged at pleasure" {
-      label type="domain" value="Mach"
+    
+    sense definition="The hands, claws, or talons, in the act of grasping firmly; – often figuratively, for power, rapacity, or cruelty; as, to fall into the clutches of an adversary." {
+      
+      example sentence="I must have . . . little care of myself, if I ever more come near the clutches of such a giant." {
+        citation source="Bp. Stillingfleet."
+      }
     }
-
-    sense definition="Any device for gripping an object, as at the end of a chain or tackle" {
+    
+    sense definition="A device which is used for coupling shafting, etc., so as to transmit motion, and which may be disengaged at pleasure." {
     }
-
-    sense definition="(Zo[\"o]l.) The nest complement of eggs of a bird" {
+    
+    sense definition="Any device for gripping an object, as at the end of a chain or tackle." {
     }
-
+    
+    sense definition="The nest complement of eggs of a bird." {
+      
+      label type="domain" value="Mach."
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="pl. The hands, claws, or talons, in the act of grasping firmly; -- often figuratively, for power, rapacity, or cruelty; as, to fall into the clutches of an adversary. I must have . . . little care of myself, if I ever more come near the clutches of such a giant. --Bp. Stillingfleet" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To seize, clasp, or grip with the hand, hands, or claws; – often figuratively; as, to clutch power." {
+      
+      example sentence="A man may set the poles together in his head, and clutch the whole globe at one intellectual grasp." {
+        citation source="Collier."
+      }
+      
+      example sentence="""
+Is this a dagger which I see before me . . . ?
+ Come, let me clutch thee.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To close tightly; to clinch." {
+      
+      example sentence="Not that I have the power to clutch my hand." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Bayonet clutch" {
-    definition "a clutch in which connection is made by means of bayonets attached to arms sliding on a feathered shaft. The bayonets slide through holes in a crosshead fastened on the shaft. Clutch \\Clutch\\, v. i. To reach (at something) as if to grasp; to catch or snatch; -- often followed by at. Clutching at the phantoms of the stock market. --Bankroft. Clutch \\Clutch\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To reach (at something) as if to grasp; to catch or snatch; – often followed by at." {
+    }
   }
-
-  phrase key="Clutching" {
-    definition "To seize, clasp, or gripe with the hand, hands, or claws; -- often figuratively; as, to clutch power. A man may set the poles together in his head, and clutch the whole globe at one intellectual grasp. --Collier. Is this a dagger which I see before me . . . ? Come, let me clutch thee. --Shak"
-  }
-
 }

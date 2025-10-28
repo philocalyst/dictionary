@@ -1,19 +1,28 @@
 dictionary-entry headword="Matadore" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mat\"a*dore" region="General American"
-
-  etymology "Sp. matador, prop., a killer, fr. matar to kill, L. mactare to sacrifice, kill."
-
+  
+  etymology "[Sp. matador, prop., a killer, fr. matar to kill, L. mactare to sacrifice, kill.]"
+  pronunciation respelling="Mat′a-dor" language="en" script="Latn"
+  pronunciation respelling="Mat′a-dore" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The killer; the man appointed to kill the bull in bullfights" {
+    
+    sense definition="The killer; the man appointed to kill the bull in bullfights; a bullfighter; a toreador." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="In the game of quadrille or omber, the three principal trumps, the ace of spades being the first, the ace of clubs the third, and the second being the deuce of a black trump or the seven of a red one. When Lady Tricksey played a four, You took it with a matadore. --Swift" {
-      label type="domain" value="Card Playing"
+    
+    sense definition="In the game of quadrille or omber, the three principal trumps, the ace of spades being the first, the ace of clubs the third, and the second being the deuce of a black trump or the seven of a red one." {
+      
+      example sentence="""
+When Lady Tricksey played a four,
+ You took it with a matadore.
+""" {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="The jack of clubs, or any other trump held in sequence with it, whether by the player or by his adversaries." {
+    }
+    
+    sense definition="A certain game of dominoes in which four dominoes (the 4-3, 5-2, 6-1, and double blank), called matadors, may be played at any time in any way." {
+    }
   }
-
 }

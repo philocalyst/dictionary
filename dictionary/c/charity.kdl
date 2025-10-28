@@ -1,35 +1,60 @@
 dictionary-entry headword="Charity" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Char\"i*ty" region="General American"
-
-  etymology "F. charit['e"
-
+  
+  etymology "[F. charité fr. L. caritas dearness, high regard, love, from carus dear, costly, loved; asin to Skr. kam to wish, love, cf. Ir. cara a friend, W. caru to love. Cf. Caress.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Char′i-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Love; universal benevolence; good will. Now abideth faith, hope, charity, three; but the greatest of these is charity. --1. Cor. xiii. 13. They, at least, are little to be envied, in whose hearts the great charities . . . lie dead. --Ruskin. With malice towards none, with charity for all. --Lincoln" {
+    
+    sense definition="Love; universal benevolence; good will." {
+      
+      example sentence="Now abideth faith, hope, charity, three; but the greatest of these is charity." {
+        citation source="1. Cor. xiii. 13."
+      }
+      
+      example sentence="They, at least, are little to be envied, in whose hearts the great charities . . . lie dead." {
+        citation source="Ruskin."
+      }
+      
+      example sentence="With malice towards none, with charity for all." {
+        citation source="Lincoln."
+      }
     }
-
-    sense definition="Liberality to the poor and the suffering, to benevolent institutions, or to worthy causes; generosity. The heathen poet, in commending the charity of Dido to the Trojans, spake like a Christian. --Dryden" {
+    
+    sense definition="Liberality in judging of men and their actions; a disposition which inclines men to put the best construction on the words and actions of others." {
+      
+      example sentence="The highest exercise of charity is charity towards the uncharitable." {
+        citation source="Buckminster."
+      }
     }
-
-    sense definition="pl. Eleemosynary appointments [grants or devises] including relief of the poor or friendless, education, religious culture, and public institutions. The charities that soothe, and heal, and bless, Are scattered at the feet of man like flowers. --Wordsworth" {
-      label type="domain" value="Law"
+    
+    sense definition="Liberality to the poor and the suffering, to benevolent institutions, or to worthy causes; generosity." {
+      
+      example sentence="The heathen poet, in commending the charity of Dido to the Trojans, spake like a Christian." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Whatever is bestowed gratuitously on the needy or suffering for their relief; alms; any act of kindness." {
+      
+      example sentence="She did ill then to refuse her a charity." {
+        citation source="L’Estrange."
+      }
+    }
+    
+    sense definition="A charitable institution, or a gift to create and support such an institution; as, Lady Margaret's charity." {
+    }
+    
+    sense definition="Eleemosynary appointments [grants or devises] including relief of the poor or friendless, education, religious culture, and public institutions." {
+      
+      example sentence="""
+The charities that soothe, and heal, and bless,
+ Are scattered at the feet of man like flowers.
+""" {
+        citation source="Wordsworth."
+      }
+      
+      label type="domain" value="R. C. Ch."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Liberality in judging of men and their actions; a disposition which inclines men to put the best construction on the words and actions of others. The highest exercise of charity is charity towards the uncharitable. --Buckminster" {
-    }
-
-    sense definition="Whatever is bestowed gratuitously on the needy or suffering for their relief; alms; any act of kindness. She did ill then to refuse her a charity. --L'Estrange" {
-    }
-
-    sense definition="A charitable institution, or a gift to create and support such an institution; as, Lady Margaret's charity" {
-    }
-
-  }
-
-  phrase key="Sisters of Charity" {
-    definition "a sisterhood of religious women engaged in works of mercy, esp. in nursing the sick; -- a popular designation. There are various orders of the Sisters of Charity. Syn: Love; benevolence; good will; affection; tenderness; beneficence; liberality; almsgiving"
-  }
-
 }

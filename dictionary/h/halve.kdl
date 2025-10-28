@@ -1,15 +1,33 @@
 dictionary-entry headword="Halve" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Halve , v. t. Of a hole, match, etc., to reach or play in the same number of strokes as an opponent. Halve \\Hal\"ve\\, n. A half. --Chaucer. Halve \\Halve\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Halved"
+  
+  etymology "[From Half.]"
+  pronunciation respelling="(häl′ve)" language="en" script="Latn"
+  pronunciation respelling="(häv)" language="en" script="Latn"
+  pronunciation respelling="(hävd)" language="en" script="Latn"
+  pronunciation respelling="Hal′ve " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A half." {
     }
-
   }
-
-  phrase key="Halving" {
-    definition "To divide into two equal parts; as, to halve an apple; to be or form half of. So far apart their lives are thrown From the twin soul that halves their own. --M. Arnold"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To divide into two equal parts; as, to halve an apple; to be or form half of." {
+      
+      example sentence="""
+So far apart their lives are thrown
+ From the twin soul that halves their own.
+""" {
+        citation source="M. Arnold."
+      }
+    }
+    
+    sense definition="To join, as two pieces of timber, by cutting away each for half its thickness at the joining place, and fitting together." {
+    }
+    
+    sense definition="Of a hole, match, etc., to reach or play in the same number of strokes as an opponent." {
+    }
   }
-
 }

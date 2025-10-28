@@ -1,28 +1,49 @@
 dictionary-entry headword="Traffic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Traf\"fic" region="General American"
-
-  etymology "Cf. F. trafic, It. traffico, Sp. tr['a"
-
-  part-of-speech pos="adjective" {
-    sense definition="Commerce, either by barter or by buying and selling; interchange of goods and commodities; trade. A merchant of great traffic through the world. --Shak. The traffic in honors, places, and pardons. --Macaulay. Note: This word, like trade, comprehends every species of dealing in the exchange or passing of goods or merchandise from hand to hand for an equivalent, unless the business of relating may be excepted. It signifies appropriately foreign trade, but is not limited to that. Traffic \\Traf\"fic\\, v. i. [imp. & p. p. ; p. pr. & vb. n. .] [F. trafiquer; cf. It. trafficare, Sp. traficar, trafagar, Pg. traficar, trafegar, trafeguear, LL. traficare; of uncertain origin, perhaps fr. L. trans across, over + -ficare to make (see , and cf. G. [\"u]bermachen to transmit, send over, e. g., money, wares); or cf. Pg. trasfegar to pour out from one vessel into another, OPg. also, to traffic, perhaps fr. (assumed) LL. vicare to exchange, from L. vicis change (cf. ).]" {
-      cross-reference type="related term" target="Trafficked"
-      cross-reference type="related term" target="Trafficking"
-      cross-reference type="related term" target="-fy"
-      cross-reference type="related term" target="Vicar"
+  
+  etymology "[F. trafiquer; cf. It. trafficare, Sp. traficar, trafagar, Pg. traficar, trafegar, trafeguear, LL. traficare; of uncertain origin, perhaps fr. L. trans across, over + -ficare to make (see -fy, and cf. G. übermachen to transmit, send over, e. g., money, wares); or cf. Pg. trasfegar to pour out from one vessel into another, OPg. also, to traffic, perhaps fr. (assumed) LL. vicare to exchange, from L. vicis change (cf. Vicar).]"
+  pronunciation respelling="Traf′fic" language="en" script="Latn"
+  pronunciation respelling="Traf′fic" language="en" script="Latn"
+  pronunciation respelling="Traf′fic" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pass goods and commodities from one person to another for an equivalent in goods or money; to buy or sell goods; to barter; to trade." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To pass goods and commodities from one person to another for an equivalent in goods or money; to buy or sell goods; to barter; to trade" {
+    
+    sense definition="To trade meanly or mercenarily; to bargain." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To exchange in traffic; to effect by a bargain or for a consideration." {
+    }
+  }
+  
   part-of-speech pos="verb" {
-    sense definition="To trade meanly or mercenarily; to bargain. Traffic \\Traf\"fic\\, v. t. To exchange in traffic; to effect by a bargain or for a consideration" {
+    
+    sense definition="Commerce, either by barter or by buying and selling; interchange of goods and commodities; trade." {
+      
+      example sentence="A merchant of great traffic through the world." {
+        citation source="Shak."
+      }
+      
+      example sentence="The traffic in honors, places, and pardons." {
+        citation source="Macaulay."
+      }
     }
-
+    
+    sense definition="Commodities of the market." {
+      
+      example sentence="""
+You ’ll see a draggled damsel
+ From Billingsgate her fishy traffic bear.
+""" {
+        citation source="Gay."
+      }
+    }
+    
+    sense definition="The business done upon a railway, steamboat line, etc., with reference to the number of passengers or the amount of freight carried." {
+    }
   }
-
 }

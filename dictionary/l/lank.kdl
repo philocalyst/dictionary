@@ -1,20 +1,32 @@
 dictionary-entry headword="Lank" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Lanker}; superl. {Lankest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Slender and thin; not well filled out; not plump; shrunken; lean. Meager and lank with fasting grown. --Swift. Who would not choose . . . to have rather a lank purse than an empty brain? --Barrow" {
+  
+  etymology "[AS. hlanc; cf. G. lenken to turn, gelenk joint, OHG. hlanca hip, side, flank, and E. link of a chain.]"
+  pronunciation respelling="(lăṉk)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Slender and thin; not well filled out; not plump; shrunken; lean." {
+      
+      example sentence="Meager and lank with fasting grown." {
+        citation source="Swift."
+      }
+      
+      example sentence="Who would not choose . . . to have rather a lank purse than an empty brain?" {
+        citation source="Barrow."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Languid; drooping.[Obs.] Who, piteous of her woes, reared her lank head. --Milton" {
+    
+    sense definition="Languid; drooping." {
+      
+      example sentence="Who, piteous of her woes, reared her lank head." {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Lank hair" {
-    definition "long, thin hair. --Macaulay. Lank \\Lank\\, v. i. & t. To become lank; to make lank. --Shak. --G. Fletcher"
+  
+  part-of-speech pos="intransitive or transitive verb" {
+    
+    sense definition="To become lank; to make lank." {
+    }
   }
-
 }

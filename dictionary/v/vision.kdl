@@ -1,50 +1,59 @@
 dictionary-entry headword="Vision" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vi\"sion" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Vision , n. [OE. visioun, F. vision, fr. L. visio, from videre, visum, to see: akin to Gr. ? to see, ? I know, and E. wit. See , v., and cf" {
-      cross-reference type="related term" target="Wit"
-      cross-reference type="related term" target="Advice"
-      cross-reference type="related term" target="Clairvoyant"
-      cross-reference type="related term" target="Envy"
+  
+  etymology "[OE. visioun, F. vision, fr. L. visio, from videre, visum, to see: akin to Gr. � to see, � I know, and E. wit. See Wit, verb, and cf. Advice, Clairvoyant, Envy, Evident, Provide, Revise, Survey, View, Visage, Visit.]"
+  pronunciation respelling="Vi′sion" language="en" script="Latn"
+  pronunciation respelling="Vi′sion" language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="The act of seeing external objects; actual sight." {
+      
+      example sentence="Faith here is turned into vision there." {
+        citation source="Hammond."
+      }
     }
-
+    
+    sense definition="The faculty of seeing; sight; one of the five senses, by which colors and the physical qualities of external objects are appreciated as a result of the stimulating action of light on the sensitive retina, an expansion of the optic nerve." {
+    }
+    
+    sense definition="That which is seen; an object of sight." {
+    }
+    
+    sense definition="Especially, that which is seen otherwise than by the ordinary sight, or the rational eye; a supernatural, prophetic, or imaginary sight; an apparition; a phantom; a specter; as, the visions of Isaiah." {
+      
+      example sentence="The baseless fabric of this vision." {
+        citation source="Shak."
+      }
+      
+      example sentence="No dreams, but visions strange." {
+        citation source="Sir P. Sidney."
+      }
+    }
+    
+    sense definition="Hence, something unreal or imaginary; a creation of fancy." {
+      
+      label type="domain" value="Astron."
+      
+      label type="domain" value="Theol."
+      
+      label type="domain" value="Opt."
+      
+      label type="domain" value="Opt."
+      
+      label type="domain" value="Physiol."
+    }
   }
-
-  phrase key="Visit" {
-    definition "The act of seeing external objects; actual sight. Faith here is turned into vision there. --Hammond"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To see in a vision; to dream." {
+      
+      example sentence="""
+For them no visioned terrors daunt,
+ Their nights no fancied specters haunt.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  phrase key="Arc of vision" {
-    definition "the arc which measures the least distance from the sun at which, when the sun is below the horizon, a star or planet emerging from his rays becomes visible"
-  }
-
-  phrase key="Beatific vision" {
-    definition "the immediate sight of God in heaven"
-  }
-
-  phrase key="Direct vision" {
-    definition "vision when the image of the object falls directly on the yellow spot (see under ); also, vision by means of rays which are not deviated from their original direction"
-  }
-
-  phrase key="Field of vision" {
-    definition "field of view. See under"
-  }
-
-  phrase key="Indirect vision" {
-    definition "vision when the rays of light from an object fall upon the peripheral parts of the retina"
-  }
-
-  phrase key="Reflected vision" {
-    definition "or , vision by rays reflected from mirrors, or refracted by lenses or prisms, respectively"
-  }
-
-  phrase key="Vision purple" {
-    definition "See , under"
-  }
-
-  phrase key="Visual" {
-    definition "Vision \\Vi\"sion\\, v. t. To see in a vision; to dream. For them no visioned terrors daunt, Their nights no fancied specters haunt. --Sir W. Scott"
-  }
-
 }

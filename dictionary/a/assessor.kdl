@@ -1,15 +1,28 @@
 dictionary-entry headword="Assessor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="As*sess\"or" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Assessor , n. [L., one who sits beside, the assistant of a judge, fr. assid?re. See . LL., one who arranges of determines the taxes, fr. assid?re. See" {
-      cross-reference type="related term" target="Assession"
+  
+  etymology "[L., one who sits beside, the assistant of a judge, fr. assidēre. See Assession. LL., one who arranges of determines the taxes, fr. assidēre. See Assess, verb, and cf. Cessor.]"
+  pronunciation respelling="As-sess′or" language="en" script="Latn"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="One appointed or elected to assist a judge or magistrate with his special knowledge of the subject to be decided; as legal assessors, nautical assessors." {
     }
-
+    
+    sense definition="One who sits by another, as next in dignity, or as an assistant and adviser; an associate in office." {
+      
+      example sentence="""
+Whence to his Son,
+ The assessor of his throne, he thus began.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="With his ignorance, his inclinations, and his fancy, as his assessors in judgment." {
+        citation source="I. Taylor."
+      }
+    }
+    
+    sense definition="One appointed to assess persons or property for the purpose of taxation." {
+    }
   }
-
-  phrase key="Assess" {
-    definition "One appointed or elected to assist a judge or magistrate with his special knowledge of the subject to be decided; as legal assessors, nautical assessors. --Mozley & W"
-  }
-
 }

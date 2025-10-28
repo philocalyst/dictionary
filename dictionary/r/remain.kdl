@@ -1,21 +1,81 @@
 dictionary-entry headword="Remain" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*main\"" region="General American"
-
-  etymology "imp. & p. p. {Remained} (-m?nd\"); p. pr. & vb. n. {Remaining}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To stay behind while others withdraw; to be left after others have been removed or destroyed; to be left after a number or quantity has been subtracted or cut off; to be left as not included or comprised. Gather up the fragments that remain. --John vi. 12. Of whom the greater part remain unto this present, but some are fallen asleep. --1 Cor. xv" {
+  
+  etymology "[OF. remaindre, remanoir, L. remanere; pref. re- re- + manere to stay, remain. See Mansion, and cf. Remainder, Remnant.]"
+  pronunciation respelling="(r?-m?n′)" language="en" script="Latn"
+  pronunciation respelling="(-m?nd′)" language="en" script="Latn"
+  pronunciation respelling="Re-main′ " language="en" script="Latn"
+  pronunciation respelling="Re-main′" language="en" script="Latn"
+  pronunciation respelling="Re-main′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stay behind while others withdraw; to be left after others have been removed or destroyed; to be left after a number or quantity has been subtracted or cut off; to be left as not included or comprised." {
+      
+      example sentence="Gather up the fragments that remain." {
+        citation source="John vi. 12."
+      }
+      
+      example sentence="Of whom the greater part remain unto this present, but some are fallen asleep." {
+        citation source="1 Cor. xv. 6."
+      }
+      
+      example sentence="That . . . remains to be proved." {
+        citation source="Locke."
+      }
     }
-
-    sense definition="To continue unchanged in place, form, or condition, or undiminished in quantity; to abide; to stay; to endure; to last. Remain a widow at thy father's house. --Gen. xxxviii. 11. Childless thou art; childless remain. --Milton. Syn: To continue; stay; wait; tarry; rest; sojourn; dwell; abide; last; endure. Remain \\Re*main\"\\, v. t. To await; to be left to. [Archaic] The easier conquest now remains thee. --Milton" {
+    
+    sense definition="To continue unchanged in place, form, or condition, or undiminished in quantity; to abide; to stay; to endure; to last." {
+      
+      example sentence="Remain a widow at thy father’s house." {
+        citation source="Gen. xxxviii. 11."
+      }
+      
+      example sentence="Childless thou art; childless remain." {
+        citation source="Milton."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To await; to be left to." {
+      
+      example sentence="The easier conquest now remains thee." {
+        citation source="Milton."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="That . . . remains to be proved. --Locke" {
+    
+    sense definition="State of remaining; stay." {
+      
+      example sentence="""
+Which often, since my here remain in England,
+ I 've seen him do.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="That which is left; relic; remainder; – chiefly in the plural." {
+      
+      example sentence="When this remain of horror has entirely subsided." {
+        citation source="Burke."
+      }
+    }
+    
+    sense definition="That which is left of a human being after the life is gone; relics; a dead body." {
+      
+      example sentence="""
+Old warriors whose adored remains
+ In weeping vaults her hallowed earth contains!
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="The posthumous works or productions, esp. literary works, of one who is dead; as, Cecil's" {
+    }
   }
-
 }

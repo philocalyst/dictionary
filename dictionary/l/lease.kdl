@@ -1,44 +1,48 @@
 dictionary-entry headword="Lease" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. OF. lais. See {Lease}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="A demise or letting of lands, tenements, or hereditaments to another for life, for a term of years, or at will, or for any less interest than that which the lessor has in the property, usually for a specified rent or compensation" {
+  
+  etymology "[AS. lesan to gather; akin to D. lezen to gather, read, G. lesen, Goth. lisan to gather; cf. Lith lesti to peck.]"
+  pronunciation respelling="(lēz)" language="en" script="Latn"
+  pronunciation respelling="(lēs)" language="en" script="Latn"
+  pronunciation respelling="(lēs)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To gather what harvesters have left behind; to glean." {
     }
-
-    sense definition="Any tenure by grant or permission; the time for which such a tenure holds good; allotted time. Our high-placed Macbeth Shall live the lease of nature. --Shak" {
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To grant to another by lease the possession of, as of lands, tenements, and hereditaments; to let; to demise; as, a landowner leases a farm to a tenant; – sometimes with out." {
+      
+      example sentence="There were some [houses] that were leased out for three lives." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="To preserve the memory of, by committing to writing, to printing, to inscription, or the like; to make note of; to write or enter in a book or on parchment, for the purpose of preserving authentic evidence of; to register; to enroll; as, to record the proceedings of a court; to record historical events. Those things that are recorded of him . . . are written in the chronicles of the kings. --1 Esd. i" {
+    
+    sense definition="To hold under a lease; to take lease of; as, a tenant leases his land from the owner." {
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="The contract for such letting" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The temporary transfer of a possession to another person in return for a fee or other valuable consideration paid for the transfer;" {
     }
-
-    sense definition="To repeat; to recite; to sing or play. [Obs.] They longed to see the day, to hear the lark Record her hymns, and chant her carols blest. --Fairfax" {
+    
+    sense definition="A demise or letting of lands, tenements, or hereditaments to another for life, for a term of years, or at will, or for any less interest than that which the lessor has in the property, usually for a specified rent or compensation." {
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To recall to mind; to recollect; to remember; to meditate. [Obs.] --Chaucer" {
-      example "I it you record."
+    
+    sense definition="The contract for such letting." {
     }
-
+    
+    sense definition="Any tenure by grant or permission; the time for which such a tenure holds good; allotted time." {
+      
+      example sentence="""
+Our high-placed Macbeth
+ Shall live the lease of nature.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Lease and release" {
-    definition "a mode of conveyance of freehold estates, formerly common in England and in New York. its place is now supplied by a simple deed of grant. --Burrill. --Warren's Blackstone. Lease \\Lease\\, v. i. To gather what harvesters have left behind; to glean. [Obs.] --Dryden. Lease \\Lease\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Leasing" {
-    definition "To grant to another by lease the possession of, as of lands, tenements, and hereditaments; to let; to demise; as, a landowner leases a farm to a tenant; -- sometimes with out. There were some [houses] that were leased out for three lives. --Addison"
-  }
-
-  phrase key="To record a deed" {
-    definition "etc., to have a copy of the same entered in the records of the office designated by law, for the information of the public"
-  }
-
 }

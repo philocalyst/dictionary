@@ -1,20 +1,46 @@
 dictionary-entry headword="Eke" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. e['a"
-
-  part-of-speech pos="adverb" {
-    sense definition="Eke , adv. c; akin to OFries. ['a]k, OS. ?k, D. ?ok, OHG. ouh, G. auch, Icel. auk, Sw. och and, Dan. og, Goth. auk for, but. Prob. from the preceding verb.] In addition; also; likewise. [Obs. or Archaic] 'T will be prodigious hard to prove That this is eke the throne of love. --Prior. A trainband captain eke was he Of famous London town. --Cowper. Note: Eke serves less to unite than to render prominent a subjoined more important sentence or notion. --M[\"a]tzner. Eke \\Eke\\, n. An addition. [R.] Clumsy ekes that may well be spared. --Geddes. Eke \\Eke\\ ([=e]k), v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Eked"
+  
+  etymology "[AS. ēkan, ȳkan; akin to OFries. āka, OS. ōkian, OHG. ouhhōn to add, Icel. auka to increase, Sw. öka, Dan. öge, Goth. aukan, L. augere, Skr. ōjas strength, ugra mighty, and probably to English wax, v. i. Cf. Augment, Nickname.]"
+  pronunciation respelling="(ēk)" language="en" script="Latn"
+  pronunciation respelling="(ēkt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To increase; to add to; to augment; – now commonly used with out, the notion conveyed being to add to, or piece out by a laborious, inferior, or scanty addition; as, to eke out a scanty supply of one kind with some other." {
+      
+      example sentence="He eked out by his wits an income of barely fifty pounds." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
-  phrase key="Eking" {
-    definition "] kan, [=y]kan; akin to OFries, [=a]ka, OS. ?kian, OHG. ouhh[=o]n to add, Icel. auka to increase, Sw. [\"o]ka, Dan. [\"o]ge, Goth. aukan, L. augere, Skr. ?jas strength, ugra mighty, and probably to English wax, v. i. Cf"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In addition; also; likewise." {
+      
+      example sentence="""
+’T will be prodigious hard to prove
+ That this is eke the throne of love.
+""" {
+        citation source="Prior."
+      }
+      
+      example sentence="""
+A trainband captain eke was he
+ Of famous London town.
+""" {
+        citation source="Cowper."
+      }
+    }
   }
-
-  phrase key="Augment" {
-    definition "] To increase; to add to; to augment; -- now commonly used with out, the notion conveyed being to add to, or piece out by a laborious, inferior, or scanty addition; as, to eke out a scanty supply of one kind with some other. --Spenser. He eked out by his wits an income of barely fifty pounds. --Macaulay"
-    example "To eke my pain."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An addition." {
+      
+      example sentence="Clumsy ekes that may well be spared." {
+        citation source="Geddes."
+      }
+    }
   }
-
 }

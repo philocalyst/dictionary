@@ -1,26 +1,34 @@
 dictionary-entry headword="Candied" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Can\"died" region="General American"
-
-  etymology "From 1st {Candy}."
-
+  
+  etymology "[From 1st Candy.]"
+  pronunciation respelling="Can′died" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Preserved in or with sugar; incrusted with a candylike substance; as, candied fruits" {
+    
+    sense definition="Preserved in or with sugar; incrusted with a candylike substance; as, candied fruits." {
     }
-
-    sense definition="Converted wholly or partially into sugar or candy; as candied sirup. (b) Conted or more or less with sugar; as, candidied raisins. (c) Figuratively; Honeyed; sweet; flattering. Let the candied tongue lick absurd pomp. --Shak" {
+    
+    sense definition="Converted wholly or partially into sugar or candy; as candied sirup." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="Covered or incrusted with that which resembles sugar or candy. Will the cold brook, Candiedwith ice, caudle thy morning tast? --Shak. Candy \\Can\"dy\\, v. t. [imp. & p. p. ; p. pr & vb. n" {
-      cross-reference type="related term" target="Candied"
+    
+    sense definition="Conted or more or less with sugar; as, candidied raisins" {
     }
-
+    
+    sense definition="Figuratively; Honeyed; sweet; flattering." {
+      
+      example sentence="Let the candied tongue lick absurd pomp." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Covered or incrusted with that which resembles sugar or candy." {
+      
+      example sentence="""
+Will the cold brook,
+ Candiedwith ice, caudle thy morning tast?
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Candying" {
-    definition "To conserve or boil in sugar; as, to candy fruits; to candy ginger"
-  }
-
 }

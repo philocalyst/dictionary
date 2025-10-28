@@ -1,14 +1,23 @@
 dictionary-entry headword="Roup" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. AS. hr?pan to cry out, G. rufen, Goth. hr?pian. Cf. {Roop}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An outcry; hence, a sale of gods by auction. [Scot.] --Jamieson. To roup, that is, the sale of his crops, was over. --J. C. Shairp" {
+  
+  etymology "[Cf. AS. hr�pan to cry out, G. rufen, Goth. hr�pian. Cf. Roop.]"
+  
+  part-of-speech pos="intransitive or transitive verb" {
+    
+    sense definition="To cry or shout; hence, to sell by auction." {
     }
-
-    sense definition="A disease in poultry. See" {
-      cross-reference type="related term" target="Pip"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An outcry; hence, a sale of gods by auction." {
+      
+      example sentence="To roup, that is, the sale of his crops, was over." {
+        citation source="J. C. Shairp."
+      }
+    }
+    
+    sense definition="A disease in poultry. See Pip." {
+    }
+  }
 }

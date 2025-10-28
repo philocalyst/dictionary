@@ -1,27 +1,75 @@
 dictionary-entry headword="Cog" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. cogge; cf. D. kog, Icel. kuggr Cf. {Cock} a boat."
-
-  part-of-speech pos="adjective" {
-    sense definition="A tooth, cam, or catch for imparting or receiving motion, as on a gear wheel, or a lifter or wiper on a shaft; originally, a separate piece of wood set in a mortise in the face of a wheel" {
-      label type="domain" value="Mech"
+  
+  etymology "[Cf. W. coegio to make void, to beceive, from coeg empty, vain, foolish. Cf. Coax, transitive verb]"
+  pronunciation respelling="(kŏg)" language="en" script="Latn"
+  pronunciation respelling="(kŏgd)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To seduce, or draw away, by adulation, artifice, or falsehood; to wheedle; to cozen; to cheat." {
+      
+      example sentence="I’ll . . . cog their hearts from them." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A kind of tenon on the end of a joist, received into a notch in a bearing timber, and resting flush with its upper surface. (b) A tenon in a scarf joint; a coak. --Knight" {
-      label type="domain" value="Carp"
+    
+    sense definition="To obtrude or thrust in, by falsehood or deception; as, to cog in a word; to palm off." {
+      
+      example sentence="Fustian tragedies . . . have, by concerted applauses, been cogged upon the town for masterpieces." {
+        citation source="J. Dennis"
+      }
+      
+      example sentence="To cog a die, to load so as to direct its fall; to cheat in playing dice." {
+        citation source="Swift."
+      }
     }
-
-    sense definition="One of the rough pillars of stone or coal left to support the roof of a mine. Cog \\Cog\\, v. t. To furnish with a cog or cogs" {
-      label type="domain" value="Mining"
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To deceive; to cheat; to play false; to lie; to wheedle; to cajole." {
+      
+      example sentence="""
+For guineas in other men's breeches,
+ Your gamesters will palm and will cog.
+""" {
+        citation source="Swift."
+      }
     }
-
   }
-
-  phrase key="Cogged breath sound" {
-    definition "a form of interrupted respiration, in which the interruptions are very even, three or four to each inspiration. --Quain. Cog \\Cog\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A trick or deception; a falsehood." {
+    }
   }
-
-  phrase key="Cogging" {
-    definition "To seduce, or draw away, by adulation, artifice, or falsehood; to wheedle; to cozen; to cheat. [R.] I'll . . . cog their hearts from them. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A tooth, cam, or catch for imparting or receiving motion, as on a gear wheel, or a lifter or wiper on a shaft; originally, a separate piece of wood set in a mortise in the face of a wheel." {
+    }
+    
+    sense definition="A kind of tenon on the end of a joist, received into a notch in a bearing timber, and resting flush with its upper surface." {
+    }
+    
+    sense definition="A tenon in a scarf joint; a coak." {
+    }
+    
+    sense definition="One of the rough pillars of stone or coal left to support the roof of a mine." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To furnish with a cog or cogs." {
+      
+      label type="domain" value="Auscultation"
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small fishing boat." {
+    }
+  }
 }

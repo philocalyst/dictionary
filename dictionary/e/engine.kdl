@@ -1,42 +1,61 @@
 dictionary-entry headword="Engine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="En\"gine" region="General American"
-
-  etymology "F. engin skill, machine, engine, L. ingenium natural capacity, invention; in in + the root of gignere to produce. See {Genius}, and cf. {Ingenious}, {Gin} a snare."
-
-  part-of-speech pos="adjective" {
-    sense definition="(Pronounced, in this sense, ????.) Natural capacity; ability; skill. [Obs.] A man hath sapiences three, Memory, engine, and intellect also. --Chaucer" {
-    }
-
-    sense definition="Anything used to effect a purpose; any device or contrivance; an agent. --Shak. You see the ways the fisherman doth take To catch the fish; what engines doth he make? --Bunyan. Their promises, enticements, oaths, tokens, and all these engines of lust. --Shak" {
-    }
-
-    sense definition="A compound machine by which any physical power is applied to produce a given physical effect" {
-      label type="domain" value="Mach"
-    }
-
-  }
-
+  
+  etymology "[F. engin skill, machine, engine, L. ingenium natural capacity, invention; in in + the root of gignere to produce. See Genius, and cf. Ingenious, Gin a snare.]"
+  pronunciation respelling="(ĕn′jĭn)" language="en" script="Latn"
+  pronunciation respelling="ĕn-jēn′" language="en" script="Latn"
+  pronunciation respelling="En′gine " language="en" script="Latn"
+  pronunciation respelling="En′gine" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Any instrument by which any effect is produced; especially, an instrument or machine of war or torture. --Sir W. Raleigh" {
-      example "Terrible engines of death."
+    
+    sense definition="Natural capacity; ability; skill." {
+      
+      example sentence="""
+A man hath sapiences three,
+ Memory, engine, and intellect also.
+""" {
+        citation source="Chaucer."
+      }
     }
-
+    
+    sense definition="Anything used to effect a purpose; any device or contrivance; a machine; an agent." {
+      
+      example sentence="""
+You see the ways the fisherman doth take
+ To catch the fish; what engines doth he make?
+""" {
+        citation source="Bunyan."
+      }
+      
+      example sentence="Their promises, enticements, oaths, tokens, and all these engines of lust." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Any instrument by which any effect is produced; especially, an instrument or machine of war or torture." {
+    }
+    
+    sense definition="A compound machine by which any physical power is applied to produce a given physical effect." {
+      
+      label type="domain" value="Mach."
+      
+      label type="domain" value="Fine Arts"
+    }
   }
-
-  phrase key="Engine driver" {
-    definition "one who manages an engine; specifically, the engineer of a locomotive"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To assault with an engine." {
+      
+      example sentence="To engine and batter our walls." {
+        citation source="T. Adams."
+      }
+    }
+    
+    sense definition="To equip with an engine; – said especially of steam vessels; as, vessels are often built by one firm and engined by another." {
+    }
+    
+    sense definition="(Pronounced, in this sense, �����.) To rack; to torture." {
+    }
   }
-
-  phrase key="Engine lathe" {
-    definition "See under"
-  }
-
-  phrase key="Engine tool" {
-    definition "a machine tool. --J. Whitworth"
-  }
-
-  phrase key="Engine turning" {
-    definition "To assault with an engine. To engine and batter our walls. --T. Adams"
-  }
-
 }

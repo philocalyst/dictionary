@@ -1,48 +1,118 @@
 dictionary-entry headword="Speed" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. sp?d success, swiftness, from sp?wan to succeed; akin to D. spoedd, OHG. spuot success, spuot to succees, Skr. sph[=a"
-
-  part-of-speech pos="interjection" {
-    sense definition="Prosperity in an undertaking; favorable issue; success. --Chaucer. O Lord God of my master Abraham, I pray thee, send me good speed this day. --Gen. xxiv" {
-      example "For common speed."
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="2. The act or state of moving swiftly; swiftness; velocity; rapidly; rate of motion; dispatch; as, the speed a horse or a vessel. Speed, to describe whose swiftness number fails. --Milton. Note: In kinematics, speedis sometimes used to denote the amount of velocity without regard to direction of motion, while velocity is not regarded as known unless both the direction and the amount are known" {
-    }
-
-  }
-
+  
+  etymology "[AS. sp�d success, swiftness, from sp�wan to succeed; akin to D. spoedd, OHG. spuot success, spuot to succees, Skr. sphā to increase, grow fat. √170b.]"
+  pronunciation respelling="(spēd)" language="en" script="Latn"
+  pronunciation respelling="(spĕd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One who, or that which, causes or promotes speed or success. [Obs.] --Shak" {
-      example "Hercules be thy speed!"
+    
+    sense definition="Prosperity in an undertaking; favorable issue; success." {
+      
+      example sentence="O Lord God of my master Abraham, I pray thee, send me good speed this day." {
+        citation source="Gen. xxiv. 12."
+      }
     }
-
+    
+    sense definition="The act or state of moving swiftly; swiftness; velocity; rapidly; rate of motion; dispatch; as, the speed a horse or a vessel." {
+      
+      example sentence="Speed, to describe whose swiftness number fails." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="One who, or that which, causes or promotes speed or success." {
+      
+      label type="domain" value="Mach."
+      
+      label type="domain" value="Mach."
+    }
   }
-
-  phrase key="God speed" {
-    definition "Good speed; prosperity. See"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To go; to fare." {
+      
+      example sentence="To warn him now he is too farre sped." {
+        citation source="Remedy of Love."
+      }
+    }
+    
+    sense definition="To experience in going; to have any condition, good or ill; to fare." {
+      
+      example sentence="""
+Ships heretofore in seas like fishes sped;
+ The mightiest still upon the smallest fed.
+""" {
+        citation source="Waller."
+      }
+    }
+    
+    sense definition="To fare well; to have success; to prosper." {
+      
+      example sentence="""
+Save London, and send true lawyers their meed!
+ For whoso wants money with them shall not speed!
+""" {
+        citation source="Lydgate."
+      }
+      
+      example sentence="""
+I told ye then he should prevail, and speed
+ On his bad errand.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To make haste; to move with celerity." {
+      
+      example sentence="I have speeded hither with the very extremest inch of possibility." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To be expedient." {
+    }
   }
-
-  phrase key="Speed gauge" {
-    definition "& , devices for indicating or recording the rate of a body's motion, as the number of revolutions of a shaft in a given time"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to be successful, or to prosper; hence, to aid; to favor." {
+      
+      example sentence="With rising gales that speed their happy flight." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To cause to make haste; to dispatch with celerity; to drive at full speed; hence, to hasten; to hurry." {
+      
+      example sentence="He sped him thence home to his habitation." {
+        citation source="Fairfax."
+      }
+    }
+    
+    sense definition="To hasten to a conclusion; to expedite." {
+      
+      example sentence="Judicial acts . . . are sped in open court at the instance of one or both of the parties." {
+        citation source="Ayliffe."
+      }
+    }
+    
+    sense definition="To hurry to destruction; to put an end to; to ruin; to undo." {
+      
+      example sentence="""
+A dire dilemma! either way I 'm sped.
+ If foes, they write, if friends, they read, me dead.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To wish success or god fortune to, in any undertaking, especially in setting out upon a journey." {
+      
+      example sentence="Welcome the coming, speed the parting guest." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Speed lathe" {
-    definition "a power lathe with a rapidly revolving spindle, for turning small objects, for polishing, etc.; a hand lathe"
-  }
-
-  phrase key="Speed pulley" {
-    definition "a cone pulley with steps. Syn: Haste; swiftness; celerity; quickness; dispatch; expedition; hurry; acceleration. See . Speed \\Speed\\ (spd), v. i. [imp. & p. p. (sp[e^]d)"
-  }
-
-  phrase key="Speeded" {
-    definition "To go; to fare. [Obs.] To warn him now he is too farre sped. --Remedy of Love"
-  }
-
-  phrase key="God speed you" {
-    definition "etc., may God speed you; or, may you have good speed. Syn: To dispatch; hasten; expedite; accelerate; hurry"
-  }
-
 }

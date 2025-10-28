@@ -1,19 +1,58 @@
 dictionary-entry headword="Gleam" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. OE. glem birdlime, glue, phlegm, and E. englaimed."
-
-  part-of-speech pos="verb" {
-    sense definition="Gleam , v. t. To shoot out (flashes of light, etc.). Dying eyes gleamed forth their ashy lights. --Shak. Gleam \\Gleam\\, v. i. To disgorge filth, as a hawk. Gleam \\Gleam\\, n. [OE. glem, gleam, AS. gl[ae]m, prob. akin to E. glimmer, and perh. to Gr. ? warm, ? to warm. Cf" {
-      label type="domain" value="Falconry"
+  
+  etymology "[Cf. OE. glem birdlime, glue, phlegm, and E. englaimed.]"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To disgorge filth, as a hawk." {
     }
-
   }
-
-  phrase key="Glitter" {
-    definition "A shoot of light; a small stream of light; a beam; a ray; a glimpse. Transient unexpected gleams of joi. --Addison. At last a gleam Of dawning light turned thitherward in haste His traveled steps. --Milton. A glimmer, and then a gleam of light. --Longfellow"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A shoot of light; a small stream of light; a beam; a ray; a glimpse." {
+      
+      example sentence="Transient unexpected gleams of joi." {
+        citation source="Addison."
+      }
+      
+      example sentence="""
+At last a gleam
+ Of dawning light turned thitherward in haste
+ His [Satan’s] traveled steps.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="A glimmer, and then a gleam of light." {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="Brightness; splendor." {
+      
+      example sentence="In the clear azure gleam the flocks are seen." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Gleaming" {
-    definition "To shoot, or dart, as rays of light; as, at the dawn, light gleams in the east"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To shoot, or dart, as rays of light; as, at the dawn, light gleams in the east." {
+    }
+    
+    sense definition="To shine; to cast light; to glitter." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To shoot out (flashes of light, etc.)." {
+      
+      example sentence="Dying eyes gleamed forth their ashy lights." {
+        citation source="Shak."
+      }
+    }
+  }
 }

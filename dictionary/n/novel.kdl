@@ -1,20 +1,30 @@
 dictionary-entry headword="Novel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Nov\"el" region="General American"
-
-  etymology "OF. novel, nuvel, F. nouvel, nouveau, L. novellus, dim. of novus new. See {New}."
-
+  
+  etymology "[OF. novel, nuvel, F. nouvel, nouveau, L. novellus, dim. of novus new. See New.]"
+  pronunciation respelling="Nov′el" language="en" script="Latn"
+  pronunciation respelling="Nov′el" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Novel , a. Of recent origin or introduction; not ancient; new; hence, out of the ordinary course; unusual; strange; surprising. Note: In civil law, the novel or new constitutions are those which are supplemental to the code, and posterior in time to the other books. These contained new decrees of successive emperors" {
+    
+    sense definition="Of recent origin or introduction; not ancient; new; hence, out of the ordinary course; unusual; strange; surprising." {
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Novel assignment" {
-    definition "That which is new or unusual; a novelty"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="That which is new or unusual; a novelty." {
+    }
+    
+    sense definition="News; fresh tidings." {
+      
+      example sentence="Some came of curiosity to hear some novels." {
+        citation source="Latimer."
+      }
+    }
+    
+    sense definition="A fictitious tale or narrative, longer than a short story, having some degree of complexity and development of characters; it is usually organized as a time sequence of events, and is commonly intended to exhibit the operation of the passions, and often of love." {
+    }
   }
-
-  phrase key="Novel" {
-    definition "a"
-  }
-
 }

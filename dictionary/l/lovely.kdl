@@ -1,26 +1,53 @@
 dictionary-entry headword="Lovely" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Love\"ly" region="General American"
-
-  etymology "Obs. or R."
-
-  part-of-speech pos="noun" {
-    sense definition="Having such an appearance as excites, or is fitted to excite, love; beautiful; charming; very pleasing in form, looks, tone, or manner. --Piers Plowman. Not one so fair of face, of speech so lovely. --Robert of Brunne. If I had such a tire, this face of mine Were full as lovely as is this of hers. --Shak" {
-      example "Lovely to look on."
+  
+  etymology "[AS. luflic.]"
+  pronunciation respelling="Love′ly" language="en" script="Latn"
+  pronunciation respelling="Love′ly" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having such an appearance as excites, or is fitted to excite, love; beautiful; charming; very pleasing in form, looks, tone, or manner." {
+      
+      example sentence="Not one so fair of face, of speech so lovely." {
+        citation source="Robert of Brunne."
+      }
+      
+      example sentence="""
+If I had such a tire, this face of mine
+ Were full as lovely as is this of hers.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Lovable; amiable; having qualities of any kind which excite, or are fitted to excite, love or friendship." {
+      
+      example sentence="A most lovely gentlemanlike man." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Loving; tender." {
+      
+      example sentence="Many a lovely look on them he cast." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="Very pleasing; – applied loosely to almost anything which is not grand or merely pretty; as, a lovely view; a lovely valley; a lovely melody." {
+      
+      example sentence="""
+Indeed these fields
+ Are lovely, lovelier not the Elysian lawns.
+""" {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Lovable; amiable; having qualities of any kind which excite, or are fitted to excite, love or friendship. A most lovely gentlemanlike man. --Shak" {
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a manner to please, or to excite love." {
     }
-
-    sense definition="Loving; tender. [Obs.] --Shak. Many a lovely look on them he cast. --Chaucer" {
-      example "A lovely kiss."
-    }
-
-    sense definition="Very pleasing; -- applied loosely to almost anything which is not grand or merely pretty; as, a lovely view; a lovely valley; a lovely melody. Indeed these fields Are lovely, lovelier not the Elysian lawns. --Tennyson. Syn: Beautiful; charming; delightful; delectable; enchanting; lovable; amiable" {
-    }
-
   }
-
 }

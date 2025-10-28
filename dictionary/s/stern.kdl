@@ -1,70 +1,69 @@
 dictionary-entry headword="Stern" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Sterner}; superl. {Sternest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The helm or tiller of a vessel or boat; also, the rudder. [Obs.] --Chaucer" {
-    }
-
-    sense definition="The after or rear end of a ship or other vessel, or of a boat; the part opposite to the stem, or prow" {
-      label type="domain" value="Nautical"
-    }
-
-    sense definition="The tail of an animal; -- now used only of the tail of a dog" {
-    }
-
-  }
-
+  
+  etymology "[AS. stearn a kind of bird. See Starling.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Fig.: The post of management or direction. And sit chiefest stern of public weal. --Shak" {
+    
+    sense definition="The black tern." {
     }
-
-    sense definition="The hinder part of anything. --Spenser" {
+  }
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Having a certain hardness or severity of nature, manner, or aspect; hard; severe; rigid; rigorous; austere; fixed; unchanging; unrelenting; hence, serious; resolute; harsh; as, a sternresolve; a stern necessity; a stern heart; a stern gaze; a stern decree." {
+      
+      example sentence="The sterne wind so loud gan to rout." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="I would outstare the sternest eyes that look." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+When that the poor have cried, Caesar hath wept;
+ Ambition should be made of sterner stuff.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Stern as tutors, and as uncles hard." {
+        citation source="Dryden."
+      }
+      
+      example sentence="These barren rocks, your stern inheritance." {
+        citation source="Wordsworth."
+      }
     }
-
   }
-
-  phrase key="By the stern" {
-    definition "See , under . Stern \\Stern\\, a. Being in the stern, or being astern; as, the stern davits"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The helm or tiller of a vessel or boat; also, the rudder." {
+    }
+    
+    sense definition="The after or rear end of a ship or other vessel, or of a boat; the part opposite to the stem, or prow." {
+    }
+    
+    sense definition="Fig.: The post of management or direction." {
+      
+      example sentence="And sit chiefest stern of public weal." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The hinder part of anything." {
+    }
+    
+    sense definition="The tail of an animal; – now used only of the tail of a dog." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Stern board" {
-    definition "a going or falling astern; a loss of way in making a tack; as, to make a stern board. See"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Being in the stern, or being astern; as, the stern davits." {
+    }
   }
-
-  phrase key="Board" {
-    definition "n., 8 (b)"
-  }
-
-  phrase key="Stern chase" {
-    definition "See under , n. (b) A stern chaser"
-  }
-
-  phrase key="Stern chaser" {
-    definition "a cannon placed in a ship's stern, pointing backward, and intended to annoy a ship that is in pursuit"
-  }
-
-  phrase key="Stern fast" {
-    definition "a rope used to confine the stern of a ship or other vessel, as to a wharf or buoy"
-  }
-
-  phrase key="Stern frame" {
-    definition "the framework of timber forms the stern of a ship"
-  }
-
-  phrase key="Stern knee" {
-    definition "See"
-  }
-
-  phrase key="Stern port" {
-    definition "a port, or opening, in the stern of a ship"
-  }
-
-  phrase key="Stern sheets" {
-    definition "that part of an open boat which is between the stern and the aftmost seat of the rowers, -- usually furnished with seats for passengers"
-  }
-
-  phrase key="Stern wheel" {
-    definition "a paddle wheel attached to the stern of the steamboat which it propels"
-  }
-
 }

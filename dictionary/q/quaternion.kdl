@@ -1,25 +1,42 @@
 dictionary-entry headword="Quaternion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Qua*ter\"ni*on" region="General American"
-
-  etymology "L. quaternio, fr. quaterni four each. See {Quaternary}."
-
+  
+  etymology "[L. quaternio, fr. quaterni four each. See Quaternary.]"
+  pronunciation respelling="Qua-ter′ni-on" language="en" script="Latn"
+  pronunciation respelling="Qua-ter′ni-on" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The number four. [Poetic]" {
+    
+    sense definition="The number four." {
     }
-
-    sense definition="The quotient of two vectors, or of two directed right lines in space, considered as depending on four geometrical elements, and as expressible by an algebraic symbol of quadrinomial form. Note: The science or calculus of quaternions is a new mathematical method, in which the conception of a quaternion is unfolded and symbolically expressed, and is applied to various classes of algebraical, geometrical, and physical questions, so as to discover theorems, and to arrive at the solution of problems. --Sir W. R. Hamilton. Quaternion \\Qua*ter\"ni*on\\, v. t. To divide into quaternions, files, or companies. --Milton" {
-      label type="domain" value="Math"
+    
+    sense definition="A set of four parts, things, or person; four things taken collectively; a group of four words, phrases, circumstances, facts, or the like." {
+      
+      example sentence="Delivered him to four quaternions of soldiers." {
+        citation source="Acts xii. 4."
+      }
+      
+      example sentence="""
+Ye elements, the eldest birth
+ Of Nature’s womb, that in quaternion run.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The triads and quaternions with which he loaded his sentences." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="A word of four syllables; a quadrisyllable." {
+    }
+    
+    sense definition="The quotient of two vectors, or of two directed right lines in space, considered as depending on four geometrical elements, and as expressible by an algebraic symbol of quadrinomial form." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A set of four parts, things, or person; four things taken collectively; a group of four words, phrases, circumstances, facts, or the like. Delivered him to four quaternions of soldiers. --Acts xii. 4. Ye elements, the eldest birth Of Nature's womb, that in quaternion run. --Milton. The triads and quaternions with which he loaded his sentences. -- Sir W. Scott" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To divide into quaternions, files, or companies." {
     }
-
-    sense definition="A word of four syllables; a quadrisyllable" {
-    }
-
   }
-
 }

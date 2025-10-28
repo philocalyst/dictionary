@@ -1,14 +1,25 @@
 dictionary-entry headword="Splenetic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Splen\"e*tic" region="General American"
-
-  etymology "L. spleneticus: cf. F. spl['e"
-
+  
+  etymology "[L. spleneticus: cf. F. splénétique. See Spleen.]"
+  pronunciation respelling="Splen′e-tic" language="en" script="Latn"
+  pronunciation respelling="Splen′e-tic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Splenetic , a. n['e]tique. See .] Affected with spleen; malicious; spiteful; peevish; fretful. --G. Eliot. You humor me when I am sick; Why not when I am splenetic? --Pope. Syn: Morese; gloomy; sullen; peevish; fretful. Splenetic \\Splen\"e*tic\\, n. A person affected with spleen" {
-      example "Splenetic guffaw."
-      cross-reference type="related term" target="Spleen"
+    
+    sense definition="Affected with spleen; malicious; spiteful; peevish; fretful." {
+      
+      example sentence="""
+You humor me when I am sick;
+ Why not when I am splenetic?
+""" {
+        citation source="Pope."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A person affected with spleen." {
+    }
+  }
 }

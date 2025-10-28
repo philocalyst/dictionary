@@ -1,44 +1,63 @@
 dictionary-entry headword="Fresh" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Fresher}; superl. {Freshest}."
-
+  
+  etymology "[OE. fresch, AS. fersc; akin to D. versch, G. frisch, OHG. frisc, Sw. frisk, Dan. frisk, fersk, Icel. frīskr frisky, brisk, ferskr fresh; cf. It. fresco, OF. fres, freis, fem. freske, fresche, F. frais, fem. fraîche, which are of German origin. Cf. Fraischeur, Fresco, Frisk.]"
+  pronunciation respelling="(frĕsh)" language="en" script="Latn"
+  pronunciation respelling="(frĕsh′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Possessed of original life and vigor; new and strong; unimpaired; sound." {
+    }
+    
+    sense definition="New; original; additional." {
+      
+      example sentence="A fresh pleasure in every fresh posture of the limbs." {
+        citation source="Landor."
+      }
+    }
+    
+    sense definition="Lately produced, gathered, or prepared for market; not stale; not dried or preserved; not wilted, faded, or tainted; in good condition; as, fresh vegetables, flowers, eggs, meat, fruit, etc.; recently made or obtained; occurring again; repeated; as, a fresh supply of goods; fresh tea, raisins, etc.; lately come or made public; as, fresh news; recently taken from a well or spring; as, fresh water." {
+    }
+    
+    sense definition="Youthful; florid; as, these fresh nymphs." {
+    }
+    
+    sense definition="In a raw, green, or untried state; uncultivated; uncultured; unpracticed; as, a fresh hand on a ship." {
+    }
+    
+    sense definition="Renewed in vigor, alacrity, or readiness for action; as, fresh for a combat; hence, tending to renew in vigor; rather strong; cool or brisk; as, a fresh wind." {
+    }
+    
+    sense definition="Not salt; as, fresh water, in distinction from that which is from the sea, or brackish; fresh meat, in distinction from that which is pickled or salted." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Possessed of original life and vigor; new and strong; unimpaired; sound" {
+    
+    sense definition="A stream or spring of fresh water." {
+      
+      example sentence="""
+He shall drink naught but brine; for I’ll not show him
+ Where the quick freshes are.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Lately produced, gathered, or prepared for market; not stale; not dried or preserved; not wilted, faded, or tainted; in good condition; as, fresh vegetables, flowers, eggs, meat, fruit, etc.; recently made or obtained; occurring again; repeated; as, a fresh supply of goods; fresh tea, raisins, etc.; lately come or made public; as, fresh news; recently taken from a well or spring; as, fresh water" {
+    
+    sense definition="A flood; a freshet." {
     }
-
-    sense definition="Youthful; florid; as, these fresh nymphs. --Shak" {
+    
+    sense definition="The mingling of fresh water with salt in rivers or bays, as by means of a flood of fresh water flowing toward or into the sea." {
     }
-
-    sense definition="Not salt; as, fresh water, in distinction from that which is from the sea, or brackish; fresh meat, in distinction from that which is pickled or salted" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="New; original; additional. --Sir W. Scott. A fresh pleasure in every fresh posture of the limbs. --Landor" {
-      example "Fear of fresh mistakes."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To refresh; to freshen." {
     }
-
-    sense definition="In a raw, green, or untried state; uncultivated; uncultured; unpracticed; as, a fresh hand on a ship" {
-    }
-
-    sense definition="Renewed in vigor, alacrity, or readiness for action; as, fresh for a combat; hence, tending to renew in vigor; rather strong; cool or brisk; as, a fresh wind" {
-    }
-
   }
-
-  phrase key="Fresh breeze" {
-    definition "a breeze between a moderate and a strong breeze; one blowinq about twenty miles an hour"
-  }
-
-  phrase key="Fresh gale" {
-    definition "a gale blowing about forty-five miles an hour"
-  }
-
-  phrase key="Fresh way" {
-    definition "A stream or spring of fresh water. He shall drink naught but brine; for I'll not show him Where the quick freshes are. --Shak"
-  }
-
 }

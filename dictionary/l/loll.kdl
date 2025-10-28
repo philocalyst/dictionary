@@ -1,17 +1,39 @@
 dictionary-entry headword="Loll" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Loll , v. t. To let hang from the mouth, as the tongue. Fierce tigers couched around and lolled their fawning tongues. --Dryden. Loll \\Loll\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Lolled"
+  
+  etymology "[Cf. Icel. lolla to act lazily, loll, lolla, laziness, OD. lollen to sit over the fire, and E. lull. Cf. Lill, Lull.]"
+  pronunciation respelling="(lŏl)" language="en" script="Latn"
+  pronunciation respelling="(lŏld)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To act lazily or indolently; to recline; to lean; to throw one’s self down; to lie at ease; as, to loll around the house on a lazy summer day." {
+      
+      example sentence="Void of care, he lolls supine in state." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To hand extended from the mouth, as the tongue of an ox or a log when heated with labor or exertion." {
+      
+      example sentence="""
+The triple porter of the Stygian seat,
+ With lolling tongue, lay fawning at thy feet.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To let the tongue hang from the mouth, as an ox, dog, or other animal, when heated by labor; as, the ox stood lolling in the furrow." {
+    }
   }
-
-  phrase key="Lolling" {
-    definition "] [Cf. Icel. lolla to act lazily, loll, lolla, laziness, OD. lollen to sit over the fire, and E. lull. Cf"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To let hang from the mouth, as the tongue." {
+      
+      example sentence="Fierce tigers couched around and lolled their fawning tongues." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Lill" {
-    definition "To act lazily or indolently; to recline; to lean; to throw one's self down; to lie at ease. Void of care, he lolls supine in state. --Dryden"
-  }
-
 }

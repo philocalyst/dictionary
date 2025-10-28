@@ -1,16 +1,38 @@
 dictionary-entry headword="Staddle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Stad\"dle" region="General American"
-
-  etymology "AS. sta[eth"
-
-  part-of-speech pos="noun" {
-    sense definition="Staddle , n. ol, sra[eth]ul, a foundation, firm seat; akin to E. stand. [root]163. See" {
+  
+  etymology "[AS. staðol, staðul, a foundation, firm seat; akin to E. stand. √163. See Stand, intransitive verb]"
+  pronunciation respelling="(stăd′d’l)" language="en" script="Latn"
+  pronunciation respelling="Stad′dle " language="en" script="Latn"
+  pronunciation respelling="Stad′dle" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Anything which serves for support; a staff; a prop; a crutch; a cane." {
+      
+      example sentence="""
+His weak steps governing
+ And aged limbs on cypress stadle stout.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="The frame of a stack of hay or grain." {
+    }
+    
+    sense definition="A row of dried or drying hay, etc." {
+    }
+    
+    sense definition="A small tree of any kind, especially a forest tree." {
+    }
   }
-
-  phrase key="Stand" {
-    definition "Anything which serves for support; a staff; a prop; a crutch; a cane. His weak steps governing And aged limbs on cypress stadle stout. --Spenser"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To leave the staddles, or saplings, of, as a wood when it is cut." {
+    }
+    
+    sense definition="To form into staddles, as hay." {
+    }
   }
-
 }

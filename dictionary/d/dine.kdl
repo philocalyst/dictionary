@@ -1,17 +1,27 @@
 dictionary-entry headword="Dine" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Dine , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Dined"
+  
+  etymology "[F. dîner, OF. disner, LL. disnare, contr. fr. an assumed disjunare; dis- + an assumed junare (OF. juner) to fast, for L. jejunare, fr. jejunus fasting. See Jejune, and cf. Dinner, Déjeuner.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To eat the principal regular meal of the day; to take dinner." {
+      
+      example sentence="Now can I break my fast, dine, sup, and sleep." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Dining" {
-    definition "] ner, OF. disner, LL. disnare, contr. fr. an assumed disjunare; dis- + an assumed junare (OF. juner) to fast, for L. jejunare, fr. jejunus fasting. See , and cf. , .] To eat the principal regular meal of the day; to take dinner. Now can I break my fast, dine, sup, and sleep. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To give a dinner to; to furnish with the chief meal; to feed; as, to dine a hundred men." {
+      
+      example sentence="A table massive enough to have dined Johnnie Armstrong and his merry men." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To dine upon; to have to eat." {
+    }
   }
-
-  phrase key="To dine with Duke Humphrey" {
-    definition "To give a dinner to; to furnish with the chief meal; to feed; as, to dine a hundred men. A table massive enough to have dined Johnnie Armstrong and his merry men. --Sir W. Scott"
-  }
-
 }

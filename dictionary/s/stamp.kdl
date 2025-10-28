@@ -1,49 +1,136 @@
 dictionary-entry headword="Stamp" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Stamp v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Stamped"
+  
+  etymology "[OE. stampen; akin to LG. & D. stampen, G. stampfen, OHG. stampfōn, Dan. stampe, Sw. stampa, Icel. stappa, G. stampf a pestle and E. step. See Step, intransitive verb, and cf. Stampede.]"
+  pronunciation respelling="(stămp)" language="en" script="Latn"
+  pronunciation respelling="(stămt ; 215)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To strike beat, or press forcibly with the bottom of the foot, or by thrusting the foot downward." {
+      
+      example sentence="He frets, he fumes, he stares, he stamps the ground." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To bring down (the foot) forcibly on the ground or floor; as, he stamped his foot with rage." {
+    }
+    
+    sense definition="To crush; to pulverize; specifically (Metal.), to crush by the blow of a heavy stamp, as ore in a mill." {
+      
+      example sentence="I took your sin, the calf which ye had made, and burnt it with fire, and stamped it, and ground it very small." {
+        citation source="Deut. ix. 21."
+      }
+    }
+    
+    sense definition="To impress with some mark or figure; as, to stamp a plate with arms or initials." {
+    }
+    
+    sense definition="Fig.: To impress; to imprint; to fix deeply; as, to stamp virtuous principles on the heart." {
+      
+      example sentence="God . . . has stamped no original characters on our minds wherein we may read his being." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="To cut out, bend, or indent, as paper, sheet metal, etc., into various forms, by a blow or suddenly applied pressure with a stamp or die, etc.; to mint; to coin." {
+    }
+    
+    sense definition="To put a stamp on, as for postage; as, to stamp a letter; to stamp a legal document." {
+    }
   }
-
-  phrase key="Stamping" {
-    definition "To strike beat, or press forcibly with the bottom of the foot, or by thrusting the foot downward. --Shak. He frets, he fumes, he stares, he stamps the ground. --Dryden"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To strike; to beat; to crush." {
+      
+      example sentence="These cooks how they stamp and strain and grind." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="To strike the foot forcibly downward." {
+      
+      example sentence="But starts, exclaims, and stamps, and raves, and dies." {
+        citation source="Dennis."
+      }
+    }
   }
-
-  phrase key="To stamp out" {
-    definition "The act of stamping, as with the foot"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of stamping, as with the foot." {
+    }
+    
+    sense definition="The which stamps; any instrument for making impressions on other bodies, as a die." {
+      
+      example sentence="""
+’T is gold so pure
+ It can not bear the stamp without alloy.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="The mark made by stamping; a mark imprinted; an impression." {
+      
+      example sentence="""
+That sacred name gives ornament and grace,
+ And, like his stamp, makes basest metals pass.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="That which is marked; a thing stamped." {
+      
+      example sentence="Hanging a golden stamp about their necks." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Stamp act" {
-    definition "an act of the British Parliament imposing a duty on all paper, vellum, and parchment used in the American colonies, and declaring all writings on unstamped materials to be null an void"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A picture cut in wood or metal, or made by impression; a cut; a plate." {
+      
+      example sentence="At Venice they put out very curious stamps of the several edifices which are most famous for their beauty and magnificence." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="An official mark set upon things chargeable with a duty or tax to government, as evidence that the duty or tax is paid; as, the stamp on a bill of exchange." {
+    }
+    
+    sense definition="A stamped or printed device, usually paper, issued by the government at a fixed price, and required by law to be affixed to, or stamped on, certain papers, as evidence that the government dues are paid; as, a postage stamp; a tax stamp; a receipt stamp, etc." {
+    }
+    
+    sense definition="An instrument for cutting out, or shaping, materials, as paper, leather, etc., by a downward pressure." {
+    }
+    
+    sense definition="A character or reputation, good or bad, fixed on anything as if by an imprinted mark; current value; authority; as, these persons have the stamp of dishonesty; the Scriptures bear the stamp of a divine origin." {
+      
+      example sentence="Of the same stamp is that which is obtruded on us, that an adamant suspends the attraction of the loadstone." {
+        citation source="Sir T. Browne."
+      }
+    }
+    
+    sense definition="Make; cast; form; character; as, a man of the same stamp, or of a different stamp." {
+      
+      example sentence="A soldier of this season's stamp." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A kind of heavy hammer, or pestle, raised by water or steam power, for beating ores to powder; anything like a pestle, used for pounding or beating." {
+    }
+    
+    sense definition="A half-penny." {
+    }
+    
+    sense definition="Money, esp. paper money." {
+      
+      label type="domain" value="Mining"
+    }
   }
-
-  phrase key="Stamp collector" {
-    definition "an officer who receives or collects stamp duties; one who collects postage or other stamps"
-  }
-
-  phrase key="Stamp duty" {
-    definition "a duty, or tax, imposed on paper and parchment used for certain writings, as deeds, conveyances, etc., the evidence of the payment of the duty or tax being a stamp"
-  }
-
-  phrase key="Stamp hammer" {
-    definition "a hammer, worked by power, which rises and falls vertically, like a stamp in a stamp mill"
-  }
-
-  phrase key="Stamp head" {
-    definition "a heavy mass of metal, forming the head or lower end of a bar, which is lifted and let fall, in a stamp mill"
-  }
-
-  phrase key="Stamp mill" {
-    definition "a mill in which ore is crushed with stamps; also, a machine for stamping ore"
-  }
-
-  phrase key="Stamp note" {
-    definition "a stamped certificate from a customhouse officer, which allows goods to be received by the captain of a ship as freight"
-  }
-
-  phrase key="Stamp office" {
-    definition "To strike; to beat; to crush. These cooks how they stamp and strain and grind. --Chaucer"
-  }
-
 }

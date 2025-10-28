@@ -1,24 +1,17 @@
 dictionary-entry headword="Molecule" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mol\"e*cule" region="General American"
-
-  etymology "Dim. fr. L. moles a mass: cf. F. mol['e"
-
+  
+  etymology "[Dim. fr. L. moles a mass: cf. F. molécule. See 3d Mole.]"
+  pronunciation respelling="Mol′e-cule" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One of the very small invisible particles of which all matter is supposed to consist" {
+    
+    sense definition="One of the very small invisible particles of which all ordinary matter is supposed to consist." {
     }
-
+    
+    sense definition="The smallest part of any substance which possesses the characteristic properties and qualities of that substance, and which can exist alone in a free state." {
+    }
+    
+    sense definition="A group of atoms so united and combined by chemical affinity that they form a complete, integrated whole, being the smallest portion of any particular compound that can exist in a free state; as, a molecule of water consists of two atoms of hydrogen and one of oxygen. Cf. Atom." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The smallest part of any substance which possesses the characteristic properties and qualities of that substance, and which can exist alone in a free state" {
-      label type="domain" value="Physics"
-    }
-
-    sense definition="A group of atoms so united and combined by chemical affinity that they form a complete, integrated whole, being the smallest portion of any particular compound that can exist in a free state; as, a molecule of water consists of two atoms of hydrogen and one of oxygen. Cf" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="Atom"
-    }
-
-  }
-
 }

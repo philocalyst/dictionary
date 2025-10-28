@@ -1,23 +1,19 @@
 dictionary-entry headword="Apsis" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ap\"sis" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="One of the two points of an orbit, as of a planet or satellite, which are at the greatest and least distance from the central body, corresponding to the aphelion and perihelion of a planet, or to the apogee and perigee of the moon. The more distant is called the higher apsis; the other, the lower apsis; and the line joining them, the line of apsides" {
-      label type="domain" value="Astron"
-    }
-
-    sense definition="In a curve referred to polar co[\"o]rdinates, any point for which the radius vector is a maximum or minimum" {
-      label type="domain" value="Math"
-    }
-
-  }
-
+  
+  etymology "[L. apsis, absis, Gr. ἁψίς, ἁψῖδος, a tying, fastening, the hoop of a wheel, the wheel, a bow, arch, vault, fr. ἄπτειν to fasten.]"
+  pronunciation respelling="(ăp′sĭs)" language="en" script="Latn"
+  pronunciation respelling="(ăp′sĭ-dēz)" language="en" script="Latn"
+  pronunciation respelling="Ap′sis " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Same as" {
-      label type="domain" value="Arch"
-      cross-reference type="related term" target="Apse"
+    
+    sense definition="One of the two points of an orbit, as of a planet or satellite, which are at the greatest and least distance from the central body, corresponding to the aphelion and perihelion of a planet, or to the apogee and perigee of the moon. The more distant is called the higher apsis; the other, the lower apsis; and the line joining them, the line of apsides." {
     }
-
+    
+    sense definition="In a curve referred to polar coördinates, any point for which the radius vector is a maximum or minimum." {
+    }
+    
+    sense definition="Same as Apse." {
+    }
   }
-
 }

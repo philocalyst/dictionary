@@ -1,26 +1,34 @@
 dictionary-entry headword="Conjugation" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con`ju*ga\"tion" region="General American"
-
-  etymology "L. conjugatio conjugation (in senses 1 & 3)."
-
+  
+  etymology "[L. conjugatio conjugation (in senses 1 & 3).]"
+  pronunciation respelling="Conˊju-ga′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="the act of uniting or combining; union; assemblage. [Obs.] Mixtures and conjugations of atoms. --Bentley" {
+    
+    sense definition="the act of uniting or combining; union; assemblage." {
+      
+      example sentence="Mixtures and conjugations of atoms." {
+        citation source="Bentley."
+      }
     }
-
+    
+    sense definition="Two things conjoined; a pair; a couple." {
+      
+      example sentence="The sixth conjugations or pair of nerves." {
+        citation source="Sir T. Browne."
+      }
+    }
+    
+    sense definition="The act of conjugating a verb or giving in order its various parts and inflections." {
+    }
+    
+    sense definition="A scheme in which are arranged all the parts of a verb." {
+    }
+    
+    sense definition="A class of verbs conjugated in the same manner." {
+    }
+    
+    sense definition="A kind of sexual union; – applied to a blending of the contents of two or more cells or individuals in some plants and lower animals, by which new spores or germs are developed." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Two things conjoined; a pair; a couple. [Obs.] The sixth conjugations or pair of nerves. --Sir T. Browne" {
-    }
-
-    sense definition="The act of conjugating a verb or giving in order its various parts and inflections. (b) A scheme in which are arranged all the parts of a verb. (c) A class of verbs conjugated in the same manner" {
-      label type="domain" value="Gram"
-    }
-
-    sense definition="A kind of sexual union; -- applied to a blending of the contents of two or more cells or individuals in some plants and lower animals, by which new spores or germs are developed" {
-      label type="domain" value="Biol"
-    }
-
-  }
-
 }

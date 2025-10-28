@@ -1,26 +1,35 @@
 dictionary-entry headword="Deplore" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*plore\"" region="General American"
-
-  etymology "imp. & p. p. {Deplored}; p. pr. & vb. n. {Deploring}."
-
-  part-of-speech pos="noun" {
-    sense definition="To feel or to express deep and poignant grief for; to bewail; to lament; to mourn; to sorrow over. To find her, or forever to deplore Her loss. --Milton. As some sad turtle his lost love deplores. --Pope" {
+  
+  etymology "[L. deplorare; de- + plorare to cry out, wail, lament; prob. akin to pluere to rain, and to E. flow: cf. F. déplorer. Cf. Flow.]"
+  pronunciation respelling="De-plore′" language="en" script="Latn"
+  pronunciation respelling="De-plore′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To feel or to express deep and poignant grief for; to bewail; to lament; to mourn; to sorrow over." {
+      
+      example sentence="""
+To find her, or forever to deplore
+ Her loss.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="As some sad turtle his lost love deplores." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="To complain of. [Obs.] --Shak" {
+    
+    sense definition="To complain of." {
     }
-
+    
+    sense definition="To regard as hopeless; to give up." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To regard as hopeless; to give up. [Obs.] --Bacon. Syn: To , , , , . Usage: Mourn is the generic term, denoting a state of grief or sadness. To lament is to express grief by outcries, and denotes an earnest and strong expression of sorrow. To deplore marks a deeper and more prolonged emotion. To bewail and to bemoan are appropriate only to cases of poignant distress, in which the grief finds utterance either in wailing or in moans and sobs. A man laments his errors, and deplores the ruin they have brought on his family; mothers bewail or bemoan the loss of their children" {
-      cross-reference type="related term" target="Deplore"
-      cross-reference type="related term" target="Mourn"
-      cross-reference type="related term" target="Lament"
-      cross-reference type="related term" target="Bewail"
-      cross-reference type="related term" target="Bemoan"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lament." {
     }
-
   }
-
 }

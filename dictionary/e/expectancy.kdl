@@ -1,17 +1,19 @@
 dictionary-entry headword="Expectancy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*pect\"ance" region="General American"
-
+  pronunciation respelling="Ex-pect′ance" language="en" script="Latn"
+  pronunciation respelling="Ex-pect′an-cy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of expecting; expectation. --Milton" {
+    
+    sense definition="The act of expecting; expectation." {
     }
-
-    sense definition="That which is expected, or looked or waited for with interest; the object of expectation or hope. The expectancy and rose of the fair state. --Shak" {
+    
+    sense definition="That which is expected, or looked or waited for with interest; the object of expectation or hope." {
+      
+      example sentence="The expectancy and rose of the fair state." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Estate in expectancy" {
-    definition "one the possession of which a person is entitled to have at some future time, either as a remainder or reversion, or on the death of some one. --Burrill"
-  }
-
 }

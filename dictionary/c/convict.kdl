@@ -1,32 +1,60 @@
 dictionary-entry headword="Convict" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*vict\"" region="General American"
-
-  etymology "L. convictus, p. p. of convincere to convict, prove. See {Convice}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A person proved guilty of a crime alleged against him; one legally convicted or sentenced to punishment for some crime" {
+  
+  etymology "[L. convictus, p. p. of convincere to convict, prove. See Convice.]"
+  pronunciation respelling="(kŏn-vĭkt′)" language="en" script="Latn"
+  pronunciation respelling="(kŏn′vĭkt)" language="en" script="Latn"
+  pronunciation respelling="(kŏn-vĭkt′)" language="en" script="Latn"
+  pronunciation respelling="Con-vict′ " language="en" script="Latn"
+  pronunciation respelling="Con′vict " language="en" script="Latn"
+  pronunciation respelling="Con-vict′ " language="en" script="Latn"
+  
+  part-of-speech pos="participial adjective" {
+    
+    sense definition="Proved or found guilty; convicted." {
+      
+      example sentence="Convict by flight, and rebel to all law." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="A criminal sentenced to penal servitude. Syn: Malefactor; culprit; felon; criminal. Convict \\Con*vict\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="Convicted"
-      cross-reference type="related term" target="Convicting"
-    }
-
-    sense definition="To prove or find guilty of an offense or crime charged; to pronounce guilty, as by legal decision, or by one's conscience. He [Baxter] . . . had been convicted by a jury. --Macaulay. They which heard it, being convicted by their own conscience, went out one by one. --John viii" {
-    }
-
-    sense definition="To demonstrate by proof or evidence; to prove. Imagining that these proofs will convict a testament, to have that in it which other men can nowhere by reading find. --Hooker" {
-    }
-
-    sense definition="To defeat; to doom to destruction. [Obs.] A whole armado of convicted sail. --Shak. Syn: To confute; defect; convince; confound" {
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="2. To prove or show to be false; to confute; to refute. [Obs.] --Sir T. Browne" {
+    
+    sense definition="A person proved guilty of a crime alleged against him; one legally convicted or sentenced to punishment for some crime." {
     }
-
+    
+    sense definition="A criminal sentenced to penal servitude." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To prove or find guilty of an offense or crime charged; to pronounce guilty, as by legal decision, or by one’s conscience." {
+      
+      example sentence="He [Baxter] . . . had been convicted by a jury." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="They which heard it, being convicted by their own conscience, went out one by one." {
+        citation source="John viii. 9."
+      }
+    }
+    
+    sense definition="To prove or show to be false; to confute; to refute." {
+    }
+    
+    sense definition="To demonstrate by proof or evidence; to prove." {
+      
+      example sentence="Imagining that these proofs will convict a testament, to have that in it which other men can nowhere by reading find." {
+        citation source="Hooker."
+      }
+    }
+    
+    sense definition="To defeat; to doom to destruction." {
+      
+      example sentence="A whole armado of convicted sail." {
+        citation source="Shak."
+      }
+    }
+  }
 }

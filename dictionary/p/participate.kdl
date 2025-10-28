@@ -1,16 +1,43 @@
 dictionary-entry headword="Participate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Par*tic\"i*pate" region="General American"
-
-  etymology "L. participatus, p. p. of participare to participate; pars, partis, part + capere to take. See {Part}, and {Capacious}."
-
+  
+  etymology "[L. participatus, p. p. of participare to participate; pars, partis, part + capere to take. See Part, and Capacious.]"
+  pronunciation respelling="Par-tic′i-pate" language="en" script="Latn"
+  pronunciation respelling="Par-tic′i-pate" language="en" script="Latn"
+  pronunciation respelling="Par-tic′i-pate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Participate , a. Acting in common; participating. [R.] --Shak. Participate \\Par*tic\"i*pate\\, v. i. [imp. & p. p" {
+    
+    sense definition="Acting in common; participating." {
     }
-
   }
-
-  phrase key="Participated" {
-    definition "To partake of; to share in; to receive a part of. Fit to participate all rational delight. --Milton"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To have a share in common with others; to take a part; to play a role; to partake; – followed by in, formerly by of; as, to participate in a debate; to participate in a discussion." {
+      
+      example sentence="So would he participate of their wants." {
+        citation source="Hayward."
+      }
+      
+      example sentence="""
+Mine may come when men
+ With angels may participate.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To partake of; to share in; to receive a part of." {
+      
+      example sentence="Fit to participate all rational delight." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To impart, or give, or share of." {
+    }
+  }
 }

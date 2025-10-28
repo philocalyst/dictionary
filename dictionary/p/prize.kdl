@@ -1,59 +1,85 @@
 dictionary-entry headword="Prize" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Written also {prise}."
-
-  part-of-speech pos="verb" {
-    sense definition="Prize , v. t. To move with a lever; to force up or open; to pry. Prize \\Prize\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Prized"
+  
+  etymology "[F. prise a seizing, hold, grasp, fr. pris, p. p. of prendre to take, L. prendere, prehendere; in some senses, as 2 (b), either from, or influenced by, F. prix price. See Prison, Prehensile, and cf. Pry, and also Price.]"
+  pronunciation respelling="(prīz)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is taken from another; something captured; a thing seized by force, stratagem, or superior power." {
+      
+      example sentence="I will depart my pris, or my prey, by deliberation." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+His own prize,
+ Whom formerly he had in battle won.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="Anything captured by a belligerent using the rights of war; esp., property captured at sea in virtue of the rights of war, as a vessel." {
+    }
+    
+    sense definition="An honor or reward striven for in a competitive contest; anything offered to be competed for, or as an inducement to, or reward of, effort." {
+      
+      example sentence="I’ll never wrestle for prize more." {
+        citation source="Shak."
+      }
+      
+      example sentence="I fought and conquered, yet have lost the prize." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="That which may be won by chance, as in a lottery." {
+    }
+    
+    sense definition="Anything worth striving for; a valuable possession held or in prospect." {
+      
+      example sentence="I press toward the mark for the prize of the high calling of God in Christ Jesus." {
+        citation source="Phil. iii. 14."
+      }
+    }
+    
+    sense definition="A contest for a reward; competition." {
+    }
+    
+    sense definition="A lever; a pry; also, the hold of a lever." {
+    }
   }
-
-  phrase key="Prizing" {
-    definition "To set or estimate the value of; to appraise; to price; to rate. A goodly price that I was prized at. --Zech. xi"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To move with a lever; to force up or open; to pry." {
+    }
   }
-
-  phrase key="Prison" {
-    definition "That which is taken from another; something captured; a thing seized by force, stratagem, or superior power. I will depart my pris, or may prey, by deliberation. --Chaucer. His own prize, Whom formerly he had in battle won. --Spenser"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set or estimate the value of; to appraise; to price; to rate." {
+      
+      example sentence="A goodly price that I was prized at." {
+        citation source="Zech. xi. 13."
+      }
+      
+      example sentence="I prize it [life] not a straw, but for mine honor." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To value highly; to estimate to be of great worth; to esteem." {
+      
+      example sentence="I prized your person, but your crown disdain." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="prise" {
-    definition "]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Estimation; valuation." {
+    }
   }
-
-  phrase key="Prize court" {
-    definition "a court having jurisdiction of all captures made in war on the high seas. --Bouvier"
-  }
-
-  phrase key="Prize fight" {
-    definition "an exhibition contest, esp. one of pugilists, for a stake or wager"
-  }
-
-  phrase key="Prize fighter" {
-    definition "one who fights publicly for a reward; -- applied esp. to a professional boxer or pugilist. --Pope"
-  }
-
-  phrase key="Prize fighting" {
-    definition "fighting, especially boxing, in public for a reward or wager"
-  }
-
-  phrase key="Prize master" {
-    definition "an officer put in charge or command of a captured vessel"
-  }
-
-  phrase key="Prize medal" {
-    definition "a medal given as a prize"
-  }
-
-  phrase key="Prize money" {
-    definition "a dividend from the proceeds of a captured vessel, etc., paid to the captors"
-  }
-
-  phrase key="Prize ring" {
-    definition "the ring or inclosure for a prize fight; the system and practice of prize fighting"
-  }
-
-  phrase key="To make prize of" {
-    definition "to capture. --Hawthorne. Prize \\Prize\\, n. Estimation; valuation. [Obs.] --Shak"
-  }
-
 }

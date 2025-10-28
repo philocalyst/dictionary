@@ -1,18 +1,33 @@
 dictionary-entry headword="Embassador" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Am*bas\"sa*dor" region="General American"
-
+  
+  etymology "[See Embassador.]"
+  pronunciation respelling="Am-bas′sa-dor" language="en" script="Latn"
+  pronunciation respelling="Em-bas′sa-dor" language="en" script="Latn"
+  pronunciation respelling="Em-bas′sa-dor" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Ambassador , Embassador \\Em*bas\"sa*dor\\, n. [See" {
+    
+    sense definition="A minister of the highest rank sent to a foreign court to represent there his sovereign or country." {
     }
-
+    
+    sense definition="An official messenger and representative." {
+    }
   }
-
-  phrase key="Embassador" {
-    definition "A minister of the highest rank sent to a foreign court to represent there his sovereign or country. Note: Ambassadors are either ordinary or extraordinary, that is, sent upon some special or unusual occasion or errand. --Abbott"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Same as Ambassador." {
+      
+      example sentence="""
+Stilbon, that was a wise embassadour,
+ Was sent to Corinth.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Myself my king’s embassador will go." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Ambassador" {
-    definition "] Same as . Stilbon, that was a wise embassadour, Was sent to Corinth. --Chaucer. Myself my king's embassador will go. --Dryden"
-  }
-
 }

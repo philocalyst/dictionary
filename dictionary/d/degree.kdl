@@ -1,30 +1,67 @@
 dictionary-entry headword="Degree" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*gree\"" region="General American"
-
-  etymology "F. degr['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A step, stair, or staircase. [Obs.] By ladders, or else by degree. --Rom. of R" {
-    }
-
-    sense definition="One of a series of progressive steps upward or downward, in quality, rank, acquirement, and the like; a stage in progression; grade; gradation; as, degrees of vice and virtue; to advance by slow degrees; degree of comparison" {
-    }
-
-    sense definition="The point or step of progression to which a person has arrived; rank or station in life; position. --Dryden. --Shak. --Lowell" {
-      example "A dame of high degree."
-      example "A knight is your degree."
-      example "Lord or lady of high degree."
-    }
-
-    sense definition="Grade or rank to which scholars are admitted by a college or university, in recognition of their attainments; as, the degree of bachelor of arts, master, doctor, etc. Note: In the United States diplomas are usually given as the evidence of a degree conferred. In the humanities the first degree is that of bachelor of arts (B. A. or A. B.); the second that of master of arts (M. A. or A. M.). The degree of bachelor (of arts, science, divinity, law, etc.) is conferred upon those who complete a prescribed course of undergraduate study. The first degree in medicine is that of doctor of medicine . The degrees of master and doctor are sometimes conferred, in course, upon those who have completed certain prescribed postgraduate studies, as doctor of philosophy ; but more frequently the degree of doctor is conferred as a complimentary recognition of eminent services in science or letters, or for public services or distinction (as doctor of laws (LL. D.) or doctor of divinity , when they are called honorary degrees" {
-    }
-
-  }
-
+  
+  etymology "[F. degré, OF. degret, fr. LL. degradare. See Degrade.]"
+  pronunciation respelling="De-gree′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Measure of advancement; quality; extent; as, tastes differ in kind as well as in degree. The degree of excellence which proclaims genius, is different in different times and different places. --Sir. J. Reynolds" {
+    
+    sense definition="A step, stair, or staircase." {
+      
+      example sentence="By ladders, or else by degree." {
+        citation source="Rom. of R."
+      }
     }
-
+    
+    sense definition="One of a series of progressive steps upward or downward, in quality, rank, acquirement, and the like; a stage in progression; grade; gradation; as, degrees of vice and virtue; to advance by slow degrees; degree of comparison." {
+    }
+    
+    sense definition="The point or step of progression to which a person has arrived; rank or station in life; position." {
+    }
+    
+    sense definition="Measure of advancement; quality; extent; as, tastes differ in kind as well as in degree." {
+      
+      example sentence="The degree of excellence which proclaims genius, is different in different times and different places." {
+        citation source="Sir. J. Reynolds."
+      }
+    }
+    
+    sense definition="Grade or rank to which scholars are admitted by a college or university, in recognition of their attainments; also, (informal) the diploma provided by an educational institution attesting to the achievement of that rank; as, the degree of bachelor of arts, master, doctor, etc.; to hang one’s degrees on the office wall." {
+      
+      example sentence="The youth attained his bachelor's degree, and left the university." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="A certain distance or remove in the line of descent, determining the proximity of blood; one remove in the chain of relationship; as, a relation in the third or fourth degree." {
+      
+      example sentence="In the 11th century an opinion began to gain ground in Italy, that third cousins might marry, being in the seventh degree according to the civil law." {
+        citation source="Hallam."
+      }
+    }
+    
+    sense definition="Three figures taken together in numeration; thus, 140 is one degree, 222,140 two degrees." {
+    }
+    
+    sense definition="State as indicated by sum of exponents; more particularly, the degree of a term is indicated by the sum of the exponents of its literal factors; thus, a2b3c is a term of the sixth degree. The degree of a power, or radical, is denoted by its index, that of an equation by the greatest sum of the exponents of the unknown quantities in any term; thus, ax4 + bx2 = c, and mx2y2 + nyx = p, are both equations of the fourth degree." {
+    }
+    
+    sense definition="A 360th part of the circumference of a circle, which part is taken as the principal unit of measure for arcs and angles. The degree is divided into 60 minutes and the minute into 60 seconds." {
+    }
+    
+    sense definition="A division, space, or interval, marked on a mathematical or other instrument, as on a thermometer." {
+    }
+    
+    sense definition="A line or space of the staff." {
+      
+      example sentence="It has been said that Scotsmen . . . are . . . grave to a degree on occasions when races more favored by nature are gladsome to excess." {
+        citation source="Prof. Wilson."
+      }
+      
+      label type="domain" value="Eng. Univ."
+      
+      label type="domain" value="Geom."
+      
+      label type="domain" value="Geog."
+    }
   }
-
 }

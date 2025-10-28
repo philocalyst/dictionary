@@ -1,14 +1,35 @@
 dictionary-entry headword="Reiterate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*it\"er*ate" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Reiterate (-t), v. t. [imp. & p. p" {
+  
+  etymology "[Pref. re- + iterate: cf. F. réitérer, LL. reiterare to question again.]"
+  pronunciation respelling="(-āt)" language="en" script="Latn"
+  pronunciation respelling="(-āˊtĕd)" language="en" script="Latn"
+  pronunciation respelling="(-?t)" language="en" script="Latn"
+  pronunciation respelling="Re-it′er-ate " language="en" script="Latn"
+  pronunciation respelling="Re-it′er-ate " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To repeat again and again; to say or do repeatedly; sometimes, to repeat." {
+      
+      example sentence="""
+That with reiterated crimes he might
+ Heap on himself damnation.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+You never spoke what did become you less
+ Than this; which to reiterate were sin.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Reiterated" {
-    definition "(-`t[e^]d); p. pr. & vb. n. .] [Pref. re- + iterate: cf. F. r['e]it['e]rer, LL. reiterare to question again.] To repeat again and again; to say or do repeatedly; sometimes, to repeat. That with reiterated crimes he might Heap on himself damnation. --Milton. You never spoke what did become you less Than this; which to reiterate were sin. --Shak. Syn: To repeat; recapitulate; rehearse. Reiterate \\Re*it\"er*ate\\ (-?t), a. Reiterated; repeated. [R.]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Reiterated; repeated." {
+    }
   }
-
 }

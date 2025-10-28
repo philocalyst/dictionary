@@ -1,23 +1,26 @@
 dictionary-entry headword="Corpuscle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cor\"pus*cle" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A minute particle; an atom; a molecule" {
+  
+  etymology "[L. corpusculum, dim. of corpus.]"
+  pronunciation respelling="(-pŭs-s’l)" language="en" script="Latn"
+  pronunciation respelling="Cor′pus-cle " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A minute particle; an atom; a molecule." {
     }
-
-    sense definition="A protoplasmic animal cell; esp., such as float free, like blood, lymph, and pus corpuscles; or such as are imbedded in an intercellular matrix, like connective tissue and cartilage corpuscles. See . Virchow showed that the corpuscles of bone are homologous with those of connective tissue. --Quain's Anat" {
-      label type="domain" value="Anat"
-      cross-reference type="related term" target="Blood"
+    
+    sense definition="A protoplasmic animal cell; esp., such as float free, like blood, lymph, and pus corpuscles; or such as are imbedded in an intercellular matrix, like connective tissue and cartilage corpuscles. See Blood." {
+      
+      example sentence="Virchow showed that the corpuscles of bone are homologous with those of connective tissue." {
+        citation source="Quain’s Anat."
+      }
     }
-
+    
+    sense definition="An electron." {
+      
+      label type="domain" value="Physiol."
+      
+      label type="domain" value="Physiol."
+    }
   }
-
-  phrase key="Red blood corpuscles" {
-    definition "in man, yellowish, biconcave, circular discs varying from 1/3500 to 1/3200 of an inch in diameter and about 1/12400 of an inch thick. They are composed of a colorless stroma filled in with semifluid hmoglobin and other matters. In most mammals the red corpuscles are circular, but in the camels, birds, reptiles, and the lower vertebrates generally, they are oval, and sometimes more or less spherical in form. In Amphioxus, and most invertebrates, the blood corpuscles are all white or colorless"
-  }
-
-  phrase key="White blood corpuscles" {
-    definition "rounded, slightly flattened, nucleated cells, mainly protoplasmic in composition, and possessed of contractile power. In man, the average size is about 1/2500 of an inch, and they are present in blood in much smaller numbers than the red corpuscles"
-  }
-
 }

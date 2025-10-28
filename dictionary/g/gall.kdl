@@ -1,57 +1,91 @@
 dictionary-entry headword="Gall" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. galle, noix de galle, fr. L. galla."
-
+  
+  etymology "[OE. galle, gal, AS. gealla; akin to D. gal, OS. & OHG. galla, Icel. gall, SW. galla, Dan. galde, L. fel, Gr. �, and prob. to E. yellow. √49. See Yellow, and cf. Choler]"
+  pronunciation respelling="(ga̤l)" language="en" script="Latn"
+  pronunciation respelling="(ga̤l)" language="en" script="Latn"
+  pronunciation respelling="(ga̤ld)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Gall , n. (Zo[\"o]l.) An excrescence of any form produced on any part of a plant by insects or their larvae. They are most commonly caused by small Hymenoptera and Diptera which puncture the bark and lay their eggs in the wounds. The larvae live within the galls. Some galls are due to aphids, mites, etc. See . Note: The galls, or gallnuts, of commerce are produced by insects of the genus , chiefly on an oak () of Western Asia and Southern Europe. They contain much tannin, and are used in the manufacture of that article and for making ink and a black dye, as well as in medicine" {
-      cross-reference type="related term" target="Gallnut"
-      cross-reference type="related term" target="Cynips"
-      cross-reference type="related term" target="Quercus infectoria or Lusitanica"
+    
+    sense definition="The bitter, alkaline, viscid fluid found in the gall bladder, beneath the liver. It consists of the secretion of the liver, or bile, mixed with that of the mucous membrane of the gall bladder." {
     }
-
+    
+    sense definition="The gall bladder." {
+    }
+    
+    sense definition="Anything extremely bitter; bitterness; rancor." {
+      
+      example sentence="He hath . . . compassed me with gall and travail." {
+        citation source="Lam. iii. 5."
+      }
+      
+      example sentence="Comedy diverted without gall." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Impudence; brazen assurance." {
+      
+      label type="domain" value="Anat."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Gall insect" {
-    definition "any insect that produces galls"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An excrescence of any form produced on any part of a plant by insects or their larvae. They are most commonly caused by small Hymenoptera and Diptera which puncture the bark and lay their eggs in the wounds. The larvae live within the galls. Some galls are due to aphids, mites, etc. See Gallnut." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Gall midge" {
-    definition "any small dipterous insect that produces galls"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To impregnate with a decoction of gallnuts." {
+    }
   }
-
-  phrase key="Gall oak" {
-    definition "the oak () which yields the galls of commerce"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fret and wear away by friction; to hurt or break the skin of by rubbing; to chafe; to injure the surface of by attrition; as, a saddle galls the back of a horse; to gall a mast or a cable." {
+      
+      example sentence="I am loth to gall a new-healed wound." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To fret; to vex; as, to be galled by sarcasm." {
+      
+      example sentence="""
+They that are most galled with my folly,
+ They most must laugh.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To injure; to harass; to annoy; as, the troops were galled by the shot of the enemy." {
+      
+      example sentence="In our wars against the French of old, we used to gall them with our longbows, at a greater distance than they could shoot their arrows." {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Gall of glass" {
-    definition "the neutral salt skimmed off from the surface of melted crown glass;- called also and . --Ure"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To scoff; to jeer." {
+    }
   }
-
-  phrase key="Gall wasp" {
-    definition "The bitter, alkaline, viscid fluid found in the gall bladder, beneath the liver. It consists of the secretion of the liver, or bile, mixed with that of the mucous membrane of the gall bladder"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wound in the skin made by rubbing." {
+    }
   }
-
-  phrase key="Gall bladder" {
-    definition "the membranous sac, in which the bile, or gall, is stored up, as secreted by the liver; the cholecystis. See Illust. of Digestive apparatus"
-  }
-
-  phrase key="Gall duct" {
-    definition "a duct which conveys bile, as the cystic duct, or the hepatic duct"
-  }
-
-  phrase key="Gall sickness" {
-    definition "a remitting bilious fever in the Netherlands. --Dunglison"
-  }
-
-  phrase key="Gall of the earth" {
-    definition "an herbaceous composite plant with variously lobed and cleft leaves, usually the"
-  }
-
-  phrase key="Prenanthes serpentaria" {
-    definition "Gall \\Gall\\, v. t. To impregnate with a decoction of gallnuts. --Ure. Gall \\Gall\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Galling" {
-    definition "To fret and wear away by friction; to hurt or break the skin of by rubbing; to chafe; to injure the surface of by attrition; as, a saddle galls the back of a horse; to gall a mast or a cable. I am loth to gall a new-healed wound. --Shak"
-  }
-
 }

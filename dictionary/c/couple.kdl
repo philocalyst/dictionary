@@ -1,23 +1,81 @@
 dictionary-entry headword="Couple" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cou\"ple" region="General American"
-
-  etymology "imp. & p. p. {Coupled} (k?p\"'ld); p. pr. & vb. n. {Coupling} (-l?ng)."
-
-  part-of-speech pos="interjection" {
-    sense definition="To link or tie, as one thing to another; to connect or fasten together; to join. Huntsman, I charge thee, tender well my hounds, . . . And couple Clowder with the deep-mouthed brach. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[F. couple, fr. L. copula a bond, band; co- + apere, aptum, to join. See Art, adjective, and cf. Copula.]"
+  pronunciation respelling="(kŭp′’l)" language="en" script="Latn"
+  pronunciation respelling="(kŭp′’ld)" language="en" script="Latn"
+  pronunciation respelling="(kŭp′lĭng)" language="en" script="Latn"
+  pronunciation respelling="Cou′ple " language="en" script="Latn"
+  pronunciation respelling="Cou′ple" language="en" script="Latn"
+  pronunciation respelling="Cou′ple" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To join in wedlock; to marry. [Colloq.] A parson who couples all our beggars. --Swift. Couple \\Cou\"ple\\ (k?p\"'l), n. [F. couple, fr. L. copula a bond, band; co- + apere, aptum, to join. See , a., and cf" {
-      cross-reference type="related term" target="Art"
+    
+    sense definition="That which joins or links two things together; a bond or tie; a coupler." {
+      
+      example sentence="It is in some sort with friends as it is with dogs in couples; they should be of the same size and humor." {
+        citation source="L’Estrange."
+      }
+      
+      example sentence="I'll go in couples with her." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Two of the same kind connected or considered together; a pair; a brace." {
+      
+      example sentence="Adding one to one we have the complex idea of a couple." {
+        citation source="Locke."
+      }
+      
+      example sentence="[Ziba] met him with a couple of asses saddled." {
+        citation source="2 Sam. xvi. 1."
+      }
+    }
+    
+    sense definition="A male and female associated together; esp., a man and woman who are married or betrothed." {
+      
+      example sentence="Such were our couple, man and wife." {
+        citation source="Lloyd."
+      }
+      
+      example sentence="Fair couple linked in happy, nuptial league." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="See Couple-close." {
+    }
+    
+    sense definition="One of the pairs of plates of two metals which compose a voltaic battery; – called a voltaic couple or galvanic couple." {
+    }
+    
+    sense definition="Two rotations, movements, etc., which are equal in amount but opposite in direction, and acting along parallel lines or around parallel axes." {
+    }
   }
-
-  phrase key="Copula" {
-    definition "That which joins or links two things together; a bond or tie; a coupler. It is in some sort with friends as it is with dogs in couples; they should be of the same size and humor. --L'Estrange. I'll go in couples with her. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To link or tie, as one thing to another; to connect or fasten together; to join." {
+      
+      example sentence="""
+Huntsman, I charge thee, tender well my hounds, . . . 
+ And couple Clowder with the deep-mouthed brach.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To join in wedlock; to marry." {
+      
+      example sentence="A parson who couples all our beggars." {
+        citation source="Swift."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To come together as male and female; to copulate." {
+    }
+  }
 }

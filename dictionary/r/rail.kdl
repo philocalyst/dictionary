@@ -1,59 +1,100 @@
 dictionary-entry headword="Rail" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. reil, re[yogh"
-
-  part-of-speech pos="adjective" {
-    sense definition="A bar of timber or metal, usually horizontal or nearly so, extending from one post or support to another, as in fences, balustrades, staircases, etc" {
+  
+  etymology "[OE. reil, reȝel, AS. hrægel, hrægl, a garment; akin to OHG. hregil, OFries. hreil.]"
+  pronunciation respelling="(rāl)" language="en" script="Latn"
+  pronunciation respelling="(rāld)" language="en" script="Latn"
+  pronunciation respelling="(rāl)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An outer cloak or covering; a neckerchief for women." {
     }
-
-    sense definition="A horizontal piece in a frame or paneling. See Illust. of" {
-      label type="domain" value="Arch"
-      cross-reference type="related term" target="Style"
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To flow forth; to roll out; to course." {
+      
+      example sentence="Streams of tears from her fair eyes forth railing." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="A bar of steel or iron, forming part of the track on which the wheels roll. It is usually shaped with reference to vertical strength, and is held in place by chairs, splices, etc" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bar of timber or metal, usually horizontal or nearly so, extending from one post or support to another, as in fences, balustrades, staircases, etc." {
+    }
+    
+    sense definition="A horizontal piece in a frame or paneling. See Illust. of Style." {
+    }
+    
+    sense definition="A bar of steel or iron, forming part of the track on which the wheels roll. It is usually shaped with reference to vertical strength, and is held in place by chairs, splices, etc." {
+    }
+    
+    sense definition="The stout, narrow plank that forms the top of the bulwarks." {
+    }
+    
+    sense definition="The light, fencelike structures of wood or metal at the break of the deck, and elsewhere where such protection is needed." {
+    }
+    
+    sense definition="A railroad as a means of transportation; as, to go by rail; a place not accesible by rail." {
+      
       label type="domain" value="Railroad"
+      
+      label type="domain" value="Iron & Steel Manuf."
     }
-
-    sense definition="The stout, narrow plank that forms the top of the bulwarks. (b) The light, fencelike structures of wood or metal at the break of the deck, and elsewhere where such protection is needed" {
-      label type="domain" value="Nautical"
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To inclose with rails or a railing." {
+      
+      example sentence="It ought to be fenced in and railed." {
+        citation source="Ayliffe."
+      }
     }
-
+    
+    sense definition="To range in a line." {
+      
+      example sentence="They were brought to London all railed in ropes, like a team of horses in a cart." {
+        citation source="Bacon."
+      }
+    }
   }
-
-  phrase key="Rail fence" {
-    definition "See under"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Any one of numerous species of limicoline birds of the family Rallidae, especially those of the genus Rallus, and of closely allied genera. They are prized as game birds." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Rail guard" {
-    definition "A device attached to the front of a locomotive on each side for clearing the rail obstructions. (b) A guard rail. See under"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To use insolent and reproachful language; to utter reproaches; to scoff; – followed by at or against, formerly by on." {
+      
+      example sentence="And rail at arts he did not understand." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Lesbia forever on me rails." {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="Rail joint" {
-    definition "a splice connecting the adjacent ends of rails, in distinction from a chair, which is merely a seat. The two devices are sometimes united. Among several hundred varieties, the fish joint is standard. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To rail at." {
+    }
+    
+    sense definition="To move or influence by railing." {
+      
+      example sentence="Rail the seal from off my bond." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Fish joint" {
-    definition "under"
-  }
-
-  phrase key="Rail train" {
-    definition "(Iron & Steel Manuf.), a train of rolls in a rolling mill, for making rails for railroads from blooms or billets. Rail \\Rail\\, v. i. To use insolent and reproachful language; to utter reproaches; to scoff; followed by at or against, formerly by on. --Shak. And rail at arts he did not understand. --Dryden. Lesbia forever on me rails. --Swift. Rail \\Rail\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Railing" {
-    definition "To inclose with rails or a railing. It ought to be fenced in and railed. --Ayliffe"
-  }
-
-  phrase key="Rattle" {
-    definition "v.] Any one of numerous species of limicoline birds of the family"
-  }
-
-  phrase key="Rallid[ae]" {
-    definition "especially those of the genus , and of closely allied genera. They are prized as game birds. Note: The common European water rail () is called also , , and . The best known American species are the clapper rail, or salt-marsh hen (, var. ); the king, or red-breasted, rail () (called also ); the lesser clapper, or Virginia, rail (); and the Carolina, or sora, rail (). See"
-  }
-
-  phrase key="Land rail" {
-    definition "the corncrake"
-  }
-
 }

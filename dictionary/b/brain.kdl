@@ -1,41 +1,58 @@
 dictionary-entry headword="Brain" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Brain , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Brained"
+  
+  etymology "[OE. brain, brein, AS. bragen, brægen; akin to LG. brägen, bregen, D. brein, and perh. to Gr. βρέγμα, βρεχμός, the upper part of head, if β = φ. √95.]"
+  pronunciation respelling="(brān)" language="en" script="Latn"
+  pronunciation respelling="(brān)" language="en" script="Latn"
+  pronunciation respelling="(brānd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The whitish mass of soft matter (the center of the nervous system, and the seat of consciousness and volition) which is inclosed in the cartilaginous or bony cranium of vertebrate animals. It is simply the anterior termination of the spinal cord, and is developed from three embryonic vesicles, whose cavities are connected with the central canal of the cord; the cavities of the vesicles become the central cavities, or ventricles, and the walls thicken unequally and become the three segments, the fore-, mid-, and hind-brain." {
     }
-
+    
+    sense definition="The anterior or cephalic ganglion in insects and other invertebrates." {
+    }
+    
+    sense definition="The organ or seat of intellect; hence, the understanding; as, use your brains." {
+    }
+    
+    sense definition="The affections; fancy; imagination." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Med."
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Braining" {
-    definition "To dash out the brains of; to kill by beating out the brains. Hence, Fig.: To destroy; to put an end to; to defeat. There thou mayst brain him. --Shak. It was the swift celerity of the death . . . That brained my purpose. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To dash out the brains of; to kill by beating out the brains." {
+    }
+    
+    sense definition="To destroy; to put an end to; to defeat." {
+      
+      example sentence="There thou mayst brain him." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+It was the swift celerity of the death . . . 
+ That brained my purpose.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To conceive; to understand." {
+      
+      example sentence="""
+'T is still a dream, or else such stuff as madmen
+ Tongue, and brain not.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To have on the brain" {
-    definition "to have constantly in one's thoughts, as a sort of monomania"
-  }
-
-  phrase key="Brain box" {
-    definition "or , the bony on cartilaginous case inclosing the brain"
-  }
-
-  phrase key="Brain coral" {
-    definition "a massive reef-building coral having the surface covered by ridges separated by furrows so as to resemble somewhat the surface of the brain, esp. such corals of the genera"
-  }
-
-  phrase key="M[ae]andrina" {
-    definition "and"
-  }
-
-  phrase key="Brain fag" {
-    definition "brain weariness. See"
-  }
-
-  phrase key="Brain fever" {
-    definition "fever in which the brain is specially affected; any acute cerebral affection attended by fever"
-  }
-
-  phrase key="Brain sand" {
-    definition "calcareous matter found in the pineal gland"
-  }
-
 }

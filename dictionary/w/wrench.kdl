@@ -1,43 +1,62 @@
 dictionary-entry headword="Wrench" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. wrench deceit, AS. wrenc deceit, a twisting; akin to G. rank intrigue, crookedness, renken to bend, twist, and E. wring. √144. See Wring, and cf. Ranch, transitive verb]"
+  pronunciation respelling="(rĕnch)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Trick; deceit; fraud; stratagem." {
+      
+      example sentence="His wily wrenches thou ne mayst not flee." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="A violent twist, or a pull with twisting." {
+      
+      example sentence="He wringeth them such a wrench." {
+        citation source="Skelton."
+      }
+      
+      example sentence="The injurious effect upon biographic literature of all such wrenches to the truth, is diffused everywhere." {
+        citation source="De Quincey."
+      }
+    }
+    
+    sense definition="A sprain; an injury by twisting, as in a joint." {
+    }
+    
+    sense definition="Means; contrivance." {
+    }
+    
+    sense definition="An instrument, often a simple bar or lever with jaws or an angular orifice either at the end or between the ends, for exerting a twisting strain, as in turning bolts, nuts, screw taps, etc.; a screw key. Many wrenches have adjustable jaws for grasping nuts, etc., of different sizes." {
+    }
+    
+    sense definition="The system made up of a force and a couple of forces in a plane perpendicular to that force. Any number of forces acting at any points upon a rigid body may be compounded so as to be equivalent to a wrench." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Trick; deceit; fraud; stratagem. [Obs.] His wily wrenches thou ne mayst not flee. --Chaucer" {
+    
+    sense definition="To pull with a twist; to wrest, twist, or force by violence." {
+      
+      example sentence="Wrench his sword from him." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Forthwith this frame of mine was wrenched
+ With a woeful agony.
+""" {
+        citation source="Coleridge."
+      }
     }
-
-    sense definition="Means; contrivance. [Obs.] --Bacon" {
+    
+    sense definition="To strain; to sprain; hence, to distort; to pervert." {
+      
+      example sentence="You wrenched your foot against a stone." {
+        citation source="Swift."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A violent twist, or a pull with twisting. He wringeth them such a wrench. --Skelton. The injurious effect upon biographic literature of all such wrenches to the truth, is diffused everywhere. --De Quincey" {
-    }
-
-    sense definition="A sprain; an injury by twisting, as in a joint" {
-    }
-
-    sense definition="An instrument, often a simple bar or lever with jaws or an angular orifice either at the end or between the ends, for exerting a twisting strain, as in turning bolts, nuts, screw taps, etc.; a screw key. Many wrenches have adjustable jaws for grasping nuts, etc., of different sizes" {
-    }
-
-    sense definition="The system made up of a force and a couple of forces in a plane perpendicular to that force. Any number of forces acting at any points upon a rigid body may be compounded so as to be equivalent to a wrench" {
-      label type="domain" value="Mech"
-    }
-
-  }
-
-  phrase key="Carriage wrench" {
-    definition "a wrench adapted for removing or tightening the nuts that confine the wheels on the axles, or for turning the other nuts or bolts of a carriage or wagon"
-  }
-
-  phrase key="Monkey wrench" {
-    definition "See under"
-  }
-
-  phrase key="Wrench hammer" {
-    definition "a wrench with the end shaped so as to admit of being used as a hammer. Wrench \\Wrench\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Wrenching" {
-    definition "To pull with a twist; to wrest, twist, or force by violence. Wrench his sword from him. --Shak. Forthwith this frame of mine was wrenched With a woeful agony. --Coleridge"
-  }
-
 }

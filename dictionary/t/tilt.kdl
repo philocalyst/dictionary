@@ -1,25 +1,93 @@
 dictionary-entry headword="Tilt" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Tilt , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tilted"
+  
+  etymology "[OE. telt (perhaps from the Danish), teld, AS. teld, geteld; akin to OD. telde, G. zelt, Icel. tjald, Sw. tält, tjäll, Dan. telt, and AS. beteldan to cover.]"
+  pronunciation respelling="(tĭlt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A covering overhead; especially, a tent." {
     }
-
+    
+    sense definition="The cloth covering of a cart or a wagon." {
+    }
+    
+    sense definition="A cloth cover of a boat; a small canopy or awning extended over the sternsheets of a boat." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Tilting" {
-    definition "To incline; to tip; to raise one end of for discharging liquor; as, to tilt a barrel"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cover with a tilt, or awning." {
+    }
   }
-
-  phrase key="Tilt boat" {
-    definition "a boat covered with canvas or other cloth"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To incline; to tip; to raise one end of for discharging liquor; as, to tilt a barrel." {
+    }
+    
+    sense definition="To point or thrust, as a lance." {
+      
+      example sentence="Sons against fathers tilt the fatal lance." {
+        citation source="J. Philips."
+      }
+    }
+    
+    sense definition="To point or thrust a weapon at." {
+    }
+    
+    sense definition="To hammer or forge with a tilt hammer; as, to tilt steel in order to render it more ductile." {
+    }
   }
-
-  phrase key="Tilt roof" {
-    definition "To run or ride, and thrust with a lance; to practice the military game or exercise of thrusting with a lance, as a combatant on horseback; to joust; also, figuratively, to engage in any combat or movement resembling that of horsemen tilting with lances. He tilts With piercing steel at bold Mercutio's breast. --Shak. Swords out, and tilting one at other's breast. --Shak. But in this tournament can no man tilt. --Tennyson. The fleet, swift tilting, o'er the ?urges flew. --Pope"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To run or ride, and thrust with a lance; to practice the military game or exercise of thrusting with a lance, as a combatant on horseback; to joust; also, figuratively, to engage in any combat or movement resembling that of horsemen tilting with lances." {
+      
+      example sentence="""
+He tilts
+ With piercing steel at bold Mercutio’s breast.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Swords out, and tilting one at other's breast." {
+        citation source="Shak."
+      }
+      
+      example sentence="But in this tournament can no man tilt." {
+        citation source="Tennyson."
+      }
+      
+      example sentence="The fleet, swift tilting, o'er the surges flew." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To lean; to fall partly over; to tip." {
+      
+      example sentence="The trunk of the body is kept from tilting forward by the muscles of the back." {
+        citation source="Grew."
+      }
+    }
   }
-
-  phrase key="Full tilt" {
-    definition "with full force. --Dampier"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A thrust, as with a lance." {
+    }
+    
+    sense definition="A military exercise on horseback, in which the combatants attacked each other with lances; a tournament." {
+    }
+    
+    sense definition="See Tilt hammer, in the Vocabulary." {
+    }
+    
+    sense definition="Inclination forward; as, the tilt of a cask." {
+    }
   }
-
 }

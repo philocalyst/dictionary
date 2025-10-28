@@ -1,18 +1,26 @@
 dictionary-entry headword="Candor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Can\"dor" region="General American"
-
-  etymology "Written also {candour}."
-
+  
+  etymology "[L. candor, fr. candëre; cf. F. candeur. See candid.]"
+  pronunciation respelling="Can′dor" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Whiteness; brightness; (as applied to moral conditions) usullied purity; innocence. [Obs.] Nor yor unquestioned integrity Shall e'er be sullied with one taint or spot That may take from your innocence and candor. --Massinger" {
+    
+    sense definition="Whiteness; brightness; (as applied to moral conditions) unsullied purity; innocence." {
+      
+      example sentence="""
+Nor yor unquestioned integrity
+ Shall e’er be sullied with one taint or spot
+ That may take from your innocence and candor.
+""" {
+        citation source="Massinger."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A disposition to treat subjects with fairness; freedom from prejudice or disguise; frankness; sincerity. Attribute superior sagacity and candor to those who held that side of the question. --Whewell" {
+    
+    sense definition="A disposition to treat subjects with fairness; freedom from prejudice or disguise; frankness; sincerity." {
+      
+      example sentence="Attribute superior sagacity and candor to those who held that side of the question." {
+        citation source="Whewell."
+      }
     }
-
   }
-
 }

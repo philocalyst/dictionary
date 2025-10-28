@@ -1,26 +1,35 @@
 dictionary-entry headword="Infusion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*fu\"sion" region="General American"
-
-  etymology "L. infusio a pouring in: cf. F. infusion. See {Infuse}, v. t."
-
-  part-of-speech pos="noun" {
-    sense definition="The act of infusing, pouring in, or instilling; instillation; as, the infusion of good principles into the mind; the infusion of ardor or zeal. Our language has received innumerable elegancies and improvements from that infusion of Hebraisms. --Addison" {
+  
+  etymology "[L. infusio a pouring in: cf. F. infusion. See Infuse, transitive verb]"
+  pronunciation respelling="In-fu′sion" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of infusing, pouring in, or instilling; instillation; as, the infusion of good principles into the mind; the infusion of ardor or zeal." {
+      
+      example sentence="Our language has received innumerable elegancies and improvements from that infusion of Hebraisms." {
+        citation source="Addison."
+      }
     }
-
-    sense definition="That which is infused; suggestion; inspiration. His folly and his wisdom are of his oun growth, not the echo or infusion of other men. --Swift" {
+    
+    sense definition="That which is infused; suggestion; inspiration." {
+      
+      example sentence="His folly and his wisdom are of his own growth, not the echo or infusion of other men." {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="The act of plunging or dipping into a fluid; immersion." {
+    }
+    
+    sense definition="The act or process of steeping or soaking any substance in water in order to extract its active principles." {
+    }
+    
+    sense definition="The liquid extract obtained by this process." {
+      
+      example sentence="Sips meek infusion of a milder herb." {
+        citation source="Cowper."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of plunging or dipping into a fluid; immersion. [Obs.] --Jortin" {
-      example "Baptism by infusion."
-    }
-
-    sense definition="The act or process of steeping or soaking any substance in water in order to extract its virtues. (b) The liquid extract obtained by this process. Sips meek infusion of a milder herb. --Cowper" {
-      label type="domain" value="Pharmacy"
-    }
-
-  }
-
 }

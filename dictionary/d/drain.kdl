@@ -1,37 +1,60 @@
 dictionary-entry headword="Drain" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Eng."
-
+  
+  etymology "[AS. drehnigean to drain, strain; perh. akin to E. draw.]"
+  pronunciation respelling="(drān)" language="en" script="Latn"
+  pronunciation respelling="(drānd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To draw off by degrees; to cause to flow gradually out or off; hence, to cause the exhaustion of." {
+      
+      example sentence="Fountains drain the water from the ground adjacent." {
+        citation source="Bacon."
+      }
+      
+      example sentence="But it was not alone that the he drained their treasure and hampered their industry." {
+        citation source="Motley."
+      }
+    }
+    
+    sense definition="To exhaust of liquid contents by drawing them off; to make gradually dry or empty; to remove surface water, as from streets, by gutters, etc.; to deprive of moisture; hence, to exhaust; to empty of wealth, resources, or the like; as, to drain a country of its specie." {
+      
+      example sentence="""
+Sinking waters, the firm land to drain,
+ Filled the capacious deep and formed the main.
+""" {
+        citation source="Roscommon."
+      }
+    }
+    
+    sense definition="To filter." {
+      
+      example sentence="Salt water, drained through twenty vessels of earth, hath become fresh." {
+        citation source="Bacon."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To flow gradually; as, the water of low ground drains off." {
+    }
+    
+    sense definition="To become emptied of liquor by flowing or dropping; as, let the vessel stand and drain." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To flow gradually; as, the water of low ground drains off" {
+    
+    sense definition="The act of draining, or of drawing off; gradual and continuous outflow or withdrawal; as, the drain of specie from a country; the project is a drain on resources." {
     }
-
-    sense definition="To become emptied of liquor by flowing or dropping; as, let the vessel stand and drain. Drain \\Drain\\, n" {
+    
+    sense definition="That means of which anything is drained; a channel; a trench; a water course; a sewer; a sink." {
     }
-
-    sense definition="pl. The grain from the mashing tub; as, brewers' drains. --Halliwell" {
+    
+    sense definition="The grain from the mashing tub; as, brewers’ drains." {
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of draining, or of drawing off; gradual and continuous outflow or withdrawal; as, the drain of specie from a country" {
-    }
-
-    sense definition="That means of which anything is drained; a channel; a trench; a water course; a sewer; a sink" {
-    }
-
-  }
-
-  phrase key="Box drain" {
-    definition "See under"
-  }
-
-  phrase key="Right of drain" {
-    definition "an easement or servitude by which one man has a right to convey water in pipes through or over the estate of another. --Kent. Drain \\Drain\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Draining" {
-    definition "To draw off by degrees; to cause to flow gradually out or off; hence, to cause the exhaustion of. Fountains drain the water from the ground adjacent. --Bacon. But it was not alone that the he drained their treasure and hampered their industry. --Motley"
-  }
-
 }

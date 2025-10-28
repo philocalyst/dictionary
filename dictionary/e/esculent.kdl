@@ -1,20 +1,24 @@
 dictionary-entry headword="Esculent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Es\"cu*lent" region="General American"
-
-  etymology "L. esculentus, fr. escare to eat, fr. esca food, fr. edere to eat: cf. F. esculent. See {Eat}."
-
+  
+  etymology "[L. esculentus, fr. escare to eat, fr. esca food, fr. edere to eat: cf. F. esculent. See Eat.]"
+  pronunciation respelling="Es′cu-lent" language="en" script="Latn"
+  pronunciation respelling="Es′cu-lent" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Esculent , a. Suitable to be used by man for food; eatable; edible; as, esculent plants; esculent fish. Esculent grain for food. --Sir W. Jones" {
+    
+    sense definition="Suitable to be used by man for food; eatable; edible; as, esculent plants; esculent fish." {
+      
+      example sentence="Esculent grain for food." {
+        citation source="Sir W. Jones."
+      }
+      
+      label type="domain" value="Zoöl."
     }
-
   }
-
-  phrase key="Esculent swallow" {
-    definition "the swallow which makes the edible bird's-nest. See , under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Anything that is fit for eating; that which may be safely eaten by man." {
+    }
   }
-
-  phrase key="Edible" {
-    definition "Esculent \\Es\"cu*lent\\, n. Anything that is fit for eating; that which may be safely eaten by man"
-  }
-
 }

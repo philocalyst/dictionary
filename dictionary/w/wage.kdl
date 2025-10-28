@@ -1,34 +1,87 @@
 dictionary-entry headword="Wage" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Wage , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Waged"
+  
+  etymology "[OE. wagen, OF. wagier, gagier, to pledge, promise, F. gager to wager, lay, bet, fr. LL. wadium a pledge; of Teutonic origin; cf. Goth. wadi a pledge, gawadjōn to pledge, akin to E. wed, G. wette a wager. See Wed, and cf. Gage.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pledge; to hazard on the event of a contest; to stake; to bet, to lay; to wager; as, to wage a dollar." {
+      
+      example sentence="""
+My life I never but as a pawn
+ To wage against thy enemies.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To expose one’s self to, as a risk; to incur, as a danger; to venture; to hazard." {
+      
+      example sentence="To wake and wage a danger profitless." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To engage in, as a contest, as if by previous gage or pledge; to carry on, as a war." {
+      
+      example sentence="""
+[He pondered] which of all his sons was fit
+ To reign and wage immortal war with wit.
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="The two are waging war, and the one triumphs by the destruction of the other." {
+        citation source="I. Taylor."
+      }
+    }
+    
+    sense definition="To adventure, or lay out, for hire or reward; to hire out." {
+    }
+    
+    sense definition="To put upon wages; to hire; to employ; to pay wages to." {
+      
+      example sentence="Abundance of treasure which he had in store, wherewith he might wage soldiers." {
+        citation source="Holinshed."
+      }
+      
+      example sentence="I would have them waged for their labor." {
+        citation source="Latimer."
+      }
+    }
+    
+    sense definition="To give security for the performance of." {
+    }
   }
-
-  phrase key="Waging" {
-    definition "] n to pledge, akin to E. wed, G. wette a wager. See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bind one's self; to engage." {
+    }
   }
-
-  phrase key="Wed" {
-    definition "To pledge; to hazard on the event of a contest; to stake; to bet, to lay; to wager; as, to wage a dollar. --Hakluyt. My life I never but as a pawn To wage against thy enemies. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="That which is staked or ventured; that for which one incurs risk or danger; prize; gage." {
+    }
+    
+    sense definition="That for which one labors; meed; reward; stipulated payment for service performed; hire; pay; compensation; – at present generally used in the plural. See Wages." {
+      
+      example sentence="""
+By Tom Thumb, a fairy page,
+ He sent it, and doth him engage,
+ By promise of a mighty wage,
+ It secretly to carry.
+""" {
+        citation source="Drayton."
+      }
+      
+      example sentence="Our praises are our wages." {
+        citation source="Shak."
+      }
+      
+      example sentence="Existing legislation on the subject of wages." {
+        citation source="Encyc. Brit."
+      }
+    }
   }
-
-  phrase key="To wage battle" {
-    definition "to give gage, or security, for joining in the duellum, or combat. See , under , n. --Burrill"
-  }
-
-  phrase key="To wage one's law" {
-    definition "to give security to make one's law. See , under , n. Wage \\Wage\\, v. i. To bind one's self; to engage. Wage \\Wage\\, n. [OF. wage, gage, guarantee, engagement. See"
-  }
-
-  phrase key="Wage" {
-    definition "That which is staked or ventured; that for which one incurs risk or danger; prize; gage. --Spenser"
-    example "That warlike wage."
-  }
-
-  phrase key="Board wages" {
-    definition "See under 1st . Syn: Hire; reward; stipend; salary; allowance; pay; compensation; remuneration; fruit"
-  }
-
 }

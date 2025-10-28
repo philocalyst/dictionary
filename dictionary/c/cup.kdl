@@ -1,83 +1,61 @@
 dictionary-entry headword="Cup" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cra\"ter" region="General American"
-
-  etymology "L. crater, cratera, a mixing vessel, the mouth of a volcano, Gr. krath`r, fr. keranny`nai to mix; cf. Skr. [,c"
-
-  part-of-speech pos="adjective" {
-    sense definition="The basinlike opening or mouth of a volcano, through which the chief eruption comes; similarly, the mouth of a geyser, about which a cone of silica is often built up" {
-    }
-
-    sense definition="The pit left by the explosion of a mine" {
-      label type="domain" value="Military"
-    }
-
-    sense definition="A constellation of the southen hemisphere; -- called also the . Cup \\Cup\\, v. t. [imp. & p. p. (k[u^]pt); p. pr. & vb. n. .]" {
-      label type="domain" value="Astron"
-      cross-reference type="related term" target="Cup"
-      cross-reference type="related term" target="Cupped"
-      cross-reference type="related term" target="Cupping"
-    }
-
-    sense definition="To apply a cupping apparatus to; to subject to the operation of cupping. See" {
-      label type="domain" value="Surgery"
-      cross-reference type="related term" target="Cupping"
-    }
-
-    sense definition="To make concave or in the form of a cup; as, to cup the end of a screw. Cup \\Cup\\ (k[u^]p), n. [AS. cuppe, LL. cuppa cup; cf. L. cupa tub, cask; cf. also Gr. ky`ph hut, Skr. k[=u]pa pit, hollow, OSlav. kupa cup. Cf. , , a water vessel, and , , .]" {
-      label type="domain" value="Mech"
-      cross-reference type="related term" target="Coop"
-      cross-reference type="related term" target="Cupola"
-      cross-reference type="related term" target="Cowl"
-      cross-reference type="related term" target="Cob"
-      cross-reference type="related term" target="Coif"
-      cross-reference type="related term" target="Cop"
-    }
-
-    sense definition="A small vessel, used commonly to drink from; as, a tin cup, a silver cup, a wine cup; especially, in modern times, the pottery or porcelain vessel, commonly with a handle, used with a saucer in drinking tea, coffee, and the like" {
-    }
-
-    sense definition="The contents of such a vessel; a cupful. Give me a cup of sack, boy. --Shak" {
-    }
-
-    sense definition="That which is to be received or indured; that which is allotted to one; a portion. O my Father, if it be possible, let this cup pass from me. --Matt. xxvi" {
-    }
-
-    sense definition="5. Anything shaped like a cup; as, the cup of an acorn, or of a flower. The cowslip's golden cup no more I see. --Shenstone" {
-    }
-
-    sense definition="A cupping glass or other vessel or instrument used to produce the vacuum in cupping" {
-      label type="domain" value="Medicine"
-    }
-
-    sense definition="Grease cock or cup \\cup\\ . A cock or cup containing grease, to serve as a lubricator" {
-      label type="domain" value="Mach"
-    }
-
-  }
-
+  
+  etymology "[AS. cuppe, LL. cuppa cup; cf. L. cupa tub, cask; cf. also Gr. κύπη hut, Skr. kūpa pit, hollow, OSlav. kupa cup. Cf. Coop, Cupola, Cowl a water vessel, and Cob, Coif, Cop.]"
+  pronunciation respelling="(kŭp)" language="en" script="Latn"
+  pronunciation respelling="(kŭpt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To supply with cups of wine. [R.] Cup us, till the world go round. --Shak" {
+    
+    sense definition="A small vessel, used commonly to drink from; as, a tin cup, a silver cup, a wine cup; especially, in modern times, the pottery or porcelain vessel, commonly with a handle, used with a saucer in drinking tea, coffee, and the like." {
     }
-
-    sense definition="pl. Repeated potations; social or excessive indulgence in intoxicating drinks; revelry. Thence from cups to civil broils. --Milton" {
+    
+    sense definition="The contents of such a vessel; a cupful." {
+      
+      example sentence="Give me a cup of sack, boy." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Repeated potations; social or excessive indulgence in intoxicating drinks; revelry." {
+      
+      example sentence="Thence from cups to civil broils." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="That which is to be received or indured; that which is allotted to one; a portion." {
+      
+      example sentence="O my Father, if it be possible, let this cup pass from me." {
+        citation source="Matt. xxvi. 39."
+      }
+    }
+    
+    sense definition="Anything shaped like a cup; as, the cup of an acorn, or of a flower." {
+      
+      example sentence="The cowslip’s golden cup no more I see." {
+        citation source="Shenstone."
+      }
+    }
+    
+    sense definition="A cupping glass or other vessel or instrument used to produce the vacuum in cupping." {
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="Cup and ball" {
-    definition "a familiar toy of children, having a cup on the top of a piece of wood to which, a ball is attached by a cord; the ball, being thrown up, is to be caught in the cup; bilboquet. --Milman"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To supply with cups of wine." {
+      
+      example sentence="Cup us, till the world go round." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To apply a cupping apparatus to; to subject to the operation of cupping. See Cupping." {
+    }
+    
+    sense definition="To make concave or in the form of a cup; as, to cup the end of a screw." {
+    }
   }
-
-  phrase key="Cup and can" {
-    definition "familiar companions"
-  }
-
-  phrase key="Dry cup" {
-    definition "a cup used for dry or wet cupping. See under"
-  }
-
-  phrase key="To be in one's cups" {
-    definition "to be drunk"
-  }
-
 }

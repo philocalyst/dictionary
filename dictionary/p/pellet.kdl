@@ -1,19 +1,28 @@
 dictionary-entry headword="Pellet" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pel\"let" region="General American"
-
-  etymology "F. pelote, LL. pelota, pilota, fr. L. pila a ball. Cf. {Platoon}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A little ball; as, a pellet of wax ? paper" {
+  
+  etymology "[F. pelote, LL. pelota, pilota, fr. L. pila a ball. Cf. Platoon.]"
+  pronunciation respelling="(pĕl′lĕt)" language="en" script="Latn"
+  pronunciation respelling="Pel′let " language="en" script="Latn"
+  pronunciation respelling="Pel′let" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A little ball; as, a pellet of wax on paper." {
     }
-
-    sense definition="A bullet; a ball for firearms. [Obs.] --Bacon. As swift as a pellet out of a gun. --Chaucer" {
+    
+    sense definition="A bullet; a ball for firearms." {
+      
+      example sentence="As swift as a pellet out of a gun." {
+        citation source="Chaucer."
+      }
+      
+      label type="domain" value="Arch."
     }
-
   }
-
-  phrase key="Pellet molding" {
-    definition "a narrow band ornamented with smalt, flat disks. Pellet \\Pel\"let\\, v.?. To form into small balls. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To form into small balls; to pelletize." {
+    }
   }
-
 }

@@ -1,28 +1,30 @@
 dictionary-entry headword="Ere" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Before; sooner than. [Archaic or Poetic] Myself was stirring ere the break of day. --Shak. Ere sails were spread new oceans to explore. --Dryden. Sir, come down ere my child die. --John iv. 49" {
+  
+  etymology "[AS. ǣr, prep., adv., & conj.; akin to OS., OFries., & OHG. ēr, G. eher, D. eer, Icel. ār, Goth. air. √204. Cf. Early, Erst, Or, adverb]"
+  pronunciation respelling="(ār or âr; 277)" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Before; sooner than." {
+      
+      example sentence="Myself was stirring ere the break of day." {
+        citation source="Shak."
+      }
+      
+      example sentence="Ere sails were spread new oceans to explore." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Sir, come down ere my child die." {
+        citation source="John iv. 49."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Rather than. I will be thrown into Etna, . . . ere I will leave her. --Shak" {
+    
+    sense definition="Rather than." {
+      
+      example sentence="I will be thrown into Etna, . . . ere I will leave her." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Ere long" {
-    definition "before, shortly. --Shak"
-  }
-
-  phrase key="Ere now" {
-    definition "formerly, heretofore. --Shak"
-  }
-
-  phrase key="Ere that" {
-    definition "& . Same as . --Shak"
-  }
-
 }

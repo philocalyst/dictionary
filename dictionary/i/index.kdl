@@ -1,24 +1,51 @@
 dictionary-entry headword="Index" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"dex" region="General American"
-
-  etymology "L.: cf. F. index. See {Indicate}, {Diction}."
-
+  
+  etymology "[L.: cf. F. index. See Indicate, Diction.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="In′dex" language="en" script="Latn"
+  pronunciation respelling="In′dex" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which points out; that which shows, indicates, manifests, or discloses. Tastes are the indexes of the different qualities of plants. --Arbuthnot" {
+    
+    sense definition="That which points out; that which shows, indicates, manifests, or discloses; as, the increasing unemployment rate is an index of how much the economy has slowed." {
+      
+      example sentence="Tastes are the indexes of the different qualities of plants." {
+        citation source="Arbuthnot."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which guides, points out, informs, or directs; a pointer or a hand that directs to anything, as the hand of a watch, a movable finger on a gauge, scale, or other graduated instrument. In printing, a sign [[hand]] used to direct particular attention to a note or paragraph; -- called also . Index \\In\"dex\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="fist"
-      cross-reference type="related term" target="Indexed"
+    
+    sense definition="That which guides, points out, informs, or directs; a pointer or a hand that directs to anything, as the hand of a watch, a movable finger or other form of pointer on a gauge, scale, or other graduated instrument." {
     }
-
+    
+    sense definition="a sign [☞] (called also fist) used to direct particular attention to a note or paragraph." {
+    }
+    
+    sense definition="A table for facilitating reference to topics, names, and the like, in a book, usually giving the page on which a particular word or topic may be found; – usually alphabetical in arrangement, and printed at the end of the volume. Typically found only in non-fiction books." {
+    }
+    
+    sense definition="A prologue indicating what follows." {
+    }
+    
+    sense definition="The second finger, that next to the pollex (thumb), in the manus, or hand; the forefinger; index finger." {
+    }
+    
+    sense definition="The figure or letter which shows the power or root of a quantity; the exponent." {
+    }
+    
+    sense definition="The ratio, or formula expressing the ratio, of one dimension of a thing to another dimension; as, the vertical index of the cranium." {
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Opt."
+      
+      label type="domain" value="R. C. Ch."
+    }
   }
-
-  phrase key="Indexing" {
-    definition "] To provide with an index or table of references; to put into an index; as, to index a book, or its contents. Index \\In\"dex\\, n. The ratio, or formula expressing the ratio, of one dimension of a thing to another dimension; as, the vertical index of the cranium"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To provide with an index or table of references; to put into an index; as, to index a book, or its contents." {
+    }
   }
-
 }

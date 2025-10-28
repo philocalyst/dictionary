@@ -1,24 +1,32 @@
 dictionary-entry headword="Aristocracy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ar`is*toc\"ra*cy" region="General American"
-
-  etymology "Gr. ?; ? best + ? to be strong, to rule, ? strength; ? is perh. from the same root as E. arm, and orig. meant fitting: cf. F. aristocratie. See {Arm}, and {Create}, which is related to Gr. ?."
-
+  
+  etymology "[Gr. �; � best + � to be strong, to rule, � strength; � is perh. from the same root as E. arm, and orig. meant fitting: cf. F. aristocratie. See Arm, and Create, which is related to Gr. �.]"
+  pronunciation respelling="Arˊis-toc′ra-cy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Government by the best citizens" {
+    
+    sense definition="Government by the best citizens." {
     }
-
+    
+    sense definition="A ruling body composed of the best citizens." {
+      
+      example sentence="""
+In the Senate
+ Right not our quest in this, I will protest them
+ To all the world, no aristocracy.
+""" {
+        citation source="B. Jonson."
+      }
+    }
+    
+    sense definition="A form a government, in which the supreme power is vested in the principal persons of a state, or in a privileged order; an oligarchy." {
+      
+      example sentence="The aristocracy of Venice hath admitted so many abuses, trough the degeneracy of the nobles, that the period of its duration seems approach." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="The nobles or chief persons in a state; a privileged class or patrician order; (in a popular use) those who are regarded as superior to the rest of the community, as in rank, fortune, or intellect." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A ruling body composed of the best citizens. [Obs.] In the Senate Right not our quest in this, I will protest them To all the world, no aristocracy. --B. Jonson" {
-    }
-
-    sense definition="A form a government, in which the supreme power is vested in the principal persons of a state, or in a privileged order; an oligarchy. The aristocracy of Venice hath admitted so many abuses, trough the degeneracy of the nobles, that the period of its duration seems approach. --Swift" {
-    }
-
-    sense definition="The nobles or chief persons in a state; a privileged class or patrician order; (in a popular use) those who are regarded as superior to the rest of the community, as in rank, fortune, or intellect" {
-    }
-
-  }
-
 }

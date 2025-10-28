@@ -1,31 +1,43 @@
 dictionary-entry headword="Mumble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mum\"ble" region="General American"
-
+  
+  etymology "[OE. momelen; cf. D. mompelen, mommelen, G. mummelen, Sw. mumla, Dan. mumle. Cf. Mum, adjective, Mumm, Mump, verb]"
+  pronunciation respelling="(mŭm′b’l)" language="en" script="Latn"
+  pronunciation respelling="Mum′ble" language="en" script="Latn"
+  pronunciation respelling="Mum′ble " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To utter with a low, inarticulate voice. --Bp. Hall" {
+    
+    sense definition="To speak with the lips partly closed, so as to render the sounds inarticulate and imperfect; to utter words in a grumbling indistinct manner, indicating discontent or displeasure; to mutter." {
+      
+      example sentence="Peace, you mumbling fool." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+A wrinkled hag, with age grown double,
+ Picking dry sticks, and mumbling to herself.
+""" {
+        citation source="Otway."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To chew or bite gently, as one without teeth. Gums unarmed, to mumble meat in vain. --Dryden" {
+    
+    sense definition="To chew something gently with closed lips." {
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To suppress, or utter imperfectly. Mumble \\Mum\"ble\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Mumbled"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter with a low, inarticulate voice." {
     }
-
+    
+    sense definition="To chew or bite gently, as one without teeth." {
+      
+      example sentence="Gums unarmed, to mumble meat in vain." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To suppress, or utter imperfectly." {
+    }
   }
-
-  phrase key="Mumbling" {
-    definition "] [OE. momelen; cf. D. mompelen, mommelen, G. mummelen, Sw. mumla, Dan. mumle. Cf. , a"
-  }
-
-  phrase key="Mump" {
-    definition "To speak with the lips partly closed, so as to render the sounds inarticulate and imperfect; to utter words in a grumbling indistinct manner, indicating discontent or displeasure; to mutter. Peace, you mumbling fool. --Shak. A wrinkled hag, with age grown double, Picking dry sticks, and mumbling to herself. --Otway"
-  }
-
 }

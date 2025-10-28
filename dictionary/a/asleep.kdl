@@ -1,21 +1,33 @@
 dictionary-entry headword="Asleep" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*sleep\"" region="General American"
-
-  etymology "Pref. a- + sleep."
-
-  part-of-speech pos="adjective" {
-    sense definition="In a state of sleep; in sleep; dormant. Fast asleep the giant lay supine. --Dryden. By whispering winds soon lulled asleep. --Milton" {
+  
+  etymology "[Pref. a- + sleep.]"
+  pronunciation respelling="A-sleep′" language="en" script="Latn"
+  
+  part-of-speech pos="adjective or adverb" {
+    
+    sense definition="In a state of sleep; in sleep; dormant." {
+      
+      example sentence="Fast asleep the giant lay supine." {
+        citation source="Dryden."
+      }
+      
+      example sentence="By whispering winds soon lulled asleep." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="In the sleep of the grave; dead." {
+      
+      example sentence="Concerning them which are asleep . . . sorrow not, even as others which have no hope." {
+        citation source="1 Thess. iv. 13."
+      }
+    }
+    
+    sense definition="Numbed, and, usually, tingling." {
+      
+      example sentence="Leaning long upon any part maketh it numb, and, as we call it, asleep." {
+        citation source="Bacon."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="In the sleep of the grave; dead. Concerning them which are asleep . . . sorrow not, even as others which have no hope. --1 Thess. iv" {
-    }
-
-    sense definition="3. Numbed, and, usually, tingling. --Udall. Leaning long upon any part maketh it numb, and, as we call it, asleep. --Bacon" {
-    }
-
-  }
-
 }

@@ -1,22 +1,87 @@
 dictionary-entry headword="Plot" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. plot; cf. Goth. plats a patch. Cf. {Plat} a piece of ground."
-
-  part-of-speech pos="adjective" {
-    sense definition="A small extent of ground; a plat; as, a garden plot. --Shak" {
+  
+  etymology "[AS. plot; cf. Goth. plats a patch. Cf. Plat a piece of ground.]"
+  pronunciation respelling="(plŏt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small extent of ground; a plat; as, a garden plot." {
     }
-
-    sense definition="A plantation laid out. [Obs.] --Sir P. Sidney" {
+    
+    sense definition="A plantation laid out." {
     }
-
-    sense definition="A plan or draught of a field, farm, estate, etc., drawn to a scale. Plot \\Plot\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Surv"
-      cross-reference type="related term" target="Plotted"
+    
+    sense definition="A plan or draught of a field, farm, estate, etc., drawn to a scale." {
     }
-
   }
-
-  phrase key="Plotting" {
-    definition "Any scheme, stratagem, secret design, or plan, of a complicated nature, adapted to the accomplishment of some purpose, usually a treacherous and mischievous one; a conspiracy; an intrigue; as, the Rye-house Plot. I have overheard a plot of death. --Shak. O, think what anxious moments pass between The birth of plots and their last fatal periods! --Addison"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make a plot, map, pr plan, of; to mark the position of on a plan; to delineate." {
+      
+      example sentence="This treatise plotteth down Cornwall as it now standeth." {
+        citation source="Carew."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any scheme, stratagem, secret design, or plan, of a complicated nature, adapted to the accomplishment of some purpose, usually a treacherous and mischievous one; a conspiracy; an intrigue; as, the Rye-house Plot." {
+      
+      example sentence="I have overheard a plot of death." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+O, think what anxious moments pass between
+ The birth of plots and their last fatal periods!
+""" {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="A share in such a plot or scheme; a participation in any stratagem or conspiracy." {
+      
+      example sentence="And when Christ saith, Who marries the divorced commits adultery, it is to be understood, if he had any plot in the divorce." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Contrivance; deep reach of thought; ability to plot or intrigue." {
+    }
+    
+    sense definition="A plan; a purpose." {
+    }
+    
+    sense definition="In fiction, the story of a play, novel, romance, or poem, comprising a complication of incidents which are gradually unfolded, sometimes by unexpected means." {
+      
+      example sentence="If the plot or intrigue must be natural, and such as springs from the subject, then the winding up of the plot must be a probable consequence of all that went before." {
+        citation source="Pope."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form a scheme of mischief against another, especially against a government or those who administer it; to conspire." {
+      
+      example sentence="The wicked plotteth against the just." {
+        citation source="Ps. xxxvii. 12."
+      }
+    }
+    
+    sense definition="To contrive a plan or stratagem; to scheme." {
+      
+      example sentence="The prince did plot to be secretly gone." {
+        citation source="Sir H. Wotton."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To plan; to scheme; to devise; to contrive secretly." {
+    }
+  }
 }

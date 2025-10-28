@@ -1,14 +1,26 @@
 dictionary-entry headword="Scream" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Scream , n. A sharp, shrill cry, uttered suddenly, as in terror or in pain; a shriek; a screech. --Pope. Scream \\Scream\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      example "Screams of horror."
-      cross-reference type="related term" target="Screamed"
+  
+  etymology "[Icel. skraema to scare, terrify; akin to Sw. skräma, Dan. skraemme. Cf. Screech.]"
+  pronunciation respelling="(skrēm)" language="en" script="Latn"
+  pronunciation respelling="(skrēmd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cry out with a shrill voice; to utter a sudden, sharp outcry, or shrill, loud cry, as in fright or extreme pain; to shriek; to screech." {
+      
+      example sentence="I heard the owl scream and the crickets cry." {
+        citation source="Shak."
+      }
+      
+      example sentence="And scream thyself as none e’er screamed before." {
+        citation source="Pope."
+      }
     }
-
   }
-
-  phrase key="Screaming" {
-    definition "] ma to scare, terrify; akin to Sw. skr[\"a]ma, Dan. skr[ae]mme. Cf. .] To cry out with a shrill voice; to utter a sudden, sharp outcry, or shrill, loud cry, as in fright or extreme pain; to shriek; to screech. I heard the owl scream and the crickets cry. --Shak. And scream thyself as none e'er screamed before. --Pope"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sharp, shrill cry, uttered suddenly, as in terror or in pain; a shriek; a screech." {
+    }
   }
-
 }

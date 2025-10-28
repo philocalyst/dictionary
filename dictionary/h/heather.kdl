@@ -1,71 +1,22 @@
 dictionary-entry headword="Heather" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Heath\"er" region="General American"
-
-  etymology "See {Heath}."
-
+  
+  etymology "[See Heath.]"
+  pronunciation respelling="(hĕth′ẽr; 277. This is the only pronunciation in Scotland)" language="en" script="Latn"
+  pronunciation respelling="Heath′er " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Heather (?; 277. This is the only pronunciation in Scotland), n. Heath. [Scot.] Gorse and grass And heather, where his footsteps pass, The brighter seem. --Longfellow" {
+    
+    sense definition="Heath." {
+      
+      example sentence="""
+Gorse and grass
+ And heather, where his footsteps pass,
+ The brighter seem.
+""" {
+        citation source="Longfellow."
+      }
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A low shrub (), with minute evergreen leaves, and handsome clusters of pink flowers. It is used in Great Britain for brooms, thatch, beds for the poor, and for heating ovens. It is also called , and . (b) Also, any species of the genus , of which several are European, and many more are South African, some of great beauty. See Illust. of" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Erica, or Calluna, vulgaris"
-      cross-reference type="related term" target="heather"
-      cross-reference type="related term" target="ling"
-      cross-reference type="related term" target="Erica"
-      cross-reference type="related term" target="Heather"
-    }
-
-    sense definition="A place overgrown with heath; any cheerless tract of country overgrown with shrubs or coarse herbage. Their stately growth, though bare, Stands on the blasted heath. --Milton" {
-    }
-
-  }
-
-  phrase key="Heather bell" {
-    definition "one of the pretty subglobose flowers of two European kinds of heather (, and"
-  }
-
-  phrase key="E. cinerea" {
-    definition ")"
-  }
-
-  phrase key="Heath cock" {
-    definition "the blackcock. See (below)"
-  }
-
-  phrase key="Heath grass" {
-    definition "a kind of perennial grass, of the genus"
-  }
-
-  phrase key="Triodia" {
-    definition "(), growing on dry heaths"
-  }
-
-  phrase key="Heath grouse" {
-    definition "or , a European grouse (), which inhabits heats; -- called also"
-  }
-
-  phrase key="moor fowl" {
-    definition "The male is called, , and"
-  }
-
-  phrase key="blackcock" {
-    definition "the female, , and"
-  }
-
-  phrase key="Heath hen" {
-    definition "See (above)"
-  }
-
-  phrase key="Heath pea" {
-    definition "(bot.), a species of bitter vetch (), the tubers of which are eaten, and in Scotland are used to flavor whisky"
-  }
-
-  phrase key="Heath throstle" {
-    definition "a European thrush which frequents heaths; the ring ouzel"
-  }
-
 }

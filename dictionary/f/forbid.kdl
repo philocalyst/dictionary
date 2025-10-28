@@ -1,19 +1,54 @@
 dictionary-entry headword="Forbid" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="For*bid\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Forbid , v. t. [imp. ; p. p" {
-      cross-reference type="related term" target="Forbade"
+  
+  etymology "[OE. forbeden, AS. forbeódan; pref. for- + beódan to bid; akin to D. verbieden, G. verbieten, Icel. fyrirbjōða, forboða, Sw. förbjuda, Dan. forbyde. See Bid, transitive verb]"
+  pronunciation respelling="(fŏr-bĭd′)" language="en" script="Latn"
+  pronunciation respelling="(fŏr-băd′)" language="en" script="Latn"
+  pronunciation respelling="(fŏr-bĭd′d’n)" language="en" script="Latn"
+  pronunciation respelling="(fŏr-bĭd′dĭng)" language="en" script="Latn"
+  pronunciation respelling="For-bid′ " language="en" script="Latn"
+  pronunciation respelling="For-bid′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To command against, or contrary to; to prohibit; to interdict." {
+      
+      example sentence="""
+More than I have said . . . 
+ The leisure and enforcement of the time
+ Forbids to dwell upon.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To deny, exclude from, or warn off, by express command; to command not to enter." {
+      
+      example sentence="Have I not forbid her my house?" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To oppose, hinder, or prevent, as if by an effectual command; as, an impassable river forbids the approach of the army." {
+      
+      example sentence="A blaze of glory that forbids the sight." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To accurse; to blast." {
+      
+      example sentence="He shall live a man forbid." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To defy; to challenge." {
+    }
   }
-
-  phrase key="Forbidden" {
-    definition "To command against, or contrary to; to prohibit; to interdict. More than I have said . . . The leisure and enforcement of the time Forbids to dwell upon. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To utter a prohibition; to prevent; to hinder." {
+    }
   }
-
-  phrase key="Forbidden" {
-    definition "To command against, or contrary to; to prohibit; to interdict. More than I have said . . . The leisure and enforcement of the time Forbids to dwell upon. --Shak"
-  }
-
 }

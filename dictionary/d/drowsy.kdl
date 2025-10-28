@@ -1,23 +1,30 @@
 dictionary-entry headword="Drowsy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Drow\"sy" region="General American"
-
-  etymology "Compar. {Drowsier}; superl. {Drowsiest}."
-
-  part-of-speech pos="interjection" {
-    sense definition="Inclined to drowse; heavy with sleepiness; lethargic; dozy. --Shak. Dapples the drowsy east with spots of gray. --Shak. To our age's drowsy blood Still shouts the inspiring sea. --Lowell" {
-      example "When I am drowsy."
+  pronunciation respelling="Drow′sy" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Inclined to drowse; heavy with sleepiness; lethargic; dozy." {
+      
+      example sentence="Dapples the drowsy east with spots of gray." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+To our age’s drowsy blood
+ Still shouts the inspiring sea.
+""" {
+        citation source="Lowell."
+      }
     }
-
+    
+    sense definition="Disposing to sleep; lulling; soporific." {
+      
+      example sentence="The drowsy hours, dispensers of all good." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="Dull; stupid." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Disposing to sleep; lulling; soporific. The drowsy hours, dispensers of all good. --Tennyson" {
-    }
-
-    sense definition="Dull; stupid. --Atterbury. Syn: Sleepy; lethargic; dozy; somnolent; comatose; dull heavy; stupid" {
-      example "Drowsy reasoning."
-    }
-
-  }
-
 }

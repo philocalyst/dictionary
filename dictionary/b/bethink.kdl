@@ -1,14 +1,30 @@
 dictionary-entry headword="Bethink" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Be*think\"" region="General American"
-
-  etymology "imp. & p. p. {Bethought}; p. pr. & vb. n. {Bethinking}."
-
-  part-of-speech pos="verb" {
-    sense definition="Bethink , v. t. [AS. be?encan; pref. be- + ?encan to think. See .] To call to mind; to recall or bring to recollection, reflection, or consideration; to think; to consider; -- generally followed by a reflexive pronoun, often with of or that before the subject of thought. I have bethought me of another fault. --Shak. The rest . . . may . . . bethink themselves, and recover. --Milton. We bethink a means to break it off. --Shak. Syn: To recollect; remember; reflect. Bethink \\Be*think\"\\, v. i. To think; to recollect; to consider. --Byron" {
-      example "Bethink ere thou dismiss us."
-      cross-reference type="related term" target="Think"
+  
+  etymology "[AS. beþencan; pref. be- + þencan to think. See Think.]"
+  pronunciation respelling="Be-think′" language="en" script="Latn"
+  pronunciation respelling="Be-think′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To call to mind; to recall or bring to recollection, reflection, or consideration; to think; to consider; – generally followed by a reflexive pronoun, often with of or that before the subject of thought." {
+      
+      example sentence="I have bethought me of another fault." {
+        citation source="Shak."
+      }
+      
+      example sentence="The rest . . . may . . . bethink themselves, and recover." {
+        citation source="Milton."
+      }
+      
+      example sentence="We bethink a means to break it off." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To think; to recollect; to consider." {
+    }
+  }
 }

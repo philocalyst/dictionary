@@ -1,17 +1,41 @@
 dictionary-entry headword="Prest" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OF. prest, F. prêt, fr. L. praestus ready. Cf. Presto.]"
+  pronunciation respelling="(prĕst)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Ready; prompt; prepared." {
+      
+      example sentence="All prest to such battle he was." {
+        citation source="R. of Gloucester."
+      }
+    }
+    
+    sense definition="Neat; tidy; proper." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Ready; prompt; prepared. [Obs.] All prest to such battle he was. --R. of Gloucester" {
+    
+    sense definition="Ready money; a loan of money." {
+      
+      example sentence="Requiring of the city a prest of six thousand marks." {
+        citation source="Bacon."
+      }
     }
-
-    sense definition="Neat; tidy; proper. [Obs.] --Tusser" {
+    
+    sense definition="A duty in money formerly paid by the sheriff on his account in the exchequer, or for money left or remaining in his hands." {
     }
-
   }
-
-  phrase key="Prest money" {
-    definition "Ready money; a loan of money. [Obs.] Requiring of the city a prest of six thousand marks. --Bacon"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To give as a loan; to lend." {
+      
+      example sentence="Sums of money . . . prested out in loan." {
+        citation source="E. Hall."
+      }
+    }
   }
-
 }

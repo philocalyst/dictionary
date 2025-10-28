@@ -1,22 +1,37 @@
 dictionary-entry headword="Elective" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*lect\"ive" region="General American"
-
-  etymology "Colloq."
-
+  
+  etymology "[Cf. F. électif.]"
+  pronunciation respelling="E-lect′ive" language="en" script="Latn"
+  pronunciation respelling="E-lect′ive" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Exerting the power of choice; selecting; as, an elective act." {
+    }
+    
+    sense definition="Pertaining to, or consisting in, choice, or right of choosing; electoral." {
+      
+      example sentence="The independent use of their elective franchise." {
+        citation source="Bancroft."
+      }
+    }
+    
+    sense definition="Bestowed or passing by election; as, an elective office." {
+      
+      example sentence="Kings of Rome were at first elective; . . . for such are the conditions of an elective kingdom." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Dependent on choice; that can be refused; as, an elective college course. Opposite of required or mandatory." {
+      
+      label type="domain" value="Chem."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Exerting the power of choice; selecting; as, an elective act" {
+    
+    sense definition="In an American college, an optional study or course of study; a course that is not required." {
     }
-
-    sense definition="Pertaining to, or consisting in, choice, or right of choosing; electoral. The independent use of their elective franchise. --Bancroft" {
-    }
-
-    sense definition="Dependent on choice; bestowed or passing by election; as, an elective study; an elective office. Kings of Rome were at first elective; . . . for such are the conditions of an elective kingdom. --Dryden" {
-    }
-
   }
-
-  phrase key="Elective affinity" {
-    definition "or , a tendency to unite with certain things; chemism"
-  }
-
 }

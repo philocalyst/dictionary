@@ -1,21 +1,36 @@
 dictionary-entry headword="Perfume" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Per*fume\"" region="General American"
-
-  etymology "imp. & p. p. {Perfumed}; p. pr. & vb. n. {Perfuming}."
-
-  part-of-speech pos="verb" {
-    sense definition="Perfume , v. t. [F. parfumer (cf. Sp. perfumar); par (see ) + fumer to smoke, L. fumare, fr. fumus smoke. See" {
-      cross-reference type="related term" target="Par"
+  
+  etymology "[F. parfumer (cf. Sp. perfumar); par (see Par) + fumer to smoke, L. fumare, fr. fumus smoke. See Fume.]"
+  pronunciation respelling="(pẽr-fūm′)" language="en" script="Latn"
+  pronunciation respelling="(pẽr-fūmd′)" language="en" script="Latn"
+  pronunciation respelling="(pẽr′fūm or pẽr-fūm′; 277)" language="en" script="Latn"
+  pronunciation respelling="Per-fume′ " language="en" script="Latn"
+  pronunciation respelling="Per′fume " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fill or impregnate with a perfume; to scent." {
+      
+      example sentence="And Carmel’s flowery top perfumes the skies." {
+        citation source="Pope."
+      }
     }
-
   }
-
-  phrase key="Fume" {
-    definition "] To fill or impregnate with a perfume; to scent. And Carmel's flowery top perfumes the skies. --Pope. Perfume \\Per\"fume\\, n. [F. parfum; cf. Sp. perfume. See"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="The scent, odor, or odoriferous particles emitted from a sweet-smelling substance; a pleasant odor; fragrance; aroma." {
+      
+      example sentence="No rich perfumes refresh the fruitful field." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A substance that emits an agreeable odor." {
+      
+      example sentence="And thou shalt make it a perfume." {
+        citation source="Ex. xxx. 35."
+      }
+    }
   }
-
-  phrase key="Perfume" {
-    definition "The scent, odor, or odoriferous particles emitted from a sweet-smelling substance; a pleasant odor; fragrance; aroma. No rich perfumes refresh the fruitful field. --Pope"
-  }
-
 }

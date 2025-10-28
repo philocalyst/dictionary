@@ -1,29 +1,58 @@
 dictionary-entry headword="Native" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Na\"tive" region="General American"
-
-  etymology "F. natif, L. nativus, fr. nasci, p. p. natus. See {Nation}, and cf. {Na[\"i"
-
-  part-of-speech pos="noun" {
-    sense definition="Arising by birth; having an origin; born. [Obs.] Anaximander's opinion is, that the gods are native, rising and vanishing again in long periods of times. --Cudworth" {
-    }
-
-    sense definition="Of or pertaining to one's birth; natal; belonging to the place or the circumstances in which one is born; -- opposed to ; as, native land, language, color, etc" {
-      cross-reference type="related term" target="foreign"
-    }
-
-  }
-
+  
+  etymology "[F. natif, L. nativus, fr. nasci, p. p. natus. See Nation, and cf. Naïve, Neif a serf.]"
+  pronunciation respelling="(nā′tĭv)" language="en" script="Latn"
+  pronunciation respelling="Na′tive " language="en" script="Latn"
+  pronunciation respelling="Na′tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Born in the region in which one lives; as, a native inhabitant, race; grown or originating in the region where used or sold; not foreign or imported; as, native oysters, or strawberries. Native \\Na\"tive\\, n" {
+    
+    sense definition="Arising by birth; having an origin; born." {
+      
+      example sentence="Anaximander’s opinion is, that the gods are native, rising and vanishing again in long periods of times." {
+        citation source="Cudworth."
+      }
     }
-
-    sense definition="One who, or that which, is born in a place or country referred to; a denizen by birth; an animal, a fruit, or vegetable, produced in a certain region; as, a native of France" {
+    
+    sense definition="Of or pertaining to one's birth; natal; belonging to the place or the circumstances in which one is born; – opposed to foreign; as, native land, language, color, etc." {
     }
-
-    sense definition="Any of the live stock found in a region, as distinguished from such as belong to pure and distinct imported breeds. [U.S.]" {
-      label type="domain" value="Stock Breeding"
+    
+    sense definition="Born in the region in which one lives; as, a native inhabitant, race; grown or originating in the region where used or sold; not foreign or imported; as, native oysters, or strawberries. In the latter sense, synonymous with domestic." {
     }
-
+    
+    sense definition="Original; constituting the original substance of anything; as, native dust." {
+    }
+    
+    sense definition="Conferred by birth; derived from origin; born with one; inherent; inborn; not acquired; as, native genius, cheerfulness, wit, simplicity, rights, intelligence, etc. Having the same meaning as congenital, but typically used for positive qualities, whereas congenital may be used for negative qualities. See also congenital" {
+      
+      example sentence="Courage is native to you." {
+        citation source="Jowett (Thucyd.)."
+      }
+    }
+    
+    sense definition="Naturally related; cognate; connected (with)." {
+      
+      example sentence="""
+the head is not more native to the heart, . . . 
+ Than is the throne of Denmark to thy father.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Found in nature uncombined with other elements; as, native silver, copper, gold." {
+    }
+    
+    sense definition="Found in nature; not artificial; as native sodium chloride." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who, or that which, is born in a place or country referred to; a denizen by birth; an animal, a fruit, or vegetable, produced in a certain region; as, a native of France; the natives are restless." {
+    }
+    
+    sense definition="Any of the live stock found in a region, as distinguished from such as belong to pure and distinct imported breeds." {
+    }
+  }
 }

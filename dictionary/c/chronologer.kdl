@@ -1,13 +1,27 @@
 dictionary-entry headword="Chronologer" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Chro*nol\"o*gist" region="General American"
-
-  etymology "Gr. ?."
-
+  
+  etymology "[Gr. �.]"
+  pronunciation respelling="Chro-nol′o-ger" language="en" script="Latn"
+  pronunciation respelling="Chro-nol′o-gist" language="en" script="Latn"
+  pronunciation respelling="Chro-nol′o-ger " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Chronologist , Chronologer \\Chro*nol\"o*ger\\, n. A person who investigates dates of events and transactions; one skilled in chronology. That learned noise and dust of the chronologist is wholly to be avoided. --Locke. THe most exact chronologers tell us that Christ was born in October, and not in December. --John Knox. Chronologer \\Chro*nol\"o*ger\\, n. Same as" {
-      cross-reference type="related term" target="Chronologist"
+    
+    sense definition="Same as Chronologist." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A person who investigates dates of events and transactions; one skilled in chronology." {
+      
+      example sentence="That learned noise and dust of the chronologist is wholly to be avoided." {
+        citation source="Locke."
+      }
+      
+      example sentence="THe most exact chronologers tell us that Christ was born in October, and not in December." {
+        citation source="John Knox."
+      }
+    }
+  }
 }

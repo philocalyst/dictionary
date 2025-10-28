@@ -1,20 +1,59 @@
 dictionary-entry headword="Scar" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Scot. scar, scaur, Icel. sker a skerry, an isolated rock in the sea; akin to Dan. ski[ae"
-
-  part-of-speech pos="adjective" {
-    sense definition="A mark in the skin or flesh of an animal, made by a wound or ulcer, and remaining after the wound or ulcer is healed; a cicatrix; a mark left by a previous injury; a blemish; a disfigurement. This earth had the beauty of youth, . . . and not a wrinkle, scar, or fracture on all its body. --T. Burnet" {
+  
+  etymology "[OF. escare, F. eschare an eschar, a dry slough (cf. It. & Sp. escara), L. eschara, fr. Gr. � hearth, fireplace, scab, eschar. Cf. Eschar.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A mark in the skin or flesh of an animal, made by a wound or ulcer, and remaining after the wound or ulcer is healed; a cicatrix; a mark left by a previous injury; a blemish; a disfigurement." {
+      
+      example sentence="This earth had the beauty of youth, . . . and not a wrinkle, scar, or fracture on all its body." {
+        citation source="T. Burnet."
+      }
     }
-
-    sense definition="A mark left upon a stem or branch by the fall of a leaf, leaflet, or frond, or upon a seed by the separation of its support. See Illust.. under . Scar \\Scar\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Axillary"
-      cross-reference type="related term" target="Scarred"
+    
+    sense definition="A mark left upon a stem or branch by the fall of a leaf, leaflet, or frond, or upon a seed by the separation of its support." {
     }
-
   }
-
-  phrase key="Scarring" {
-    definition "] To mark with a scar or scars. Yet I'll not shed her blood; Nor scar that whiter skin of hers than snow. --Shak. His cheeks were deeply scarred. --Macaulay. Scar \\Scar\\, v. i. To form a scar"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To mark with a scar or scars." {
+      
+      example sentence="""
+Yet I’ll not shed her blood;
+ Nor scar that whiter skin of hers than snow.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="His cheeks were deeply scarred." {
+        citation source="Macaulay."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form a scar." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An isolated or protruding rock; a steep, rocky eminence; a bare place on the side of a mountain or steep bank of earth." {
+      
+      example sentence="""
+O sweet and far, from cliff and scar,
+ The horns of Elfland faintly blowing.
+""" {
+        citation source="Tennyson."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A marine food fish, the scarus, or parrot fish." {
+    }
+  }
 }

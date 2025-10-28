@@ -1,14 +1,28 @@
 dictionary-entry headword="Quod" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Slang"
-
-  part-of-speech pos="verb" {
-    sense definition="Quod , v. t. To put in quod, or prison; to lock up; to jug. --Kipling. Quod \\Quod\\, n. [For quad, abbrev. of quadrangle.] A quadrangle or court, as of a prison; hence, a prison. [Slang] --T. Hughes. Quod \\Quod\\, v. Quoth; said. See . [Obs.] quod he, --Chaucer" {
-      example "Flogged or whipped in quod."
-      example "Let be,"
-      example "it shall not be."
-      cross-reference type="related term" target="Quoth"
+  
+  etymology "[For quad, abbrev. of quadrangle.]"
+  pronunciation respelling="(kwŏd)" language="en" script="Latn"
+  pronunciation respelling="(kwŏd)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A quadrangle or court, as of a prison; hence, a prison." {
     }
-
   }
-
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="Quoth; said. See Quoth." {
+      
+      example sentence="“Let be,” quod he, “it shall not be.”" {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To put in quod, or prison; to lock up; to jug." {
+    }
+  }
 }

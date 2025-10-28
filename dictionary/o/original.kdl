@@ -1,30 +1,67 @@
 dictionary-entry headword="Original" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="O*rig\"i*nal" region="General American"
-
-  etymology "Cf. F. original."
-
+  
+  etymology "[F. original, L. originalis.]"
+  pronunciation respelling="O-rig′i-nal" language="en" script="Latn"
+  pronunciation respelling="O-rig′i-nal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Origin; commencement; source. It hath it original from much grief. --Shak. And spangled heavens, a shining frame, Their great Original proclaim. --Addison" {
+    
+    sense definition="Pertaining to the origin or beginning; preceding all others; first in order; primitive; primary; pristine; as, the original state of man; the original laws of a country; the original inventor of a process." {
+      
+      example sentence="""
+His form had yet not lost
+ All her original brightness.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="That which precedes all others of its class; archetype; first copy; hence, an original work of art, manuscript, text, and the like, as distinguished from a copy, translation, etc. The Scriptures may be now read in their own original. --Milton" {
+    
+    sense definition="Not copied, imitated, or translated; new; fresh; genuine; as, an original thought; an original process; the original text of Scripture." {
     }
-
-    sense definition="A person of marked eccentricity. [Colloq.]" {
+    
+    sense definition="Having the power to suggest new thoughts or combinations of thought; inventive; as, an original genius." {
     }
-
-    sense definition="(Zo[\"o]l. & Bot.) The natural or wild species from which a domesticated or cultivated variety has been derived; as, the wolf is thought by some to be the original of the dog, the blackthorn the original of the plum. Original \\O*rig\"i*nal\\, a. [F. original, L. originalis.]" {
+    
+    sense definition="Before unused or unknown; new; as, a book full of original matter." {
+      
+      label type="domain" value="Theol."
     }
-
-    sense definition="Pertaining to the origin or beginning; preceding all others; first in order; primitive; primary; pristine; as, the original state of man; the original laws of a country; the original inventor of a process. His form had yet not lost All her original brightness. --Milton" {
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="An original thinker or writer; an originator. [R.] Men who are bad at copying, yet are good originals. --C. G. Leland" {
+    
+    sense definition="Origin; commencement; source." {
+      
+      example sentence="It hath it original from much grief." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+And spangled heavens, a shining frame,
+ Their great Original proclaim.
+""" {
+        citation source="Addison."
+      }
     }
-
+    
+    sense definition="That which precedes all others of its class; archetype; first copy; hence, an original work of art, manuscript, text, and the like, as distinguished from a copy, translation, etc." {
+      
+      example sentence="The Scriptures may be now read in their own original." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="An original thinker or writer; an originator." {
+      
+      example sentence="Men who are bad at copying, yet are good originals." {
+        citation source="C. G. Leland."
+      }
+    }
+    
+    sense definition="A person of marked eccentricity." {
+    }
+    
+    sense definition="The natural or wild species from which a domesticated or cultivated variety has been derived; as, the wolf is thought by some to be the original of the dog, the blackthorn the original of the plum." {
+    }
   }
-
 }

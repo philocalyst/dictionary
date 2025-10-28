@@ -1,16 +1,32 @@
 dictionary-entry headword="Expend" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ex*pend\"" region="General American"
-
-  etymology "imp. & p. p. {Expended}; p. pr. & vb. n. {Expending}."
-
-  part-of-speech pos="verb" {
-    sense definition="Expend , v. t. [L. expendere, expensum, to weigh out, pay out, lay out, lay out; ex out + pendere to weigh. See" {
+  
+  etymology "[L. expendere, expensum, to weigh out, pay out, lay out, lay out; ex out + pendere to weigh. See Poise, and cf. Spend.]"
+  pronunciation respelling="Ex-pend′" language="en" script="Latn"
+  pronunciation respelling="Ex-pend′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To lay out, apply, or employ in any way; to consume by use; to use up or distribute, either in payment or in donations; to spend; as, they expend money for food or in charity; to expend time labor, and thought; to expend hay in feeding cattle, oil in a lamp, water in mechanical operations." {
+      
+      example sentence="""
+If my death might make this island happy . . . 
+ I would expend it with all willingness.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Poise" {
-    definition "To be laid out, used, or consumed"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be laid out, used, or consumed." {
+    }
+    
+    sense definition="To pay out or disburse money." {
+      
+      example sentence="They go elsewhere to enjoy and to expend." {
+        citation source="Macaulay"
+      }
+    }
   }
-
 }

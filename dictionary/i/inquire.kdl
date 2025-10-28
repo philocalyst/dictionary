@@ -1,36 +1,47 @@
 dictionary-entry headword="Inquire" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*quire\"" region="General American"
-
-  etymology "imp. & p. p. {Inquired}; p. pr. & vb. n. {Inquiring}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To ask a question; to seek for truth or information by putting queries. We will call the damsel, and inquire. --Gen. xxiv" {
+  
+  etymology "[OE. enqueren, inqueren, OF. enquerre, F. enquérir, L. inquirere, inquisitum; pref. in- in + quarere to seek. See Quest a seeking, and cf. Inquiry.]"
+  pronunciation respelling="In-quire′" language="en" script="Latn"
+  pronunciation respelling="In-quire′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To ask a question; to seek for truth or information by putting queries." {
+      
+      example sentence="We will call the damsel, and inquire." {
+        citation source="Gen. xxiv. 57."
+      }
+      
+      example sentence="Then David inquired of the Lord yet again. And the Lord answered him." {
+        citation source="1 Sam. xxiii. 4."
+      }
     }
-
+    
+    sense definition="To seek to learn anything by recourse to the proper means of knowledge; to make examination." {
+      
+      example sentence="""
+And inquire
+ Gladly into the ways of God with man.
+""" {
+        citation source="Miltom."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Then David inquired of the Lord yet again. And the Lord answered him. --1 Sam. xxiii. 4" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To ask about; to seek to know by asking; to make examination or inquiry respecting." {
+      
+      example sentence="Having thus at length inquired the truth concerning law and dispense." {
+        citation source="Milton."
+      }
+      
+      example sentence="And all obey and few inquire his will." {
+        citation source="Byron."
+      }
     }
-
-    sense definition="To seek to learn anything by recourse to the proper means of knoledge; to make examination. And inquire Gladly into the ways of God with man. --Miltom. Note: This word is followed by of before the person asked; as, to inquire of a neighbor. It is followed by concerning, after, or about, before the subject of inquiry; as, his friends inquired about or concerning his welfare. --Eccl. vii. 10. It is followed by into when search is made for particular knowledge or information; as, to inquire into the cause of a sudden death. It is followed by for or after when a place or person is sought, or something is missing. --Acts ix" {
-      example "Thou dost not inquire wisely concerning this."
-      example "Inquire in the house of Judas for one called Saul of Tarsus."
+    
+    sense definition="To call or name." {
     }
-
-    sense definition="To ask about; to seek to know by asking; to make examination or inquiry respecting. Having thus at length inquired the truth concerning law and dispense. --Milton. And all obey and few inquire his will. --Byron" {
-    }
-
-    sense definition="To call or name. [Obs.] --Spenser. Syn: To ask; question. See" {
-      cross-reference type="related term" target="Question"
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Inquire \\In*quire\"\\, v. t" {
-    }
-
-  }
-
 }

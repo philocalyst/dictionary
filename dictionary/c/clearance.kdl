@@ -1,27 +1,25 @@
 dictionary-entry headword="Clearance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Clear\"ance" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of clearing; as, to make a thorough clearance" {
-    }
-
-    sense definition="A certificate that a ship or vessel has been cleared at the customhouse; permission to sail. Every ship was subject to seizure for want of stamped clearances. --Durke" {
-    }
-
-    sense definition="The distance by which one object clears another, as the distance between the piston and cylinder head at the end of a stroke in a steam engine, or the least distance between the point of a cogwheel tooth and the bottom of a space between teeth of a wheel with which it engages" {
-      label type="domain" value="Mach"
-    }
-
-  }
-
+  pronunciation respelling="(klēr′ans)" language="en" script="Latn"
+  pronunciation respelling="Clear′ance " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Clear or net profit. --Trollope" {
+    
+    sense definition="The act of clearing; as, to make a thorough clearance." {
     }
-
+    
+    sense definition="A certificate that a ship or vessel has been cleared at the customhouse; permission to sail." {
+      
+      example sentence="Every ship was subject to seizure for want of stamped clearances." {
+        citation source="Durke"
+      }
+    }
+    
+    sense definition="Clear or net profit." {
+    }
+    
+    sense definition="The distance by which one object clears another, as the distance between the piston and cylinder head at the end of a stroke in a steam engine, or the least distance between the point of a cogwheel tooth and the bottom of a space between teeth of a wheel with which it engages." {
+      
+      label type="domain" value="Steam engine"
+    }
   }
-
-  phrase key="Clearance space" {
-    definition "(Steam engine), the space inclosed in one end of the cylinder, between the valve or valves and the piston, at the beginning of a stroke; waste room. It includes the space caused by the piston's clearance and the space in ports, passageways, etc. Its volume is often expressed as a certain proportion of the volume swept by the piston in a single stroke"
-  }
-
 }

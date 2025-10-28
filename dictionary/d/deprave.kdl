@@ -1,18 +1,27 @@
 dictionary-entry headword="Deprave" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*prave\"" region="General American"
-
-  etymology "imp. & p. p. {Depraved}; p. pr. & vb. n. {Depraving}."
-
-  part-of-speech pos="interjection" {
-    sense definition="To speak ill of; to depreciate; to malign; to revile. [Obs.] And thou knowest, conscience, I came not to chide Nor deprave thy person with a proud heart. --Piers Plowman" {
+  
+  etymology "[L. depravare, depravatum; de- + pravus crooked, distorted, perverse, wicked.]"
+  pronunciation respelling="(dē̍-prāv′)" language="en" script="Latn"
+  pronunciation respelling="(dē̍-prāvd′)" language="en" script="Latn"
+  pronunciation respelling="De-prave′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To speak ill of; to depreciate; to malign; to revile." {
+      
+      example sentence="""
+And thou knowest, conscience, I came not to chide
+ Nor deprave thy person with a proud heart.
+""" {
+        citation source="Piers Plowman."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To make bad or worse; to vitiate; to corrupt. Whose pride depraves each other better part. --Spenser. Syn: To corrupt; vitiate; contaminate; pollute" {
+    
+    sense definition="To make bad or worse; to vitiate; to corrupt." {
+      
+      example sentence="Whose pride depraves each other better part." {
+        citation source="Spenser."
+      }
     }
-
   }
-
 }

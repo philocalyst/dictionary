@@ -1,27 +1,56 @@
 dictionary-entry headword="Sleep" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To be slumbering in; -- followed by a cognate object; as, to sleep a dreamless sleep. --Tennyson" {
+  
+  etymology "[OE. slepen, AS. sl�pan; akin to OFries. sl�pa, OS. slāpan, D. slapen, OHG. slāfan, G. schlafen, Goth. sl�pan, and G. schlaff slack, loose, and L. labi to glide, slide, labare to totter. Cf. Lapse.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take rest by a suspension of the voluntary exercise of the powers of the body and mind, and an apathy of the organs of sense; to slumber." {
+      
+      example sentence="Watching at the head of these that sleep." {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To give sleep to; to furnish with accomodations for sleeping; to lodge. --Blackw. Mag" {
+    
+    sense definition="To be careless, inattentive, or uncouncerned; not to be vigilant; to live thoughtlessly." {
+      
+      example sentence="We sleep over our happiness." {
+        citation source="Atterbury."
+      }
     }
-
+    
+    sense definition="To be dead; to lie in the grave." {
+      
+      example sentence="Them also which sleep in Jesus will God bring with him." {
+        citation source="1 Thess. iv. 14."
+      }
+    }
+    
+    sense definition="To be, or appear to be, in repose; to be quiet; to be unemployed, unused, or unagitated; to rest; to lie dormant; as, a question sleeps for the present; the law sleeps." {
+      
+      example sentence="How sweet the moonlight sleep upon this bank!" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To sleep away" {
-    definition "to spend in sleep; as, to sleep away precious time"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To be slumbering in; – followed by a cognate object; as, to sleep a dreamless sleep." {
+    }
+    
+    sense definition="To give sleep to; to furnish with accomodations for sleeping; to lodge." {
+    }
   }
-
-  phrase key="To sleep off" {
-    definition "to become free from by sleep; as, to sleep off drunkeness or fatigue. Sleep \\Sleep\\, obs. imp. of Sleep. Slept. --Chaucer. Sleep \\Sleep\\, n. p; akin to OFries. sl[=e]p, OS. sl[=a]p, D. slaap, OHG. sl[=a]f, G. schlaf, Goth. sl[=e]ps. See , v. i.] A natural and healthy, but temporary and periodical, suspension of the functions of the organs of sense, as well as of those of the voluntary and rational soul; that state of the animal in which there is a lessened acuteness of sensory perception, a confusion of ideas, and a loss of mental control, followed by a more or less unconscious state. --Chaucer. O sleep, thou ape of death. --Shak. Note: Sleep is attended by a relaxation of the muscles, and the absence of voluntary activity for any rational objects or purpose. The pulse is slower, the respiratory movements fewer in number but more profound, and there is less blood in the cerebral vessels. It is susceptible of greater or less intensity or completeness in its control of the powers. Sleep \\Sleep\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-    example "A man that waketh of his sleep."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A natural and healthy, but temporary and periodical, suspension of the functions of the organs of sense, as well as of those of the voluntary and rational soul; that state of the animal in which there is a lessened acuteness of sensory perception, a confusion of ideas, and a loss of mental control, followed by a more or less unconscious state." {
+      
+      example sentence="O sleep, thou ape of death." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Sleeping" {
-    definition "To take rest by a suspension of the voluntary exercise of the powers of the body and mind, and an apathy of the organs of sense; to slumber. --Chaucer. Watching at the head of these that sleep. --Milton"
-  }
-
 }

@@ -1,22 +1,24 @@
 dictionary-entry headword="Harrier" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Har\"ri*er" region="General American"
-
-  etymology "From {Hare}, n."
-
+  
+  etymology "[From Hare, noun]"
+  pronunciation respelling="(-ẽr)" language="en" script="Latn"
+  pronunciation respelling="Har′ri-er " language="en" script="Latn"
+  pronunciation respelling="Har′ri-er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One who harries" {
+    
+    sense definition="One of a small breed of hounds, used for hunting hares." {
     }
-
-    sense definition="(Zo[\"o]l.) One of several species of hawks or buzzards of the genus which fly low and harry small animals or birds, -- as the European marsh harrier (), and the hen harrier ()" {
-      cross-reference type="related term" target="Circus"
-      cross-reference type="related term" target="Circus [ae]runginosus"
-      cross-reference type="related term" target="C. cyaneus"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who harries." {
     }
-
+    
+    sense definition="One of several species of hawks or buzzards of the genus Circus which fly low and harry small animals or birds, – as the European marsh harrier (Circus aeruginosus), and the hen harrier (Circus cyaneus)." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Harrier hawk" {
-    definition "(?), one of several species of American hawks of the genus"
-  }
-
 }

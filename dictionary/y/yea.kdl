@@ -1,17 +1,21 @@
 dictionary-entry headword="Yea" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Yes; ay; a word expressing assent, or an affirmative, or an affirmative answer to a question, now superseded by yes. See . Let your communication be yea, yea; nay, nay. --Matt. v. 37" {
-      cross-reference type="related term" target="Yes"
+  
+  etymology "[OE. ye, ya, ȝe, ȝa, AS. geá; akin to OFries. gē, iē, OS., D., OHG., G., Dan. & Sw. ja, Icel, jā, Goth. ja, jai, and probably to Gr. ἧ truly, verily. √188. Cf. Yes.]"
+  pronunciation respelling="(yā or yē; 277)" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Yes; ay; a word expressing assent, or an affirmative, or an affirmative answer to a question, now superseded by yes. See Yes." {
+      
+      example sentence="Let your communication be yea, yea; nay, nay." {
+        citation source="Matt. v. 37."
+      }
     }
-
-    sense definition="More than this; not only so, but; -- used to mark the addition of a more specific or more emphatic clause. Cf" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An affirmative vote; one who votes in the affirmative; as, a vote by yeas and nays." {
     }
-
   }
-
-  phrase key="Nay" {
-    definition "adv., 2. I therein do rejoice, yea, and will rejoice. --Phil. i. 18. Note: Yea sometimes introduces a clause, with the sense of indeed, verily, truly. --Gen. iii. 1"
-    example "Yea, hath God said, Ye shall not eat of every tree of the garden?"
-  }
-
 }

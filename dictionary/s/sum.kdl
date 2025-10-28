@@ -1,29 +1,76 @@
 dictionary-entry headword="Sum" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. summe, somme, OF. sume, some, F. somme, L. summa, fr. summus highest, a superlative from sub under. See Sub-, and cf. Supreme.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Sum , n. [OE. summe, somme, OF. sume, some, F. somme, L. summa, fr. summus highest, a superlative from sub under. See" {
+    
+    sense definition="The aggregate of two or more numbers, magnitudes, quantities, or particulars; the amount or whole of any number of individuals or particulars added together; as, the sum of 5 and 7 is 12." {
+      
+      example sentence="Take ye the sum of all the congregation." {
+        citation source="Num. i. 2."
+      }
     }
-
+    
+    sense definition="A quantity of money or currency; any amount, indefinitely; as, a sum of money; a small sum, or a large sum." {
+      
+      example sentence="With a great sum obtained I this freedom." {
+        citation source="Acts xxii. 28."
+      }
+    }
+    
+    sense definition="The principal points or thoughts when viewed together; the amount; the substance; compendium; as, this is the sum of all the evidence in the case; this is the sum and substance of his objections." {
+    }
+    
+    sense definition="Height; completion; utmost degree." {
+      
+      example sentence="""
+Thus have I told thee all my state, and brought
+ My story to the sum of earthly bliss.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A problem to be solved, or an example to be wrought out." {
+      
+      example sentence="A sum in arithmetic wherein a flaw discovered at a particular point is ipso facto fatal to the whole." {
+        citation source="Gladstone."
+      }
+      
+      example sentence="A large sheet of paper . . . covered with long sums." {
+        citation source="Dickens."
+      }
+    }
   }
-
-  phrase key="Sub-" {
-    definition "The aggregate of two or more numbers, magnitudes, quantities, or particulars; the amount or whole of any number of individuals or particulars added together; as, the sum of 5 and 7 is 12. Take ye the sum of all the congregation. --Num. i"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring together into one whole; to collect into one amount; to cast up, as a column of figures; to ascertain the totality of; – usually with up." {
+      
+      example sentence="The mind doth value every moment, and then the hour doth rather sum up the moments, than divide the day." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To bring or collect into a small compass; to comprise in a few words; to condense; – usually with up." {
+      
+      example sentence="“Go to the ant, thou sluggard,” in few words sums up the moral of this fable." {
+        citation source="L’Estrange."
+      }
+      
+      example sentence="He sums their virtues in himself alone." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To have (the feathers) full grown; to furnish with complete, or full-grown, plumage." {
+      
+      example sentence="""
+But feathered soon and fledge
+ They summed their pens [wings].
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Algebraic sum" {
-    definition "as distinguished from arithmetical sum, the aggregate of two or more numbers or quantities taken with regard to their signs, as + or -, according to the rules of addition in algebra; thus, the algebraic sum of -2, 8, and -1 is 5"
-  }
-
-  phrase key="In sum" {
-    definition "in short; in brief. --Rogers. Sum \\Sum\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-    example "In sum, the gospel . . . prescribes every virtue to our conduct, and forbids every sin."
-  }
-
-  phrase key="Summing" {
-    definition "To bring together into one whole; to collect into one amount; to cast up, as a column of figures; to ascertain the totality of; -- usually with up. The mind doth value every moment, and then the hour doth rather sum up the moments, than divide the day. --Bacon"
-  }
-
-  phrase key="Summing up" {
-    definition "a compendium or abridgment; a recapitulation; a rsum['e]; a summary. Syn: To cast up; collect; comprise; condense; comprehend; compute"
-  }
-
 }

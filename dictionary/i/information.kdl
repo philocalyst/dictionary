@@ -1,23 +1,29 @@
 dictionary-entry headword="Information" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In`for*ma\"tion" region="General American"
-
-  etymology "F., fr. L. informatio representation, cinception. See {Inform}, v. t."
-
-  part-of-speech pos="noun" {
-    sense definition="The act of informing, or communicating knowledge or intelligence. The active informations of the intellect. --South" {
+  
+  etymology "[F., fr. L. informatio representation, conception. See Inform, transitive verb]"
+  pronunciation respelling="Inˊfor-ma′tion" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act of informing, or communicating knowledge or intelligence." {
+      
+      example sentence="The active informations of the intellect." {
+        citation source="South."
+      }
     }
-
-    sense definition="News, advice, or knowledge, communicated by others or obtained by personal study and investigation; intelligence; knowledge derived from reading, observation, or instruction. Larger opportunities of information. --Rogers. He should get some information in the subject he intends to handle. --Swift" {
+    
+    sense definition="Any fact or set of facts, knowledge, news, or advice, whether communicated by others or obtained by personal study and investigation; any datum that reduces uncertainty about the state of any part of the world; intelligence; knowledge derived from reading, observation, or instruction." {
+      
+      example sentence="Larger opportunities of information." {
+        citation source="Rogers."
+      }
+      
+      example sentence="He should get some information in the subject he intends to handle." {
+        citation source="Swift."
+      }
     }
-
+    
+    sense definition="A proceeding in the nature of a prosecution for some offense against the government, instituted and prosecuted, really or nominally, by some authorized public officer on behalf of the government. It differs from an indictment in criminal cases chiefly in not being based on the finding of a grand jury. See Indictment." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A proceeding in the nature of a prosecution for some offens against the government, instituted and prosecuted, really or nominally, by some authorized public officer on behalt of the government. It differs from an indictment in criminal cases chiefly in not being based on the finding of a grand juri. See" {
-      label type="domain" value="Law"
-      cross-reference type="related term" target="Indictment"
-    }
-
-  }
-
 }

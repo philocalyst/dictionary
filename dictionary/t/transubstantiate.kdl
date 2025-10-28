@@ -1,16 +1,21 @@
 dictionary-entry headword="Transubstantiate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tran`sub*stan\"ti*ate" region="General American"
-
-  etymology "LL. transubstantiatus, p. p. of transubstantiare to transubstantiate; L. trans across, over + substantia substance. See {Substance}."
-
-  part-of-speech pos="noun" {
-    sense definition="To change into another substance. [R.] The spider love which transubstantiates all, And can convert manna to gall. --Donne" {
+  
+  etymology "[LL. transubstantiatus, p. p. of transubstantiare to transubstantiate; L. trans across, over + substantia substance. See Substance.]"
+  pronunciation respelling="Tranˊsub-stan′ti-ate" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To change into another substance." {
+      
+      example sentence="""
+The spider love which transubstantiates all,
+ And can convert manna to gall.
+""" {
+        citation source="Donne."
+      }
     }
-
-    sense definition="To change, as the sacramental elements, bread and wine, into the flesh and blood of Christ" {
-      label type="domain" value="R. C. Theol"
+    
+    sense definition="To change, as the sacramental elements, bread and wine, into the flesh and blood of Christ." {
     }
-
   }
-
 }

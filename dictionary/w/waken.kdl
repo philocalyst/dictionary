@@ -1,16 +1,43 @@
 dictionary-entry headword="Waken" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Wak\"en" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Waken , v. i. [imp. & p. pr. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wakened"
+  
+  etymology "[OE. waknen, AS. wæcnan; akin to Goth. gawaknan. See Wake, intransitive verb]"
+  pronunciation respelling="Wak′en" language="en" script="Latn"
+  pronunciation respelling="Wak′en" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To wake; to cease to sleep; to be awakened." {
+      
+      example sentence="Early, Turnus wakening with the light." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Wakening" {
-    definition "To excite or rouse from sleep; to wake; to awake; to awaken. --Milton"
-    example "Go, waken Eve."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To excite or rouse from sleep; to wake; to awake; to awaken." {
+    }
+    
+    sense definition="To excite; to rouse; to move to action; to awaken." {
+      
+      example sentence="""
+Then Homer’s and Tyrtaeus' martial muse
+ Wakened the world.
+""" {
+        citation source="Roscommon."
+      }
+      
+      example sentence="Venus now wakes, and wakens love." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+They introduce
+ Their sacred song, and waken raptures high.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

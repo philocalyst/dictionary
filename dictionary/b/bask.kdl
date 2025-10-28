@@ -1,13 +1,26 @@
 dictionary-entry headword="Bask" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Bask , v. i. [imp. & p. p. (?); p. pr. & vb. n" {
-      cross-reference type="related term" target="Basked"
+  
+  etymology "[OScand. baðask to bathe one’s self, or perh. bakask to bake one's self, sk being reflexive. See Bath, noun, Bake, transitive verb]"
+  pronunciation respelling="(bȧsk)" language="en" script="Latn"
+  pronunciation respelling="(bȧskt)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To lie in warmth; to be exposed to genial heat." {
+      
+      example sentence="Basks in the glare, and stems the tepid wave." {
+        citation source="Goldsmith."
+      }
     }
-
   }
-
-  phrase key="Basking" {
-    definition "] To lie in warmth; to be exposed to genial heat. Basks in the glare, and stems the tepid wave. --Goldsmith. Bask \\Bask\\, v. t. To warm by continued exposure to heat; to warm with genial heat. Basks at the fire his hairy strength. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To warm by continued exposure to heat; to warm with genial heat." {
+      
+      example sentence="Basks at the fire his hairy strength." {
+        citation source="Milton."
+      }
+    }
   }
-
 }

@@ -1,20 +1,25 @@
 dictionary-entry headword="Ternary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ter\"na*ry" region="General American"
-
-  etymology "L. ternarius, fr. terni. See {Tern}, a."
-
+  
+  etymology "[L. ternarius, fr. terni. See Tern, adjective]"
+  pronunciation respelling="Ter′na-ry" language="en" script="Latn"
+  pronunciation respelling="Ter′na-ry" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Proceeding by threes; consisting of three; as, the ternary number was anciently esteemed a symbol of perfection, and held in great veneration" {
+    
+    sense definition="Proceeding by threes; consisting of three; as, the ternary number was anciently esteemed a symbol of perfection, and held in great veneration." {
     }
-
+    
+    sense definition="Containing, or consisting of, three different parts, as elements, atoms, groups, or radicals, which are regarded as having different functions or relations in the molecule; thus, sodic hydroxide, NaOH, is a ternary compound." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Containing, or consisting of, three different parts, as elements, atoms, groups, or radicals, which are regarded as having different functions or relations in the molecule; thus, sodic hydroxide, , is a ternary compound" {
-      label type="domain" value="Chemistry"
-      cross-reference type="related term" target="NaOH"
+    
+    sense definition="A ternion; the number three; three things taken together; a triad." {
+      
+      example sentence="Some in ternaries, some in pairs, and some single." {
+        citation source="Holder."
+      }
     }
-
   }
-
 }

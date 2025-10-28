@@ -1,40 +1,71 @@
 dictionary-entry headword="Occasion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Oc*ca\"sion" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A falling out, happening, or coming to pass; hence, that which falls out or happens; occurrence; incident. The unlooked-for incidents of family history, and its hidden excitements, and its arduous occasions. --I. Taylor" {
-    }
-
-    sense definition="A favorable opportunity; a convenient or timely chance; convenience. Sin, taking occasion by the commandment, deceived me. --Rom. vii" {
-    }
-
-    sense definition="A reason or excuse; a motive; a persuasion. Whose manner was, all passengers to stay, And entertain with her occasions sly. --Spenser" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="I'll take the occasion which he gives to bring Him to his death. --Waller" {
-    }
-
-    sense definition="Need; exigency; requirement; necessity; as, I have no occasion for firearms. After we have served ourselves and our own occasions. --Jer. Taylor. When my occasions took me into France. --Burke" {
-    }
-
-  }
-
+  
+  etymology "[F. occasion, L. occasio, fr. occidere, occasum, to fall down; ob (see Ob-) + cadere to fall. See Chance, and cf. Occident.]"
+  pronunciation respelling="(ŏk-kā′zhŭn)" language="en" script="Latn"
+  pronunciation respelling="(ŏk-kā′zhŭn)" language="en" script="Latn"
+  pronunciation respelling="(ŏk-kā′zhŭnd)" language="en" script="Latn"
+  pronunciation respelling="Oc-ca′sion " language="en" script="Latn"
+  pronunciation respelling="Oc-ca′sion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An occurrence or condition of affairs which brings with it some unlooked-for event; that which incidentally brings to pass an event, without being its efficient cause or sufficient reason; accidental or incidental cause. Her beauty was the occasion of the war. --Dryden" {
+    
+    sense definition="A falling out, happening, or coming to pass; hence, that which falls out or happens; occurrence; incident; event." {
+      
+      example sentence="The unlooked-for incidents of family history, and its hidden excitements, and its arduous occasions." {
+        citation source="I. Taylor."
+      }
     }
-
+    
+    sense definition="A favorable opportunity; a convenient or timely chance; convenience." {
+      
+      example sentence="Sin, taking occasion by the commandment, deceived me." {
+        citation source="Rom. vii. 11."
+      }
+      
+      example sentence="""
+I’ll take the occasion which he gives to bring
+ Him to his death.
+""" {
+        citation source="Waller."
+      }
+    }
+    
+    sense definition="An occurrence or condition of affairs which brings with it some unlooked-for event; that which incidentally brings to pass an event, without being its efficient cause or sufficient reason; accidental or incidental cause." {
+      
+      example sentence="Her beauty was the occasion of the war." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Need; exigency; requirement; necessity; as, I have no occasion for firearms." {
+      
+      example sentence="After we have served ourselves and our own occasions." {
+        citation source="Jer. Taylor."
+      }
+      
+      example sentence="When my occasions took me into France." {
+        citation source="Burke."
+      }
+    }
+    
+    sense definition="A reason or excuse; a motive; a persuasion." {
+      
+      example sentence="""
+Whose manner was, all passengers to stay,
+ And entertain with her occasions sly.
+""" {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="On occasion" {
-    definition "in case of need; in necessity; as convenience requires; occasionally. --De Foe. Syn: Need; incident; use. See . Occasion \\Oc*ca\"sion\\ (k*k[=a]\"zh[u^]n), v. t. [imp. & p. p"
-    example "That we might have intelligence from him on occasion,"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give occasion to; to cause; to produce; to induce; as, to occasion anxiety." {
+      
+      example sentence="If we inquire what it is that occasions men to make several combinations of simple ideas into distinct modes." {
+        citation source="Locke."
+      }
+    }
   }
-
-  phrase key="Occasioned" {
-    definition "(-zhnd); p. pr. & vb. n. .] [Cf.F. occasionner.] To give occasion to; to cause; to produce; to induce; as, to occasion anxiety. --South. If we inquire what it is that occasions men to make several combinations of simple ideas into distinct modes. --Locke"
-  }
-
 }

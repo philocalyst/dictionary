@@ -1,29 +1,58 @@
 dictionary-entry headword="Ferment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fer\"ment" region="General American"
-
-  etymology "L. fermentum ferment (in senses 1 & 2), perh. for fervimentum, fr. fervere to be boiling hot, boil, ferment: cf. F. ferment. Cf. 1st {Barm}, {Fervent}."
-
-  part-of-speech pos="adjective" {
-    sense definition="That which causes fermentation, as yeast, barm, or fermenting beer. Note: Ferments are of two kinds: () Formed or organized ferments. () Unorganized or structureless ferments. The latter are also called , and . Ferments of the first class are as a rule simple microscopic vegetable organisms, and the fermentations which they engender are due to their growth and development; as, the , the , etc. See . Ferments of the second class, on the other hand, are chemical substances, as a rule soluble in glycerin and precipitated by alcohol. In action they are catalytic and, mainly, hydrolytic. Good examples are pepsin of the dastric juice, ptyalin of the salvia, and disease of malt. Ferment \\Fer*ment\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. fermentare, fermentatum: cf. F. fermenter. See , n.] To cause ferment of fermentation in; to set in motion; to excite internal emotion in; to heat. Ye vigorous swains! while youth ferments your blood. --Pope. Ferment \\Fer*ment\"\\, v. i" {
-      cross-reference type="related term" target="soluble or chemical ferments"
-      cross-reference type="related term" target="enzymes"
-      cross-reference type="related term" target="acetic ferment"
-      cross-reference type="related term" target="butyric ferment"
-      cross-reference type="related term" target="Fermentation"
-      cross-reference type="related term" target="Fermented"
-      cross-reference type="related term" target="Fermenting"
-      cross-reference type="related term" target="Ferment"
-    }
-
-    sense definition="To be agitated or excited by violent emotions. But finding no redress, ferment an rage. --Milton. The intellect of the age was a fermenting intellect. --De Quincey" {
-    }
-
-  }
-
+  
+  etymology "[L. fermentum ferment (in senses 1 & 2), perh. for fervimentum, fr. fervere to be boiling hot, boil, ferment: cf. F. ferment. Cf. 1st Barm, Fervent.]"
+  pronunciation respelling="Fer′ment" language="en" script="Latn"
+  pronunciation respelling="Fer-ment′" language="en" script="Latn"
+  pronunciation respelling="Fer-ment′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To undergo fermentation; to be in motion, or to be excited into sensible internal motion, as the constituent oarticles of an animal or vegetable fluid; to work; to effervesce" {
+    
+    sense definition="That which causes fermentation, as yeast, barm, or fermenting beer." {
     }
-
+    
+    sense definition="Intestine motion; heat; tumult; agitation." {
+      
+      example sentence="Subdue and cool the ferment of desire." {
+        citation source="Rogers."
+      }
+      
+      example sentence="the nation is in a ferment." {
+        citation source="Walpole."
+      }
+    }
+    
+    sense definition="A gentle internal motion of the constituent parts of a fluid; fermentation." {
+      
+      example sentence="Down to the lowest lees the ferment ran." {
+        citation source="Thomson."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To cause ferment or fermentation in; to set in motion; to excite internal emotion in; to heat." {
+      
+      example sentence="Ye vigorous swains! while youth ferments your blood." {
+        citation source="Pope."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To undergo fermentation; to be in motion, or to be excited into sensible internal motion, as the constituent particles of an animal or vegetable fluid; to work; to effervesce." {
+    }
+    
+    sense definition="To be agitated or excited by violent emotions." {
+      
+      example sentence="But finding no redress, ferment and rage." {
+        citation source="Milton."
+      }
+      
+      example sentence="The intellect of the age was a fermenting intellect." {
+        citation source="De Quincey."
+      }
+    }
+  }
 }

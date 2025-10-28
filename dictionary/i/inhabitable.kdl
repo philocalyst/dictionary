@@ -1,14 +1,29 @@
 dictionary-entry headword="Inhabitable" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*hab\"it*a*ble" region="General American"
-
+  
+  etymology "[L. inhabitabilis. See Inhabit.]"
+  pronunciation respelling="In-hab′it-a-ble" language="en" script="Latn"
+  pronunciation respelling="In-hab′it-a-ble" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Inhabitable , a. [L. inhabitabilis. See" {
+    
+    sense definition="Capable of being inhabited; habitable." {
+      
+      example sentence="Systems of inhabitable planets." {
+        citation source="Locke."
+      }
     }
-
   }
-
-  phrase key="Inhabit" {
-    definition "] Capable of being inhabited; habitable. Systems of inhabitable planets. --Locke. Inhabitable \\In*hab\"it*a*ble\\, a. Not habitable; not suitable to be inhabited. [Obs.] The frozen ridges of the Alps Or other ground inhabitable. --Shak"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Not habitable; not suitable to be inhabited." {
+      
+      example sentence="""
+The frozen ridges of the Alps
+ Or other ground inhabitable.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

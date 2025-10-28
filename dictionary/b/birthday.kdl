@@ -1,16 +1,34 @@
 dictionary-entry headword="Birthday" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Birth\"day`" region="General American"
-
+  pronunciation respelling="(bẽrth′dāˊ)" language="en" script="Latn"
+  pronunciation respelling="Birth′dayˊ " language="en" script="Latn"
+  pronunciation respelling="Birth′dayˊ" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The day in which any person is born; day of origin or commencement. Those barbarous ages past, succeeded next The birthday of invention. --Cowper" {
+    
+    sense definition="The day in which any person is born; day of origin or commencement." {
+      
+      example sentence="""
+Those barbarous ages past, succeeded next
+ The birthday of invention.
+""" {
+        citation source="Cowper."
+      }
     }
-
+    
+    sense definition="The day of the month in which a person was born, in whatever succeeding year it may recur; the anniversary of one’s birth." {
+      
+      example sentence="""
+This is my birthday; as this very day
+ Was Cassius born.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="The day of the month in which a person was born, in whatever succeeding year it may recur; the anniversary of one's birth. This is my birthday; as this very day Was Cassius born. --Shak. Birthday \\Birth\"day`\\, a. Of or pertaining to the day of birth, or its anniversary; as, birthday gifts or festivities" {
+    
+    sense definition="Of or pertaining to the day of birth, or its anniversary; as, birthday gifts or festivities." {
     }
-
   }
-
 }

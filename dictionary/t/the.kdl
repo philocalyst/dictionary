@@ -1,18 +1,32 @@
 dictionary-entry headword="The" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. [eth"
-
-  part-of-speech pos="adverb" {
-    sense definition="The , adv. [=e], [eth][=y], instrumental case of s[=e], se['o], [eth][ae]t, the definite article. See 2d" {
+  
+  etymology "[AS. ðē, a later form for earlier nom. sing. masc. sē, formed under the influence of the oblique cases. See That, pron.]"
+  pronunciation respelling="(thē)" language="en" script="Latn"
+  pronunciation respelling="(thē, when emphatic or alone; thē̍, obscure before a vowel; the, obscure before a consonant; 37)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="See Thee." {
     }
-
   }
-
-  phrase key="The" {
-    definition "Collectively, the people of England; English people or persons"
+  
+  part-of-speech pos="definite article" {
+    
+    sense definition="A word placed before nouns to limit or individualize their meaning." {
+    }
   }
-
-  phrase key="The" {
-    definition "See under"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="By that; by how much; by so much; on that account; – used before comparatives; as, the longer we continue in sin, the more difficult it is to reform." {
+      
+      example sentence="""
+So much the rather thou, Celestial Light,
+ Shine inward, and the mind through all her powers
+ Irradiate.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
 }

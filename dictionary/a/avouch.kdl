@@ -1,19 +1,54 @@
 dictionary-entry headword="Avouch" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*vouch\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Avouch , n. Evidence; declaration. The sensible and true avouch Of mine own eyes. --Shak. Avouch \\A*vouch\"\\, v. t. [imp. & p. p. (?); p. pr. & vb. n. .] [OF. avochier, LL. advocare to recognize the existence of a thing, to advocate, fr. L. advocare to call to; ad + vocare to call. Cf. to declare" {
-      cross-reference type="related term" target="Avouched"
-      cross-reference type="related term" target="Avouching"
-      cross-reference type="related term" target="Avow"
+  
+  etymology "[OF. avochier, LL. advocare to recognize the existence of a thing, to advocate, fr. L. advocare to call to; ad + vocare to call. Cf. Avow to declare, Advocate, and see Vouch, transitive verb]"
+  pronunciation respelling="A-vouch′" language="en" script="Latn"
+  pronunciation respelling="A-vouch′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To appeal to; to cite or claim as authority." {
+      
+      example sentence="They avouch many successions of authorities." {
+        citation source="Coke."
+      }
     }
-
+    
+    sense definition="To maintain a just or true; to vouch for." {
+      
+      example sentence="We might be disposed to question its authenticity, it if were not avouched by the full evidence." {
+        citation source="Milman."
+      }
+    }
+    
+    sense definition="To declare or assert positively and as matter of fact; to affirm openly." {
+      
+      example sentence="If this which he avouches does appear." {
+        citation source="Shak."
+      }
+      
+      example sentence="Such antiquities could have been avouched for the Irish." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To acknowledge deliberately; to admit; to confess; to sanction." {
+      
+      example sentence="Thou hast avouched the Lord this day to be thy God." {
+        citation source="Deut. xxvi. 17."
+      }
+    }
   }
-
-  phrase key="Advocate" {
-    definition "To appeal to; to cite or claim as authority. They avouch many successions of authorities. --Coke"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Evidence; declaration." {
+      
+      example sentence="""
+The sensible and true avouch
+ Of mine own eyes.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

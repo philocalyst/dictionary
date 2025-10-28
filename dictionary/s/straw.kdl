@@ -1,20 +1,28 @@
 dictionary-entry headword="Straw" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. straw, stre, stree, AS. stre['a"
-
-  part-of-speech pos="adjective" {
-    sense definition="A stalk or stem of certain species of grain, pulse, etc., especially of wheat, rye, oats, barley, more rarely of buckwheat, beans, and pease" {
+  
+  etymology "[OE. straw, stre, stree, AS. streáw, from the root of E. strew; akin to OFries. strē, D. stroo, G. stroh, OHG. strō, Icel. strā, Dan. straa, Sw. strå. √166. See Strew.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To spread or scatter. See Strew, and Strow." {
     }
-
-    sense definition="The gathered and thrashed stalks of certain species of grain, etc.; as, a bundle, or a load, of rye straw" {
-    }
-
-    sense definition="Anything proverbially worthless; the least possible thing; a mere trifle. I set not a straw by thy dreamings. --Chaucer. Note: Straw is often used in the formation of self-explaining compounds; as, straw-built, straw-crowned, straw-roofed, straw-stuffed, and the like" {
-    }
-
   }
-
-  phrase key="Man of straw" {
-    definition "an effigy formed by stuffing the garments of a man with straw; hence, a fictitious person; an irresponsible person; a puppet"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A stalk or stem of certain species of grain, pulse, etc., especially of wheat, rye, oats, barley, more rarely of buckwheat, beans, and pease." {
+    }
+    
+    sense definition="The gathered and thrashed stalks of certain species of grain, etc.; as, a bundle, or a load, of rye straw." {
+    }
+    
+    sense definition="Anything proverbially worthless; the least possible thing; a mere trifle." {
+      
+      example sentence="I set not a straw by thy dreamings." {
+        citation source="Chaucer."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
 }

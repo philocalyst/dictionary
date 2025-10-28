@@ -1,23 +1,28 @@
 dictionary-entry headword="Abhorrent" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ab*hor\"rent" region="General American"
-
-  etymology "L. abhorens, -rentis, p. pr. of abhorrere."
-
-  part-of-speech pos="noun" {
-    sense definition="Abhorring; detesting; having or showing abhorrence; loathing; hence, strongly opposed to; as, abhorrent thoughts. The persons most abhorrent from blood and treason. --Burke. The arts of pleasure in despotic courts I spurn abhorrent. --Clover" {
+  
+  etymology "[L. abhorens, -rentis, p. pr. of abhorrere.]"
+  pronunciation respelling="Ab-hor′rent" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Abhorring; detesting; having or showing abhorrence; loathing; hence, strongly opposed to; as, abhorrent thoughts." {
+      
+      example sentence="The persons most abhorrent from blood and treason." {
+        citation source="Burke."
+      }
+      
+      example sentence="""
+The arts of pleasure in despotic courts
+ I spurn abhorrent.
+""" {
+        citation source="Clover."
+      }
     }
-
-    sense definition="Contrary or repugnant; discordant; inconsistent; -- followed by to. --Gibbon" {
-      example "Injudicious profanation, so abhorrent to our stricter principles."
+    
+    sense definition="Contrary or repugnant; discordant; inconsistent; – followed by to." {
     }
-
+    
+    sense definition="Detestable." {
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="Detestable. --I. Taylor" {
-      example "Pride, abhorrent as it is."
-    }
-
-  }
-
 }

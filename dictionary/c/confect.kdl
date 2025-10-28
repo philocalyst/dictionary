@@ -1,18 +1,37 @@
 dictionary-entry headword="Confect" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*fect\"" region="General American"
-
-  etymology "imp. & p. p. {Confected}; p. pr. & vb. n. {Confecting}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To prepare, as sweetmeats; to make a confection of. [Obs.] Saffron confected in Cilicia. --W. Browne" {
+  
+  etymology "[L. confectus, p. p. of conficere to prepare. See Comfit.]"
+  pronunciation respelling="Con-fect′" language="en" script="Latn"
+  pronunciation respelling="Con′fect" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To prepare, as sweetmeats; to make a confection of." {
+      
+      example sentence="Saffron confected in Cilicia." {
+        citation source="W. Browne."
+      }
     }
-
+    
+    sense definition="To construct; to form; to mingle or mix." {
+      
+      example sentence="Of this were confected the famous everlasting lamps and tapers." {
+        citation source="Sir T. Herbert."
+      }
+      
+      example sentence="[My joys] are still confected with some fears." {
+        citation source="Stirling."
+      }
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To construct; to form; to mingle or mix. [Obs.] Of this were confected the famous everlasting lamps and tapers. --Sir T. Herbert. [My joys] are still confected with some fears. --Stirling. Confect \\Con\"fect\\, n. A comfit; a confection. [Obs.] At supper eat a pippin roasted and sweetened with sugar of roses and caraway confects. --Harvey" {
+    
+    sense definition="A comfit; a confection." {
+      
+      example sentence="At supper eat a pippin roasted and sweetened with sugar of roses and caraway confects." {
+        citation source="Harvey."
+      }
     }
-
   }
-
 }

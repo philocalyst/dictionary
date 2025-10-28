@@ -1,21 +1,59 @@
 dictionary-entry headword="Ransack" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ran\"sack" region="General American"
-
-  etymology "heap"
-
-  part-of-speech pos="adjective" {
-    sense definition="To search thoroughly; to search every place or part of; as, to ransack a house. To ransack every corner of their . . . hearts. --South" {
+  
+  etymology "[OE. ransaken, Icel. rannsaka to explore, examine; rann a house (akin to Goth. razn house, AS. ræsn plank, beam) + the root of sækja to seek, akin to E. seek. See Seek, and cf. Rest repose.]"
+  pronunciation respelling="(răn′săk)" language="en" script="Latn"
+  pronunciation respelling="(-săkt)" language="en" script="Latn"
+  pronunciation respelling="Ran′sack " language="en" script="Latn"
+  pronunciation respelling="Ran′sack" language="en" script="Latn"
+  pronunciation respelling="Ran′sack" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To search thoroughly; to search every place or part of; as, to ransack a house." {
+      
+      example sentence="To ransack every corner of their . . . hearts." {
+        citation source="South."
+      }
     }
-
+    
+    sense definition="To plunder; to pillage completely." {
+      
+      example sentence="""
+Their vow is made
+ To ransack Troy.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To violate; to ravish; to defiour." {
+      
+      example sentence="Rich spoil of ransacked chastity." {
+        citation source="Spenser."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a thorough search." {
+      
+      example sentence="To ransack in the tas [heap] of bodies dead." {
+        citation source="Chaucer."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To plunder; to pillage completely. Their vow is made To ransack Troy. --Shak" {
+    
+    sense definition="The act of ransacking, or state of being ransacked; pillage." {
+      
+      example sentence="""
+Even your father’s house
+ Shall not be free from ransack.
+""" {
+        citation source="J. Webster."
+      }
     }
-
-    sense definition="To violate; to ravish; to defiour. [Obs.] Rich spoil of ransacked chastity. --Spenser" {
-    }
-
   }
-
 }

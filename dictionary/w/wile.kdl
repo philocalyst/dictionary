@@ -1,13 +1,30 @@
 dictionary-entry headword="Wile" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. wile, AS. w[=i"
-
+  
+  etymology "[OE. wile, AS. wīl; cf. Icel. v�l, væl. Cf. Guile.]"
+  
   part-of-speech pos="noun" {
-    sense definition="To practice artifice upon; to deceive; to beguile; to allure. [R.] --Spenser" {
+    
+    sense definition="A trick or stratagem practiced for insnaring or deception; a sly, insidious; artifice; a beguilement; an allurement." {
+      
+      example sentence="Put on the whole armor of God, that ye may be able to stand against the wiles of the devil." {
+        citation source="Eph. vi. 11."
+      }
+      
+      example sentence="""
+Not more almighty to resist our might,
+ Than wise to frustrate all our plots and wiles.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="To draw or turn away, as by diversion; to while or while away; to cause to pass pleasantly. --Tennyson" {
-    }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To practice artifice upon; to deceive; to beguile; to allure." {
+    }
+    
+    sense definition="To draw or turn away, as by diversion; to while or while away; to cause to pass pleasantly." {
+    }
+  }
 }

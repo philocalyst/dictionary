@@ -1,32 +1,49 @@
 dictionary-entry headword="Shove" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To drive along by the direct and continuous application of strength; to push; especially, to push (a body) so as to make it move along the surface of another body; as, to shove a boat on the water; to shove a table across the floor" {
+  
+  etymology "[OE. shoven, AS. scofian, fr. scūfan; akin to OFries. skūva, D. schuiven, G. schieben, OHG. scioban, Icel. skūfa, skȳfa, Sw. skuffa, Dan. skuffe, Goth. afskiuban to put away, cast away; cf. Skr. kshubh to become agitated, to quake, Lith. skubrus quick, skubinti to hasten. √160. Cf. Sheaf a bundle of stalks, Scoop, Scuffle.]"
+  pronunciation respelling="(shŭv)" language="en" script="Latn"
+  pronunciation respelling="(shŭvd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To drive along by the direct and continuous application of strength; to push; especially, to push (a body) so as to make it move along the surface of another body; as, to shove a boat on the water; to shove a table across the floor." {
     }
-
-    sense definition="To push along, aside, or away, in a careless or rude manner; to jostle. And shove away the worthy bidden guest. --Milton. He used to shove and elbow his fellow servants. --Arbuthnot. Shove \\Shove\\, v. i" {
+    
+    sense definition="To push along, aside, or away, in a careless or rude manner; to jostle." {
+      
+      example sentence="And shove away the worthy bidden guest." {
+        citation source="Milton."
+      }
+      
+      example sentence="He used to shove and elbow his fellow servants." {
+        citation source="Arbuthnot."
+      }
     }
-
-    sense definition="To move off or along by an act pushing, as with an oar a pole used by one in a boat; sometimes with off. He grasped the oar, eceived his guests on board, and shoved from shore. --Garth" {
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To push or drive forward; to move onward by pushing or jostling." {
+    }
+    
+    sense definition="To move off or along by an act pushing, as with an oar a pole used by one in a boat; sometimes with off." {
+      
+      example sentence="""
+He grasped the oar,
+ eceived his guests on board, and shoved from shore.
+""" {
+        citation source="Garth."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To push or drive forward; to move onward by pushing or jostling" {
+    
+    sense definition="The act of shoving; a forcible push." {
+      
+      example sentence="I rested . . . and then gave the boat another shove." {
+        citation source="Swift."
+      }
     }
-
-    sense definition="Spout , n. [Cf. Sw. spruta a squirt, a syringe. See" {
-    }
-
   }
-
-  phrase key="Spout" {
-    definition "That through which anything spouts; a discharging lip, pipe, or orifice; a tube, pipe, or conductor of any kind through which a liquid is poured, or by which it is conveyed in a stream from one place to another; as, the spout of a teapot; a spout for conducting water from the roof of a building. --Addison. --Shak. In whales . . . an ejection thereof is contrived by a fistula, or spout, at the head. --Sir T. Browne. From silver spouts the grateful liquors glide. --Pope"
-    example "A conduit with three issuing spouts."
-  }
-
-  phrase key="To put" {
-    definition "or , , to pawn or pledge at a pawnbroker's; -- in allusion to the spout up which the pawnbroker sent the ticketed articles"
-  }
-
 }

@@ -1,59 +1,87 @@
 dictionary-entry headword="Impress" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*press\"" region="General American"
-
-  etymology "imp. & p. p. {Impressed}; p. pr. & vb. n. {Impressing}."
-
+  
+  etymology "[L. impressus, p. p. of imprimere to impress; pref. im- in, on + premere to press. See Press to squeeze, and cf. Imprint.]"
+  pronunciation respelling="Im-press′" language="en" script="Latn"
+  pronunciation respelling="Im-press′" language="en" script="Latn"
+  pronunciation respelling="Im′press" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To press, stamp, or print something in or upon; to mark by pressure, or as by pressure; to imprint (that which bears the impression)." {
+      
+      example sentence="His heart, like an agate, with your print impressed." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To produce by pressure, as a mark, stamp, image, etc.; to imprint (a mark or figure upon something)." {
+    }
+    
+    sense definition="To fix deeply in the mind; to present forcibly to the attention, etc.; to imprint; to inculcate." {
+      
+      example sentence="Impress the motives of persuasion upon our own hearts till we feel the force of them." {
+        citation source="I. Watts."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To press, stamp, or print something in or upon; to mark by pressure, or as by pressure; to imprint (that which bears the impression). His heart, like an agate, with your print impressed. --Shak" {
+    
+    sense definition="To take by force for public service; as, to impress sailors or money." {
+      
+      example sentence="The second five thousand pounds impressed for the service of the sick and wounded prisoners." {
+        citation source="Evelyn."
+      }
     }
-
-    sense definition="Fig.: To fix deeply in the mind; to present forcibly to the attention, etc.; to imprint; to inculcate. Impress the motives of persuasion upon our own hearts till we feel the force of them. --I. Watts" {
-    }
-
-    sense definition="[See , , n., 5.] To take by force for public service; as, to impress sailors or money. The second five thousand pounds impressed for the service of the sick and wounded prisoners. --Evelyn. Impress \\Im*press\"\\, v. i. To be impressed; to rest. [Obs.] Such fiendly thoughts in his heart impress. --Chaucer. Impress \\Im\"press\\, n.; pl" {
-      cross-reference type="related term" target="Imprest"
-      cross-reference type="related term" target="Impress"
-      cross-reference type="related term" target="Impresses"
-    }
-
-    sense definition="The act of impressing or making" {
-    }
-
-    sense definition="Characteristic; mark of distinction; stamp. --South" {
-    }
-
-    sense definition="[See , to force into service.] The act of impressing, or taking by force for the public service; compulsion to serve; also, that which is impressed. Why such impress of shipwrights? --Shak" {
-      cross-reference type="related term" target="Imprest"
-      cross-reference type="related term" target="Press"
-    }
-
-    sense definition="Impresa , n. A device on a shield or seal, or used as a bookplate or the like. [Written also and .] My impresa to your lordship; a swain Flying to a laurel for shelter. --J. Webster" {
-      label type="domain" value="Heraldry"
-      cross-reference type="related term" target="imprese"
-      cross-reference type="related term" target="impress"
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To produce by pressure, as a mark, stamp, image, etc.; to imprint (a mark or figure upon something)" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be impressed; to rest." {
+      
+      example sentence="Such fiendly thoughts in his heart impress." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="A mark made by pressure; an indentation; imprint; the image or figure of anything, formed by pressure or as if by pressure; result produced by pressure or influence. The impresses of the insides of these shells. --Woodward. This weak impress of love is as a figure Trenched in ice. --Shak" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of impressing or making." {
     }
-
-    sense definition="A device. See . --Cussans. To describe . . . emblazoned shields, Impresses quaint. --Milton" {
-      cross-reference type="related term" target="Impresa"
+    
+    sense definition="A mark made by pressure; an indentation; imprint; the image or figure of anything, formed by pressure or as if by pressure; result produced by pressure or influence." {
+      
+      example sentence="The impresses of the insides of these shells." {
+        citation source="Woodward."
+      }
+      
+      example sentence="""
+This weak impress of love is as a figure
+ Trenched in ice.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Characteristic; mark of distinction; stamp." {
+    }
+    
+    sense definition="A device. See Impresa." {
+      
+      example sentence="""
+To describe . . . emblazoned shields,
+ Impresses quaint.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="The act of impressing, or taking by force for the public service; compulsion to serve; also, that which is impressed." {
+      
+      example sentence="Why such impress of shipwrights?" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Impress gang" {
-    definition "a party of men, with an officer, employed to impress seamen for ships of war; a press gang"
-  }
-
-  phrase key="Impress money" {
-    definition "a sum of money paid, immediately upon their entering service, to men who have been impressed"
-  }
-
 }

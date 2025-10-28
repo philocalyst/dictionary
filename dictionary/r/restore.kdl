@@ -1,27 +1,72 @@
 dictionary-entry headword="Restore" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*store\"" region="General American"
-
-  etymology "imp. & p. p. {Restored} (r?-st?rd\"); p. pr. & vb. n. {Restoring}."
-
+  
+  etymology "[OE. restoren, OF. restorer, F. restaurer, fr. L. restaurare; pref. re- re- + an unused word; cf. Gr. σταυρόσ an upright pale or stake, Skr. sthāvara fixed, firm. Cf. Restaurant, Store.]"
+  pronunciation respelling="(rē̍-stōr′)" language="en" script="Latn"
+  pronunciation respelling="(rē̍-stōrd′)" language="en" script="Latn"
+  pronunciation respelling="Re-store′ " language="en" script="Latn"
+  pronunciation respelling="Re-store′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring back to its former state; to bring back from a state of ruin, decay, disease, or the like; to repair; to renew; to recover." {
+      
+      example sentence="Our fortune restored after the severest afflictions." {
+        citation source="Prior."
+      }
+      
+      example sentence="And his hand was restored whole as the other." {
+        citation source="Mark iii. 5."
+      }
+    }
+    
+    sense definition="To give or bring back, as that which has been lost., or taken away; to bring back to the owner; to replace." {
+      
+      example sentence="Now therefore restore the man his wife." {
+        citation source="Gen. xx. 7."
+      }
+      
+      example sentence="""
+Loss of Eden, till one greater man
+ Restore us, and regain the blissful seat.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The father banished virtue shall restore." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To renew; to reestablish; as, to restore harmony among those who are variance." {
+    }
+    
+    sense definition="To give in place of, or as satisfaction for." {
+      
+      example sentence="He shall restore five oxen for an ox, and four sheep for a sheep." {
+        citation source="Ex. xxii. 1."
+      }
+    }
+    
+    sense definition="To make good; to make amends for." {
+      
+      example sentence="""
+But if the while I think on thee, dear friend,
+ All losses are restored, and sorrows end.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To bring back from a state of injury or decay, or from a changed condition; as, to restore a painting, statue, etc." {
+    }
+    
+    sense definition="To form a picture or model of, as of something lost or mutilated; as, to restore a ruined building, city, or the like." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Our fortune restored after the severest afflictions. --Prior. And his hand was restored whole as the other. --Mark iii. 5" {
+    
+    sense definition="Restoration." {
     }
-
-    sense definition="To give or bring back, as that which has been lost., or taken away; to bring back to the owner; to replace. Now therefore restore the man his wife. --Gen. xx" {
-    }
-
-    sense definition="Loss of Eden, till one greater man Restore us, and regain the blissful seat. --Milton. The father banished virtue shall restore. --Dryden" {
-    }
-
-    sense definition="To renew; to re[\"e]stablish; as, to restore harmony among those who are variance" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To give in place of, or as satisfaction for. He shall restore five oxen for an ox, and four sheep for a sheep. --Ex. xxii. 1. Restore \\Re*store\"\\, n. Restoration. [Obs.] --Spenser" {
-    }
-
-  }
-
 }

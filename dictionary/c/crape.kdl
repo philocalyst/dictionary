@@ -1,17 +1,28 @@
 dictionary-entry headword="Crape" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. crêpe, fr. L. crispus curled, crisped. See Crisp.]"
+  pronunciation respelling="(krāp)" language="en" script="Latn"
+  pronunciation respelling="(krāpt)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Crape (krp), n. [F. cr[^e]pe, fr. L. crispus curled, crisped. See .] A thin, crimped stuff, made of raw silk gummed and twisted on the mill. Black crape is much used for mourning garments, also for the dress of some clergymen. A saint in crape is twice a saint in lawn. --Pope" {
-      cross-reference type="related term" target="Crisp"
+    
+    sense definition="A thin, crimped stuff, made of raw silk gummed and twisted on the mill. Black crape is much used for mourning garments, also for the dress of some clergymen." {
+      
+      example sentence="A saint in crape is twice a saint in lawn." {
+        citation source="Pope."
+      }
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Crape myrtle" {
-    definition "a very ornamental shrub () from the East Indies, often planted in the Southern United States. Its foliage is like that of the myrtle, and the flower has wavy crisped petals"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To form into ringlets; to curl; to crimp; to friz; as, to crape the hair; to crape silk." {
+      
+      example sentence="The hour for curling and craping the hair." {
+        citation source="Mad. D’Arblay."
+      }
+    }
   }
-
-  phrase key="Oriental crape" {
-    definition "See . Crape \\Crape\\, v. t. pt); p. pr. & vb. n. .] [F. cr[^e]per, fr. L. crispare to curl, crisp, fr. crispus. See , n.] To form into ringlets; to curl; to crimp; to friz; as, to crape the hair; to crape silk. The hour for curling and craping the hair. --Mad. D'Arblay"
-  }
-
 }

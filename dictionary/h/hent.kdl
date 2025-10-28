@@ -1,12 +1,22 @@
 dictionary-entry headword="Hent" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Hent (hnt), v. t. [imp. ; p. p. .] [OE. hente, henten, fr. AS. hentan, gehentan, to pursue, take, seize; cf. Icel. henda, Goth. hinpan (in compos.), and E. hunt.] To seize; to lay hold on; to catch; to get. [Obs.] --Piers Plowman. --Spenser. This cursed Jew him hente and held him fast. --Chaucer. But all that he might of his friendes hente On bookes and on learning he it spente. --Chaucer. Hent \\Hent\\ (h[e^]nt), v. t. [imp. ; p. p. .] [OE. hente, henten, fr. AS. hentan, gehentan, to pursue, take, seize; cf. Icel. henda, Goth. hinpan (in compos.), and E. hunt.] To seize; to lay hold on; to catch; to get. [Obs.] --Piers Plowman. --Spenser. This cursed Jew him hente and held him fast. --Chaucer. But all that he might of his friendes hente On bookes and on learning he it spente. --Chaucer" {
-      cross-reference type="related term" target="Hente"
-      cross-reference type="related term" target="Hent"
-      cross-reference type="related term" target="Hente"
-      cross-reference type="related term" target="Hent"
+  
+  etymology "[OE. hente, henten, fr. AS. hentan, gehentan, to pursue, take, seize; cf. Icel. henda, Goth. hinpan (in compos.), and E. hunt.]"
+  pronunciation respelling="(hĕnt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To seize; to lay hold on; to catch; to get." {
+      
+      example sentence="This cursed Jew him hente and held him fast." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+But all that he might of his friendes hente
+ On bookes and on learning he it spente.
+""" {
+        citation source="Chaucer."
+      }
     }
-
   }
-
 }

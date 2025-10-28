@@ -1,18 +1,32 @@
 dictionary-entry headword="Caress" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ca*ress\"" region="General American"
-
-  etymology "F. caresse, It. carezza, LL. caritia dearness, fr. L. carus dear. See {Charity}."
-
+  
+  etymology "[F. caresse, It. carezza, LL. caritia dearness, fr. L. carus dear. See Charity.]"
+  pronunciation respelling="(kȧ-rĕs′)" language="en" script="Latn"
+  pronunciation respelling="(kȧ-rĕst′)" language="en" script="Latn"
+  pronunciation respelling="Ca-ress′ " language="en" script="Latn"
+  pronunciation respelling="Ca-ress′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Caress , n. An act of endearment; any act or expression of affection; an embracing, or touching, with tenderness. Wooed her with his soft caresses. --Langfellow. He exerted himself to win by indulgence and caresses the hearts of all who were under his command. --Macaulay. Caress \\Ca*ress\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [F. caresser, fr. It. carezzare, fr. carezza caress. See ., n.] To treat with tokens of fondness, affection, or kindness; to touch or speak to in a loving or endearing manner; to fondle. The lady caresses the rough bloodhoun. --Sir W. Scott. Syn: To foundle; embrace; pet; coddle; court; flatter. Usage: , . --Crabb" {
-      example "We caress by words or actions; we fondle by actions only."
-      cross-reference type="related term" target="Caressed"
-      cross-reference type="related term" target="Caressing"
-      cross-reference type="related term" target="Caress"
-      cross-reference type="related term" target="Caress"
-      cross-reference type="related term" target="Fondle"
+    
+    sense definition="An act of endearment; any act or expression of affection; an embracing, or touching, with tenderness." {
+      
+      example sentence="Wooed her with his soft caresses." {
+        citation source="Langfellow."
+      }
+      
+      example sentence="He exerted himself to win by indulgence and caresses the hearts of all who were under his command." {
+        citation source="Macaulay."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To treat with tokens of fondness, affection, or kindness; to touch or speak to in a loving or endearing manner; to fondle." {
+      
+      example sentence="The lady caresses the rough bloodhound." {
+        citation source="Sir W. Scott."
+      }
+    }
+  }
 }

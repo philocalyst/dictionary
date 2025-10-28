@@ -1,31 +1,127 @@
 dictionary-entry headword="Dare" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. {Durst}or {Dared}; p. p. {Dared}; p. pr. & vb. n. {Daring}."
-
-  part-of-speech pos="verb" {
-    sense definition="Dare , v. i. [OE. I dar, dear, I dare, imp. dorste, durste, AS. ic dear I dare, imp. dorste. inf. durran; akin to OS. gidar, gidorsta, gidurran, OHG. tar, torsta, turran, Goth. gadar, gada['u]rsta, Gr. tharsei^n, tharrei^n, to be bold, tharsy`s bold, Skr. Dhrsh to be bold. [root]70.] To have adequate or sufficient courage for any purpose; to be bold or venturesome; not to be afraid; to venture. I dare do all that may become a man; Who dares do more is none. --Shak. Why then did not the ministers use their new law? Bacause they durst not, because they could not. --Macaulay. Who dared to sully her sweet love with suspicion. --Thackeray. The tie of party was stronger than the tie of blood, because a partisan was more ready to dare without asking why. --Jowett (Thu?yd.). Note: The present tense, I dare, is really an old past tense, so that the third person is he dare, but the form he dares is now often used, and will probably displace the obsolescent he dare, through grammatically as incorrect as he shalls or he cans. --Skeat. The pore dar plede (the poor man dare plead). --P. Plowman. You know one dare not discover you. --Dryden. The fellow dares not deceive me. --Shak. Here boldly spread thy hands, no venom'd weed Dares blister them, no slimy snail dare creep. --Beau. & Fl. Note: Formerly durst was also used as the present. Sometimes the old form dare is found for durst or dared. Dare \\Dare\\, n. [See .] (Zo[\"o]l.) A small fish; the dace. Dare \\Dare\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Dace"
-      cross-reference type="related term" target="Dared"
+  
+  etymology "[OE. I dar, dear, I dare, imp. dorste, durste, AS. ic dear I dare, imp. dorste. inf. durran; akin to OS. gidar, gidorsta, gidurran, OHG. tar, torsta, turran, Goth. gadar, gadaúrsta, Gr. τηαρσεῖν, τηαρρεῖν, to be bold, τηαρσύσ bold, Skr. Dhrsh to be bold. √70.]"
+  pronunciation respelling="(dâr)" language="en" script="Latn"
+  pronunciation respelling="(dûrst)" language="en" script="Latn"
+  pronunciation respelling="(dârd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To have adequate or sufficient courage for any purpose; to be bold or venturesome; not to be afraid; to venture." {
+      
+      example sentence="I dare do all that may become a man; Who dares do more is none." {
+        citation source="Shak."
+      }
+      
+      example sentence="Why then did not the ministers use their new law? Bacause they durst not, because they could not." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Who dared to sully her sweet love with suspicion." {
+        citation source="Thackeray."
+      }
+      
+      example sentence="The tie of party was stronger than the tie of blood, because a partisan was more ready to dare without asking why." {
+        citation source="Jowett (Thucyd.)."
+      }
+      
+      example sentence="The pore dar plede (the poor man dare plead)." {
+        citation source="P. Plowman."
+      }
+      
+      example sentence="You know one dare not discover you." {
+        citation source="Dryden."
+      }
+      
+      example sentence="The fellow dares not deceive me." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Here boldly spread thy hands, no venom’d weed
+ Dares blister them, no slimy snail dare creep.
+""" {
+        citation source="Beau. & Fl."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To have courage for; to attempt courageously; to venture to do or to undertake." {
+      
+      example sentence="What high concentration of steady feeling makes men dare every thing and do anything?" {
+        citation source="Bagehot."
+      }
+      
+      example sentence="To wrest it from barbarism, to dare its solitudes." {
+        citation source="The Century."
+      }
+    }
+    
+    sense definition="To challenge; to provoke; to defy." {
+      
+      example sentence="""
+Time, I dare thee to discover
+ Such a youth and such a lover.
+""" {
+        citation source="Dryden."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Dace , n. (Zo[\"o]l.) A small European cyprinoid fish ( or" {
-      cross-reference type="related term" target="Squalius leuciscus"
+    
+    sense definition="The quality of daring; venturesomeness; boldness; dash." {
+      
+      example sentence="""
+It lends a luster . . . 
+ A large dare to our great enterprise.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="Defiance; challenge." {
+      
+      example sentence="""
+Childish, unworthy dares
+ Are not enought to part our powers.
+""" {
+        citation source="Chapman."
+      }
+      
+      example sentence="""
+Sextus Pompeius
+ Hath given the dare to Cæsar.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Daring" {
-    definition "To have courage for; to attempt courageously; to venture to do or to undertake. What high concentration of steady feeling makes men dare every thing and do anything? --Bagehot. To wrest it from barbarism, to dare its solitudes. --The Century"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lurk; to lie hid." {
+    }
   }
-
-  phrase key="To dare larks" {
-    definition "to catch them by producing terror through to use of mirrors, scarlet cloth, a hawk, etc., so that they lie still till a net is thrown over them. --Nares"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To terrify; to daunt." {
+      
+      example sentence="""
+For I have done those follies, those mad mischiefs,
+ Would dare a woman.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
   }
-
-  phrase key="Leuciscus vulgaris" {
-    definition "); -- called also . Note: In America the name is given to several related fishes of the genera , , etc. The black-nosed dace is the horned dace is . For red dace, see"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small fish; the dace." {
+    }
   }
-
 }

@@ -1,33 +1,26 @@
 dictionary-entry headword="Glue" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Glue , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Glued"
+  
+  etymology "[F. glu, L. glus, akin to gluten, from gluere to draw together. Cf. Gluten.]"
+  pronunciation respelling="(glū)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A hard brittle brownish gelatin, obtained by boiling to a jelly the skins, hoofs, etc., of animals. When gently heated with water, it becomes viscid and tenaceous, and is used as a cement for uniting substances. The name is also given to other adhesive or viscous substances." {
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Gluing" {
-    definition "] To join with glue or a viscous substance; to cause to stick or hold fast, as if with glue; to fix or fasten. This cold, congealed blood That glues my lips, and will not let me speak. --Shak. Glue \\Glue\\, n. [F. glu, L. glus, akin to gluten, from gluere to draw together. Cf. .] A hard brittle brownish gelatin, obtained by boiling to a jelly the skins, hoofs, etc., of animals. When gently heated with water, it becomes viscid and tenaceous, and is used as a cement for uniting substances. The name is also given to other adhesive or viscous substances"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To join with glue or a viscous substance; to cause to stick or hold fast, as if with glue; to fix or fasten." {
+      
+      example sentence="""
+This cold, congealed blood
+ That glues my lips, and will not let me speak.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Bee glue" {
-    definition "See under"
-  }
-
-  phrase key="Fish glue" {
-    definition "a strong kind of glue obtained from fish skins and bladders; isinglass"
-  }
-
-  phrase key="Glue plant" {
-    definition "a fucoid seaweed ()"
-  }
-
-  phrase key="Liquid glue" {
-    definition "a fluid preparation of glue and acetic acid oralcohol"
-  }
-
-  phrase key="Marine glue" {
-    definition "a solution of caoutchouc in naphtha, with shellac, used in shipbuilding"
-  }
-
 }

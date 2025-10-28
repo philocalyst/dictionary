@@ -1,23 +1,38 @@
 dictionary-entry headword="Choose" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To make a selection; to decide. They had only to choose between implicit obedience and open rebellion. --Prescott" {
+  
+  etymology "[OE. chesen, cheosen, AS. ceósan; akin to OS. kiosan, D. kiezen, G. kiesen, Icel. kjōsa, Goth. kiusan, L. gustare to taste, Gr. �, Skr. jush to enjoy. √46. Cf. Choice, 2d Gust.]"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To make choice of; to select; to take by way of preference from two or more objects offered; to elect; as, to choose the least of two evils." {
+      
+      example sentence="Choose me for a humble friend." {
+        citation source="Pope."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To do otherwise. --Pope" {
-      example "Can I choose but smile?"
+    
+    sense definition="To wish; to desire; to prefer." {
+      
+      example sentence="The landlady now returned to know if we did not choose a more genteel apartment." {
+        citation source="Goldsmith."
+      }
     }
-
   }
-
-  phrase key="Can not choose but" {
-    definition "To make choice of; to select; to take by way of preference from two or more objects offered; to elect; as, to choose the least of two evils. Choose me for a humble friend. --Pope"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a selection; to decide." {
+      
+      example sentence="They had only to choose between implicit obedience and open rebellion." {
+        citation source="Prescott."
+      }
+    }
+    
+    sense definition="To do otherwise." {
+      
+      example sentence="Thou canst not choose but know who I am." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To choose sides" {
-    definition "See under . Syn: Syn. - To select; prefer; elect; adopt; follow. Usage: To , , . To choose is the generic term, and denotes to take or fix upon by an act of the will, especially in accordance with a decision of the judgment. To prefer is to choose or favor one thing as compared with, and more desirable than, another, or more in accordance with one's tastes and feelings. To elect is to choose or select for some office, employment, use, privilege, etc., especially by the concurrent vote or voice of a sufficient number of electors. To choose a profession; to prefer private life to a public one; to elect members of Congress"
-  }
-
 }

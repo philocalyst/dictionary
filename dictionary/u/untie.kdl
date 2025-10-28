@@ -1,24 +1,50 @@
 dictionary-entry headword="Untie" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un*tie\"" region="General American"
-
-  etymology "AS. unt?gan. See 1st {Un-}, and {Tie}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="To loosen, as something interlaced or knotted; to disengage the parts of; as, to untie a knot. Sacharissa's captive fain Would untie his iron chain. --Waller. Her snakes untied, sulphurous waters drink. --Pope" {
+  
+  etymology "[AS. untȳgan. See 1st Un-, and Tie, transitive verb]"
+  pronunciation respelling="Un-tie′" language="en" script="Latn"
+  pronunciation respelling="Un-tie′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To loosen, as something interlaced or knotted; to disengage the parts of; as, to untie a knot." {
+      
+      example sentence="""
+Sacharissa’s captive fain
+ Would untie his iron chain.
+""" {
+        citation source="Waller."
+      }
+      
+      example sentence="Her snakes untied, sulphurous waters drink." {
+        citation source="Pope."
+      }
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To free from fastening or from restraint; to let loose; to unbind. Though you untie the winds, and let them fight Against the churches. --Shak. All the evils of an untied tongue we put upon the accounts of drunkenness. --Jer. Taylor" {
+    
+    sense definition="To free from fastening or from restraint; to let loose; to unbind." {
+      
+      example sentence="""
+Though you untie the winds, and let them fight
+ Against the churches.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="All the evils of an untied tongue we put upon the accounts of drunkenness." {
+        citation source="Jer. Taylor."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To resolve; to unfold; to clear. They quicken sloth, perplexities untie. --Denham. Untie \\Un*tie\"\\, v. i. To become untied or loosed" {
+    
+    sense definition="To resolve; to unfold; to clear." {
+      
+      example sentence="They quicken sloth, perplexities untie." {
+        citation source="Denham."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become untied or loosed." {
+    }
+  }
 }

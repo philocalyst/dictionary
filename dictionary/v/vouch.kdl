@@ -1,19 +1,68 @@
 dictionary-entry headword="Vouch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Vouch , n. Warrant; attestation. The vouch of very malice itself. --Shak. Vouch \\Vouch\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Vouched"
+  
+  etymology "[OE. vouchen, OF. vochier to call, fr. L. vocare to call, fr. vox, vocis, voice. See Voice, and cf. Avouch.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To call; to summon." {
+      
+      example sentence="[They] vouch (as I might say) to their aid the authority of the writers." {
+        citation source="Sir T. Elyot."
+      }
     }
-
+    
+    sense definition="To call upon to witness; to obtest." {
+      
+      example sentence="Vouch the silent stars and conscious moon." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To warrant; to maintain by affirmations; to attest; to affirm; to avouch." {
+      
+      example sentence="They made him ashamed to vouch the truth of the relation, and afterwards to credit it." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="To back; to support; to confirm; to establish." {
+      
+      example sentence="""
+Me damp horror chilled
+ At such bold words vouched with a deed so bold.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To call into court to warrant and defend, or to make good a warranty of title." {
+      
+      example sentence="He vouches the tenant in tail, who vouches over the common vouchee." {
+        citation source="Blackstone."
+      }
+    }
   }
-
-  phrase key="Vouching" {
-    definition "] [OE. vouchen, OF. vochier to call, fr. L. vocare to call, fr. vox, vocis, voice. See , and cf"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bear witness; to give testimony or full attestation." {
+      
+      example sentence="He will not believe her until the elector of Hanover shall vouch for the truth of what she has . . . affirmed." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To assert; to aver; to declare." {
+    }
   }
-
-  phrase key="Avouch" {
-    definition "To call; to summon. [They] vouch (as I might say) to their aid the authority of the writers. --Sir T. Elyot"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Warrant; attestation." {
+      
+      example sentence="The vouch of very malice itself." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

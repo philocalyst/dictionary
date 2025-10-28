@@ -1,45 +1,115 @@
 dictionary-entry headword="Change" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Change , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Changed"
+  
+  etymology "[F. changer, fr. LL. cambiare, to exchange, barter, L. cambire. Cf. Cambial.]"
+  pronunciation respelling="(chānj)" language="en" script="Latn"
+  pronunciation respelling="(chānjd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To alter; to make different; to cause to pass from one state to another; as, to change the position, character, or appearance of a thing; to change the countenance." {
+      
+      example sentence="Therefore will I change their glory into shame." {
+        citation source="Hosea. iv. 7."
+      }
     }
-
+    
+    sense definition="To alter by substituting something else for, or by giving up for something else; as, to change the clothes; to change one’s occupation; to change one's intention." {
+      
+      example sentence="""
+They that do change old love for new,
+ Pray gods, they change for worse!
+""" {
+        citation source="Peele."
+      }
+    }
+    
+    sense definition="To give and take reciprocally; to exchange; – followed by with; as, to change place, or hats, or money, with another." {
+      
+      example sentence="Look upon those thousands with whom thou wouldst not, for any interest, change thy fortune and condition." {
+        citation source="Jer. Taylor."
+      }
+    }
+    
+    sense definition="Specifically: To give, or receive, smaller denominations of money (technically called change) for; as, to change a gold coin or a bank bill." {
+      
+      example sentence="He pulled out a thirty-pound note and bid me change it." {
+        citation source="Goldsmith."
+      }
+      
+      label type="domain" value="Man."
+    }
   }
-
-  phrase key="Changing" {
-    definition "To alter; to make different; to cause to pass from one state to another; as, to change the position, character, or appearance of a thing; to change the countenance. Therefore will I change their glory into shame. --Hosea. iv"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be altered; to undergo variation; as, men sometimes change for the better." {
+      
+      example sentence="For I am Lord, I change not." {
+        citation source="Mal. iii. 6."
+      }
+    }
+    
+    sense definition="To pass from one phase to another; as, the moon changes to-morrow night." {
+    }
   }
-
-  phrase key="To change a horse, or To change hand" {
-    definition "to turn or bear the horse's head from one hand to the other, from the left to right, or from the right to the left"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Any variation or alteration; a passing from one state or form to another; as, a change of countenance; a change of habits or principles." {
+      
+      example sentence="Apprehensions of a change of dynasty." {
+        citation source="Hallam."
+      }
+      
+      example sentence="All the days of my appointed time will I wait, till my change come." {
+        citation source="Job xiv. 14."
+      }
+    }
+    
+    sense definition="A succession or substitution of one thing in the place of another; a difference; novelty; variety; as, a change of seasons." {
+      
+      example sentence="Our fathers did for change to France repair." {
+        citation source="Dryden."
+      }
+      
+      example sentence="The ringing grooves of change." {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="A passing from one phase to another; as, a change of the moon." {
+    }
+    
+    sense definition="Alteration in the order of a series; permutation." {
+    }
+    
+    sense definition="That which makes a variety, or may be substituted for another." {
+      
+      example sentence="Thirty change (R.V. changes) of garments." {
+        citation source="Judg. xiv. 12."
+      }
+    }
+    
+    sense definition="Small money; the money by means of which the larger coins and bank bills are made available in small dealings; hence, the balance returned when payment is tendered by a coin or note exceeding the sum due." {
+    }
+    
+    sense definition="A place where merchants and others meet to transact business; a building appropriated for mercantile transactions." {
+    }
+    
+    sense definition="A public house; an alehouse." {
+      
+      example sentence="They call an alehouse a change." {
+        citation source="Burt."
+      }
+    }
+    
+    sense definition="Any order in which a number of bells are struck, other than that of the diatonic scale." {
+      
+      example sentence="Four bells admit twenty-four changes in ringing." {
+        citation source="Holder."
+      }
+      
+      label type="domain" value="Mech."
+    }
   }
-
-  phrase key="To change hands" {
-    definition "to change owners"
-  }
-
-  phrase key="To change one's tune" {
-    definition "to become less confident or boastful"
-  }
-
-  phrase key="To change step" {
-    definition "To be altered; to undergo variation; as, men sometimes change for the better. For I am Lord, I change not. --Mal. iii. 6"
-  }
-
-  phrase key="Change of life" {
-    definition "the period in the life of a woman when menstruation and the capacity for conception cease, usually occurring between forty-five and fifty years of age"
-  }
-
-  phrase key="Change ringing" {
-    definition "the continual production, without repetition, of changes on bells, See def. 9. above"
-  }
-
-  phrase key="Change wheel" {
-    definition "one of a set of wheels of different sizes and number of teeth, that may be changed or substituted one for another in machinery, to produce a different but definite rate of angular velocity in an axis, as in cutting screws, gear, etc"
-  }
-
-  phrase key="To ring the changes on" {
-    definition "to present the same facts or arguments in variety of ways. Syn: Variety; variation; alteration; mutation; transition; vicissitude; innovation; novelty; transmutation; revolution; reverse"
-  }
-
 }

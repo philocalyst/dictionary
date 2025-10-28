@@ -1,42 +1,60 @@
 dictionary-entry headword="Appearance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ap*pear\"ance" region="General American"
-
-  etymology "F. apparence, L. apparentia, fr. apparere. See {Appear}."
-
+  
+  etymology "[F. apparence, L. apparentia, fr. apparere. See Appear.]"
+  pronunciation respelling="Ap-pear′ance" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of appearing or coming into sight; the act of becoming visible to the eye; as, his sudden appearance surprised me" {
+    
+    sense definition="The act of appearing or coming into sight; the act of becoming visible to the eye; as, his sudden appearance surprised me." {
     }
-
-    sense definition="Personal presence; exhibition of the person; look; aspect; mien. And now am come to see . . . It thy appearance answer loud report. --Milton" {
+    
+    sense definition="A thing seed; a phenomenon; a phase; an apparition; as, an appearance in the sky." {
     }
-
-    sense definition="Probability; likelihood. [Obs.] There is that which hath no appearance. --Bacon" {
+    
+    sense definition="Personal presence; exhibition of the person; look; aspect; mien." {
+      
+      example sentence="""
+And now am come to see . . . 
+ It thy appearance answer loud report.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Semblance, or apparent likeness; external show. pl. Outward signs, or circumstances, fitted to make a particular impression or to determine the judgment as to the character of a person or a thing, an act or a state; as, appearances are against him." {
+      
+      example sentence="There was upon the tabernacle, as it were, the appearance of fire." {
+        citation source="Num. ix. 15."
+      }
+      
+      example sentence="For man looketh on the outward appearance." {
+        citation source="1 Sam. xvi. 7."
+      }
+      
+      example sentence="Judge not according to the appearance." {
+        citation source="John. vii. 24."
+      }
+    }
+    
+    sense definition="The act of appearing in a particular place, or in society, a company, or any proceedings; a coming before the public in a particular character; as, a person makes his appearance as an historian, an artist, or an orator." {
+      
+      example sentence="""
+Will he now retire,
+ After appearance, and again prolong
+ Our expectation?
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Probability; likelihood." {
+      
+      example sentence="There is that which hath no appearance." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="The coming into court of either of the parties; the being present in court; the coming into court of a party summoned in an action, either by himself or by his attorney, expressed by a formal entry by the proper officer to that effect; the act or proceeding by which a party proceeded against places himself before the court, and submits to its jurisdiction." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A thing seed; a phenomenon; a phase; an apparition; as, an appearance in the sky" {
-    }
-
-    sense definition="Semblance, or apparent likeness; external show. pl. Outward signs, or circumstances, fitted to make a particular impression or to determine the judgment as to the character of a person or a thing, an act or a state; as, appearances are against him. There was upon the tabernacle, as it were, the appearance of fire. --Num. ix. 15. For man looketh on the outward appearance. --1 Sam. xvi. 7. Judge not according to the appearance. --John. vii" {
-    }
-
-    sense definition="5. The act of appearing in a particular place, or in society, a company, or any proceedings; a coming before the public in a particular character; as, a person makes his appearance as an historian, an artist, or an orator. Will he now retire, After appearance, and again prolong Our expectation? --Milton" {
-    }
-
-    sense definition="The coming into court of either of the parties; the being present in court; the coming into court of a party summoned in an action, either by himself or by his attorney, expressed by a formal entry by the proper officer to that effect; the act or proceeding by which a party proceeded against places himself before the court, and submits to its jurisdiction. --Burrill. --Bouvier. --Daniell" {
-      label type="domain" value="Law"
-    }
-
-  }
-
-  phrase key="To put in an appearance" {
-    definition "to be present; to appear in person"
-  }
-
-  phrase key="To save appearances" {
-    definition "to preserve a fair outward show. Syn: Coming; arrival; presence; semblance; pretense; air; look; manner; mien; figure; aspect"
-  }
-
 }

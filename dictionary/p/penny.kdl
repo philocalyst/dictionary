@@ -1,52 +1,49 @@
 dictionary-entry headword="Penny" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pen\"ny" region="General American"
-
-  etymology "Perh. a corruption of pun, for pound."
-
-  part-of-speech pos="noun" {
-    sense definition="An English coin, formerly of copper, now of bronze, the twelfth part of an English shilling in account value, and equal to four farthings, or about two cents; -- usually indicated by the abbreviation d. (the initial of denarius). Note: --R. S. Poole. The ancient silver penny was worth about three pence sterling (see ). The old Scotch penny was only one twelfth the value of the English coin. In the United States the word penny is popularly used for cent" {
-      example "The chief Anglo-Saxon coin, and for a long period the only one, corresponded to the denarius of the Continent . . . [and was] called penny, denarius, or denier."
-      cross-reference type="related term" target="Pennyweight"
-    }
-
-    sense definition="Money, in general; as, to turn an honest penny. What penny hath Rome borne, What men provided, what munition sent? --Shak" {
-    }
-
-    sense definition="See" {
-      label type="domain" value="Script"
-      cross-reference type="related term" target="Denarius"
-    }
-
-  }
-
+  
+  etymology "[Perh. a corruption of pun, for pound.]"
+  pronunciation respelling="(pĕn′ny̆)" language="en" script="Latn"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="(pĕns)" language="en" script="Latn"
+  pronunciation respelling="Pen′ny " language="en" script="Latn"
+  pronunciation respelling="Pen′ny" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Any small sum or coin; a groat; a stiver. --Shak" {
+    
+    sense definition="Denoting the weight in pounds for one thousand; – used in combination, with respect to nails; as, tenpenny nails, nails of which one thousand weight ten pounds." {
     }
-
   }
-
-  phrase key="Penny cress" {
-    definition "an annual herb of the Mustard family, having round, flat pods like silver pennies (). --Dr. Prior"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A former English coin, originally of copper, then of bronze, the twelfth part of an English shilling in account value, and equal to four farthings, or about two cents; – usually indicated by the abbreviation d. (the initial of denarius)." {
+    }
+    
+    sense definition="Any small sum or coin; a groat; a stiver." {
+    }
+    
+    sense definition="Money, in general; as, to turn an honest penny." {
+      
+      example sentence="""
+What penny hath Rome borne,
+ What men provided, what munition sent?
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="See Denarius." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Penny dog" {
-    definition "a kind of shark found on the South coast of Britain: the tope"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Worth or costing one penny; as, penny candy." {
+    }
   }
-
-  phrase key="Penny father" {
-    definition "a penurious person; a niggard. --Robinson (More's Utopia)"
-  }
-
-  phrase key="Penny grass" {
-    definition "pennyroyal"
-  }
-
-  phrase key="Penny post" {
-    definition "a post carrying a letter for a penny; also, a mail carrier"
-  }
-
-  phrase key="Penny wise" {
-    definition "wise or prudent only in small matters; saving small sums while losing larger; -- used chiefly in the phrase, penny wise and pound foolish. Penny \\Pen\"ny\\, a. Worth or costing one penny"
-  }
-
 }

@@ -1,31 +1,71 @@
 dictionary-entry headword="Blade" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. blade, blad, AS. blæd leaf; akin to OS., D., Dan., & Sw. blad, Icel. blað, OHG. blat, G. blatt, and perh. to L. folium, Gr. φύλλον. The root is prob. the same as that of AS. blōwan, E. blow, to blossom. See Blow to blossom, and cf. Foil leaf of metal.]"
+  pronunciation respelling="(blād)" language="en" script="Latn"
+  pronunciation respelling="(blād)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Properly, the leaf, or flat part of the leaf, of any plant, especially of gramineous plants. The term is sometimes applied to the spire of grasses. The crimson dulse . . . with its waving blade. --Percival. First the blade, then ear, after that the full corn in the ear. --Mark iv. 28" {
+    
+    sense definition="Properly, the leaf, or flat part of the leaf, of any plant, especially of gramineous plants. The term is sometimes applied to the spire of grasses." {
+      
+      example sentence="The crimson dulse . . . with its waving blade." {
+        citation source="Percival."
+      }
+      
+      example sentence="First the blade, then ear, after that the full corn in the ear." {
+        citation source="Mark iv. 28."
+      }
     }
-
-    sense definition="The scapula or shoulder blade" {
+    
+    sense definition="The cutting part of an instrument; as, the blade of a knife or a sword." {
     }
-
-    sense definition="pl. The four large shell plates on the sides, and the five large ones of the middle, of the carapace of the sea turtle, which yield the best tortoise shell. --De Colange" {
-      label type="domain" value="Com"
+    
+    sense definition="The broad part of an oar; also, one of the projecting arms of a screw propeller." {
     }
-
+    
+    sense definition="The scapula or shoulder blade." {
+    }
+    
+    sense definition="The principal rafters of a roof." {
+    }
+    
+    sense definition="The four large shell plates on the sides, and the five large ones of the middle, of the carapace of the sea turtle, which yield the best tortoise shell." {
+    }
+    
+    sense definition="A sharp-witted, dashing, wild, or reckless, fellow; – a word of somewhat indefinite meaning." {
+      
+      example sentence="""
+He saw a turnkey in a trice
+ Fetter a troublesome blade.
+""" {
+        citation source="Coleridge."
+      }
+    }
+    
+    sense definition="The flat part of the tongue immediately behind the tip, or point." {
+      
+      example sentence="“Lower blade” implies, of course, the lower instead of the upper surface of the tongue." {
+        citation source="H. Sweet."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The cutting part of an instrument; as, the blade of a knife or a sword" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To furnish with a blade." {
     }
-
-    sense definition="The broad part of an oar; also, one of the projecting arms of a screw propeller" {
-    }
-
-    sense definition="pl. The principal rafters of a roof. --Weale" {
-      label type="domain" value="Arch"
-    }
-
-    sense definition="A sharp-witted, dashing, wild, or reckless, fellow; -- a word of somewhat indefinite meaning. He saw a turnkey in a trice Fetter a troublesome blade. --Coleridge" {
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To put forth or have a blade." {
+      
+      example sentence="""
+As sweet a plant, as fair a flower, is faded
+ As ever in the Muses’ garden bladed.
+""" {
+        citation source="P. Fletcher."
+      }
+    }
+  }
 }

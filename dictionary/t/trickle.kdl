@@ -1,13 +1,36 @@
 dictionary-entry headword="Trickle" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tric\"kle" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Trickle , n. The act or state of trickling; also, that which trickles; a small stream; drip. Streams that . . . are short and rapid torrents after a storm, but at other times dwindle to feeble trickles of mud. --James Bryce. Trickle \\Tric\"kle\\ (trk\"k'l), v. i. [imp. & p. p. (tr[i^]k\"k'ld); p. pr. & vb. n. (tr[i^]k\"kl[i^]ng).] [OE. triklen, probably for striklen, freq. of striken to flow, AS. str[imac]can. See , v. t.] To flow in a small, gentle stream; to run in drops. His salt tears trickled down as rain. --Chaucer. Fast beside there trickled softly down A gentle stream. --Spenser" {
-      cross-reference type="related term" target="Trickled"
-      cross-reference type="related term" target="Trickling"
-      cross-reference type="related term" target="Strike"
+  
+  etymology "[OE. triklen, probably for striklen, freq. of striken to flow, AS. strīcan. See Strike, transitive verb]"
+  pronunciation respelling="(trĭk′k’l)" language="en" script="Latn"
+  pronunciation respelling="(trĭk′k’ld)" language="en" script="Latn"
+  pronunciation respelling="(trĭk′klĭng)" language="en" script="Latn"
+  pronunciation respelling="Tric′kle " language="en" script="Latn"
+  pronunciation respelling="Tric′kle" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To flow in a small, gentle stream; to run in drops." {
+      
+      example sentence="His salt tears trickled down as rain." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+Fast beside there trickled softly down
+ A gentle stream.
+""" {
+        citation source="Spenser."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act or state of trickling; also, that which trickles; a small stream; drip." {
+      
+      example sentence="Streams that . . . are short and rapid torrents after a storm, but at other times dwindle to feeble trickles of mud." {
+        citation source="James Bryce."
+      }
+    }
+  }
 }

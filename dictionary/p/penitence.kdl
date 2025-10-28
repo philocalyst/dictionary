@@ -1,15 +1,18 @@
 dictionary-entry headword="Penitence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pen\"i*tence" region="General American"
-
-  etymology "F. p['e"
-
+  
+  etymology "[F. pénitence, L. paenitentia. See Penitent, and cf. Penance.]"
+  pronunciation respelling="Pen′i-tence" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Penitence , n. nitence, L. paenitentia. See , and cf. .] The quality or condition of being penitent; the disposition of a penitent; sorrow for sins or faults; repentance; contrition. --Chaucer. Death is deferred, and penitenance has room To mitigate, if not reverse, the doom. --Dryden. Syn: Repentance; contrition; compunction" {
-      example "Penitence of his old guilt."
-      cross-reference type="related term" target="Penitent"
-      cross-reference type="related term" target="Penance"
+    
+    sense definition="The quality or condition of being penitent; the disposition of a penitent; sorrow for sins or faults; repentance; contrition." {
+      
+      example sentence="""
+Death is deferred, and penitenance has room
+ To mitigate, if not reverse, the doom.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
 }

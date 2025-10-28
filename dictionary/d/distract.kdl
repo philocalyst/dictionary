@@ -1,15 +1,49 @@
 dictionary-entry headword="Distract" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*tract\"" region="General American"
-
+  
+  etymology "[L. distractus, p. p. of distrahere to draw asunder; dis- + trahere to draw. See Trace, and cf. Distraught.]"
+  pronunciation respelling="Dis-tract′" language="en" script="Latn"
+  pronunciation respelling="Dis-tract′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Distract , a. [L. distractus, p. p. of distrahere to draw asunder; dis- + trahere to draw. See , and cf" {
-      cross-reference type="related term" target="Trace"
+    
+    sense definition="Separated; drawn asunder." {
     }
-
+    
+    sense definition="Insane; mad." {
+    }
   }
-
-  phrase key="Distraught" {
-    definition "Separated; drawn asunder"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To draw apart or away; to divide; to disjoin." {
+      
+      example sentence="A city . . . distracted from itself." {
+        citation source="Fuller."
+      }
+    }
+    
+    sense definition="To draw (the sight, mind, or attention) in different directions; to perplex; to confuse; as, to distract the eye; to distract the attention." {
+      
+      example sentence="Mixed metaphors . . . distract the imagination." {
+        citation source="Goldsmith."
+      }
+    }
+    
+    sense definition="To agitate by conflicting passions, or by a variety of motives or of cares; to confound; to harass." {
+      
+      example sentence="""
+Horror and doubt distract
+ His troubled thoughts.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To unsettle the reason of; to render insane; to craze; to madden; – most frequently used in the participle, distracted." {
+      
+      example sentence="A poor mad soul; . . . poverty hath distracted her." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

@@ -1,15 +1,40 @@
 dictionary-entry headword="Ambition" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Am*bi\"tion" region="General American"
-
-  etymology "F. ambition, L. ambitio a going around, especially of candidates for office is Rome, to solicit votes (hence, desire for office or honor? fr. ambire to go around. See {Ambient}, {Issue}."
-
-  part-of-speech pos="interjection" {
-    sense definition="The act of going about to solicit or obtain an office, or any other object of desire; canvassing. [Obs.] [I] used no ambition to commend my deeds. --Milton" {
+  
+  etymology "[F. ambition, L. ambitio a going around, especially of candidates for office is Rome, to solicit votes (hence, desire for office or honor), fr. ambire to go around. See Ambient, Issue.]"
+  pronunciation respelling="Am-bi′tion" language="en" script="Latn"
+  pronunciation respelling="Am-bi′tion" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of going about to solicit or obtain an office, or any other object of desire; canvassing." {
+      
+      example sentence="[I] used no ambition to commend my deeds." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="An eager, and sometimes an inordinate, desire for preferment, honor, superiority, power, or the attainment of something. Cromwell, I charge thee, fling a way ambition: By that sin fell the angels. --Shak. The pitiful ambition of possessing five or six thousand more acres. --Burke. Ambition \\Am*bi\"tion\\, v. t. [Cf. F. ambitionner.] To seek after ambitiously or eagerly; to covet. [R.] Pausanias, ambitioning the sovereignty of Greece, bargains with Xerxes for his daughter in marriage. --Trumbull" {
+    
+    sense definition="An eager, and sometimes an inordinate, desire for preferment, honor, superiority, power, or the attainment of something." {
+      
+      example sentence="""
+Cromwell, I charge thee, fling a way ambition:
+ By that sin fell the angels.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="The pitiful ambition of possessing five or six thousand more acres." {
+        citation source="Burke."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To seek after ambitiously or eagerly; to covet." {
+      
+      example sentence="Pausanias, ambitioning the sovereignty of Greece, bargains with Xerxes for his daughter in marriage." {
+        citation source="Trumbull."
+      }
+    }
+  }
 }

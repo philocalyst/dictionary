@@ -1,16 +1,62 @@
 dictionary-entry headword="Sooth" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Sooth (sth), a.; also adv. [Compar. (s[=oo]th\"[~e]r); superl. .] [OE. soth, AS. s[=o][eth], for san[eth]; akin to OS. s[=o][eth], OHG. sand, Icel. sannr, Sw. sann, Dan. sand, Skr. sat, sant, real, genuine, present, being; properly p. pr. from a root meaning, to be, Skr. as, L. esse; also akin to Goth. sunjis true, Gr. 'eteo`s, Skr. satya. [root]9. Cf" {
-      cross-reference type="related term" target="Soother"
-      cross-reference type="related term" target="Soothest"
-      cross-reference type="related term" target="Absent"
-      cross-reference type="related term" target="Essence"
+  
+  etymology "[OE. soth, AS. sōð, for sanð; akin to OS. sōð, OHG. sand, Icel. sannr, Sw. sann, Dan. sand, Skr. sat, sant, real, genuine, present, being; properly p. pr. from a root meaning, to be, Skr. as, L. esse; also akin to Goth. sunjis true, Gr. ἐτεός, Skr. satya. √9. Cf. Absent, Am, Essence, Is, Soothe, Sutee.]"
+  pronunciation respelling="(soo͞th)" language="en" script="Latn"
+  pronunciation respelling="(soo͞th′ẽr)" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="True; faithful; trustworthy." {
+      
+      example sentence="The sentence [meaning] of it sooth is, out of doubt." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="That shall I sooth (said he) to you declare." {
+        citation source="Spensser."
+      }
     }
-
+    
+    sense definition="Pleasing; delightful; sweet." {
+      
+      example sentence="The soothest shepherd that ever piped on plains." {
+        citation source="Milton."
+      }
+      
+      example sentence="With jellies soother than the creamy curd." {
+        citation source="Keats."
+      }
+    }
   }
-
-  phrase key="Is" {
-    definition "True; faithful; trustworthy. The sentence [meaning] of it sooth is, out of doubt. --Chaucer. That shall I sooth (said he) to you declare. --Spensser"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Truth; reality." {
+      
+      example sentence="The sooth it this, the cut fell to the knight." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="In sooth, I know not why I am so sad." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+In good sooth,
+ Its mystery is love, its meaninng youth.
+""" {
+        citation source="Longfellow."
+      }
+    }
+    
+    sense definition="Augury; prognostication." {
+      
+      example sentence="The soothe of birds by beating of their wings." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Blandishment; cajolery." {
+    }
   }
-
 }

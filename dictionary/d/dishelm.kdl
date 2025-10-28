@@ -1,12 +1,19 @@
-dictionary-entry headword="Dishelm" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*helm\"" region="General American"
-
-  etymology "Pref. dis- + helm helmet."
-
-  part-of-speech pos="verb" {
-    sense definition="Dishelm , v. t. To deprive of the helmet. [Poetic] Lying stark, Dishelmed and mute, and motionlessly pale. --Tennyson" {
+dictionary-entry headword="dishelm" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[Pref. dis- + helm helmet.]"
+  pronunciation respelling="(dĭs-hĕlm′)" language="en" script="Latn"
+  pronunciation respelling="dis-helm′ " language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To deprive of the helmet." {
+      
+      example sentence="""
+Lying stark,
+ Dishelmed and mute, and motionlessly pale.
+""" {
+        citation source="Tennyson."
+      }
     }
-
   }
-
 }

@@ -1,19 +1,29 @@
 dictionary-entry headword="Comic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"ic" region="General American"
-
-  etymology "L. comicus pertaining to comedy, Gr. ?: cf. F. comique. See {Comedy}."
-
-  part-of-speech pos="interjection" {
-    sense definition="Relating to comedy, as distinct from tragedy. I can not for the stage a drama lay, Tragic or comic, but thou writ'st the play. --B. Jonson" {
+  
+  etymology "[L. comicus pertaining to comedy, Gr. κωμικός: cf. F. comique. See Comedy.]"
+  pronunciation respelling="(kŏm′ĭk)" language="en" script="Latn"
+  pronunciation respelling="Com′ic " language="en" script="Latn"
+  pronunciation respelling="Com′ic" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Relating to comedy, as distinct from tragedy." {
+      
+      example sentence="""
+I can not for the stage a drama lay,
+ Tragic or comic, but thou writ’st the play.
+""" {
+        citation source="B. Jonson."
+      }
     }
-
+    
+    sense definition="Causing mirth; ludicrous." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Causing mirth; ludicrous. --Shak. Comic \\Com\"ic\\, n. A comedian. [Obs.] --Steele" {
-      example "Comic shows."
+    
+    sense definition="A comedian." {
     }
-
   }
-
 }

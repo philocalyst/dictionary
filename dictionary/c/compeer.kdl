@@ -1,15 +1,33 @@
 dictionary-entry headword="Compeer" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*peer\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Compeer , [OE. comper, through French fr. L. compar; com- + par equal. See an equal, and cf. 1st" {
-      cross-reference type="related term" target="Peer"
+  
+  etymology "[OE. comper, through French fr. L. compar; com- + par equal. See Peer an equal, and cf. 1st Compare.]"
+  pronunciation respelling="Com-peer′" language="en" script="Latn"
+  pronunciation respelling="Com-peer′" language="en" script="Latn"
+  
+  part-of-speech pos="unknown" {
+    
+    sense definition="An equal, as in rank, age, prowess, etc.; a companion; a comrade; a mate." {
+      
+      example sentence="And him thus answer’d soon his bold compeer." {
+        citation source="Milton."
+      }
+      
+      example sentence="His compeer in arms." {
+        citation source="Ford."
+      }
     }
-
   }
-
-  phrase key="Compare" {
-    definition "] An equal, as in rank, age, prowess, etc.; a companion; a comrade; a mate. And him thus answer'd soon his bold compeer. --Milton. His compeer in arms. --Ford. Compeer \\Com*peer\"\\, v. t. To be equal with; to match. In my rights, By me invested, he compeers the best. --Shak. Compeer \\Com*peer\"\\, Compeir \\Com*peir\"\\, v. i. See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To be equal with; to match." {
+      
+      example sentence="""
+In my rights,
+ By me invested, he compeers the best.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

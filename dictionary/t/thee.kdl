@@ -1,26 +1,29 @@
 dictionary-entry headword="Thee" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. ?e['o"
-
-  part-of-speech pos="verb" {
-    sense definition="Thee , v. i. n; akin to OS. th[=i]han, D. gedijen, G. gedeihen, OHG. gidihan, Goth. ?eihan, Lith. tekti to fall to the lot of. Cf. , a.] To thrive; to prosper. [Obs.] --Chaucer. Well mote thee, as well can wish your thought. --Spenser. Thee \\Thee\\, pron. [AS. [eth][=e], acc. & dat. of [eth][=u] thou. See .] The objective case of thou. See . Note: Thee is poetically used for thyself, as him for himself, etc. This sword hath ended him; so shall it thee, Unless thou yield thee as my prisoner. --Shak. Thou \\Thou\\, pron. [Sing.: nom. ; poss. or ; obj. . Pl.: nom. ; poss. or ; obj" {
-      example "He shall never thee."
-      cross-reference type="related term" target="Tight"
-      cross-reference type="related term" target="Thou"
-      cross-reference type="related term" target="Thou"
-      cross-reference type="related term" target="Thou"
-      cross-reference type="related term" target="Thy"
-      cross-reference type="related term" target="Thine"
-      cross-reference type="related term" target="Thee"
-      cross-reference type="related term" target="You"
-      cross-reference type="related term" target="Your"
-      cross-reference type="related term" target="Yours"
+  
+  etymology "[AS. þeón; akin to OS. thīhan, D. gedijen, G. gedeihen, OHG. gidihan, Goth. þeihan, Lith. tekti to fall to the lot of. Cf. Tight, adjective]"
+  pronunciation respelling="(thē)" language="en" script="Latn"
+  pronunciation respelling="(thē)" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To thrive; to prosper." {
+      
+      example sentence="Well mote thee, as well can wish your thought." {
+        citation source="Spenser."
+      }
     }
-
   }
-
-  phrase key="You" {
-    definition "] u, AS. [eth][=u], [eth]u; akin to OS. & OFries. thu, G., Dan. & Sw. du, Icel. [thorn][=u], Goth. [thorn]u, Russ. tui, Ir. & Gael. tu, W. ti, L. tu, Gr. sy`, Dor. ty`, Skr. tvam. [root]185. Cf. , , .] The second personal pronoun, in the singular number, denoting the person addressed; thyself; the pronoun which is used in addressing persons in the solemn or poetical style. Art thou he that should come? --Matt. xi. 3. Note: --Skeat. Note: Thou is now sometimes used by the Friends, or Quakers, in familiar discourse, though most of them corruptly say thee instead of thou"
-    example "In Old English, generally, thou is the language of a lord to a servant, of an equal to an equal, and expresses also companionship, love, permission, defiance, scorn, threatening: whilst ye is the language of a servant to a lord, and of compliment, and further expresses honor, submission, or entreaty."
+  
+  part-of-speech pos="pronoun" {
+    
+    sense definition="The objective case of thou. See Thou." {
+      
+      example sentence="""
+This sword hath ended him; so shall it thee,
+ Unless thou yield thee as my prisoner.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

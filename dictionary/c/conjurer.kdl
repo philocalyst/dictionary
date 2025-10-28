@@ -1,18 +1,30 @@
 dictionary-entry headword="Conjurer" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Con*jur\"er" region="General American"
-
-  etymology "Obs."
-
+  pronunciation respelling="Con-jur′er" language="en" script="Latn"
+  pronunciation respelling="Con′jur-er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One who practices magic arts; one who pretends to act by the aid super natural power; also, one who performs feats of legerdemain or sleight of hand. Dealing with witches and with conjurers. --Shak. From the account the loser brings, The conjurer knows who stole the things. --Prior" {
+    
+    sense definition="One who conjures; one who calls, entreats, or charges in a solemn manner." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="One who conjectures shrewdly or judges wisely; a man of sagacity. --Addison" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who practices magic arts; one who pretends to act by the aid super natural power; also, one who performs feats of legerdemain or sleight of hand." {
+      
+      example sentence="Dealing with witches and with conjurers." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+From the account the loser brings,
+ The conjurer knows who stole the things.
+""" {
+        citation source="Prior."
+      }
     }
-
+    
+    sense definition="One who conjectures shrewdly or judges wisely; a man of sagacity." {
+    }
   }
-
 }

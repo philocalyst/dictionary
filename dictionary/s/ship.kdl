@@ -1,39 +1,78 @@
 dictionary-entry headword="Ship" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. scipe."
-
+  
+  etymology "[AS. scipe.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Ship , n. Pay; reward. [Obs.] In withholding or abridging of the ship or the hire or the wages of servants. --Chaucer. Ship \\Ship\\, n. [OE. ship, schip, AS. scip; akin to OFries. skip, OS. scip, D. schip, G. schiff, OHG. scif, Dan. skib, Sw. skeep, Icel. & Goth. skip; of unknown origin. Cf" {
+    
+    sense definition="Pay; reward." {
+      
+      example sentence="In withholding or abridging of the ship or the hire or the wages of servants." {
+        citation source="Chaucer."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A small pack or package; a little bundle or parcel; as, a packet of letters. --Shak" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any large seagoing vessel." {
+      
+      example sentence="""
+Like a stately ship . . . 
+ With all her bravery on, and tackle trim,
+ Sails filled, and streamers waving.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Thou, too, sail on, O Ship of State!" {
+        citation source="Longfellow."
+      }
     }
-
-    sense definition="Originally, a vessel employed by government to convey dispatches or mails; hence, a vessel employed in conveying dispatches, mails, passengers, and goods, and having fixed days of sailing; a mail boat" {
+    
+    sense definition="Specifically, a vessel furnished with a bowsprit and three masts (a mainmast, a foremast, and a mizzenmast), each of which is composed of a lower mast, a topmast, and a topgallant mast, and square-rigged on all masts." {
     }
-
+    
+    sense definition="A dish or utensil (originally fashioned like the hull of a ship) used to hold incense." {
+      
+      label type="domain" value="Med."
+      
+      label type="domain" value="Eng. Hist."
+      
+      label type="domain" value="Mar. Law"
+    }
   }
-
-  phrase key="Equip" {
-    definition "Any large seagoing vessel. Like a stately ship . . . With all her bravery on, and tackle trim, Sails filled, and streamers waving. --Milton. Thou, too, sail on, O Ship of State! --Longfellow"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put on board of a ship, or vessel of any kind, for transportation; to send by water." {
+      
+      example sentence="The timber was . . . shipped in the bay of Attalia, from whence it was by sea transported to Pelusium." {
+        citation source="Knolles."
+      }
+    }
+    
+    sense definition="By extension, in commercial usage, to commit to any conveyance for transportation to a distance; as, to ship freight by railroad." {
+    }
+    
+    sense definition="Hence, to send away; to get rid of." {
+    }
+    
+    sense definition="To engage or secure for service on board of a ship; as, to ship seamen." {
+    }
+    
+    sense definition="To receive on board ship; as, to ship a sea." {
+    }
+    
+    sense definition="To put in its place; as, to ship the tiller or rudder." {
+    }
   }
-
-  phrase key="Shipping" {
-    definition "To put on board of a ship, or vessel of any kind, for transportation; to send by water. The timber was . . . shipped in the bay of Attalia, from whence it was by sea transported to Pelusium. --Knolles"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To engage to serve on board of a vessel; as, to ship on a man-of-war." {
+    }
+    
+    sense definition="To embark on a ship." {
+    }
   }
-
-  phrase key="Packet boat" {
-    definition "or . See , n., 2"
-  }
-
-  phrase key="Packet day" {
-    definition "the day for mailing letters to go by packet; or the sailing day"
-  }
-
-  phrase key="Packet note" {
-    definition "or . See under"
-  }
-
 }

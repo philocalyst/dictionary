@@ -1,24 +1,43 @@
 dictionary-entry headword="Career" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ca*reer\"" region="General American"
-
-  etymology "F. carri[`e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A race course: the ground run over. To go back again the same career. --Sir P. Sidney" {
+  
+  etymology "[F. carrière race course, high road, street, fr. L. carrus wagon. See Car.]"
+  pronunciation respelling="Ca-reer′" language="en" script="Latn"
+  pronunciation respelling="Ca-reer′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A race course: the ground run over." {
+      
+      example sentence="To go back again the same career." {
+        citation source="Sir P. Sidney."
+      }
     }
-
-    sense definition="A running; full speed; a rapid course. When a horse is running in his full career. --Wilkins" {
+    
+    sense definition="A running; full speed; a rapid course." {
+      
+      example sentence="When a horse is running in his full career." {
+        citation source="Wilkins."
+      }
     }
-
-    sense definition="General course of action or conduct in life, or in a particular part or calling in life, or in some special undertaking; usually applied to course or conduct which is of a public character; as, Washington's career as a soldier. An impartial view of his whole career. --Macaulay" {
+    
+    sense definition="General course of action or conduct in life, or in a particular part or calling in life, or in some special undertaking; usually applied to course or conduct which is of a public character; as, Washington’s career as a soldier." {
+      
+      example sentence="An impartial view of his whole career." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="The flight of a hawk. Career \\Ca*reer\"\\, v. i. [imp. & p. p. 3; p. pr. & vb. n. ] To move or run rapidly. areering gayly over the curling waves. --W. Irving" {
-      label type="domain" value="Falconry"
-      cross-reference type="related term" target="Careered"
-      cross-reference type="related term" target="Careering"
+    
+    sense definition="The flight of a hawk." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move or run rapidly." {
+      
+      example sentence="Careering gayly over the curling waves." {
+        citation source="W. Irving."
+      }
+    }
+  }
 }

@@ -1,20 +1,35 @@
 dictionary-entry headword="Listen" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Lis\"ten" region="General American"
-
-  etymology "imp. & p. p. {Listened}; p. pr. & vb. n. {Listening}."
-
-  part-of-speech pos="verb" {
-    sense definition="Listen , v. i. [OE. listnen, listen, lustnen, lusten, AS. hlystan; akin to hlyst hearing, OS. hlust, Icel. hlusta to listen, hlust ear, AS. hlosnian to wait in suspense, OHG. hlos[=e]n to listen, Gr. ?, and E. loud. [root]41. See" {
+  
+  etymology "[OE. listnen, listen, lustnen, lusten, AS. hlystan; akin to hlyst hearing, OS. hlust, Icel. hlusta to listen, hlust ear, AS. hlosnian to wait in suspense, OHG. hlosēn to listen, Gr. κλύειν, and E. loud. √41. See Loud, and cf. List to listen.]"
+  pronunciation respelling="(lĭs′’n)" language="en" script="Latn"
+  pronunciation respelling="(lĭs′’nd)" language="en" script="Latn"
+  pronunciation respelling="Lis′ten " language="en" script="Latn"
+  pronunciation respelling="Lis′ten" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give close attention with the purpose of hearing; to give ear; to hearken; to attend." {
+      
+      example sentence="When we have occasion to listen, and give a more particular attention to some sound, the tympanum is drawn to a more than ordinary tension." {
+        citation source="Holder."
+      }
     }
-
+    
+    sense definition="To give heed; to yield to advice; to follow admonition; to obey." {
+      
+      example sentence="Listen to me, and by me be ruled." {
+        citation source="Tennyson."
+      }
+      
+      example sentence="Soldiers note forts, armories, and magazines; scholars listen after libraries, disputations, and professors." {
+        citation source="Fuller."
+      }
+    }
   }
-
-  phrase key="Loud" {
-    definition "To give close attention with the purpose of hearing; to give ear; to hearken; to attend. When we have occasion to listen, and give a more particular attention to same sound, the tympanum is drawn to a more than ordinary tension. --Holder"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To attend to." {
+    }
   }
-
-  phrase key="To listen after" {
-    definition "to take an interest in. Soldiers note forts, armories, and magazines; scholars listen after libraries, disputations, and professors. --Fuller. Syn: To attend; hearken. See . Listen \\Lis\"ten\\, v. t. To attend to. [Obs.] --Shak"
-  }
-
 }

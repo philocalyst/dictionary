@@ -1,18 +1,34 @@
 dictionary-entry headword="Ravish" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rav\"ish" region="General American"
-
-  etymology "imp. & p. p. {Ravished}; p. pr. & vb. n. {Ravishing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Ravish , v. t. [OE. ravissen, F. ravir, fr. L. rapere to snatch or tear away, to ravish. See , , and" {
-      cross-reference type="related term" target="Rapacious"
-      cross-reference type="related term" target="Rapid"
+  
+  etymology "[OE. ravissen, F. ravir, fr. L. rapere to snatch or tear away, to ravish. See Rapacious, Rapid, and -ish.]"
+  pronunciation respelling="(răv′ĭsh)" language="en" script="Latn"
+  pronunciation respelling="(-ĭsht)" language="en" script="Latn"
+  pronunciation respelling="Rav′ish " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To seize and carry away by violence; to snatch by force." {
+      
+      example sentence="""
+These hairs which thou dost ravish from my chin
+ Will quicken, and accuse thee.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="This hand shall ravish thy pretended right." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To transport with joy or delight; to delight to ecstasy." {
+      
+      example sentence="Thou hast ravished my heart." {
+        citation source="Cant. iv. 9."
+      }
+    }
+    
+    sense definition="To have carnal knowledge of (a woman) by force, and against her consent; to rape." {
+    }
   }
-
-  phrase key="-ish" {
-    definition "To seize and carry away by violence; to snatch by force. These hairs which thou dost ravish from my chin Will quicken, and accuse thee. --Shak. This hand shall ravish thy pretended right. --Dryden"
-  }
-
 }

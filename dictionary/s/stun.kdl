@@ -1,13 +1,37 @@
 dictionary-entry headword="Stun" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Stun , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Stunned"
+  
+  etymology "[OE. stonien, stownien; either fr. AS. stunian to resound (cf. D. stenen to groan, G. stöhnen, Icel. stynja, Gr. �, Skr. stan to thunder, and E. thunder), or from the same source as E. astonish. √168.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make senseless or dizzy by violence; to render senseless by a blow, as on the head." {
+      
+      example sentence="""
+One hung a poleax at his saddlebow,
+ And one a heavy mace to stun the foe.
+""" {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To dull or deaden the sensibility of; to overcome; especially, to overpower one’s sense of hearing." {
+      
+      example sentence="And stunned him with the music of the spheres." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To astonish; to overpower; to bewilder." {
+      
+      example sentence="William was quite stunned at my discourse." {
+        citation source="De Foe."
+      }
+    }
   }
-
-  phrase key="Stunning" {
-    definition "To make senseless or dizzy by violence; to render senseless by a blow, as on the head. One hung a poleax at his saddlebow, And one a heavy mace to stun the foe. --Dryden"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The condition of being stunned." {
+    }
   }
-
 }

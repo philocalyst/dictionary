@@ -1,25 +1,29 @@
 dictionary-entry headword="Fusion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fu\"sion" region="General American"
-
-  etymology "L. fusio, fr. fundere, fusum to pour, melt: cf. F. fusion. See {Fuse}, v. t., aud cf, {Foison}."
-
-  part-of-speech pos="noun" {
-    sense definition="The act or operation of melting or rendering fluid by heat; the act of melting together; as, the fusion of metals" {
+  
+  etymology "[L. fusio, fr. fundere, fusum to pour, melt: cf. F. fusion. See Fuse, transitive verb, aud cf, Foison.]"
+  pronunciation respelling="Fu′sion" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The act or operation of melting or rendering fluid by heat; the act of melting together; as, the fusion of metals." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The state of being melted or dissolved by heat; a state of fluidity or flowing in consequence of heat; as, metals in fusion" {
+    
+    sense definition="The state of being melted or dissolved by heat; a state of fluidity or flowing in consequence of heat; as, metals in fusion." {
     }
-
-    sense definition="The union or blending together of things, as, melted together. The universal fusion of races, languages, and customs . . . had produced a corresponding fusion of creeds. --C. Kingsley" {
+    
+    sense definition="The union or blending together of things, as, melted together." {
+      
+      example sentence="""
+The universal fusion of races, languages, and customs . . . 
+ had produced a corresponding fusion of creeds.
+""" {
+        citation source="C. Kingsley."
+      }
+      
+      label type="domain" value="Chem."
     }
-
+    
+    sense definition="The union, or binding together, of adjacent parts or tissues." {
+    }
   }
-
-  phrase key="Watery fusion" {
-    definition "The union, or binding together, of adjacent parts or tissues"
-  }
-
 }

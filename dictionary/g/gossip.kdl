@@ -1,35 +1,56 @@
 dictionary-entry headword="Gossip" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gos\"sip" region="General American"
-
-  etymology "OE. gossib, godsib, a relation or sponsor in baptism, a relation by a religious obligation, AS. godsibb, fr. god + sib alliance, relation; akin to G. sippe, Goth. sibja, and also to Skr. sabh[=a"
-
-  part-of-speech pos="adjective" {
-    sense definition="A sponsor; a godfather or a godmother. Should a great lady that was invited to be a gossip, in her place send her kitchen maid, 't would be ill taken. --Selden" {
-    }
-
-    sense definition="A friend or comrade; a companion; a familiar and customary acquaintance. [Obs.] My noble gossips, ye have been too prodigal. --Shak" {
-    }
-
-    sense definition="The tattle of a gossip; groundless rumor. Bubbles o'er like a city with gossip, scandal, and spite. --Tennyson. Gossip \\Gos\"sip\\, v. t. To stand sponsor to. [Obs.] --Shak. Gossip \\Gos\"sip\\, v. i. [imp. & p. p. ; p. pr. & vb. n. .]" {
-      cross-reference type="related term" target="Gossiped"
-      cross-reference type="related term" target="Gossiping"
-    }
-
-  }
-
+  
+  etymology "[OE. gossib, godsib, a relation or sponsor in baptism, a relation by a religious obligation, AS. godsibb, fr. god + sib alliance, relation; akin to G. sippe, Goth. sibja, and also to Skr. sabhā assembly.]"
+  pronunciation respelling="Gos′sip" language="en" script="Latn"
+  pronunciation respelling="Gos′sip" language="en" script="Latn"
+  pronunciation respelling="Gos′sip" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One who runs house to house, tattling and telling news; an idle tattler. The common chat of gossips when they meet. --Dryden" {
+    
+    sense definition="A sponsor; a godfather or a godmother." {
+      
+      example sentence="Should a great lady that was invited to be a gossip, in her place send her kitchen maid, ’t would be ill taken." {
+        citation source="Selden."
+      }
     }
-
-    sense definition="To make merry. [Obs.] --Shak" {
+    
+    sense definition="A friend or comrade; a companion; a familiar and customary acquaintance." {
+      
+      example sentence="My noble gossips, ye have been too prodigal." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To prate; to chat; to talk much. --Shak" {
+    
+    sense definition="One who runs house to house, tattling and telling news; an idle tattler." {
+      
+      example sentence="The common chat of gossips when they meet." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To run about and tattle; to tell idle tales" {
+    
+    sense definition="The tattle of a gossip; groundless rumor." {
+      
+      example sentence="Bubbles o'er like a city with gossip, scandal, and spite." {
+        citation source="Tennyson."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To stand sponsor to." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make merry." {
+    }
+    
+    sense definition="To prate; to chat; to talk much." {
+    }
+    
+    sense definition="To run about and tattle; to tell idle tales." {
+    }
+  }
 }

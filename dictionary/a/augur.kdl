@@ -1,24 +1,50 @@
 dictionary-entry headword="Augur" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Au\"gur" region="General American"
-
-  etymology "L. Of uncertain origin: the first part of the word is perh. fr. L. avis bird, and the last syllable, gur, equiv. to the Skr. gar to call, akin to L. garrulus garrulous."
-
+  
+  etymology "[L. Of uncertain origin: the first part of the word is perh. fr. L. avis bird, and the last syllable, gur, equiv. to the Skr. gar to call, akin to L. garrulus garrulous.]"
+  pronunciation respelling="Au′gur" language="en" script="Latn"
+  pronunciation respelling="Au′gur" language="en" script="Latn"
+  pronunciation respelling="Au′gur" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An official diviner who foretold events by the singing, chattering, flight, and feeding of birds, or by signs or omens derived from celestial phenomena, certain appearances of quadrupeds, or unusual occurrences" {
-      label type="domain" value="Rom. Antiq"
+    
+    sense definition="An official diviner who foretold events by the singing, chattering, flight, and feeding of birds, or by signs or omens derived from celestial phenomena, certain appearances of quadrupeds, or unusual occurrences." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="One who foretells events by omens; a soothsayer; a diviner; a prophet. Augur of ill, whose tongue was never found Without a priestly curse or boding sound. --Dryden. Augur \\Au\"gur\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Augured"
+    
+    sense definition="One who foretells events by omens; a soothsayer; a diviner; a prophet." {
+      
+      example sentence="""
+Augur of ill, whose tongue was never found
+ Without a priestly curse or boding sound.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Auguring" {
-    definition "To conjecture from signs or omens; to prognosticate; to foreshow. My auguring mind assures the same success. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To conjecture from signs or omens; to prognosticate; to foreshow." {
+      
+      example sentence="My auguring mind assures the same success." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To anticipate, to foretell, or to indicate a favorable or an unfavorable issue; as, to augur well or ill." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To predict or foretell, as from signs or omens; to betoken; to presage; to infer." {
+      
+      example sentence="It seems to augur genius." {
+        citation source="Sir W. Scott."
+      }
+      
+      example sentence="I augur everything from the approbation the proposal has met with." {
+        citation source="J. F. W. Herschel."
+      }
+    }
+  }
 }

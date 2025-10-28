@@ -1,21 +1,32 @@
 dictionary-entry headword="Bulge" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Bulge , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Bulged"
+  
+  etymology "[OE. bulge a swelling; cf. AS. belgan to swell, OSw. bulgja, Icel. bōlginn swollen, OHG. belgan to swell, G. bulge leathern sack, Skr. bṛh to be large, strong; the root meaning to swell. Cf. Bilge, Belly, Billow, Bouge, noun]"
+  pronunciation respelling="(bŭlj)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The bilge or protuberant part of a cask." {
     }
-
+    
+    sense definition="A swelling, protuberant part; a bending outward, esp. when caused by pressure; as, a bulge in a wall." {
+    }
+    
+    sense definition="The bilge of a vessel. See Bilge, 2." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Bulging" {
-    definition "To swell or jut out; to bend outward, as a wall when it yields to pressure; to be protuberant; as, the wall bulges"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To swell or jut out; to bend outward, as a wall when it yields to pressure; to be protuberant; as, the wall bulges." {
+    }
+    
+    sense definition="To bilge, as a ship; to founder." {
+      
+      example sentence="And scattered navies bulge on distant shores." {
+        citation source="Broome."
+      }
+    }
   }
-
-  phrase key="Bouge" {
-    definition "The bilge or protuberant part of a cask"
-  }
-
-  phrase key="Bulge ways" {
-    definition "See"
-  }
-
 }

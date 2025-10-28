@@ -1,16 +1,25 @@
 dictionary-entry headword="Poetry" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Po\"et*ry" region="General American"
-
-  etymology "OF. poeterie. See {Poet}."
-
+  
+  etymology "[OF. poeterie. See Poet.]"
+  pronunciation respelling="Po′et-ry" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The art of apprehending and interpreting ideas by the faculty of imagination; the art of idealizing in thought and in expression. For poetry is the blossom and the fragrance of all human knowledge, human thoughts, human passions, emotions, language. --Coleridge" {
+    
+    sense definition="The art of apprehending and interpreting ideas by the faculty of imagination; the art of idealizing in thought and in expression." {
+      
+      example sentence="For poetry is the blossom and the fragrance of all human knowledge, human thoughts, human passions, emotions, language." {
+        citation source="Coleridge."
+      }
     }
-
-    sense definition="Imaginative language or composition, whether expressed rhythmically or in prose. Specifically: Metrical composition; verse; rhyme; poems collectively; as, heroic poetry; dramatic poetry; lyric or Pindaric poetry. --Sir P. Sidney. She taketh most delight In music, instruments, and poetry. --Shak" {
-      example "The planetlike music of poetry."
+    
+    sense definition="Imaginative language or composition, whether expressed rhythmically or in prose. Specifically: Metrical composition; verse; rhyme; poems collectively; as, heroic poetry; dramatic poetry; lyric or Pindaric poetry." {
+      
+      example sentence="""
+She taketh most delight
+ In music, instruments, and poetry.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
 }

@@ -1,15 +1,19 @@
 dictionary-entry headword="Babool" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ba*bul\"" region="General American"
-
-  etymology "See {Bablah}."
-
+  
+  etymology "[See Bablah.]"
+  pronunciation respelling="Ba-bul′" language="en" script="Latn"
+  pronunciation respelling="Ba-bool′ " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Babul , Babool \\Ba*bool\"\\, n. Any one of several species of , esp. , which yelds a gum used as a substitute for true gum arabic. In place of Putney's golden gorse The sickly babul blooms. --Kipling" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Acacia"
-      cross-reference type="related term" target="A. Arabica"
+    
+    sense definition="Any one of several species of Acacia, esp. Acacia Arabica, which yields a gum used as a substitute for true gum arabic." {
+      
+      example sentence="""
+In place of Putney’s golden gorse
+ The sickly babul blooms.
+""" {
+        citation source="Kipling."
+      }
     }
-
   }
-
 }

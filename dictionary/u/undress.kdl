@@ -1,32 +1,29 @@
 dictionary-entry headword="Undress" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Un*dress\"" region="General American"
-
-  etymology "1st pref. un- + dress."
-
+  
+  etymology "[1st pref. un- + dress.]"
+  pronunciation respelling="Un-dress′" language="en" script="Latn"
+  pronunciation respelling="Un′dress" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To divest of clothes; to strip." {
+    }
+    
+    sense definition="To divest of ornaments to disrobe." {
+    }
+    
+    sense definition="To take the dressing, or covering, from; as, to undress a wound." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To divest of clothes; to strip" {
+    
+    sense definition="A loose, negligent dress; ordinary dress, as distinguished from full dress." {
     }
-
-    sense definition="To divest of ornaments to disrobe" {
+    
+    sense definition="An authorized habitual dress of officers and soldiers, but not full-dress uniform." {
+      
+      label type="domain" value="Mil."
     }
-
-    sense definition="(Mil. & Naval) An authorized habitual dress of officers and soldiers, but not full-dress uniform" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To take the dressing, or covering, from; as, to undress a wound. Undress \\Un\"dress\\, n" {
-      label type="domain" value="Medicine"
-    }
-
-    sense definition="A loose, negligent dress; ordinary dress, as distinguished from full dress" {
-    }
-
-  }
-
-  phrase key="Undress parade" {
-    definition "a substitute for dress parade, allowed in bad weather, the companies forming without arms, and the ceremony being shortened"
-  }
-
 }

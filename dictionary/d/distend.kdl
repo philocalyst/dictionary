@@ -1,18 +1,32 @@
 dictionary-entry headword="Distend" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis*tend\"" region="General American"
-
-  etymology "imp. & p. p. {Distended}; p. pr. & vb. n. {Distending}."
-
-  part-of-speech pos="verb" {
-    sense definition="Distend , v. i. To become expanded or inflated; to swell. --Milton. Distend \\Dis*tend\"\\, v. t. [L. distendere, distentum, distensum; dis- + tendere to stretch, stretch out: cf. F. distendre to distend, d['e]tendre to unbend. See , and cf" {
-      example "His heart distends with pride."
-      cross-reference type="related term" target="Tend"
+  
+  etymology "[L. distendere, distentum, distensum; dis- + tendere to stretch, stretch out: cf. F. distendre to distend, détendre to unbend. See Tend, and cf. Detent.]"
+  pronunciation respelling="Dis-tend′" language="en" script="Latn"
+  pronunciation respelling="Dis-tend′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To extend in some one direction; to lengthen out; to stretch." {
+      
+      example sentence="""
+But say, what mean those colored streaks in heaven
+ Distended as the brow of God appeased?
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To stretch out or extend in all directions; to dilate; to enlarge, as by elasticity of parts; to inflate so as to produce tension; to cause to swell; as, to distend a bladder, the stomach, etc." {
+      
+      example sentence="The warmth distends the chinks." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Detent" {
-    definition "To extend in some one direction; to lengthen out; to stretch. But say, what mean those colored streaks in heaven Distended as the brow of God appeased? --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become expanded or inflated; to swell." {
+    }
   }
-
 }

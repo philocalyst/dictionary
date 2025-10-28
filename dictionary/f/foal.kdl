@@ -1,23 +1,28 @@
 dictionary-entry headword="Foal" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. fole, AS. fola; akin to OHG. folo, G. fohlen, Goth. fula, Icel. foli, Sw Lf?le, Gr. ?, L. pullus a young animal. Cf. {Filly}, {Poultry}, {Pullet}."
-
+  
+  etymology "[OE. fole, AS. fola; akin to OHG. folo, G. fohlen, Goth. fula, Icel. foli, Sw. fåle, Gr. πῶλος, L. pullus a young animal. Cf. Filly, Poultry, Pullet.]"
+  pronunciation respelling="(fōl)" language="en" script="Latn"
+  pronunciation respelling="(fōl)" language="en" script="Latn"
+  pronunciation respelling="(fōld)" language="en" script="Latn"
+  pronunciation respelling="(fōl)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Foal , n. (Zo[\"o].) The young of any animal of the Horse family ; a colt; a filly" {
-      cross-reference type="related term" target="(Equid[ae])"
+    
+    sense definition="The young of any animal of the Horse family (Equidæ); a colt; a filly." {
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Foal teeth" {
-    definition "the first set of teeth of a horse"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring forth (a colt); – said of a mare or a she ass." {
+    }
   }
-
-  phrase key="In foal" {
-    definition "being with young; pregnant; -- said of a mare or she ass. Foal \\Foal\\, v.t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bring forth young, as an animal of the horse kind." {
+    }
   }
-
-  phrase key="Foaling" {
-    definition "] To bring forth (a colt); -- said of a mare or a she ass. Foal \\Foal\\, v.i. To bring forth young, as an animal of the horse kind"
-  }
-
 }

@@ -1,24 +1,47 @@
 dictionary-entry headword="Compliment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"pli*ment" region="General American"
-
-  etymology "F. compliment. It complimento, fr. comlire to compliment, finish, suit, fr. L. complere to fill up. See {Complete}, and cf. {Complement}."
-
+  
+  etymology "[F. compliment. It complimento, fr. comlire to compliment, finish, suit, fr. L. complere to fill up. See Complete, and cf. Complement.]"
+  pronunciation respelling="Com′pli-ment" language="en" script="Latn"
+  pronunciation respelling="Com′pli-ment" language="en" script="Latn"
+  pronunciation respelling="Com′pli-ment" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Compliment , n. An expression, by word or act, of approbation, regard, confidence, civility, or admiration; a flattering speech or attention; a ceremonious greeting; as, to send one's compliments to a friend. Tedious waste of time, to sit and hear So many hollow compliments and lies. --Milton. Many a compliment politely penned. --Cowper" {
+    
+    sense definition="An expression, by word or act, of approbation, regard, confidence, civility, or admiration; a flattering speech or attention; a ceremonious greeting; as, to send one’s compliments to a friend." {
+      
+      example sentence="""
+Tedious waste of time, to sit and hear
+ So many hollow compliments and lies.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="Many a compliment politely penned." {
+        citation source="Cowper."
+      }
     }
-
   }
-
-  phrase key="To make one a compliment" {
-    definition "to show one respect; to praise one in a flattering way. --Locke"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To praise, flatter, or gratify, by expressions of approbation, respect, or congratulation; to make or pay a compliment to." {
+      
+      example sentence="""
+Monarchs should their inward soul disguise; . . . 
+ Should compliment their foes and shun their friends.
+""" {
+        citation source="Prior."
+      }
+    }
   }
-
-  phrase key="To make one's compliments to" {
-    definition "to offer formal courtesies to"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To pass compliments; to use conventional expressions of respect." {
+      
+      example sentence="I make the interlocutors, upon occasion, compliment with one another." {
+        citation source="Boyle."
+      }
+    }
   }
-
-  phrase key="To stand on compliment" {
-    definition "to treat with ceremony. Syn: See . Compliment \\Com\"pli*ment\\, v. t. To praise, flatter, or gratify, by expressions of approbation, respect, or congratulation; to make or pay a compliment to. Monarchs should their inward soul disguise; . . . Should compliment their foes and shun their friends. --Prior. Syn: To praise; flatter; adulate; commend. Compliment \\Com\"pli*ment\\, v. i. To pass compliments; to use conventional expressions of respect. I make the interlocutors, upon occasion, compliment with one another. --Boyle"
-  }
-
 }

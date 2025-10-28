@@ -1,17 +1,29 @@
 dictionary-entry headword="Emissary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Em\"is*sa*ry" region="General American"
-
-  etymology "L. emissarius, fr. emittere, emissum, to send out: cf. F. ['e"
-
+  
+  etymology "[L. emissarius, fr. emittere, emissum, to send out: cf. F. émissaire. See Emit.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Em′is-sa-ry" language="en" script="Latn"
+  pronunciation respelling="Em′is-sa-ry" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Emissary , n.; pl. . missaire. See" {
-      cross-reference type="related term" target="Emissaries"
+    
+    sense definition="An agent employed to advance, in a covert manner, the interests of his employers; one sent out by any power that is at war with another, to create dissatisfaction among the people of the latter." {
+      
+      example sentence="""
+Buzzing emissaries fill the ears
+ Of listening crowds with jealousies and fears.
+""" {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Emit" {
-    definition "Exploring; spying. --B. Jonson"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Exploring; spying." {
+    }
+    
+    sense definition="Applied to the veins which pass out of the cranium through apertures in its walls." {
+    }
   }
-
 }

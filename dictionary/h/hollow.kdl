@@ -1,51 +1,92 @@
 dictionary-entry headword="Hollow" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hol\"low" region="General American"
-
-  etymology "OE. holow, holgh, holf, AS. holh a hollow, hole. Cf. {Hole}."
-
+  
+  etymology "[OE. holow, holgh, holf, AS. holh a hollow, hole. Cf. Hole.]"
+  pronunciation respelling="Hol′low" language="en" script="Latn"
+  pronunciation respelling="Hol′low" language="en" script="Latn"
+  pronunciation respelling="Hol′low" language="en" script="Latn"
+  pronunciation respelling="Hol′low" language="en" script="Latn"
+  pronunciation respelling="Hol-low′" language="en" script="Latn"
+  pronunciation respelling="Hol′low" language="en" script="Latn"
+  pronunciation respelling="Hol′low" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="A cavity, natural or artificial; an unfilled space within anything; a hole, a cavern; an excavation; as the hollow of the hand or of a tree" {
+    
+    sense definition="Having an empty space or cavity, natural or artificial, within a solid substance; not solid; excavated in the interior; as, a hollow tree; a hollow sphere." {
+      
+      example sentence="Hollow with boards shalt thou make it." {
+        citation source="Ex. xxvii. 8."
+      }
     }
-
-    sense definition="A low spot surrounded by elevations; a depressed part of a surface; a concavity; a channel. Forests grew Upon the barren hollows. --Prior. I hate the dreadful hollow behind the little wood. --Tennyson. Hollow \\Hol\"low\\, a" {
+    
+    sense definition="Depressed; concave; gaunt; sunken." {
+      
+      example sentence="With hollow eye and wrinkled brow." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Having an empty space or cavity, natural or artificial, within a solid substance; not solid; excavated in the interior; as, a hollow tree; a hollow sphere. Hollow with boards shalt thou make it. --Ex. xxvii" {
+    
+    sense definition="Reverberated from a cavity, or resembling such a sound; deep; muffled; as, a hollow roar." {
     }
-
-    sense definition="Reverberated from a cavity, or resembling such a sound; deep; muffled; as, a hollow roar. --Dryden" {
+    
+    sense definition="Not sincere or faithful; false; deceitful; not sound; as, a hollow heart; a hollow friend." {
+      
+      label type="domain" value="Arch."
+      
+      label type="domain" value="Engin."
+      
+      label type="domain" value="Bot."
     }
-
-    sense definition="Not sincere or faithful; false; deceitful; not sound; as, a hollow heart; a hollow friend. --Milton" {
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="2. Depressed; concave; gaunt; sunken. With hollow eye and wrinkled brow. --Shak" {
+    
+    sense definition="A cavity, natural or artificial; an unfilled space within anything; a hole, a cavern; an excavation; as the hollow of the hand or of a tree." {
     }
-
+    
+    sense definition="A low spot surrounded by elevations; a depressed part of a surface; a concavity; a channel." {
+      
+      example sentence="""
+Forests grew
+ Upon the barren hollows.
+""" {
+        citation source="Prior."
+      }
+      
+      example sentence="I hate the dreadful hollow behind the little wood." {
+        citation source="Tennyson."
+      }
+    }
   }
-
-  phrase key="Hollow newel" {
-    definition "an opening in the center of a winding staircase in place of a newel post, the stairs being supported by the wall; an open newel; also, the stringpiece or rail winding around the well of such a staircase"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make hollow, as by digging, cutting, or engraving; to excavate." {
+    }
   }
-
-  phrase key="Hollow quoin" {
-    definition "a pier of stone or brick made behind the lock gates of a canal, and containing a hollow or recess to receive the ends of the gates"
+  
+  part-of-speech pos="interjection" {
+    
+    sense definition="Hollo." {
+    }
   }
-
-  phrase key="Hollow root" {
-    definition "See"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To shout; to hollo." {
+      
+      example sentence="Whisperings and hollowings are alike to a deaf ear." {
+        citation source="Fuller."
+      }
+    }
   }
-
-  phrase key="Hollow square" {
-    definition "See"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To urge or call by shouting." {
+      
+      example sentence="He has hollowed the hounds." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  phrase key="Hollow ware" {
-    definition "hollow vessels; -- a trade name for cast-iron kitchen utensils, earthenware, etc. Syn: Syn.- Concave; sunken; low; vacant; empty; void; false; faithless; deceitful; treacherous. Hollow \\Hol\"low\\, v. t. To make hollow, as by digging, cutting, or engraving; to excavate. --Dryden. Hollow \\Hol\"low\\, adv. Wholly; completely; utterly; -- chiefly after the verb to beat, and often with all; as, this story beats the other all hollow. See , adv. [Collog.] The more civilized so-called Caucasian races have beaten the Turks hollow in the struggle for existence. --Darwin. Hollow \\Hol*low\"\\, interj. [See .] Hollo. Hollow \\Hol\"low\\, v. i. To shout; to hollo. Whisperings and hollowings are alike to a deaf ear. --Fuller. Hollow \\Hol\"low\\, v. t. To urge or call by shouting. He has hollowed the hounds. --Sir W. Scott"
-    example "Trees rudely hollowed."
-  }
-
 }

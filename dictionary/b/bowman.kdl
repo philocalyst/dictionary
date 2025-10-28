@@ -1,15 +1,22 @@
 dictionary-entry headword="Bowman" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bow\"man" region="General American"
-
+  pronunciation respelling="Bow′man" language="en" script="Latn"
+  pronunciation respelling="Bow′man" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Bowman , n.; pl. . A man who uses a bow; an archer. The whole city shall flee for the noise of the horsemen and bowmen. --Jer. iv. 29" {
-      cross-reference type="related term" target="Bowmen"
+    
+    sense definition="A man who uses a bow; an archer." {
+      
+      example sentence="The whole city shall flee for the noise of the horsemen and bowmen." {
+        citation source="Jer. iv. 29."
+      }
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  phrase key="Bowman's root" {
-    definition "See , under . Bowman \\Bow\"man\\, n. The man who rows the foremost oar in a boat; the bow oar"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The man who rows the foremost oar in a boat; the bow oar." {
+    }
   }
-
 }

@@ -1,27 +1,36 @@
 dictionary-entry headword="Increment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"cre*ment" region="General American"
-
-  etymology "L. incrementum: cf. F. incr['e"
-
+  
+  etymology "[L. incrementum: cf. F. incrément. See Increase.]"
+  pronunciation respelling="In′cre-ment" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act or process of increasing; growth in bulk, guantity, number, value, or amount; augmentation; enlargement. The seminary that furnisheth matter for the formation and increment of animal and vegetable bodies. --Woodward. A nation, to be great, ought to be compressed in its increment by nations more civilized than itself. --Coleridge" {
+    
+    sense definition="The act or process of increasing; growth in bulk, quantity, number, value, or amount; augmentation; enlargement." {
+      
+      example sentence="The seminary that furnisheth matter for the formation and increment of animal and vegetable bodies." {
+        citation source="Woodward."
+      }
+      
+      example sentence="A nation, to be great, ought to be compressed in its increment by nations more civilized than itself." {
+        citation source="Coleridge."
+      }
     }
-
-    sense definition="Matter added; increase; produce; production; -- opposed to" {
+    
+    sense definition="Matter added; increase; produce; production; – opposed to decrement." {
     }
-
+    
+    sense definition="The increase of a variable quantity or fraction from its present value to its next ascending value; the finite quantity, generally variable, by which a variable quantity is increased." {
+    }
+    
+    sense definition="An amplification without strict climax, as in the following passage:" {
+      
+      example sentence="Finally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report, . . . think on these things." {
+        citation source="Phil. iv. 8."
+      }
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Math."
+    }
   }
-
-  phrase key="decrement" {
-    definition "The increase of a variable quantity or fraction from its present value to its next ascending value; the finite quantity, generally variable, by which a variable quantity is increased"
-  }
-
-  phrase key="Infinitesimal increment" {
-    definition "an infinitesimally small variation considered in Differential Calculus. See"
-  }
-
-  phrase key="Method of increments" {
-    definition "a calculus founded on the properties of the successive values of variable quantities and their differences or increments. It differs from the method of fluxions in treating these differences as finite, instead of infinitely small, and is equivalent to the calculus of finite differences"
-  }
-
 }

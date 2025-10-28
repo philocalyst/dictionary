@@ -1,30 +1,65 @@
 dictionary-entry headword="Dub" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To confer knighthood upon; as, the king dubbed his son Henry a knight. Note: The conclusion of the ceremony was marked by a tap on the shoulder with the sword" {
+  
+  etymology "[AS. dubban to strike, beat (“dubbade his sunu . . . to rīdere.” AS. Chron. an. 1086); akin to Icel. dubba; cf. OF. adouber (prob. fr. Icel.) a chevalier, Icel. dubba til riddara.]"
+  pronunciation respelling="(dŭb)" language="en" script="Latn"
+  pronunciation respelling="(dŭbd)" language="en" script="Latn"
+  pronunciation respelling="(dŭb)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To confer knighthood upon; as, the king dubbed his son Henry a knight." {
     }
-
-    sense definition="To invest with any dignity or new character; to entitle; to call. A man of wealth is dubbed a man of worth. --Pope" {
+    
+    sense definition="To invest with any dignity or new character; to entitle; to call." {
+      
+      example sentence="A man of wealth is dubbed a man of worth." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="To strike, rub, or dress smooth; to dab; as: To dress with an adz; as, to dub a stick of timber smooth. Dub \\Dub\\, v. i. To make a noise by brisk drumbeats. --Beau. & Fl. Dub \\Dub\\, n. A blow. [R.] --Hudibras. Dub \\Dub\\, n. [Cf. Ir. d['o]b mire, stream, W. dwvr water.] A pool or puddle. [Prov. Eng.] --Halliwell" {
-      example "Now the drum dubs."
+    
+    sense definition="To clothe or invest; to ornament; to adorn." {
+      
+      example sentence="""
+His diadem was dropped down
+ Dubbed with stones.
+""" {
+        citation source="Morte d’Arthure."
+      }
     }
-
+    
+    sense definition="To strike, rub, or dress smooth; to dab;" {
+    }
+    
+    sense definition="To dress with an adz; as, to dub a stick of timber smooth." {
+    }
+    
+    sense definition="To strike cloth with teasels to raise a nap." {
+    }
+    
+    sense definition="To rub or dress with grease, as leather in the process of currying it." {
+    }
+    
+    sense definition="To prepare for fighting, as a gamecock, by trimming the hackles and cutting off the comb and wattles." {
+      
+      label type="domain" value="Plastering"
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a noise by brisk drumbeats." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To clothe or invest; to ornament; to adorn. [Obs.] His diadem was dropped down Dubbed with stones. --Morte d'Arthure" {
+    
+    sense definition="A blow." {
     }
-
-    sense definition="Dubb , n. (Zo[\"o]l.) The Syrian bear. See under . [Written also , and" {
-      cross-reference type="related term" target="Bear"
-      cross-reference type="related term" target="dhubb"
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pool or puddle." {
     }
-
   }
-
-  phrase key="dub" {
-    definition "]"
-  }
-
 }

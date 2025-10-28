@@ -1,18 +1,56 @@
 dictionary-entry headword="Soar" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Soar , v. i. To fly by wind power; to glide indefinitely without loss of altitude. Soar \\Soar\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Aronautics"
-      cross-reference type="related term" target="Soared"
+  
+  etymology "[F. s’essorer to soar, essorer to dry (by exposing to the air), fr. L. ex out + aura the air, a breeze; akin to Gr. �����.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To fly aloft, as a bird; to mount upward on wings, or as on wings." {
+      
+      example sentence="When soars Gaul's vulture with his wings unfurled." {
+        citation source="Byron."
+      }
     }
-
+    
+    sense definition="Fig.: To rise in thought, spirits, or imagination; to be exalted in mood." {
+      
+      example sentence="Where the deep transported mind may soar." {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+Valor soars above
+ What the world calls misfortune.
+""" {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="To fly by wind power; to glide indefinitely without loss of altitude." {
+    }
   }
-
-  phrase key="Soaring" {
-    definition "To fly aloft, as a bird; to mount upward on wings, or as on wings. --Chaucer. When soars Gaul's vulture with his wings unfurled. --Byron"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of soaring; upward flight." {
+      
+      example sentence="This apparent soar of the hooded falcon." {
+        citation source="Coleridge."
+      }
+    }
   }
-
-  phrase key="Soar falcon" {
-    definition "See , under"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="See 3d Sore." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="See Sore, reddish brown." {
+      
+      label type="domain" value="Zool."
+    }
+  }
 }

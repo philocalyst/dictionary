@@ -1,41 +1,35 @@
 dictionary-entry headword="Proposition" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Prop`o*si\"tion" region="General American"
-
-  etymology "L. propositio: cf. F. proposition. See {Propound}."
-
+  
+  etymology "[L. propositio: cf. F. proposition. See Propound.]"
+  pronunciation respelling="Propˊo-si′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of setting or placing before; the act of offering. --Jer. Taylor" {
-      example "Oblations for the altar of proposition."
+    
+    sense definition="The act of setting or placing before; the act of offering." {
     }
-
-    sense definition="That which is offered or affirmed as the subject of the discourse; anything stated or affirmed for discussion or illustration" {
-      label type="domain" value="Rhet"
+    
+    sense definition="That which is proposed; that which is offered, as for consideration, acceptance, or adoption; a proposal; as, the enemy made propositions of peace; his proposition was not accepted." {
     }
-
+    
+    sense definition="A statement of religious doctrine; an article of faith; creed; as, the propositions of Wyclif and Huss." {
+      
+      example sentence="Some persons . . . change their propositions according as their temporal necessities or advantages do turn." {
+        citation source="Jer. Taylor."
+      }
+    }
+    
+    sense definition="A complete sentence, or part of a sentence consisting of a subject and predicate united by a copula; a thought expressed or propounded in language; a from of speech in which a predicate is affirmed or denied of a subject; as, snow is white." {
+    }
+    
+    sense definition="A statement in terms of a truth to be demonstrated, or of an operation to be performed." {
+    }
+    
+    sense definition="That which is offered or affirmed as the subject of the discourse; anything stated or affirmed for discussion or illustration." {
+    }
+    
+    sense definition="The part of a poem in which the author states the subject or matter of it." {
+      
+      label type="domain" value="Jewish Antiq."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which is proposed; that which is offered, as for consideration, acceptance, or adoption; a proposal; as, the enemy made propositions of peace; his proposition was not accepted" {
-    }
-
-    sense definition="A statement of religious doctrine; an article of faith; creed; as, the propositions of Wyclif and Huss. Some persons . . . change their propositions according as their temporal necessities or advantages do turn. --Jer. Taylor" {
-    }
-
-    sense definition="(Gram. & Logic) A complete sentence, or part of a sentence consisting of a subject and predicate united by a copula; a thought expressed or propounded in language; a from of speech in which a predicate is affirmed or denied of a subject; as, snow is white" {
-    }
-
-    sense definition="A statement in terms of a truth to be demonstrated, or of an operation to be performed. Note: It is called a theorem when it is something to be proved, and a problem when it is something to be done" {
-      label type="domain" value="Math"
-    }
-
-    sense definition="The part of a poem in which the author states the subject or matter of it" {
-      label type="domain" value="Poetry"
-    }
-
-  }
-
-  phrase key="Leaves of proposition" {
-    definition "the showbread. --Wyclif (Luke vi. 4). Syn: Proposal; offer; statement; declaration. Usage: , . These words are both from the Latin verb proponere, to set forth, and as here compared they mark different forms or stages of a negotiation. A proposition is something presented for discussion or consideration; as, propositions of peace. A proposal is some definite thing offered by one party to be accepted or rejected by the other. If the proposition is favorably received, it is usually followed by proposals which complete the arrangement"
-  }
-
 }

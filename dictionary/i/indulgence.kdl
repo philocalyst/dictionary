@@ -1,22 +1,36 @@
 dictionary-entry headword="Indulgence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*dul\"gence" region="General American"
-
-  etymology "L. indulgentia: cf. F. indulgence."
-
-  part-of-speech pos="interjection" {
-    sense definition="The act of indulging or humoring; the quality of being indulgent; forbearance of restrain or control. If I were a judge, that word indulgence should never issue from my lips. --Tooke. They err, that through indulgence to others, or fondness to any sin in themselves, substitute for repentance anything less. --Hammond" {
-    }
-
-  }
-
+  
+  etymology "[L. indulgentia: cf. F. indulgence.]"
+  pronunciation respelling="In-dul′gence" language="en" script="Latn"
+  pronunciation respelling="In-dul′gence" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An indulgent act; favor granted; gratification. If all these gracious indulgences are without any effect on us, we must perish in our own folly. --Rogers" {
+    
+    sense definition="The act of indulging or humoring; the quality of being indulgent; forbearance of restrain or control." {
+      
+      example sentence="If I were a judge, that word indulgence should never issue from my lips." {
+        citation source="Tooke."
+      }
+      
+      example sentence="They err, that through indulgence to others, or fondness to any sin in themselves, substitute for repentance anything less." {
+        citation source="Hammond."
+      }
     }
-
-    sense definition="Remission of the temporal punishment due to sins, after the guilt of sin has been remitted by sincere repentance; absolution from the censures and public penances of the church. It is a payment of the debt of justice to God by the application of the merits of Christ and his saints to the contrite soul through the church. It is therefore believed to diminish or destroy for sins the punishment of purgatory" {
-      label type="domain" value="R. C. Ch"
+    
+    sense definition="An indulgent act; favor granted; gratification." {
+      
+      example sentence="If all these gracious indulgences are without any effect on us, we must perish in our own folly." {
+        citation source="Rogers."
+      }
     }
-
+    
+    sense definition="Remission of the temporal punishment due to sins, after the guilt of sin has been remitted by sincere repentance; absolution from the censures and public penances of the church. It is a payment of the debt of justice to God by the application of the merits of Christ and his saints to the contrite soul through the church. It is therefore believed to diminish or destroy for sins the punishment of purgatory." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To grant an indulgence to." {
+    }
+  }
 }

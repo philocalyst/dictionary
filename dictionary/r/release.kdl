@@ -1,67 +1,71 @@
 dictionary-entry headword="Release" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*lease\"" region="General American"
-
-  etymology "Pref. re + lease to let."
-
-  part-of-speech pos="adjective" {
-    sense definition="A device adapted to hold or release a device or mechanism as required; specif.: A catch on a motor-starting rheostat, which automatically releases the rheostat arm and so stops the motor in case of a break in the field circuit; also, the catch on an electromagnetic circuit breaker for a motor, which acts in case of an overload" {
-      label type="domain" value="Mach"
+  
+  etymology "[Pref. re + lease to let.]"
+  pronunciation respelling="(r?-l?s′)" language="en" script="Latn"
+  pronunciation respelling="(r?-l?s′)" language="en" script="Latn"
+  pronunciation respelling="(r?-l?st′)" language="en" script="Latn"
+  pronunciation respelling="Re-lease′ " language="en" script="Latn"
+  pronunciation respelling="Re-lease′ " language="en" script="Latn"
+  pronunciation respelling="Re-lease′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To lease again; to grant a new lease of; to let back." {
     }
-
-    sense definition="The act or manner of ending a sound" {
-      label type="domain" value="Phon"
-    }
-
-    sense definition="In the block-signaling system, a printed card conveying information and instructions to be used at intermediate sidings without telegraphic stations. Release \\Re*lease\"\\ (r?-l?s\"), v. t. To lease again; to grant a new lease of; to let back. Release \\Re*lease\"\\ (r?-l?s\"), v. t. [imp. & p. p. (r?*l?st\"); p. pr. & vb. n. .] [OE. relessen, OF. relassier, to release, to let free. See , n., , and cf. to lease again.]" {
-      label type="domain" value="Railroads"
-      cross-reference type="related term" target="Released"
-      cross-reference type="related term" target="Releasing"
-      cross-reference type="related term" target="Relay"
-      cross-reference type="related term" target="Relax"
-      cross-reference type="related term" target="Release"
-    }
-
-    sense definition="To let go, as a legal claim; to discharge or relinquish a right to, as lands or tenements, by conveying to another who has some right or estate in possession, as when the person in remainder releases his right to the tenant in possession; to quit" {
-      label type="domain" value="Law"
-    }
-
-    sense definition="To loosen; to relax; to remove the obligation of; as, to release an ordinance. [Obs.] --Hooker. A sacred vow that none should aye release. --Spenser. Syn: To free; liberate; loose; discharge; disengage; extricate; let go; quit; acquit. Release \\Re*lease\"\\, n" {
-    }
-
-    sense definition="A giving up or relinquishment of some right or claim; a conveyance of a man's right in lands or tenements to another who has some estate in possession; a quitclaim. --Blackstone" {
-      label type="domain" value="Law"
-    }
-
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="To let loose again; to set free from restraint, confinement, or servitude; to give liberty to, or to set at liberty; to let go. Now at that feast he released unto them one prisoner, whomsoever they desired. --Mark xv. 6" {
+    
+    sense definition="To let loose again; to set free from restraint, confinement, or servitude; to give liberty to, or to set at liberty; to let go." {
+      
+      example sentence="Now at that feast he released unto them one prisoner, whomsoever they desired." {
+        citation source="Mark xv. 6."
+      }
     }
-
-    sense definition="To relieve from something that confines, burdens, or oppresses, as from pain, trouble, obligation, penalty" {
+    
+    sense definition="To relieve from something that confines, burdens, or oppresses, as from pain, trouble, obligation, penalty." {
     }
-
-    sense definition="The act of letting loose or freeing, or the state of being let loose or freed; liberation or discharge from restraint of any kind, as from confinement or bondage. ``Who boast'st release from hell.'' --Milton" {
+    
+    sense definition="To let go, as a legal claim; to discharge or relinquish a right to, as lands or tenements, by conveying to another who has some right or estate in possession, as when the person in remainder releases his right to the tenant in possession; to quit." {
     }
-
-    sense definition="Relief from care, pain, or any burden" {
+    
+    sense definition="To loosen; to relax; to remove the obligation of; as, to release an ordinance." {
+      
+      example sentence="A sacred vow that none should aye release." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Discharge from obligation or responsibility, as from debt, penalty, or claim of any kind; acquittance" {
-    }
-
-    sense definition="The act of opening the exhaust port to allow the steam to escape" {
-      label type="domain" value="Steam Engine"
-    }
-
   }
-
-  phrase key="Lease and release" {
-    definition "See under"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of letting loose or freeing, or the state of being let loose or freed; liberation or discharge from restraint of any kind, as from confinement or bondage." {
+    }
+    
+    sense definition="Relief from care, pain, or any burden." {
+    }
+    
+    sense definition="Discharge from obligation or responsibility, as from debt, penalty, or claim of any kind; acquittance." {
+    }
+    
+    sense definition="A giving up or relinquishment of some right or claim; a conveyance of a man's right in lands or tenements to another who has some estate in possession; a quitclaim." {
+    }
+    
+    sense definition="The act of opening the exhaust port to allow the steam to escape." {
+    }
+    
+    sense definition="A device adapted to hold or release a device or mechanism as required;" {
+    }
+    
+    sense definition="A catch on a motor-starting rheostat, which automatically releases the rheostat arm and so stops the motor in case of a break in the field circuit; also, the catch on an electromagnetic circuit breaker for a motor, which acts in case of an overload." {
+    }
+    
+    sense definition="The act or manner of ending a sound." {
+    }
+    
+    sense definition="In the block-signaling system, a printed card conveying information and instructions to be used at intermediate sidings without telegraphic stations." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Out of release" {
-    definition "without cessation. --Chaucer. Syn: Liberation; freedom; discharge. See"
-  }
-
 }

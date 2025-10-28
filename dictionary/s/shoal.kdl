@@ -1,16 +1,66 @@
 dictionary-entry headword="Shoal" language="en" script="Latn" is-multiword-expression=false {
-  etymology "AS. scolu, sceolu, a company, multitude, crowd, akin to OS. skola; probably originally, a division, and akin to Icel. skilja to part, divide. See {Skill}, and cf. {School}. of fishes."
-
-  part-of-speech pos="verb" {
-    sense definition="Shoal , v. t. To cause to become more shallow; to come to a more shallow part of; as, a ship shoals her water by advancing into that which is less deep. --Marryat. Shoal \\Shoal\\, n. A great multitude assembled; a crowd; a throng; -- said especially of fish; as, a shoal of bass. --Bacon. Beneath, a shoal of silver fishes glides. --Waller. Shoal \\Shoal\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      example "Great shoals of people."
-      cross-reference type="related term" target="Shoaled"
+  
+  etymology "[AS. scolu, sceolu, a company, multitude, crowd, akin to OS. skola; probably originally, a division, and akin to Icel. skilja to part, divide. See Skill, and cf. School. of fishes.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A great multitude assembled; a crowd; a throng; – said especially of fish; as, a shoal of bass." {
+      
+      example sentence="Beneath, a shoal of silver fishes glides." {
+        citation source="Waller."
+      }
     }
-
   }
-
-  phrase key="Shoaling" {
-    definition "A place where the water of a sea, lake, river, pond, etc., is shallow; a shallow. The depth of your pond should be six feet; and on the sides some shoals for the fish to lay their span. --Mortimer. Wolsey, that once trod the ways of glory, And sounded all the depths and shoals of honor. --Shak"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To assemble in a multitude; to throng; as, the fishes shoaled about the place." {
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Having little depth; shallow; as, shoal water." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A place where the water of a sea, lake, river, pond, etc., is shallow; a shallow." {
+      
+      example sentence="The depth of your pond should be six feet; and on the sides some shoals for the fish to lay their span." {
+        citation source="Mortimer."
+      }
+      
+      example sentence="""
+Wolsey, that once trod the ways of glory,
+ And sounded all the depths and shoals of honor.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="A sandbank or bar which makes the water shoal." {
+      
+      example sentence="""
+The god himself with ready trident stands,
+ And opes the deep, and spreads the moving sands,
+ Then heaves them off the shoals.
+""" {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become shallow; as, the color of the water shows where it shoals." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to become more shallow; to come to a more shallow part of; as, a ship shoals her water by advancing into that which is less deep." {
+    }
+  }
 }

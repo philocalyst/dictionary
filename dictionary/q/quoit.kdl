@@ -1,20 +1,36 @@
 dictionary-entry headword="Quoit" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. coite; cf. OF. coitier to spur, press, (assumed) LL. coctare, fr. L. coquere, coctum, to cook, burn, vex, harass, E. cook, also W. coete? a quoit."
-
-  part-of-speech pos="adjective" {
-    sense definition="A flattened ring-shaped piece of iron, to be pitched at a fixed object in play; hence, any heavy flat missile used for the same purpose, as a stone, piece of iron, etc. (b) pl. A game played with quoits. --Shak" {
-    }
-
-    sense definition="A cromlech. [Prov. Eng.] --J. Morley. Quoit \\Quoit\\, v. i. To throw quoits; to play at quoits. To quoit, to run, and steeds and chariots drive. --Dryden. Quoit \\Quoit\\, v. t. To throw; to pitch. [Obs. or R.] --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OE. coite; cf. OF. coitier to spur, press, (assumed) LL. coctare, fr. L. coquere, coctum, to cook, burn, vex, harass, E. cook, also W. coete� a quoit.]"
+  pronunciation respelling="(kwoit or koit)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The discus of the ancients. See" {
-      cross-reference type="related term" target="Discus"
+    
+    sense definition="A flattened ring-shaped piece of iron, to be pitched at a fixed object in play; hence, any heavy flat missile used for the same purpose, as a stone, piece of iron, etc." {
     }
-
+    
+    sense definition="A game played with quoits." {
+    }
+    
+    sense definition="The discus of the ancients. See Discus." {
+    }
+    
+    sense definition="A cromlech." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To throw quoits; to play at quoits." {
+      
+      example sentence="To quoit, to run, and steeds and chariots drive." {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To throw; to pitch." {
+    }
+  }
 }

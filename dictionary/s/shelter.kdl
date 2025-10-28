@@ -1,25 +1,78 @@
 dictionary-entry headword="Shelter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Shel\"ter" region="General American"
-
-  etymology "Cf. OE. scheltrun, shiltroun, schelltrome, scheldtrome, a guard, squadron, AS. scildtruma a troop of men with shields; scild shield + truma a band of men. See {Shield}, n."
-
-  part-of-speech pos="adjective" {
-    sense definition="That which covers or defends from injury or annoyance; a protection; a screen. The sick and weak the healing plant shall aid, From storms a shelter, and from heat a shade. --Pope" {
-    }
-
-    sense definition="One who protects; a guardian; a defender. Thou [God] hast been a shelter for me. --Ps. lxi. 3" {
-    }
-
-  }
-
+  
+  etymology "[Cf. OE. scheltrun, shiltroun, schelltrome, scheldtrome, a guard, squadron, AS. scildtruma a troop of men with shields; scild shield + truma a band of men. See Shield, noun]"
+  pronunciation respelling="Shel′ter" language="en" script="Latn"
+  pronunciation respelling="Shel′ter" language="en" script="Latn"
+  pronunciation respelling="Shel′ter" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The state of being covered and protected; protection; security. Who into shelter takes their tender bloom. --Young" {
+    
+    sense definition="That which covers or defends from injury or annoyance; a protection; a screen." {
+      
+      example sentence="""
+The sick and weak the healing plant shall aid,
+ From storms a shelter, and from heat a shade.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="One who protects; a guardian; a defender." {
+      
+      example sentence="Thou [God] hast been a shelter for me." {
+        citation source="Ps. lxi. 3."
+      }
+    }
+    
+    sense definition="The state of being covered and protected; protection; security." {
+      
+      example sentence="Who into shelter takes their tender bloom." {
+        citation source="Young."
+      }
+    }
   }
-
-  phrase key="Shelter tent" {
-    definition "To be a shelter for; to provide with a shelter; to cover from injury or annoyance; to shield; to protect. Those ruins sheltered once his sacred head. --Dryden. You have no convents . . . in which such persons may be received and sheltered. --Southey"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be a shelter for; to provide with a shelter; to cover from injury or annoyance; to shield; to protect." {
+      
+      example sentence="Those ruins sheltered once his sacred head." {
+        citation source="Dryden."
+      }
+      
+      example sentence="You have no convents . . . in which such persons may be received and sheltered." {
+        citation source="Southey."
+      }
+    }
+    
+    sense definition="To screen or cover from notice; to disguise." {
+      
+      example sentence="""
+In vain I strove to cheek my growing flame,
+ Or shelter passion under friendship’s name.
+""" {
+        citation source="Prior."
+      }
+    }
+    
+    sense definition="To betake to cover, or to a safe place; – used reflexively." {
+      
+      example sentence="They sheltered themselves under a rock." {
+        citation source="Abp. Abbot."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take shelter." {
+      
+      example sentence="""
+There oft the Indian herdsman, shunning heat,
+ Shelters in cool.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

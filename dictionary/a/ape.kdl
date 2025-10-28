@@ -1,18 +1,27 @@
 dictionary-entry headword="Ape" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Aped}; p. pr. & vb. n. {Aping}."
-
-  part-of-speech pos="adjective" {
-    sense definition="(Zo[\"o]l.) A quadrumanous mammal, esp. of the family" {
+  
+  etymology "[AS. apa; akin to D. aap, OHG. affo, G. affe, Icel. api, Sw. apa, Dan. abe, W. epa.]"
+  pronunciation respelling="(āp)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A quadrumanous mammal, esp. of the family Simiadæ, having teeth of the same number and form as in man, and possessing neither a tail nor cheek pouches. The name is applied esp. to species of the genus Hylobates, and is sometimes used as a general term for all Quadrumana. The higher forms, the gorilla, chimpanzee, and ourang, are often called anthropoid apes or man apes." {
     }
-
+    
+    sense definition="One who imitates servilely (in allusion to the manners of the ape); a mimic." {
+    }
+    
+    sense definition="A dupe." {
+    }
   }
-
-  phrase key="Simiad[ae]" {
-    definition "having teeth of the same number and form as in man, and possessing neither a tail nor cheek pouches. The name is applied esp. to species of the genus"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To mimic, as an ape imitates human actions; to imitate or follow servilely or irrationally." {
+      
+      example sentence="The people of England will not ape the fashions they have never tried." {
+        citation source="Burke."
+      }
+    }
   }
-
-  phrase key="Hylobates" {
-    definition "One who imitates servilely (in allusion to the manners of the ape); a mimic. --Byron"
-  }
-
 }

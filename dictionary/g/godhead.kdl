@@ -1,15 +1,31 @@
 dictionary-entry headword="Godhead" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="God\"head" region="General American"
-
+  
+  etymology "[OE. godhed. See -head, and cf. Godhood.]"
+  pronunciation respelling="God′head" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Godhead , n. [OE. godhed. See , and cf" {
-      cross-reference type="related term" target="-head"
+    
+    sense definition="Godship; deity; divinity; divine nature or essence; godhood." {
     }
-
+    
+    sense definition="The Deity; God; the Supreme Being." {
+      
+      example sentence="""
+The imperial throne
+ Of Godhead, fixed for ever.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A god or goddess; a divinity." {
+      
+      example sentence="""
+Adoring first the genius of the place,
+ The nymphs and native godheads yet unknown.
+""" {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Godhood" {
-    definition "Godship; deity; divinity; divine nature or essence; godhood"
-  }
-
 }

@@ -1,14 +1,56 @@
 dictionary-entry headword="Encounter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="En*coun\"ter" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Encounter , v. i. To meet face to face; to have a meeting; to meet, esp. as enemies; to engage in combat; to fight; as, three armies encountered at Waterloo. I will encounter with Andronicus. --Shak. Perception and judgment, employed in the investigation of all truth, have in the first place to encounter with particulars. --Tatham. Encounter \\En*coun\"ter\\, n. [OF. encontre, fr. encontrer. See" {
+  
+  etymology "[OF. encontrer; pref. en- (L. in) + contre against, L. contra. See Counter, adverb]"
+  pronunciation respelling="En-coun′ter" language="en" script="Latn"
+  pronunciation respelling="En-coun′ter" language="en" script="Latn"
+  pronunciation respelling="En-coun′ter" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="To come against face to face; to meet; to confront, either by chance, suddenly, or deliberately; especially, to meet in opposition or with hostile intent; to engage in conflict with; to oppose; to struggle with; as, to encounter a friend in traveling; two armies encounter each other; to encounter obstacles or difficulties, to encounter strong evidence of a truth." {
+      
+      example sentence="Then certain philosophers of the Epicureans, and of the Stoics, encountered him." {
+        citation source="Acts xvii. 18."
+      }
+      
+      example sentence="I am most fortunate thus accidentally to encounter you." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Encounter" {
-    definition "A meeting face to face; a running against; a sudden or incidental meeting; an interview. To shun the encounter of the vulgar crowd. --Pope"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To meet face to face; to have a meeting; to meet, esp. as enemies; to engage in combat; to fight; as, three armies encountered at Waterloo." {
+      
+      example sentence="I will encounter with Andronicus." {
+        citation source="Shak."
+      }
+      
+      example sentence="Perception and judgment, employed in the investigation of all truth, have in the first place to encounter with particulars." {
+        citation source="Tatham."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A meeting face to face; a running against; a sudden or incidental meeting; an interview." {
+      
+      example sentence="To shun the encounter of the vulgar crowd." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="A meeting, with hostile purpose; hence, a combat; a battle; as, a bloody encounter." {
+      
+      example sentence="As one for . . . fierce encounters fit" {
+        citation source="Spenser."
+      }
+      
+      example sentence="To join their dark encounter in mid-air" {
+        citation source="Milton"
+      }
+    }
+  }
 }

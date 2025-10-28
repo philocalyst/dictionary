@@ -1,15 +1,52 @@
 dictionary-entry headword="Remark" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*marque\"" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="Remarque , n. Also Remark \\Remark\\ A small design etched on the margin of a plate and supposed to be removed after the earliest proofs have been taken; also, any feature distinguishing a particular stage of the plate. (b) A print or proof so distinguished; -- commonly called a" {
-      label type="domain" value="Engraving"
+  
+  etymology "[F. remarquer; pref. re- re- + marquer to mark, marque a mark, of German origin, akin to E. mark. See Mark, verb or noun]"
+  pronunciation respelling="(r?-m?rk′)" language="en" script="Latn"
+  pronunciation respelling="(-m?rkt′)" language="en" script="Latn"
+  pronunciation respelling="(r?-m?rk′)" language="en" script="Latn"
+  pronunciation respelling="Re-mark′ " language="en" script="Latn"
+  pronunciation respelling="Re-mark′ " language="en" script="Latn"
+  pronunciation respelling="Re-mark′" language="en" script="Latn"
+  
+  part-of-speech pos="verb or noun" {
+    
+    sense definition="To mark in a notable manner; to distinquish clearly; to make noticeable or conspicuous; to piont out." {
+      
+      example sentence="Thou art a man remarked to taste a mischief." {
+        citation source="Ford."
+      }
+      
+      example sentence="His manacles remark him; there he sits." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To take notice of, or to observe, mentally; as, to remark the manner of a speaker." {
+    }
+    
+    sense definition="To express in words or writing, as observed or noticed; to state; to say; – often with a substantive clause; as, he remarked that it was time to go." {
+    }
   }
-
-  phrase key="Remarque proof" {
-    definition "Act of remarking or attentively noticing; notice or observation. The cause, though worth the search, may yet elude Conjecture and remark, however shrewd. --Cowper"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make a remark or remarks; to comment." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Act of remarking or attentively noticing; notice or observation." {
+      
+      example sentence="""
+The cause, though worth the search, may yet elude
+ Conjecture and remark, however shrewd.
+""" {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="The expression, in speech or writing, of something remarked or noticed; the mention of that which is worthy of attention or notice; hence, also, a casual observation, comment, or statement; as, a pertinent remark." {
+    }
+  }
 }

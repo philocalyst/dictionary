@@ -1,41 +1,75 @@
 dictionary-entry headword="Fashion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fash\"ion" region="General American"
-
-  etymology "OE. fasoun, facioun, shape, manner, F. facon, orig., a making, fr. L. factio a making, fr. facere to make. See {Fact}, {Feat}, and cf. {Faction}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The make or form of anything; the style, shape, appearance, or mode of structure; pattern, model; as, the fashion of the ark, of a coat, of a house, of an altar, etc.; workmanship; execution. The fashion of his countenance was altered. --Luke ix. 29. I do not like the fashion of your garments. --Shak" {
-    }
-
-  }
-
+  
+  etymology "[OE. fasoun, facioun, shape, manner, F. facon, orig., a making, fr. L. factio a making, fr. facere to make. See Fact, Feat, and cf. Faction.]"
+  pronunciation respelling="Fash′ion" language="en" script="Latn"
+  pronunciation respelling="Fash′ion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The prevailing mode or style, especially of dress; custom or conventional usage in respect of dress, behavior, etiquette, etc.; particularly, the mode or style usual among persons of good breeding; as, to dress, dance, sing, ride, etc., in the fashion. The innocent diversions in fashion. --Locke. As now existing, fashion is a form of social regulation analogous to constitutional government as a form of political regulation. --H. Spencer" {
+    
+    sense definition="The make or form of anything; the style, shape, appearance, or mode of structure; pattern, model; as, the fashion of the ark, of a coat, of a house, of an altar, etc.; workmanship; execution." {
+      
+      example sentence="The fashion of his countenance was altered." {
+        citation source="Luke ix. 29."
+      }
+      
+      example sentence="I do not like the fashion of your garments." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Polite, fashionable, or genteel life; social position; good breeding; as, men of fashion" {
+    
+    sense definition="The prevailing mode or style, especially of dress; custom or conventional usage in respect of dress, behavior, etiquette, etc.; particularly, the mode or style usual among persons of good breeding; as, to dress, dance, sing, ride, etc., in the fashion." {
+      
+      example sentence="The innocent diversions in fashion." {
+        citation source="Locke."
+      }
+      
+      example sentence="As now existing, fashion is a form of social regulation analogous to constitutional government as a form of political regulation." {
+        citation source="H. Spencer."
+      }
     }
-
-    sense definition="Mode of action; method of conduct; manner; custom; sort; way. --Shak" {
-      example "After his sour fashion."
+    
+    sense definition="Polite, fashionable, or genteel life; social position; good breeding; as, men of fashion." {
     }
-
+    
+    sense definition="Mode of action; method of conduct; manner; custom; sort; way." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="After a fashion" {
-    definition "to a certain extent; in a sort"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form; to give shape or figure to; to mold." {
+      
+      example sentence="Here the loud hammer fashions female toys." {
+        citation source="Gay."
+      }
+      
+      example sentence="""
+Ingenious art . . . 
+ Steps forth to fashion and refine the age.
+""" {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="To fit; to adapt; to accommodate; – with to." {
+      
+      example sentence="Laws ought to be fashioned to the manners and conditions of the people." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To make according to the rule prescribed by custom." {
+      
+      example sentence="Fashioned plate sells for more than its weight." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="To forge or counterfeit." {
+      
+      label type="domain" value="Knitting Machine"
+    }
   }
-
-  phrase key="Fashion piece" {
-    definition "one of the timbers which terminate the transom, and define the shape of the stern"
-  }
-
-  phrase key="Fashion plate" {
-    definition "To form; to give shape or figure to; to mold. Here the loud hammer fashions female toys. --Gay. Ingenious art . . . Steps forth to fashion and refine the age. --Cowper"
-  }
-
-  phrase key="Fashioning needle" {
-    definition "a needle used for widening or narrowing the work and thus shaping it"
-  }
-
 }

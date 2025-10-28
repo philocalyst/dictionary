@@ -1,41 +1,61 @@
 dictionary-entry headword="Wade" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
-  part-of-speech pos="verb" {
-    sense definition="Wade , v. t. To pass or cross by wading; as, he waded ?he rivers and swamps. Wade \\Wade\\, n. Woad. --Mortimer. Wade \\Wade\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Waded"
-    }
-
-  }
-
+  
+  etymology "[OE. waden to wade, to go, AS. wadan; akin to OFries. wada, D. waden, OHG. watan, Icel. va�a, Sw. vada, Dan. vade, L. vadere to go, walk, vadum a ford. Cf. Evade, Invade, Pervade, Waddle.]"
+  
   part-of-speech pos="noun" {
-    sense definition="An herbaceous cruciferous plant (). It was formerly cultivated for the blue coloring matter derived from its leaves" {
-      label type="domain" value="Botany"
-      cross-reference type="related term" target="Isatis tinctoria"
+    
+    sense definition="Woad." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A blue dyestuff, or coloring matter, consisting of the powdered and fermented leaves of the Isatis tinctoria. It is now superseded by indigo, but is somewhat used with indigo as a ferment in dyeing. Their bodies . . . painted with woad in sundry figures. --Milton" {
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To go; to move forward." {
+      
+      example sentence="""
+When might is joined unto cruelty,
+ Alas, too deep will the venom wade.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Forbear, and wade no further in this speech." {
+        citation source="Old Play."
+      }
     }
-
+    
+    sense definition="To walk in a substance that yields to the feet; to move, sinking at each step, as in water, mud, sand, etc." {
+      
+      example sentence="""
+So eagerly the fiend . . . 
+ With head, hands, wings, or feet, pursues his way,
+ And swims, or sinks, or wades, or creeps, or flies.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Hence, to move with difficulty or labor; to proceed slowly among objects or circumstances that constantly hinder or embarrass; as, to wade through a dull book." {
+      
+      example sentence="And wades through fumes, and gropes his way." {
+        citation source="Dryden."
+      }
+      
+      example sentence="The king’s admirable conduct has waded through all these difficulties." {
+        citation source="Davenant."
+      }
+    }
   }
-
-  phrase key="Wading" {
-    definition "] [OE. waden to wade, to go, AS. wadan; akin to OFries. wada, D. waden, OHG. watan, Icel. va?a, Sw. vada, Dan. vade, L. vadere to go, walk, vadum a ford. Cf"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pass or cross by wading; as, he waded the rivers and swamps." {
+    }
   }
-
-  phrase key="Invade" {
-    definition "To go; to move forward. When might is joined unto cruelty, Alas, too deep will the venom wade. --Chaucer. Forbear, and wade no further in this speech. --Old Play"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of wading." {
+    }
   }
-
-  phrase key="Wild woad" {
-    definition "the weld (). See"
-  }
-
-  phrase key="Woad mill" {
-    definition "a mill grinding and preparing woad"
-  }
-
 }

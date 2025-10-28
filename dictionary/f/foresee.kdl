@@ -1,18 +1,29 @@
 dictionary-entry headword="Foresee" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fore*see\"" region="General American"
-
-  etymology "AS. forese['o"
-
-  part-of-speech pos="adjective" {
-    sense definition="To see beforehand; to have prescience of; to foreknow. A prudent man foreseeth the evil. --Prov. xxii" {
+  
+  etymology "[AS. foreseón; fore + seón to see. See See, transitive verb]"
+  pronunciation respelling="Fore-see′" language="en" script="Latn"
+  pronunciation respelling="Fore-see′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To see beforehand; to have prescience of; to foreknow." {
+      
+      example sentence="A prudent man foreseeth the evil." {
+        citation source="Prov. xxii. 3."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="2. To provide. [Obs.] Great shoals of people, which go on to populate, without foreseeing means of life. --Bacon. Foresee \\Fore*see\"\\, v. i. To have or exercise foresight. [Obs.]" {
+    
+    sense definition="To provide." {
+      
+      example sentence="Great shoals of people, which go on to populate, without foreseeing means of life." {
+        citation source="Bacon."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To have or exercise foresight." {
+    }
+  }
 }

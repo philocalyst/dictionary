@@ -1,16 +1,32 @@
 dictionary-entry headword="Feeble" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fee\"ble" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Feeble (f\"b'l), a. [Compar. (-bl[~e]r); superl. (-bl[e^]st).] [OE. feble, OF. feble, flebe, floibe, floible, foible, F. faible, L. flebilis to be wept over, lamentable, wretched, fr. flere to weep. Cf" {
-      cross-reference type="related term" target="Feebler"
-      cross-reference type="related term" target="Feeblest"
+  
+  etymology "[OE. feble, OF. feble, flebe, floibe, floible, foible, F. faible, L. flebilis to be wept over, lamentable, wretched, fr. flere to weep. Cf. Foible.]"
+  pronunciation respelling="(fē′b’l)" language="en" script="Latn"
+  pronunciation respelling="(-blẽr)" language="en" script="Latn"
+  pronunciation respelling="(-blĕst)" language="en" script="Latn"
+  pronunciation respelling="Fee′ble " language="en" script="Latn"
+  pronunciation respelling="Fee′ble" language="en" script="Latn"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Deficient in physical strength; weak; infirm; debilitated." {
+      
+      example sentence="Carried all the feeble of them upon asses." {
+        citation source="2 Chron. xxviii. 15."
+      }
     }
-
+    
+    sense definition="Wanting force, vigor, or efficiency in action or expression; not full, loud, bright, strong, rapid, etc.; faint; as, a feeble color; feeble motion." {
+    }
   }
-
-  phrase key="Foible" {
-    definition "Deficient in physical strength; weak; infirm; debilitated. Carried all the feeble of them upon asses. --2 Chron. xxviii"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make feble; to enfeeble." {
+      
+      example sentence="Shall that victorious hand be feebled here?" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

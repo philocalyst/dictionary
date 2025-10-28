@@ -1,25 +1,35 @@
 dictionary-entry headword="Anything" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A\"ny*thing" region="General American"
-
-  etymology "Colloq. or Lowx"
-
-  part-of-speech pos="interjection" {
-    sense definition="Any object, act, state, event, or fact whatever; thing of any kind; something or other; aught; as, I would not do it for anything. Did you ever know of anything so unlucky? --A. Trollope. They do not know that anything is amiss with them. --W. G. Sumner" {
+  pronunciation respelling="A′ny-thing" language="en" script="Latn"
+  pronunciation respelling="A′ny-thing" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Any object, act, state, event, or fact whatever; thing of any kind; something or other; aught; as, I would not do it for anything." {
+      
+      example sentence="Did you ever know of anything so unlucky?" {
+        citation source="A. Trollope."
+      }
+      
+      example sentence="They do not know that anything is amiss with them." {
+        citation source="W. G. Sumner."
+      }
     }
-
-    sense definition="Expressing an indefinite comparison; -- with as or like. I fear your girl will grow as proud as anything. --Richardson. Note: Any thing, written as two words, is now commonly used in contradistinction to any person or anybody. Formerly it was also separated when used in the wider sense. --De Foe" {
-      example "Necessity drove them to undertake any thing and venture any thing."
+    
+    sense definition="Expressing an indefinite comparison; – with as or like." {
+      
+      example sentence="I fear your girl will grow as proud as anything." {
+        citation source="Richardson."
+      }
     }
-
   }
-
-  phrase key="Anything but" {
-    definition "not at all or in any respect. --Hawthorne"
-    example "The battle was a rare one, and the victory anything but secure."
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In any measure; anywise; at all." {
+      
+      example sentence="Mine old good will and hearty affection towards you is not . . . anything at all quailed." {
+        citation source="Robynson (More’s Utopia)."
+      }
+    }
   }
-
-  phrase key="Anything like" {
-    definition "in any respect; at all; as, I can not give anything like a fair sketch of his trials"
-  }
-
 }

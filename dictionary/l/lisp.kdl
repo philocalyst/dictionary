@@ -1,30 +1,45 @@
 dictionary-entry headword="Lisp" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To pronounce with a lisp" {
+  
+  etymology "[OE. lispen, lipsen, AS. wlisp stammering, lisping; akin to D. & OHG. lispen to lisp, G. lispeln, Sw. läspa, Dan. lespe.]"
+  pronunciation respelling="(lĭsp)" language="en" script="Latn"
+  pronunciation respelling="(lĭspt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pronounce the sibilant letter s imperfectly; to give s and z the sound of th; – a defect common among children." {
     }
-
-    sense definition="To utter with imperfect articulation; to express with words pronounced imperfectly or indistinctly, as a child speaks; hence, to express by the use of simple, childlike language. To speak unto them after their own capacity, and to lisp the words unto them according as the babes and children of that age might sound them again. --Tyndale" {
+    
+    sense definition="To speak with imperfect articulation; to mispronounce, as a child learning to talk." {
+      
+      example sentence="""
+As yet a child, nor yet a fool to fame,
+ I lisped in numbers, for the numbers came.
+""" {
+        citation source="Pope."
+      }
     }
-
-    sense definition="To pronounce the sibilant letter s imperfectly; to give s and z the sound of th; -- a defect common among children" {
+    
+    sense definition="To speak hesitatingly with a low voice, as if afraid." {
+      
+      example sentence="Lest when my lisping, guilty tongue should halt." {
+        citation source="Drayton."
+      }
     }
-
-    sense definition="To speak with imperfect articulation; to mispronounce, as a child learning to talk. As yet a child, nor yet a fool to fame, I lisped in numbers, for the numbers came. --Pope" {
-    }
-
-    sense definition="To speak hesitatingly with a low voice, as if afraid. Lest when my lisping, guilty tongue should halt. --Drayton. Lisp \\Lisp\\, n. The habit or act of lisping. See , v. i., 1. I overheard her answer, with a very pretty lisp, --Tatler" {
-      example "O! Strephon, you are a dangerous creature."
-      cross-reference type="related term" target="Lisp"
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To speak with reserve or concealment; to utter timidly or confidentially; as, to lisp treason. Lisp \\Lisp\\ (lsp), v. i. [imp. & p. p. (l[i^]spt); p. pr. & vb. n. .] [OE. lispen, lipsen, AS. wlisp stammering, lisping; akin to D. & OHG. lispen to lisp, G. lispeln, Sw. l[\"a]spa, Dan. lespe.]" {
-      cross-reference type="related term" target="Lisped"
-      cross-reference type="related term" target="Lisping"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pronounce with a lisp." {
     }
-
+    
+    sense definition="To utter with imperfect articulation; to express with words pronounced imperfectly or indistinctly, as a child speaks; hence, to express by the use of simple, childlike language." {
+      
+      example sentence="To speak unto them after their own capacity, and to lisp the words unto them according as the babes and children of that age might sound them again." {
+        citation source="Tyndale."
+      }
+    }
+    
+    sense definition="To speak with reserve or concealment; to utter timidly or confidentially; as, to lisp treason." {
+    }
   }
-
 }

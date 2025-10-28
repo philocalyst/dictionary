@@ -1,38 +1,58 @@
 dictionary-entry headword="Deed" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[AS. dǣd; akin to OS. dād, D. & Dan. daad, G. that, Sw. dåd, Goth. dēds; fr. the root of do. See Do, transitive verb]"
+  pronunciation respelling="(dēd)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="That which is done or effected by a responsible agent; an act; an action; a thing done; -- a word of extensive application, including, whatever is done, good or bad, great or small. And Joseph said to them, What deed is this which ye have done? --Gen. xliv" {
+    
+    sense definition="Dead." {
     }
-
-    sense definition="A sealed instrument in writing, on paper or parchment, duly executed and delivered, containing some transfer, bargain, or contract. Note: The term is generally applied to conveyances of real estate, and it is the prevailing doctrine that a deed must be signed as well as sealed, though at common law signing was formerly not necessary" {
-      label type="domain" value="Law"
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="We receive the due reward of our deeds. --Luke xxiii. 41. Would serve his kind in deed and word. --Tennyson" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="That which is done or effected by a responsible agent; an act; an action; a thing done; – a word of extensive application, including, whatever is done, good or bad, great or small." {
+      
+      example sentence="And Joseph said to them, What deed is this which ye have done?" {
+        citation source="Gen. xliv. 15."
+      }
+      
+      example sentence="We receive the due reward of our deeds." {
+        citation source="Luke xxiii. 41."
+      }
+      
+      example sentence="Would serve his kind in deed and word." {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="Illustrious act; achievement; exploit. --Spenser. Whose deeds some nobler poem shall adorn. --Dryden" {
-      example "Knightly deeds."
+    
+    sense definition="Illustrious act; achievement; exploit." {
+      
+      example sentence="Whose deeds some nobler poem shall adorn." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Power of action; agency; efficiency. [Obs.] To be, both will and deed, created free. --Milton" {
+    
+    sense definition="Power of action; agency; efficiency." {
+      
+      example sentence="To be, both will and deed, created free." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Fact; reality; -- whence we have indeed" {
+    
+    sense definition="Fact; reality; – whence we have indeed." {
     }
-
+    
+    sense definition="A sealed instrument in writing, on paper or parchment, duly executed and delivered, containing some transfer, bargain, or contract." {
+    }
+    
+    sense definition="Performance; – followed by of." {
+    }
   }
-
-  phrase key="Blank deed" {
-    definition "Performance; -- followed by of. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To convey or transfer by deed; as, he deeded all his estate to his eldest son." {
+    }
   }
-
-  phrase key="In deed" {
-    definition "in fact; in truth; verily. See . Deed \\Deed\\, v. t. To convey or transfer by deed; as, he deeded all his estate to his eldest son"
-  }
-
 }

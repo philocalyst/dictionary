@@ -1,17 +1,23 @@
 dictionary-entry headword="County" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Coun\"ty" region="General American"
-
-  etymology "F. comt?, fr. LL. comitatus. See {Count}."
-
-  part-of-speech pos="adjective" {
-    sense definition="An earldom; the domain of a count or earl. [Obs.]" {
+  
+  etymology "[F. comté, fr. LL. comitatus. See Count.]"
+  pronunciation respelling="(koun′ty̆)" language="en" script="Latn"
+  pronunciation respelling="(-tĭz)" language="en" script="Latn"
+  pronunciation respelling="Coun′ty " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An earldom; the domain of a count or earl." {
     }
-
-    sense definition="A circuit or particular portion of a state or kingdom, separated from the rest of the territory, for certain purposes in the administration of justice and public affairs; -- called also a . See . Every county, every town, every family, was in agitation. --Macaulay" {
-      cross-reference type="related term" target="shire"
-      cross-reference type="related term" target="Shire"
+    
+    sense definition="A circuit or particular portion of a state or kingdom, separated from the rest of the territory, for certain purposes in the administration of justice and public affairs; – called also a shire. See Shire." {
+      
+      example sentence="Every county, every town, every family, was in agitation." {
+        citation source="Macaulay."
+      }
     }
-
+    
+    sense definition="A count; an earl or lord." {
+    }
   }
-
 }

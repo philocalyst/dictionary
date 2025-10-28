@@ -1,24 +1,73 @@
 dictionary-entry headword="Rage" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F., fr. L. rabies, fr. rabere to rave; cf. Skr. rabh to seize, rabhas violence. Cf. Rabid, Rabies, Rave.]"
+  pronunciation respelling="(rāj)" language="en" script="Latn"
+  pronunciation respelling="(rājd)" language="en" script="Latn"
+  pronunciation respelling="(rā′jĭng)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Rage , n. [F., fr. L. rabies, fr. rabere to rave; cf. Skr. rabh to seize, rabhas violence. Cf" {
-      cross-reference type="related term" target="Rabid"
-      cross-reference type="related term" target="Rabies"
+    
+    sense definition="Violent excitement; eager passion; extreme vehemence of desire, emotion, or suffering, mastering the will." {
+      
+      example sentence="He appeased the rage of hunger with some scraps of broken meat." {
+        citation source="Macaulay."
+      }
+      
+      example sentence="Convulsed with a rage of grief." {
+        citation source="Hawthorne."
+      }
     }
-
+    
+    sense definition="Especially, anger accompanied with raving; overmastering wrath; violent anger; fury." {
+      
+      example sentence="torment, and loud lament, and furious rage." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A violent or raging wind." {
+    }
+    
+    sense definition="The subject of eager desire; that which is sought after, or prosecuted, with unreasonable or excessive passion; as, to be all the rage." {
+    }
   }
-
-  phrase key="Rave" {
-    definition "Violent excitement; eager passion; extreme vehemence of desire, emotion, or suffering, mastering the will. --Bacon. He appeased the rage of hunger with some scraps of broken meat. --Macaulay. Convulsed with a rage of grief. --Hawthorne"
-    example "In great rage of pain."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To be furious with anger; to be exasperated to fury; to be violently agitated with passion." {
+      
+      example sentence="""
+When one so great begins to rage, he is hunted
+ Even to falling.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To be violent and tumultuous; to be violently driven or agitated; to act or move furiously; as, the raging sea or winds." {
+      
+      example sentence="Why do the heathen rage?" {
+        citation source="Ps. ii. 1."
+      }
+      
+      example sentence="""
+The madding wheels
+ Of brazen chariots raged; dire was the noise.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To ravage; to prevail without restraint, or with destruction or fatal effect; as, the plague raged in Cairo." {
+    }
+    
+    sense definition="To toy or act wantonly; to sport." {
+    }
   }
-
-  phrase key="Anger" {
-    definition "Rage \\Rage\\, v. t. To enrage. --Shak. Rage \\Rage\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To enrage." {
+    }
   }
-
-  phrase key="Raging" {
-    definition "To be furious with anger; to be exasperated to fury; to be violently agitated with passion. --Milton. When one so great begins to rage, he a hunted Even to falling. --Shak"
-    example "Whereat he inly raged."
-  }
-
 }

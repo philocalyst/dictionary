@@ -1,22 +1,77 @@
 dictionary-entry headword="Strength" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[OE. strengthe, AS. strengðu, fr. strang strong. See Strong.]"
+  
   part-of-speech pos="noun" {
-    sense definition="The quality or state of being strong; ability to do or to bear; capacity for exertion or endurance, whether physical, intellectual, or moral; force; vigor; power; as, strength of body or of the arm; strength of mind, of memory, or of judgment. All his [Samson's] strength in his hairs were. --Chaucer. Thou must outlive Thy youth, thy strength, thy beauty. --Milton" {
+    
+    sense definition="The quality or state of being strong; ability to do or to bear; capacity for exertion or endurance, whether physical, intellectual, or moral; force; vigor; power; as, strength of body or of the arm; strength of mind, of memory, or of judgment." {
+      
+      example sentence="All his [Samson’s] strength in his hairs were." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+Thou must outlive
+ Thy youth, thy strength, thy beauty.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Power to resist force; solidity or toughness; the quality of bodies by which they endure the application of force without breaking or yielding; -- in this sense opposed to" {
+    
+    sense definition="Power to resist force; solidity or toughness; the quality of bodies by which they endure the application of force without breaking or yielding; – in this sense opposed to frangibility; as, the strength of a bone, of a beam, of a wall, a rope, and the like." {
     }
-
+    
+    sense definition="Power of resisting attacks; impregnability." {
+    }
+    
+    sense definition="That quality which tends to secure results; effective power in an institution or enactment; security; validity; legal or moral force; logical conclusiveness; as, the strength of social or legal obligations; the strength of law; the strength of public opinion; strength of evidence; strength of argument." {
+    }
+    
+    sense definition="One who, or that which, is regarded as embodying or affording force, strength, or firmness; that on which confidence or reliance is based; support; security." {
+      
+      example sentence="God is our refuge and strength." {
+        citation source="Ps. xlvi. 1."
+      }
+      
+      example sentence="What they boded would be a mischief to us, you are providing shall be one of our principal strengths." {
+        citation source="Sprat."
+      }
+      
+      example sentence="Certainly there is not a greater strength against temptation." {
+        citation source="Jer. Taylor."
+      }
+    }
+    
+    sense definition="Force as measured; amount, numbers, or power of any body, as of an army, a navy, and the like; as, what is the strength of the enemy by land, or by sea?" {
+    }
+    
+    sense definition="Vigor or style; force of expression; nervous diction; – said of literary work." {
+      
+      example sentence="""
+And praise the easy vigor of a life
+ Where Denham's strength and Waller's sweetness join.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Intensity; – said of light or color." {
+      
+      example sentence="Bright Phoebus in his strength." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Intensity or degree of the distinguishing and essential element; spirit; virtue; excellence; – said of liquors, solutions, etc.; as, the strength of wine or of acids." {
+    }
+    
+    sense definition="A strong place; a stronghold." {
+    }
   }
-
-  phrase key="frangibility" {
-    definition "Power of resisting attacks; impregnability. ``Our castle's strength will laugh a siege to scorn.'' --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To strengthen." {
+    }
   }
-
-  phrase key="On" {
-    definition "or , , in reliance upon. --Addison. Syn: Force; robustness; toughness; hardness; stoutness; brawniness; lustiness; firmness; puissance; support; spirit; validity; authority. See"
-    example "The allies, after a successful summer, are too apt, upon the strength of it, to neglect their preparations for the ensuing campaign."
-  }
-
 }

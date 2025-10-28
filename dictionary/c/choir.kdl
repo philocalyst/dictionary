@@ -1,33 +1,20 @@
 dictionary-entry headword="Choir" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. quer, OF. cuer, F. ch[oe"
-
-  part-of-speech pos="adjective" {
-    sense definition="A band or organized company of singers, especially in church service. [Formerly written also .]" {
-      cross-reference type="related term" target="quire"
-    }
-
-    sense definition="That part of a church appropriated to the singers" {
-    }
-
-  }
-
+  
+  etymology "[OE. quer, OF. cuer, F. chœur, fr. L. chorus a choral dance, chorus, choir, fr. Gr. �, orig. dancing place; prob. akin to � inclosure, L. hortus garden, and E. yard. See Chorus.]"
+  
   part-of-speech pos="noun" {
-    sense definition="The chancel" {
-      label type="domain" value="Arch"
+    
+    sense definition="A band or organized company of singers, especially in church service." {
     }
-
+    
+    sense definition="That part of a church appropriated to the singers." {
+    }
+    
+    sense definition="The chancel." {
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Choir organ" {
-    definition "one of the three or five distinct organs included in the full organ, each separable from the rest, but all controlled by one performer; a portion of the full organ, complete in itself, and more practicable for ordinary service and in the accompanying of the vocal choir"
-  }
-
-  phrase key="Choir screen" {
-    definition "a screen or low wall separating the choir from the aisles"
-  }
-
-  phrase key="Choir service" {
-    definition "the service of singing performed by the choir. --T. Warton"
-  }
-
 }

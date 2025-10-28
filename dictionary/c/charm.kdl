@@ -1,39 +1,103 @@
 dictionary-entry headword="Charm" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. charme, fr. L. carmen song, verse, incantation, for casmen, akin to Skr. [,c"
-
-  part-of-speech pos="adjective" {
-    sense definition="A melody; a song. [Obs.] With charm of earliest birds. --Milton. Free liberty to chant our charms at will. --Spenser" {
-    }
-
-    sense definition="A word or combination of words sung or spoken in the practice of magic; a magical combination of words, characters, etc.; an incantation. My high charms work. --Shak" {
-    }
-
-    sense definition="Any small decorative object worn on the person, as a seal, a key, a silver whistle, or the like. Bunches of charms are often worn at the watch chain. Syn: Syn. - Spell; incantation; conjuration; enchantment; fascination; attraction. Charm \\Charm\\, v. i" {
-    }
-
-    sense definition="2. To act as, or produce the effect of, a charm; to please greatly; to be fascinating" {
-    }
-
-    sense definition="To make a musical sound. [Obs.] --Milton. Charm \\Charm\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Charmed"
-    }
-
-  }
-
+  
+  etymology "[F. charme, fr. L. carmen song, verse, incantation, for casmen, akin to Skr. çasman, çasā, a laudatory song, from a root signifying to praise, to sing.]"
+  pronunciation respelling="(chärm)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which exerts an irresistible power to please and attract; that which fascinates; any alluring quality. Charms strike the sight, but merit wins the soul. --Pope. The charm of beauty's powerful glance. --Milton" {
+    
+    sense definition="A melody; a song." {
+      
+      example sentence="With charm of earliest birds." {
+        citation source="Milton."
+      }
+      
+      example sentence="Free liberty to chant our charms at will." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Anything worn for its supposed efficacy to the wearer in averting ill or securing good fortune" {
+    
+    sense definition="A word or combination of words sung or spoken in the practice of magic; a magical combination of words, characters, etc.; an incantation." {
+      
+      example sentence="My high charms work." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="To use magic arts or occult power; to make use of charms. The voice of charmers, charming never so wisely. --Ps. lviii" {
+    
+    sense definition="That which exerts an irresistible power to please and attract; that which fascinates; any alluring quality." {
+      
+      example sentence="Charms strike the sight, but merit wins the soul." {
+        citation source="Pope."
+      }
+      
+      example sentence="The charm of beauty’s powerful glance." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Anything worn for its supposed efficacy to the wearer in averting ill or securing good fortune." {
+    }
+    
+    sense definition="Any small decorative object worn on the person, as a seal, a key, a silver whistle, or the like. Bunches of charms are often worn at the watch chain." {
+    }
   }
-
-  phrase key="Charming" {
-    definition "To make music upon; to tune. [Obs. & R.] Here we our slender pipes may safely charm. --Spenser"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To make music upon; to tune." {
+      
+      example sentence="Here we our slender pipes may safely charm." {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To subdue, control, or summon by incantation or supernatural influence; to affect by magic." {
+      
+      example sentence="No witchcraft charm thee!" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To subdue or overcome by some secret power, or by that which gives pleasure; to allay; to soothe." {
+      
+      example sentence="Music the fiercest grief can charm." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To attract irresistibly; to delight exceedingly; to enchant; to fascinate." {
+      
+      example sentence="""
+They, on their mirth and dance
+ Intent, with jocund music charm his ear.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To protect with, or make invulnerable by, spells, charms, or supernatural influences; as, a charmed life." {
+      
+      example sentence="""
+I, in my own woe charmed,
+ Could not find death.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To use magic arts or occult power; to make use of charms." {
+      
+      example sentence="The voice of charmers, charming never so wisely." {
+        citation source="Ps. lviii. 5."
+      }
+    }
+    
+    sense definition="To act as, or produce the effect of, a charm; to please greatly; to be fascinating." {
+    }
+    
+    sense definition="To make a musical sound." {
+    }
+  }
 }

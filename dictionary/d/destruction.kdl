@@ -1,24 +1,44 @@
 dictionary-entry headword="Destruction" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*struc\"tion" region="General American"
-
-  etymology "L. destructio: cf. F. destruction. See {Destroy}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of destroying; a tearing down; a bringing to naught; subversion; demolition; ruin; slaying; devastation. The Jews smote all their enemies with the stroke of the sword, and slaughter, and destruction. --Esth. ix. 5. 'Tis safer to be that which we destroy Than by destruction dwell in doubtful joy. --Shak. Destruction of venerable establishment. --Hallam" {
-    }
-
-    sense definition="A destroying agency; a cause of ruin or of devastation; a destroyer. The destruction that wasteth at noonday. --Ps. xci" {
-    }
-
-  }
-
+  
+  etymology "[L. destructio: cf. F. destruction. See Destroy.]"
+  pronunciation respelling="De-struc′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The state of being destroyed, demolished, ruined, slain, or devastated. This town came to destruction. --Chaucer. Thou castedst them down into destruction. --Ps. lxxiii. 18" {
+    
+    sense definition="The act of destroying; a tearing down; a bringing to naught; subversion; demolition; ruin; slaying; devastation." {
+      
+      example sentence="The Jews smote all their enemies with the stroke of the sword, and slaughter, and destruction." {
+        citation source="Esth. ix. 5."
+      }
+      
+      example sentence="""
+’Tis safer to be that which we destroy
+ Than by destruction dwell in doubtful joy.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Destruction of venerable establishment." {
+        citation source="Hallam."
+      }
     }
-
-    sense definition="Syn: Demolition; subversion; overthrow; desolation; extirpation; extinction; devastation; downfall; extermination; havoc; ruin" {
+    
+    sense definition="The state of being destroyed, demolished, ruined, slain, or devastated." {
+      
+      example sentence="This town came to destruction." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Thou castedst them down into destruction." {
+        citation source="Ps. lxxiii. 18."
+      }
     }
-
+    
+    sense definition="A destroying agency; a cause of ruin or of devastation; a destroyer." {
+      
+      example sentence="The destruction that wasteth at noonday." {
+        citation source="Ps. xci. 6."
+      }
+    }
   }
-
 }

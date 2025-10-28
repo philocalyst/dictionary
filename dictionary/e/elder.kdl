@@ -1,50 +1,59 @@
 dictionary-entry headword="Elder" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Eld\"er" region="General American"
-
-  etymology "AS. yldra, compar. of eald old. See {Old}."
-
-  part-of-speech pos="noun" {
-    sense definition="Older; more aged, or existing longer. Let the elder men among us emulate their own earlier deeds. --Jowett (Thucyd. )" {
-    }
-
-    sense definition="But ask of elder days, earth's vernal hour. --Keble" {
-    }
-
-  }
-
+  
+  etymology "[AS. yldra, compar. of eald old. See Old.]"
+  pronunciation respelling="Eld′er" language="en" script="Latn"
+  pronunciation respelling="Eld′er" language="en" script="Latn"
+  pronunciation respelling="El′der" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Born before another; prior in years; senior; earlier; older; as, his elder brother died in infancy; -- opposed to , and now commonly applied to a son, daughter, child, brother, etc. The elder shall serve the younger. --Gen. xxv" {
-      cross-reference type="related term" target="younger"
+    
+    sense definition="Older; more aged, or existing longer." {
+      
+      example sentence="Let the elder men among us emulate their own earlier deeds." {
+        citation source="Jowett (Thucyd. )"
+      }
     }
-
+    
+    sense definition="Born before another; prior in years; senior; earlier; older; as, his elder brother died in infancy; – opposed to younger, and now commonly applied to a son, daughter, child, brother, etc." {
+      
+      example sentence="The elder shall serve the younger." {
+        citation source="Gen. xxv. 23."
+      }
+      
+      example sentence="But ask of elder days, earth’s vernal hour." {
+        citation source="Keble."
+      }
+      
+      label type="domain" value="Card Playing"
+    }
   }
-
-  phrase key="Elder hand" {
-    definition "One who is older; a superior in age; a senior. --1 Tim. v"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="One who is older; a superior in age; a senior." {
+    }
+    
+    sense definition="An aged person; one who lived at an earlier period; a predecessor." {
+      
+      example sentence="Carry your head as your elders have done." {
+        citation source="L'Estrange."
+      }
+    }
+    
+    sense definition="A person who, on account of his age, occupies the office of ruler or judge; hence, a person occupying any office appropriate to such as have the experience and dignity which age confers; as, the elders of Israel; the elders of the synagogue; the elders in the apostolic church." {
+    }
+    
+    sense definition="A clergyman authorized to administer all the sacraments; as, a traveling elder." {
+      
+      label type="domain" value="Meth. Ch."
+    }
   }
-
-  phrase key="Presiding elder" {
-    definition "an elder commissioned by a bishop to have the oversight of the churches and preachers in a certain district"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A genus of shrubs (Sambucus) having broad umbels of white flowers, and small black or red berries." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="Ruling elder" {
-    definition "a lay presbyter or member of a Presbyterian church session. --Schaff. Elder \\El\"der\\, n. A genus of shrubs () having broad umbels of white flowers, and small black or red berries. Note: The common North American species is ; the common European species () forms a small tree. The red-berried elder is . The berries are diaphoretic and aperient"
-  }
-
-  phrase key="Box elder" {
-    definition "See under 1st"
-  }
-
-  phrase key="Dwarf elder" {
-    definition "See"
-  }
-
-  phrase key="Elder tree" {
-    definition "Same as . --Shak"
-  }
-
-  phrase key="Marsh elder" {
-    definition "the cranberry tree )"
-  }
-
 }

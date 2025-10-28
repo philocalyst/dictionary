@@ -1,49 +1,71 @@
 dictionary-entry headword="Virgin" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vir\"gin" region="General American"
-
-  etymology "L. virgo, -inis: cf. OF. virgine, virgene, virge, vierge, F. vierge."
-
-  part-of-speech pos="adjective" {
-    sense definition="Being a virgin; chaste; of or pertaining to a virgin; becoming a virgin; maidenly; modest; indicating modesty; as, a virgin blush. --Cowley. Innocence and virgin modesty . . . That would be wooed, and unsought be won. --Milton" {
-      example "Virgin shame."
-    }
-
-    sense definition="Pure; undefiled; unmixed; fresh; new; as, virgin soil; virgin gold. --G. W. Cable. The white cold virgin snow upon my heart. --Shak. A few ounces of mutton, with a little virgin oil. --Landor" {
-      example "Virgin Dutch."
-    }
-
-    sense definition="A woman who has had no carnal knowledge of man; a maid" {
-    }
-
-    sense definition="A person of the male sex who has not known sexual indulgence. [Archaic] --Wyclif. These are they which were not defiled with women; for they are virgins. --Rev. xiv. 4. He his flesh hath overcome; He was a virgin, as he said. --Gower" {
-    }
-
-    sense definition="(Zo[\"o]l.) A female insect producing eggs from which young are hatched, though there has been no fecundation by a male; a parthenogenetic insect" {
-    }
-
-  }
-
+  
+  etymology "[L. virgo, -inis: cf. OF. virgine, virgene, virge, vierge, F. vierge.]"
+  pronunciation respelling="Vir′gin" language="en" script="Latn"
+  pronunciation respelling="Vir′gin" language="en" script="Latn"
+  pronunciation respelling="Vir′gin" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Not yet pregnant; impregnant. --Milton. Virgin \\Vir\"gin\\, n" {
+    
+    sense definition="A woman who has had no carnal knowledge of man; a maid." {
     }
-
-    sense definition="See" {
-      label type="domain" value="Astron"
-      cross-reference type="related term" target="Virgo"
+    
+    sense definition="A person of the male sex who has not known sexual indulgence." {
+      
+      example sentence="These are they which were not defiled with women; for they are virgins." {
+        citation source="Rev. xiv. 4."
+      }
+      
+      example sentence="""
+He his flesh hath overcome;
+ He was a virgin, as he said.
+""" {
+        citation source="Gower."
+      }
     }
-
-    sense definition="(Zo[\"o]l.) Any one of several species of gossamer-winged butterflies of the family" {
-      cross-reference type="related term" target="Lyc[ae]nid[ae]"
+    
+    sense definition="See Virgo." {
     }
-
+    
+    sense definition="Any one of several species of gossamer-winged butterflies of the family Lycaenidae." {
+    }
+    
+    sense definition="A female insect producing eggs from which young are hatched, though there has been no fecundation by a male; a parthenogenetic insect." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
-  phrase key="The Virgin" {
-    definition "or , the Virgin Mary, the Mother of our Lord"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Being a virgin; chaste; of or pertaining to a virgin; becoming a virgin; maidenly; modest; indicating modesty; as, a virgin blush." {
+      
+      example sentence="""
+Innocence and virgin modesty . . . 
+ That would be wooed, and unsought be won.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Pure; undefiled; unmixed; fresh; new; as, virgin soil; virgin gold." {
+      
+      example sentence="The white cold virgin snow upon my heart." {
+        citation source="Shak."
+      }
+      
+      example sentence="A few ounces of mutton, with a little virgin oil." {
+        citation source="Landor."
+      }
+    }
+    
+    sense definition="Not yet pregnant; impregnant." {
+    }
   }
-
-  phrase key="Virgin's bower" {
-    definition "a name given to several climbing plants of the genus , as of Europe, and of North America. Virgin \\Vir\"gin\\, v. i. To act the virgin; to be or keep chaste; -- followed by it. See , 5. ``My true lip hath virgined it e'er since [that kiss].'' --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To act the virgin; to be or keep chaste; – followed by it. See It, 5." {
+    }
   }
-
 }

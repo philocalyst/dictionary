@@ -1,26 +1,88 @@
 dictionary-entry headword="Help" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Helped}(Obs. imp. {Holp}, p. p. {Holpen}; p. pr. & vb. n. {Helping}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To furnish with strength or means for the successful performance of any action or the attainment of any object; to aid; to assist; as, to help a man in his work; to help one to remember; -- the following infinitive is commonly used without to; as, --Longfellow" {
-      example "Help me scale yon balcony."
+  
+  etymology "[AS. helpan; akin to OS. helpan, D. helpen, G. helfen, OHG. helfan, Icel. hjālpa, Sw. hjelpa, Dan. hielpe, Goth. hilpan; cf. Lith. szelpti, and Skr. klp to be fitting.]"
+  pronunciation respelling="(hĕlp)" language="en" script="Latn"
+  pronunciation respelling="(hĕlpt)" language="en" script="Latn"
+  pronunciation respelling="(hōlp)" language="en" script="Latn"
+  pronunciation respelling="(hōl′p’n)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish with strength or means for the successful performance of any action or the attainment of any object; to aid; to assist; as, to help a man in his work; to help one to remember; – the following infinitive is commonly used without to; as, “Help me scale yon balcony.”" {
     }
-
-    sense definition="To furnish with relief, as in pain or disease; to be of avail against; -- sometimes with of before a word designating the pain or disease, and sometimes having such a word for the direct object. Help \\Help\\, v. i. To lend aid or assistance; to contribute strength or means; to avail or be of use; to assist. A generous present helps to persuade, as well as an agreeable person. --Garth" {
-      example "To help him of his blindness."
+    
+    sense definition="To furnish with the means of deliverance from trouble; as, to help one in distress; to help one out of prison." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To furnish with the means of deliverance from trouble; as, to help one in distress; to help one out of prison. --Shak" {
-      example "God help, poor souls, how idly do they talk!"
+    
+    sense definition="To furnish with relief, as in pain or disease; to be of avail against; – sometimes with of before a word designating the pain or disease, and sometimes having such a word for the direct object." {
+      
+      example sentence="The true calamus helps coughs." {
+        citation source="Gerarde."
+      }
     }
-
+    
+    sense definition="To change for the better; to remedy." {
+      
+      example sentence="Cease to lament for what thou canst not help." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To prevent; to hinder; as, the evil approaches, and who can help it?" {
+    }
+    
+    sense definition="To forbear; to avoid." {
+      
+      example sentence="I can not help remarking the resemblance betwixt him and our author." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To wait upon, as the guests at table, by carving and passing food." {
+      
+      example sentence="""
+The god of learning and of light
+ Would want a god himself to help him out.
+""" {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="To help out" {
-    definition "Strength or means furnished toward promoting an object, or deliverance from difficulty or distress; aid; ^; also, the person or thing furnishing the aid; as, he gave me a help of fifty dollars. Give us help from trouble, for vain is the help of man. --Ps. lx. 11. God is . . . a very present help in trouble. --Ps. xlvi. 1. Virtue is a friend and a help to nature. --South"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To lend aid or assistance; to contribute strength or means; to avail or be of use; to assist." {
+      
+      example sentence="A generous present *helps *to persuade, as well as an agreeable person." {
+        citation source="Garth."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Strength or means furnished toward promoting an object, or deliverance from difficulty or distress; aid; ^; also, the person or thing furnishing the aid; as, he gave me a help of fifty dollars." {
+      
+      example sentence="Give us help from trouble, for vain is the help of man." {
+        citation source="Ps. lx. 11."
+      }
+      
+      example sentence="God is . . . a very present help in trouble." {
+        citation source="Ps. xlvi. 1."
+      }
+      
+      example sentence="Virtue is a friend and a help to nature." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="Remedy; relief; as, there is no help for it." {
+    }
+    
+    sense definition="A helper; one hired to help another; also, thew hole force of hired helpers in any business." {
+    }
+    
+    sense definition="Specifically, a domestic servant, man or woman." {
+    }
+  }
 }

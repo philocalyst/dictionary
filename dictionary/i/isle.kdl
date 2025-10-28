@@ -1,16 +1,33 @@
 dictionary-entry headword="Isle" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Obs."
-
+  
+  etymology "[Obs.]"
+  
   part-of-speech pos="noun" {
-    sense definition="An island. [Poetic] Imperial rule of all the seagirt isles. --Milton" {
+    
+    sense definition="See Aisle." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="(Zo[\"o]l.) A spot within another of a different color, as upon the wings of some insects. Isle \\Isle\\, v. t. To cause to become an island, or like an island; to surround or encompass; to island. [Poetic] Isled in sudden seas of light. --Tennyson" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An island." {
+      
+      example sentence="Imperial rule of all the seagirt isles." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="A spot within another of a different color, as upon the wings of some insects." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to become an island, or like an island; to surround or encompass; to island." {
+      
+      example sentence="Isled in sudden seas of light." {
+        citation source="Tennyson."
+      }
+    }
+  }
 }

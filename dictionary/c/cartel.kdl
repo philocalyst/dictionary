@@ -1,23 +1,29 @@
 dictionary-entry headword="Cartel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Car*tel\"" region="General American"
-
-  etymology "F., fr. LL. cartellus a little paper, dim. fr. L. charta. See 1st {Card}."
-
+  
+  etymology "[F., fr. LL. cartellus a little paper, dim. fr. L. charta. See 1st Card.]"
+  pronunciation respelling="Car-tel′" language="en" script="Latn"
+  pronunciation respelling="Car′tel" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An agreement between belligerents for the exchange of prisoners. --Wilhelm" {
-      label type="domain" value="Military"
+    
+    sense definition="An agreement between belligerents for the exchange of prisoners." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A letter of defiance or challenge; a challenge to single combat. [Obs.] He is cowed at the very idea of a cartel., --Sir W. Scott" {
+    
+    sense definition="A letter of defiance or challenge; a challenge to single combat." {
+      
+      example sentence="He is cowed at the very idea of a cartel.," {
+        citation source="Sir W. Scott."
+      }
     }
-
   }
-
-  phrase key="Cartel" {
-    definition "or , a ship employed in the exchange of prisoners, or in carrying propositions to an enemy; a ship beating a flag of truce and privileged from capture. Cartel \\Car\"tel\\, v. t. To defy or challenge. You shall cartel him. --B. Jonson"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To defy or challenge." {
+      
+      example sentence="You shall cartel him." {
+        citation source="B. Jonson."
+      }
+    }
   }
-
 }

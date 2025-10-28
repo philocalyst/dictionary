@@ -1,21 +1,43 @@
 dictionary-entry headword="Mutter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mut\"ter" region="General American"
-
-  etymology "imp. & p. p. {Muttered}; p. pr. & vb. n. {Muttering}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To utter words indistinctly or with a low voice and lips partly closed; esp., to utter indistinct complaints or angry expressions; to grumble; to growl. Wizards that peep, and that mutter. --Is. viii" {
+  
+  etymology "[Prob. of imitative origin; cf. L. muttire, mutire.]"
+  pronunciation respelling="Mut′ter" language="en" script="Latn"
+  pronunciation respelling="Mut′ter" language="en" script="Latn"
+  pronunciation respelling="Mut′ter" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To utter words indistinctly or with a low voice and lips partly closed; esp., to utter indistinct complaints or angry expressions; to grumble; to growl." {
+      
+      example sentence="Wizards that peep, and that mutter." {
+        citation source="Is. viii. 19."
+      }
+      
+      example sentence="""
+Meantime your filthy foreigner will stare,
+ And mutter to himself.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To sound with a low, rumbling noise. Thick lightnings flash, the muttering thunder rolls. --Pope" {
+    
+    sense definition="To sound with a low, rumbling noise." {
+      
+      example sentence="Thick lightnings flash, the muttering thunder rolls." {
+        citation source="Pope."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter with imperfect articulations, or with a low voice; as, to mutter threats." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Meantime your filthy foreigner will stare, And mutter to himself. --Dryden" {
+    
+    sense definition="Repressed or obscure utterance." {
     }
-
   }
-
 }

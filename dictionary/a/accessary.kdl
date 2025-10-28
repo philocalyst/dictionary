@@ -1,24 +1,30 @@
 dictionary-entry headword="Accessary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*ces\"sa*ry" region="General American"
-
+  
+  etymology "[Cf. Accessory and LL. accessarius.]"
+  pronunciation respelling="(#; 277)" language="en" script="Latn"
+  pronunciation respelling="(277)" language="en" script="Latn"
+  pronunciation respelling="Ac-ces′sa-ry " language="en" script="Latn"
+  pronunciation respelling="Ac-ces′sa-ry " language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Accessary (#; 277), a. Accompanying, as a subordinate; additional; accessory; esp., uniting in, or contributing to, a crime, but not as chief actor. See . To both their deaths thou shalt be accessary. --Shak. Amongst many secondary and accessary causes that support monarchy, these are not of least reckoning. --Milton. Accessary \\Ac*ces\"sa*ry\\ (277), n.; pl. . [Cf" {
-      cross-reference type="related term" target="Accessory"
-      cross-reference type="related term" target="Accessaries"
+    
+    sense definition="Accompanying, as a subordinate; additional; accessory; esp., uniting in, or contributing to, a crime, but not as chief actor. See Accessory." {
+      
+      example sentence="To both their deaths thou shalt be accessary." {
+        citation source="Shak."
+      }
+      
+      example sentence="Amongst many secondary and accessary causes that support monarchy, these are not of least reckoning." {
+        citation source="Milton."
+      }
     }
-
   }
-
-  phrase key="Accessory" {
-    definition "and LL. accessarius.] One who, not being present, contributes as an assistant or instigator to the commission of an offense"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who, not being present, contributes as an assistant or instigator to the commission of an offense." {
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Accessary before the fact" {
-    definition "one who commands or counsels an offense, not being present at its commission"
-  }
-
-  phrase key="Accessary after the fact" {
-    definition "one who, after an offense, assists or shelters the offender, not being present at the commission of the offense. Note: This word, as used in law, is spelt accessory by Blackstone and many others; but in this sense is spelt accessary by Bouvier, Burrill, Burns, Whishaw, Dane, and the Penny Cyclopedia; while in other senses it is spelt accessory. In recent text-books on criminal law the distinction is not preserved, the spelling being either accessary or accessory"
-  }
-
 }

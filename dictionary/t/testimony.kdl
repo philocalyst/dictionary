@@ -1,40 +1,53 @@
 dictionary-entry headword="Testimony" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tes\"ti*mo*ny" region="General American"
-
-  etymology "L. testimonium, from testis a witness: cf. OF. testimoine, testemoine, testimonie. See {Testify}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A solemn declaration or affirmation made for the purpose of establishing or proving some fact. Note: Such declaration, in judicial proceedings, may be verbal or written, but must be under oath or affirmation" {
-    }
-
-    sense definition="Witness; evidence; proof of some fact. When ye depart thence, shake off the dust under your feet for a testimony against them. --Mark vi. 11" {
-    }
-
-  }
-
+  
+  etymology "[L. testimonium, from testis a witness: cf. OF. testimoine, testemoine, testimonie. See Testify.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Tes′ti-mo-ny" language="en" script="Latn"
+  pronunciation respelling="Tes′ti-mo-ny" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Affirmation; declaration; as, these doctrines are supported by the uniform testimony of the fathers; the belief of past facts must depend on the evidence of human testimony, or the testimony of historians" {
+    
+    sense definition="A solemn declaration or affirmation made for the purpose of establishing or proving some fact." {
     }
-
-    sense definition="Open attestation; profession. [Thou] for the testimony of truth, hast borne Universal reproach. --Milton" {
+    
+    sense definition="Affirmation; declaration; as, these doctrines are supported by the uniform testimony of the fathers; the belief of past facts must depend on the evidence of human testimony, or the testimony of historians." {
     }
-
-    sense definition="Hence, the whole divine revelation; the sacre? Scriptures. The testimony of the Lord is sure, making wise the simple. --Ps. xix. 7. Syn: Proof; evidence; attestation; witness; affirmation; confirmation; averment. Usage: , , . Proof is the most familiar, and is used more frequently (though not exclusively) of facts and things which occur in the ordinary concerns of life. Evidence is a word of more dignity, and is more generally applied to that which is moral or intellectual; as, the evidences of Christianity, etc. Testimony is what is deposed to by a witness on oath or affirmation. When used figuratively or in a wider sense, the word testimony has still a reference to some living agent as its author, as when we speak of the testimony of conscience, or of doing a thing in testimony of our affection, etc. Testimony refers rather to the thing declared, evidence to its value or effect. --Hume. --Bp. Wilkins. --Spenser. Testimony \\Tes\"ti*mo*ny\\, v. t. To witness; to attest; to prove by testimony. [Obs.] --Shak" {
-      example "To conform our language more to common use, we ought to divide arguments into demonstrations, proofs, and probabilities; ba proofs, meaning such arguments from experience as leave no room for doubt or opposition."
-      example "The evidence of sense is the first and highest kind of evidence of which human nature is capable."
-      example "The proof of everything must be by the testimony of such as the parties produce."
-      cross-reference type="related term" target="Testimony"
-      cross-reference type="related term" target="Proof"
-      cross-reference type="related term" target="Evidence"
+    
+    sense definition="Open attestation; profession." {
+      
+      example sentence="""
+[Thou] for the testimony of truth, hast borne
+ Universal reproach.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Witness; evidence; proof of some fact." {
+      
+      example sentence="When ye depart thence, shake off the dust under your feet for a testimony against them." {
+        citation source="Mark vi. 11."
+      }
+    }
+    
+    sense definition="The two tables of the law." {
+      
+      example sentence="Thou shalt put into the ark the testimony which I shall give thee." {
+        citation source="Ex. xxv. 16."
+      }
+    }
+    
+    sense definition="Hence, the whole divine revelation; the sacred Scriptures." {
+      
+      example sentence="The testimony of the Lord is sure, making wise the simple." {
+        citation source="Ps. xix. 7."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="The two tables of the law. Thou shalt put into the ark the testimony which I shall give thee. --Ex. xxv. 16" {
-      label type="domain" value="Jewish Antiq"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To witness; to attest; to prove by testimony." {
     }
-
   }
-
 }

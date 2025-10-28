@@ -1,36 +1,40 @@
 dictionary-entry headword="Perspective" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Per*spec\"tive" region="General American"
-
-  etymology "L. perspicere, perspectum, to look through; per + spicere, specere, to look: cf. F. perspectif; or from E. perspective, n. See {Spy}, n."
-
+  
+  etymology "[L. perspicere, perspectum, to look through; per + spicere, specere, to look: cf. F. perspectif; or from E. perspective, n. See Spy, noun]"
+  pronunciation respelling="(pẽr-spĕk′tĭv)" language="en" script="Latn"
+  pronunciation respelling="Per-spec′tive " language="en" script="Latn"
+  pronunciation respelling="Per-spec′tive" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Of or pertaining to the science of vision; optical. [Obs.] --Bacon" {
+    
+    sense definition="Of or pertaining to the science of vision; optical." {
     }
-
-    sense definition="Pertaining to the art, or in accordance with the laws, of perspective" {
+    
+    sense definition="Pertaining to the art, or in accordance with the laws, of perspective." {
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Perspective plane" {
-    definition "the plane or surface on which the objects are delineated, or the picture drawn; the plane of projection; -- distinguished from the ground plane, which is that on which the objects are represented as standing. When this plane is oblique to the principal face of the object, the perspective is called oblique perspective; when parallel to that face, parallel perspective"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A glass through which objects are viewed." {
+    }
+    
+    sense definition="That which is seen through an opening; a view; a vista." {
+    }
+    
+    sense definition="The effect of distance upon the appearance of objects, by means of which the eye recognizes them as being at a more or less measurable distance. Hence, aërial perspective, the assumed greater vagueness or uncertainty of outline in distant objects." {
+      
+      example sentence="Aërial perspective is the expression of space by any means whatsoever, sharpness of edge, vividness of color, etc." {
+        citation source="Ruskin."
+      }
+    }
+    
+    sense definition="The art and the science of so delineating objects that they shall seem to grow smaller as they recede from the eye; – called also linear perspective." {
+    }
+    
+    sense definition="A drawing in linear perspective." {
+    }
   }
-
-  phrase key="Perspective shell" {
-    definition "any shell of the genus"
-  }
-
-  phrase key="Solarium" {
-    definition "A glass through which objects are viewed. [Obs.] --Sir T. Browne"
-    example "Not a perspective, but a mirror."
-  }
-
-  phrase key="Isometrical perspective" {
-    definition "an inaccurate term for a mechanical way of representing objects in the direction of the diagonal of a cube"
-  }
-
-  phrase key="Perspective glass" {
-    definition "a telescope which shows objects in the right position"
-  }
-
 }

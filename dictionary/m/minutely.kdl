@@ -1,13 +1,33 @@
 dictionary-entry headword="Minutely" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mi*nute\"ly" region="General American"
-
-  etymology "From 4th {Minute}."
-
+  
+  etymology "[From 4th Minute.]"
+  pronunciation respelling="Mi-nute′ly" language="en" script="Latn"
+  pronunciation respelling="Min′ute-ly" language="en" script="Latn"
+  pronunciation respelling="Min′ute-ly" language="en" script="Latn"
+  
   part-of-speech pos="adverb" {
-    sense definition="Minutely , adv. In a minute manner; with minuteness; exactly; nicely. Minutely \\Min\"ute*ly\\, a. [From 1st .] Happening every minute; continuing; unceasing. [Obs.] Throwing themselves absolutely upon God's minutely providence. --Hammond. Minutely \\Min\"ute*ly\\, adv. At intervals of a minute; very often and regularly. --J. Philips. Minutely proclaimed in thunder from heaven. --Hammond" {
-      cross-reference type="related term" target="Minute"
+    
+    sense definition="In a minute manner; with minuteness; exactly; nicely." {
     }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Happening every minute; continuing; unceasing." {
+      
+      example sentence="Throwing themselves absolutely upon God’s minutely providence." {
+        citation source="Hammond."
+      }
+    }
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="At intervals of a minute; very often and regularly." {
+      
+      example sentence="Minutely proclaimed in thunder from heaven." {
+        citation source="Hammond."
+      }
+    }
+  }
 }

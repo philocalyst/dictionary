@@ -1,19 +1,32 @@
 dictionary-entry headword="Egress" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E\"gress" region="General American"
-
-  etymology "L. egressus, fr. egredi to go out; e out + gradi to go. See {Grade}."
-
+  
+  etymology "[L. egressus, fr. egredi to go out; e out + gradi to go. See Grade.]"
+  pronunciation respelling="E′gress" language="en" script="Latn"
+  pronunciation respelling="E-gress′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of going out or leaving, or the power to leave; departure. Embarred from all egress and regress. --Holland. Gates of burning adamant, Barred over us, prohibit all egress. --Milton" {
+    
+    sense definition="The act of going out or leaving, or the power to leave; departure." {
+      
+      example sentence="Embarred from all egress and regress." {
+        citation source="Holland."
+      }
+      
+      example sentence="""
+Gates of burning adamant,
+ Barred over us, prohibit all egress.
+""" {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The passing off from the sun's disk of an inferior planet, in a transit. Egress \\E*gress\"\\, v. i. To go out; to depart; to leave" {
-      label type="domain" value="Astron"
+    
+    sense definition="The passing off from the sun’s disk of an inferior planet, in a transit." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To go out; to depart; to leave." {
+    }
+  }
 }

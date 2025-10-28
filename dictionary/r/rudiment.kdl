@@ -1,25 +1,52 @@
 dictionary-entry headword="Rudiment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ru\"di*ment" region="General American"
-
-  etymology "L. rudimentum, fr. rudis unwrought, ignorant, rude: cf. F. rudiment. See {Rude}."
-
-  part-of-speech pos="interjection" {
-    sense definition="That which is unformed or undeveloped; the principle which lies at the bottom of any development; an unfinished beginning. but I will bring thee where thou soon shalt quit Those rudiments, and see before thine eyes The monarchies of the earth. --Milton. the single leaf is the rudiment of beauty in landscape. --I. Taylor" {
+  
+  etymology "[L. rudimentum, fr. rudis unwrought, ignorant, rude: cf. F. rudiment. See Rude.]"
+  pronunciation respelling="(rṳ′dĭ-ment)" language="en" script="Latn"
+  pronunciation respelling="Ru′di-ment " language="en" script="Latn"
+  pronunciation respelling="Ru′di-ment" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which is unformed or undeveloped; the principle which lies at the bottom of any development; an unfinished beginning." {
+      
+      example sentence="""
+but I will bring thee where thou soon shalt quit
+ Those rudiments, and see before thine eyes
+ The monarchies of the earth.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="the single leaf is the rudiment of beauty in landscape." {
+        citation source="I. Taylor."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Hence, an element or first principle of any art or science; a beginning of any knowledge; a first step. This boy is forest-born, And hath been tutored in the rudiments of many desperate studies. --Shak. There he shall first lay down the rudiments Of his great warfare. --Milton" {
+    
+    sense definition="Hence, an element or first principle of any art or science; a beginning of any knowledge; a first step." {
+      
+      example sentence="""
+This boy is forest-born,
+ And hath been tutored in the rudiments
+ of many desperate studies.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+There he shall first lay down the rudiments
+ Of his great warfare.
+""" {
+        citation source="Milton."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="An imperfect organ or part, or one which is never developed. Rudiment \\Ru\"di*ment\\, v. t. To furnish with first principles or rules; to insrtuct in the rudiments. --Gayton" {
-      label type="domain" value="Biol"
+    
+    sense definition="An imperfect organ or part, or one which is never developed." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To furnish with first principles or rules; to insrtuct in the rudiments." {
+    }
+  }
 }

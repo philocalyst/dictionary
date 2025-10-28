@@ -1,30 +1,35 @@
 dictionary-entry headword="Fuel" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fu\"el" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="interjection" {
-    sense definition="To feed with fuel. Never, alas I the dreadful name, That fuels the infernal flame. --Cowley" {
-    }
-
-  }
-
+  
+  etymology "[OF. fouail, fuail, or fouaille, fuaille, LL. focalium, focale, fr. L. focus hearth, fireplace, in LL., fire. See Focus.]"
+  pronunciation respelling="Fu′el" language="en" script="Latn"
+  pronunciation respelling="Fu′el" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To store or furnish with fuel or firing. [Obs.] Well watered and well fueled. --Sir H. Wotton. Fuel \\Fu\"el\\, n. [OF. fouail, fuail, or fouaille, fuaille, LL. focalium, focale, fr. L. focus hearth, fireplace, in LL., fire. See .] [Formerly written also ]" {
-      cross-reference type="related term" target="Focus"
-      cross-reference type="related term" target="fewel."
+    
+    sense definition="Any matter used to produce heat by burning; that which feeds fire; combustible matter used for fires, as wood, coal, peat, etc." {
     }
-
-    sense definition="Any matter used to produce heat by burning; that which feeds fire; combustible matter used for fires, as wood, coal, peat, etc" {
+    
+    sense definition="Anything that serves to feed or increase passion or excitement." {
     }
-
-    sense definition="Anything that serves to feed or increase passion or excitement" {
-    }
-
   }
-
-  phrase key="Artificial fuel" {
-    definition "fuel consisting of small particles, as coal dust, sawdust, etc., consolidated into lumps or blocks"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To feed with fuel." {
+      
+      example sentence="""
+Never, alas I the dreadful name,
+ That fuels the infernal flame.
+""" {
+        citation source="Cowley."
+      }
+    }
+    
+    sense definition="To store or furnish with fuel or firing." {
+      
+      example sentence="Well watered and well fueled." {
+        citation source="Sir H. Wotton."
+      }
+    }
   }
-
 }

@@ -1,18 +1,34 @@
 dictionary-entry headword="Misdo" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mis*do\"" region="General American"
-
-  etymology "imp. {Misdid}; p. p. {Misdone}; p. pr. & vb. n. {Misdoing}."
-
-  part-of-speech pos="interjection" {
-    sense definition="To do wrongly. Afford me place to show what recompense To wards thee I intend for what I have misdone. --Milton" {
-    }
-
-  }
-
+  
+  etymology "[AS. misdōn. See Do, verb]"
+  pronunciation respelling="(mĭs-doo͞′)" language="en" script="Latn"
+  pronunciation respelling="(mĭs-dŭn′)" language="en" script="Latn"
+  pronunciation respelling="Mis-do′ " language="en" script="Latn"
+  pronunciation respelling="Mis-do′" language="en" script="Latn"
+  
   part-of-speech pos="verb" {
-    sense definition="To do wrong to; to illtreat. [Obs.] --Chaucer. Misdo \\Mis*do\"\\, v. i. To do wrong; to commit a fault. I have misdone, and I endure the smart. --Dryden" {
+    
+    sense definition="To do wrongly." {
+      
+      example sentence="""
+Afford me place to show what recompense
+ Towards thee I intend for what I have misdone.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To do wrong to; to illtreat." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To do wrong; to commit a fault." {
+      
+      example sentence="I have misdone, and I endure the smart." {
+        citation source="Dryden."
+      }
+    }
+  }
 }

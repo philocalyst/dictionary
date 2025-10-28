@@ -1,16 +1,41 @@
 dictionary-entry headword="Delicious" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*li\"cious" region="General American"
-
-  etymology "OF. delicieus, F. d['e"
-
+  
+  etymology "[OF. delicieus, F. délicieux, L. deliciosus, fr. deliciae delight, fr. delicere to allure. See Delight.]"
+  pronunciation respelling="De-li′cious" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Delicious , a. licieux, L. deliciosus, fr. deliciae delight, fr. delicere to allure. See" {
+    
+    sense definition="Affording exquisite pleasure; delightful; most sweet or grateful to the senses, especially to the taste; charming." {
+      
+      example sentence="Some delicious landscape." {
+        citation source="Coleridge."
+      }
+      
+      example sentence="One draught of spring’s delicious air." {
+        citation source="Keble."
+      }
+      
+      example sentence="Were not his words delicious?" {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="Addicted to pleasure; seeking enjoyment; luxurious; effeminate." {
+      
+      example sentence="Others, lastly, of a more delicious and airy spirit, retire themselves to the enjoyments of ease and luxury." {
+        citation source="Milton."
+      }
+      
+      example sentence="Like the rich fruit he sings, delicious in decay." {
+        citation source="Smith."
+      }
+      
+      example sentence="""
+No spring, nor summer, on the mountain seen,
+ Smiles with gay fruits or with delightful green.
+""" {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Delight" {
-    definition "Affording exquisite pleasure; delightful; most sweet or grateful to the senses, especially to the taste; charming. Some delicious landscape. --Coleridge. One draught of spring's delicious air. --Keble. Were not his words delicious? --Tennyson"
-  }
-
 }

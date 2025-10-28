@@ -1,35 +1,54 @@
 dictionary-entry headword="Demerit" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*mer\"it" region="General American"
-
-  etymology "F. d['e"
-
+  
+  etymology "[F. démérite demerit (in sense 2), OF. demerite demerit (in sense 1), fr. L. demerere to deserve well, LL., to deserve well or ill; de- + merere to deserve. See De-, and Merit.]"
+  pronunciation respelling="De-mer′it" language="en" script="Latn"
+  pronunciation respelling="De-mer′it" language="en" script="Latn"
+  pronunciation respelling="De-mer′it" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which one merits or deserves, either of good or ill; desert. [Obs.] By many benefits and demerits whereby they obliged their adherents, [they] acquired this reputation. --Holland" {
+    
+    sense definition="That which one merits or deserves, either of good or ill; desert." {
+      
+      example sentence="By many benefits and demerits whereby they obliged their adherents, [they] acquired this reputation." {
+        citation source="Holland."
+      }
     }
-
+    
+    sense definition="That which deserves blame; ill desert; a fault; a vice; misconduct; – the opposite of merit." {
+      
+      example sentence="They see no merit or demerit in any man or any action." {
+        citation source="Burke."
+      }
+      
+      example sentence="Secure, unless forfeited by any demerit or offense." {
+        citation source="Sir W. Temple."
+      }
+    }
+    
+    sense definition="The state of one who deserves ill." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which deserves blame; ill desert; a fault; a vice; misconduct; -- the opposite of . They see no merit or demerit in any man or any action. --Burke. Secure, unless forfeited by any demerit or offense. --Sir W. Temple" {
-      cross-reference type="related term" target="merit"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To deserve; – said in reference to both praise and blame." {
+      
+      example sentence="If I have demerited any love or thanks." {
+        citation source="Udall."
+      }
+      
+      example sentence="Executed as a traitor . . . as he well demerited." {
+        citation source="State Trials (1645)."
+      }
     }
-
+    
+    sense definition="To depreciate or cry down." {
+    }
   }
-
-  part-of-speech pos="verb" {
-    sense definition="The state of one who deserves ill. Demerit \\De*mer\"it\\, v. t. [Cf. F. d['e]m['e]riter to deserve ill. See , n.]" {
-      cross-reference type="related term" target="Demerit"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To deserve praise or blame." {
     }
-
-    sense definition="To depreciate or cry down. [R.] --Bp. Woolton. Demerit \\De*mer\"it\\, v. i. To deserve praise or blame" {
-    }
-
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To deserve; -- said in reference to both praise and blame. [Obs.] If I have demerited any love or thanks. --Udall. Executed as a traitor . . . as he well demerited. --State Trials (1645)" {
-    }
-
-  }
-
 }

@@ -1,14 +1,53 @@
 dictionary-entry headword="Cordial" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cor\"dial" region="General American"
-
+  
+  etymology "[LL. cordialis, fr. L. cor heart: cf. F. cordial. See Heart.]"
+  pronunciation respelling="(kôr′jal, formally kôrd′yal; 106, 277)" language="en" script="Latn"
+  pronunciation respelling="Cor′dial " language="en" script="Latn"
+  pronunciation respelling="Cor′dial" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Cordial (k?r\"jal, formally k?rd\"yal; 106, 277), a. [LL. cordialis, fr. L. cor heart: cf. F. cordial. See" {
+    
+    sense definition="Proceeding from the heart." {
+      
+      example sentence="A rib with cordial spirits warm." {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Hearty; sincere; warm; affectionate." {
+      
+      example sentence="""
+He . . . with looks of cordial love
+ Hung over her enamored.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Tending to revive, cheer, or invigorate; giving strength or spirits." {
+      
+      example sentence="""
+Behold this cordial julep here
+ That flames and dances in his crystal bounds.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Heart" {
-    definition "Proceeding from the heart. A rib with cordial spirits warm. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Anything that comforts, gladdens, and exhilarates." {
+      
+      example sentence="Charms to my sight, and cordials to my mind." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Any invigorating and stimulating preparation; as, a peppermint cordial." {
+    }
+    
+    sense definition="Aromatized and sweetened spirit, used as a beverage; a liqueur." {
+    }
   }
-
 }

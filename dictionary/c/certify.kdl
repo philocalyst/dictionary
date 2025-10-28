@@ -1,21 +1,29 @@
 dictionary-entry headword="Certify" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cer\"ti*fy" region="General American"
-
-  etymology "imp. & p. p. {Certified}; p. pr. & vb. n. {Certifying}."
-
-  part-of-speech pos="verb" {
-    sense definition="Certify , v. t. [F. certifier, LL. certificare; L. certus certain + facere to make. See , and cf" {
-      cross-reference type="related term" target="Certain"
+  
+  etymology "[F. certifier, LL. certificare; L. certus certain + facere to make. See Certain, and cf. Certificate, transitive verb]"
+  pronunciation respelling="Cer′ti-fy" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To give certain information to; to assure; to make certain." {
+      
+      example sentence="We certify the king, that . . . thou shalt have no portion on this side the river." {
+        citation source="Ezra iv. 16."
+      }
     }
-
+    
+    sense definition="To give certain information of; to make certain, as a fact; to verify." {
+      
+      example sentence="The industry of science at once certifies and greatly extends our knowledge of the vastness of the creation." {
+        citation source="I. Taylor."
+      }
+    }
+    
+    sense definition="To testify to in writing; to make a declaration concerning, in writing, under hand, or hand and seal." {
+      
+      example sentence="The judges shall certify their opinion to the chancellor, and upon such certificate the decree is usually founded." {
+        citation source="Blackstone."
+      }
+    }
   }
-
-  phrase key="Certificate" {
-    definition "To give cetain information to; to assure; to make certain. We certify the king, that . . . thou shalt have no portion on this side the river. --Ezra iv. 16"
-  }
-
-  phrase key="Certified check" {
-    definition "A bank check, the validity of which is certified by the bank on which it is drawn"
-  }
-
 }

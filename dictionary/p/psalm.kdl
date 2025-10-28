@@ -1,13 +1,26 @@
 dictionary-entry headword="Psalm" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. psalm, salm, AS. sealm, L. psalmus, psalma, fr. Gr. ?, ?, fr. ? to pull, twitch, to play upon a stringed instrument, to sing to the harp: cf. OF. psalme, salme, F. psaume."
-
-  part-of-speech pos="adjective" {
-    sense definition="A sacred song; a poetical composition for use in the praise or worship of God. Humus devout and holy psalms Singing everlastingly. --Milton" {
+  
+  etymology "[OE. psalm, salm, AS. sealm, L. psalmus, psalma, fr. Gr. �, �, fr. � to pull, twitch, to play upon a stringed instrument, to sing to the harp: cf. OF. psalme, salme, F. psaume.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sacred song; a poetical composition for use in the praise or worship of God." {
+      
+      example sentence="""
+Humus devout and holy psalms
+ Singing everlastingly.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Especially, one of the hymns by David and others, collected into one book of the Old Testament, or a modern metrical version of such a hymn for public worship" {
+    
+    sense definition="Especially, one of the hymns by David and others, collected into one book of the Old Testament, or a modern metrical version of such a hymn for public worship." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To extol in psalms; to sing; as, psalming his praises." {
+    }
+  }
 }

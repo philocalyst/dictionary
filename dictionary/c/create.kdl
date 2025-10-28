@@ -1,23 +1,44 @@
 dictionary-entry headword="Create" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cre*ate\"" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="To bring into being; to form out of nothing; to cause to exist. In the beginning, God created the heaven and the earth. --Gen. i. 1" {
-    }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To effect by the agency, and under the laws, of causation; to be the occasion of; to cause; to produce; to form or fashion; to renew. Your eye in Scotland Would create soldiers. --Shak. Create in me a clean heart. --Ps. li. 10" {
-    }
-
-  }
-
+  
+  etymology "[L. creatus, p. p. of creare to create; akin to Gr. κραίνειν to accomplish, Skr. kṛ to make, and to E. ending -cracy in aristocracy, also to crescent, cereal.]"
+  pronunciation respelling="(krē̍-āt′)" language="en" script="Latn"
+  pronunciation respelling="Cre-ate′ " language="en" script="Latn"
+  pronunciation respelling="Cre-ate′" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="To invest with a new form, office, or character; to constitute; to appoint; to make; as, to create one a peer. --Shak" {
-      example "I create you companions to our person."
+    
+    sense definition="Created; composed; begotten." {
+      
+      example sentence="Hearts create of duty and zeal." {
+        citation source="Shak."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring into being; to form out of nothing; to cause to exist." {
+      
+      example sentence="In the beginning, God created the heaven and the earth." {
+        citation source="Gen. i. 1."
+      }
+    }
+    
+    sense definition="To effect by the agency, and under the laws, of causation; to be the occasion of; to cause; to produce; to form or fashion; to renew." {
+      
+      example sentence="""
+Your eye in Scotland
+ Would create soldiers.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Create in me a clean heart." {
+        citation source="Ps. li. 10."
+      }
+    }
+    
+    sense definition="To invest with a new form, office, or character; to constitute; to appoint; to make; as, to create one a peer." {
+    }
+  }
 }

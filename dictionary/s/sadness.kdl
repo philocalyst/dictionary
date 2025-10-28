@@ -1,19 +1,26 @@
 dictionary-entry headword="Sadness" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sad\"ness" region="General American"
-
-  etymology "Obs."
-
+  pronunciation respelling="Sad′ness" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Heaviness; firmness" {
+    
+    sense definition="Heaviness; firmness." {
     }
-
-    sense definition="Seriousness; gravity; discretion. [Obs.] Her sadness and her benignity. --Chaucer" {
+    
+    sense definition="Seriousness; gravity; discretion." {
+      
+      example sentence="Her sadness and her benignity." {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="Quality of being sad, or unhappy; gloominess; sorrowfulness; dejection. Dim sadness did not spare That time celestial visages. --Milton. Syn: Sorrow; heaviness; dejection. See" {
-      cross-reference type="related term" target="Grief"
+    
+    sense definition="Quality of being sad, or unhappy; gloominess; sorrowfulness; dejection." {
+      
+      example sentence="""
+Dim sadness did not spare
+ That time celestial visages.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
 }

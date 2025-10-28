@@ -1,14 +1,29 @@
 dictionary-entry headword="Populate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pop\"u*late" region="General American"
-
-  etymology "L. populus people. See {People}."
-
+  
+  etymology "[L. populus people. See People.]"
+  pronunciation respelling="Pop′u-late" language="en" script="Latn"
+  pronunciation respelling="Pop′u-late" language="en" script="Latn"
+  pronunciation respelling="Pop′u-late" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Populate , a. Populous. [Obs.] --Bacon. Populate \\Pop\"u*late\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] To furnish with inhabitants, either by natural increase or by immigration or colonization; to cause to be inhabited; to people. Populate \\Pop\"u*late\\, v. i. To propagate. [Obs.] Great shoals of people which go on to populate. --Bacon" {
-      cross-reference type="related term" target="Populated"
-      cross-reference type="related term" target="Populating"
+    
+    sense definition="Populous." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To furnish with inhabitants, either by natural increase or by immigration or colonization; to cause to be inhabited; to people." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To propagate." {
+      
+      example sentence="Great shoals of people which go on to populate." {
+        citation source="Bacon."
+      }
+    }
+  }
 }

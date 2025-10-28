@@ -1,19 +1,33 @@
 dictionary-entry headword="Warning" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Warn\"ing" region="General American"
-
+  pronunciation respelling="Warn′ing" language="en" script="Latn"
+  pronunciation respelling="Warn′ing" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Warning , a. Giving previous notice; cautioning; admonishing; as, a warning voice. That warning timepiece never ceased. --Longfellow" {
+    
+    sense definition="Giving previous notice; cautioning; admonishing; as, a warning voice." {
+      
+      example sentence="That warning timepiece never ceased." {
+        citation source="Longfellow."
+      }
+      
+      label type="domain" value="Horol."
     }
-
   }
-
-  phrase key="Warning piece" {
-    definition "Previous notice. ``At a month's warning.'' --Dryden. A great journey to take upon so short a warning. --L'Estrange"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Previous notice." {
+      
+      example sentence="A great journey to take upon so short a warning." {
+        citation source="L'Estrange."
+      }
+    }
+    
+    sense definition="Caution against danger, or against faults or evil practices which incur danger; admonition; monition." {
+      
+      example sentence="Could warning make the world more just or wise." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Warning" {
-    definition "To make ware or aware; to give previous information to; to give notice to; to notify; to admonish; hence, to notify or summon by authority; as, to warn a town meeting; to warn a tenant to quit a house. --Dryden. Cornelius the centurion . . . was warned from God by an holy angel to send for thee. --Acts x. 22. Who is it that hath warned us to the walls? --Shak"
-    example "Warned of the ensuing fight."
-  }
-
 }

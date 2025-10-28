@@ -1,13 +1,57 @@
 dictionary-entry headword="Seize" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Seize , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Seized"
+  
+  etymology "[OE. seisen, saisen, OF. seisir, saisir, F. saisir, of Teutonic origin, and akin to E. set. The meaning is properly, to set, put, place, hence, to put in possession of. See Set, transitive verb]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To fall or rush upon suddenly and lay hold of; to gripe or grasp suddenly; to reach and grasp." {
+      
+      example sentence="For by no means the high bank he could seize." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+Seek you to seize and gripe into your hands
+ The royalties and rights of banished Hereford?
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To take possession of by force." {
+      
+      example sentence="""
+At last they seize
+ The scepter, and regard not David’s sons.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To invade suddenly; to take sudden hold of; to come upon suddenly; as, a fever seizes a patient." {
+      
+      example sentence="Hope and deubt alternate seize her seul." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To take possession of by virtue of a warrant or other legal authority; as, the sheriff seized the debtor's goods." {
+    }
+    
+    sense definition="To fasten; to fix." {
+      
+      example sentence="""
+As when a bear hath seized her cruel claws
+ Upon the carcass of some beast too weak.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To grap with the mind; to comprehend fully and distinctly; as, to seize an idea." {
+    }
+    
+    sense definition="To bind or fasten together with a lashing of small stuff, as yarn or marline; as, to seize ropes." {
+    }
   }
-
-  phrase key="Seizing" {
-    definition "To fall or rush upon suddenly and lay hold of; to gripe or grasp suddenly; to reach and grasp. For by no means the high bank he could seize. --Spenser. Seek you to seize and gripe into your hands The royalties and rights of banished Hereford? --Shak"
-  }
-
 }

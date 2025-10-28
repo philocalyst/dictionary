@@ -1,21 +1,25 @@
 dictionary-entry headword="Indemnity" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*dem\"ni*ty" region="General American"
-
-  etymology "L. indemnitas, fr. indemnis uninjured: cf. F. indemnit['e"
-
+  
+  etymology "[L. indemnitas, fr. indemnis uninjured: cf. F. indemnité. See Indemnify.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="In-dem′ni-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Indemnity , n.; pl. . . See" {
-      cross-reference type="related term" target="Indemnities"
+    
+    sense definition="Security; insurance; exemption from loss or damage, past or to come; immunity from penalty, or the punishment of past offenses; amnesty." {
+      
+      example sentence="Having first obtained a promise of indemnity for the riot they had committed." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="Indemnification, compensation, or remuneration for loss, damage, or injury sustained." {
+      
+      example sentence="They were told to expect, upon the fall of Walpole, a large and lucrative indemnity for their pretended wrongs." {
+        citation source="Ld. Mahon."
+      }
+      
+      label type="domain" value="Law"
+    }
   }
-
-  phrase key="Indemnify" {
-    definition "Security; insurance; exemption from loss or damage, past or to come; immunity from penalty, or the punishment of past offenses; amnesty. Having first obtained a promise of indemnity for the riot they had committed. --Sir W. Scott"
-  }
-
-  phrase key="Act of indemnity" {
-    definition "an act or law passed in order to relieve persons, especially in an official station, from some penalty to which they are liable in consequence of acting illegally, or, in case of ministers, in consequence of exceeding the limits of their strict constitutional powers. These acts also sometimes provide compensation for losses or damage, either incurred in the service of the government, or resulting from some public measure"
-  }
-
 }

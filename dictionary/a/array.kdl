@@ -1,31 +1,77 @@
 dictionary-entry headword="Array" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ar*ray\"" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Array , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Arrayed"
+  
+  etymology "[OE. arai, arrai, OF. arrai, arrei, arroi, order, arrangement, dress, F. arroi; a (L. ad) + OF. rai, rei, roi, order, arrangement, fr. G. or Scand.; cf. Goth. raidjan, garaidjan, to arrange, MHG. gereiten, Icel. reiði rigging, harness; akin to E. ready. Cf. Ready, Greith, Curry.]"
+  pronunciation respelling="Ar-ray′" language="en" script="Latn"
+  pronunciation respelling="Ar-ray′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Order; a regular and imposing arrangement; disposition in regular lines; hence, order of battle; as, drawn up in battle array." {
+      
+      example sentence="Wedged together in the closest array." {
+        citation source="Gibbon."
+      }
     }
-
+    
+    sense definition="The whole body of persons thus placed in order; an orderly collection; hence, a body of soldiers." {
+      
+      example sentence="A gallant array of nobles and cavaliers." {
+        citation source="Prescott."
+      }
+    }
+    
+    sense definition="An imposing series of things." {
+      
+      example sentence="Their long array of sapphire and of gold." {
+        citation source="Byron."
+      }
+    }
+    
+    sense definition="Dress; garments disposed in order upon the person; rich or beautiful apparel." {
+    }
+    
+    sense definition="A ranking or setting forth in order, by the proper officer, of a jury as impaneled in a cause." {
+    }
+    
+    sense definition="The panel itself." {
+    }
+    
+    sense definition="The whole body of jurors summoned to attend the court." {
+      
+      label type="domain" value="Law"
+      
+      label type="domain" value="Eng. Hist."
+    }
   }
-
-  phrase key="Arraying" {
-    definition "To place or dispose in order, as troops for battle; to marshal. By torch and trumpet fast arrayed, Each horseman drew his battle blade. --Campbell. These doubts will be arrayed before their minds. --Farrar"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To place or dispose in order, as troops for battle; to marshal." {
+      
+      example sentence="""
+By torch and trumpet fast arrayed,
+ Each horseman drew his battle blade.
+""" {
+        citation source="Campbell."
+      }
+      
+      example sentence="These doubts will be arrayed before their minds." {
+        citation source="Farrar."
+      }
+    }
+    
+    sense definition="To deck or dress; to adorn with dress; to cloth to envelop; – applied esp. to dress of a splendid kind." {
+      
+      example sentence="Pharaoh . . . arrayed him in vestures of fine linen." {
+        citation source="Gen. xli.�."
+      }
+      
+      example sentence="In gelid caves with horrid gloom arrayed." {
+        citation source="Trumbull."
+      }
+    }
+    
+    sense definition="To set in order, as a jury, for the trial of a cause; that is, to call them man by man." {
+    }
   }
-
-  phrase key="To array a panel" {
-    definition "to set forth in order the men that are impaneled. --Cowell. --Tomlins. Syn: To draw up; arrange; dispose; set in order. Array \\Ar*ray\"\\, n. i rigging, harness; akin to E. ready. Cf"
-  }
-
-  phrase key="Greith" {
-    definition "Order; a regular and imposing arrangement; disposition in regular lines; hence, order of battle; as, drawn up in battle array. Wedged together in the closest array. --Gibbon"
-  }
-
-  phrase key="To challenge the array" {
-    definition "to except to the whole panel. --Cowell. --Tomlins. --Blount"
-  }
-
-  phrase key="Commission of array" {
-    definition "a commission given by the prince to officers in every county, to muster and array the inhabitants, or see them in a condition for war. --Blackstone"
-  }
-
 }

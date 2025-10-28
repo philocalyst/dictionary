@@ -1,17 +1,28 @@
 dictionary-entry headword="Rennet" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ren\"net" region="General American"
-
-  etymology "AS. rinnan, rennan, to run, cf. gerinnan to curdle, coagulate. [root"
-
+  
+  etymology "[F. rainette, reinette, perhaps fr. raine a tree frog, L. rana, because it is spotted like this kind of frog. Cf. Ranunculus.]"
+  pronunciation respelling="(r?n′n?t)" language="en" script="Latn"
+  pronunciation respelling="Ren′net " language="en" script="Latn"
+  pronunciation respelling="Ren′net" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Rennet , n. 11. See , v.] The inner, or mucous, membrane of the fourth stomach of the calf, or other young ruminant; also, an infusion or preparation of it, used for coagulating milk. [Written also" {
-      cross-reference type="related term" target="Run"
+    
+    sense definition="A name of many different kinds of apples. Cf. Reinette." {
     }
-
   }
-
-  phrase key="runnet" {
-    definition "] Rennet \\Ren\"net\\ (r?n\"n?t), n. A name of many different kinds of apples. Cf. . --Mortimer"
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="The inner, or mucous, membrane of the fourth stomach of the calf, or other young ruminant." {
+    }
+    
+    sense definition="an infusion or preparation of the calf stomach lining, used for coagulating milk. The active principle in this coagulating action is the enzyme rennin." {
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Physiol. Chem."
+      
+      label type="domain" value="Anat."
+    }
   }
-
 }

@@ -1,15 +1,30 @@
 dictionary-entry headword="Intricate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In\"tri*cate" region="General American"
-
-  etymology "L. intricatus, p. p. of intricare to entangle, perplex. Cf. {Intrigue}, {Extricate}."
-
+  
+  etymology "[L. intricatus, p. p. of intricare to entangle, perplex. Cf. Intrigue, Extricate.]"
+  pronunciation respelling="In′tri-cate" language="en" script="Latn"
+  pronunciation respelling="In′tri-cate" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Intricate , a. Entangled; involved; perplexed; complicated; difficult to understand, follow, arrange, or adjust; as, intricate machinery, labyrinths, accounts, plots, etc. His style was fit to convey the most intricate business to the understanding with the utmost clearness. --Addison. The nature of man is intricate. --Burke. Syn: , , . Usage: A thing is complex when it is made up of parts; it is complicated when those parts are so many, or so arranged, as to make it difficult to grasp them; it is intricate when it has numerous windings and confused involutions which it is hard to follow out. What is complex must be resolved into its parts; what is complicated must be drawn out and developed; what is intricate must be unraveled. Intricate \\In\"tri*cate\\, v. t. To entangle; to involve; to make perplexing. [Obs.] It makes men troublesome, and intricates all wise discourses. --Jer. Taylor" {
-      cross-reference type="related term" target="Intricate"
-      cross-reference type="related term" target="Complex"
-      cross-reference type="related term" target="Complicated"
+    
+    sense definition="Entangled; involved; perplexed; complicated; difficult to understand, follow, arrange, or adjust; as, intricate machinery, labyrinths, accounts, plots, etc." {
+      
+      example sentence="His style was fit to convey the most intricate business to the understanding with the utmost clearness." {
+        citation source="Addison."
+      }
+      
+      example sentence="The nature of man is intricate." {
+        citation source="Burke."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To entangle; to involve; to make perplexing." {
+      
+      example sentence="It makes men troublesome, and intricates all wise discourses." {
+        citation source="Jer. Taylor."
+      }
+    }
+  }
 }

@@ -1,19 +1,33 @@
 dictionary-entry headword="Hurt" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. hurten, hirten, horten, herten; prob. fr. OF. hurter, heurter, to knock, thrust, strike, F. heurter; cf. W. hyrddu to push, drive, assault, hwrdd a stroke, blow, push; also, a ram, the orig. sense of the verb thus perhaps being, to butt as a ram; cf. D. horten to push, strike, MHG. hurten, both prob. fr. Old French.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Hurt , n. A band on a trip-hammer helve, bearing the trunnions. (b) A husk. See , 2. Hurt \\Hurt\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      label type="domain" value="Mach"
-      cross-reference type="related term" target="Husk"
-      cross-reference type="related term" target="Hurt"
+    
+    sense definition="A band on a trip-hammer helve, bearing the trunnions." {
     }
-
+    
+    sense definition="A husk. See Husk, 2." {
+    }
   }
-
-  phrase key="Hurting" {
-    definition "To cause physical pain to; to do bodily harm to; to wound or bruise painfully. The hurt lion groans within his den. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause physical pain to; to do bodily harm to; to wound or bruise painfully." {
+      
+      example sentence="The hurt lion groans within his den." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To impair the value, usefulness, beauty, or pleasure of; to damage; to injure; to harm." {
+      
+      example sentence="Virtue may be assailed, but never hurt." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To wound the feelings of; to cause mental pain to; to offend in honor or self-respect; to annoy; to grieve." {
+    }
   }
-
-  phrase key="Hurting" {
-    definition "To cause physical pain to; to do bodily harm to; to wound or bruise painfully. The hurt lion groans within his den. --Dryden"
-  }
-
 }

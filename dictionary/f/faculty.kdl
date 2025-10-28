@@ -1,39 +1,60 @@
 dictionary-entry headword="Faculty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fac\"ul*ty" region="General American"
-
-  etymology "F. facult?, L. facultas, fr. facilis easy (cf. facul easily), fr. fecere to make. See {Fact}, and cf. {Facility}."
-
+  
+  etymology "[F. facult�, L. facultas, fr. facilis easy (cf. facul easily), fr. fecere to make. See Fact, and cf. Facility.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="Fac′ul-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Ability to act or perform, whether inborn or cultivated; capacity for any natural function; especially, an original mental power or capacity for any of the well-known classes of mental activity; psychical or soul capacity; capacity for any of the leading kinds of soul activity, as knowledge, feeling, volition; intellectual endowment or gift; power; as, faculties of the mind or the soul. But know that in the soul Are many lesser faculties that serve Reason as chief. --Milton. What a piece of work is a man ! how noble in reason ! how infinite in faculty ! --Shak" {
+    
+    sense definition="Ability to act or perform, whether inborn or cultivated; capacity for any natural function; especially, an original mental power or capacity for any of the well-known classes of mental activity; psychical or soul capacity; capacity for any of the leading kinds of soul activity, as knowledge, feeling, volition; intellectual endowment or gift; power; as, faculties of the mind or the soul." {
+      
+      example sentence="""
+But know that in the soul
+ Are many lesser faculties that serve
+ Reason as chief.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="What a piece of work is a man ! how noble in reason ! how infinite in faculty !" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Power; prerogative or attribute of office. [R.] This Duncan Hath borne his faculties so meek. --Shak" {
+    
+    sense definition="Special mental endowment; characteristic knack." {
+      
+      example sentence="He had a ready faculty, indeed, of escaping from any topic that agitated his too sensitive and nervous temperament." {
+        citation source="Hawthorne."
+      }
     }
-
+    
+    sense definition="Power; prerogative or attribute of office." {
+      
+      example sentence="""
+This Duncan
+ Hath borne his faculties so meek.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Privilege or permission, granted by favor or indulgence, to do a particular thing; authority; license; dispensation." {
+      
+      example sentence="The pope . . . granted him a faculty to set him free from his promise." {
+        citation source="Fuller."
+      }
+      
+      example sentence="It had not only faculty to inspect all bishops’ dioceses, but to change what laws and statutes they should think fit to alter among the colleges." {
+        citation source="Evelyn."
+      }
+    }
+    
+    sense definition="A body of a men to whom any specific right or privilege is granted; formerly, the graduates in any of the four departments of a university or college (Philosophy, Law, Medicine, or Theology), to whom was granted the right of teaching (profitendi or docendi) in the department in which they had studied; at present, the members of a profession itself; as, the medical faculty; the legal faculty, etc." {
+    }
+    
+    sense definition="The body of person to whom are intrusted the government and instruction of a college or university, or of one of its departments; the president, professors, and tutors in a college." {
+      
+      label type="domain" value="Scot."
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Special mental endowment; characteristic knack. He had a ready faculty, indeed, of escaping from any topic that agitated his too sensitive and nervous temperament. --Hawthorne" {
-    }
-
-    sense definition="Privilege or permission, granted by favor or indulgence, to do a particular thing; authority; license; dispensation. The pope . . . granted him a faculty to set him free from his promise. --Fuller. It had not only faculty to inspect all bishops' dioceses, but to change what laws and statutes they should think fit to alter among the colleges. --Evelyn" {
-    }
-
-    sense definition="A body of a men to whom any specific right or privilege is granted; formerly, the graduates in any of the four departments of a university or college (Philosophy, Law, Medicine, or Theology), to whom was granted the right of teaching (profitendi or docendi) in the department in which they had studied; at present, the members of a profession itself; as, the medical faculty; the legal faculty, ect" {
-    }
-
-    sense definition="The body of person to whom are intrusted the government and instruction of a college or university, or of one of its departments; the president, professors, and tutors in a college" {
-      label type="domain" value="Amer. Colleges"
-    }
-
-  }
-
-  phrase key="Dean of faculty" {
-    definition "See under"
-  }
-
-  phrase key="Faculty of advocates" {
-    definition "See under . Syn: Talent; gift; endowment; dexterity; expertness; cleverness; readiness; ability; knack"
-  }
-
 }

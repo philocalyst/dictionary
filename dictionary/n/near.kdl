@@ -1,41 +1,84 @@
 dictionary-entry headword="Near" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[AS. neár, compar. of neáh nigh. See Nigh.]"
+  pronunciation respelling="(nēr)" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="At a little distance, in place, time, manner, or degree; not remote; nigh." {
+      
+      example sentence="My wife! my traitress! let her not come near me." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Nearly; almost; well-nigh." {
+      
+      example sentence="Near about the yearly value of the land." {
+        citation source="Locke."
+      }
+    }
+    
+    sense definition="Closely; intimately." {
+      
+      label type="domain" value="Naut."
+    }
+  }
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Not far distant in time, place, or degree; not remote; close at hand; adjacent; neighboring; nigh." {
+      
+      example sentence="""
+He served great Hector, and was ever near,
+ Not with his trumpet only, but his spear.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Closely connected or related." {
+      
+      example sentence="She is thy father’s near kinswoman." {
+        citation source="Lev. xviii. 12."
+      }
+    }
+    
+    sense definition="Close to one's interests, affection, etc.; touching, or affecting intimately; intimate; dear; as, a near friend." {
+    }
+    
+    sense definition="Close to anything followed or imitated; not free, loose, or rambling; as, a version near to the original." {
+    }
+    
+    sense definition="So as barely to avoid or pass injury or loss; close; narrow{3}; as, a near escape; a near miss." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="At a little distance, in place, time, manner, or degree; not remote; nigh. My wife! my traitress! let her not come near me. --Milton" {
+    
+    sense definition="Immediate; direct; close; short." {
     }
-
-    sense definition="Nearly; almost; well-nigh. --Shak. --Addison. Near about the yearly value of the land. --Locke" {
-      example "Near twenty years ago."
-      example "Near a fortnight ago."
+    
+    sense definition="Close-fisted; parsimonious." {
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Closely; intimately. --Shak" {
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="To approach; to come nearer; as, the ship neared the land." {
     }
-
   }
-
-  phrase key="Far and near" {
-    definition "at a distance and close by; throughout a whole region"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To draw near; to approach." {
+      
+      example sentence="""
+A speck, a mist, a shape, I wist!
+ And still it neared, and neared.
+""" {
+        citation source="Coleridge."
+      }
+    }
   }
-
-  phrase key="To come near to" {
-    definition "to want but little of; to approximate to. --Addison"
-    example "Such a sum he found would go near to ruin him."
-  }
-
-  phrase key="Near the wind" {
-    definition "close to the wind; closehauled. Near \\Near\\, prep. Adjacent to; close by; not far from; nigh; as, the ship sailed near the land. See the Note under , a. Near \\Near\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Nearing" {
-    definition "] To approach; to come nearer; as, the ship neared the land. Near \\Near\\, a. [Compar. ; superl. .] [See"
-  }
-
-  phrase key="Near" {
-    definition "Not far distant in time, place, or degree; not remote; close at hand; adjacent; neighboring; nigh. --Shak. He served great Hector, and was ever near, Not with his trumpet only, but his spear. --Dryden"
-    example "As one near death."
-  }
-
 }

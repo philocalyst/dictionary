@@ -1,15 +1,35 @@
 dictionary-entry headword="Puke" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Etymol. uncertain."
-
-  part-of-speech pos="adjective" {
-    sense definition="Puke , a. Of a color supposed to be between black and russet. --Shak. Note: This color has by some been regarded as the same with puce; but Nares questions the identity. Puke \\Puke\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Puked"
+  
+  etymology "[Cf. G. spucken to spit, and E. spew.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To eject the contests of the stomach; to vomit; to spew." {
+      
+      example sentence="""
+The infant
+ Mewling and puking in the nurse’s arms.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Puking" {
-    definition "] To eject the contests of the stomach; to vomit; to spew. The infant Mewling and puking in the nurse's arms. --Shak. Puke \\Puke\\, v. t. To eject from the stomach; to vomit up. Puke \\Puke\\, n. A medicine that causes vomiting; an emetic; a vomit"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To eject from the stomach; to vomit up." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A medicine that causes vomiting; an emetic; a vomit." {
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Of a color supposed to be between black and russet." {
+    }
+  }
 }

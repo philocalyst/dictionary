@@ -1,42 +1,78 @@
 dictionary-entry headword="Covenant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cov\"e*nant" region="General American"
-
-  etymology "OF. covenant, fr. F. & OF. convenir to agree, L. convenire. See {Convene}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A mutual agreement of two or more persons or parties, or one of the stipulations in such an agreement. Then Jonathan and David made a covenant. --1 Sam. xviiii. 3. Let there be covenants drawn between us. --Shak. If we conclude a peace, It shall be with such strict and severe covenants As little shall the Frenchmen gain thereby. --Shak" {
-    }
-
-    sense definition="4. A solemn compact between members of a church to maintain its faith, discipline, etc" {
-    }
-
-    sense definition="An undertaking, on sufficient consideration, in writing and under seal, to do or to refrain from some act or thing; a contract; a stipulation; also, the document or writing containing the terms of agreement. (b) A form of action for the violation of a promise or contract under seal. Syn: Agreement; contract; compact; bargain; arrangement; stipulation. Usage: , , , . These words all denote a mutual agreement between two parties. Covenant is frequently used in a religious sense; as, the covenant of works or of grace; a church covenant; the Solemn League and Covenant. Contract is the word most used in the business of life. Crabb and Taylor are wrong in saying that a contract must always be in writing. There are oral and implied contracts as well as written ones, and these are equally enforced by law. In legal usage, the word covenant has an important place as connected with contracts. A compact is only a stronger and more solemn contract. The term is chiefly applied to political alliances. Thus, the old Confederation was a compact between the States. Under the present Federal Constitution, no individual State can, without consent of Congress, enter into a compact with any other State or foreign power. A stipulation is one of the articles or provisions of a contract. Covenant \\Cov\"e*nant\\ (k?v\"?-n?nt), v. i. [imp. & p. p" {
-      label type="domain" value="Law"
-      cross-reference type="related term" target="Covenant"
-      cross-reference type="related term" target="Contract"
-      cross-reference type="related term" target="Compact"
-      cross-reference type="related term" target="Stipulation"
-    }
-
-  }
-
+  
+  etymology "[OF. covenant, fr. F. & OF. convenir to agree, L. convenire. See Convene.]"
+  pronunciation respelling="(k?v′?-nant)" language="en" script="Latn"
+  pronunciation respelling="(k?v′?-n?nt)" language="en" script="Latn"
+  pronunciation respelling="Cov′e-nant " language="en" script="Latn"
+  pronunciation respelling="Cov′e-nant " language="en" script="Latn"
+  pronunciation respelling="Cov′e-nant" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="An agreement made by the Scottish Parliament in 1638, and by the English Parliament in 1643, to preserve the reformed religion in Scotland, and to extirpate popery and prelacy; -- usually called the He [Wharton] was born in the days of the Covenant, and was the heir of a covenanted house. --Macaulay" {
-      label type="domain" value="Eccl. Hist"
-      example "Solemn League and Covenant."
+    
+    sense definition="A mutual agreement of two or more persons or parties, or one of the stipulations in such an agreement." {
+      
+      example sentence="Then Jonathan and David made a covenant." {
+        citation source="1 Sam. xviiii. 3."
+      }
+      
+      example sentence="Let there be covenants drawn between us." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+If we conclude a peace,
+ It shall be with such strict and severe covenants
+ As little shall the Frenchmen gain thereby.
+""" {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="The promises of God as revealed in the Scriptures, conditioned on certain terms on the part of man, as obedience, repentance, faith, etc. I will establish my covenant between me and thee and thy seed after thee in their generations for an everlasting covenant, to be a God unto thee, and to thy seed after thee. --Gen. xvii" {
-      label type="domain" value="Theol"
+    
+    sense definition="An agreement made by the Scottish Parliament in 1638, and by the English Parliament in 1643, to preserve the reformed religion in Scotland, and to extirpate popery and prelacy; – usually called the “Solemn League and Covenant.”" {
+      
+      example sentence="He [Wharton] was born in the days of the Covenant, and was the heir of a covenanted house." {
+        citation source="Macaulay."
+      }
     }
-
+    
+    sense definition="The promises of God as revealed in the Scriptures, conditioned on certain terms on the part of man, as obedience, repentance, faith, etc." {
+      
+      example sentence="I will establish my covenant between me and thee and thy seed after thee in their generations for an everlasting covenant, to be a God unto thee, and to thy seed after thee." {
+        citation source="Gen. xvii. 7."
+      }
+    }
+    
+    sense definition="A solemn compact between members of a church to maintain its faith, discipline, etc." {
+    }
+    
+    sense definition="An undertaking, on sufficient consideration, in writing and under seal, to do or to refrain from some act or thing; a contract; a stipulation; also, the document or writing containing the terms of agreement." {
+    }
+    
+    sense definition="A form of action for the violation of a promise or contract under seal." {
+    }
   }
-
-  phrase key="Covenanted" {
-    definition "Syn: To agree; contract; bargain; stipulate. Covenant \\Cov\"e*nant\\, v. t. To grant or promise by covenant. My covenant of peace that I covenanted with you. --Wyclif"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To agree (with); to enter into a formal agreement; to bind one’s self by contract; to make a stipulation." {
+      
+      example sentence="Jupiter covenanted with him, that it should be hot or cold, wet or dry, . . . as the tenant should direct." {
+        citation source="L'Estrange."
+      }
+      
+      example sentence="And they covenanted with him for thyrty pieces of silver." {
+        citation source="Matt. xxvi. 15."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To grant or promise by covenant." {
+      
+      example sentence="My covenant of peace that I covenanted with you." {
+        citation source="Wyclif."
+      }
+    }
+  }
 }

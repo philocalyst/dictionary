@@ -1,43 +1,61 @@
 dictionary-entry headword="Patch" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. pacche; of uncertain origin, perh. for placche; cf. Prov. E. platch patch, LG. plakk, plakke."
-
-  part-of-speech pos="adjective" {
-    sense definition="A piece of cloth, or other suitable material, sewed or otherwise fixed upon a garment to repair or strengthen it, esp. upon an old garment to cover a hole. Patches set upon a little breach. --Shak" {
+  
+  etymology "[OE. pacche; of uncertain origin, perh. for placche; cf. Prov. E. platch patch, LG. plakk, plakke.]"
+  pronunciation respelling="(păch)" language="en" script="Latn"
+  pronunciation respelling="(păcht)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A piece of cloth, or other suitable material, sewed or otherwise fixed upon a garment to repair or strengthen it, esp. upon an old garment to cover a hole." {
+      
+      example sentence="Patches set upon a little breach." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Hence: A small piece of anything used to repair a breach; as, a patch on a kettle, a roof, etc" {
+    
+    sense definition="A small piece of anything used to repair a breach; as, a patch on a kettle, a roof, etc." {
     }
-
-    sense definition="A small piece of black silk stuck on the face, or neck, to hide a defect, or to heighten beauty. Your black patches you wear variously. --Beau. & Fl" {
+    
+    sense definition="A small piece of black silk stuck on the face, or neck, to hide a defect, or to heighten beauty." {
+      
+      example sentence="Your black patches you wear variously." {
+        citation source="Beau. & Fl."
+      }
     }
-
-    sense definition="A piece of greased cloth or leather used as wrapping for a rifle ball, to make it fit the bore" {
-      label type="domain" value="Gunnery"
+    
+    sense definition="A piece of greased cloth or leather used as wrapping for a rifle ball, to make it fit the bore." {
     }
-
-    sense definition="Fig.: Anything regarded as a patch; a small piece of ground; a tract; a plot; as, scattered patches of trees or growing corn. Employed about this patch of ground. --Bunyan" {
+    
+    sense definition="Fig.: Anything regarded as a patch; a small piece of ground; a tract; a plot; as, scattered patches of trees or growing corn." {
+      
+      example sentence="Employed about this patch of ground." {
+        citation source="Bunyan."
+      }
     }
-
-    sense definition="A block on the muzzle of a gun, to do away with the effect of dispart, in sighting" {
-      label type="domain" value="Military"
+    
+    sense definition="A block on the muzzle of a gun, to do away with the effect of dispart, in sighting." {
     }
-
-    sense definition="A paltry fellow; a rogue; a ninny; a fool. [Obs. or Colloq.] --Shak" {
-      example "Thou scurvy patch."
+    
+    sense definition="A paltry fellow; a rogue; a ninny; a fool." {
     }
-
   }
-
-  phrase key="Patch ice" {
-    definition "ice in overlapping pieces in the sea"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To mend by sewing on a piece or pieces of cloth, leather, or the like; as, to patch a coat." {
+    }
+    
+    sense definition="To mend with pieces; to repair with pieces festened on; to repair clumsily; as, to patch the roof of a house." {
+    }
+    
+    sense definition="To adorn, as the face, with a patch or patches." {
+      
+      example sentence="Ladies who patched both sides of their faces." {
+        citation source="Spectator."
+      }
+    }
+    
+    sense definition="To make of pieces or patches; to repair as with patches; to arrange in a hasty or clumsy manner; – generally with up; as, to patch up a truce." {
+    }
   }
-
-  phrase key="Soft patch" {
-    definition "a patch for covering a crack in a metallic vessel, as a steam boiler, consisting of soft material, as putty, covered and held in place by a plate bolted or riveted fast. Patch \\Patch\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Patching" {
-    definition "To mend by sewing on a piece or pieces of cloth, leather, or the like; as, to patch a coat"
-  }
-
 }

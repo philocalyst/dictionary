@@ -1,29 +1,36 @@
 dictionary-entry headword="Collate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Col*late\"" region="General American"
-
-  etymology "imp. & p. p. {Collated}; p. pr. & vb. n. {Collating}."
-
-  part-of-speech pos="interjection" {
-    sense definition="To compare critically, as books or manuscripts, in order to note the points of agreement or disagreement. I must collage it, word, with the original Hebrew. --Coleridge" {
+  
+  etymology "[From Collation.]"
+  pronunciation respelling="(kŏl-lāt′)" language="en" script="Latn"
+  pronunciation respelling="Col-late′ " language="en" script="Latn"
+  pronunciation respelling="Col-late′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To compare critically, as books or manuscripts, in order to note the points of agreement or disagreement." {
+      
+      example sentence="I must collate it, word by word, with the original Hebrew." {
+        citation source="Coleridge."
+      }
     }
-
+    
+    sense definition="To gather and place in order, as the sheets of a book for binding." {
+    }
+    
+    sense definition="To present and institute in a benefice, when the person presenting is both the patron and the ordinary; – followed by to." {
+    }
+    
+    sense definition="To bestow or confer." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To gather and place in order, as the sheets of a book for binding" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To place in a benefice, when the person placing is both the patron and the ordinary." {
+      
+      example sentence="If the bishop neglects to collate within six months, the right to do it devolves on the archbishop." {
+        citation source="Encyc. Brit."
+      }
     }
-
-    sense definition="To present and institute in a benefice, when the person presenting is both the patron and the ordinary; -- followed by to" {
-      label type="domain" value="Eccl"
-    }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="To bestow or confer. [Obs.] --Jer. Taylor. Collate \\Col*late\"\\, v. i. To place in a benefice, when the person placing is both the patron and the ordinary. If the bishop neglets to collate within six months, the right to do it devolves on the archbishop. --Encyc. Brit" {
-      label type="domain" value="Ecl"
-    }
-
-  }
-
 }

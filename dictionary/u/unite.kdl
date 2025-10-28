@@ -1,17 +1,42 @@
 dictionary-entry headword="Unite" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="U*nite\"" region="General American"
-
-  etymology "L. unitus, p. p. See {Unite}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="Unite , a. United; joint; as, unite consent. [Obs.] --J. Webster. Unite \\U*nite\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="United"
+  
+  etymology "[L. unitus, p. p. of unire to unite, from unus one. See One.]"
+  pronunciation respelling="U-nite′" language="en" script="Latn"
+  pronunciation respelling="U-nite′" language="en" script="Latn"
+  pronunciation respelling="U-nite′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put together so as to make one; to join, as two or more constituents, to form a whole; to combine; to connect; to join; to cause to adhere; as, to unite bricks by mortar; to unite iron bars by welding; to unite two armies." {
     }
-
+    
+    sense definition="Hence, to join by a legal or moral bond, as families by marriage, nations by treaty, men by opinions; to join in interest, affection, fellowship, or the like; to cause to agree; to harmonize; to associate; to attach." {
+      
+      example sentence="""
+Under his great vicegerent reign abide,
+ United as one individual soul.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The king proposed nothing more than to unite his kingdom in one form of worship." {
+        citation source="Clarendon."
+      }
+    }
   }
-
-  phrase key="Uniting" {
-    definition "To put together so as to make one; to join, as two or more constituents, to form a whole; to combine; to connect; to join; to cause to adhere; as, to unite bricks by mortar; to unite iron bars by welding; to unite two armies"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become one; to be cemented or consolidated; to combine, as by adhesion or mixture; to coalesce; to grow together." {
+    }
+    
+    sense definition="To join in an act; to concur; to act in concert; as, all parties united in signing the petition." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="United; joint; as, unite consent." {
+    }
+  }
 }

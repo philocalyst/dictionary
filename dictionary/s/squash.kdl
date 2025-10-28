@@ -1,36 +1,48 @@
 dictionary-entry headword="Squash" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. {Musquash}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Something soft and easily crushed; especially, an unripe pod of pease. Not yet old enough for a man, nor young enough for a boy; as a squash is before 't is a peascod. --Shak" {
-    }
-
-    sense definition="A sudden fall of a heavy, soft body; also, a shock of soft bodies. --Arbuthnot. My fall was stopped by a terrible squash. --Swift. Squash \\Squash\\, n. (Zo[\"o]l.) An American animal allied to the weasel. [Obs.] --Goldsmith. Squash \\Squash\\, n. [Massachusetts Indian asq, pl. asquash, raw, green, immaturate, applied to fruit and vegetables which were used when green, or without cooking; askutasquash vine apple.] A plant and its fruit of the genus , or gourd kind. Note: The species are much confused. The long-neck squash is called , the Barbary or China squash, , and the great winter squash, , but the distinctions are not clear" {
-      cross-reference type="related term" target="Cucurbita"
-      cross-reference type="related term" target="Cucurbita verrucosa"
-      cross-reference type="related term" target="C. moschata"
-      cross-reference type="related term" target="C. maxima"
-    }
-
-  }
-
+  
+  etymology "[Cf. Musquash.]"
+  pronunciation respelling="(skwŏsh)" language="en" script="Latn"
+  pronunciation respelling="(skwŏsht)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Hence, something unripe or soft; -- used in contempt. --Shak" {
-      example "This squash, this gentleman."
+    
+    sense definition="An American animal allied to the weasel." {
     }
-
   }
-
-  phrase key="Squash beetle" {
-    definition "a small American beetle () which is often abundant and very injurious to the leaves of squash, cucumber, etc. It is striped with yellow and black. The name is applied also to other allied species"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A plant and its fruit of the genus Cucurbita, or gourd kind." {
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Squash bug" {
-    definition "a large black American hemipterous insect () injurious to squash vines. Squash \\Squash\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To beat or press into pulp or a flat mass; to crush." {
+    }
   }
-
-  phrase key="Squashing" {
-    definition "] cacher, perhaps from (assumed) LL. excoacticare, fr. L. ex + coactare to constrain, from cogere, coactum, to compel. Cf. , , v. i.] To beat or press into pulp or a flat mass; to crush"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Something soft and easily crushed; especially, an unripe pod of pease." {
+      
+      example sentence="Not yet old enough for a man, nor young enough for a boy; as a squash is before ’t is a peascod." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Hence, something unripe or soft; – used in contempt." {
+    }
+    
+    sense definition="A sudden fall of a heavy, soft body; also, a shock of soft bodies." {
+      
+      example sentence="My fall was stopped by a terrible squash." {
+        citation source="Swift."
+      }
+    }
   }
-
 }

@@ -1,15 +1,45 @@
 dictionary-entry headword="Assure" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="As*sure" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Assure , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Assured"
+  
+  etymology "[OF. aseürer, F. assurer, LL. assecurare; L. ad + securus secure, sure, certain. See Secure, Sure, and cf. Insure.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To make sure or certain; to render confident by a promise, declaration, or other evidence." {
+      
+      example sentence="""
+His promise that thy seed shall bruise our foe . . . 
+ Assures me that the bitterness of death
+ Is past, and we shall live.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="To declare to, solemnly; to assert to (any one) with the design of inspiring belief or confidence." {
+      
+      example sentence="""
+I dare assure thee that no enemy
+ Shall ever take alive the noble Brutus.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To confirm; to make certain or secure." {
+      
+      example sentence="And it shall be assured to him." {
+        citation source="Lev. xxvii. 19."
+      }
+      
+      example sentence="And hereby we know that we are of the truth, and shall assure our hearts before him." {
+        citation source="1 John iii. 19."
+      }
+    }
+    
+    sense definition="To affiance; to betroth." {
+    }
+    
+    sense definition="To insure; to covenant to indemnify for loss, or to pay a specified sum at death. See Insure." {
+    }
   }
-
-  phrase key="Assuring" {
-    definition "To make sure or certain; to render confident by a promise, declaration, or other evidence. His promise that thy seed shall bruise our foe . . . Assures me that the bitterness of death Is past, and we shall live. --Milton"
-  }
-
 }

@@ -1,80 +1,117 @@
 dictionary-entry headword="Ride" language="en" script="Latn" is-multiword-expression=false {
-  etymology "They"
-
-  part-of-speech pos="adjective" {
-    sense definition="To sit on, so as to be carried; as, to ride a horse; to ride a bicycle. rend up both rocks and hills, and ride the air In whirlwind. --Milton" {
+  
+  etymology "[AS. rīdan; akin to LG. riden, D. rijden, G. reiten, OHG. rītan, Icel. rīða, Sw. rida, Dan. ride; cf. L. raeda a carriage, which is from a Celtic word. Cf. Road.]"
+  pronunciation respelling="(rōd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To be carried on the back of an animal, as a horse." {
+      
+      example sentence="To-morrow, when ye riden by the way." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Let your master ride on before, and do you gallop after him." {
+        citation source="Swift."
+      }
     }
-
-    sense definition="A dagger. [Obs.] When he himself might his quietus make With a bare bodkin. --Shak" {
+    
+    sense definition="To be borne in a carriage; as, to ride in a coach, in a car, and the like. See Synonym, below." {
+      
+      example sentence="The richest inhabitants exhibited their wealth, not by riding in gilden carriages, but by walking the streets with trains of servants." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="An implement of steel, bone, ivory, etc., with a sharp point, for making holes by piercing; a ?tiletto; an eyeleteer" {
-      label type="domain" value="Needlework"
+    
+    sense definition="To be borne or in a fluid; to float; to lie." {
+      
+      example sentence="Men once walked where ships at anchor ride." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="A sharp tool, like an awl, used for picking ?ut letters from a column or page in making corrections" {
-      label type="domain" value="Print"
+    
+    sense definition="To be supported in motion; to rest." {
+      
+      example sentence="""
+Strong as the exletree
+ On which heaven rides.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+On whose foolish honesty
+ My practices ride easy!
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A kind of needle with a large eye and a blunt point, for drawing tape, ribbon, etc., through a loop or a hem; a tape needle. Wedged whole ages in a bodkin's eye. --Pope" {
+    
+    sense definition="To manage a horse, as an equestrian." {
+      
+      example sentence="He rode, he fenced, he moved with graceful ease." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="A kind of pin used by women to fasten the hair" {
+    
+    sense definition="To support a rider, as a horse; to move under the saddle; as, a horse rides easy or hard, slow or fast." {
+      
+      example sentence="“Will you ride over or drive?” said Lord Willowby to his quest, after breakfast that morning." {
+        citation source="W. Black."
+      }
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To sit on, so as to be carried; as, to ride a horse; to ride a bicycle." {
+      
+      example sentence="""
+[They] rend up both rocks and hills, and ride the air
+ In whirlwind.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To manage insolently at will; to domineer over." {
+      
+      example sentence="The nobility could no longer endure to be ridden by bakers, cobblers, and brewers." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To convey, as by riding; to make or do by riding." {
+      
+      example sentence="""
+Tue only men that safe can ride
+ Mine errands on the Scottish side.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To overlap (each other); – said of bones or fractured fragments." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To manage insolently at will; to domineer over. The nobility could no longer endure to be ridden by bakers, cobblers, and brewers. --Swift" {
+    
+    sense definition="The act of riding; an excursion on horseback or in a vehicle." {
     }
-
-    sense definition="To convey, as by riding; to make or do by riding. Tue only men that safe can ride Mine errands on the Scottish side. --Sir W. Scott" {
+    
+    sense definition="A saddle horse." {
     }
-
-    sense definition="To overlap (each other); -- said of bones or fractured fragments" {
-      label type="domain" value="Surgery"
+    
+    sense definition="A road or avenue cut in a wood, or through grounds, to be used as a place for riding; a riding." {
     }
-
   }
-
-  phrase key="To ride a hobby" {
-    definition "to have some favorite occupation or subject of talk"
-  }
-
-  phrase key="To ride and tie" {
-    definition "to take turn with another in labor and rest; -- from the expedient adopted by two persons with one horse, one of whom rides the animal a certain distance, and then ties him for the use of the other, who is coming up on foot. --Fielding"
-  }
-
-  phrase key="To ride down" {
-    definition "To ride over; to trample down in riding; to overthrow by riding against; as, to ride down an enemy. (b) To bear down, as on a halyard when hoisting a sail"
-  }
-
-  phrase key="To ride out" {
-    definition "to keep safe afloat during (a storm) while riding at anchor or when hove to on the open sea; as, to ride out the gale. Ride \\Ride\\, v. i. d) ( [r[i^]d], archaic); p. p. (, archaic); p. pr. & vb. n"
-  }
-
-  phrase key="Riding" {
-    definition "To be carried on the back of an animal, as a horse. To-morrow, when ye riden by the way. --Chaucer. Let your master ride on before, and do you gallop after him. --Swift"
-  }
-
-  phrase key="To ride easy" {
-    definition "to lie at anchor without violent pitching or straining at the cables"
-  }
-
-  phrase key="To ride hard" {
-    definition "to pitch violently"
-  }
-
-  phrase key="To ride out" {
-    definition "To go upon a military expedition. --Chaucer. (b) To ride in the open air. [Colloq.]"
-  }
-
-  phrase key="To ride to hounds" {
-    definition "The act of riding; an excursion on horseback or in a vehicle"
-  }
-
-  phrase key="To sit" {
-    definition "or , to sit closely wedged between two persons. --Thackeray"
-  }
-
 }

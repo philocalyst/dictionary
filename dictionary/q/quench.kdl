@@ -1,13 +1,37 @@
 dictionary-entry headword="Quench" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Quench , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Quenched"
+  
+  etymology "[OE. quenchen, AS. cwencan in ācwencan, to extinguish utterly, causative of cwincan, ācwincan, to decrease, disappear; cf. AS. cwīnan, ācwīnan, to waste or dwindle away.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To extinguish; to overwhelm; to make an end of; – said of flame and fire, of things burning, and figuratively of sensations and emotions; as, to quench flame; to quench a candle; to quench thirst, love, hate, etc." {
+      
+      example sentence="Ere our blood shall quench that fire." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+The supposition of the lady’s death
+ Will quench the wonder of her infamy.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To cool suddenly, as heated steel, in tempering." {
+    }
   }
-
-  phrase key="Quenching" {
-    definition "To extinguish; to overwhelm; to make an end of; -- said of flame and fire, of things burning, and figuratively of sensations and emotions; as, to quench flame; to quench a candle; to quench thirst, love, hate, etc. Ere our blood shall quench that fire. --Shak. The supposition of the lady's death Will quench the wonder of her infamy. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become extinguished; to go out; to become calm or cool." {
+      
+      example sentence="""
+Dost thou think in time
+ She will not quench!
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
 }

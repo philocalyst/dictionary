@@ -1,15 +1,53 @@
 dictionary-entry headword="Rival" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ri\"val" region="General American"
-
+  
+  etymology "[F. rival (cf. It. rivale), L. rivales two neigbors having the same brook in common, rivals, fr. rivalis belonging to a brook, fr. rivus a brook. Cf. Rivulet, Rete.]"
+  pronunciation respelling="Ri′val" language="en" script="Latn"
+  pronunciation respelling="Ri′val" language="en" script="Latn"
+  pronunciation respelling="Ri′val" language="en" script="Latn"
+  pronunciation respelling="Ri′val" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Rival , n. [F. rival (cf. It. rivale), L. rivales two neigbors having the same brook in common, rivals, fr. rivalis belonging to a brook, fr. rivus a brook. Cf" {
-      cross-reference type="related term" target="Rivulet"
+    
+    sense definition="A person having a common right or privilege with another; a partner." {
+      
+      example sentence="""
+If you do meet Horatio and Marcellus,
+ The rivals of my watch, bid them make haste.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="One who is in pursuit of the same object as another; one striving to reach or obtain something which another is attempting to obtain, and which one only can posses; a competitor; as, rivals in love; rivals for a crown." {
+    }
   }
-
-  phrase key="Rete" {
-    definition "A person having a common right or privilege with another; a partner. If you do meet Horatio and Marcellus, The rivals of my watch, bid them make haste. --Shak"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Having the same pretensions or claims; standing in competition for superiority; as, rival lovers; rival claims or pretensions." {
+      
+      example sentence="The strenuous conflicts and alternate victories of two rival confederacies of statesmen." {
+        citation source="Macaulay."
+      }
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stand in competition with; to strive to gain some object in opposition to; as, to rival one in love." {
+    }
+    
+    sense definition="To strive to equal or exel; to emulate." {
+      
+      example sentence="To rival thunder in its rapid course." {
+        citation source="Dryden."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be in rivalry." {
+    }
+  }
 }

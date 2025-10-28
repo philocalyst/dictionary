@@ -1,27 +1,36 @@
 dictionary-entry headword="Outlook" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Out*look\"" region="General American"
-
-  etymology "Obs."
-
+  pronunciation respelling="Out-look′" language="en" script="Latn"
+  pronunciation respelling="Out′lookˊ" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To face down; to outstare." {
+      
+      example sentence="To outlook conquest, and to win renown." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To inspect thoroughly; to select." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To face down; to outstare. To outlook conquest, and to win renown. --Shak" {
+    
+    sense definition="The act of looking out; watch." {
     }
-
-    sense definition="To inspect throughly; to select. --Cotton. Outlook \\Out\"look`\\, n" {
+    
+    sense definition="One who looks out; also, the place from which one looks out; a watchtower." {
     }
-
-    sense definition="The act of looking out; watch" {
+    
+    sense definition="The view obtained by one looking out; scope of vision; sight; appearance." {
+      
+      example sentence="""
+Applause
+ Which owes to man’s short outlook all its charms.
+""" {
+        citation source="Young."
+      }
     }
-
-    sense definition="The view obtained by one looking out; scope of vision; prospect; sight; appearance. Applause Which owes to man's short outlook all its charms. --Young" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="One who looks out; also, the place from which one looks out; a watchower. --Lyon Playfair" {
-    }
-
-  }
-
 }

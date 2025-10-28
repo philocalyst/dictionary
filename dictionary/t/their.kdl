@@ -1,29 +1,17 @@
 dictionary-entry headword="Their" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="She" region="General American"
-
-  part-of-speech pos="noun" {
-    sense definition="She , pron. [sing. nom. ; poss. . or ; obj" {
-      cross-reference type="related term" target="She"
-      cross-reference type="related term" target="Her"
-      cross-reference type="related term" target="Hers"
+  
+  etymology "[OE. thair, fr. Icel. þeirra, þeira, of them, but properly gen. pl. of the definite article; akin to AS. ðāra, ðǣra, gen. pl. of the definite article, or fr. AS. ðǣra, influenced by the Scandinavian use. See That.]"
+  
+  part-of-speech pos="pronoun or adjective" {
+    
+    sense definition="The possessive case of the personal pronoun they; as, their houses; their country." {
+      
+      example sentence="""
+Nothing but the name of zeal appears
+ ’Twixt our best actions and the worst of theirs.
+""" {
+        citation source="Denham."
+      }
     }
-
   }
-
-  phrase key="Her" {
-    definition "pl. nom. ; poss. or ; obj"
-  }
-
-  phrase key="Them" {
-    definition "This or that female; the woman understood or referred to; the animal of the female sex, or object personified as feminine, which was spoken of. She loved her children best in every wise. --Chaucer. Then Sarah denied, . . . for she was afraid. --Gen. xviii. 15"
-  }
-
-  phrase key="Him" {
-    definition "(hm); pl. nom. ([th][=a]); poss. or"
-  }
-
-  phrase key="Theirs" {
-    definition "The man or male being (or object personified to which the masculine gender is assigned), previously designated; a pronoun of the masculine gender, usually referring to a specified subject already indicated. Thy desire shall be to thy husband, and he shall rule over thee. --Gen. iii"
-  }
-
 }

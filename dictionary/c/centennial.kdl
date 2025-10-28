@@ -1,18 +1,31 @@
 dictionary-entry headword="Centennial" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cen*ten\"ni*al" region="General American"
-
-  etymology "L. centum a hundred + annus year."
-
+  
+  etymology "[L. centum a hundred + annus year.]"
+  pronunciation respelling="Cen-ten′ni-al" language="en" script="Latn"
+  pronunciation respelling="Cen-ten′ni-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Relating to, or associated with, the commemoration of an event that happened a hundred years before; as, a centennial ode" {
+    
+    sense definition="Relating to, or associated with, the commemoration of an event that happened a hundred years before; as, a centennial ode." {
     }
-
-    sense definition="Happening once in a hundred years; as, centennial jubilee; a centennial celebration" {
+    
+    sense definition="Happening once in a hundred years; as, centennial jubilee; a centennial celebration." {
     }
-
-    sense definition="Lasting or aged a hundred years. That opened through long lines Of sacred ilex and centennial pines. --Longfellow. Centennial \\Cen*ten\"ni*al\\, n. The celebration of the hundredth anniversary of any event; a centenary. [U. S.]" {
+    
+    sense definition="Lasting or aged a hundred years." {
+      
+      example sentence="""
+That opened through long lines
+ Of sacred ilex and centennial pines.
+""" {
+        citation source="Longfellow."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The celebration of the hundredth anniversary of any event; a centenary." {
+    }
+  }
 }

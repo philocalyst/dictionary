@@ -1,21 +1,23 @@
-dictionary-entry headword="Omega" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="O*me\"ga" region="General American"
-
-  etymology "NL., fr. Gr. ?, i.e., the great or long o. Cf. {Mickle}."
-
+dictionary-entry headword="omega" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[NL., fr. Gr. ὦ μέγα, i.e., the great or long o. Cf. Mickle.]"
+  pronunciation respelling="(ō-mē′gȧ or ō-mā′gȧ or ō′mē̍-gȧ; 277)" language="en" script="Latn"
+  pronunciation respelling="o-me′ga " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The last letter of the Greek alphabet. See" {
-      cross-reference type="related term" target="Alpha"
+    
+    sense definition="The last letter of the Greek alphabet. See Alpha." {
     }
-
-    sense definition="The last; the end; hence, death. they said. --Tennyson" {
-      example "Omega! thou art Lord,"
+    
+    sense definition="The last; the end; hence, death." {
+      
+      example sentence="“Omega! thou art Lord,” they said." {
+        citation source="Tennyson."
+      }
+      
+      example sentence="The alpha and omega of science." {
+        citation source="Sir J. Herschel."
+      }
     }
-
   }
-
-  phrase key="Alpha and Omega" {
-    definition "the beginning and the ending; hence, the chief, the whole. --Rev. i. 8. The alpha and omega of science. --Sir J. Herschel"
-  }
-
 }

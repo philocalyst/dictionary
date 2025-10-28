@@ -1,30 +1,31 @@
 dictionary-entry headword="Specular" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Spec\"u*lar" region="General American"
-
-  etymology "L. specularis (cf., from the same root, specula a lookout, watchtower): cf. F. sp['e"
-
+  
+  etymology "[L. specularis (cf., from the same root, specula a lookout, watchtower): cf. F. spéculaire. See Speculum.]"
+  pronunciation respelling="Spec′u-lar" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Having the qualities of a speculum, or mirror; having a smooth, reflecting surface; as, a specular metal; a specular surface" {
+    
+    sense definition="Having the qualities of a speculum, or mirror; having a smooth, reflecting surface; as, a specular metal; a specular surface." {
     }
-
-    sense definition="Of or pertaining to a speculum; conducted with the aid of a speculum; as, a specular examination" {
-      label type="domain" value="Medicine"
+    
+    sense definition="Of or pertaining to a speculum; conducted with the aid of a speculum; as, a specular examination." {
     }
-
-    sense definition="Assisting sight, as a lens or the like. [Obs.] Thy specular orb Apply to well-dissected kernels; lo! In each observe the slender threads Of first-beginning trees. --J. Philips" {
+    
+    sense definition="Assisting sight, as a lens or the like." {
+      
+      example sentence="""
+Thy specular orb
+ Apply to well-dissected kernels; lo!
+ In each observe the slender threads
+ Of first-beginning trees.
+""" {
+        citation source="J. Philips."
+      }
     }
-
+    
+    sense definition="Affording view." {
+      
+      label type="domain" value="Min."
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Affording view. [R.] --Milton" {
-      example "Look once more, ere we leave this specular mount."
-    }
-
-  }
-
-  phrase key="Specular iron" {
-    definition "See"
-  }
-
 }

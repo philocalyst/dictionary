@@ -1,25 +1,47 @@
 dictionary-entry headword="Chair" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Chair , v. t. [imp. & p. pr. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Chaired"
+  
+  etymology "[OE. chaiere, chaere, OF. chaiere, chaere, F. chaire pulpit, fr. L. cathedra chair, armchair, a teacher’s or professor's chair, Gr. � down + � seat, � to sit, akin to E. sit. See Sit, and cf. Cathedral, chaise.]"
+  pronunciation respelling="(châr)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A movable single seat with a back." {
     }
-
+    
+    sense definition="An official seat, as of a chief magistrate or a judge, but esp. that of a professor; hence, the office itself." {
+      
+      example sentence="The chair of a philosophical school." {
+        citation source="Whewell."
+      }
+      
+      example sentence="A chair of philology." {
+        citation source="M. Arnold."
+      }
+    }
+    
+    sense definition="The presiding officer of an assembly; a chairman; as, to address the chair." {
+    }
+    
+    sense definition="A vehicle for one person; either a sedan borne upon poles, or two-wheeled carriage, drawn by one horse; a gig." {
+      
+      example sentence="""
+Think what an equipage thou hast in air,
+ And view with scorn two pages and a chair.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="An iron block used on railways to support the rails and secure them to the sleepers." {
+    }
   }
-
-  phrase key="Chairing" {
-    definition "To place in a chair"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To place in a chair." {
+    }
+    
+    sense definition="To carry publicly in a chair in triumph." {
+    }
   }
-
-  phrase key="Chair days" {
-    definition "days of repose and age"
-  }
-
-  phrase key="To put into the chair" {
-    definition "to elect as president, or as chairman of a meeting. --Macaulay"
-  }
-
-  phrase key="To take the chair" {
-    definition "to assume the position of president, or of chairman of a meeting"
-  }
-
 }

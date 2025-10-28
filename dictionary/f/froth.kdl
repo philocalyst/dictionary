@@ -1,31 +1,48 @@
 dictionary-entry headword="Froth" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. frothe, Icel. fro[eth"
-
-  part-of-speech pos="adjective" {
-    sense definition="The bubbles caused in fluids or liquors by fermentation or agitation; spume; foam; esp., a spume of saliva caused by disease or nervous excitement" {
-    }
-
-    sense definition="Any empty, senseless show of wit or eloquence; rhetoric without thought. --Johnson. It was a long speech, but all froth. --L'Estrange" {
-    }
-
-  }
-
+  
+  etymology "[OE. frothe, Icel. froða; akin to Dan. fraade, Sw. fradga, AS. āfreoðan to froth.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Light, unsubstantial matter. --Tusser" {
+    
+    sense definition="The bubbles caused in fluids or liquors by fermentation or agitation; spume; foam; esp., a spume of saliva caused by disease or nervous excitement." {
     }
-
+    
+    sense definition="Any empty, senseless show of wit or eloquence; rhetoric without thought." {
+      
+      example sentence="It was a long speech, but all froth." {
+        citation source="L’Estrange."
+      }
+    }
+    
+    sense definition="Light, unsubstantial matter." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Froth insect" {
-    definition "the cuckoo spit or frog hopper; -- called also , , and"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cause to foam." {
+    }
+    
+    sense definition="To spit, vent, or eject, as froth." {
+      
+      example sentence="He . . . froths treason at his mouth." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Is your spleen frothed out, or have ye more?" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To cover with froth; as, a horse froths his chain." {
+    }
   }
-
-  phrase key="Froth spit" {
-    definition "See , under Cuckoo. Froth \\Froth\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To throw up or out spume, foam, or bubbles; to foam; as beer froths; a horse froths." {
+    }
   }
-
-  phrase key="Frothing" {
-    definition "To cause to foam"
-  }
-
 }

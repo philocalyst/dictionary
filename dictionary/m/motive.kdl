@@ -1,15 +1,40 @@
 dictionary-entry headword="Motive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mo\"tive" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Motive , a. Causing motion; having power to move, or tending to move; as, a motive argument; motive power. --Bp. Wilkins" {
-      example "Motive faculty."
+  
+  etymology "[F. motif, LL. motivum, from motivus moving, fr. L. movere, motum, to move. See Move.]"
+  pronunciation respelling="Mo′tive" language="en" script="Latn"
+  pronunciation respelling="Mo′tive" language="en" script="Latn"
+  pronunciation respelling="Mo′tive" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="That which moves; a mover." {
     }
-
+    
+    sense definition="That which incites to action; anything prompting or exciting to choise, or moving the will; cause; reason; inducement; object; motivation{2}." {
+      
+      example sentence="By motive, I mean the whole of that which moves, excites, or invites the mind to volition, whether that be one thing singly, or many things conjunctively." {
+        citation source="J. Edwards."
+      }
+    }
+    
+    sense definition="The theme or subject; a leading phrase or passage which is reproduced and varied through the course of a comor a movement; a short figure, or melodic germ, out of which a whole movement is develpoed. See also Leading motive, under Leading." {
+    }
+    
+    sense definition="That which produces conception, invention, or creation in the mind of the artist in undertaking his subject; the guiding or controlling idea manifested in a work of art, or any part of one." {
+    }
   }
-
-  phrase key="Motive power" {
-    definition "That which moves; a mover. [Obs.] --Shak"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Causing motion; having power to move, or tending to move; as, a motive argument; motive power." {
+      
+      label type="domain" value="Mach."
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To prompt or incite by a motive or motives; to move." {
+    }
+  }
 }

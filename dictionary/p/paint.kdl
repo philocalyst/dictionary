@@ -1,16 +1,71 @@
 dictionary-entry headword="Paint" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Paint (pnt), v. t. [imp. & p. p. ; p. pr. & vb. n. .] [OE. peinten, fr. F. peint, p. p. of peindre to paint, fr. L. pingere, pictum; cf. Gr. poiki`los many-colored, Skr. pi[,c] to adorn. Cf" {
-      cross-reference type="related term" target="Painted"
-      cross-reference type="related term" target="Painting"
-      cross-reference type="related term" target="Depict"
-      cross-reference type="related term" target="Picture"
+  
+  etymology "[OE. peinten, fr. F. peint, p. p. of peindre to paint, fr. L. pingere, pictum; cf. Gr. ποικίλοσ many-colored, Skr. piç to adorn. Cf. Depict, Picture, Pigment, Pint.]"
+  pronunciation respelling="(pānt)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To cover with coloring matter; to apply paint to; as, to paint a house, a signboard, etc." {
+      
+      example sentence="Jezebel painted her face and tired her head." {
+        citation source="2 Kings ix. 30."
+      }
     }
-
+    
+    sense definition="To color, stain, or tinge; to adorn or beautify with colors; to diversify with colors." {
+      
+      example sentence="Not painted with the crimson spots of blood." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Cuckoo buds of yellow hue
+ Do paint the meadows with delight.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To form in colors a figure or likeness of on a flat surface, as upon canvas; to represent by means of colors or hues; to exhibit in a tinted image; to portray with paints; as, to paint a portrait or a landscape." {
+    }
+    
+    sense definition="To represent or exhibit to the mind; to describe vividly; to delineate; to image; to depict; as, to paint a political opponent as a traitor." {
+      
+      example sentence="""
+Disloyal?
+ The word is too good to paint out her wickedness.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="If folly grow romantic, I must paint it." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Pigment" {
-    definition "To cover with coloring matter; to apply paint to; as, to paint a house, a signboard, etc. Jezebel painted her face and tired her head. --2 Kings ix. 30"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To practice the art of painting; as, the artist paints well." {
+    }
+    
+    sense definition="To color one’s face by way of beautifying it." {
+      
+      example sentence="Let her paint an inch thick." {
+        citation source="Shak."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pigment or coloring substance." {
+    }
+    
+    sense definition="The same prepared with a vehicle, as oil, water with gum, or the like, for application to a surface." {
+    }
+    
+    sense definition="A cosmetic; rouge." {
+    }
+  }
 }

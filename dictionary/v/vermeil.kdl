@@ -1,21 +1,24 @@
 dictionary-entry headword="Vermeil" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ver\"meil" region="General American"
-
-  etymology "F., vermilion, fr. LL. vermiculus, fr. L. vermiculus a little worm, the coccus Indicus, from vermis a worm. See {Worm}, and cf. {Vermicule}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Vermilion; also, the color of vermilion, a bright, beautiful red. [Poetic & R.] In her cheeks the vermeil red did show Like roses in a bed of lilies shed. --Spenser" {
-    }
-
-    sense definition="A liquid composition applied to a gilded surface to give luster to the gold. --Knight" {
-    }
-
-  }
-
+  
+  etymology "[F., vermilion, fr. LL. vermiculus, fr. L. vermiculus a little worm, the coccus Indicus, from vermis a worm. See Worm, and cf. Vermicule.]"
+  pronunciation respelling="Ver′meil" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Silver gilt or gilt bronze" {
+    
+    sense definition="Vermilion; also, the color of vermilion, a bright, beautiful red." {
+      
+      example sentence="""
+In her cheeks the vermeill red did show
+ Like roses in a bed of lilies shed.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="Silver gilt or gilt bronze." {
+    }
+    
+    sense definition="A liquid composition applied to a gilded surface to give luster to the gold." {
+    }
   }
-
 }

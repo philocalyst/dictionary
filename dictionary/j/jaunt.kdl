@@ -1,17 +1,36 @@
 dictionary-entry headword="Jaunt" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Jaunt , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Jaunted"
+  
+  etymology "[Cf. Scot. jaunder to ramble, jaunt to taunt, jeer, dial. Sw. ganta to play the buffoon, romp, jest; perh. akin to E. jump. Cf. Jaunce.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To ramble here and there; to stroll; to make an excursion." {
     }
-
+    
+    sense definition="To ride on a jaunting car." {
+    }
   }
-
-  phrase key="Jaunting" {
-    definition "To ramble here and there; to stroll; to make an excursion"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To jolt; to jounce." {
+    }
   }
-
-  phrase key="Jaunting car" {
-    definition "A wearisome journey. [R.] Our Savior, meek, and with untroubled mind After his a[\"e]ry jaunt, though hurried sore. Hungry and cold, betook him to his rest. --Milton"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A wearisome journey." {
+      
+      example sentence="""
+Our Savior, meek, and with untroubled mind
+ After his aëry jaunt, though hurried sore.
+ Hungry and cold, betook him to his rest.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="A short excursion for pleasure or refreshment; a ramble; a short journey." {
+    }
   }
-
 }

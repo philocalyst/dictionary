@@ -1,33 +1,65 @@
 dictionary-entry headword="Slug" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. slugge slothful, sluggen to be slothful; cf. LG. slukk low-spirited, sad, E. slack, slouch, D. slak, slek, a snail."
-
-  part-of-speech pos="adjective" {
-    sense definition="A drone; a slow, lazy fellow; a sluggard. --Shak" {
-    }
-
-    sense definition="A hindrance; an obstruction. [Obs.] --Bacon" {
-    }
-
-    sense definition="(Zo[\"o]l.) Any smooth, soft larva of a sawfly or moth which creeps like a mollusk; as, the pear slug; rose slug" {
-    }
-
-    sense definition="A ship that sails slowly. [Obs.] --Halliwell. His rendezvous for his fleet, and for all slugs to come to, should be between Calais and Dover. --Pepys" {
-    }
-
-    sense definition="[Perhaps a different word.] An irregularly shaped piece of metal, used as a missile for a gun. Slug \\Slug\\, v. i. To move slowly; to lie idle. [Obs.] To slug in sloth and sensual delight. --Spenser. Slug \\Slug\\, v. t. To make sluggish. [Obs.] --Milton. Slug \\Slug\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Slugged"
-    }
-
-  }
-
+  
+  etymology "[OE. slugge slothful, sluggen to be slothful; cf. LG. slukk low-spirited, sad, E. slack, slouch, D. slak, slek, a snail.]"
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) Any one of numerous species of terrestrial pulmonate mollusks belonging to Limax and several related genera, in which the shell is either small and concealed in the mantle, or altogether wanting. They are closely allied to the land snails" {
+    
+    sense definition="A drone; a slow, lazy fellow; a sluggard." {
     }
-
+    
+    sense definition="A hindrance; an obstruction." {
+    }
+    
+    sense definition="Any one of numerous species of terrestrial pulmonate mollusks belonging to Limax and several related genera, in which the shell is either small and concealed in the mantle, or altogether wanting. They are closely allied to the land snails." {
+    }
+    
+    sense definition="Any smooth, soft larva of a sawfly or moth which creeps like a mollusk; as, the pear slug; rose slug." {
+    }
+    
+    sense definition="A ship that sails slowly." {
+      
+      example sentence="His rendezvous for his fleet, and for all slugs to come to, should be between Calais and Dover." {
+        citation source="Pepys."
+      }
+    }
+    
+    sense definition="An irregularly shaped piece of metal, used as a missile for a gun." {
+    }
+    
+    sense definition="A thick strip of metal less than type high, and as long as the width of a column or a page, – used in spacing out pages and to separate display lines, etc." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Slugging" {
-    definition "To load with a slug or slugs; as, to slug a gun"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To move slowly; to lie idle." {
+      
+      example sentence="To slug in sloth and sensual delight." {
+        citation source="Spenser."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make sluggish." {
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To load with a slug or slugs; as, to slug a gun." {
+    }
+    
+    sense definition="To strike heavily." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become reduced in diameter, or changed in shape, by passing from a larger to a smaller part of the bore of the barrel; – said of a bullet when fired from a gun, pistol, or other firearm." {
+    }
+  }
 }

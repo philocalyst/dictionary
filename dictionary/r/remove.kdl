@@ -1,52 +1,80 @@
 dictionary-entry headword="Remove" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*move\"" region="General American"
-
-  etymology "imp. & p. p. {Removed} (-m??vd\"); p. pr. & vb. n. {Removing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of removing; a removal. This place should be at once both school and university, not needing a remove to any other house of scholarship. --Milton. And drags at each remove a lengthening chain. --Goldsmith" {
+  
+  etymology "[OF. removoir, remouvoir, L. removere, remotum; pref. re- re- + movere to move. See Move.]"
+  pronunciation respelling="(r?-m??v′)" language="en" script="Latn"
+  pronunciation respelling="(-m??vd′)" language="en" script="Latn"
+  pronunciation respelling="(r?-m??v′)" language="en" script="Latn"
+  pronunciation respelling="Re-move′ " language="en" script="Latn"
+  pronunciation respelling="Re-move′ " language="en" script="Latn"
+  pronunciation respelling="Re-move′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To move away from the position occupied; to cause to change place; to displace; as, to remove a building." {
+      
+      example sentence="Thou shalt not remove thy neighbor’s landmark." {
+        citation source="Deut. xix. 14."
+      }
+      
+      example sentence="When we had dined, to prevent the ladies' leaving us, I generally ordered the table to be removed." {
+        citation source="Goldsmith."
+      }
     }
-
-    sense definition="The transfer of one's business, or of one's domestic belongings, from one location or dwelling house to another; -- in the United States usually called a move. It is an English proverb that three removes are as bad as a fire. --J. H. Newman" {
+    
+    sense definition="To cause to leave a person or thing; to cause to cease to be; to take away; hence, to banish; to destroy; to put an end to; to kill; as, to remove a disease." {
     }
-
-    sense definition="That which is removed, as a dish removed from table to make room for something else" {
+    
+    sense definition="To dismiss or discharge from office; as, the President removed many postmasters." {
     }
-
-    sense definition="The distance or space through which anything is removed; interval; distance; stage; hence, a step or degree in any scale of gradation; specifically, a division in an English public school; as, the boy went up two removes last year. A freeholder is but one remove from a legislator. --Addison" {
-    }
-
-    sense definition="The act of resetting a horse's shoe. --Swift. Remove \\Re*move\"\\ (r?-m??v\"), v. t. [OF. removoir, remouvoir, L. removere, remotum; pref. re- re- + movere to move. See .]" {
-      label type="domain" value="Far"
-      cross-reference type="related term" target="Move"
-    }
-
-    sense definition="To move away from the position occupied; to cause to change place; to displace; as, to remove a building. Thou shalt not remove thy neighbor's landmark. --Deut. xix" {
-    }
-
-    sense definition="To cause to leave a person or thing; to cause to cease to be; to take away; hence, to banish; to destroy; to put an end to; to kill; as, to remove a disease. --Shak" {
-      example "King Richard thus removed."
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To change place in any manner, or to make a change in place; to move or go from one residence, position, or place to another." {
+      
+      example sentence="""
+Till Birnam wood remove to Dunsinane,
+ I can not taint with fear.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="The state of being removed. --Locke" {
+    
+    sense definition="The act of removing; a removal." {
+      
+      example sentence="This place should be at once both school and university, not needing a remove to any other house of scholarship." {
+        citation source="Milton."
+      }
+      
+      example sentence="And drags at each remove a lengthening chain." {
+        citation source="Goldsmith."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="When we had dined, to prevent the ladies' leaving us, I generally ordered the table to be removed. --Goldsmith" {
+    
+    sense definition="The transfer of one's business, or of one's domestic belongings, from one location or dwelling house to another; – in the United States usually called a move." {
+      
+      example sentence="It is an English proverb that three removes are as bad as a fire." {
+        citation source="J. H. Newman."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To dismiss or discharge from office; as, the President removed many postmasters. Note: See the Note under , v. i. Remove \\Re*move\"\\ (r?-m??v\"), v. i. To change place in any manner, or to make a change in place; to move or go from one residence, position, or place to another. Till Birnam wood remove to Dunsinane, I can not taint with fear. --Shak. Note: The verb remove, in some of its application, is synonymous with move, but not in all. Thus we do not apply remove to a mere change of posture, without a change of place or the seat of a thing. A man moves his head when he turns it, or his finger when he bends it, but he does not remove it. Remove usually or always denotes a change of place in a body, but we never apply it to a regular, continued course or motion. We never say the wind or water, or a ship, removes at a certain rate by the hour; but we say a ship was removed from one place in a harbor to another. Move is a generic term, including the sense of remove, which is more generally applied to a change from one station or permanent position, stand, or seat, to another station" {
-      cross-reference type="related term" target="Remove"
+    
+    sense definition="The state of being removed." {
     }
-
+    
+    sense definition="That which is removed, as a dish removed from table to make room for something else." {
+    }
+    
+    sense definition="The distance or space through which anything is removed; interval; distance; stage; hence, a step or degree in any scale of gradation; specifically, a division in an English public school; as, the boy went up two removes last year." {
+      
+      example sentence="A freeholder is but one remove from a legislator." {
+        citation source="Addison."
+      }
+    }
+    
+    sense definition="The act of resetting a horse's shoe." {
+    }
   }
-
 }

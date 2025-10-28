@@ -1,29 +1,42 @@
 dictionary-entry headword="Ordinance" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Or\"di*nance" region="General American"
-
-  etymology "OE. ordenance, OF. ordenance, F. ordonnance. See {Ordain}, and cf. {Ordnance}, {Ordonnance}."
-
+  
+  etymology "[OE. ordenance, OF. ordenance, F. ordonnance. See Ordain, and cf. Ordnance, Ordonnance.]"
+  pronunciation respelling="Or′di-nance" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Orderly arrangement; preparation; provision. [Obs.] --Spenser. They had made their ordinance Of victual, and of other purveyance. --Chaucer" {
+    
+    sense definition="Orderly arrangement; preparation; provision." {
+      
+      example sentence="""
+They had made their ordinance
+ Of victual, and of other purveyance.
+""" {
+        citation source="Chaucer."
+      }
     }
-
-    sense definition="An established rite or ceremony" {
-      label type="domain" value="Eccl"
+    
+    sense definition="A rule established by authority; a permanent rule of action; a statute, law, regulation, rescript, or accepted usage; an edict or decree; esp., a local law enacted by a municipal government; as, a municipal ordinance." {
+      
+      example sentence="Thou wilt die by God’s just ordinance." {
+        citation source="Shak."
+      }
+      
+      example sentence="By custom and the ordinance of times." {
+        citation source="Shak."
+      }
+      
+      example sentence="Walking in all the commandments and ordinances of the Lord blameless." {
+        citation source="Luke i. 6."
+      }
     }
-
-    sense definition="Rank; order; station. [Obs.] --Shak" {
+    
+    sense definition="An established rite or ceremony." {
     }
-
-    sense definition="[See .] Ordnance; cannon. [Obs.] --Shak" {
-      cross-reference type="related term" target="Ordnance"
+    
+    sense definition="Rank; order; station." {
     }
-
+    
+    sense definition="Ordnance; cannon." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A rule established by authority; a permanent rule of action; a statute, law, regulation, rescript, or accepted usage; an edict or decree; esp., a local law enacted by a municipal government; as, a municipal ordinance. Thou wilt die by God's just ordinance. --Shak. By custom and the ordinance of times. --Shak. Walking in all the commandments and ordinances of the Lord blameless. --Luke i. 6. Note: Acts of Parliament are sometimes called ordinances; also, certain colonial laws and certain acts of Congress under Confederation; as, the ordinance of 1787 for the government of the territory of the United States northwest of the Ohio River; the colonial ordinance of 1641, or 1647. This word is often used in Scripture in the sense of a law or statute of sovereign power. --Ex. xv. 25. --Num. x. 8. --Ezra iii. 10. Its most frequent application now in the United States is to laws and regulations of municipal corporations. --Wharton" {
-    }
-
-  }
-
 }

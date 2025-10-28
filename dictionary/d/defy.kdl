@@ -1,17 +1,43 @@
-dictionary-entry headword="Defy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*fy\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="noun" {
-    sense definition="Defy , n. A challenge. --Dryden. Defy \\De*fy\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Defied"
+dictionary-entry headword="defy" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. défier, OF. deffier, desfier, LL. disfidare to disown faith or fidelity, to dissolve the bond of allegiance, as between the vassal and his lord; hence, to challenge, defy; fr. L. dis- + fides faith. See Faith, and cf. Diffident, Affiance.]"
+  pronunciation respelling="(dē̍-fī′)" language="en" script="Latn"
+  pronunciation respelling="(dē̍-fīd′)" language="en" script="Latn"
+  pronunciation respelling="(dē̍-fī′)" language="en" script="Latn"
+  pronunciation respelling="de-fy′ " language="en" script="Latn"
+  pronunciation respelling="de-fy′ " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To renounce or dissolve all bonds of affiance, faith, or obligation with; to reject, refuse, or renounce." {
+      
+      example sentence="I defy the surety and the bond." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="For thee I have defied my constant mistress." {
+        citation source="Beau. & Fl."
+      }
     }
-
+    
+    sense definition="To provoke to combat or strife; to call out to combat; to challenge; to dare; to brave; to set at defiance; to treat with contempt; as, to defy an enemy; to defy the power of a magistrate; to defy the arguments of an opponent; to defy public opinion." {
+      
+      example sentence="""
+I once again
+ Defy thee to the trial of mortal fight.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="I defy the enemies of our constitution to show the contrary." {
+        citation source="Burke."
+      }
+    }
   }
-
-  phrase key="Defying" {
-    definition "To renounce or dissolve all bonds of affiance, faith, or obligation with; to reject, refuse, or renounce. [Obs.] I defy the surety and the bond. --Chaucer. For thee I have defied my constant mistress. --Beau. & Fl"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A challenge." {
+    }
   }
-
 }

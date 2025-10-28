@@ -1,39 +1,54 @@
 dictionary-entry headword="Recoil" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*coil\"" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="To start, roll, bound, spring, or fall back; to take a reverse motion; to be driven or forced backward; to return. Evil on itself shall back recoil. --Milton. The solemnity of her demeanor made it impossible . . . that we should recoil into our ordinary spirits. --De Quincey" {
+  
+  etymology "[OE. recoilen, F. reculer, fr. L. pref. re- re- + culus the fundament. The English word was perhaps influenced in form by accoil.]"
+  pronunciation respelling="(rē̍-koil′)" language="en" script="Latn"
+  pronunciation respelling="(rē̍-koild′)" language="en" script="Latn"
+  pronunciation respelling="(rē̍-koil′)" language="en" script="Latn"
+  pronunciation respelling="Re-coil′ " language="en" script="Latn"
+  pronunciation respelling="Re-coil′ " language="en" script="Latn"
+  pronunciation respelling="Re-coil′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To start, roll, bound, spring, or fall back; to take a reverse motion; to be driven or forced backward; to return." {
+      
+      example sentence="Evil on itself shall back recoil." {
+        citation source="Milton."
+      }
+      
+      example sentence="The solemnity of her demeanor made it impossible . . . that we should recoil into our ordinary spirits." {
+        citation source="De Quincey."
+      }
     }
-
-    sense definition="A starting or falling back; a rebound; a shrinking; as, the recoil of nature, or of the blood" {
+    
+    sense definition="To draw back, as from anything repugnant, distressing, alarming, or the like; to shrink." {
     }
-
-    sense definition="Specifically, the reaction or rebounding of a firearm when discharged" {
+    
+    sense definition="To turn or go back; to withdraw one’s self; to retire." {
     }
-
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To draw or go back." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To draw back, as from anything repugnant, distressing, alarming, or the like; to shrink. --Shak" {
+    
+    sense definition="A starting or falling back; a rebound; a shrinking; as, the recoil of nature, or of the blood." {
     }
-
-    sense definition="To turn or go back; to withdraw one's self; to retire. [Obs.] --Spenser. Recoil \\Re*coil\"\\, n" {
-      example "To your bowers recoil."
+    
+    sense definition="The state or condition of having recoiled." {
+      
+      example sentence="The recoil from formalism is skepticism." {
+        citation source="F. W. Robertson."
+      }
     }
-
-    sense definition="The state or condition of having recoiled. The recoil from formalism is skepticism. --F. W. Robertson" {
+    
+    sense definition="Specifically, the reaction or rebounding of a firearm when discharged." {
+      
+      label type="domain" value="Gunnery"
     }
-
   }
-
-  phrase key="Recoil dynamometer" {
-    definition "an instrument for measuring the force of the recoil of a firearm"
-  }
-
-  phrase key="Recoil escapement" {
-    definition "See the Note under"
-  }
-
 }

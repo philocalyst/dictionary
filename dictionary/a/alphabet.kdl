@@ -1,22 +1,25 @@
 dictionary-entry headword="Alphabet" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Al\"pha*bet" region="General American"
-
-  etymology "L. alphabetum, fr. Gr. ? + ?, the first two Greek letters; Heb. [=a"
-
-  part-of-speech pos="adjective" {
-    sense definition="The letters of a language arranged in the customary order; the series of letters or signs which form the elements of written language" {
-    }
-
-  }
-
+  
+  etymology "[L. alphabetum, fr. Gr. � + �, the first two Greek letters; Heb. āleph and beth: cf. F. alphabet.]"
+  pronunciation respelling="Al′pha-bet" language="en" script="Latn"
+  pronunciation respelling="Al′pha-bet" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The simplest rudiments; elements. The very alphabet of our law. --Macaulay" {
+    
+    sense definition="The letters of a language arranged in the customary order; the series of letters or signs which form the elements of written language." {
     }
-
+    
+    sense definition="The simplest rudiments; elements." {
+      
+      example sentence="The very alphabet of our law." {
+        citation source="Macaulay."
+      }
+    }
   }
-
-  phrase key="Deaf and dumb alphabet" {
-    definition "See . Alphabet \\Al\"pha*bet\\, v. t. To designate by the letters of the alphabet; to arrange alphabetically"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To designate by the letters of the alphabet; to arrange alphabetically." {
+    }
   }
-
 }

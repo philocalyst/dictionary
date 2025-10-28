@@ -1,22 +1,29 @@
 dictionary-entry headword="Imperative" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im*per\"a*tive" region="General American"
-
-  etymology "L. imperativus, fr. imperare to command; pref. im- in + parare to make ready, prepare: cf. F. imp['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Expressive of command; containing positive command; authoritatively or absolutely directive; commanding; authoritative; as, imperative orders. The suit of kings are imperative. --Bp. Hall" {
-    }
-
-    sense definition="Not to be avoided or evaded; obligatory; binding; compulsory; as, an imperative duty or order" {
-    }
-
-  }
-
+  
+  etymology "[L. imperativus, fr. imperare to command; pref. im- in + parare to make ready, prepare: cf. F. impératif. See Perade, and cf. Empire.]"
+  pronunciation respelling="(ĭm-pĕr′ȧ-tĭv)" language="en" script="Latn"
+  pronunciation respelling="Im-per′a-tive " language="en" script="Latn"
+  pronunciation respelling="Im-per′a-tive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Expressive of commund, entreaty, advice, or exhortation; as, the imperative mood. Imperative \\Im*per\"a*tive\\, n. The imperative mood; also, a verb in the imperative mood" {
-      label type="domain" value="Gram"
+    
+    sense definition="Expressive of command; containing positive command; authoritatively or absolutely directive; commanding; authoritative; as, imperative orders." {
+      
+      example sentence="The suit of kings are imperative." {
+        citation source="Bp. Hall."
+      }
     }
-
+    
+    sense definition="Not to be avoided or evaded; obligatory; binding; compulsory; as, an imperative duty or order." {
+    }
+    
+    sense definition="Expressive of command, entreaty, advice, or exhortation; as, the imperative mood." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The imperative mood; also, a verb in the imperative mood." {
+    }
+  }
 }

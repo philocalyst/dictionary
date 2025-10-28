@@ -1,26 +1,34 @@
 dictionary-entry headword="Heir" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. heir, eir, hair, OF. heir, eir, F. hoir, L. heres; of uncertain origin. Cf. Hereditary, Heritage.]"
+  pronunciation respelling="(âr)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One who inherits, or is entitled to succeed to the possession of, any property after the death of its owner; one on whom the law bestows the title or property of another at the death of the latter. I am my father's heir and only son. --Shak" {
+    
+    sense definition="One who inherits, or is entitled to succeed to the possession of, any property after the death of its owner; one on whom the law bestows the title or property of another at the death of the latter." {
+      
+      example sentence="I am my father’s heir and only son." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="One who receives any endowment from an ancestor or relation; as, the heir of one's reputation or virtues. And I his heir in misery alone. --Pope" {
+    
+    sense definition="One who receives any endowment from an ancestor or relation; as, the heir of one's reputation or virtues." {
+      
+      example sentence="And I his heir in misery alone." {
+        citation source="Pope."
+      }
+      
+      label type="domain" value="Law."
     }
-
   }
-
-  phrase key="Heir apparent" {
-    definition "See under"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To inherit; to succeed to." {
+      
+      example sentence="One only daughter heired the royal state." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Heir at law" {
-    definition "one who, after his ancector's death, has a right to inherit all his intestate estate. --Wharton"
-  }
-
-  phrase key="Heir presumptive" {
-    definition "one who, if the ancestor should die immediately, would be his heir, but whose right to the inheritance may be defeated by the birth of a nearer relative, or by some other contingency"
-  }
-
 }

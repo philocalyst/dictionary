@@ -1,25 +1,35 @@
 dictionary-entry headword="Devout" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*vout\"" region="General American"
-
-  etymology "OE. devot, devout, F. d['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="Devoted to religion or to religious feelings and duties; absorbed in religious exercises; given to devotion; pious; reverent; religious. A devout man, and one that feared God. --Acts x. 2. We must be constant and devout in the worship of God. --Rogers" {
+  
+  etymology "[OE. devot, devout, F. dévot, from L. devotus devoted, p. p. of devovere. See Devote, transitive verb]"
+  pronunciation respelling="De-vout′" language="en" script="Latn"
+  pronunciation respelling="De-vout′" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Devoted to religion or to religious feelings and duties; absorbed in religious exercises; given to devotion; pious; reverent; religious." {
+      
+      example sentence="A devout man, and one that feared God." {
+        citation source="Acts x. 2."
+      }
+      
+      example sentence="We must be constant and devout in the worship of God." {
+        citation source="Rogers."
+      }
     }
-
-    sense definition="Expressing devotion or piety; as, eyes devout; sighs devout; a devout posture. --Milton" {
+    
+    sense definition="Expressing devotion or piety; as, eyes devout; sighs devout; a devout posture." {
     }
-
+    
+    sense definition="Warmly devoted; hearty; sincere; earnest; as, devout wishes for one’s welfare." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Warmly devoted; hearty; sincere; earnest; as, devout wishes for one's welfare" {
+    
+    sense definition="A devotee." {
     }
-
+    
+    sense definition="A devotional composition, or part of a composition; devotion." {
+    }
   }
-
-  phrase key="The devout" {
-    definition "A devotee. --Sheldon"
-  }
-
 }

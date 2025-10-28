@@ -1,22 +1,32 @@
 dictionary-entry headword="Novice" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Nov\"ice" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="One who is new in any business, profession, or calling; one unacquainted or unskilled; one yet in the rudiments; a beginner; a tyro. I am young; a novice in the trade. --Dryden" {
-    }
-
-    sense definition="One who enters a religious house, whether of monks or nuns, as a probationist. --Shipley. No poore cloisterer, nor no novys. --Chaucer" {
-      label type="domain" value="Eccl"
-    }
-
-  }
-
+  
+  etymology "[F., from L. novicius, novitius, new, from novus new. See New, and cf. Novitious.]"
+  pronunciation respelling="Nov′ice" language="en" script="Latn"
+  pronunciation respelling="Nov′ice" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="One newly received into the church, or one newly converted to the Christian faith. --1 Tim. iii. 6" {
+    
+    sense definition="One who is new in any business, profession, or calling; one unacquainted or unskilled; one yet in the rudiments; a beginner; a tyro." {
+      
+      example sentence="I am young; a novice in the trade." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="One newly received into the church, or one newly converted to the Christian faith." {
+    }
+    
+    sense definition="One who enters a religious house, whether of monks or nuns, as a probationist." {
+      
+      example sentence="No poore cloisterer, nor no novys." {
+        citation source="Chaucer."
+      }
+    }
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Like a novice; becoming a novice." {
+    }
+  }
 }

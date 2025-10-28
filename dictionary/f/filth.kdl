@@ -1,19 +1,20 @@
 dictionary-entry headword="Filth" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. filthe, ful[eth"
-
+  
+  etymology "[OE. filthe, fulðe, AS. fȳlð, fr. fūl foul; akin to OHG. fūlida. See Foul, and cf. File.]"
+  pronunciation respelling="(fĭlth)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Filth , n. e, AS. f?l[eth], fr. f[=u]l foul; akin to OHG. f[=u]lida. See , and cf" {
-      cross-reference type="related term" target="Foul"
+    
+    sense definition="Foul matter; anything that soils or defiles; dirt; nastiness." {
     }
-
+    
+    sense definition="Anything that sullies or defiles the moral character; corruption; pollution." {
+      
+      example sentence="To purify the soul from the dross and filth of sensual delights." {
+        citation source="Tillotson."
+      }
+      
+      label type="domain" value="Med."
+    }
   }
-
-  phrase key="File" {
-    definition "Foul matter; anything that soils or defiles; dirt; nastiness"
-  }
-
-  phrase key="Filth disease" {
-    definition "a disease supposed to be due to pollution of the soil or water"
-  }
-
 }

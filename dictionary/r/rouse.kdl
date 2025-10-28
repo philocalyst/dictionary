@@ -1,15 +1,86 @@
 dictionary-entry headword="Rouse" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Perhaps the same word as rouse to start up, ``buckle to.''"
-
-  part-of-speech pos="verb" {
-    sense definition="Rouse (rouz or rous), v. i. & t. To pull or haul strongly and all together, as upon a rope, without the assistance of mechanical appliances. Rouse \\Rouse\\ (rouz), n. [Cf. D. roes drunkeness, icel. r?ss, Sw. rus, G. rauchen, and also E. rouse, v.t., rush, v.i. Cf" {
-      label type="domain" value="Nautical"
+  
+  etymology "[Perhaps the same word as rouse to start up, “buckle to.”]"
+  pronunciation respelling="(rouz or rous)" language="en" script="Latn"
+  pronunciation respelling="(rouz)" language="en" script="Latn"
+  pronunciation respelling="(rouzd)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive or transitive verb" {
+    
+    sense definition="To pull or haul strongly and all together, as upon a rope, without the assistance of mechanical appliances." {
     }
-
   }
-
-  phrase key="Row" {
-    definition "A bumper in honor of a toast or health. --Shak"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A bumper in honor of a toast or health." {
+    }
+    
+    sense definition="A carousal; a festival; a drinking frolic." {
+      
+      example sentence="""
+Fill the cup, and fill the can,
+ Have a rouse before the morn.
+""" {
+        citation source="Tennyson."
+      }
+    }
   }
-
+  
+  part-of-speech pos="verb" {
+    
+    sense definition="To cause to start from a covert or lurking place; as, to rouse a deer or other animal of the chase." {
+      
+      example sentence="Like wild boars late roused out of the brakes." {
+        citation source="Spenser."
+      }
+      
+      example sentence="Rouse the fleet hart, and cheer the opening hound." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To wake from sleep or repose; as, to rouse one early or suddenly." {
+    }
+    
+    sense definition="To excite to lively thought or action from a state of idleness, languor, stupidity, or indifference; as, to rouse the faculties, passions, or emotions." {
+      
+      example sentence="To rouse up a people, the most phlegmatic of any in Christendom." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="To put in motion; to stir up; to agitate." {
+      
+      example sentence="""
+Blustering winds, which all night long
+ Had roused the sea.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To raise; to make erect." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To get or start up; to rise." {
+      
+      example sentence="Night’s black agents to their preys do rouse." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To awake from sleep or repose." {
+      
+      example sentence="Morpheus rouses from his bed." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To be exited to thought or action from a state of indolence or inattention." {
+    }
+  }
 }

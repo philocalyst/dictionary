@@ -1,17 +1,22 @@
 dictionary-entry headword="Tetanic" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Te*tan\"ic" region="General American"
-
-  etymology "Cf. L. tetanicus suffering from tetanus, Gr. ?, F. t['e"
-
+  
+  etymology "[Cf. L. tetanicus suffering from tetanus, Gr. �, F. tétanique.]"
+  pronunciation respelling="Te-tan′ic" language="en" script="Latn"
+  pronunciation respelling="Te-tan′ic" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Of or pertaining to tetanus; having the character of tetanus; as, a tetanic state; tetanic contraction. This condition of muscle, this fusion of a number of simple spasms into an apparently smooth, continuous effort, is known as tetanus, or tetanic contraction. --Foster" {
-      label type="domain" value="Physiol"
+    
+    sense definition="Of or pertaining to tetanus; having the character of tetanus; as, a tetanic state; tetanic contraction." {
+      
+      example sentence="This condition of muscle, this fusion of a number of simple spasms into an apparently smooth, continuous effort, is known as tetanus, or tetanic contraction." {
+        citation source="Foster."
+      }
     }
-
-    sense definition="(Physiol. & Med.) Producing, or tending to produce, tetanus, or tonic contraction of the muscles; as, a tetanic remedy. See , n. Tetanic \\Te*tan\"ic\\, n. (Physiol. & Med.) A substance (notably nux vomica, strychnine, and brucine) which, either as a remedy or a poison, acts primarily on the spinal cord, and which, when taken in comparatively large quantity, produces tetanic spasms or convulsions" {
-      cross-reference type="related term" target="Tetanic"
-    }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A substance (notably nux vomica, strychnine, and brucine) which, either as a remedy or a poison, acts primarily on the spinal cord, and which, when taken in comparatively large quantity, produces tetanic spasms or convulsions." {
+    }
+  }
 }

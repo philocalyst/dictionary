@@ -1,24 +1,31 @@
 dictionary-entry headword="Scurvy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Scur\"vy" region="General American"
-
-  etymology "Compar. {Scurvier}; superl. {Scurviest}."
-
+  
+  etymology "[From Scurf; cf. Scurvy, noun]"
+  pronunciation respelling="Scur′vy" language="en" script="Latn"
+  pronunciation respelling="Scur′vy" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Covered or affected with scurf or scabs; scabby; scurfy; specifically, diseased with the scurvy. --lev. xxi. 18, 20" {
-      example "Whatsoever man . . . be scurvy or scabbed."
+    
+    sense definition="Covered or affected with scurf or scabs; scabby; scurfy; specifically, diseased with the scurvy." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Vile; mean; low; vulgar; contemptible. --Ld. Lytton. That scurvy custom of taking tobacco. --Swift. [He] spoke spoke such scurvy and provoking terms. --Shak. Scurvy \\Scur\"vy\\, n. [Probably from the same source as scirbute, but influenced by scurf, scurfy, scurvy, adj.; cf. D. scheurbuik scurvy, G. scharbock, LL. scorbutus. Cf" {
-      example "A scurvy trick."
+    
+    sense definition="Vile; mean; low; vulgar; contemptible." {
+      
+      example sentence="That scurvy custom of taking tobacco." {
+        citation source="Swift."
+      }
+      
+      example sentence="[He] spoke spoke such scurvy and provoking terms." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Scorbute" {
-    definition "] A disease characterized by livid spots, especially about the thighs and legs, due to extravasation of blood, and by spongy gums, and bleeding from almost all the mucous membranes. It is accompanied by paleness, languor, depression, and general debility. It is occasioned by confinement, innutritious food, and hard labor, but especially by lack of fresh vegetable food, or confinement for a long time to a limited range of food, which is incapable of repairing the waste of the system. It was formerly prevalent among sailors and soldiers"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A disease characterized by livid spots, especially about the thighs and legs, due to extravasation of blood, and by spongy gums, and bleeding from almost all the mucous membranes. It is accompanied by paleness, languor, depression, and general debility. It is occasioned by confinement, innutritious food, and hard labor, but especially by lack of fresh vegetable food, or confinement for a long time to a limited range of food, which is incapable of repairing the waste of the system. It was formerly prevalent among sailors and soldiers." {
+      
+      label type="domain" value="Bot."
+    }
   }
-
 }

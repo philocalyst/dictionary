@@ -1,13 +1,34 @@
 dictionary-entry headword="Accumulate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*cu\"mu*late" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Accumulate (-lt), a. [L. accumulatus, p. p. of accumulare.] Collected; accumulated. --Bacon. Accumulate \\Ac*cu\"mu*late\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [L. accumulatus, p. p. of accumulare; ad + cumulare to heap. See .] To heap up in a mass; to pile up; to collect or bring together; to amass; as, to accumulate a sum of money. Syn: To collect; pile up; store; amass; gather; aggregate; heap together; hoard. Accumulate \\Ac*cu\"mu*late\\ ([a^]k*k[=u]\"m[-u]*l[=a]t), v. i. To grow or increase in quantity or number; to increase greatly. Ill fares the land, to hastening ills a prey, Where wealth accumulates, and men decay. --Goldsmith" {
-      cross-reference type="related term" target="Accumulated"
-      cross-reference type="related term" target="Accumulating"
-      cross-reference type="related term" target="Cumulate"
+  
+  etymology "[L. accumulatus, p. p. of accumulare; ad + cumulare to heap. See Cumulate.]"
+  pronunciation respelling="(ăk-kū′mū̍-lāt)" language="en" script="Latn"
+  pronunciation respelling="(-lā̍t)" language="en" script="Latn"
+  pronunciation respelling="Ac-cu′mu-late" language="en" script="Latn"
+  pronunciation respelling="Ac-cu′mu-late " language="en" script="Latn"
+  pronunciation respelling="Ac-cu′mu-late " language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To heap up in a mass; to pile up; to collect or bring together; to amass; as, to accumulate a sum of money." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To grow or increase in quantity or number; to increase greatly." {
+      
+      example sentence="""
+Ill fares the land, to hastening ills a prey,
+ Where wealth accumulates, and men decay.
+""" {
+        citation source="Goldsmith."
+      }
+    }
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Collected; accumulated." {
+    }
+  }
 }

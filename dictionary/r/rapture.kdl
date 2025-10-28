@@ -1,18 +1,41 @@
 dictionary-entry headword="Rapture" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Rap\"ture" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="A seizing by violence; a hurrying along; rapidity with violence. [Obs.] That 'gainst a rock, or flat, her keel did dash With headlong rapture. --Chapman" {
+  
+  etymology "[L. rapere, raptum, to carry off by force. See Rapid.]"
+  pronunciation respelling="(răp′tū̍r; 135)" language="en" script="Latn"
+  pronunciation respelling="(-tū̍rd; 135)" language="en" script="Latn"
+  pronunciation respelling="Rap′ture " language="en" script="Latn"
+  pronunciation respelling="Rap′ture" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A seizing by violence; a hurrying along; rapidity with violence." {
+      
+      example sentence="""
+That ’gainst a rock, or flat, her keel did dash
+ With headlong rapture.
+""" {
+        citation source="Chapman."
+      }
     }
-
-    sense definition="The state or condition of being rapt, or carried away from one's self by agreeable excitement; violence of a pleasing passion; extreme joy or pleasure; ecstasy. Music, when thus applied, raises in the mind of the hearer great conceptions; it strengthens devotion, and advances praise into rapture. --Addison. You grow correct that once with rapture writ. --Pope" {
+    
+    sense definition="The state or condition of being rapt, or carried away from one's self by agreeable excitement; violence of a pleasing passion; extreme joy or pleasure; ecstasy." {
+      
+      example sentence="Music, when thus applied, raises in the mind of the hearer great conceptions; it strengthens devotion, and advances praise into rapture." {
+        citation source="Addison."
+      }
+      
+      example sentence="You grow correct that once with rapture writ." {
+        citation source="Pope."
+      }
     }
-
-    sense definition="A spasm; a fit; a syncope; delirium. [Obs.] --Shak. Syn: Bliss; ecstasy; transport; delight; exultation. Rapture \\Rap\"ture\\, v. t. [imp. & p. p. (-t[-u]rd; 135); p. pr. & vb. n. .] To transport with excitement; to enrapture. [Poetic] --Thomson" {
-      cross-reference type="related term" target="Raptured"
-      cross-reference type="related term" target="Rapturing"
+    
+    sense definition="A spasm; a fit; a syncope; delirium." {
     }
-
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To transport with excitement; to enrapture." {
+    }
+  }
 }

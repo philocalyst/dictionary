@@ -1,28 +1,40 @@
 dictionary-entry headword="Imagery" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Im\"age*ry" region="General American"
-
-  etymology "OE. imagerie, F. imagerie."
-
+  
+  etymology "[OE. imagerie, F. imagerie.]"
+  pronunciation respelling="(ĭm′ā̍j-ry̆; 277)" language="en" script="Latn"
+  pronunciation respelling="Im′age-ry " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The work of one who makes images or visible representation of objects; imitation work; images in general, or in mass. --Shak. In those oratories might you see Rich carvings, portraitures, and imagery. --Dryden" {
-      example "Painted imagery."
+    
+    sense definition="The work of one who makes images or visible representation of objects; imitation work; images in general, or in mass." {
+      
+      example sentence="""
+In those oratories might you see
+ Rich carvings, portraitures, and imagery.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Fig.: Unreal show; imitation; appearance. What can thy imagery of sorrow mean? --Prior" {
+    
+    sense definition="Fig.: Unreal show; imitation; appearance." {
+      
+      example sentence="What can thy imagery of sorrow mean?" {
+        citation source="Prior."
+      }
     }
-
+    
+    sense definition="The work of the imagination or fancy; false ideas; imaginary phantasms." {
+      
+      example sentence="The imagery of a melancholic fancy." {
+        citation source="Atterbury."
+      }
+    }
+    
+    sense definition="Rhetorical decoration in writing or speaking; vivid descriptions presenting or suggesting images of sensible objects; figures in discourse." {
+      
+      example sentence="I wish there may be in this poem any instance of good imagery." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The work of the imagination or fancy; false ideas; imaginary phantasms. The imagery of a melancholic fancy. --Atterbury" {
-    }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Rhetorical decoration in writing or speaking; vivid descriptions presenting or suggesting images of sensible objects; figures in discourse. I wish there may be in this poem any instance of good imagery. --Dryden" {
-    }
-
-  }
-
 }

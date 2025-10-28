@@ -1,30 +1,38 @@
 dictionary-entry headword="Hearth" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. harthe, herth, herthe, AS. heor?; akin to D. haard, heerd, Sw. h[\"a"
-
-  part-of-speech pos="adjective" {
-    sense definition="The pavement or floor of brick, stone, or metal in a chimney, on which a fire is made; the floor of a fireplace; also, a corresponding part of a stove. There was a fire on the hearth burning before him. --Jer. xxxvi" {
-    }
-
-    sense definition="(Metal. & Manuf.) The floor of a furnace, on which the material to be heated lies, or the lowest part of a melting furnace, into which the melted material settles" {
-    }
-
-  }
-
+  
+  etymology "[OE. harthe, herth, herthe, AS. heorð; akin to D. haard, heerd, Sw. härd, G. herd; cf. Goth. haúri a coal, Icel. hyrr embers, and L. cremare to burn.]"
+  pronunciation respelling="(härth)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Where fires thou find'st unraked and hearths unswept. There pinch the maids as blue as bilberry. --Shak" {
+    
+    sense definition="The pavement or floor of brick, stone, or metal in a chimney, on which a fire is made; the floor of a fireplace; also, a corresponding part of a stove." {
+      
+      example sentence="There was a fire on the hearth burning before him." {
+        citation source="Jer. xxxvi. 22."
+      }
+      
+      example sentence="""
+Where fires thou find’st unraked and hearths unswept.
+ There pinch the maids as blue as bilberry.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The house itself, as the abode of comfort to its inmates and of hospitality to strangers; fireside" {
+    
+    sense definition="The house itself, as the abode of comfort to its inmates and of hospitality to strangers; fireside." {
+      
+      example sentence="Household talk and phrases of the hearth." {
+        citation source="Tennyson."
+      }
     }
-
+    
+    sense definition="The floor of a furnace, on which the material to be heated lies, or the lowest part of a melting furnace, into which the melted material settles; as, an open-hearth smelting furnace." {
+      
+      example sentence="He had been importuned by the common people to relieve them from the . . . burden of the hearth money." {
+        citation source="Macaulay."
+      }
+      
+      label type="domain" value="Metal."
+    }
   }
-
-  phrase key="Hearth ends" {
-    definition "fragments of lead ore ejected from the furnace by the blast"
-  }
-
-  phrase key="Hearth money" {
-    definition "pening], a tax formerly laid in England on hearths, each hearth (in all houses paying the church and poor rates) being taxed at two shillings; -- called also , etc. He had been importuned by the common people to relieve them from the . . . burden of the hearth money. --Macaulay"
-  }
-
 }

@@ -1,29 +1,44 @@
 dictionary-entry headword="Cloister" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Clois\"ter" region="General American"
-
-  etymology "OF. cloistre, F. clo[^i"
-
-  part-of-speech pos="noun" {
-    sense definition="An inclosed place. [Obs.] --Chaucer" {
+  
+  etymology "[OF. cloistre, F. cloître, L. claustrum, pl. claustra, bar, bolt, bounds, fr. claudere, clausum, to close. See Close, transitive verb, and cf. Claustral.]"
+  pronunciation respelling="Clois′ter" language="en" script="Latn"
+  pronunciation respelling="Clois′ter" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="An inclosed place." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A covered passage or ambulatory on one side of a court; (pl.) the series of such passages on the different sides of any court, esp. that of a monastery or a college. But let my due feet never fail To walk the studious cloister's pale. --Milton" {
+    
+    sense definition="A covered passage or ambulatory on one side of a court;" {
     }
-
-    sense definition="A monastic establishment; a place for retirement from the world for religious duties. Fitter for a cloister than a crown. --Daniel" {
+    
+    sense definition="the series of such passages on the different sides of any court, esp. that of a monastery or a college." {
+      
+      example sentence="""
+But let my due feet never fail
+ To walk the studious cloister’s pale.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="A monastic establishment; a place for retirement from the world for religious duties." {
+      
+      example sentence="Fitter for a cloister than a crown." {
+        citation source="Daniel."
+      }
+      
+      label type="domain" value="Arch."
+    }
   }
-
-  phrase key="Cloister garth" {
-    definition "the garden or open part of a court inclosed by the cloisters. Syn:"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To confine in, or as in, a cloister; to seclude from the world; to immure." {
+      
+      example sentence="None among them are thought worthy to be styled religious persons but those that cloister themselves up in a monastery." {
+        citation source="Sharp."
+      }
+    }
   }
-
-  phrase key="Priory" {
-    definition "Usage: Cloister and convent are generic terms, and denote a place of seclusion from the world for persons who devote their lives to religious purposes. They differ is that the distinctive idea of cloister is that of seclusion from the world, that of convent, community of living. Both terms denote houses for recluses of either sex. A cloister or convent for monks is called a monastery; for nuns, a nunnery. An abbey is a convent or monastic institution governed by an abbot or an abbess; a priory is one governed by a prior or a prioress, and is usually affiliated to an abbey. Cloister \\Clois\"ter\\, v. t. To confine in, or as in, a cloister; to seclude from the world; to immure. None among them are thought worthy to be styled religious persons but those that cloister themselves up in a monastery. --Sharp"
-  }
-
 }

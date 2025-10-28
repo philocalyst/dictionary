@@ -1,48 +1,153 @@
 dictionary-entry headword="Stick" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Stuck}(Obs. {Sticked}); p. pr. & vb. n. {Sticking}."
-
-  part-of-speech pos="verb" {
-    sense definition="Stick , v. t. [OE. stikien, v.t. & i., combined with steken, whence E. stuck), AS. stician, v.t. & i., and (assumed) stecan, v.t.; akin to OFries. steka, OS. stekan, OHG. stehhan, G. stechen, and to Gr. ? to prick, Skr. tij to be sharp. Cf" {
-      cross-reference type="related term" target="Distinguish"
-      cross-reference type="related term" target="Etiquette"
-      cross-reference type="related term" target="Extinct"
+  
+  etymology "[OE. sticke, AS. sticca; akin to stician to stab, prick, pierce, G. stecken a stick, staff, OHG. steccho, Icel. stik a stick. See Stick, transitive verb.]"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A small shoot, or branch, separated, as by a cutting, from a tree or shrub; also, any stem or branch of a tree, of any size, cut for fuel or timber." {
+      
+      example sentence="""
+Withered sticks to gather, which might serve
+ Against a winter’s day.
+""" {
+        citation source="Milton."
+      }
     }
-
+    
+    sense definition="Any long and comparatively slender piece of wood, whether in natural form or shaped with tools; a rod; a wand; a staff; as, the stick of a rocket; a walking stick." {
+    }
+    
+    sense definition="Anything shaped like a stick; as, a stick of wax." {
+    }
+    
+    sense definition="A derogatory expression for a person; one who is inert or stupid; as, an odd stick; a poor stick." {
+    }
+    
+    sense definition="A composing stick. See under Composing. It is usually a frame of metal, but for posters, handbills, etc., one made of wood is used." {
+    }
+    
+    sense definition="A thrust with a pointed instrument; a stab." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Stick" {
-    definition "To penetrate with a pointed instrument; to pierce; to stab; hence, to kill by piercing; as, to stick a beast. And sticked him with bodkins anon. --Chaucer. It was a shame . . . to stick him under the other gentleman's arm while he was redding the fray. --Sir W. Scott"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To penetrate with a pointed instrument; to pierce; to stab; hence, to kill by piercing; as, to stick a beast." {
+      
+      example sentence="And sticked him with bodkins anon." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="It was a shame . . . to stick him under the other gentleman's arm while he was redding the fray." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="To cause to penetrate; to push, thrust, or drive, so as to pierce; as, to stick a needle into one's finger." {
+      
+      example sentence="Thou stickest a dagger in me." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To fasten, attach, or cause to remain, by thrusting in; hence, also, to adorn or deck with things fastened on as by piercing; as, to stick a pin on the sleeve." {
+      
+      example sentence="My shroud of white, stuck all with yew." {
+        citation source="Shak."
+      }
+      
+      example sentence="The points of spears are stuck within the shield." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To set; to fix in; as, to stick card teeth." {
+    }
+    
+    sense definition="To set with something pointed; as, to stick cards." {
+    }
+    
+    sense definition="To fix on a pointed instrument; to impale; as, to stick an apple on a fork." {
+    }
+    
+    sense definition="To attach by causing to adhere to the surface; as, to stick on a plaster; to stick a stamp on an envelope; also, to attach in any manner." {
+    }
+    
+    sense definition="To compose; to set, or arrange, in a composing stick; as, to stick type." {
+    }
+    
+    sense definition="To run or plane (moldings) in a machine, in contradistinction to working them by hand. Such moldings are said to be stuck." {
+    }
+    
+    sense definition="To cause to stick; to bring to a stand; to pose; to puzzle; as, to stick one with a hard problem." {
+    }
+    
+    sense definition="To impose upon; to compel to pay; sometimes, to cheat." {
+    }
   }
-
-  phrase key="To stick out" {
-    definition "A small shoot, or branch, separated, as by a cutting, from a tree or shrub; also, any stem or branch of a tree, of any size, cut for fuel or timber. Withered sticks to gather, which might serve Against a winter's day. --Milton"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To adhere; as, glue sticks to the fingers; paste sticks to the wall." {
+      
+      example sentence="The green caterpillar breedeth in the inward parts of roses not blown, where the dew sticketh." {
+        citation source="Bacon."
+      }
+    }
+    
+    sense definition="To remain where placed; to be fixed; to hold fast to any position so as to be moved with difficulty; to cling; to abide; to cleave; to be united closely." {
+      
+      example sentence="A friend that sticketh closer than a brother." {
+        citation source="Prov. xviii. 24."
+      }
+      
+      example sentence="I am a kind of bur; I shall stick." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+If on your fame our sex a bolt has thrown,
+ 'T will ever stick through malice of your own.
+""" {
+        citation source="Young."
+      }
+    }
+    
+    sense definition="To be prevented from going farther; to stop by reason of some obstacle; to be stayed." {
+      
+      example sentence="""
+I had most need of blessing, and “Amen”
+ Stuck in my throat.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+The trembling weapon passed
+ Through nine bull hides, . . . and stuck within the last.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To be embarrassed or puzzled; to hesitate; to be deterred, as by scruples; to scruple; – often with at." {
+      
+      example sentence="They will stick long at part of a demonstration for want of perceiving the connection of two ideas." {
+        citation source="Locke."
+      }
+      
+      example sentence="Some stick not to say, that the parson and attorney forged a will." {
+        citation source="Arbuthnot."
+      }
+    }
+    
+    sense definition="To cause difficulties, scruples, or hesitation." {
+      
+      example sentence="This is the difficulty that sticks with the most reasonable." {
+        citation source="Swift."
+      }
+    }
   }
-
-  phrase key="A stick of eels" {
-    definition "twenty-five eels"
-  }
-
-  phrase key="Stick chimney" {
-    definition "a chimney made of sticks laid crosswise, and cemented with clay or mud, as in some log houses"
-  }
-
-  phrase key="Stick insect" {
-    definition "any one of various species of wingless orthopterous insects of the family , which have a long round body, resembling a stick in form and color, and long legs, which are often held rigidly in such positions as to make them resemble small twigs. They thus imitate the branches and twigs of the trees on which they live. The common American species is . Some of the Asiatic species are more than a foot long"
-  }
-
-  phrase key="To cut one's stick" {
-    definition "To adhere; as, glue sticks to the fingers; paste sticks to the wall. The green caterpillar breedeth in the inward parts of roses not blown, where the dew sticketh. --Bacon"
-  }
-
-  phrase key="To stick by" {
-    definition "To adhere closely to; to be firm in supporting. --Davenant. (b) To be troublesome by adhering. --Pope"
-    example "We are your only friends; stick by us, and we will stick by you."
-    example "I am satisfied to trifle away my time, rather than let it stick by me."
-  }
-
-  phrase key="To stick out" {
-    definition "To project; to be prominent. --Job xxxiii. 21. (b) To persevere in a purpose; to hold out; as, the garrison stuck out until relieved"
-    example "His bones that were not seen stick out."
-  }
-
 }

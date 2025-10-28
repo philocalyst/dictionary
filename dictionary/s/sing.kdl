@@ -1,39 +1,92 @@
 dictionary-entry headword="Sing" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. {Sung}or {Sang}; p. p. {Sung}; p. pr. & vb. n. {Singing}."
-
-  part-of-speech pos="noun" {
-    sense definition="To utter with musical infections or modulations of voice. And they sing the song of Moses, the servant of God, and the song of the Lamb. --Rev. xv. 3. And in the darkness sing your carol of high praise. --Keble" {
+  
+  etymology "[AS. singan; akin to D. zingen, OS. & OHG. singan, G. singen, Icel. syngja, Sw. sjunga, Dan. synge, Goth. siggwan, and perhaps to E. say, v.t., or cf. Gr. ��� voice. Cf. Singe, Song.]"
+  pronunciation respelling="(sĭng)" language="en" script="Latn"
+  pronunciation respelling="(sĭng)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To utter sounds with musical inflections or melodious modulations of voice, as fancy may dictate, or according to the notes of a song or tune, or of a given part (as alto, tenor, etc.) in a chorus or concerted piece." {
+      
+      example sentence="The noise of them that sing do I hear." {
+        citation source="Ex. xxxii. 18."
+      }
     }
-
-    sense definition="To tell or relate something in numbers or verse; to celebrate something in poetry. --Milton. Bid her . . . sing Of human hope by cross event destroyed. --Prior" {
+    
+    sense definition="To utter sweet melodious sounds, as birds do." {
+      
+      example sentence="On every bough the briddes heard I sing." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Singing birds, in silver cages hung." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="To make a small, shrill sound; as, the air sings in passing through a crevice." {
+      
+      example sentence="""
+O’er his head the flying spear
+ Sang innocent, and spent its force in air.
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="To tell or relate something in numbers or verse; to celebrate something in poetry." {
+      
+      example sentence="""
+Bid her . . . sing
+ Of human hope by cross event destroyed.
+""" {
+        citation source="Prior."
+      }
+    }
+    
+    sense definition="To cry out; to complain." {
+      
+      example sentence="They should sing if thet they were bent." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  part-of-speech pos="interjection" {
-    sense definition="To celebrate is song; to give praises to in verse; to relate or rehearse in numbers, verse, or poetry. --Milton. Arms and the man I sing. --Dryden. The last, the happiest British king, Whom thou shalt paint or I shall sing. --Addison" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To utter with musical inflections or modulations of voice." {
+      
+      example sentence="And they sing the song of Moses, the servant of God, and the song of the Lamb." {
+        citation source="Rev. xv. 3."
+      }
+      
+      example sentence="And in the darkness sing your carol of high praise." {
+        citation source="Keble."
+      }
     }
-
-    sense definition="To accompany, or attend on, with singing. I heard them singing home the bride. --Longfellow. Sing \\Sing\\, v. i. [AS. singan; akin to D. zingen, OS. & OHG. singan, G. singen, Icel. syngja, Sw. sjunga, Dan. synge, Goth. siggwan, and perhaps to E. say, v.t., or cf. Gr. ??? voice. Cf. , .]" {
-      cross-reference type="related term" target="Singe"
-      cross-reference type="related term" target="Song"
+    
+    sense definition="To celebrate in song; to give praises to in verse; to relate or rehearse in numbers, verse, or poetry." {
+      
+      example sentence="Arms and the man I sing." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+The last, the happiest British king,
+ Whom thou shalt paint or I shall sing.
+""" {
+        citation source="Addison."
+      }
     }
-
-    sense definition="2. To utter sweet melodious sounds, as birds do. On every bough the briddes heard I sing. --Chaucer. Singing birds, in silver cages hung. --Dryden" {
+    
+    sense definition="To influence by singing; to lull by singing; as, to sing a child to sleep." {
     }
-
+    
+    sense definition="To accompany, or attend on, with singing." {
+      
+      example sentence="I heard them singing home the bride." {
+        citation source="Longfellow."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To influence by singing; to lull by singing; as, to sing a child to sleep" {
-    }
-
-    sense definition="To utter sounds with musical inflections or melodious modulations of voice, as fancy may dictate, or according to the notes of a song or tune, or of a given part (as alto, tenor, etc.) in a chorus or concerted piece. The noise of them that sing do I hear. --Ex. xxxii" {
-    }
-
-    sense definition="To make a small, shrill sound; as, the air sings in passing through a crevice. O'er his head the flying spear Sang innocent, and spent its force in air. --Pope" {
-    }
-
-  }
-
 }

@@ -1,22 +1,62 @@
 dictionary-entry headword="Wrest" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Wrest , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wrested"
+  
+  etymology "[OE. wresten, AS. wr�stan; akin to wr�� a twisted band, and wrī�n to twist. See Writhe.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To turn; to twist; esp., to twist or extort by violence; to pull of force away by, or as if by, violent wringing or twisting." {
+      
+      example sentence="""
+Our country’s cause,
+ That drew our swords, now secret wrests them from our hand.
+""" {
+        citation source="Addison."
+      }
+      
+      example sentence="They instantly wrested the government out of the hands of Hastings." {
+        citation source="Macaulay."
+      }
     }
-
+    
+    sense definition="To turn from truth; to twist from its natural or proper use or meaning by violence; to pervert; to distort." {
+      
+      example sentence="Wrest once the law to your authority." {
+        citation source="Shak."
+      }
+      
+      example sentence="Thou shalt not wrest the judgment of thy poor." {
+        citation source="Ex. xxiii. 6."
+      }
+      
+      example sentence="Their arts of wresting, corrupting, and false interpreting the holy text." {
+        citation source="South."
+      }
+    }
+    
+    sense definition="To tune with a wrest, or key." {
+    }
   }
-
-  phrase key="Wresting" {
-    definition "To turn; to twist; esp., to twist or extort by violence; to pull of force away by, or as if by, violent wringing or twisting. --Milton. Our country's cause, That drew our swords, now secret wrests them from our hand. --Addison. They instantly wrested the government out of the hands of Hastings. --Macaulay"
-    example "The secret wrested from me."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of wresting; a wrench; a violent twist; hence, distortion; perversion." {
+    }
+    
+    sense definition="Active or moving power." {
+    }
+    
+    sense definition="A key to tune a stringed instrument of music." {
+      
+      example sentence="The minstrel . . . wore round his neck a silver chain, by which hung the wrest, or key, with which he tuned his harp." {
+        citation source="Sir W. Scott."
+      }
+    }
+    
+    sense definition="A partition in a water wheel, by which the form of the buckets is determined." {
+      
+      label type="domain" value="Piano Manuf."
+      
+      label type="domain" value="Piano Manuf."
+    }
   }
-
-  phrase key="Wrest pin" {
-    definition "one of the pins around which the ends of the wires are wound in a piano. --Knight"
-  }
-
-  phrase key="Wrest plank" {
-    definition "the part in which the wrest pins are inserted"
-  }
-
 }

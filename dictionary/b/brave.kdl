@@ -1,17 +1,92 @@
 dictionary-entry headword="Brave" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="Brave (brv), a. [Compar. ; superl" {
-      cross-reference type="related term" target="Braver"
+  
+  etymology "[F. brave, It. or Sp. bravo, (orig.) fierce, wild, savage, prob. from. L. barbarus. See Barbarous, and cf. Bravo.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Bold; courageous; daring; intrepid; – opposed to cowardly; as, a brave man; a brave act." {
     }
-
+    
+    sense definition="Having any sort of superiority or excellence; – especially such as in conspicuous." {
+      
+      example sentence="Iron is a brave commodity where wood aboundeth." {
+        citation source="Bacon."
+      }
+      
+      example sentence="It being a brave day, I walked to Whitehall." {
+        citation source="Pepys."
+      }
+    }
+    
+    sense definition="Making a fine show or display." {
+      
+      example sentence="Wear my dagger with the braver grace." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+For I have gold, and therefore will be brave.
+ In silks I’ll rattle it of every color.
+""" {
+        citation source="Robert Greene."
+      }
+      
+      example sentence="""
+Frog and lizard in holiday coats
+ And turtle brave in his golden spots.
+""" {
+        citation source="Emerson."
+      }
+    }
   }
-
-  phrase key="Bravest" {
-    definition "Bold; courageous; daring; intrepid; -- opposed to"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A brave person; one who is daring." {
+      
+      example sentence="""
+The star-spangled banner, O,long may it wave
+ O'er the land of the free and the home of the brave.
+""" {
+        citation source="F. S. Key."
+      }
+    }
+    
+    sense definition="Specifically, an Indian warrior." {
+    }
+    
+    sense definition="A man daring beyond discretion; a bully." {
+      
+      example sentence="Hot braves like thee may fight." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="A challenge; a defiance; bravado." {
+      
+      example sentence="""
+Demetrius, thou dost overween in all;
+ And so in this, to bear me down with braves.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="cowardly" {
-    definition "Having any sort of superiority or excellence; -- especially such as in conspicuous. Iron is a brave commodity where wood aboundeth. --Bacon. It being a brave day, I walked to Whitehall. --Pepys"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To encounter with courage and fortitude; to set at defiance; to defy; to dare." {
+      
+      example sentence="These I can brave, but those I can not bear." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To adorn; to make fine or showy." {
+      
+      example sentence="Thou [a tailor whom Grunio was browbeating] hast braved meny men; brave not me; I'll neither be faced or braved." {
+        citation source="Shak."
+      }
+    }
   }
-
 }

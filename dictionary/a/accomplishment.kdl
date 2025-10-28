@@ -1,20 +1,22 @@
 dictionary-entry headword="Accomplishment" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ac*com\"plish*ment" region="General American"
-
-  etymology "F. accomplissement, fr. accomplir."
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of accomplishing; entire performance; completion; fulfillment; as, the accomplishment of an enterprise, of a prophecy, etc" {
-    }
-
-  }
-
+  
+  etymology "[F. accomplissement, fr. accomplir.]"
+  pronunciation respelling="(-ment)" language="en" script="Latn"
+  pronunciation respelling="Ac-com′plish-ment " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which completes, perfects, or equips thoroughly; acquirement; attainment; that which constitutes excellence of mind, or elegance of manners, acquired by education or training. --Churchill. --Thackeray. Accomplishments have taken virtue's place, And wisdom falls before exterior grace. --Cowper" {
-      example "My new accomplishment of dancing."
-      example "Accomplishments befitting a station."
+    
+    sense definition="The act of accomplishing; entire performance; completion; fulfillment; as, the accomplishment of an enterprise, of a prophecy, etc." {
     }
-
+    
+    sense definition="That which completes, perfects, or equips thoroughly; acquirement; attainment; that which constitutes excellence of mind, or elegance of manners, acquired by education or training." {
+      
+      example sentence="""
+Accomplishments have taken virtue’s place,
+ And wisdom falls before exterior grace.
+""" {
+        citation source="Cowper."
+      }
+    }
   }
-
 }

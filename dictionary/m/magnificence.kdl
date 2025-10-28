@@ -1,13 +1,23 @@
 dictionary-entry headword="Magnificence" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Mag*nif\"i*cence" region="General American"
-
-  etymology "F. magnificence, L. magnificentia. See {Magnific}."
-
+  
+  etymology "[F. magnificence, L. magnificentia. See Magnific.]"
+  pronunciation respelling="Mag-nif′i-cence" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Magnificence , n. The act of doing what magnificent; the state or quality of being magnificent. --Acts xix. 27. --Chaucer. And, for the heaven's wide circuit, let it speak The Maker's high magnificence, who built so spacious. --Milton. The noblest monuments of Roman magnificence. --Eustace" {
-      example "Then cometh magnificence."
+    
+    sense definition="The act of doing what is magnificent; the state or quality of being magnificent." {
+      
+      example sentence="""
+And, for the heaven’s wide circuit, let it speak
+ The Maker's high magnificence, who built
+ so spacious.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="The noblest monuments of Roman magnificence." {
+        citation source="Eustace."
+      }
     }
-
   }
-
 }

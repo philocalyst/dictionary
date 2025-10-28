@@ -1,13 +1,25 @@
 dictionary-entry headword="Fertility" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fer*til\"i*ty" region="General American"
-
-  etymology "L. fertilitas: cf. F. fertilit['e"
-
+  
+  etymology "[L. fertilitas: cf. F. fertilité.]"
+  pronunciation respelling="Fer-til′i-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Fertility , n. .] The state or quality of being fertile or fruitful; fruitfulness; productiveness; fecundity; richness; abundance of resources; fertile invention; quickness; readiness; as, the fertility of soil, or of imagination. --E. Everett. And all her husbandry doth lie on heaps Corrupting in its own fertility. --Shak. Thy very weeds are beautiful; thy waste More rich than other climes' fertility. --Byron" {
-      example "fertility of resource."
+    
+    sense definition="The state or quality of being fertile or fruitful; fruitfulness; productiveness; fecundity; richness; abundance of resources; fertile invention; quickness; readiness; as, the fertility of soil, or of imagination." {
+      
+      example sentence="""
+And all her husbandry doth lie on heaps
+ Corrupting in its own fertility.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Thy very weeds are beautiful; thy waste
+ More rich than other climes’ fertility.
+""" {
+        citation source="Byron."
+      }
     }
-
   }
-
 }

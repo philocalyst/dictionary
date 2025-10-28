@@ -1,18 +1,21 @@
 dictionary-entry headword="Incitement" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="In*cite\"ment" region="General American"
-
-  etymology "Cf. F. incitement."
-
+  
+  etymology "[Cf. F. incitement.]"
+  pronunciation respelling="In-cite′ment" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of inciting" {
+    
+    sense definition="The act of inciting." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="That which incites the mind, or moves to action; motive; incentive; impulse. --Burke. From the long records of a distant age, Derive incitements to renew thy rage. --Pope. Syn: Motive; incentive; spur; stimulus; impulse; encouragement" {
+    
+    sense definition="That which incites the mind, or moves to action; motive; incentive; impulse." {
+      
+      example sentence="""
+From the long records of a distant age,
+ Derive incitements to renew thy rage.
+""" {
+        citation source="Pope."
+      }
     }
-
   }
-
 }

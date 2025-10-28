@@ -1,32 +1,62 @@
 dictionary-entry headword="Nip" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A seizing or closing in upon; a pinching; as, in the northern seas, the nip of masses of ice" {
+  
+  etymology "[LG. & D. nippen to sip; akin to Dan. nippe, G. nippen.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A sip or small draught; esp., a draught of intoxicating liquor; a dram." {
     }
-
-    sense definition="A pinch with the nails or teeth" {
-    }
-
-    sense definition="A small cut, or a cutting off the end" {
-    }
-
-    sense definition="A blast; a killing of the ends of plants by frost" {
-    }
-
-    sense definition="A biting sarcasm; a taunt. --Latimer" {
-    }
-
-    sense definition="A short turn in a rope" {
-      label type="domain" value="Nautical"
-    }
-
   }
-
-  phrase key="Nip and tuck" {
-    definition "To catch and inclose or compress tightly between two surfaces, or points which are brought together or closed; to pinch; to close in upon. May this hard earth cleave to the Nadir hell, Down, down, and close again, and nip me flat, If I be such a traitress. --Tennyson"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To catch and inclose or compress tightly between two surfaces, or points which are brought together or closed; to pinch; to close in upon." {
+      
+      example sentence="""
+May this hard earth cleave to the Nadir hell,
+ Down, down, and close again, and nip me flat,
+ If I be such a traitress.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To remove by pinching, biting, or cutting with two meeting edges of anything; to clip." {
+      
+      example sentence="The small shoots . . . must be nipped off." {
+        citation source="Mortimer."
+      }
+    }
+    
+    sense definition="Hence: To blast, as by frost; to check the growth or vigor of; to destroy." {
+    }
+    
+    sense definition="To vex or pain, as by nipping; hence, to taunt." {
+      
+      example sentence="And sharp remorse his heart did prick and nip." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="To nip in the bud" {
-    definition "to cut off at the verycommencement of growth; to kill in the incipient stage"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A seizing or closing in upon; a pinching; as, in the northern seas, the nip of masses of ice." {
+    }
+    
+    sense definition="A pinch with the nails or teeth." {
+    }
+    
+    sense definition="A small cut, or a cutting off the end." {
+    }
+    
+    sense definition="A blast; a killing of the ends of plants by frost." {
+    }
+    
+    sense definition="A biting sarcasm; a taunt." {
+    }
+    
+    sense definition="A short turn in a rope." {
+    }
   }
-
 }

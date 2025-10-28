@@ -1,23 +1,43 @@
-dictionary-entry headword="Resum'e" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re`su\"m['e]\"" region="General American"
-
-  etymology "F. See {Resume}."
-
+dictionary-entry headword="Resume" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. See Resume.]"
+  pronunciation respelling="Réˊsu′mé′" language="en" script="Latn"
+  pronunciation respelling="Re-sume′" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Resum'e , n. A summing up; a condensed statement; an abridgment or brief recapitulation. The exellent little r['e]sum['e] thereof in Dr. Landsborough's book. --C. Kingsley" {
+    
+    sense definition="A summing up; a condensed statement; an abridgment or brief recapitulation." {
+      
+      example sentence="The exellent little résumé thereof in Dr. Landsborough’s book." {
+        citation source="C. Kingsley."
+      }
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="Resume , v. t. [imp. & p. p. ;p. pr. & vb. n" {
-      cross-reference type="related term" target="Resumed"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To take back." {
+      
+      example sentence="""
+The sun, like this, from which our sight we have,
+ Gazed on too long, resumes the light he gave.
+""" {
+        citation source="Denham."
+      }
+      
+      example sentence="Perhaps God will resume the blessing he has bestowed ere he attains the age of manhood." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="To enter upon, or take up again." {
+      
+      example sentence="Reason resumed her place, and Passion fled." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To begin again; to recommence, as something which has been interrupted; as, to resume an argument or discourse." {
+    }
   }
-
-  phrase key="Resuming" {
-    definition "To take back. The sun, like this, from which our sight we have, Gazed on too long, resumes the light he gave. --Denham. Perhaps God will resume the blessing he has bestowed ere he attains the age of manhood. --Sir W. Scott"
-  }
-
 }

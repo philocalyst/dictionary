@@ -1,53 +1,40 @@
 dictionary-entry headword="Bilge" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To suffer a fracture in the bilge; to spring a leak by a fracture in the bilge" {
-      label type="domain" value="Nautical"
-    }
-
-    sense definition="To fracture the bilge of, or stave in the bottom of (a ship or other vessel)" {
-      label type="domain" value="Nautical"
-    }
-
-    sense definition="The protuberant part of a cask, which is usually in the middle" {
-    }
-
-    sense definition="That part of a ship's hull or bottom which is broadest and most nearly flat, and on which she would rest if aground" {
-      label type="domain" value="Nautical"
-    }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To bulge. Bilge \\Bilge\\, v. t" {
-    }
-
-  }
-
+  
+  etymology "[A different orthography of bulge, of same origin as belly. Cf. Belly, Bulge.]"
+  pronunciation respelling="(bĭlj)" language="en" script="Latn"
+  pronunciation respelling="(bĭljd)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To cause to bulge. Bilge \\Bilge\\, n. [A different orthography of bulge, of same origin as belly. Cf. , .]" {
-      cross-reference type="related term" target="Belly"
-      cross-reference type="related term" target="Bulge"
+    
+    sense definition="The protuberant part of a cask, which is usually in the middle." {
     }
-
-    sense definition="Bilge water" {
+    
+    sense definition="That part of a ship’s hull or bottom which is broadest and most nearly flat, and on which she would rest if aground." {
     }
-
+    
+    sense definition="Bilge water." {
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="Bilge free" {
-    definition "stowed in such a way that the bilge is clear of everything; -- said of a cask"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To suffer a fracture in the bilge; to spring a leak by a fracture in the bilge." {
+    }
+    
+    sense definition="To bulge." {
+    }
   }
-
-  phrase key="Bilge pump" {
-    definition "a pump to draw the bilge water from the gold of a ship"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To fracture the bilge of, or stave in the bottom of (a ship or other vessel)." {
+    }
+    
+    sense definition="To cause to bulge." {
+    }
   }
-
-  phrase key="Bilge water" {
-    definition "water which collects in the bilge or bottom of a ship or other vessel. It is often allowed to remain till it becomes very offensive"
-  }
-
-  phrase key="Bilge ways" {
-    definition "the timbers which support the cradle of a ship upon the ways, and which slide upon the launching ways in launching the vessel"
-  }
-
 }

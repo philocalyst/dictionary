@@ -1,28 +1,31 @@
 dictionary-entry headword="Glamour" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Gla\"mour" region="General American"
-
-  etymology "Scot. glamour, glamer; cf. Icel. gl['a"
-
-  part-of-speech pos="adjective" {
-    sense definition="A charm affecting the eye, making objects appear different from what they really are" {
-    }
-
-    sense definition="Witchcraft; magic; a spell. --Tennyson" {
-    }
-
-    sense definition="A kind of haze in the air, causing things to appear different from what they really are. The air filled with a strange, pale glamour that seemed to lie over the broad valley. --W. Black" {
-    }
-
-  }
-
+  
+  etymology "[Scot. glamour, glamer; cf. Icel. glámeggdr one who is troubled with the glaucoma (?); or Icel. glām-sȳni weakness of sight, glamour; glāmr name of the moon, also of a ghost + sȳni sight, akin to E. see. Perh., however, a corruption of E. gramarye.]"
+  pronunciation respelling="Gla′mour" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Any artificial interest in, or association with, an object, through which it appears delusively magnified or glorified" {
+    
+    sense definition="A charm affecting the eye, making objects appear different from what they really are." {
     }
-
+    
+    sense definition="Witchcraft; magic; a spell." {
+    }
+    
+    sense definition="A kind of haze in the air, causing things to appear different from what they really are." {
+      
+      example sentence="The air filled with a strange, pale glamour that seemed to lie over the broad valley." {
+        citation source="W. Black."
+      }
+    }
+    
+    sense definition="Any artificial interest in, or association with, an object, through which it appears delusively magnified or glorified." {
+      
+      example sentence="""
+It had much of glamour might
+ To make a lady seem a knight.
+""" {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  phrase key="Glamour gift" {
-    definition "the gift or power of producing a glamour. The former is used figuratively, of the gift of fascination peculiar to women. It had much of glamour might To make a lady seem a knight. --Sir W. Scott"
-  }
-
 }

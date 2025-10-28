@@ -1,32 +1,53 @@
 dictionary-entry headword="Silly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sil\"ly" region="General American"
-
-  etymology "Compar. {Sillier}; superl. {Silliest}."
-
+  
+  etymology "[OE. seely, sely, AS. s�lig, ges�lig, happy, good, fr. s�l, s�l, good, happy, s�l good fortune, happines; akin to OS. sālig, a, good, happy, D. zalig blessed, G. selig, OHG. sālīg, Icel. s�l, Sw. säll, Dan. salig, Goth. s�ls good, kind, and perh. also to L. sollus whole, entire, Gr. ���, Skr. sarva. Cf. Seel, noun]"
+  pronunciation respelling="Sil′ly" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Happy; fortunate; blessed. [Obs.] --Chaucer" {
+    
+    sense definition="Happy; fortunate; blessed." {
     }
-
-    sense definition="Weak; helpless; frail. [Obs.] After long storms . . . With which my silly bark was tossed sore. --Spenser. The silly buckets on the deck. --Coleridge" {
+    
+    sense definition="Harmless; innocent; inoffensive." {
+      
+      example sentence="The silly virgin strove him to withstand." {
+        citation source="Spenser."
+      }
+      
+      example sentence="A silly, innocent hare murdered of a dog." {
+        citation source="Robynson (More’s Utopia)."
+      }
     }
-
+    
+    sense definition="Weak; helpless; frail." {
+      
+      example sentence="""
+After long storms . . . 
+ With which my silly bark was tossed sore.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="The silly buckets on the deck." {
+        citation source="Coleridge."
+      }
+    }
+    
+    sense definition="Rustic; plain; simple; humble." {
+      
+      example sentence="A fourth man, in a sillyhabit." {
+        citation source="Shak."
+      }
+      
+      example sentence="All that did their silly thoughts so busy keep." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Weak in intellect; destitute of ordinary strength of mind; foolish; witless; simple; as, a silly woman." {
+    }
+    
+    sense definition="Proceeding from want of understanding or common judgment; characterized by weakness or folly; unwise; absurd; stupid; as, silly conduct; a silly question." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Harmless; innocent; inoffensive. [Obs.] --Chaucer. The silly virgin strove him to withstand. --Spenser. A silly, innocent hare murdered of a dog. --Robynson (More's Utopia)" {
-      example "This silly, innocent Custance."
-    }
-
-    sense definition="Rustic; plain; simple; humble. [Obs.] A fourth man, in a sillyhabit. --Shak. All that did their silly thoughts so busy keep. --Milton" {
-    }
-
-    sense definition="Weak in intellect; destitute of ordinary strength of mind; foolish; witless; simple; as, a silly woman" {
-    }
-
-    sense definition="Proceeding from want of understanding or common judgment; characterized by weakness or folly; unwise; absurd; stupid; as, silly conduct; a silly question. Syn: Simple; brainless; witless; shallow; foolish; unwise; indiscreet. See" {
-      cross-reference type="related term" target="Simple"
-    }
-
-  }
-
 }

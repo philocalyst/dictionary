@@ -1,11 +1,25 @@
 dictionary-entry headword="Gyre" language="en" script="Latn" is-multiword-expression=false {
-  etymology "L. gyrus, Gr. ?, cf. ? round."
-
+  
+  etymology "[L. gyrus, Gr. γῦρος, cf. γυρόσ round.]"
+  pronunciation respelling="(jīr)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Gyre , n. A circular motion, or a circle described by a moving body; a turn or revolution; a circuit. Quick and more quick he spins in giddy gyres. --Dryden. Still expanding and ascending gyres. --Mrs. Browning. Gyre \\Gyre\\, v. t. & i. [Cf. OF. gyrer, girer. See .] To turn round; to gyrate. [Obs.] --Bp. Hall. Drayton" {
-      cross-reference type="related term" target="Gyrate"
+    
+    sense definition="A circular motion, or a circle described by a moving body; a turn or revolution; a circuit." {
+      
+      example sentence="Quick and more quick he spins in giddy gyres." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Still expanding and ascending gyres." {
+        citation source="Mrs. Browning."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="transitive or intransitive verb" {
+    
+    sense definition="To turn round; to gyrate." {
+    }
+  }
 }

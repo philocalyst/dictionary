@@ -1,12 +1,28 @@
 dictionary-entry headword="Endlong" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="End\"long`" region="General American"
-
-  etymology "Cf. {Along}."
-
-  part-of-speech pos="adverb" {
-    sense definition="Endlong (?; 115), adv. & prep. Lengthwise; along. [Archaic] The doors were all of adamants eterne, I-clenched overthwart and endelong With iron tough. --Chaucer. He pricketh endelong the large space. --Chaucer. To thrust the raft endlong across the moat. --Sir W. Scott" {
+  
+  etymology "[Cf. Along.]"
+  pronunciation respelling="(?; 115)" language="en" script="Latn"
+  pronunciation respelling="End′longˊ " language="en" script="Latn"
+  
+  part-of-speech pos="adverb or preposition" {
+    
+    sense definition="Lengthwise; along." {
+      
+      example sentence="""
+The doors were all of adamants eterne,
+ I-clenched overthwart and endelong
+ With iron tough.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="He pricketh endelong the large space." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="To thrust the raft endlong across the moat." {
+        citation source="Sir W. Scott."
+      }
     }
-
   }
-
 }

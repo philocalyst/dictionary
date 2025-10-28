@@ -1,13 +1,34 @@
 dictionary-entry headword="Throb" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Throb , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Throbbed"
+  
+  etymology "[OE. þrobben; of uncertain origin; cf. Russ. trepete a trembling, and E. trepidation.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To beat, or pulsate, with more than usual force or rapidity; to beat in consequence of agitation; to palpitate; – said of the heart, pulse, etc." {
+      
+      example sentence="""
+My heart
+ Throbs to know one thing.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Here may his head lie on my throbbing breast." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Throbbing" {
-    definition "] robben; of uncertain origin; cf. Russ. trepete a trembling, and E. trepidation.] To beat, or pulsate, with more than usual force or rapidity; to beat in consequence of agitation; to palpitate; -- said of the heart, pulse, etc. My heart Throbs to know one thing. --Shak. Here may his head lie on my throbbing breast. --Shak. Throb \\Throb\\, n. A beat, or strong pulsation, as of the heart and arteries; a violent beating; a papitation: The impatient throbs and longings of a soul That pants and reaches after distant good. --Addison"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A beat, or strong pulsation, as of the heart and arteries; a violent beating; a papitation:" {
+      
+      example sentence="""
+The impatient throbs and longings of a soul
+ That pants and reaches after distant good.
+""" {
+        citation source="Addison."
+      }
+    }
   }
-
 }

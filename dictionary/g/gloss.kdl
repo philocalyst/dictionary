@@ -1,13 +1,81 @@
 dictionary-entry headword="Gloss" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Gloss , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Glossed"
+  
+  etymology "[Cf. Icel. glossi a blaze, glys finery, MHG. glosen to glow, G. glosten to glimmer; perh. akin to E. glass.]"
+  pronunciation respelling="(glŏs)" language="en" script="Latn"
+  pronunciation respelling="(glŏs)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Brightness or luster of a body proceeding from a smooth surface; polish; as, the gloss of silk; cloth is calendered to give it a gloss." {
+      
+      example sentence="It is no part . . . to set on the face of this cause any fairer gloss than the naked truth doth afford." {
+        citation source="Hooker."
+      }
     }
-
+    
+    sense definition="A specious appearance; superficial quality or show." {
+      
+      example sentence="""
+To me more dear, congenial to my heart,
+ One native charm than all the gloss of art.
+""" {
+        citation source="Goldsmith."
+      }
+    }
   }
-
-  phrase key="Glossing" {
-    definition "Brightness or luster of a body proceeding from a smooth surface; polish; as, the gloss of silk; cloth is calendered to give it a gloss. It is no part . . . to set on the face of this cause any fairer gloss than the naked truth doth afford. --Hooker"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give a superficial luster or gloss to; to make smooth and shining; as, to gloss cloth." {
+      
+      example sentence="The glossed and gleamy wave." {
+        citation source="J. R. Drake."
+      }
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A foreign, archaic, technical, or other uncommon word requiring explanation." {
+    }
+    
+    sense definition="An interpretation, consisting of one or more words, interlinear or marginal; an explanatory note or comment; a running commentary." {
+      
+      example sentence="""
+All this, without a gloss or comment,
+ He would unriddle in a moment.
+""" {
+        citation source="Hudibras."
+      }
+      
+      example sentence="Explaining the text in short glosses." {
+        citation source="T. Baker."
+      }
+    }
+    
+    sense definition="A false or specious explanation." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To render clear and evident by comments; to illustrate; to explain; to annotate." {
+    }
+    
+    sense definition="To give a specious appearance to; to render specious and plausible; to palliate by specious explanation." {
+      
+      example sentence="You have the art to gloss the foulest cause." {
+        citation source="Philips."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make comments; to comment; to explain." {
+    }
+    
+    sense definition="To make sly remarks, or insinuations." {
+    }
+  }
 }

@@ -1,30 +1,39 @@
 dictionary-entry headword="Apparition" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ap`pa*ri\"tion" region="General American"
-
-  etymology "F. apparition, L. apparitio, fr. apparere. See {Appear}."
-
+  
+  etymology "[F. apparition, L. apparitio, fr. apparere. See Appear.]"
+  pronunciation respelling="Apˊpa-ri′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of becoming visible; appearance; visibility. --Milton. The sudden apparition of the Spaniards. --Prescott. The apparition of Lawyer Clippurse occasioned much speculation in that portion of the world. --Sir W. Scott" {
+    
+    sense definition="The act of becoming visible; appearance; visibility." {
+      
+      example sentence="The sudden apparition of the Spaniards." {
+        citation source="Prescott."
+      }
+      
+      example sentence="The apparition of Lawyer Clippurse occasioned much speculation in that portion of the world." {
+        citation source="Sir W. Scott."
+      }
     }
-
+    
+    sense definition="The thing appearing; a visible object; a form." {
+      
+      example sentence="Which apparition, it seems, was you." {
+        citation source="Tatler."
+      }
+    }
+    
+    sense definition="An unexpected, wonderful, or preternatural appearance; a ghost; a specter; a phantom." {
+      
+      example sentence="""
+I think it is the weakness of mine eyes
+ That shapes this monstrous apparition.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The first appearance of a star or other luminary after having been invisible or obscured; – opposed to occultation." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The thing appearing; a visible object; a form. Which apparition, it seems, was you. --Tatler" {
-    }
-
-    sense definition="An unexpected, wonderful, or preternatural appearance; a ghost; a specter; a phantom. --Milton. I think it is the weakness of mine eyes That shapes this monstrous apparition. --Shak" {
-      example "The heavenly bands . . . a glorious apparition."
-    }
-
-    sense definition="The first appearance of a star or other luminary after having been invisible or obscured; -- opposed to" {
-      label type="domain" value="Astron"
-    }
-
-  }
-
-  phrase key="Circle of perpetual apparition" {
-    definition "See under"
-  }
-
 }

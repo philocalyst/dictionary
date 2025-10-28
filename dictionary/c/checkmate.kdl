@@ -1,16 +1,30 @@
 dictionary-entry headword="Checkmate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Check\"mate" region="General American"
-
-  etymology "F. ['e"
-
+  
+  etymology "[F. échec et mat, fr. Per. shāh māt checkmate, lit., the king is dead, fr. Ar. māta he died, is dead. The king, when made prisoner, or checkmated, is assumed to be dead, and the game is finished. See Chess.]"
+  pronunciation respelling="(chĕk′māt)" language="en" script="Latn"
+  pronunciation respelling="(-māt)" language="en" script="Latn"
+  pronunciation respelling="Check′mate " language="en" script="Latn"
+  pronunciation respelling="Check′mate " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Checkmate , n. chec et mat, fr. Per. sh[=a]h m[=a]t ceckmate, lit., the king is dead, fr. Ar. m[=a]ta he died, is dead. The king, when made prisoner, or checkmated, is assumed to be dead, and the game is finished. See" {
+    
+    sense definition="The position in the game of chess when a king is in check and cannot be released, – which ends the game." {
     }
-
+    
+    sense definition="A complete check; utter defeat or overthrow." {
+    }
   }
-
-  phrase key="Chess" {
-    definition "The position in the game of chess when a king is in check and cannot be released, -- which ends the game"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To check (an adversary’s king) in such a manner that escape in impossible; to defeat (an adversary) by putting his king in check from which there is no escape." {
+    }
+    
+    sense definition="To defeat completely; to terminate; to thwart." {
+      
+      example sentence="To checkmate and control my just demands." {
+        citation source="Ford."
+      }
+    }
   }
-
 }

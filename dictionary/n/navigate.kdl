@@ -1,17 +1,25 @@
 dictionary-entry headword="Navigate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Nav\"i*gate" region="General American"
-
-  etymology "imp. & p. p. {Navigated}; p. pr. & vb. n. {Navigating}."
-
-  part-of-speech pos="verb" {
-    sense definition="Navigate , v. i. [L. navigatus, p. p. of navigare, v.t. & i.; navis ship + agere to move, direct. See , and" {
-      cross-reference type="related term" target="Nave"
+  
+  etymology "[L. navigatus, p. p. of navigare, v.t. & i.; navis ship + agere to move, direct. See Nave, and Agent.]"
+  pronunciation respelling="Nav′i-gate" language="en" script="Latn"
+  pronunciation respelling="Nav′i-gate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To journey by water; to go in a vessel or ship; to perform the duties of a navigator; to use the waters as a highway or channel for commerce or communication; to sail." {
+      
+      example sentence="The Phenicians navigated to the extremities of the Western Ocean." {
+        citation source="Arbuthnot."
+      }
     }
-
   }
-
-  phrase key="Agent" {
-    definition "To pass over in ships; to sail over or on; as, to navigate the Atlantic"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To pass over in ships; to sail over or on; as, to navigate the Atlantic." {
+    }
+    
+    sense definition="To steer, direct, or manage in sailing; to conduct (ships) upon the water by the art or skill of seamen; as, to navigate a ship." {
+    }
   }
-
 }

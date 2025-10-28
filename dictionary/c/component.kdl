@@ -1,15 +1,25 @@
 dictionary-entry headword="Component" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*po\"nent" region="General American"
-
-  part-of-speech pos="pronoun" {
-    sense definition="Component (km*p[=o]\"nent), a. [L. componens, p. pr. of componere. See , v. t.] Serving, or helping, to form; composing; constituting; constituent. The component parts of natural bodies. --Sir I. Newton. Component \\Com*po\"nent\\, n. A constituent part; an ingredient" {
-      cross-reference type="related term" target="Compound"
+  
+  etymology "[L. componens, p. pr. of componere. See Compound, transitive verb]"
+  pronunciation respelling="(kŏm-pō′nent)" language="en" script="Latn"
+  pronunciation respelling="Com-po′nent " language="en" script="Latn"
+  pronunciation respelling="Com-po′nent" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Serving, or helping, to form; composing; constituting; constituent." {
+      
+      example sentence="The component parts of natural bodies." {
+        citation source="Sir I. Newton."
+      }
     }
-
   }
-
-  phrase key="Component of force" {
-    definition "a force which, acting conjointly with one or more forces, produces the effect of a single force or resultant; one of a number of forces into which a single force may be resolved"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A constituent part; an ingredient." {
+      
+      label type="domain" value="Mech."
+    }
   }
-
 }

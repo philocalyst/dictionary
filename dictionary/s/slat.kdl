@@ -1,15 +1,29 @@
 dictionary-entry headword="Slat" language="en" script="Latn" is-multiword-expression=false {
-  etymology "CF. {Slot} a bar."
-
+  
+  etymology "[CF. Slot a bar.]"
+  
   part-of-speech pos="noun" {
-    sense definition="Slat , n. A thin, narrow strip or bar of wood or metal; as, the slats of a window blind. Slat \\Slat\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Slatted"
+    
+    sense definition="A thin, narrow strip or bar of wood or metal; as, the slats of a window blind." {
     }
-
   }
-
-  phrase key="Slatting" {
-    definition "To slap; to strike; to beat; to throw down violently. [Prov. Eng. & Colloq. U.S.] How did you kill him? Slat[t]ed his brains out. --Marston"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To slap; to strike; to beat; to throw down violently." {
+      
+      example sentence="""
+How did you kill him?
+ Slat[t]ed his brains out.
+""" {
+        citation source="Marston."
+      }
+    }
+    
+    sense definition="To split; to crack." {
+    }
+    
+    sense definition="To set on; to incite. See 3d Slate." {
+    }
   }
-
 }

@@ -1,12 +1,22 @@
-dictionary-entry headword="Disputant" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dis\"pu*tant" region="General American"
-
-  etymology "L. disputants, p. pr. of disputare: cf. F. disputant. See {Dispute}, v. i."
-
-  part-of-speech pos="adjective" {
-    sense definition="Disputant , a. Disputing; engaged in controversy. --Milton. Disputant \\Dis\"pu*tant\\, n. One who disputes; one who argues ?? opposition to another; one appointed to dispute; a controvertist; a reasoner in opposition. A singularly eager, acute, and pertinacious disputant. --Macaulay" {
+dictionary-entry headword="disputant" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. disputants, p. pr. of disputare: cf. F. disputant. See Dispute, intransitive verb]"
+  pronunciation respelling="dis′pu-tant" language="en" script="Latn"
+  pronunciation respelling="dis′pu-tant" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Disputing; engaged in controversy." {
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who disputes; one who argues in opposition to another; one appointed to dispute; a controvertist; a reasoner in opposition." {
+      
+      example sentence="A singularly eager, acute, and pertinacious disputant." {
+        citation source="Macaulay."
+      }
+    }
+  }
 }

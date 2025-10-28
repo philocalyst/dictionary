@@ -1,31 +1,105 @@
 dictionary-entry headword="Strange" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Compar. {Stranger}; superl. {Strangest}."
-
-  part-of-speech pos="adjective" {
-    sense definition="Strange , a. [OE. estrange, F. ['e]trange, fr. L. extraneus that is without, external, foreign, fr. extra on the outside. See" {
+  
+  etymology "[OE. estrange, F. étrange, fr. L. extraneus that is without, external, foreign, fr. extra on the outside. See Extra, and cf. Estrange, Extraneous.]"
+  
+  part-of-speech pos="comparative" {
+    
+    sense definition="Belonging to another country; foreign." {
+      
+      example sentence="One of the strange queen’s lords." {
+        citation source="Shak."
+      }
+      
+      example sentence="I do not contemn the knowledge of strange and divers tongues." {
+        citation source="Ascham."
+      }
     }
-
+    
+    sense definition="Of or pertaining to others; not one's own; not pertaining to one's self; not domestic." {
+      
+      example sentence="""
+So she, impatient her own faults to see,
+ Turns from herself, and in strange things delights.
+""" {
+        citation source="Sir J. Davies."
+      }
+    }
+    
+    sense definition="Not before known, heard, or seen; new." {
+      
+      example sentence="Here is the hand and seal of the duke; you know the character, I doubt not; and the signet is not strange to you." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Not according to the common way; novel; odd; unusual; irregular; extraordinary; unnatural; queer." {
+      
+      example sentence="""
+Sated at length, erelong I might perceive
+ Strange alteration in me.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Reserved; distant in deportment." {
+      
+      example sentence="She may be strange and shy at first, but will soon learn to love thee." {
+        citation source="Hawthorne."
+      }
+    }
+    
+    sense definition="Backward; slow." {
+      
+      example sentence="""
+Who, loving the effect, would not be strange
+ In favoring the cause.
+""" {
+        citation source="Beau. & Fl."
+      }
+    }
+    
+    sense definition="Not familiar; unaccustomed; inexperienced." {
+      
+      example sentence="In thy fortunes am unlearned and strange." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Strange! what extremes should thus preserve the snow
+ High on the Alps, or in deep caves below.
+""" {
+        citation source="Waller."
+      }
+      
+      label type="domain" value="Naut."
+      
+      label type="domain" value="Script."
+    }
   }
-
-  phrase key="Extra" {
-    definition "Belonging to another country; foreign. --Chaucer. One of the strange queen's lords. --Shak. I do not contemn the knowledge of strange and divers tongues. --Ascham"
-    example "To seek strange strands."
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Strangely." {
+      
+      example sentence="Most strange, but yet most truly, will I speak." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Strange sail" {
-    definition "an unknown vessel"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To alienate; to estrange." {
+    }
   }
-
-  phrase key="Strange woman" {
-    definition "a harlot. --Prov. v. 3"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be estranged or alienated." {
+    }
+    
+    sense definition="To wonder; to be astonished." {
+    }
   }
-
-  phrase key="To make it strange" {
-    definition "To assume ignorance, suspicion, or alarm, concerning it. --Shak. (b) To make it a matter of difficulty. --Chaucer"
-  }
-
-  phrase key="To make strange" {
-    definition "To be estranged or alienated. [Obs.]"
-  }
-
 }

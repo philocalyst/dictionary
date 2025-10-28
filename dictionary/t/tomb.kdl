@@ -1,21 +1,36 @@
 dictionary-entry headword="Tomb" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Tomb ,, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Tombed"
+  
+  etymology "[OE. tombe, toumbe, F. tombe, LL. tumba, fr. Gr. � a tomb, grave; perhaps akin to L. tumulus a mound. Cf. Tumulus.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A pit in which the dead body of a human being is deposited; a grave; a sepulcher." {
+      
+      example sentence="As one dead in the bottom of a tomb." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="A house or vault, formed wholly or partly in the earth, with walls and a roof, for the reception of the dead." {
+    }
+    
+    sense definition="A monument erected to inclose the body and preserve the name and memory of the dead." {
+      
+      example sentence="Hang her an epitaph upon her tomb." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Tombing" {
-    definition "] To place in a tomb; to bury; to inter; to entomb. I tombed my brother that I might be blessed. --Chapman. Tomb \\Tomb\\, n. [OE. tombe, toumbe, F. tombe, LL. tumba, fr. Gr. ? a tomb, grave; perhaps akin to L. tumulus a mound. Cf"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To place in a tomb; to bury; to inter; to entomb." {
+      
+      example sentence="I tombed my brother that I might be blessed." {
+        citation source="Chapman."
+      }
+    }
   }
-
-  phrase key="Tumulus" {
-    definition "A pit in which the dead body of a human being is deposited; a grave; a sepulcher. As one dead in the bottom of a tomb. --Shak"
-  }
-
-  phrase key="Tomb bat" {
-    definition "any one of species of Old World bats of the genus which inhabit tombs, especially the Egyptian species ()"
-  }
-
 }

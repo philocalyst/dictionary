@@ -1,12 +1,19 @@
 dictionary-entry headword="Smithy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Smith\"y" region="General American"
-
+  
+  etymology "[AS. smiððe, fr. smið; akin to D. smidse, smids, OHG. smitta, G. schmiede, Icel. smiðja. See Smith, noun]"
+  pronunciation respelling="(-y̆)" language="en" script="Latn"
+  pronunciation respelling="Smith′y " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Smithy (-), n. [AS. smi[eth][eth]e, fr. smi[eth]; akin to D. smidse, smids, OHG. smitta, G. schmiede, Icel. smi[eth]ja. See , n.] The workshop of a smith, esp. a blacksmith; a smithery; a stithy. [Written also .] Under a spreading chestnut tree The village smithy stands. --Longfellow" {
-      cross-reference type="related term" target="Smith"
-      cross-reference type="related term" target="smiddy"
+    
+    sense definition="The workshop of a smith, esp. a blacksmith; a smithery; a stithy." {
+      
+      example sentence="""
+Under a spreading chestnut tree
+ The village smithy stands.
+""" {
+        citation source="Longfellow."
+      }
     }
-
   }
-
 }

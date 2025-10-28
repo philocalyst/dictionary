@@ -1,17 +1,35 @@
 dictionary-entry headword="Sample" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sam\"ple" region="General American"
-
+  
+  etymology "[OE. sample, asaumple, OF. essample, example, fr. L. exemplum. See Example, and cf. Ensample, Sampler.]"
+  pronunciation respelling="Sam′ple" language="en" script="Latn"
+  pronunciation respelling="Sam′ple" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Sample , n. [OE. sample, asaumple, OF. essample, example, fr. L. exemplum. See , and cf" {
-      cross-reference type="related term" target="Example"
-      cross-reference type="related term" target="Ensample"
+    
+    sense definition="Example; pattern." {
+      
+      example sentence="""
+Thus he concludes, and every hardy knight
+ His sample followed.
+""" {
+        citation source="Fairfax."
+      }
     }
-
+    
+    sense definition="A part of anything presented for inspection, or shown as evidence of the quality of the whole; a specimen; as, goods are often purchased by samples." {
+      
+      example sentence="I design this but for a sample of what I hope more fully to discuss." {
+        citation source="Woodward."
+      }
+    }
   }
-
-  phrase key="Sampler" {
-    definition "Example; pattern. --Spenser. --Shak. Thus he concludes, and every hardy knight His sample followed. --Fairfax"
-    example "A sample to the youngest."
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To make or show something similar to; to match." {
+    }
+    
+    sense definition="To take or to test a sample or samples of; as, to sample sugar, teas, wools, cloths." {
+    }
   }
-
 }

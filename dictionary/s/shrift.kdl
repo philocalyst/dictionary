@@ -1,20 +1,28 @@
 dictionary-entry headword="Shrift" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. shrift, schrift, AS. scrift, fr. scr[=i"
-
+  
+  etymology "[OE. shrift, schrift, AS. scrift, fr. scrīfan to shrive. See Shrive.]"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of shriving. In shrift and preaching is my diligence. --Chaucer" {
+    
+    sense definition="The act of shriving." {
+      
+      example sentence="In shrift and preaching is my diligence." {
+        citation source="Chaucer."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="Confession made to a priest, and the absolution consequent upon it. --Chaucer. Have you got leave to go to shrift to-day? --Shak. Therefore, my lord, address you to your shrift, And be yourself; for you must die this instant. --Rowe" {
+    
+    sense definition="Confession made to a priest, and the absolution consequent upon it." {
+      
+      example sentence="Have you got leave to go to shrift to-day?" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+Therefore, my lord, address you to your shrift,
+ And be yourself; for you must die this instant.
+""" {
+        citation source="Rowe."
+      }
     }
-
   }
-
-  phrase key="Shrift father" {
-    definition "a priest to whom confession is made"
-  }
-
 }

@@ -1,31 +1,56 @@
 dictionary-entry headword="Solemnity" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="So*lem\"ni*ty" region="General American"
-
-  etymology "L. solemnitas, solennitas: cf. F. solennit['e"
-
-  part-of-speech pos="adjective" {
-    sense definition="A rite or ceremony performed with religious reverence; religious or ritual ceremony; as, the solemnity of a funeral, a sacrament. Great was the cause; our old solemnities From no blind zeal or fond tradition rise, But saved from death, our Argives yearly pay These grateful honors to the god of day. --Pope" {
-    }
-
-    sense definition="Hence, affected gravity or seriousness. Solemnity 's a cover for a sot. --Young" {
-    }
-
-    sense definition="Solemn state or feeling; awe or reverence; also, that which produces such a feeling; as, the solemnity of an audience; the solemnity of Westminster Abbey" {
-    }
-
-    sense definition="A solemn or formal observance; proceeding according to due form; the formality which is necessary to render a thing done valid" {
-      label type="domain" value="Law"
-    }
-
-  }
-
+  
+  etymology "[L. solemnitas, solennitas: cf. F. solennité, solemnité, OF. also sollempnité.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="So-lem′ni-ty" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="ceremony adapted to impress with awe. The forms and solemnities of the last judgment. --Atterburry" {
+    
+    sense definition="A rite or ceremony performed with religious reverence; religious or ritual ceremony; as, the solemnity of a funeral, a sacrament." {
+      
+      example sentence="""
+Great was the cause; our old solemnities
+ From no blind zeal or fond tradition rise,
+ But saved from death, our Argives yearly pay
+ These grateful honors to the god of day.
+""" {
+        citation source="Pope."
+      }
     }
-
-    sense definition="Ceremoniousness; impressiveness; seriousness; grave earnestness; formal dignity; gravity. With much glory and great solemnity. --Chaucer. The statelines and gravity of the Spaniards shows itself in the solemnity of their language. --Addison. These promises were often made with great solemnity and confirmed with an oath. --J. Edwards" {
+    
+    sense definition="ceremony adapted to impress with awe." {
+      
+      example sentence="The forms and solemnities of the last judgment." {
+        citation source="Atterburry."
+      }
     }
-
+    
+    sense definition="Ceremoniousness; impressiveness; seriousness; grave earnestness; formal dignity; gravity." {
+      
+      example sentence="With much glory and great solemnity." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="The statelines and gravity of the Spaniards shows itself in the solemnity of their language." {
+        citation source="Addison."
+      }
+      
+      example sentence="These promises were often made with great solemnity and confirmed with an oath." {
+        citation source="J. Edwards."
+      }
+    }
+    
+    sense definition="Hence, affected gravity or seriousness." {
+      
+      example sentence="Solemnity ’s a cover for a sot." {
+        citation source="Young."
+      }
+    }
+    
+    sense definition="Solemn state or feeling; awe or reverence; also, that which produces such a feeling; as, the solemnity of an audience; the solemnity of Westminster Abbey." {
+    }
+    
+    sense definition="A solemn or formal observance; proceeding according to due form; the formality which is necessary to render a thing done valid." {
+    }
   }
-
 }

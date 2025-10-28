@@ -1,23 +1,32 @@
 dictionary-entry headword="Combustion" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com*bus\"tion" region="General American"
-
-  etymology "L. combustio: cf. F. combustion."
-
+  
+  etymology "[L. combustio: cf. F. combustion.]"
+  pronunciation respelling="(?; 106)" language="en" script="Latn"
+  pronunciation respelling="Com-bus′tion " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The state of burning" {
+    
+    sense definition="The state of burning." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The combination of a combustible with a supporter of combustion, producing heat, and sometimes both light and heat. Combustion results in common cases from the mutual chemical action and reaction of the combustible and the oxygen of the atmosphere, whereby a new compound is formed. --Ure" {
-      label type="domain" value="Chemistry"
+    
+    sense definition="The combination of a combustible with a supporter of combustion, producing heat, and sometimes both light and heat." {
+      
+      example sentence="Combustion results in common cases from the mutual chemical action and reaction of the combustible and the oxygen of the atmosphere, whereby a new compound is formed." {
+        citation source="Ure."
+      }
+      
+      label type="domain" value="Chem."
     }
-
+    
+    sense definition="Violent agitation; confusion; tumult." {
+      
+      example sentence="There [were] great combustions and divisions among the heads of the university." {
+        citation source="Mede."
+      }
+      
+      example sentence="But say from whence this new combustion springs." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Supporter of combustion" {
-    definition "Violent agitation; confusion; tumult. There [were] great combustions and divisions among the heads of the university. --Mede. But say from whence this new combustion springs. --Dryden"
-  }
-
 }

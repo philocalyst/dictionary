@@ -1,20 +1,23 @@
 dictionary-entry headword="Tuneless" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tune\"less" region="General American"
-
-  part-of-speech pos="interjection" {
-    sense definition="Without tune; inharmonious; unmusical. --Cowley. How often have I led thy sportive choir, With tuneless pipe, beside the murmuring Loire! --Goldsmith" {
-      example "Thy tuneless serenade."
+  pronunciation respelling="(tūn′lĕs)" language="en" script="Latn"
+  pronunciation respelling="Tune′less " language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Without tune; inharmonious; unmusical." {
+      
+      example sentence="""
+How often have I led thy sportive choir,
+ With tuneless pipe, beside the murmuring Loire!
+""" {
+        citation source="Goldsmith."
+      }
     }
-
+    
+    sense definition="Not employed in making music; as, tuneless harps." {
+    }
+    
+    sense definition="Not expressed in music or poetry; unsung." {
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Not employed in making music; as, tuneless harps" {
-    }
-
-    sense definition="Not expressed in music or poetry; unsung" {
-    }
-
-  }
-
 }

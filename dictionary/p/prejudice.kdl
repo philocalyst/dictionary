@@ -1,20 +1,53 @@
 dictionary-entry headword="Prejudice" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Prej\"u*dice" region="General American"
-
-  etymology "imp. & p. p. {Prejudiced}; p. pr. & vb. n. {Prejudicing}."
-
-  part-of-speech pos="verb" {
-    sense definition="Prejudice , v. t. [Cf. F. pr['e]judicier. See" {
+  
+  etymology "[F. préjudice, L. praejudicium; prae before + judicium judgment. See Prejudicate, Judicial.]"
+  pronunciation respelling="Prej′u-dice" language="en" script="Latn"
+  pronunciation respelling="Prej′u-dice" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Foresight." {
+      
+      example sentence="Naught might hinder his quick prejudize." {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="An opinion or judgment formed without due examination; prejudgment; a leaning toward one side of a question from other considerations than those belonging to it; an unreasonable predilection for, or objection against, anything; especially, an opinion or leaning adverse to anything, without just grounds, or before sufficient knowledge." {
+      
+      example sentence="Though often misled by prejudice and passion, he was emphatically an honest man." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="A bias on the part of judge, juror, or witness which interferes with fairness of judgment." {
+    }
+    
+    sense definition="Mischief; hurt; damage; injury; detriment." {
+      
+      example sentence="""
+England and France might, through their amity,
+ Breed him some prejudice.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="Prejudice" {
-    definition "To cause to have prejudice; to prepossess with opinions formed without due knowledge or examination; to bias the mind of, by hasty and incorrect notions; to give an unreasonable bent to, as to one side or the other of a cause; as, to prejudice a critic or a juryman. Suffer not any beloved study to prejudice your mind so far as to despise all other learning. --I. Watts"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To cause to have prejudice; to prepossess with opinions formed without due knowledge or examination; to bias the mind of, by hasty and incorrect notions; to give an unreasonable bent to, as to one side or the other of a cause; as, to prejudice a critic or a juryman." {
+      
+      example sentence="Suffer not any beloved study to prejudice your mind so far as to despise all other learning." {
+        citation source="I. Watts"
+      }
+    }
+    
+    sense definition="To obstruct or injure by prejudices, or by previous bias of the mind; hence, generally, to hurt; to damage; to injure; to impair; as, to prejudice a good cause." {
+      
+      example sentence="Seek how may prejudice the foe." {
+        citation source="Shak"
+      }
+    }
   }
-
-  phrase key="Judicial" {
-    definition "Foresight. Naught might hinder his quick prejudize. --Spenser"
-  }
-
 }

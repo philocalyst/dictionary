@@ -1,20 +1,35 @@
 dictionary-entry headword="Climb" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imac"
-
+  
+  etymology "[AS. climban; akin to OHG. chlimban, G. & D. klimmen, Icel. klīfa, and E. cleave to adhere.]"
+  pronunciation respelling="(klīm)" language="en" script="Latn"
+  pronunciation respelling="(klīmd)" language="en" script="Latn"
+  pronunciation respelling="(klŏm)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To ascend or mount laboriously, esp. by use of the hands and feet." {
+    }
+    
+    sense definition="To ascend as if with effort; to rise to a higher point." {
+      
+      example sentence="Black vapors climb aloft, and cloud the day." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To ascend or creep upward by twining about a support, or by attaching itself by tendrils, rootlets, etc., to a support or upright surface." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To ascend, as by means of the hands and feet, or laboriously or slowly; to mount." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To ascend or mount laboriously, esp. by use of the hands and feet" {
+    
+    sense definition="The act of one who climbs; ascent by climbing." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To ascend as if with effort; to rise to a higher point. Black vapors climb aloft, and cloud the day. --Dryden" {
-    }
-
-    sense definition="To ascend or creep upward by twining about a support, or by attaching itself by tendrils, rootlets, etc., to a support or upright surface. Climb \\Climb\\, v. t. To ascend, as by means of the hands and feet, or laboriously or slowly; to mount. Climb \\Climb\\, n. The act of one who climbs; ascent by climbing. --Warburton" {
-      label type="domain" value="Botany"
-    }
-
-  }
-
 }

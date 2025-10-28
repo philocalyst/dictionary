@@ -1,60 +1,106 @@
 dictionary-entry headword="Nature" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Na\"ture" region="General American"
-
-  etymology "Obs."
-
+  
+  etymology "[F., fr. L. natura, fr. natus born, produced, p. p. of nasci to be born. See Nation.]"
+  pronunciation respelling="(?; 135)" language="en" script="Latn"
+  pronunciation respelling="Na′ture " language="en" script="Latn"
+  pronunciation respelling="Na′ture" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The existing system of things; the world of matter, or of matter and mind; the creation; the universe. But looks through nature up to nature's God. --Pope. Nature has caprices which art can not imitate. --Macaulay" {
+    
+    sense definition="The existing system of things; the universe of matter, energy, time and space; the physical world; all of creation. Contrasted with the world of mankind, with its mental and social phenomena." {
+      
+      example sentence="But looks through nature up to nature’s God." {
+        citation source="Pope."
+      }
+      
+      example sentence="When, in the course of human Events, it becomes necessary for one People to dissolve the Political Bonds which have connected them with another, ans to assume among the powers of the earth the separate and equal Station which the Laws of Nature and of Nature's God entitle them, a decent Respect to the Opinions of Mankind requires that they should declare the causes that impel them to the Separation." {
+        citation source="Declaration of Independence"
+      }
+      
+      example sentence="Nature has caprices which art can not imitate." {
+        citation source="Macaulay."
+      }
     }
-
-    sense definition="The personified sum and order of causes and effects; the powers which produce existing phenomena, whether in the total or in detail; the agencies which carry on the processes of creation or of being; -- often conceived of as a single and separate entity, embodying the total of all finite agencies and forces as disconnected from a creating or ordering intelligence. I oft admire How Nature, wise and frugal, could commit Such disproportions. --Milton" {
+    
+    sense definition="The personified sum and order of causes and effects; the powers which produce existing phenomena, whether in the total or in detail; the agencies which carry on the processes of creation or of being; – often conceived of as a single and separate entity, embodying the total of all finite agencies and forces as disconnected from a creating or ordering intelligence; as, produced by nature; the forces of nature." {
+      
+      example sentence="""
+I oft admire
+ How Nature, wise and frugal, could commit
+ Such disproportions.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="The established or regular course of things; usual order of events; connection of cause and effect" {
+    
+    sense definition="The established or regular course of things; usual order of events; connection of cause and effect." {
     }
-
-    sense definition="Conformity to that which is natural, as distinguished from that which is artifical, or forced, or remote from actual experience. One touch of nature makes the whole world kin. --Shak" {
+    
+    sense definition="Conformity to that which is natural, as distinguished from that which is artificial, or forced, or remote from actual experience." {
+      
+      example sentence="One touch of nature makes the whole world kin." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Physical constitution or existence; the vital powers; the natural life. --Shak. Oppressed nature sleeps. --Shak" {
-      example "My days of nature."
+    
+    sense definition="The sum of qualities and attributes which make a person or thing what it is, as distinct from others; native character; inherent or essential qualities or attributes; peculiar constitution or quality of being." {
+      
+      example sentence="""
+Thou, therefore, whom thou only canst redeem,
+ Their nature also to thy nature join,
+ And be thyself man among men on earth.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Natural affection or reverence. Have we not seen The murdering son ascend his parent's bed, Through violated nature foce his way? --Pope" {
+    
+    sense definition="Kind, sort; character; quality." {
+      
+      example sentence="A dispute of this nature caused mischief." {
+        citation source="Dryden."
+      }
     }
-
+    
+    sense definition="Physical constitution or existence; the vital powers; the natural life." {
+      
+      example sentence="Oppressed nature sleeps." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Natural affection or reverence." {
+      
+      example sentence="""
+Have we not seen
+ The murdering son ascend his parent's bed,
+ Through violated nature force his way?
+""" {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Constitution or quality of mind or character." {
+      
+      example sentence="""
+A born devil, on whose nature
+ Nurture can never stick.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="That reverence which is due to a superior nature." {
+        citation source="Addison."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="The sum of qualities and attributes which make a person or thing what it is, as distinct from others; native character; inherent or essential qualities or attributes; peculiar constitution or quality of being. Thou, therefore, whom thou only canst redeem, Their nature also to thy nature join, And be thyself man among men on earth. --Milton" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To endow with natural qualities." {
+      
+      example sentence="He [God] which natureth every kind." {
+        citation source="Gower."
+      }
     }
-
-    sense definition="Hence: Kind, sort; character; quality. A dispute of this nature caused mischief. --Dryden" {
-    }
-
-    sense definition="Constitution or quality of mind or character. A born devil, on whose nature Nurture can never stick. --Shak. That reverence which is due to a superior nature. --Addison" {
-    }
-
   }
-
-  phrase key="Good nature" {
-    definition "see under and"
-  }
-
-  phrase key="In a state of nature" {
-    definition "Naked as when born; nude. (b) In a condition of sin; unregenerate. (c) Untamed; uncvilized"
-  }
-
-  phrase key="Nature printng" {
-    definition "a process of printing from metallic or other plates which have received an impression, as by heavy pressure, of an object such as a leaf, lace, or the like"
-  }
-
-  phrase key="Nature worship" {
-    definition "the worship of the personified powers of nature"
-  }
-
-  phrase key="To pay the debt of nature" {
-    definition "to die"
-  }
-
 }

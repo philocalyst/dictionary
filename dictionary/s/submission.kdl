@@ -1,25 +1,45 @@
 dictionary-entry headword="Submission" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sub*mis\"sion" region="General American"
-
-  etymology "L. submissio a letting down, lowering: cf. F. soumission."
-
+  
+  etymology "[L. submissio a letting down, lowering: cf. F. soumission.]"
+  pronunciation respelling="Sub-mis′sion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of submitting; the act of yielding to power or authority; surrender of the person and power to the control or government of another; obedience; compliance. Submission, dauphin! 't is a mere French word; We English warrious wot not what it means. --Shak" {
+    
+    sense definition="The act of submitting; the act of yielding to power or authority; surrender of the person and power to the control or government of another; obedience; compliance." {
+      
+      example sentence="""
+Submission, dauphin! ’t is a mere French word;
+ We English warrious wot not what it means.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="The state of being submissive; acknowledgement of inferiority or dependence; humble or suppliant behavior; meekness; resignation. In all submission and humility York doth present himself unto your highness. --Shak. No duty in religion is more justly required by God . . . than a perfect submission to his will in all things. --Sir W. Temple" {
+    
+    sense definition="The state of being submissive; acknowledgement of inferiority or dependence; humble or suppliant behavior; meekness; resignation." {
+      
+      example sentence="""
+In all submission and humility
+ York doth present himself unto your highness.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="No duty in religion is more justly required by God . . . than a perfect submission to his will in all things." {
+        citation source="Sir W. Temple."
+      }
     }
-
-    sense definition="An agreement by which parties engage to submit any matter of controversy between them to the decision of arbitrators. --Wharton . Bouvier" {
-      label type="domain" value="Law"
+    
+    sense definition="Acknowledgement of a fault; confession of error." {
+      
+      example sentence="""
+Be not as extreme in submission
+ As in offense.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="An agreement by which parties engage to submit any matter of controversy between them to the decision of arbitrators." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Acknowledgement of a fault; confession of error. Be not as extreme in submission As in offense. --Shak" {
-    }
-
-  }
-
 }

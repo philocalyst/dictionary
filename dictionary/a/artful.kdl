@@ -1,27 +1,32 @@
 dictionary-entry headword="Artful" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Art\"ful" region="General American"
-
-  etymology "From {Art}."
-
-  part-of-speech pos="noun" {
-    sense definition="Performed with, or characterized by, art or skill. [Archaic] --Milton" {
-      example "Artful strains."
-      example "Artful terms."
-    }
-
-    sense definition="Artificial; imitative. --Addison" {
-    }
-
-    sense definition="Cunning; disposed to cunning indirectness of dealing; crafty; as, an artful boy. [The usual sense.] Artful in speech, in action, and in mind. --Pope. The artful revenge of various animals. --Darwin. Syn: Cunning; skillful; adroit; dexterous; crafty; tricky; deceitful; designing. See" {
-      cross-reference type="related term" target="Cunning"
-    }
-
-  }
-
+  
+  etymology "[From Art.]"
+  pronunciation respelling="Art′ful" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Using or exhibiting much art, skill, or contrivance; dexterous; skillful. He [was] too artful a writer to set down events in exact historical order. --Dryden" {
+    
+    sense definition="Performed with, or characterized by, art or skill." {
     }
-
+    
+    sense definition="Artificial; imitative." {
+    }
+    
+    sense definition="Using or exhibiting much art, skill, or contrivance; dexterous; skillful." {
+      
+      example sentence="He [was] too artful a writer to set down events in exact historical order." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="Cunning; disposed to cunning indirectness of dealing; crafty; as, an artful boy. [The usual sense.]" {
+      
+      example sentence="Artful in speech, in action, and in mind." {
+        citation source="Pope."
+      }
+      
+      example sentence="The artful revenge of various animals." {
+        citation source="Darwin."
+      }
+    }
   }
-
 }

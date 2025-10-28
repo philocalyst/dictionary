@@ -1,23 +1,44 @@
 dictionary-entry headword="Evaporate" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="E*vap\"o*rate" region="General American"
-
+  
+  etymology "[L. evaporatus, p. p. of evaporare; e out + vapor steam or vapor. See Vapor.]"
+  pronunciation respelling="E-vap′o-rate" language="en" script="Latn"
+  pronunciation respelling="E-vap′o-rate" language="en" script="Latn"
+  pronunciation respelling="E-vap′o-rate" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pass off in vapor, as a fluid; to escape and be dissipated, either in visible vapor, or in particles too minute to be visible." {
+    }
+    
+    sense definition="To escape or pass off without effect; to be dissipated; to be wasted, as, the spirit of a writer often evaporates in the process of translation." {
+      
+      example sentence="To give moderate liberty for griefs and discontents to evaporate . . . is a safe way." {
+        citation source="Bacon."
+      }
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To convert from a liquid or solid state into vapor (usually) by the agency of heat; to dissipate in vapor or fumes." {
+    }
+    
+    sense definition="To expel moisture from (usually by means of artificial heat), leaving the solid portion; to subject to evaporation; as, to evaporate apples." {
+    }
+    
+    sense definition="To give vent to; to dissipate." {
+      
+      example sentence="My lord of Essex evaporated his thoughts in a sonnet." {
+        citation source="Sir. H. Wotton."
+      }
+      
+      label type="domain" value="Steam Boilers"
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="To convert from a liquid or solid state into vapor (usually) by the agency of heat; to dissipate in vapor or fumes" {
+    
+    sense definition="Dispersed in vapors." {
     }
-
-    sense definition="To give vent to; to dissipate. My lord of Essex evaporated his thoughts in a sonnet. --Sir. H. Wotton" {
-    }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="To expel moisture from (usually by means of artificial heat), leaving the solid portion; to subject to evaporation; as, to evaporate apples" {
-    }
-
-  }
-
-  phrase key="Evaporating surface" {
-    definition "To pass off in vapor, as a fluid; to escape and be dissipated, either in visible vapor, or in practice too minute to be visible"
-  }
-
 }

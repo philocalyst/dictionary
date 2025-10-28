@@ -1,16 +1,39 @@
 dictionary-entry headword="Ford" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A place in a river, or other water, where it may be passed by man or beast on foot, by wading. He swam the Esk river where ford there was none. --Sir W. Scott" {
+  
+  etymology "[AS. ford; akin to G. furt, Icel. fjörðr bay, and to E. fare. √78. See Fare, intransitive verb, and cf. Frith arm of the sea.]"
+  pronunciation respelling="(fōrd)" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="A place in a river, or other water, where it may be passed by man or beast on foot, by wading." {
+      
+      example sentence="He swam the Esk river where ford there was none." {
+        citation source="Sir W. Scott."
+      }
     }
-
-    sense definition="A stream; a current. With water of the ford Or of the clouds. --Spenser. Permit my ghost to pass the Stygian ford. --Dryden. Ford \\Ford\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Forded"
+    
+    sense definition="A stream; a current." {
+      
+      example sentence="""
+With water of the ford
+ Or of the clouds.
+""" {
+        citation source="Spenser."
+      }
+      
+      example sentence="Permit my ghost to pass the Stygian ford." {
+        citation source="Dryden."
+      }
     }
-
   }
-
-  phrase key="Fording" {
-    definition "] To pass or cross, as a river or other water, by wading; to wade through. His last section, which is no deep one, remains only to be forted. --Milton"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pass or cross, as a river or other water, by wading; to wade through." {
+      
+      example sentence="His last section, which is no deep one, remains only to be forted." {
+        citation source="Milton."
+      }
+    }
   }
-
 }

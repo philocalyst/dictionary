@@ -1,28 +1,50 @@
 dictionary-entry headword="Beacon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bea\"con" region="General American"
-
-  etymology "OE. bekene, AS. be['a"
-
-  part-of-speech pos="adjective" {
-    sense definition="A signal fire to notify of the approach of an enemy, or to give any notice, commonly of warning. No flaming beacons cast their blaze afar. --Gay" {
-    }
-
-    sense definition="A signal or conspicuous mark erected on an eminence near the shore, or moored in shoal water, as a guide to mariners" {
-    }
-
-    sense definition="A high hill near the shore. [Prov. Eng.]" {
-    }
-
-  }
-
+  
+  etymology "[OE. bekene, AS. beácen, bēcen; akin to OS. bōkan, Fries. baken, beken, sign, signal, D. baak, OHG. bouhhan, G. bake; of unknown origin. Cf. Beckon.]"
+  pronunciation respelling="(bē′k’n)" language="en" script="Latn"
+  pronunciation respelling="(bē′k’nd)" language="en" script="Latn"
+  pronunciation respelling="Bea′con " language="en" script="Latn"
+  pronunciation respelling="Bea′con" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="That which gives notice of danger. Modest doubt is called The beacon of the wise. --Shak" {
+    
+    sense definition="A signal fire to notify of the approach of an enemy, or to give any notice, commonly of warning." {
+      
+      example sentence="No flaming beacons cast their blaze afar." {
+        citation source="Gay."
+      }
     }
-
+    
+    sense definition="A signal, such as that from a lighthouse, or a conspicuous mark erected on an eminence near the shore, or moored in shoal water, as a guide to mariners." {
+    }
+    
+    sense definition="A high hill near the shore." {
+    }
+    
+    sense definition="That which gives notice of danger." {
+      
+      example sentence="""
+Modest doubt is called
+ The beacon of the wise.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="a radio transmitter which emits a characteristic signal indication its location, so that vehicles may determine their exact location by locating the beacon with a radio compass; – also called radio beacon." {
+    }
   }
-
-  phrase key="Beacon fire" {
-    definition "To give light to, as a beacon; to light up; to illumine. That beacons the darkness of heaven. --Campbell"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give light to, as a beacon; to light up; to illumine." {
+      
+      example sentence="That beacons the darkness of heaven." {
+        citation source="Campbell."
+      }
+    }
+    
+    sense definition="To furnish with a beacon or beacons." {
+    }
   }
-
 }

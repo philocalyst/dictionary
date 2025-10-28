@@ -1,13 +1,21 @@
 dictionary-entry headword="Vacuum" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Vac\"u*um" region="General American"
-
-  etymology "L., fr. vacuus empty. See {Vacuous}."
-
-  part-of-speech pos="adjective" {
-    sense definition="A space entirely devoid of matter (called also, by way of distinction, absolute vacuum); hence, in a more general sense, a space, as the interior of a closed vessel, which has been exhausted to a high or the highest degree by an air pump or other artificial means; as, water boils at a reduced temperature in a vacuum" {
-      label type="domain" value="Physics"
+  
+  etymology "[L., fr. vacuus empty. See Vacuous.]"
+  pronunciation respelling="(văk′ū̍-ŭm)" language="en" script="Latn"
+  pronunciation respelling="(văk′ū̍-ŭmz)" language="en" script="Latn"
+  pronunciation respelling="(văk′ū̍-ȧ)" language="en" script="Latn"
+  pronunciation respelling="Vac′u-um " language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A space entirely devoid of matter (called also, by way of distinction, absolute vacuum); hence, in a more general sense, a space, as the interior of a closed vessel, which has been exhausted to a high or the highest degree by an air pump or other artificial means; as, water boils at a reduced temperature in a vacuum." {
     }
-
+    
+    sense definition="The condition of rarefaction, or reduction of pressure below that of the atmosphere, in a vessel, as the condenser of a steam engine, which is nearly exhausted of air or steam, etc.; as, a vacuum of 26 inches of mercury, or 13 pounds per square inch." {
+      
+      label type="domain" value="Technol."
+      
+      label type="domain" value="Phys."
+    }
   }
-
 }

@@ -1,13 +1,50 @@
 dictionary-entry headword="Poach" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Poach , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Poached"
+  
+  etymology "[F. pocher to place in a pocket, to poach eggs (the yolk of the egg being as it were pouched in the white), from poche pocket, pouch. See Pouch, verb or noun]"
+  pronunciation respelling="(pōch)" language="en" script="Latn"
+  pronunciation respelling="(pōcht)" language="en" script="Latn"
+  
+  part-of-speech pos="verb or noun" {
+    
+    sense definition="To cook, as eggs, by breaking them into boiling water; also, to cook with butter after breaking in a vessel." {
     }
-
+    
+    sense definition="To rob of game; to pocket and convey away by stealth, as game; hence, to plunder." {
+    }
   }
-
-  phrase key="Poaching" {
-    definition "To cook, as eggs, by breaking them into boiling water; also, to cook with butter after breaking in a vessel. --Bacon"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To steal or pocket game, or to carry it away privately, as in a bag; to kill or destroy game contrary to law, especially by night; to hunt or fish unlawfully; as, to poach for rabbits or for salmon." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To stab; to pierce; to spear, as fish." {
+    }
+    
+    sense definition="To force, drive, or plunge into anything." {
+      
+      example sentence="His horse poching one of his legs into some hollow ground." {
+        citation source="Sir W. Temple."
+      }
+    }
+    
+    sense definition="To make soft or muddy by trampling." {
+    }
+    
+    sense definition="To begin and not complete." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become soft or muddy." {
+      
+      example sentence="Chalky and clay lands . . . chap in summer, and poach in winter." {
+        citation source="Mortimer."
+      }
+    }
+  }
 }

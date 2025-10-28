@@ -1,36 +1,89 @@
 dictionary-entry headword="Scorn" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="interjection" {
-    sense definition="To hold in extreme contempt; to reject as unworthy of regard; to despise; to contemn; to disdain. I scorn thy meat; 't would choke me. --Shak. This my long sufferance, and my day of grace, Those who neglect and scorn shall never taste. --Milton. We scorn what is in itself contemptible or disgraceful. --C. J. Smith" {
-    }
-
-  }
-
+  
+  etymology "[OE. scorn, scarn, scharn, OF. escarn, escharn, eschar, of German origin; cf. OHG. skern mockery, skernōn to mock; but cf. also OF. escorner to mock.]"
+  pronunciation respelling="(skôrn)" language="en" script="Latn"
+  pronunciation respelling="(skôrnd)" language="en" script="Latn"
+  pronunciation respelling="(skôrn)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To treat with extreme contempt; to make the object of insult; to mock; to scoff at; to deride. His fellow, that lay by his bed's side, Gan for to laugh, and scorned him full fast. --Chaucer. To taunt and scorn you thus opprobriously. --Shak. Syn: To contemn; despise; disdain. See . Scorn \\Scorn\\ (sk[^o]rn), n. [OE. scorn, scarn, scharn, OF. escarn, escharn, eschar, of German origin; cf. OHG. skern mockery, skern[=o]n to mock; but cf. also OF. escorner to mock.]" {
-      cross-reference type="related term" target="Contemn"
+    
+    sense definition="Extreme and lofty contempt; haughty disregard; that disdain which springs from the opinion of the utter meanness and unworthiness of an object." {
+      
+      example sentence="Scorn at first makes after love the more." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+And wandered backward as in scorn,
+ To wait an aeon to be born.
+""" {
+        citation source="Emerson."
+      }
     }
-
-    sense definition="Extreme and lofty contempt; haughty disregard; that disdain which springs from the opinion of the utter meanness and unworthiness of an object. Scorn at first makes after love the more. --Shak. And wandered backward as in scorn, To wait an [ae]on to be born. --Emerson" {
+    
+    sense definition="An act or expression of extreme contempt." {
+      
+      example sentence="""
+Every sullen frown and bitter scorn
+ But fanned the fuel that too fast did burn.
+""" {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="An act or expression of extreme contempt. Every sullen frown and bitter scorn But fanned the fuel that too fast did burn. --Dryden" {
+    
+    sense definition="An object of extreme disdain, contempt, or derision." {
+      
+      example sentence="Thou makest us a reproach to our neighbors, a scorn and a derision to them that are round about us." {
+        citation source="Ps. xliv. 13."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="An object of extreme disdain, contempt, or derision. Thou makest us a reproach to our neighbors, a scorn and a derision to them that are round about us. --Ps. xliv" {
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="To hold in extreme contempt; to reject as unworthy of regard; to despise; to contemn; to disdain." {
+      
+      example sentence="I scorn thy meat; ’t would choke me." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+This my long sufferance, and my day of grace,
+ Those who neglect and scorn shall never taste.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="We scorn what is in itself contemptible or disgraceful." {
+        citation source="C. J. Smith."
+      }
     }
-
+    
+    sense definition="To treat with extreme contempt; to make the object of insult; to mock; to scoff at; to deride." {
+      
+      example sentence="""
+His fellow, that lay by his bed's side,
+ Gan for to laugh, and scorned him full fast.
+""" {
+        citation source="Chaucer."
+      }
+      
+      example sentence="To taunt and scorn you thus opprobriously." {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To think scorn" {
-    definition "to regard as worthy of scorn or contempt; to disdain. --Esther iii. 6"
-    example "He thought scorn to lay hands on Mordecai alone."
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To scoff; to mock; to show contumely, derision, or reproach; to act disdainfully." {
+      
+      example sentence="""
+He said mine eyes were black and my hair black,
+ And, now I am remembered, scorned at me.
+""" {
+        citation source="Shak."
+      }
+    }
   }
-
-  phrase key="To laugh to scorn" {
-    definition "to deride; to make a mock of; to ridicule as contemptible. Syn: Contempt; disdain; derision; contumely; despite; slight; dishonor; mockery"
-  }
-
 }

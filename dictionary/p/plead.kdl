@@ -1,27 +1,42 @@
 dictionary-entry headword="Plead" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="To discuss, defend, and attempt to maintain by arguments or reasons presented to a tribunal or person having uthority to determine; to argue at the bar; as, to plead a cause before a court or jury. Every man should plead his own matter. --Sir T. More. Note: In this sense, argue is more generally used by lawyers" {
+  
+  etymology "[OE. pleden, plaiden, OF. plaidier, F. plaider, fr. LL. placitare, fr. placitum. See Plea.]"
+  pronunciation respelling="(plēd)" language="en" script="Latn"
+  pronunciation respelling="(plĕd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To argue in support of a claim, or in defense against the claim of another; to urge reasons for or against a thing; to attempt to persuade one by argument or supplication; to speak by way of persuasion; as, to plead for the life of a criminal; to plead with a judge or with a father." {
+      
+      example sentence="O that one might plead for a man with God, as a man pleadeth for his neighbor!" {
+        citation source="Job xvi. 21."
+      }
     }
-
-    sense definition="To allege or cite in a legal plea or defense, or for repelling a demand in law; to answer to an indictment; as, to plead usury; to plead statute of limitations; to plead not guilty. --Kent" {
+    
+    sense definition="To present an answer, by allegation of fact, to the declaration of a plaintiff; to deny the plaintiff’s declaration and demand, or to allege facts which show that he ought not to recover in the suit; in a less strict sense, to make an allegation of fact in a cause; to carry on the allegations of the respective parties in a cause; to carry on a suit or plea." {
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To allege or adduce in proof, support, or vendication; to offer in excuse; as, the law of nations may be pleaded in favor of the rights of ambassadors. --Spenser. I will neither plead my age nor sickness, in excuse of faults. --Dryden. Plead \\Plead\\, v. t. [imp. & p. p. (colloq. or" {
-      cross-reference type="related term" target="Pleaded"
-      cross-reference type="related term" target="Plead"
+    
+    sense definition="To contend; to struggle." {
     }
-
   }
-
-  phrase key="Pled" {
-    definition "To argue in support of a claim, or in defense against the claim of another; to urge reasons for or against a thing; to attempt to persuade one by argument or supplication; to speak by way of persuasion; as, to plead for the life of a criminal; to plead with a judge or with a father. O that one might plead for a man with God, as a man pleadeth for his neighbor! --Job xvi. 21"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To discuss, defend, and attempt to maintain by arguments or reasons presented to a tribunal or person having uthority to determine; to argue at the bar; as, to plead a cause before a court or jury." {
+      
+      example sentence="Every man should plead his own matter." {
+        citation source="Sir T. More."
+      }
+    }
+    
+    sense definition="To allege or cite in a legal plea or defense, or for repelling a demand in law; to answer to an indictment; as, to plead usury; to plead statute of limitations; to plead not guilty." {
+    }
+    
+    sense definition="To allege or adduce in proof, support, or vendication; to offer in excuse; as, the law of nations may be pleaded in favor of the rights of ambassadors." {
+      
+      example sentence="I will neither plead my age nor sickness, in excuse of faults." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Pled" {
-    definition "To argue in support of a claim, or in defense against the claim of another; to urge reasons for or against a thing; to attempt to persuade one by argument or supplication; to speak by way of persuasion; as, to plead for the life of a criminal; to plead with a judge or with a father. O that one might plead for a man with God, as a man pleadeth for his neighbor! --Job xvi. 21"
-  }
-
 }

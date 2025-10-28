@@ -1,29 +1,105 @@
 dictionary-entry headword="Object" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ob*ject\"" region="General American"
-
-  etymology "imp. & p. p. {Objected}; p. pr. & vb. n. {Objecting}."
-
-  part-of-speech pos="noun" {
-    sense definition="To set before or against; to bring into opposition; to oppose. [Obs.] Of less account some knight thereto object, Whose loss so great and harmful can not prove. --Fairfax. Some strong impediment or other objecting itself. --Hooker. Pallas to their eyes The mist objected, and condensed the skies. --Pope" {
+  
+  etymology "[L. objectus, p. p. of objicere, obicere, to throw or put before, to oppose; ob (see Ob-) + jacere to throw: cf. objecter. See Jet a shooting forth.]"
+  pronunciation respelling="(ŏb-jĕkt′)" language="en" script="Latn"
+  pronunciation respelling="(ŏb′jĕkt)" language="en" script="Latn"
+  pronunciation respelling="Ob-ject′ " language="en" script="Latn"
+  pronunciation respelling="Ob-ject′" language="en" script="Latn"
+  pronunciation respelling="Ob′ject " language="en" script="Latn"
+  pronunciation respelling="Ob-ject′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To set before or against; to bring into opposition; to oppose." {
+      
+      example sentence="""
+Of less account some knight thereto object,
+ Whose loss so great and harmful can not prove.
+""" {
+        citation source="Fairfax."
+      }
+      
+      example sentence="Some strong impediment or other objecting itself." {
+        citation source="Hooker."
+      }
+      
+      example sentence="""
+Pallas to their eyes
+ The mist objected, and condensed the skies.
+""" {
+        citation source="Pope."
+      }
     }
-
-    sense definition="That which is put, or which may be regarded as put, in the way of some of the senses; something visible or tangible; as, he observed an object in the distance; all the objects in sight; he touched a strange object in the dark" {
+    
+    sense definition="To offer in opposition as a criminal charge or by way of accusation or reproach; to adduce as an objection or adverse reason." {
+      
+      example sentence="He gave to him to object his heinous crime." {
+        citation source="Spencer."
+      }
+      
+      example sentence="Others object the poverty of the nation." {
+        citation source="Addison."
+      }
+      
+      example sentence="The book . . . giveth liberty to object any crime against such as are to be ordered." {
+        citation source="Whitgift."
+      }
     }
-
-    sense definition="That by which the mind, or any of its activities, is directed; that on which the purpose are fixed as the end of action or effort; that which is sought for; end; aim; motive; final cause. Object \\Ob*ject\"\\, a. [L. objectus, p. p.] Opposed; presented in opposition; also, exposed. [Obs.]" {
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make opposition in words or argument; to express one’s displeasure; – usually followed by to; as, she objected to his vulgar language." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="That which is put, or which may be regarded as put, in the way of some of the senses; something visible or tangible and persists for an appreciable time; as, he observed an object in the distance; all the objects in sight; he touched a strange object in the dark." {
+    }
+    
+    sense definition="Anything which is set, or which may be regarded as set, before the mind so as to be apprehended or known; that of which the mind by any of its activities takes cognizance, whether a thing external in space or a conception formed by the mind itself; as, an object of knowledge, wonder, fear, thought, study, etc." {
+      
+      example sentence="Object is a term for that about which the knowing subject is conversant; what the schoolmen have styled the “materia circa quam.”" {
+        citation source="Sir. W. Hamilton."
+      }
+      
+      example sentence="The object of their bitterest hatred." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="That toward which the mind, or any of its activities, is directed; that on which the purpose are fixed as the end of action or effort; that which is sought for; goal; end; aim; motive; final cause." {
+      
+      example sentence="Object, beside its proper signification, came to be abusively applied to denote motive, end, final cause . . . . This innovation was probably borrowed from the French." {
+        citation source="Sir. W. Hamilton."
+      }
+      
+      example sentence="Let our object be, our country, our whole country, and nothing but our country." {
+        citation source="D. Webster."
+      }
+    }
+    
+    sense definition="Sight; show; appearance; aspect." {
+      
+      example sentence="""
+He, advancing close
+ Up to the lake, past all the rest, arose
+ In glorious object.
+""" {
+        citation source="Chapman."
+      }
+    }
+    
+    sense definition="A word, phrase, or clause toward which an action is directed, or is considered to be directed; as, the object of a transitive verb." {
+      
+      label type="domain" value="Leveling"
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="To offer in opposition as a criminal charge or by way of accusation or reproach; to adduce as an objection or adverse reason. He gave to him to object his heinous crime. --Spencer. Others object the poverty of the nation. --Addison. The book . . . giveth liberty to object any crime against such as are to be ordered. --Whitgift. Object \\Ob*ject\"\\, v. i. To make opposition in words or argument; -- usually followed by to. --Sir. T. More. Object \\Ob\"ject\\, n. [L. objectus. See , v. t.]" {
-      cross-reference type="related term" target="Object"
+    
+    sense definition="Opposed; presented in opposition; also, exposed." {
     }
-
-    sense definition="That which is set, or which may be regarded as set, before the mind so as to be apprehended or known; that of which the mind by any of its activities takes cognizance, whether a thing external in space or a conception formed by the mind itself; as, an object of knowledge, wonder, fear, thought, study, etc. Object is a term for that about which the knowing subject is conversant; what the schoolmen have styled the --Sir. W. Hamilton. The object of their bitterest hatred. --Macaulay" {
-      example "materia circa quam."
-    }
-
   }
-
 }

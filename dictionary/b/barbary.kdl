@@ -1,16 +1,19 @@
 dictionary-entry headword="Barbary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Bar\"ba*ry" region="General American"
-
-  etymology "Fr. Ar. Barbar the people of Barbary."
-
+  
+  etymology "[Fr. Ar. Barbar the people of Barbary.]"
+  pronunciation respelling="Bar′ba-ry" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Barbary , n. The countries on the north coast of Africa from Egypt to the Atlantic. Hence: A Barbary horse; a barb. [Obs.] Also, a kind of pigeon" {
+    
+    sense definition="The countries on the north coast of Africa from Egypt to the Atlantic." {
     }
-
+    
+    sense definition="A Barbary horse; a barb." {
+    }
+    
+    sense definition="a kind of pigeon." {
+      
+      label type="domain" value="Zool."
+    }
   }
-
-  phrase key="Barbary ape" {
-    definition "an ape () of north Africa and Gibraltar Rock, being the only monkey inhabiting Europe. It is very commonly trained by showmen"
-  }
-
 }

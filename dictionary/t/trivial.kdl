@@ -1,28 +1,37 @@
 dictionary-entry headword="Trivial" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Triv\"i*al" region="General American"
-
-  etymology "L. trivialis, properly, that is in, or belongs to, the crossroads or public streets; hence, that may be found everywhere, common, fr. trivium a place where three roads meet, a crossroad, the public street; tri- (see {Tri-}) + via a way: cf. F. trivial. See {Voyage}."
-
-  part-of-speech pos="noun" {
-    sense definition="Found anywhere; common. [Obs.]" {
-    }
-
-    sense definition="Of or pertaining to the trivium" {
-    }
-
-  }
-
+  
+  etymology "[L. trivialis, properly, that is in, or belongs to, the crossroads or public streets; hence, that may be found everywhere, common, fr. trivium a place where three roads meet, a crossroad, the public street; tri- (see Tri-) + via a way: cf. F. trivial. See Voyage.]"
+  pronunciation respelling="Triv′i-al" language="en" script="Latn"
+  pronunciation respelling="Triv′i-al" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Ordinary; commonplace; trifling; vulgar. As a scholar, meantime, he was trivial, and incapable of labor. --De Quincey" {
+    
+    sense definition="Found anywhere; common." {
     }
-
-    sense definition="Of little worth or importance; inconsiderable; trifling; petty; paltry; as, a trivial subject or affair. The trivial round, the common task. --Keble" {
+    
+    sense definition="Ordinary; commonplace; trifling; vulgar." {
+      
+      example sentence="As a scholar, meantime, he was trivial, and incapable of labor." {
+        citation source="De Quincey."
+      }
     }
-
+    
+    sense definition="Of little worth or importance; inconsiderable; trifling; petty; paltry; as, a trivial subject or affair." {
+      
+      example sentence="The trivial round, the common task." {
+        citation source="Keble."
+      }
+    }
+    
+    sense definition="Of or pertaining to the trivium." {
+      
+      label type="domain" value="Nat. Hist."
+    }
   }
-
-  phrase key="Trivial name" {
-    definition "the specific name. Trivial \\Triv\"i*al\\, n. One of the three liberal arts forming the trivium. --Skelton. Wood"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One of the three liberal arts forming the trivium." {
+    }
   }
-
 }

@@ -1,46 +1,76 @@
 dictionary-entry headword="Absolute" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ab\"so*lute" region="General American"
-
-  etymology "L. absolutus, p. p. of absolvere: cf. F. absolu. See {Absolve}."
-
+  
+  etymology "[L. absolutus, p. p. of absolvere: cf. F. absolu. See Absolve.]"
+  pronunciation respelling="Ab′so-lute" language="en" script="Latn"
+  pronunciation respelling="Ab′so-lute" language="en" script="Latn"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Loosed from any limitation or condition; uncontrolled; unrestricted; unconditional; as, absolute authority, monarchy, sovereignty, an absolute promise or command; absolute power; an absolute monarch." {
+    }
+    
+    sense definition="Complete in itself; perfect; consummate; faultless; as, absolute perfection; absolute beauty." {
+      
+      example sentence="""
+So absolute she seems,
+ And in herself complete.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="Viewed apart from modifying influences or without comparison with other objects; actual; real; – opposed to relative and comparative; as, absolute motion; absolute time or space." {
+    }
+    
+    sense definition="Loosed from, or unconnected by, dependence on any other being; self-existent; self-sufficing." {
+    }
+    
+    sense definition="Capable of being thought or conceived by itself alone; unconditioned; non-relative." {
+      
+      example sentence="To Cusa we can indeed articulately trace, word and thing, the recent philosophy of the absolute." {
+        citation source="Sir W. Hamilton."
+      }
+    }
+    
+    sense definition="Positive; clear; certain; not doubtful." {
+      
+      example sentence="I am absolute ’t was very Cloten." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Authoritative; peremptory." {
+      
+      example sentence="""
+The peddler stopped, and tapped her on the head,
+ With absolute forefinger, brown and ringed.
+""" {
+        citation source="Mrs. Browning."
+      }
+    }
+    
+    sense definition="Pure; unmixed; as, absolute alcohol." {
+    }
+    
+    sense definition="Not immediately dependent on the other parts of the sentence in government; as, the case absolute. See Ablative absolute, under Ablative." {
+      
+      label type="domain" value="Geom."
+      
+      label type="domain" value="Astron."
+      
+      label type="domain" value="Physics"
+      
+      label type="domain" value="Alg."
+      
+      label type="domain" value="Physics"
+      
+      label type="domain" value="Physics"
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="Loosed from any limitation or condition; uncontrolled; unrestricted; unconditional; as, absolute authority, monarchy, sovereignty, an absolute promise or command; absolute power; an absolute monarch" {
+    
+    sense definition="In a plane, the two imaginary circular points at infinity; in space of three dimensions, the imaginary circle at infinity." {
     }
-
-    sense definition="Complete in itself; perfect; consummate; faultless; as, absolute perfection; absolute beauty. So absolute she seems, And in herself complete. --Milton" {
-    }
-
-    sense definition="Viewed apart from modifying influences or without comparison with other objects; actual; real; -- opposed to" {
-    }
-
   }
-
-  phrase key="relative" {
-    definition "Loosed from, or unconnected by, dependence on any other being; self-existent; self-sufficing. Note: In this sense God is called the Absolute by the Theist. The term is also applied by the Pantheist to the universe, or the total of all existence, as only capable of relations in its parts to each other and to the whole, and as dependent for its existence and its phenomena on its mutually depending forces and their laws"
-  }
-
-  phrase key="Ablative absolute" {
-    definition "under"
-  }
-
-  phrase key="Absolute curvature" {
-    definition "that curvature of a curve of double curvature, which is measured in the osculating plane of the curve"
-  }
-
-  phrase key="Absolute equation" {
-    definition "the sum of the optic and eccentric equations"
-  }
-
-  phrase key="Absolute space" {
-    definition "space considered without relation to material limits or objects"
-  }
-
-  phrase key="Absolute terms" {
-    definition "such as are known, or which do not contain the unknown quantity. --Davies & Peck"
-  }
-
-  phrase key="Absolute temperature" {
-    definition "the temperature as measured on a scale determined by certain general thermo-dynamic principles, and reckoned from the absolute zero"
-  }
-
 }

@@ -1,29 +1,36 @@
 dictionary-entry headword="Anon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="A*non\"" region="General American"
-
-  etymology "OE. anoon, anon, anan, lit., in one (moment), fr. AS. on in + [=a"
-
-  part-of-speech pos="noun" {
-    sense definition="Straightway; at once. [Obs.] The same is he that heareth the word, and anon with joy receiveth it. --Matt. xiii" {
+  
+  etymology "[OE. anoon, anon, anan, lit., in one (moment), fr. AS. on in + ān one. See On and One.]"
+  pronunciation respelling="A-non′" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Straightway; at once." {
+      
+      example sentence="The same is he that heareth the word, and anon with joy receiveth it." {
+        citation source="Matt. xiii. 20."
+      }
     }
-
-    sense definition="At another time; then; again. Sometimes he trots, . . . anon he rears upright. --Shak" {
+    
+    sense definition="Soon; in a little while." {
+      
+      example sentence="As it shall better appear anon." {
+        citation source="Stow."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="2. Soon; in a little while. As it shall better appear anon. --Stow" {
+    
+    sense definition="At another time; then; again." {
+      
+      example sentence="Sometimes he trots, . . . anon he rears upright." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+A pouncet box, which ever and anon
+ He gave his nose.
+""" {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Anon right" {
-    definition "at once; right off. --Chaucer"
-  }
-
-  phrase key="Ever and anon" {
-    definition "now and then; frequently; often. A pouncet box, which ever and anon He gave his nose. --Shak"
-  }
-
 }

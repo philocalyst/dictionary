@@ -1,19 +1,49 @@
 dictionary-entry headword="Hearken" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Heark\"en" region="General American"
-
-  etymology "Archaic"
-
-  part-of-speech pos="noun" {
-    sense definition="To hear by listening. [She] hearkened now and then Some little whispering and soft groaning sound. --Spenser" {
+  
+  etymology "[OE. hercnen, hercnien, AS. hercnian, heorcnian, fr. hiéran, hȳran, to hear; akin to OD. harcken, horcken, LG. harken, horken, G. horchen. See Hear, and cf. Hark.]"
+  pronunciation respelling="(härk′’n)" language="en" script="Latn"
+  pronunciation respelling="(-’nd)" language="en" script="Latn"
+  pronunciation respelling="Heark′en " language="en" script="Latn"
+  pronunciation respelling="Heark′en" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To listen; to lend the ear; to attend to what is uttered; to give heed; to hear, in order to obey or comply." {
+      
+      example sentence="The Furies hearken, and their snakes uncurl." {
+        citation source="Dryden."
+      }
+      
+      example sentence="Hearken, O Israel, unto the statutes and unto the judgments, which I teach you." {
+        citation source="Deut. iv. 1."
+      }
     }
-
-    sense definition="To give heed to; to hear attentively. [Archaic] The King of Naples . . . hearkens my brother's suit. --Shak" {
+    
+    sense definition="To inquire; to seek information." {
     }
-
   }
-
-  phrase key="To hearken out" {
-    definition "To listen; to lend the ear; to attend to what is uttered; to give heed; to hear, in order to obey or comply. The Furies hearken, and their snakes uncurl. --Dryden. Hearken, O Israel, unto the statutes and unto the judgments, which I teach you. --Deut. iv. 1"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To hear by listening." {
+      
+      example sentence="""
+[She] hearkened now and then
+ Some little whispering and soft groaning sound.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="To give heed to; to hear attentively." {
+      
+      example sentence="The King of Naples . . . hearkens my brother’s suit." {
+        citation source="Shak."
+      }
+      
+      example sentence="If you find none, you must hearken out a vein and buy." {
+        citation source="B. Johnson."
+      }
+    }
   }
-
 }

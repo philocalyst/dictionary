@@ -1,17 +1,21 @@
-dictionary-entry headword="Paradox" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Par`a*dox" region="General American"
-
-  etymology "F. paradoxe, L. paradoxum, fr. Gr. ?; ? beside, beyond, contrary to + ? to think, suppose, imagine. See {Para-}, and {Dogma}."
-
+dictionary-entry headword="paradox" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. paradoxe, L. paradoxum, fr. Gr. παράδοξον; παρά beside, beyond, contrary to + δοκεῖν to think, suppose, imagine. See Para-, and Dogma.]"
+  pronunciation respelling="(păr′ȧ-dŏks)" language="en" script="Latn"
+  pronunciation respelling="(păr′ȧ-dŏks-ĕz)" language="en" script="Latn"
+  pronunciation respelling="par′a-dox " language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Paradox , n.; pl. . A tenet or proposition contrary to received opinion; an assertion or sentiment seemingly contradictory, or opposed to common sense; that which in appearance or terms is absurd, but yet may be true in fact. A gloss there is to color that paradox, and make it appear in show not to be altogether unreasonable. --Hooker. This was sometime a paradox, but now the time gives it proof. --Shak" {
-      cross-reference type="related term" target="Paradoxes"
+    
+    sense definition="A tenet or proposition contrary to received opinion; an assertion or sentiment seemingly contradictory, or opposed to common sense; that which in appearance or terms is absurd, but yet may be true in fact." {
+      
+      example sentence="A gloss there is to color that paradox, and make it appear in show not to be altogether unreasonable." {
+        citation source="Hooker."
+      }
+      
+      example sentence="This was sometime a paradox, but now the time gives it proof." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="Hydrostatic paradox" {
-    definition "See under"
-  }
-
 }

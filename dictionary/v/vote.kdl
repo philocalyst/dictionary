@@ -1,21 +1,62 @@
 dictionary-entry headword="Vote" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Vote , v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Voted"
+  
+  etymology "[L. votum a vow, wish, will, fr. vovere, votum, to vow: cf. F. vote. See Vow.]"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An ardent wish or desire; a vow; a prayer." {
     }
-
+    
+    sense definition="A wish, choice, or opinion, of a person or a body of persons, expressed in some received and authorized way; the expression of a wish, desire, will, preference, or choice, in regard to any measure proposed, in which the person voting has an interest in common with others, either in electing a person to office, or in passing laws, rules, regulations, etc.; suffrage." {
+    }
+    
+    sense definition="That by means of which will or preference is expressed in elections, or in deciding propositions; voice; a ballot; a ticket; as, a written vote." {
+      
+      example sentence="""
+The freeman casting with unpurchased hand
+ The vote that shakes the turrets of the land.
+""" {
+        citation source="Holmes."
+      }
+    }
+    
+    sense definition="Expression of judgment or will by a majority; legal decision by some expression of the minds of a number; as, the vote was unanimous; a vote of confidence." {
+    }
+    
+    sense definition="Votes, collectively; as, the Tory vote; the labor vote." {
+    }
   }
-
-  phrase key="Voting" {
-    definition "An ardent wish or desire; a vow; a prayer. [Obs.] --Massinger"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To express or signify the mind, will, or preference, either viva voce, or by ballot, or by other authorized means, as in electing persons to office, in passing laws, regulations, etc., or in deciding on any proposition in which one has an interest with others." {
+      
+      example sentence="The vote for a duelist is to assist in the prostration of justice, and, indirectly, to encourage the crime." {
+        citation source="L. Beecher."
+      }
+      
+      example sentence="To vote on large principles, to vote honestly, requires a great amount of information." {
+        citation source="F. W. Robertson."
+      }
+    }
   }
-
-  phrase key="Casting vote" {
-    definition "etc. See under"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To choose by suffrage; to elect; as, to vote a candidate into office." {
+    }
+    
+    sense definition="To enact, establish, grant, determine, etc., by a formal vote; as, the legislature voted the resolution." {
+      
+      example sentence="Parliament voted them one hundred thousand pounds." {
+        citation source="Swift."
+      }
+    }
+    
+    sense definition="To declare by general opinion or common consent, as if by a vote; as, he was voted a bore." {
+    }
+    
+    sense definition="To condemn; to devote; to doom." {
+    }
   }
-
-  phrase key="Cumulative" {
-    definition "To choose by suffrage; to elec?; as, to vote a candidate into office"
-  }
-
 }

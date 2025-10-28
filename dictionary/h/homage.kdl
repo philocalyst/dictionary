@@ -1,19 +1,50 @@
 dictionary-entry headword="Homage" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hom\"age" region="General American"
-
+  
+  etymology "[OF. homage, homenage, F. hommage, LL. hominaticum, homenaticum, from L. homo a man, LL. also, a client, servant, vassal; akin to L. humus earth, Gr.� on the ground, and E. groom in bridegroom. Cf. Bridegroom, Human.]"
+  pronunciation respelling="Hom′age" language="en" script="Latn"
+  pronunciation respelling="Hom′age" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Homage , n. [OF. homage, homenage, F. hommage, LL. hominaticum, homenaticum, from L. homo a man, LL. also, a client, servant, vassal; akin to L. humus earth, Gr.? on the ground, and E. groom in bridegroom. Cf" {
-      cross-reference type="related term" target="Bridegroom"
+    
+    sense definition="A symbolical acknowledgment made by a feudal tenant to, and in the presence of, his lord, on receiving investiture of fee, or coming to it by succession, that he was his man, or vassal; profession of fealty to a sovereign." {
     }
-
+    
+    sense definition="Respect or reverential regard; deference; especially, respect paid by external action; obeisance." {
+      
+      example sentence="All things in heaven and earth do her [Law] homage." {
+        citation source="Hooker."
+      }
+      
+      example sentence="I sought no homage from the race that write." {
+        citation source="Pope."
+      }
+    }
+    
+    sense definition="Reverence directed to the Supreme Being; reverential worship; devout affection." {
+      
+      example sentence="""
+Go, go with homage yon proud victors meet !
+ Go, lie like dogs beneath your masters’ feet !
+""" {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+Man, disobeying,
+ Disloyal, breaks his fealty, and sins
+ Against the high supremacy of heaven.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  phrase key="Human" {
-    definition "A symbolical acknowledgment made by a feudal tenant to, and in the presence of, his lord, on receiving investiture of fee, or coming to it by succession, that he was his man, or vassal; profession of fealty to a sovereign"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To pay reverence to by external action." {
+    }
+    
+    sense definition="To cause to pay homage." {
+    }
   }
-
-  phrase key="Homaging" {
-    definition "To pay reverence to by external action. [R.]"
-  }
-
 }

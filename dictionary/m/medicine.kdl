@@ -1,51 +1,47 @@
 dictionary-entry headword="Medicine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Med\"i*cine" region="General American"
-
-  etymology "Slang"
-
-  part-of-speech pos="adjective" {
-    sense definition="Among the North American Indians, any object supposed to give control over natural or magical forces, to act as a protective charm, or to cause healing; also, magical power itself; the potency which a charm, token, or rite is supposed to exert. The North American Indian boy usually took as his medicine the first animal of which he dreamed during the long and solitary fast that he observed at puberty. --F. H. Giddings. (b) Hence, a similar object or agency among other savages" {
-    }
-
-    sense definition="Any substance administered in the treatment of disease; a remedial agent; a remedy; physic. By medicine, life may be prolonged. --Shak" {
-    }
-
-    sense definition="A philter or love potion. [Obs.] --Shak" {
-    }
-
-    sense definition="[F. m['e]decin.] A physician. [Obs.] --Shak" {
-    }
-
-  }
-
+  
+  etymology "[L. medicina (sc. ars), fr. medicinus medical, fr. medicus: cf. F. médecine. See Medical.]"
+  pronunciation respelling="Med′i-cine" language="en" script="Latn"
+  pronunciation respelling="Med′i-cine" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Short for" {
-      cross-reference type="related term" target="Medicine man"
+    
+    sense definition="The science which relates to the prevention, cure, or alleviation of disease." {
     }
-
-    sense definition="The science which relates to the prevention, cure, or alleviation of disease" {
+    
+    sense definition="Any substance administered in the treatment of disease; a remedial agent; a medication; a drug; a pharmaceutical; a medicament; a remedy; physic." {
+      
+      example sentence="By medicine, life may be prolonged." {
+        citation source="Shak."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="Intoxicating liquor; drink. Medicine \\Med\"i*cine\\, v. t. To give medicine to; to affect as a medicine does; to remedy; to cure. --Shak. Medicine \\Med\"i*cine\\, n. [L. medicina (sc. ars), fr. medicinus medical, fr. medicus: cf. F. m['e]decine. See .]" {
-      example "Medicine thee to that sweet sleep."
-      cross-reference type="related term" target="Medical"
+    
+    sense definition="A philter or love potion." {
     }
-
+    
+    sense definition="A physician." {
+    }
+    
+    sense definition="Among the North American Indians, any object supposed to give control over natural or magical forces, to act as a protective charm, or to cause healing; also, magical power itself; the potency which a charm, token, or rite is supposed to exert." {
+      
+      example sentence="The North American Indian boy usually took as his medicine the first animal of which he dreamed during the long and solitary fast that he observed at puberty." {
+        citation source="F. H. Giddings."
+      }
+    }
+    
+    sense definition="Hence, a similar object or agency among other savages." {
+    }
+    
+    sense definition="Short for Medicine man." {
+    }
+    
+    sense definition="Intoxicating liquor; drink." {
+    }
   }
-
-  phrase key="Medicine bag" {
-    definition "a charm; -- so called among the North American Indians, or in works relating to them"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To give medicine to; to affect as a medicine does; to remedy; to cure." {
+    }
   }
-
-  phrase key="Medicine man" {
-    definition "(among the North American Indians), a person who professes to cure sickness, drive away evil spirits, and regulate the weather by the arts of magic"
-  }
-
-  phrase key="Medicine seal" {
-    definition "a small gem or paste engraved with reversed characters, to serve as a seal. Such seals were used by Roman physicians to stamp the names of their medicines"
-  }
-
 }

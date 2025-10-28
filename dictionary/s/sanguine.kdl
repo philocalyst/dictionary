@@ -1,38 +1,55 @@
 dictionary-entry headword="Sanguine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="San\"guine" region="General American"
-
-  etymology "F. sanguin, L. sanguineus, fr. sanguis blood. Cf. {Sanguineous}."
-
-  part-of-speech pos="noun" {
-    sense definition="Having the color of blood; red. Of his complexion he was sanguine. --Chaucer. Like to that sanguine flower inscribed with woe. --Milton" {
-    }
-
-    sense definition="Anticipating the best; not desponding; confident; full of hope; as, sanguine of success. Syn: Warm; ardent; lively; confident; hopeful. Sanguine \\San\"guine\\, n" {
-    }
-
-    sense definition="Blood color; red. --Spenser" {
-    }
-
-    sense definition="Bloodstone" {
-      label type="domain" value="Min"
-    }
-
-    sense definition="Red crayon. See the Note under , 1" {
-      cross-reference type="related term" target="Crayon"
-    }
-
-  }
-
+  
+  etymology "[F. sanguin, L. sanguineus, fr. sanguis blood. Cf. Sanguineous.]"
+  pronunciation respelling="San′guine" language="en" script="Latn"
+  pronunciation respelling="San′guine" language="en" script="Latn"
+  pronunciation respelling="San′guine" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Characterized by abundance and active circulation of blood; as, a sanguine bodily temperament" {
+    
+    sense definition="Having the color of blood; red." {
+      
+      example sentence="Of his complexion he was sanguine." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Like to that sanguine flower inscribed with woe." {
+        citation source="Milton."
+      }
     }
-
-    sense definition="Warm; ardent; as, a sanguine temper" {
+    
+    sense definition="Characterized by abundance and active circulation of blood; as, a sanguine bodily temperament." {
     }
-
-    sense definition="Anything of a blood-red color, as cloth. [Obs.] In sanguine and in pes he clad was all. --Chaucer" {
+    
+    sense definition="Warm; ardent; as, a sanguine temper." {
     }
-
+    
+    sense definition="Anticipating the best; cheerfully optimistic; not desponding; confident; full of hope; as, sanguine of success; a sanguine disposition." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Blood color; red." {
+    }
+    
+    sense definition="Anything of a blood-red color, as cloth." {
+      
+      example sentence="In sanguine and in pes he clad was all." {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="Bloodstone." {
+    }
+    
+    sense definition="Red crayon. See the Note under Crayon, 1." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To stain with blood; to impart the color of blood to; to ensanguine." {
+    }
+  }
 }

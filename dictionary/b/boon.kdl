@@ -1,27 +1,51 @@
 dictionary-entry headword="Boon" language="en" script="Latn" is-multiword-expression=false {
-  etymology "F. bon. See {Boon}, n."
-
+  
+  etymology "[OE. bone, boin, a petition, fr. Icel. bōn; akin to Sw. & Dan. bän, AS. bēn, and perh. to E. ban; but influenced by F. bon good, fr. L. bonus. √86. See 2d Ban, Bounty.]"
+  pronunciation respelling="(boo͞n)" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Good; prosperous; as, boon voyage. [Obs.]" {
+    
+    sense definition="A prayer or petition." {
+      
+      example sentence="For which to God he made so many an idle boon." {
+        citation source="Spenser."
+      }
     }
-
-    sense definition="Kind; bountiful; benign. Which . . . Nature boon Poured forth profuse on hill, and dale, and plain. --Milton" {
+    
+    sense definition="That which is asked or granted as a benefit or favor; a gift; a benefaction; a grant; a present." {
+      
+      example sentence="Every good gift and every perfect boon is from above." {
+        citation source="James i. 17 (Rev. Ver. )."
+      }
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="Gay; merry; jovial; convivial. A boon companion, loving his bottle. --Arbuthnot. Boon \\Boon\\, n. [Scot. boon, bune, been, Gael. & Ir. bunach coarse tow, fr. bun root, stubble.] The woody portion flax, which is separated from the fiber as refuse matter by retting, braking, and scutching. Boon \\Boon\\ (b[=oo]n), n. [OE. bone, boin, a petition, fr. Icel. b[=o]n; akin to Sw. & Dan. b[aum]n, AS. b[=e]n, and perh. to E. ban; but influenced by F. bon good, fr. L. bonus. [root]86. See 2d , .]" {
-      cross-reference type="related term" target="Ban"
-      cross-reference type="related term" target="Bounty"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Good; prosperous; as, boon voyage." {
     }
-
-    sense definition="A prayer or petition. [Obs.] For which to God he made so many an idle boon. --Spenser" {
+    
+    sense definition="Kind; bountiful; benign." {
+      
+      example sentence="""
+Which . . . Nature boon
+ Poured forth profuse on hill, and dale, and plain.
+""" {
+        citation source="Milton."
+      }
     }
-
-    sense definition="That which is asked or granted as a benefit or favor; a gift; a benefaction; a grant; a present. Every good gift and every perfect boon is from above. --James i. 17 (Rev. Ver. )" {
+    
+    sense definition="Gay; merry; jovial; convivial." {
+      
+      example sentence="A boon companion, loving his bottle." {
+        citation source="Arbuthnot."
+      }
     }
-
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The woody portion flax, which is separated from the fiber as refuse matter by retting, braking, and scutching." {
+    }
+  }
 }

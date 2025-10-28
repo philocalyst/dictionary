@@ -1,24 +1,26 @@
 dictionary-entry headword="Bib" language="en" script="Latn" is-multiword-expression=false {
-  etymology "From {Bib}, v., because the bib receives the drink that the child slavers from the mouth."
-
-  part-of-speech pos="adjective" {
-    sense definition="A small piece of cloth worn by children over the breast, to protect the clothes" {
-    }
-
-    sense definition="A bibcock. Bib \\Bib\\, Bibbe \\Bibbe\\, v. t. [L. bibere. See , and cf. .] To drink; to tipple. [Obs.] This miller hath . . . bibbed ale. --Chaucer. Bib \\Bib\\, v. i. To drink; to sip; to tipple. He was constantly bibbing. --Locke" {
-      cross-reference type="related term" target="Beverage"
-      cross-reference type="related term" target="Imbibe"
-    }
-
-  }
-
+  
+  etymology "[From Bib, v., because the bib receives the drink that the child slavers from the mouth.]"
+  
   part-of-speech pos="noun" {
-    sense definition="(Zo[\"o]l.) An arctic fish (), allied to the cod; -- called also and" {
-      cross-reference type="related term" target="Gadus luscus"
-      cross-reference type="related term" target="pout"
-      cross-reference type="related term" target="whiting pout"
+    
+    sense definition="A small piece of cloth worn by children over the breast, to protect the clothes." {
     }
-
+    
+    sense definition="An arctic fish (Gadus luscus), allied to the cod; – called also pout and whiting pout." {
+    }
+    
+    sense definition="A bibcock." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To drink; to sip; to tipple." {
+      
+      example sentence="He was constantly bibbing." {
+        citation source="Locke."
+      }
+    }
+  }
 }

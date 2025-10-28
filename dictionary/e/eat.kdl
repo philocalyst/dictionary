@@ -1,95 +1,67 @@
 dictionary-entry headword="Eat" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="To chew and swallow as food; to devour; -- said especially of food not liquid; as, to eat bread. --Dan. iv. 25. They . . . ate the sacrifices of the dead. --Ps. cvi. 28. The lean . . . did eat up the first seven fat kine. --Gen. xli" {
-      example "To eat grass as oxen."
+  
+  etymology "[OE. eten, AS. etan; akin to OS. etan, OFries. eta, D. eten, OHG. ezzan, G. essen, Icel. eta, Sw. äta, Dan. æde, Goth. itan, Ir. & Gael. ith, W. ysu, L. edere, Gr. ἔδειν, Skr. ad. √6. Cf. Etch, Fret to rub, Edible.]"
+  pronunciation respelling="(ēt)" language="en" script="Latn"
+  pronunciation respelling="(āt; 277)" language="en" script="Latn"
+  pronunciation respelling="(ĕt)" language="en" script="Latn"
+  pronunciation respelling="(ēt′’n)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect" {
+    
+    sense definition="To chew and swallow as food; to devour; – said especially of food not liquid; as, to eat bread." {
+      
+      example sentence="They . . . ate the sacrifices of the dead." {
+        citation source="Ps. cvi. 28."
+      }
+      
+      example sentence="The lean . . . did eat up the first seven fat kine." {
+        citation source="Gen. xli. 20."
+      }
+      
+      example sentence="The lion had not eaten the carcass." {
+        citation source="1 Kings xiii. 28."
+      }
+      
+      example sentence="""
+With stories told of many a feat,
+ How fairy Mab the junkets eat.
+""" {
+        citation source="Milton."
+      }
+      
+      example sentence="""
+The island princes overbold
+ Have eat our substance.
+""" {
+        citation source="Tennyson."
+      }
+      
+      example sentence="His wretched estate is eaten up with mortgages." {
+        citation source="Thackeray."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The lion had not eaten the carcass. --1 Kings xiii. 28. With stories told of many a feat, How fairy Mab the junkets eat. --Milton. The island princes overbold Have eat our substance. --Tennyson. His wretched estate is eaten up with mortgages. --Thackeray" {
+    
+    sense definition="To corrode, as metal, by rust; to consume the flesh, as a cancer; to waste or wear away; to destroy gradually; to cause to disappear." {
+      
+      label type="domain" value="Naut."
     }
-
-    sense definition="To corrode, as metal, by rust; to consume the flesh, as a cancer; to waste or wear away; to destroy gradually; to cause to disappear" {
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To take food; to feed; especially, to take solid, in distinction from liquid, food; to board." {
+      
+      example sentence="He did eat continually at the king's table." {
+        citation source="2 Sam. ix. 13."
+      }
     }
-
+    
+    sense definition="To taste or relish; as, it eats like tender beef." {
+    }
+    
+    sense definition="To make one's way slowly." {
+      
+      label type="domain" value="Naut."
+    }
   }
-
-  phrase key="To eat humble pie" {
-    definition "See under"
-  }
-
-  phrase key="To eat of" {
-    definition "(partitive use). --Keble"
-    example "Eat of the bread that can not waste."
-  }
-
-  phrase key="To eat one's words" {
-    definition "to retract what one has said. (See the Citation under .)"
-  }
-
-  phrase key="To eat out" {
-    definition "to consume completely. --Tillotson"
-    example "Eat out the heart and comfort of it."
-  }
-
-  phrase key="To eat the wind out of a vessel" {
-    definition "To chew and swallow as food; to devour; -- said especially of food not liquid; as, to eat bread. --Dan. iv. 25. They . . . ate the sacrifices of the dead. --Ps. cvi. 28. The lean . . . did eat up the first seven fat kine. --Gen. xli"
-    example "To eat grass as oxen."
-  }
-
-  phrase key="To eat humble pie" {
-    definition "See under"
-  }
-
-  phrase key="To eat of" {
-    definition "(partitive use). --Keble"
-    example "Eat of the bread that can not waste."
-  }
-
-  phrase key="To eat one's words" {
-    definition "to retract what one has said. (See the Citation under .)"
-  }
-
-  phrase key="To eat out" {
-    definition "to consume completely. --Tillotson"
-    example "Eat out the heart and comfort of it."
-  }
-
-  phrase key="To eat the wind out of a vessel" {
-    definition "To chew and swallow as food; to devour; -- said especially of food not liquid; as, to eat bread. --Dan. iv. 25. They . . . ate the sacrifices of the dead. --Ps. cvi. 28. The lean . . . did eat up the first seven fat kine. --Gen. xli"
-    example "To eat grass as oxen."
-  }
-
-  phrase key="To eat humble pie" {
-    definition "See under"
-  }
-
-  phrase key="To eat of" {
-    definition "(partitive use). --Keble"
-    example "Eat of the bread that can not waste."
-  }
-
-  phrase key="To eat one's words" {
-    definition "to retract what one has said. (See the Citation under .)"
-  }
-
-  phrase key="To eat out" {
-    definition "to consume completely. --Tillotson"
-    example "Eat out the heart and comfort of it."
-  }
-
-  phrase key="To eat the wind out of a vessel" {
-    definition "To take food; to feed; especially, to take solid, in distinction from liquid, food; to board. He did eat continually at the king's table. --2 Sam. ix. 13"
-  }
-
-  phrase key="To eat" {
-    definition "or , to make way by corrosion; to gnaw; to consume. --Byron"
-    example "A sword laid by, which eats into itself."
-  }
-
-  phrase key="To eat to windward" {
-    definition "to keep the course when closehauled with but little steering; -- said of a vessel"
-  }
-
 }

@@ -1,40 +1,31 @@
 dictionary-entry headword="Option" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Op\"tion" region="General American"
-
-  etymology "L. optio; akin to optare to choose, wish, optimus best, and perh. to E. apt: cf. F. option."
-
+  
+  etymology "[L. optio; akin to optare to choose, wish, optimus best, and perh. to E. apt: cf. F. option.]"
+  pronunciation respelling="Op′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The power of choosing; the right of choice or election; an alternative. There is an option left to the United States of America, whether they will be respectable and prosperous, or contemptible and miserable, as a nation. --Washington" {
+    
+    sense definition="The power of choosing; the right of choice or election; an alternative." {
+      
+      example sentence="There is an option left to the United States of America, whether they will be respectable and prosperous, or contemptible and miserable, as a nation." {
+        citation source="Washington."
+      }
     }
-
-    sense definition="The exercise of the power of choice; choice. Transplantation must proceed from the option of the people, else it sounds like an exile. --Bacon" {
+    
+    sense definition="The exercise of the power of choice; choice." {
+      
+      example sentence="Transplantation must proceed from the option of the people, else it sounds like an exile." {
+        citation source="Bacon."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="A wishing; a wish. [Obs.] --Bp. Hall" {
+    
+    sense definition="A wishing; a wish." {
     }
-
-    sense definition="(Ch. of Eng.) A right formerly belonging to an archbishop to select any one dignity or benefice in the gift of a suffragan bishop consecrated or confirmed by him, for bestowal by himself when next vacant; -- annulled by Parliament in 1845" {
+    
+    sense definition="A right formerly belonging to an archbishop to select any one dignity or benefice in the gift of a suffragan bishop consecrated or confirmed by him, for bestowal by himself when next vacant; – annulled by Parliament in 1845." {
     }
-
-    sense definition="A stipulated privilege, given to a party in a time contract, of demanding its fulfillment on any day within a specified limit" {
-      label type="domain" value="Stock Exchange"
+    
+    sense definition="A stipulated privilege, given to a party in a time contract, of demanding its fulfillment on any day within a specified limit; also, the contract giving that privilege; as, an option to buy a stock at a given price; to exercise an option." {
     }
-
   }
-
-  phrase key="Buyer's option" {
-    definition "an option allowed to one who contracts to buy stocks at a certain future date and at a certain price, to demand the delivery of the stock (giving one day's notice) at any previous time at the market price"
-  }
-
-  phrase key="Seller's option" {
-    definition "an option allowed to one who contracts to deliver stock art a certain price on a certain future date, to deliver it (giving one day's notice) at any previous time at the market price. Such options are privileges for which a consideration is paid"
-  }
-
-  phrase key="Local option" {
-    definition "See under . Syn: Choice; preference; selection. Usage: , . Choice is an act of choosing; option often means liberty to choose, and implies freedom from constraint in the act of choosing"
-  }
-
 }

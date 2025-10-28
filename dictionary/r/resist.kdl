@@ -1,25 +1,53 @@
 dictionary-entry headword="Resist" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*sist\"" region="General American"
-
-  etymology "imp. & p. p. {Resisted}; p. pr. & vb. n. {Resisting}."
-
+  
+  etymology "[F. résister, L. resistere, pref. re- re- + sistere to stand, cause to stand, v. causative of stare to stand. See Stand.]"
+  pronunciation respelling="(r?-z?st′)" language="en" script="Latn"
+  pronunciation respelling="Re-sist′ " language="en" script="Latn"
+  pronunciation respelling="Re-sist′" language="en" script="Latn"
+  pronunciation respelling="Re-sist′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To stand against; to withstand; to obstruct." {
+      
+      example sentence="""
+That mortal dint,
+ Save He who reigns above, none can resist.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To strive against; to endeavor to counteract, defeat, or frustrate; to act in opposition to; to oppose." {
+      
+      example sentence="God resisteth the proud." {
+        citation source="James iv. 6."
+      }
+      
+      example sentence="""
+Contrary to his high will
+ Whom we resist.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To counteract, as a force, by inertia or reaction." {
+    }
+    
+    sense definition="To be distasteful to." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make opposition." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To stand against; to withstand; to obstruct. That mortal dint, Save He who reigns above, none can resist. --Milton" {
+    
+    sense definition="A substance used to prevent a color or mordant from fixing on those parts to which it has been applied, either by acting machanically in preventing the color, etc., from reaching the cloth, or chemically in changing the color so as to render it incapable of fixing itself in the fibers; – also called reserve. The pastes prepared for this purpose are called resist pastes." {
     }
-
-    sense definition="To strive against; to endeavor to counteract, defeat, or frustrate; to act in opposition to; to oppose. God resisteth the proud. --James iv. 6. Contrary to his high will Whom we resist. --Milton" {
-    }
-
-    sense definition="To be distasteful to. [Obs.] --Shak. Syn: To withstand; oppose; hinder; obstruct; counteract; check; thwart; baffle; disappoint. Resist \\Re*sist\"\\, n. Something that resists or prevents a certain action; specif.: A substance applied to a surface, as of metal, to prevent the action on it of acid or other chemical agent" {
-      label type="domain" value="Technical"
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To counteract, as a force, by inertia or reaction" {
-    }
-
-  }
-
 }

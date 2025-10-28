@@ -1,8 +1,50 @@
 dictionary-entry headword="Guest" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="adjective" {
-    sense definition="A visitor; a person received and entertained in one's house or at one's table; a visitor entertained without pay. To cheer his gueste, whom he had stayed that night. --Spenser. True friendship's laws are by this rule exprest. Welcome the coming, speed the parting guest. --Pope. Guest \\Guest\\, v. t. To receive or entertain hospitably. [Obs.] --Sylvester. Guest \\Guest\\, v. i. To be, or act the part of, a guest. [Obs.] And tell me, best of princes, who he was That guested here so late. --Chapman" {
+  
+  etymology "[OE. gest, AS. gæst, gest; akin to OS., D., & G. gast, Icel. gestr, Sw. gäst, Dan. Gjäst, Goth. gasts, Russ. goste, and to L. hostis enemy, stranger; the meaning stranger is the older one, but the root is unknown. Cf. Host an army, Hostile.]"
+  pronunciation respelling="(gĕst)" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A visitor; a person received and entertained in one’s house or at one's table; a visitor entertained without pay." {
+      
+      example sentence="To cheer his guests, whom he had stayed that night." {
+        citation source="Spenser."
+      }
+      
+      example sentence="""
+True friendship's laws are by this rule exprest.
+ Welcome the coming, speed the parting guest.
+""" {
+        citation source="Pope."
+      }
     }
-
+    
+    sense definition="A lodger or a boarder at a hotel, lodging house, or boarding house." {
+    }
+    
+    sense definition="Any insect that lives in the nest of another without compulsion and usually not as a parasite." {
+    }
+    
+    sense definition="An inquiline." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To receive or entertain hospitably." {
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be, or act the part of, a guest." {
+      
+      example sentence="""
+And tell me, best of princes, who he was
+ That guested here so late.
+""" {
+        citation source="Chapman."
+      }
+    }
+  }
 }

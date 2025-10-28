@@ -1,30 +1,49 @@
 dictionary-entry headword="Liege" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[OE. lige, lege, F. lige, LL. ligius, legius, liege, unlimited, complete, prob. of German origin; cf. G. ledig free from bonds and obstacles, MHG. ledec, ledic, lidic, freed, loosed, and Charta Ottonis de Benthem, ann. 1253, “ligius homo quod Teutonicè dicitur ledigman,” i. e., uni soli homagio obligatus, free from all obligations to others; influenced by L. ligare to bind. G. ledig perh. orig. meant, free to go where one pleases, and is perh. akin to E. lead to conduct. Cf. Lead to guide.]"
+  pronunciation respelling="(lēj)" language="en" script="Latn"
+  pronunciation respelling="(lēj)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Sovereign; independent; having authority or right to allegiance; as, a liege lord. --Chaucer. She looked as grand as doomsday and as grave; And he, he reverenced his liege lady there. --Tennyson" {
+    
+    sense definition="Sovereign; independent; having authority or right to allegiance; as, a liege lord." {
+      
+      example sentence="""
+She looked as grand as doomsday and as grave;
+ And he, he reverenced his liege lady there.
+""" {
+        citation source="Tennyson."
+      }
     }
-
-    sense definition="Serving an independent sovereign or master; bound by a feudal tenure; obliged to be faithful and loyal to a superior, as a vassal to his lord; faithful; loyal; as, a liege man; a liege subject" {
+    
+    sense definition="serving an independent sovereign or master; bound by a feudal tenure; obliged to be faithful and loyal to a superior, as a vassal to his lord; faithful; loyal; as, a liege man; a liege subject." {
     }
-
+    
+    sense definition="Full; perfect; complete; pure." {
+      
+      label type="domain" value="Feudal Custom"
+      
+      label type="domain" value="Scots Law"
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Full; perfect; complete; pure. --Burrill" {
-      label type="domain" value="Old Law"
+    
+    sense definition="A free and independent person; specif., a lord paramount; a sovereign." {
+      
+      example sentence="""
+The anointed sovereign of sighs and groans,
+ Liege of all loiterers and malcontents.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The subject of a sovereign or lord; a liegeman." {
+      
+      example sentence="A liege lord seems to have been a lord of a free band; and his lieges, though serving under him, were privileged men, free from all other obligations, their name being due to their freedom, not to their service." {
+        citation source="Skeat."
+      }
+    }
   }
-
-  phrase key="Liege homage" {
-    definition "that homage of one sovereign or prince to another which acknowledged an obligation of fealty and services"
-  }
-
-  phrase key="Liege poustie" {
-    definition "perfect, i. e., legal, power; specif., having health requisite to do legal acts"
-  }
-
-  phrase key="Liege widowhood" {
-    definition "A free and independent person; specif., a lord paramount; a sovereign. --Mrs. Browning. The anointed sovereign of sighs and groans, Liege of all loiterers and malcontents. --Shak"
-  }
-
 }

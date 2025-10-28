@@ -1,13 +1,84 @@
 dictionary-entry headword="Wreck" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Wreck , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Wrecked"
+  
+  etymology "[OE. wrak, AS. wræc exile, persecution, misery, from wrecan to drive out, punish; akin to D. wrak, adj., damaged, brittle, n., a wreck, wraken to reject, throw off, Icel. rek a thing drifted ashore, Sw. vrak refuse, a wreck, Dan. vrag. See Wreak, transitive verb, and cf. Wrack a marine plant.]"
+  
+  part-of-speech pos="transitive verb or noun" {
+    
+    sense definition="See 2d & 3d Wreak." {
     }
-
   }
-
-  phrase key="Wrecking" {
-    definition "To destroy, disable, or seriously damage, as a vessel, by driving it against the shore or on rocks, by causing it to become unseaworthy, to founder, or the like; to shipwreck. Supposing that they saw the king's ship wrecked. --Shak"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="The destruction or injury of a vessel by being cast on shore, or on rocks, or by being disabled or sunk by the force of winds or waves; shipwreck." {
+      
+      example sentence="""
+Hard and obstinate
+ As is a rock amidst the raging floods,
+ ’Gainst which a ship, of succor desolate,
+ Doth suffer wreck, both of herself and goods.
+""" {
+        citation source="Spenser."
+      }
+    }
+    
+    sense definition="Destruction or injury of anything, especially by violence; ruin; as, the wreck of a railroad train." {
+      
+      example sentence="The wreck of matter and the crush of worlds." {
+        citation source="Addison."
+      }
+      
+      example sentence="Its intellectual life was thus able to go on amidst the wreck of its political life." {
+        citation source="J. R. Green."
+      }
+    }
+    
+    sense definition="The ruins of a ship stranded; a ship dashed against rocks or land, and broken, or otherwise rendered useless, by violence and fracture; as, they burned the wreck." {
+    }
+    
+    sense definition="The remain of anything ruined or fatally injured." {
+      
+      example sentence="""
+To the fair haven of my native home,
+ The wreck of what I was, fatigued I come.
+""" {
+        citation source="Cowper."
+      }
+    }
+    
+    sense definition="Goods, etc., which, after a shipwreck, are cast upon the land by the sea." {
+    }
   }
-
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To destroy, disable, or seriously damage, as a vessel, by driving it against the shore or on rocks, by causing it to become unseaworthy, to founder, or the like; to shipwreck." {
+      
+      example sentence="Supposing that they saw the king's ship wrecked." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To bring wreck or ruin upon by any kind of violence; to destroy, as a railroad train." {
+    }
+    
+    sense definition="To involve in a wreck; hence, to cause to suffer ruin; to balk of success, and bring disaster on." {
+      
+      example sentence="""
+Weak and envied, if they should conspire,
+ They wreck themselves.
+""" {
+        citation source="Daniel."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To suffer wreck or ruin." {
+    }
+    
+    sense definition="To work upon a wreck, as in saving property or lives, or in plundering." {
+    }
+  }
 }

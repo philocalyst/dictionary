@@ -1,23 +1,55 @@
 dictionary-entry headword="Founder" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Found\"er" region="General American"
-
-  etymology "Cf. OF. fondeor, F. fondateur, L. fundator."
-
-  part-of-speech pos="verb" {
-    sense definition="Founder , v. t. To cause internal inflammation and soreness in the feet or limbs of (a horse), so as to disable or lame him. Founder \\Found\"er\\, n. A lameness in the foot of a horse, occasioned by inflammation; closh. (b) An inflammatory fever of the body, or acute rheumatism; as, chest founder. See . --James White. Founder \\Found\"er\\, n. One who founds, establishes, and erects; one who lays a foundation; an author; one from whom anything originates; one who endows. Founder \\Found\"er\\, n. [From to cast.] One who founds; one who casts metals in various forms; a caster; as, a founder of cannon, bells, hardware, or types" {
-      label type="domain" value="Far"
-      cross-reference type="related term" target="Chest ffounder"
-      cross-reference type="related term" target="Found"
+  
+  etymology "[Cf. OF. fondeor, F. fondateur, L. fundator.]"
+  pronunciation respelling="Found′er" language="en" script="Latn"
+  pronunciation respelling="Found′er" language="en" script="Latn"
+  pronunciation respelling="Found′er" language="en" script="Latn"
+  pronunciation respelling="Found′er" language="en" script="Latn"
+  pronunciation respelling="Found′er" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who founds, establishes, and erects; one who lays a foundation; an author; one from whom anything originates; one who endows." {
     }
-
   }
-
-  phrase key="Fonder's dust" {
-    definition "Same as , 4"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who founds; one who casts metals in various forms; a caster; as, a founder of cannon, bells, hardware, or types." {
+    }
   }
-
-  phrase key="Founder's sand" {
-    definition "To become filled with water, and sink, as a ship"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To become filled with water, and sink, as a ship." {
+    }
+    
+    sense definition="To fall; to stumble and go lame, as a horse." {
+      
+      example sentence="""
+For which his horse fearé gan to turn,
+ And leep aside, and foundrede as he leep.
+""" {
+        citation source="Chaucer."
+      }
+    }
+    
+    sense definition="To fail; to miscarry." {
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause internal inflammation and soreness in the feet or limbs of (a horse), so as to disable or lame him." {
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A lameness in the foot of a horse, occasioned by inflammation; closh." {
+    }
+    
+    sense definition="An inflammatory fever of the body, or acute rheumatism; as, chest founder. See Chest ffounder." {
+    }
+  }
 }

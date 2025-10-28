@@ -1,23 +1,73 @@
 dictionary-entry headword="Humor" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Hu\"mor" region="General American"
-
-  part-of-speech pos="verb" {
-    sense definition="Humor , v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Humored"
+  
+  etymology "[OE. humour, OF. humor, umor, F. humeur, L. humor, umor, moisture, fluid, fr. humere, umere, to be moist. See Humid.]"
+  pronunciation respelling="Hu′mor" language="en" script="Latn"
+  pronunciation respelling="Hu′mor" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Moisture, especially, the moisture or fluid of animal bodies, as the chyle, lymph, etc.; as, the humors of the eye, etc." {
     }
-
+    
+    sense definition="A vitiated or morbid animal fluid, such as often causes an eruption on the skin." {
+    }
+    
+    sense definition="State of mind, whether habitual or temporary (as formerly supposed to depend on the character or combination of the fluids of the body); disposition; temper; mood; as, good humor; ill humor." {
+      
+      example sentence="""
+Examine how your humor is inclined,
+ And which the ruling passion of your mind.
+""" {
+        citation source="Roscommon."
+      }
+      
+      example sentence="A prince of a pleasant humor." {
+        citation source="Bacon."
+      }
+      
+      example sentence="I like not the humor of lying." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="Changing and uncertain states of mind; caprices; freaks; vagaries; whims." {
+      
+      example sentence="Is my friend all perfection, all virtue and discretion? Has he not humors to be endured?" {
+        citation source="South."
+      }
+    }
+    
+    sense definition="That quality of the imagination which gives to ideas an incongruous or fantastic turn, and tends to excite laughter or mirth by ludicrous images or representations; a playful fancy; facetiousness." {
+      
+      example sentence="""
+For thy sake I admit
+ That a Scot may have humor, I’d almost said wit.
+""" {
+        citation source="Goldsmith."
+      }
+      
+      example sentence="A great deal of excellent humor was expended on the perplexities of mine host." {
+        citation source="W. Irving."
+      }
+      
+      label type="domain" value="Anat."
+    }
   }
-
-  phrase key="Humoring" {
-    definition "To comply with the humor of; to adjust matters so as suit the peculiarities, caprices, or exigencies of; to adapt one's self to; to indulge by skillful adaptation; as, to humor the mind. It is my part to invent, and the musician's to humor that invention. --Dryden"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To comply with the humor of; to adjust matters so as suit the peculiarities, caprices, or exigencies of; to adapt one's self to; to indulge by skillful adaptation; as, to humor the mind." {
+      
+      example sentence="It is my part to invent, and the musician's to humor that invention." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To help on by indulgence or compliant treatment; to soothe; to gratify; to please." {
+      
+      example sentence="You humor me when I am sick." {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Aqueous humor" {
-    definition "or , . See"
-  }
-
-  phrase key="Out of humor" {
-    definition "dissatisfied; displeased; in an unpleasant frame of mind. Syn: Wit; satire; pleasantry; temper; disposition; mood; frame; whim; fancy; caprice. See"
-  }
-
 }

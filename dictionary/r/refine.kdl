@@ -1,28 +1,58 @@
 dictionary-entry headword="Refine" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Re*fine\"" region="General American"
-
-  etymology "imp. & p. p. {Refined} (-find\"); p. pr. & vb. n. {Refining}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To reduce to a fine, unmixed, or pure state; to free from impurities; to free from dross or alloy; to separate from extraneous matter; to purify; to defecate; as, to refine gold or silver; to refine iron; to refine wine or sugar. I will bring the third part through the fire, and will refine them as silver is refined. --Zech. xiii" {
+  
+  etymology "[Pref. re- + fine to make fine: cf. F. raffiner.]"
+  pronunciation respelling="(r?-f?n′)" language="en" script="Latn"
+  pronunciation respelling="(-find′)" language="en" script="Latn"
+  pronunciation respelling="Re-fine′ " language="en" script="Latn"
+  pronunciation respelling="Re-fine′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To reduce to a fine, unmixed, or pure state; to free from impurities; to free from dross or alloy; to separate from extraneous matter; to purify; to defecate; as, to refine gold or silver; to refine iron; to refine wine or sugar." {
+      
+      example sentence="I will bring the third part through the fire, and will refine them as silver is refined." {
+        citation source="Zech. xiii. 9."
+      }
     }
-
-    sense definition="To improve in accuracy, delicacy, or excellence. Chaucer refined on Boccace, and mended his stories. --Dryden. But let a lord once own the happy lines, How the wit brightens! How the style refines! --Pope" {
+    
+    sense definition="To purify from what is gross, coarse, vulgar, inelegant, low, and the like; to make elegant or exellent; to polish; as, to refine the manners, the language, the style, the taste, the intellect, or the moral feelings." {
+      
+      example sentence="""
+Love refines
+ The thoughts, and heart enlarges.
+""" {
+        citation source="Milton."
+      }
     }
-
   }
-
-  part-of-speech pos="noun" {
-    sense definition="2. To purify from what is gross, coarse, vulgar, inelegant, low, and the like; to make elegant or exellent; to polish; as, to refine the manners, the language, the style, the taste, the intellect, or the moral feelings. Love refines The thoughts, and heart enlarges. --Milton. Syn: To purify; clarify; polish; ennoble. Refine \\Re*fine\"\\, v. i" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To become pure; to be cleared of feculent matter." {
+      
+      example sentence="""
+So the pure, limpid stream, when foul with stains,
+ Works itself clear, and, as it runs, refines.
+""" {
+        citation source="Addison."
+      }
     }
-
-    sense definition="To become pure; to be cleared of feculent matter. So the pure, limpid stream, when foul with stains, Works itself clear, and, as it runs, refines. --Addison" {
+    
+    sense definition="To improve in accuracy, delicacy, or excellence." {
+      
+      example sentence="Chaucer refined on Boccace, and mended his stories." {
+        citation source="Dryden."
+      }
+      
+      example sentence="""
+But let a lord once own the happy lines,
+ How the wit brightens! How the style refines!
+""" {
+        citation source="Pope."
+      }
     }
-
-    sense definition="To affect nicety or subtilty in thought or language. --Atterbury" {
-      example "He makes another paragraph about our refining in controversy."
+    
+    sense definition="To affect nicety or subtilty in thought or language." {
     }
-
   }
-
 }

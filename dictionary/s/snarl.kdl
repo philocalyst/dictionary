@@ -1,23 +1,48 @@
 dictionary-entry headword="Snarl" language="en" script="Latn" is-multiword-expression=false {
-  etymology "From {Snar}."
-
+  
+  etymology "[Etymol. uncertain.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To form raised work upon the outer surface of (thin metal ware) by the repercussion of a snarling iron upon the inner surface." {
+    }
+  }
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To entangle; to complicate; to involve in knots; as, to snarl a skein of thread." {
+    }
+    
+    sense definition="To embarrass; to insnare." {
+      
+      example sentence="[The] question that they would have snarled him with." {
+        citation source="Latimer."
+      }
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To growl, as an angry or surly dog; to gnarl; to utter grumbling sounds. --Dryden & Lee" {
-      example "An angry cur snarls while he feeds."
+    
+    sense definition="A knot or complication of hair, thread, or the like, difficult to disentangle; entanglement; hence, intricate complication; embarrassing difficulty." {
     }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To speak crossly; to talk in rude, surly terms. It is malicious and unmanly to snarl at the little lapses of a pen, from which Virgil himself stands not exempted. --Dryden. Snarl \\Snarl\\, n. The act of snarling; a growl; a surly or peevish expression; an angry contention. Snarl \\Snarl\\, v. t. [imp. & p. p. ; p. pr. & vvb. n" {
-      cross-reference type="related term" target="Snarled"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To growl, as an angry or surly dog; to gnarl; to utter grumbling sounds." {
     }
-
+    
+    sense definition="To speak crossly; to talk in rude, surly terms." {
+      
+      example sentence="It is malicious and unmanly to snarl at the little lapses of a pen, from which Virgil himself stands not exempted." {
+        citation source="Dryden."
+      }
+    }
   }
-
-  phrase key="Snarling" {
-    definition "To entangle; to complicate; to involve in knots; as, to snarl a skein of thread. --Spenser"
-    example "Her snarled hair."
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The act of snarling; a growl; a surly or peevish expression; an angry contention." {
+    }
   }
-
 }

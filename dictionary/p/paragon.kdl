@@ -1,38 +1,84 @@
 dictionary-entry headword="Paragon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Par\"a*gon" region="General American"
-
-  etymology "Cf. OF. paragonner, F. parangonner."
-
-  part-of-speech pos="pronoun" {
-    sense definition="To compare; to parallel; to put in rivalry or emulation with. [Obs.] --Sir P. Sidney" {
-    }
-
-  }
-
+  
+  etymology "[OF. paragon, F. parangon; cf. It. paragone, Sp. paragon, parangon; prob. fr. Gr. � to rub against; παρά beside + � whetstone; cf. LGr. � a polishing stone.]"
+  pronunciation respelling="(păr′ȧ-gŏn)" language="en" script="Latn"
+  pronunciation respelling="Par′a-gon " language="en" script="Latn"
+  pronunciation respelling="Par′a-gon" language="en" script="Latn"
+  pronunciation respelling="Par′a-gon" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To compare with; to equal; to rival. [R.] --Spenser. In arms anon to paragon the morn, The morn new rising. --Glover" {
+    
+    sense definition="A companion; a match; an equal." {
+      
+      example sentence="Philoclea, who indeed had no paragon but her sister." {
+        citation source="Sir P. Sidney."
+      }
     }
-
-    sense definition="Emulation; rivalry; competition. [Obs.] Full many feats adventurous Performed, in paragon of proudest men. --Spenser" {
+    
+    sense definition="Emulation; rivalry; competition." {
+      
+      example sentence="""
+Full many feats adventurous
+ Performed, in paragon of proudest men.
+""" {
+        citation source="Spenser."
+      }
     }
-
+    
+    sense definition="A model or pattern;" {
+    }
+    
+    sense definition="a pattern of excellence or perfection; as, a paragon of beauty or eloquence." {
+      
+      example sentence="Man, . . . the paragon of animals !" {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+The riches of sweet Mary’s son,
+ Boy-rabbi, Israel's paragon.
+""" {
+        citation source="Emerson."
+      }
+    }
+    
+    sense definition="A size of type between great primer and double pica. See the Note under Type." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To serve as a model for; to surpass. [Obs.] He hath achieved a maid That paragons description and wild fame. --Shak. Paragon \\Par\"a*gon\\, v. i. To be equal; to hold comparison. [R.] Few or none could . . . paragon with her. --Shelton. Paragon \\Par\"a*gon\\, n. [OF. paragon, F. parangon; cf. It. paragone, Sp. paragon, parangon; prob. fr. Gr. ? to rub against; ? beside + ? whetstone; cf. LGr. ? a polishing stone.]" {
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To compare; to parallel; to put in rivalry or emulation with." {
     }
-
-    sense definition="A companion; a match; an equal. [Obs.] --Spenser. Philoclea, who indeed had no paragon but her sister. --Sir P. Sidney" {
+    
+    sense definition="To compare with; to equal; to rival." {
+      
+      example sentence="""
+In arms anon to paragon the morn,
+ The morn new rising.
+""" {
+        citation source="Glover."
+      }
     }
-
-    sense definition="A model or pattern; a pattern of excellence or perfection; as, a paragon of beauty or eloquence. --Udall. Man, . . . the paragon of animals ! --Shak. The riches of sweet Mary's son, Boy-rabbi, Israel's paragon. --Emerson" {
+    
+    sense definition="To serve as a model for; to surpass." {
+      
+      example sentence="""
+He hath achieved a maid
+ That paragons description and wild fame.
+""" {
+        citation source="Shak."
+      }
     }
-
-    sense definition="A size of type between great primer and double pica. See the Note under" {
-      label type="domain" value="Print"
-      cross-reference type="related term" target="Type"
-    }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be equal; to hold comparison." {
+      
+      example sentence="Few or none could . . . paragon with her." {
+        citation source="Shelton."
+      }
+    }
+  }
 }

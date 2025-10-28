@@ -1,28 +1,33 @@
 dictionary-entry headword="Fundamental" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Fun`da*men\"tal" region="General American"
-
-  etymology "Cf. F. fondamental."
-
+  
+  etymology "[Cf. F. fondamental.]"
+  pronunciation respelling="Funˊda-men′tal" language="en" script="Latn"
+  pronunciation respelling="Fun′da-menˊtal" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Fundamental , a. Pertaining to the foundation or basis; serving for the foundation. Hence: Essential, as an element, principle, or law; important; original; elementary; as, a fundamental truth; a fundamental axiom. The fundamental reasons of this war. --Shak. Some fundamental antithesis in nature. --Whewell" {
+    
+    sense definition="Pertaining to the foundation or basis; serving for the foundation." {
     }
-
+    
+    sense definition="Essential, as an element, principle, or law; important; original; elementary; as, a fundamental truth; a fundamental axiom." {
+      
+      example sentence="The fundamental reasons of this war." {
+        citation source="Shak."
+      }
+      
+      example sentence="Some fundamental antithesis in nature." {
+        citation source="Whewell."
+      }
+      
+      label type="domain" value="Mus."
+      
+      label type="domain" value="Mus."
+    }
   }
-
-  phrase key="Fundamental bass" {
-    definition "the root note of a chord; a bass formed of the roots or fundamental tones of the chords"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A leading or primary principle, rule, law, or article, which serves as the groundwork of a system; essential part, as, the fundamentals of the Christian faith." {
+    }
   }
-
-  phrase key="Fundamental chord" {
-    definition "a chord, the lowest tone of which is its root"
-  }
-
-  phrase key="Fundamental colors" {
-    definition "red, green, and violet-blue. See"
-  }
-
-  phrase key="Primary colors" {
-    definition "under . Fundamental \\Fun\"da*men`tal\\, n. A leading or primary principle, rule, law, or article, which serves as the groundwork of a system; essential part, as, the fundamentals of the Christian faith"
-  }
-
 }

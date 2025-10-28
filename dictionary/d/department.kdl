@@ -1,30 +1,34 @@
 dictionary-entry headword="Department" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*part\"ment" region="General American"
-
-  etymology "F. d['e"
-
-  part-of-speech pos="noun" {
-    sense definition="Act of departing; departure. [Obs.] Sudden departments from one extreme to another. --Wotton" {
+  
+  etymology "[F. département, fr. départir. See Depart, intransitive verb]"
+  pronunciation respelling="De-part′ment" language="en" script="Latn"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Act of departing; departure." {
+      
+      example sentence="Sudden departments from one extreme to another." {
+        citation source="Wotton."
+      }
     }
-
+    
+    sense definition="A part, portion, or subdivision." {
+    }
+    
+    sense definition="A distinct course of life, action, study, or the like; appointed sphere or walk; province." {
+      
+      example sentence="Superior to Pope in Pope’s own peculiar department of literature." {
+        citation source="Macaulay."
+      }
+    }
+    
+    sense definition="Subdivision of business or official duty; especially, one of the principal divisions of executive government; as, the treasury department; the war department; also, in a university, one of the divisions of instruction; as, the medical department; the department of physics." {
+    }
+    
+    sense definition="A territorial division; a district; esp., in France, one of the districts composed of several arrondissements into which the country is divided for governmental purposes; as, the Department of the Loire." {
+    }
+    
+    sense definition="A military subdivision of a country; as, the Department of the Potomac." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="A part, portion, or subdivision" {
-    }
-
-    sense definition="A distinct course of life, action, study, or the like; appointed sphere or walk; province. Superior to Pope in Pope's own peculiar department of literature. --Macaulay" {
-    }
-
-    sense definition="Subdivision of business or official duty; especially, one of the principal divisions of executive government; as, the treasury department; the war department; also, in a university, one of the divisions of instruction; as, the medical department; the department of physics" {
-    }
-
-    sense definition="A territorial division; a district; esp., in France, one of the districts composed of several arrondissements into which the country is divided for governmental purposes; as, the Department of the Loire" {
-    }
-
-    sense definition="A military subdivision of a country; as, the Department of the Potomac" {
-    }
-
-  }
-
 }

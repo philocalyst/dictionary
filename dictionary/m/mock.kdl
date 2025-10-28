@@ -1,55 +1,89 @@
 dictionary-entry headword="Mock" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[F. moquer, of uncertain origin; cf. OD. mocken to mumble, G. mucken, OSw. mucka.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To imitate; to mimic; esp., to mimic in sport, contempt, or derision; to deride by mimicry." {
+      
+      example sentence="""
+To see the life as lively mocked as ever
+ Still sleep mocked death.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Mocking marriage with a dame of France." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To treat with scorn or contempt; to deride." {
+      
+      example sentence="Elijah mocked them, and said, Cry aloud." {
+        citation source="1 Kings xviii. 27."
+      }
+      
+      example sentence="Let not ambition mock their useful toil." {
+        citation source="Gray."
+      }
+    }
+    
+    sense definition="To disappoint the hopes of; to deceive; to tantalize; as, to mock expectation." {
+      
+      example sentence="Thou hast mocked me, and told me lies." {
+        citation source="Judg. xvi. 13."
+      }
+      
+      example sentence="""
+He will not . . . 
+ Mock us with his blest sight, then snatch him hence.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To make sport in contempt or in jest; to speak in a scornful or jeering manner." {
+      
+      example sentence="When thou mockest, shall no man make thee ashamed?" {
+        citation source="Job xi. 3."
+      }
+      
+      example sentence="She had mocked at his proposal." {
+        citation source="Froude."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An act of ridicule or derision; a scornful or contemptuous act or speech; a sneer; a jibe; a jeer." {
+      
+      example sentence="Fools make a mock at sin." {
+        citation source="Prov. xiv. 9."
+      }
+    }
+    
+    sense definition="Imitation; mimicry." {
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="An act of ridicule or derision; a scornful or contemptuous act or speech; a sneer; a jibe; a jeer. Fools make a mock at sin. --Prov. xiv" {
+    
+    sense definition="Imitating reality, but not real; false; counterfeit; assumed; sham." {
+      
+      example sentence="That superior greatness and mock majesty." {
+        citation source="Spectator."
+      }
+      
+      label type="domain" value="Bot."
+      
+      label type="domain" value="Zool."
+      
+      label type="domain" value="Bot."
     }
-
   }
-
-  part-of-speech pos="verb" {
-    sense definition="2. Imitation; mimicry. --Crashaw. Mock \\Mock\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Mocked"
-    }
-
-  }
-
-  phrase key="Mocking" {
-    definition "To imitate; to mimic; esp., to mimic in sport, contempt, or derision; to deride by mimicry. To see the life as lively mocked as ever Still sleep mocked death. --Shak. Mocking marriage with a dame of France. --Shak"
-  }
-
-  phrase key="Mock bishop's weed" {
-    definition "a genus of slender umbelliferous herbs () growing in wet places"
-  }
-
-  phrase key="Mock heroic" {
-    definition "burlesquing the heroic; as, a mock heroic poem"
-  }
-
-  phrase key="Mock lead" {
-    definition "See ( a )"
-  }
-
-  phrase key="Mock nightingale" {
-    definition "the European blackcap"
-  }
-
-  phrase key="Mock orange" {
-    definition "a genus of American and Asiatic shrubs (), with showy white flowers in panicled cymes. , from Asia, has fragrant flowers; the American kinds are nearly scentless"
-  }
-
-  phrase key="Mock sun" {
-    definition "See"
-  }
-
-  phrase key="Mock turtle soup" {
-    definition "a soup made of calf's head, veal, or other meat, and condiments, in imitation of green turtle soup"
-  }
-
-  phrase key="Mock velvet" {
-    definition "a fabric made in imitation of velvet. See"
-  }
-
-  phrase key="Mockado" {
-    definition "Mock \\Mock\\, v. i. To make sport contempt or in jest; to speak in a scornful or jeering manner. When thou mockest, shall no man make thee ashamed? --Job xi. 3. She had mocked at his proposal. --Froude"
-  }
-
 }

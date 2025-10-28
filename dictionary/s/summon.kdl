@@ -1,23 +1,25 @@
 dictionary-entry headword="Summon" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sum\"mon" region="General American"
-
-  etymology "imp. & p. p. {Summoned}; p. pr. & vb. n. {Summoning}."
-
-  part-of-speech pos="noun" {
-    sense definition="To call, bid, or cite; to notify to come to appear; -- often with up. Stiffen the sinews, summon up the blood. --Shak. Trumpets summon him to war. --Dryden" {
+  
+  etymology "[OE. somonen, OF. sumundre, semondre, F. semondre, from (assumed) LL. summonĕre, for L. summonēre to give a hint; sub under + monere to admonish, to warn. See Monition, and cf. Submonish.]"
+  pronunciation respelling="Sum′mon" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To call, bid, or cite; to notify to come to appear; – often with up." {
+      
+      example sentence="Stiffen the sinews, summon up the blood." {
+        citation source="Shak."
+      }
+      
+      example sentence="Trumpets summon him to war." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="To give notice to, or command to appear, as in court; to cite by authority; as, to summon witnesses" {
+    
+    sense definition="To give notice to, or command to appear, as in court; to cite by authority; as, to summon witnesses." {
     }
-
+    
+    sense definition="To call upon to surrender, as a fort." {
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To call upon to surrender, as a fort. Syn: To call; cite; notify; convene; convoke; excite; invite; bid. See" {
-      label type="domain" value="Military"
-      cross-reference type="related term" target="Call"
-    }
-
-  }
-
 }

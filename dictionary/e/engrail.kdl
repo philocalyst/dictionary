@@ -1,20 +1,25 @@
 dictionary-entry headword="Engrail" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="En*grail\"" region="General American"
-
-  etymology "imp. & p. p. {Engrailed}; p. pr. & vb. n. {Engrailing}."
-
-  part-of-speech pos="adjective" {
-    sense definition="To variegate or spot, as with hail. A caldron new engrailed with twenty hues. --Chapman" {
+  
+  etymology "[F. engrêler; pref. en- (L. in) + grêle hail. See Grail gravel.]"
+  pronunciation respelling="En-grail′" language="en" script="Latn"
+  pronunciation respelling="En-grail′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To variegate or spot, as with hail." {
+      
+      example sentence="A caldron new engrailed with twenty hues." {
+        citation source="Chapman."
+      }
     }
-
-  }
-
-  part-of-speech pos="verb" {
-    sense definition="To indent with small curves. See . Engrail \\En*grail\"\\, v. i. To form an edging or border; to run in curved or indented lines. --Parnell" {
-      label type="domain" value="Heraldry"
-      cross-reference type="related term" target="Engrailed"
+    
+    sense definition="To indent with small curves. See Engrailed." {
     }
-
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form an edging or border; to run in curved or indented lines." {
+    }
+  }
 }

@@ -1,45 +1,67 @@
 dictionary-entry headword="Twin" language="en" script="Latn" is-multiword-expression=false {
-  etymology "OE. twin double, AS. getwinne two and two, pl., twins; akin to D. tweeling a twin, G. zwilling, OHG. zwiniling, Icel. tvennr, tvinnr, two and two, twin, and to AS. twi- two. See {Twice}, {Two}."
-
+  
+  etymology "[OE. twin double, AS. getwinne two and two, pl., twins; akin to D. tweeling a twin, G. zwilling, OHG. zwiniling, Icel. tvennr, tvinnr, two and two, twin, and to AS. twi- two. See Twice, Two.]"
+  pronunciation respelling="(twĭn)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Being one of two born at a birth; as, a twin brother or sister" {
+    
+    sense definition="Being one of two born at a birth; as, a twin brother or sister." {
     }
-
-    sense definition="Being one of a pair much resembling one another; standing the relation of a twin to something else; -- often followed by to or with. --Shak" {
+    
+    sense definition="Being one of a pair much resembling one another; standing in the relation of a twin to something else; – often followed by to or with." {
     }
-
+    
+    sense definition="Double; consisting of two similar and corresponding parts." {
+    }
   }
-
+  
   part-of-speech pos="noun" {
-    sense definition="Double; consisting of two similar and corresponding parts" {
-      label type="domain" value="Botany"
+    
+    sense definition="One of two produced at a birth, especially by an animal that ordinarily brings forth but one at a birth; – used chiefly in the plural, and applied to the young of beasts as well as to human young." {
     }
-
-    sense definition="Composed of parts united according to some definite law of twinning. See , n., 4" {
-      label type="domain" value="Crystallog"
-      cross-reference type="related term" target="Twin"
+    
+    sense definition="A sign and constellation of the zodiac; Gemini. See Gemini." {
     }
-
+    
+    sense definition="A person or thing that closely resembles another." {
+    }
+    
+    sense definition="A compound crystal composed of two or more crystals, or parts of crystals, in reversed position with reference to each other." {
+    }
   }
-
-  phrase key="Twin boat" {
-    definition "or , a vessel whose deck and upper works rest on two parallel hulls"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To bring forth twins." {
+    }
+    
+    sense definition="To be born at the same birth." {
+    }
   }
-
-  phrase key="Twin crystal" {
-    definition "See , n., 4"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To cause to be twins, or like twins in any way." {
+      
+      example sentence="""
+Still we moved
+ Together, twinned, as horse’s ear and eye.
+""" {
+        citation source="Tennyson."
+      }
+    }
+    
+    sense definition="To separate into two parts; to part; to divide; hence, to remove; also, to strip; to rob." {
+      
+      example sentence="The life out of her body for to twin." {
+        citation source="Chaucer."
+      }
+    }
   }
-
-  phrase key="Twin flower" {
-    definition "a delicate evergreen plant () of northern climates, which has pretty, fragrant, pendulous flowers borne in pairs on a slender stalk"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To depart from a place or thing." {
+    }
   }
-
-  phrase key="Twin-screw steamer" {
-    definition "a steam vessel propelled by two screws, one on either side of the plane of the keel. Twin \\Twin\\, v. i. [imp. & p. p. ; p. pr. & vb. n"
-  }
-
-  phrase key="Twinning" {
-    definition "To bring forth twins. --Tusser"
-  }
-
 }

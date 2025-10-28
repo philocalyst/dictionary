@@ -1,15 +1,45 @@
 dictionary-entry headword="President" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pres\"i*dent" region="General American"
-
-  etymology "Obs."
-
-  part-of-speech pos="adjective" {
-    sense definition="One who is elected or appointed to preside; a presiding officer, as of a legislative body. Specifically: The chief officer of a corporation, company, institution, society, or the like. (b) The chief executive officer of the government in certain republics; as, the president of the United States" {
+  
+  etymology "[F. président, L. praesidens, -entis, p. pr. of praesidere. See Preside.]"
+  pronunciation respelling="Pres′i-dent" language="en" script="Latn"
+  pronunciation respelling="Pres′i-dent" language="en" script="Latn"
+  pronunciation respelling="Pres′i-dent" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Precedent." {
     }
-
-    sense definition="A protector; a guardian; a presiding genius. [Obs.] Just Apollo, president of verse. --Waller" {
-    }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Occupying the first rank or chief place; having the highest authority; presiding." {
+      
+      example sentence="""
+His angels president
+ In every province.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="One who is elected or appointed to preside; a presiding officer, as of a legislative body." {
+    }
+    
+    sense definition="The chief officer of a corporation, company, institution, society, or the like." {
+    }
+    
+    sense definition="The chief executive officer of the government in certain republics; as, the president of the United States." {
+    }
+    
+    sense definition="A protector; a guardian; a presiding genius." {
+      
+      example sentence="Just Apollo, president of verse." {
+        citation source="Waller."
+      }
+    }
+  }
 }

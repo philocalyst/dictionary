@@ -1,35 +1,46 @@
 dictionary-entry headword="Charter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Char\"ter" region="General American"
-
+  
+  etymology "[OF. chartre, F. chartre, charte, fr. L. chartula a little paper, dim. of charta. See Chart, Card.]"
+  pronunciation respelling="Char′ter" language="en" script="Latn"
+  pronunciation respelling="Char′ter" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Charter , n. [OF. chartre, F. chartre, charte, fr. L. chartula a little paper, dim. of charta. See" {
-      cross-reference type="related term" target="Chart"
+    
+    sense definition="A written evidence in due form of things done or granted, contracts made, etc., between man and man; a deed, or conveyance." {
     }
-
+    
+    sense definition="An instrument in writing, from the sovereign power of a state or country, executed in due form, bestowing rights, franchises, or privileges." {
+      
+      example sentence="The king [John, a.d. 1215], with a facility somewhat suspicious, signed and sealed the charter which was required of him. This famous deed, commonly called the “Great Charter,” either granted or secured very important liberties and privileges to every order of men in the kingdom." {
+        citation source="Hume."
+      }
+    }
+    
+    sense definition="An act of a legislative body creating a municipal or other corporation and defining its powers and privileges. Also, an instrument in writing from the constituted authorities of an order or society (as the Freemasons), creating a lodge and defining its powers." {
+    }
+    
+    sense definition="A special privilege, immunity, or exemption." {
+      
+      example sentence="""
+My mother,
+ Who has a charter to extol her blood,
+ When she does praise me, grieves me.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="The letting or hiring a vessel by special contract, or the contract or instrument whereby a vessel is hired or let; as, a ship is offered for sale or charter. See Charter party, below." {
+      
+      label type="domain" value="O. Eng. Law"
+      
+      label type="domain" value="Com."
+    }
   }
-
-  phrase key="Card" {
-    definition "A written evidence in due form of things done or granted, contracts made, etc., between man and man; a deed, or conveyance"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To establish by charter." {
+    }
   }
-
-  phrase key="Charter party" {
-    definition "below"
-  }
-
-  phrase key="Charter land" {
-    definition "land held by charter, or in socage; bookland"
-  }
-
-  phrase key="Charter member" {
-    definition "one of the original members of a society or corporation, esp. one named in a charter, or taking part in the first proceedings under it"
-  }
-
-  phrase key="Charter party" {
-    definition "a mercantile lease of a vessel; a specific contract by which the owners of a vessel let the entire vessel, or some principal part of the vessel, to another person, to be used by the latter in transportation for his own account, either under their charge or his"
-  }
-
-  phrase key="People's Charter" {
-    definition "To establish by charter"
-  }
-
 }

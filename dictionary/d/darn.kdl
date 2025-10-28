@@ -1,22 +1,32 @@
 dictionary-entry headword="Darn" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="noun" {
-    sense definition="Darn , n. A place mended by darning. Darn \\Darn\\, v. t. A colloquial euphemism for . Darn \\Darn\\, v. t. [imp. & p. p. ; p. pr. & vb. n" {
-      cross-reference type="related term" target="Damn"
-      cross-reference type="related term" target="Darned"
+  
+  etymology "[OE. derne, prob. of Celtic origin; cf. W. darnio to piece, break in pieces, W. & Arm. to E. tear. Cf. Tear, transitive verb]"
+  pronunciation respelling="(därn)" language="en" script="Latn"
+  pronunciation respelling="(därnd)" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To mend as a rent or hole, with interlacing stitches of yarn or thread by means of a needle; to sew together with yarn or thread." {
+      
+      example sentence="He spent every day ten hours in his closet, in darning his stockings." {
+        citation source="Swift."
+      }
+      
+      label type="domain" value="Zool."
+      
+      usage-note "[In this sense, usually written with a hyphen.]"
     }
-
   }
-
-  phrase key="Darning" {
-    definition "] To mend as a rent or hole, with interlacing stitches of yarn or thread by means of a needle; to sew together with yarn or thread. He spent every day ten hours in his closet, in darning his stockins. --Swift"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A place mended by darning." {
+    }
   }
-
-  phrase key="Darning last" {
-    definition "See under"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="A colloquial euphemism for Damn." {
+    }
   }
-
-  phrase key="Darning needle" {
-    definition "A long, strong needle for mending holes or rents, especially in stockings. (b) Any species of dragon fly, having a long, cylindrical body, resembling a needle. These flies are harmless and without stings. Note: [In this sense, usually written with a hyphen.] Called also"
-  }
-
 }

@@ -1,20 +1,35 @@
 dictionary-entry headword="Slant" language="en" script="Latn" is-multiword-expression=false {
-  etymology "Cf. dial. Sw. slant. See {Slant}, v. i."
-
-  part-of-speech pos="adjective" {
-    sense definition="Slant , a. Inclined from a direct line, whether horizontal or perpendicular; sloping; oblique. --Milton. Slant \\Slant\\, v. i. [imp. & p. p. ; p. pr. & vb. n" {
-      example "The slant lightning."
-      cross-reference type="related term" target="Slanted"
+  
+  etymology "[OE. slenten to slope, slide; cf. Sw. slinta to slide.]"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To be turned or inclined from a right line or level; to lie obliquely; to slope." {
+      
+      example sentence="On the side of younder slanting hill." {
+        citation source="Dodsley."
+      }
     }
-
   }
-
-  phrase key="Slanting" {
-    definition "A slanting direction or plane; a slope; as, it lies on a slant"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To turn from a direct line; to give an oblique or sloping direction to; as, to slant a line." {
+    }
   }
-
-  phrase key="Slant or wind" {
-    definition "a local variation of the wind from its general direction"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A slanting direction or plane; a slope; as, it lies on a slant." {
+    }
+    
+    sense definition="An oblique reflection or gibe; a sarcastic remark." {
+    }
   }
-
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="Inclined from a direct line, whether horizontal or perpendicular; sloping; oblique." {
+    }
+  }
 }

@@ -1,29 +1,33 @@
 dictionary-entry headword="Comforter" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Com\"fort*er" region="General American"
-
-  etymology "U. S."
-
-  part-of-speech pos="adjective" {
-    sense definition="One who administers comfort or consolation. Let no comforter delight mine ear But such a one whose wrongs do suit with mine. --Shak" {
-    }
-
-    sense definition="3. A knit woolen tippet, long and narrow. The American schoolboy takes off his comforter and unbuttons his jacket before going in for a snowball fight. --Pop. Sci. Monthly" {
-    }
-
-    sense definition="A wadded bedquilt; a comfortable. [U. S.]" {
-    }
-
-  }
-
+  pronunciation respelling="Com′fort-er" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The Holy Spirit, -- referring to his office of comforting believers. But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things. --John xiv" {
-      label type="domain" value="Script"
+    
+    sense definition="One who administers comfort or consolation." {
+      
+      example sentence="""
+Let no comforter delight mine ear
+ But such a one whose wrongs do suit with mine.
+""" {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="The Holy Spirit, – referring to his office of comforting believers." {
+      
+      example sentence="But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things." {
+        citation source="John xiv. 26."
+      }
+    }
+    
+    sense definition="A knit woolen tippet, long and narrow." {
+      
+      example sentence="The American schoolboy takes off his comforter and unbuttons his jacket before going in for a snowball fight." {
+        citation source="Pop. Sci. Monthly."
+      }
+    }
+    
+    sense definition="A wadded bedquilt; a comfortable." {
+    }
   }
-
-  phrase key="Job's comforter" {
-    definition "a boil"
-  }
-
 }

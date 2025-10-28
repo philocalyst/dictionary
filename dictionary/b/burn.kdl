@@ -1,70 +1,108 @@
 dictionary-entry headword="Burn" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Burned} (?) or {Burnt} (?); p. pr. & vb. n. {Burning}."
-
+  
+  etymology "[OE. bernen, brennen, v. t., early confused with beornen, birnen, v. i., AS. bærnan, bernan, v. t., birnan, v. i.; akin to OS. brinnan, OFries. barna, berna, OHG. brinnan, brennan, G. brennen, OD. bernen, D. branden, Dan. brænde, Sw. bränna, brinna, Icel. brenna, Goth. brinnan, brannjan (in comp.), and possibly to E. fervent.]"
+  pronunciation respelling="(bûrn)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To consume with fire; to reduce to ashes by the action of heat or fire; – frequently intensified by up: as, to burn up wood." {
+    }
+    
+    sense definition="To injure by fire or heat; to change destructively some property or properties of, by undue exposure to fire or heat; to scorch; to scald; to blister; to singe; to char; to sear; as, to burn steel in forging; to burn one's face in the sun; the sun burns the grass." {
+    }
+    
+    sense definition="To perfect or improve by fire or heat; to submit to the action of fire or heat for some economic purpose; to destroy or change some property or properties of, by exposure to fire or heat in due degree for obtaining a desired residuum, product, or effect; to bake; as, to burn clay in making bricks or pottery; to burn wood so as to produce charcoal; to burn limestone for the lime." {
+    }
+    
+    sense definition="To make or produce, as an effect or result, by the application of fire or heat; as, to burn a hole; to burn charcoal; to burn letters into a block." {
+    }
+    
+    sense definition="To consume, injure, or change the condition of, as if by action of fire or heat; to affect as fire or heat does; as, to burn the mouth with pepper." {
+      
+      example sentence="This tyrant fever burns me up." {
+        citation source="Shak."
+      }
+      
+      example sentence="This dry sorrow burns up all my tears." {
+        citation source="Dryden."
+      }
+      
+      example sentence="When the cold north wind bloweth, . . . it devoureth the mountains, and burneth the wilderness, and consumeth the grass as fire." {
+        citation source="Ecclus. xliii. 20, 21."
+      }
+    }
+    
+    sense definition="To apply a cautery to; to cauterize." {
+    }
+    
+    sense definition="To cause to combine with oxygen or other active agent, with evolution of heat; to consume; to oxidize; as, a man burns a certain amount of carbon at each respiration; to burn iron in oxygen." {
+      
+      label type="domain" value="Engin."
+      
+      label type="domain" value="Game of Bowls"
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be of fire; to flame." {
+    }
+    
+    sense definition="To suffer from, or be scorched by, an excess of heat." {
+      
+      example sentence="Your meat doth burn, quoth I." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To have a condition, quality, appearance, sensation, or emotion, as if on fire or excessively heated; to act or rage with destructive violence; to be in a state of lively emotion or strong desire; as, the face burns; to burn with fever." {
+      
+      example sentence="Did not our heart burn within us, while he talked with us by the way?" {
+        citation source="Luke xxiv. 32."
+      }
+      
+      example sentence="""
+The barge she sat in, like a burnished throne,
+ Burned on the water.
+""" {
+        citation source="Shak."
+      }
+      
+      example sentence="Burning with high hope." {
+        citation source="Byron."
+      }
+      
+      example sentence="The groan still deepens, and the combat burns." {
+        citation source="Pope."
+      }
+      
+      example sentence="""
+The parching air
+ Burns frore, and cold performs the effect of fire.
+""" {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To combine energetically, with evolution of heat; as, copper burns in chlorine." {
+    }
+    
+    sense definition="In certain games, to approach near to a concealed object which is sought." {
+    }
+  }
+  
   part-of-speech pos="noun" {
-    sense definition="To consume with fire; to reduce to ashes by the action of heat or fire; -- frequently intensified by up: as, to burn up wood. ``We'll burn his body in the holy place.'' --Shak" {
+    
+    sense definition="A hurt, injury, or effect caused by fire or excessive or intense heat." {
     }
-
-    sense definition="To injure by fire or heat; to change destructively some property or properties of, by undue exposure to fire or heat; to scorch; to scald; to blister; to singe; to char; to sear; as, to burn steel in forging; to burn one's face in the sun; the sun burns the grass" {
+    
+    sense definition="The operation or result of burning or baking, as in brickmaking; as, they have a good burn." {
     }
-
-    sense definition="To perfect or improve by fire or heat; to submit to the action of fire or heat for some economic purpose; to destroy or change some property or properties of, by exposure to fire or heat in due degree for obtaining a desired residuum, product, or effect; to bake; as, to burn clay in making bricks or pottery; to burn wood so as to produce charcoal; to burn limestone for the lime" {
+  }
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A small stream." {
     }
-
-    sense definition="To consume, injure, or change the condition of, as if by action of fire or heat; to affect as fire or heat does; as, to burn the mouth with pepper. This tyrant fever burns me up. --Shak. This dry sorrow burns up all my tears. --Dryden. When the cold north wind bloweth, . . . it devoureth the mountains, and burneth the wilderness, and consumeth the grass as fire. --Ecclus. xliii. 20, 21" {
-    }
-
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To make or produce, as an effect or result, by the application of fire or heat; as, to burn a hole; to burn charcoal; to burn letters into a block" {
-    }
-
-    sense definition="To apply a cautery to; to cauterize" {
-      label type="domain" value="Surgery"
-    }
-
-    sense definition="To cause to combine with oxygen or other active agent, with evolution of heat; to consume; to oxidize; as, a man burns a certain amount of carbon at each respiration; to burn iron in oxygen" {
-      label type="domain" value="Chemistry"
-    }
-
-  }
-
-  phrase key="To burn" {
-    definition "as two surfaces of metal , to fuse and unite them by pouring over them a quantity of the same metal in a liquid state"
-  }
-
-  phrase key="To burn a bowl" {
-    definition "(Game of Bowls), to displace it accidentally, the bowl so displaced being said to be burned"
-  }
-
-  phrase key="To burn daylight" {
-    definition "to light candles before it is dark; to waste time; to perform superfluous actions. --Shak"
-  }
-
-  phrase key="To burn one's fingers" {
-    definition "to get one's self into unexpected trouble, as by interfering the concerns of others, speculation, etc"
-  }
-
-  phrase key="To burn out" {
-    definition "to destroy or obliterate by burning. --Shak"
-    example "Must you with hot irons burn out mine eyes?"
-  }
-
-  phrase key="To be burned out" {
-    definition "to suffer loss by fire, as the burning of one's house, store, or shop, with the contents"
-  }
-
-  phrase key="To burn up" {
-    definition "A hurt, injury, or effect caused by fire or excessive or intense heat"
-  }
-
-  phrase key="To burn out" {
-    definition "to burn till the fuel is exhausted"
-  }
-
-  phrase key="To burn up" {
-    definition "to be entirely consumed"
-  }
-
 }

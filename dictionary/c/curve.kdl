@@ -1,49 +1,37 @@
 dictionary-entry headword="Curve" language="en" script="Latn" is-multiword-expression=false {
+  
+  etymology "[L. curvus bent, curved. See Cirb.]"
+  pronunciation respelling="(kûrv)" language="en" script="Latn"
+  pronunciation respelling="(kûrvd)" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Curve (krv), a. [L. curvus bent, curved. See" {
+    
+    sense definition="Bent without angles; crooked; curved; as, a curve line; a curve surface." {
     }
-
-    sense definition="Adiabatic , a. Not giving out or receiving heat. -- , adv" {
-      label type="domain" value="Physics"
-      cross-reference type="related term" target="Ad`i*a*bat`ic*al*ly"
+  }
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="A bending without angles; that which is bent; a flexure; as, a curve in a railway or canal." {
     }
-
+    
+    sense definition="A line described according to some low, and having no finite portion of it a straight line." {
+      
+      label type="domain" value="Math."
+      
+      label type="domain" value="Geom."
+    }
   }
-
-  phrase key="Cirb" {
-    definition "A bending without angles; that which is bent; a flexure; as, a curve in a railway or canal"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To bend; to crook; as, to curve a line; to curve a pipe; to cause to swerve from a straight course; as, to curve a ball in pitching it." {
+    }
   }
-
-  phrase key="Axis of a curve" {
-    definition "See under"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To bend or turn gradually from a given direction; as, the road curves to the right." {
+    }
   }
-
-  phrase key="Curve of quickest descent" {
-    definition "See"
-  }
-
-  phrase key="Curve tracing" {
-    definition "the process of determining the shape, location, singular points, and other peculiarities of a curve from its equation"
-  }
-
-  phrase key="Plane curve" {
-    definition "a curve such that when a plane passes through three points of the curve, it passes through all the other points of the curve. Any other curve is called a"
-  }
-
-  phrase key="curve of double curvature" {
-    definition "or a . Curve \\Curve\\, v. t. [L. curvare., fr. curvus. See , a"
-  }
-
-  phrase key="Curb" {
-    definition "] To bend; to crook; as, to curve a line; to curve a pipe; to cause to swerve from a straight course; as, to curve a ball in pitching it. Curve \\Curve\\, v. i. To bend or turn gradually from a given direction; as, the road curves to the right"
-  }
-
-  phrase key="Adiabatic line" {
-    definition "or , a curve exhibiting the variations of pressure and volume of a fluid when it expands without either receiving or giving out heat. --Rankine. Geodetic \\Ge`o*det\"ic\\, Geodetical \\Ge`o*det\"ic*al\\, a. Of or pertaining to geodesy; obtained or determined by the operations of geodesy; engaged in geodesy; geodesic; as, geodetic surveying; geodetic observers"
-  }
-
-  phrase key="Geodetic line" {
-    definition "or , the shortest line that can be drawn between two points on the elipsoidal surface of the earth; a curve drawn on any given surface so that the osculating plane of the curve at every point shall contain the normal to the surface; the minimum line that can be drawn on any surface between any two points"
-  }
-
 }

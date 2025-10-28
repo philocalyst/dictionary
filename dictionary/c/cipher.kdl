@@ -1,46 +1,73 @@
 dictionary-entry headword="Cipher" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ci\"pher" region="General American"
-
-  etymology "imp. & p. p. {Ciphered}; p. pr. & vb. n. {Ciphering}."
-
+  
+  etymology "[OF. cifre zero, F. Chiffre figure (cf. Sp.cifra, LL. cifra), fr. Ar. çifrun, çafrun, empty, cipher, zero, fr. çafira to be empty. Cf. Zero.]"
+  pronunciation respelling="Ci′pher" language="en" script="Latn"
+  pronunciation respelling="Ci′pher" language="en" script="Latn"
+  pronunciation respelling="Ci′pher" language="en" script="Latn"
+  pronunciation respelling="Ci′pher" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="To write in occult characters. His notes he ciphered with Greek characters. --Hayward" {
+    
+    sense definition="A character [0] which, standing by itself, expresses nothing, but when placed at the right hand of a whole number, increases its value tenfold." {
     }
-
-    sense definition="To get by ciphering; as, to cipher out the answer" {
+    
+    sense definition="One who, or that which, has no weight or influence." {
+      
+      example sentence="Here he was a mere *cipher*." {
+        citation source="W. Irving."
+      }
     }
-
-    sense definition="To decipher. [Obs.] --Shak" {
+    
+    sense definition="A character in general, as a figure or letter." {
+      
+      example sentence="This wisdom began to be written in ciphers and characters and letters bearing the forms of creatures." {
+        citation source="Sir W. Raleigh."
+      }
     }
-
-    sense definition="To designate by characters. [Obs.] --Shak. Cipher \\Ci\"pher\\, n. [OF. cifre zero, F. Chiffre figure (cf. Sp. cifra, LL. cifra), fr. Ar. [,c]ifrun, [,c]afrun, empty, cipher, zero, fr. [,c]afira to be empty. Cf. .]" {
-      cross-reference type="related term" target="Zero"
+    
+    sense definition="A combination or interweaving of letters, as the initials of a name; a device; a monogram; as, a painter’s cipher, an engraver's cipher, etc. The cut represents the initials N. W." {
     }
-
+    
+    sense definition="A private alphabet, system of characters, or other mode of writing, contrived for the safe transmission of secrets; also, a writing in such characters." {
+      
+      example sentence="His father . . . engaged him when he was very young to write all his letters to England in cipher." {
+        citation source="Bp. Burnet."
+      }
+    }
   }
-
+  
   part-of-speech pos="adjective" {
-    sense definition="A character [0] which, standing by itself, expresses nothing, but when placed at the right hand of a whole number, increases its value tenfold" {
-      label type="domain" value="Arith"
+    
+    sense definition="Of the nature of a cipher; of no weight or influence." {
     }
-
-    sense definition="One who, or that which, has no weight or influence. Here he was a mere cipher. --W. Irving" {
-    }
-
-    sense definition="A character in general, as a figure or letter. [Obs.] This wisdom began to be written in ciphers and characters and letters bearing the forms of creatures. --Sir W. Raleigh" {
-    }
-
-    sense definition="A combination or interweaving of letters, as the initials of a name; a device; a monogram; as, a painter's cipher, an engraver's cipher, etc. The cut represents the initials N. W" {
-    }
-
-    sense definition="A private alphabet, system of characters, or other mode of writing, contrived for the safe transmission of secrets; also, a writing in such characters. His father . . . engaged him when he was very young to write all his letters to England in cipher. --Bp. Burnet" {
-    }
-
   }
-
-  phrase key="Cipher key" {
-    definition "a key to assist in reading writings in cipher. Cipher \\Ci\"pher\\, a. Of the nature of a cipher; of no weight or influence. --Milton"
-    example "Twelve cipher bishops."
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To use figures in a mathematical process; to do sums in arithmetic." {
+      
+      example sentence="'T was certain he could write and cipher too." {
+        citation source="Goldsmith."
+      }
+    }
   }
-
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To write in occult characters." {
+      
+      example sentence="His notes he ciphered with Greek characters." {
+        citation source="Hayward."
+      }
+    }
+    
+    sense definition="To get by ciphering; as, to cipher out the answer." {
+    }
+    
+    sense definition="To decipher." {
+    }
+    
+    sense definition="To designate by characters." {
+    }
+  }
 }

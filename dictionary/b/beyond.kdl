@@ -1,33 +1,49 @@
 dictionary-entry headword="Beyond" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Be*yond\"" region="General American"
-
-  etymology "OE. biyonde, bi[yogh"
-
-  part-of-speech pos="noun" {
-    sense definition="On the further side of; in the same direction as, and further on or away than. Beyond that flaming hill. --G. Fletcher" {
+  
+  etymology "[OE. biyonde, biȝeonde, AS. begeondan, prep. and adv.; pref. be- + geond yond, yonder. See Yon, Yonder.]"
+  pronunciation respelling="Be-yond′" language="en" script="Latn"
+  pronunciation respelling="Be-yond′" language="en" script="Latn"
+  
+  part-of-speech pos="preposition" {
+    
+    sense definition="On the further side of; in the same direction as, and further on or away than." {
+      
+      example sentence="Beyond that flaming hill." {
+        citation source="G. Fletcher."
+      }
     }
-
-    sense definition="Past, out of the reach or sphere of; further than; greater than; as, the patient was beyond medical aid; beyond one's strength" {
+    
+    sense definition="At a place or time not yet reached; before." {
+      
+      example sentence="A thing beyond us, even before our death." {
+        citation source="Pope."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="At a place or time not yet reached; before. A thing beyond us, even before our death. --Pope" {
+    
+    sense definition="Past, out of the reach or sphere of; further than; greater than; as, the patient was beyond medical aid; beyond one’s strength." {
     }
-
-    sense definition="In a degree or amount exceeding or surpassing; proceeding to a greater degree than; above, as in dignity, excellence, or quality of any kind. --Barrow. Beyond any of the great men of my country. --Sir P. Sidney" {
-      example "Beyond expectation."
+    
+    sense definition="In a degree or amount exceeding or surpassing; proceeding to a greater degree than; above, as in dignity, excellence, or quality of any kind." {
+      
+      example sentence="Beyond any of the great men of my country." {
+        citation source="Sir P. Sidney."
+      }
+      
+      example sentence="That no man go beyond and defraud his brother in any matter." {
+        citation source="1 Thess. iv. 6."
+      }
+      
+      label type="domain" value="Law"
     }
-
   }
-
-  phrase key="Beyond sea" {
-    definition "See under"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="Further away; at a distance; yonder." {
+      
+      example sentence="Lo, where beyond he lyeth languishing." {
+        citation source="Spenser."
+      }
+    }
   }
-
-  phrase key="To go beyond" {
-    definition "to exceed in ingenuity, in research, or in anything else; hence, in a bed sense, to deceive or circumvent. That no man go beyond and defraud his brother in any matter. --1 Thess. iv. 6"
-  }
-
 }

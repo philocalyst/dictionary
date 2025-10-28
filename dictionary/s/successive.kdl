@@ -1,19 +1,20 @@
 dictionary-entry headword="Successive" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Suc*ces\"sive" region="General American"
-
-  etymology "Cf. F. successif. See {Succeed}."
-
+  
+  etymology "[Cf. F. successif. See Succeed.]"
+  pronunciation respelling="Suc-ces′sive" language="en" script="Latn"
+  
   part-of-speech pos="adjective" {
-    sense definition="Following in order or in uninterrupted course; coming after without interruption or interval; following one after another in a line or series; consecutive; as, the successive revolution of years; the successive kings of Egypt; successive strokes of a hammer. Send the successive ills through ages down. --Prior" {
+    
+    sense definition="Following in order or in uninterrupted course; coming after without interruption or interval; following one after another in a line or series; consecutive; as, the successive revolution of years; the successive kings of Egypt; successive strokes of a hammer." {
+      
+      example sentence="Send the successive ills through ages down." {
+        citation source="Prior."
+      }
     }
-
-    sense definition="Having or giving the right of succeeding to an inheritance; inherited by succession; hereditary; as, a successive title; a successive empire. [Obs.] --Shak" {
+    
+    sense definition="Having or giving the right of succeeding to an inheritance; inherited by succession; hereditary; as, a successive title; a successive empire." {
+      
+      label type="domain" value="Math."
     }
-
   }
-
-  phrase key="Successive induction" {
-    definition "See , 5"
-  }
-
 }

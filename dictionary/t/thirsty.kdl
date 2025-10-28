@@ -1,15 +1,29 @@
 dictionary-entry headword="Thirsty" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Thirst\"y" region="General American"
-
-  part-of-speech pos="adjective" {
-    sense definition="Thirsty , a. [Compar. ; superl" {
-      cross-reference type="related term" target="Thirstier"
+  
+  etymology "[AS. �urstig. See Thirst, noun]"
+  pronunciation respelling="Thirst′y" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Feeling thirst; having a painful or distressing sensation from want of drink; hence, having an eager desire." {
+      
+      example sentence="Give me, I pray thee, a little water to drink, for I am thirsty." {
+        citation source="Judges iv. 19."
+      }
     }
-
+    
+    sense definition="Deficient in moisture; dry; parched." {
+      
+      example sentence="A dry and thirsty land, where no water is." {
+        citation source="Ps. lxiii. 1."
+      }
+      
+      example sentence="""
+When in the sultry glebe I faint,
+ Or on the thirsty mountain pant.
+""" {
+        citation source="Addison."
+      }
+    }
   }
-
-  phrase key="Thirstiest" {
-    definition "Feeling thirst; having a painful or distressing sensation from want of drink; hence, having an eager desire. Give me, I pray thee, a little water to drink, for I am thirsty. --Judges iv"
-  }
-
 }

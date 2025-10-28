@@ -1,24 +1,28 @@
 dictionary-entry headword="Codling" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Cod\"lin" region="General American"
-
-  etymology "Cf. AS. cod[ae"
-
+  
+  etymology "[Cf. AS. codæppel a quince.]"
+  pronunciation respelling="Cod′lin" language="en" script="Latn"
+  pronunciation respelling="Cod′ling " language="en" script="Latn"
+  pronunciation respelling="Cod′ling" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Codlin , Codling \\Cod\"ling\\, n. ppel a quince.] An apple fit to stew or coddle. (b) An immature apple. A codling when 't is almost an apple. --Shak" {
+    
+    sense definition="An apple fit to stew or coddle." {
     }
-
-    sense definition="Hake , n. [Akin to Norweg. hakefisk, lit., hook fish, Prov. E. hake hook, G. hecht pike. See .] (Zo[\"o]l.) One of several species of marine gadoid fishes, of the genera" {
-      cross-reference type="related term" target="Hook"
+    
+    sense definition="An immature apple." {
+      
+      example sentence="A codling when ’t is almost an apple." {
+        citation source="Shak."
+      }
+      
+      label type="domain" value="Zool."
     }
-
   }
-
-  phrase key="Codling moth" {
-    definition "a small moth (), which in the larval state (known as the apple worm) lives in apples, often doing great damage to the crop. Codling \\Cod\"ling\\, n. [Dim. of cod the fish.] (Zo[\"o]l.) A young cod; also, a hake"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A young cod; also, a hake." {
+    }
   }
-
-  phrase key="Phycis" {
-    definition "and allies. The common European hake is ; the American silver hake or whiting is . Two American species ( and ) are important food fishes, and are also valued for their oil and sounds. Called also , and"
-  }
-
 }

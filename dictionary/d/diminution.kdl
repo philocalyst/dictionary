@@ -1,20 +1,31 @@
 dictionary-entry headword="Diminution" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Dim`i*nu\"tion" region="General American"
-
-  etymology "L. diminutio, or perh. rather deminutio: cf. F. diminution. See {Diminish}."
-
+  
+  etymology "[L. diminutio, or perh. rather deminutio: cf. F. diminution. See Diminish.]"
+  pronunciation respelling="Dimˊi-nu′tion" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="The act of diminishing, or of making or becoming less; state of being diminished; reduction in size, quantity, or degree; -- opposed to or" {
-      cross-reference type="related term" target="augmentation"
-      cross-reference type="related term" target="increase"
+    
+    sense definition="The act of diminishing, or of making or becoming less; state of being diminished; reduction in size, quantity, or degree; – opposed to augmentation or increase." {
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="The act of lessening dignity or consideration, or the state of being deprived of dignity; a lowering in estimation; degradation; abasement. The world's opinion or diminution of me. --Eikon Basilike. Nor thinks it diminution to be ranked In military honor next. --Philips" {
+    
+    sense definition="The act of lessening dignity or consideration, or the state of being deprived of dignity; a lowering in estimation; degradation; abasement." {
+      
+      example sentence="The world’s opinion or diminution of me." {
+        citation source="Eikon Basilike."
+      }
+      
+      example sentence="""
+Nor thinks it diminution to be ranked
+ In military honor next.
+""" {
+        citation source="Philips."
+      }
     }
-
+    
+    sense definition="Omission, inaccuracy, or defect in a record." {
+    }
+    
+    sense definition="In counterpoint, the imitation of, or reply to, a subject, in notes of half the length or value of those the subject itself." {
+    }
   }
-
 }

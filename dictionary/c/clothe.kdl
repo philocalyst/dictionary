@@ -1,19 +1,56 @@
 dictionary-entry headword="Clothe" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Clothed}or {Clad}; p. pr. & vb. n. {Clothing}."
-
-  part-of-speech pos="noun" {
-    sense definition="To put garments on; to cover with clothing; to dress. Go with me, to clothe you as becomes you. --Shak" {
+  
+  etymology "[OE. clathen, clothen, clethen, AS. clāðian, clǣðan. See Cloth.]"
+  pronunciation respelling="(klōth)" language="en" script="Latn"
+  pronunciation respelling="(klōthd)" language="en" script="Latn"
+  pronunciation respelling="(klăd)" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To put garments on; to cover with clothing; to dress." {
+      
+      example sentence="Go with me, to clothe you as becomes you." {
+        citation source="Shak."
+      }
     }
-
+    
+    sense definition="To provide with clothes; as, to feed and clothe a family; to clothe one’s self extravagantly." {
+      
+      example sentence="Drowsiness shall clothe a man with rags." {
+        citation source="Prov. xxiii. 21."
+      }
+      
+      example sentence="""
+The naked every day he clad,
+ When he put on his clothes.
+""" {
+        citation source="Goldsmith."
+      }
+    }
+    
+    sense definition="Fig.: To cover or invest, as with a garment; as, to clothe one with authority or power." {
+      
+      example sentence="Language in which they can clothe their thoughts." {
+        citation source="Watts."
+      }
+      
+      example sentence="His sides are clothed with waving wood." {
+        citation source="J. Dyer."
+      }
+      
+      example sentence="Thus Belial, with with words clothed in reason's garb." {
+        citation source="Milton."
+      }
+    }
   }
-
-  part-of-speech pos="adjective" {
-    sense definition="To provide with clothes; as, to feed and clothe a family; to clothe one's self extravagantly. Drowsiness shall clothe a man with rags. --Prov. xxiii. 21. The naked every day he clad, When he put on his clothes. --Goldsmith" {
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To wear clothes." {
+      
+      example sentence="Care no more to clothe eat." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Fig.: To cover or invest, as with a garment; as, to clothe one with authority or power. Language in which they can clothe their thoughts. --Watts. His sides are clothed with waving wood. --J. Dyer. Thus Belial, with with words clothed in reason's garb. --Milton. Clothe \\Clothe\\, v. i. To wear clothes. [Poetic] Care no more to clothe eat. --Shak" {
-    }
-
   }
-
 }

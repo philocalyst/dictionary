@@ -1,21 +1,26 @@
 dictionary-entry headword="Sundry" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Sun\"dry" region="General American"
-
-  etymology "OE. sundry, sondry, AS. syndrig, fr. sundor asunder. See {Sunder}, v. t."
-
-  part-of-speech pos="adjective" {
-    sense definition="Several; divers; more than one or two; various. --Chaucer. --Shak. With many a sound of sundry melody. --Chaucer. Sundry foes the rural realm surround. --Dryden" {
-      example "Sundry wines."
-      example "Sundry weighty reasons."
+  
+  etymology "[OE. sundry, sondry, AS. syndrig, fr. sundor asunder. See Sunder, transitive verb]"
+  pronunciation respelling="Sun′dry" language="en" script="Latn"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="Several; divers; more than one or two; various." {
+      
+      example sentence="With many a sound of sundry melody." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="Sundry foes the rural realm surround." {
+        citation source="Dryden."
+      }
     }
-
-    sense definition="Separate; diverse. [Obs.] Every church almost had the Bible of a sundry translation. --Coleridge" {
+    
+    sense definition="Separate; diverse." {
+      
+      example sentence="Every church almost had the Bible of a sundry translation." {
+        citation source="Coleridge."
+      }
     }
-
   }
-
-  phrase key="All and sundry" {
-    definition "all collectively, and each separately"
-  }
-
 }

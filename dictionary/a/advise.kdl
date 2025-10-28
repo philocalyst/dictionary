@@ -1,23 +1,32 @@
 dictionary-entry headword="Advise" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad*vise\"" region="General American"
-
-  etymology "imp. & p. p. {Advised}; p. pr. & vb. n. {Advising}."
-
-  part-of-speech pos="interjection" {
-    sense definition="To give advice to; to offer an opinion, as worthy or expedient to be followed; to counsel; to warn. --Milton" {
-      example "I shall no more advise thee."
+  
+  etymology "[OE. avisen to perceive, consider, inform, F. aviser, fr. LL. advisare. advisare; ad + visare, fr. L. videre, visum, to see. See Advice, and cf. Avise.]"
+  pronunciation respelling="Ad-vise′" language="en" script="Latn"
+  pronunciation respelling="Ad-vise′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To give advice to; to offer an opinion, as worthy or expedient to be followed; to counsel; to warn." {
     }
-
-  }
-
-  part-of-speech pos="noun" {
-    sense definition="To give information or notice to; to inform; -- with of before the thing communicated; as, we were advised of the risk" {
+    
+    sense definition="To give information or notice to; to inform; – with of before the thing communicated; as, we were advised of the risk." {
+      
+      example sentence="Bid thy master well advise himself." {
+        citation source="Shak."
+      }
     }
-
   }
-
-  phrase key="To advise one's self" {
-    definition "To consider; to deliberate. [Obs.] Advise if this be worth attempting. --Milton"
+  
+  part-of-speech pos="transitive verb" {
+    
+    sense definition="To consider; to deliberate." {
+      
+      example sentence="Advise if this be worth attempting." {
+        citation source="Milton."
+      }
+    }
+    
+    sense definition="To take counsel; to consult; – followed by with; as, to advise with friends." {
+    }
   }
-
 }

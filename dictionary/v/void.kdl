@@ -1,21 +1,123 @@
 dictionary-entry headword="Void" language="en" script="Latn" is-multiword-expression=false {
-  part-of-speech pos="verb" {
-    sense definition="Void , v. i. To be emitted or evacuated. --Wiseman. Void \\Void\\, a. [OE. voide, OF. voit, voide, vuit, vuide, F. vide, fr. (assumed) LL. vocitus, fr. L. vocare, an old form of vacare to be empty, or a kindred word. Cf" {
-      cross-reference type="related term" target="Vacant"
+  
+  etymology "[OE. voide, OF. voit, voide, vuit, vuide, F. vide, fr. (assumed) LL. vocitus, fr. L. vocare, an old form of vacare to be empty, or a kindred word. Cf. Vacant, Avoid.]"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Containing nothing; empty; vacant; not occupied; not filled." {
+      
+      example sentence="The earth was without form, and void." {
+        citation source="Gen. i. 2."
+      }
+      
+      example sentence="I ’ll get me to a place more void." {
+        citation source="Shak."
+      }
+      
+      example sentence="""
+I 'll chain him in my study, that, at void hours,
+ I may run over the story of his country.
+""" {
+        citation source="Massinger."
+      }
     }
-
+    
+    sense definition="Having no incumbent; unoccupied; – said of offices and the like." {
+      
+      example sentence="Divers great offices that had been long void." {
+        citation source="Camden."
+      }
+    }
+    
+    sense definition="Being without; destitute; free; wanting; devoid; as, void of learning, or of common use." {
+      
+      example sentence="A conscience void of offense toward God." {
+        citation source="Acts xxiv. 16."
+      }
+      
+      example sentence="He that is void of wisdom despiseth his neighbor." {
+        citation source="Prov. xi. 12."
+      }
+    }
+    
+    sense definition="Not producing any effect; ineffectual; vain." {
+      
+      example sentence="[My word] shall not return to me void, but it shall accomplish that which I please." {
+        citation source="Isa. lv. 11."
+      }
+      
+      example sentence="I will make void the counsel of Judah." {
+        citation source="Jer. xix. 7."
+      }
+    }
+    
+    sense definition="Containing no immaterial quality; destitute of mind or soul." {
+    }
+    
+    sense definition="Of no legal force or effect, incapable of confirmation or ratification; null. Cf. Voidable, 2." {
+      
+      label type="domain" value="Physics"
+    }
   }
-
-  phrase key="Avoid" {
-    definition "Containing nothing; empty; vacant; not occupied; not filled. The earth was without form, and void. --Gen. i. 2. I 'll get me to a place more void. --Shak. I 'll chain him in my study, that, at void hours, I may run over the story of his country. --Massinger"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="An empty space; a vacuum." {
+      
+      example sentence="""
+Pride, where wit fails, steps in to our defense,
+ And fills up all the mighty void of sense.
+""" {
+        citation source="Pope."
+      }
+    }
   }
-
-  phrase key="Void space" {
-    definition "a vacuum. Syn: Empty; vacant; devoid; wanting; unfurnished; unsupplied; unoccupied. Void \\Void\\, n. An empty space; a vacuum. Pride, where wit fails, steps in to our defense, And fills up all the mighty void of sense. --Pope. Void \\Void\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="To remove the contents of; to make or leave vacant or empty; to quit; to leave; as, to void a table." {
+      
+      example sentence="Void anon her place." {
+        citation source="Chaucer."
+      }
+      
+      example sentence="""
+If they will fight with us, bid them come down,
+ Or void the field.
+""" {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="To throw or send out; to evacuate; to emit; to discharge; as, to void excrements." {
+      
+      example sentence="A watchful application of mind in voiding prejudices." {
+        citation source="Barrow."
+      }
+      
+      example sentence="""
+With shovel, like a fury, voided out
+ The earth and scattered bones.
+""" {
+        citation source="J. Webster."
+      }
+    }
+    
+    sense definition="To render void; to make to be of no validity or effect; to vacate; to annul; to nullify." {
+      
+      example sentence="After they had voided the obligation of the oath he had taken." {
+        citation source="Bp. Burnet."
+      }
+      
+      example sentence="It was become a practice . . . to void the security that was at any time given for money so borrowed." {
+        citation source="Clarendon."
+      }
+    }
   }
-
-  phrase key="Voiding" {
-    definition "To remove the contents of; to make or leave vacant or empty; to quit; to leave; as, to void a table. Void anon her place. --Chaucer. If they will fight with us, bid them come down, Or void the field. --Shak"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To be emitted or evacuated." {
+    }
   }
-
 }

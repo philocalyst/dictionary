@@ -1,21 +1,26 @@
 dictionary-entry headword="Demy" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*my\"" region="General American"
-
-  etymology "See {Demi-}."
-
+  
+  etymology "[See Demi-.]"
+  pronunciation respelling="(#)" language="en" script="Latn"
+  pronunciation respelling="De-my′" language="en" script="Latn"
+  pronunciation respelling="De-my′" language="en" script="Latn"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A printing and a writing paper of particular sizes. See under Paper." {
+    }
+    
+    sense definition="A half fellow at Magdalen College, Oxford." {
+      
+      example sentence="He was elected into Magdalen College as a demy; a term by which that society denominates those elsewhere called “scholars,” young men who partake of the founder’s benefaction, and succeed in their order to vacant fellowships." {
+        citation source="Johnson."
+      }
+    }
+  }
+  
   part-of-speech pos="adjective" {
-    sense definition="A printing and a writing paper of particular sizes. See under" {
-      cross-reference type="related term" target="Paper"
+    
+    sense definition="Pertaining to, or made of, the size of paper called demy; as, a demy book." {
     }
-
-    sense definition="A half fellow at Magdalen College, Oxford. [Written also" {
-    }
-
   }
-
-  phrase key="demi" {
-    definition "] He was elected into Magdalen College as a demy; a term by which that society denominates those elsewhere called young men who partake of the founder's benefaction, and succeed in their order to vacant fellowships. --Johnson. Demy \\De*my\"\\, a. Pertaining to, or made of, the size of paper called demy; as, a demy book"
-    example "scholars,"
-  }
-
 }

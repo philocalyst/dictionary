@@ -1,27 +1,38 @@
 dictionary-entry headword="Truly" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Tru\"ly" region="General American"
-
-  etymology "From {True}."
-
-  part-of-speech pos="adjective" {
-    sense definition="In a true manner; according to truth; in agreement with fact; as, to state things truly; the facts are truly represented. I can not truly say how I came here. --Shak" {
+  
+  etymology "[From True.]"
+  pronunciation respelling="Tru′ly" language="en" script="Latn"
+  
+  part-of-speech pos="adverb" {
+    
+    sense definition="In a true manner; according to truth; in agreement with fact; as, to state things truly; the facts are truly represented." {
+      
+      example sentence="I can not truly say how I came here." {
+        citation source="Shak."
+      }
     }
-
-    sense definition="Sincerely; honestly; really; faithfully; as, to be truly attached to a lover; the citizens are truly loyal to their prince or their country. --Burke" {
+    
+    sense definition="Exactly; justly; precisely; accurately; as, to estimate truly the weight of evidence." {
     }
-
+    
+    sense definition="Sincerely; honestly; really; faithfully; as, to be truly attached to a lover; the citizens are truly loyal to their prince or their country." {
+    }
+    
+    sense definition="Conformably to law; legally; legitimately." {
+      
+      example sentence="His innocent babe [is] truly begotten." {
+        citation source="Shak."
+      }
+    }
+    
+    sense definition="In fact; in deed; in reality; in truth." {
+      
+      example sentence="""
+Beauty is excelled by manly grace
+ And wisdom, which alone is truly fair.
+""" {
+        citation source="Milton."
+      }
+    }
   }
-
-  part-of-speech pos="noun" {
-    sense definition="Exactly; justly; precisely; accurately; as, to estimate truly the weight of evidence" {
-    }
-
-    sense definition="Conformably to law; legally; legitimately. His innocent babe [is] truly begotten. --Shak" {
-    }
-
-    sense definition="In fact; in deed; in reality; in truth. Beauty is excelled by manly grace And wisdom, which alone is truly fair. --Milton" {
-    }
-
-  }
-
 }

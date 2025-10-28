@@ -1,18 +1,33 @@
 dictionary-entry headword="Adversary" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Ad\"ver*sa*ry" region="General American"
-
-  etymology "Archaic"
-
+  
+  etymology "[OE. adversarie, direct fr. the Latin, and adversaire, fr. OF. adversier, aversier, fr. L. adversarius (a.) turned toward, (n.) an adversary. See Adverse.]"
+  pronunciation respelling="Adˊver-sa-ry" language="en" script="Latn"
+  pronunciation respelling="Ad′ver-sa-ry" language="en" script="Latn"
+  
   part-of-speech pos="noun" {
-    sense definition="Opposed; opposite; adverse; antagonistic. --Bp. King" {
+    
+    sense definition="One who is turned against another or others with a design to oppose or resist them; a member of an opposing or hostile party; an opponent; an antagonist; an enemy; a foe." {
+      
+      example sentence="His ancient knot of dangerous adversaries." {
+        citation source="Shak."
+      }
+      
+      example sentence="Agree with thine adversary quickly." {
+        citation source="Matt. v. 25."
+      }
+      
+      example sentence="It may be thought that to vindicate the permanency of truth is to dispute without an adversary." {
+        citation source="Beattie."
+      }
     }
-
-    sense definition="Having an opposing party; not unopposed; as, an adversary suit. Adversary \\Ad`ver*sa*ry\\, n.; pl. . [OE. adversarie, direct fr. the Latin, and adversaire, fr. OF. adversier, aversier, fr. L. adversarius turned toward, an adversary. See .] One who is turned against another or others with a design to oppose" {
-      label type="domain" value="Law"
-      cross-reference type="related term" target="Adversaries"
-      cross-reference type="related term" target="Adverse"
-    }
-
   }
-
+  
+  part-of-speech pos="adjective" {
+    
+    sense definition="Opposed; opposite; adverse; antagonistic." {
+    }
+    
+    sense definition="Having an opposing party; not unopposed; as, an adversary suit." {
+    }
+  }
 }

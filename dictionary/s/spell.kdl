@@ -1,59 +1,128 @@
 dictionary-entry headword="Spell" language="en" script="Latn" is-multiword-expression=false {
-  etymology "imp. & p. p. {Spelled}or {Spelt}; p. pr. & vb. n. {Spelling}."
-
-  part-of-speech pos="interjection" {
-    sense definition="To tell; to relate; to teach. [Obs.] Might I that legend find, By fairies spelt in mystic rhymes. --T. Warton" {
-    }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To put under the influence of a spell; to affect by a spell; to bewitch; to fascinate; to charm. --Dryden. He was much spelled with Eleanor Talbot. --Sir G. Buck" {
-      example "Spelled with words of power."
-    }
-
-    sense definition="To tell or name in their proper order letters of, as a word; to write or print in order the letters of, esp. the proper letters; to form, as words, by correct orthography. The word ought to be spelled with i, and not with y. --Dryden" {
-      example "satire"
-    }
-
-    sense definition="To discover by characters or marks; to read with difficulty; -- usually with out; as, to spell out the sense of an author; to spell out a verse in the Bible. To spell out a God in the works of creation. --South. To sit spelling and observing divine justice upon every accident. --Milton. Spell \\Spell\\, n" {
-    }
-
-    sense definition="The relief of one person by another in any piece of work or watching; also, a turn at work which is carried on by one person or gang relieving another; as, a spell at the pumps; a spell at the masthead. A spell at the wheel is called a trick. --Ham. Nav. Encyc" {
-    }
-
-    sense definition="The time during which one person or gang works until relieved; hence, any relatively short period of time, whether a few hours, days, or weeks. Nothing new has happened in this quarter, except the setting in of a severe spell of cold weather. --Washington" {
-    }
-
-    sense definition="One of two or more persons or gangs who work by spells. [R.] Their toil is so extreme that they can not endure it above four hours in a day, but are succeeded by spells. --Garew" {
-    }
-
-    sense definition="A gratuitous helping forward of another's work; as, a logging spell. [Local, U.S.] Spell \\Spell\\, n.[AS. spell a saying, tale, speech; akin to OS. & OHG. spel, Icel. spjall,Goth. spill. Cf. , to tell the letters of.]" {
-      cross-reference type="related term" target="Gospel"
-      cross-reference type="related term" target="Spell"
-    }
-
-    sense definition="A story; a tale. [Obs.] --Chaucer" {
-      example "Hearken to my spell."
-    }
-
-    sense definition="A stanza, verse, or phrase supposed to be endowed with magical power; an incantation; hence, any charm. Start not; her actions shall be holy as You hear my spell is lawful. --Shak. Spell \\Spell\\, n. [OE. speld, AS. speld a spill to light a candle with; akin to D. speld a pin, OD. spelle, G. spalten to split, OHG. spaltan, MHG. spelte a splinter, Icel. spjald a square tablet, Goth. spilda a writing tablet. Cf" {
-    }
-
-  }
-
+  
+  etymology "[OE. speld, AS. speld a spill to light a candle with; akin to D. speld a pin, OD. spelle, G. spalten to split, OHG. spaltan, MHG. spelte a splinter, Icel. spjald a square tablet, Goth. spilda a writing tablet. Cf. Spillsplinter, roll of paper, Spell to tell the letters of.]"
+  
   part-of-speech pos="noun" {
-    sense definition="To constitute; to measure. [Obs.] The Saxon heptarchy, when seven kings put together did spell but one in effect. --Fuller" {
+    
+    sense definition="A spelk, or splinter." {
     }
-
   }
-
-  phrase key="Spill" {
-    definition "splinter, roll of paper, to tell the letters of.] A spelk, or splinter. --Holland. Spell \\Spell\\, v. t. [imp. & p. p. ; p. pr. & vb. n"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To supply the place of for a time; to take the turn of, at work; to relieve; as, to spell the helmsman." {
+    }
   }
-
-  phrase key="Spelling" {
-    definition "To form words with letters, esp. with the proper letters, either orally or in writing. When what small knowledge was, in them did dwell, And he a god, who could but read or spell. --Dryden"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="The relief of one person by another in any piece of work or watching; also, a turn at work which is carried on by one person or gang relieving another; as, a spell at the pumps; a spell at the masthead." {
+      
+      example sentence="A spell at the wheel is called a trick." {
+        citation source="Ham. Nav. Encyc."
+      }
+    }
+    
+    sense definition="The time during which one person or gang works until relieved; hence, any relatively short period of time, whether a few hours, days, or weeks." {
+      
+      example sentence="Nothing new has happened in this quarter, except the setting in of a severe spell of cold weather." {
+        citation source="Washington."
+      }
+    }
+    
+    sense definition="One of two or more persons or gangs who work by spells." {
+      
+      example sentence="Their toil is so extreme that they can not endure it above four hours in a day, but are succeeded by spells." {
+        citation source="Garew."
+      }
+    }
+    
+    sense definition="A gratuitous helping forward of another's work; as, a logging spell." {
+    }
   }
-
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="A story; a tale." {
+    }
+    
+    sense definition="A stanza, verse, or phrase supposed to be endowed with magical power; an incantation; hence, any charm." {
+      
+      example sentence="""
+Start not; her actions shall be holy as
+ You hear my spell is lawful.
+""" {
+        citation source="Shak."
+      }
+    }
+  }
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To tell; to relate; to teach." {
+      
+      example sentence="""
+Might I that legend find,
+ By fairies spelt in mystic rhymes.
+""" {
+        citation source="T. Warton."
+      }
+    }
+    
+    sense definition="To put under the influence of a spell; to affect by a spell; to bewitch; to fascinate; to charm." {
+      
+      example sentence="He was much spelled with Eleanor Talbot." {
+        citation source="Sir G. Buck."
+      }
+    }
+    
+    sense definition="To constitute; to measure." {
+      
+      example sentence="The Saxon heptarchy, when seven kings put together did spell but one in effect." {
+        citation source="Fuller."
+      }
+    }
+    
+    sense definition="To tell or name in their proper order letters of, as a word; to write or print in order the letters of, esp. the proper letters; to form, as words, by correct orthography." {
+      
+      example sentence="The word “satire” ought to be spelled with *i*, and not with *y*." {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To discover by characters or marks; to read with difficulty; – usually with out; as, to spell out the sense of an author; to spell out a verse in the Bible." {
+      
+      example sentence="To spell out a God in the works of creation." {
+        citation source="South."
+      }
+      
+      example sentence="To sit spelling and observing divine justice upon every accident." {
+        citation source="Milton."
+      }
+    }
+  }
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To form words with letters, esp. with the proper letters, either orally or in writing." {
+      
+      example sentence="""
+When what small knowledge was, in them did dwell,
+ And he a god, who could but read or spell.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To study by noting characters; to gain knowledge or learn the meaning of anything, by study." {
+      
+      example sentence="""
+Where I may sit and rightly spell
+ Of every star that heaven doth shew,
+ And every herb that sips the dew.
+""" {
+        citation source="Milton."
+      }
+    }
+  }
 }

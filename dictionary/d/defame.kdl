@@ -1,16 +1,35 @@
 dictionary-entry headword="Defame" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="De*fame\"" region="General American"
-
-  etymology "imp. & p. p. {Defamed}; p. pr. & vb. n. {Defaming}."
-
-  part-of-speech pos="verb" {
-    sense definition="Defame , v. t. [OE. defamen, diffamen, from F. diffamer, or OF. perh. defamer, fr. L. diffamare (cf. defamatus infamous); dis- (in this word confused with de) + fama a report. See" {
+  
+  etymology "[OE. defamen, diffamen, from F. diffamer, or OF. perh. defamer, fr. L. diffamare (cf. defamatus infamous); dis- (in this word confused with de) + fama a report. See Fame.]"
+  pronunciation respelling="De-fame′" language="en" script="Latn"
+  pronunciation respelling="De-fame′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To harm or destroy the good fame or reputation of; to disgrace; especially, to speak evil of maliciously; to dishonor by slanderous reports; to calumniate; to asperse." {
     }
-
+    
+    sense definition="To render infamous; to bring into disrepute." {
+      
+      example sentence="""
+My guilt thy growing virtues did defame;
+ My blackness blotted thy unblemish’d name.
+""" {
+        citation source="Dryden."
+      }
+    }
+    
+    sense definition="To charge; to accuse." {
+      
+      example sentence="Rebecca is . . . defamed of sorcery practiced on the person of a noble knight." {
+        citation source="Sir W. Scott."
+      }
+    }
   }
-
-  phrase key="Fame" {
-    definition "To harm or destroy the good fame or reputation of; to disgrace; especially, to speak evil of maliciously; to dishonor by slanderous reports; to calumniate; to asperse"
+  
+  part-of-speech pos="noun" {
+    
+    sense definition="Dishonor." {
+    }
   }
-
 }

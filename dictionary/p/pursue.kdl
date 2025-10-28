@@ -1,33 +1,70 @@
 dictionary-entry headword="Pursue" language="en" script="Latn" is-multiword-expression=false {
-  pronunciation respelling="Pur*sue\"" region="General American"
-
-  etymology "A Gallicism"
-
-  part-of-speech pos="noun" {
-    sense definition="To go in pursuit; to follow. The wicked flee when no man pursueth. --Prov. xxviii. 1. Men hotly pursued after the objects of their ambition. --Earle" {
+  
+  etymology "[OE. pursuen, porsuen, OF. porsivre, poursuivre, poursuir, F. poursuivre, fr. L. prosequi; pro forward + sequi to follow. See Sue, and cf. Prosecute, Pursuivant.]"
+  pronunciation respelling="Pur-sue′" language="en" script="Latn"
+  pronunciation respelling="Pur-sue′" language="en" script="Latn"
+  
+  part-of-speech pos="imperfect or past participle" {
+    
+    sense definition="To follow with a view to overtake; to follow eagerly, or with haste; to chase; as, to pursue a hare." {
+      
+      example sentence="We happiness pursue; we fly from pain." {
+        citation source="Prior."
+      }
+      
+      example sentence="""
+The happiness of men lies in purswing,
+ Not in possessing.
+""" {
+        citation source="Longfellow."
+      }
     }
-
-  }
-
-  part-of-speech pos="interjection" {
-    sense definition="To go on; to proceed, especially in argument or discourse; to continue. Note: I have, pursues Carneades, wondered chemists should not consider. --Boyle" {
+    
+    sense definition="To seek; to use or adopt measures to obtain; as, to pursue a remedy at law." {
+      
+      example sentence="The fame of ancient matrons you pursue." {
+        citation source="Dryden."
+      }
     }
-
-  }
-
-  part-of-speech pos="adjective" {
-    sense definition="To follow a matter judicially, as a complaining party; to act as a prosecutor. --Burrill. Pursue \\Pur*sue\"\\, v. t. [imp. & p. p. ; p. pr. & vb. n. .] [OE. pursuen, porsuen, OF. porsivre, poursuivre, poursuir, F. poursuivre, fr. L. prosequi; pro forward + sequi to follow. See , and cf" {
-      label type="domain" value="Law"
-      cross-reference type="related term" target="Pursued"
-      cross-reference type="related term" target="Pursuing"
-      cross-reference type="related term" target="Sue"
-      cross-reference type="related term" target="Prosecute"
+    
+    sense definition="To proceed along, with a view to some and or object; to follow; to go in; as, Captain Cook pursued a new route; the administration pursued a wise course." {
     }
-
+    
+    sense definition="To prosecute; to be engaged in; to continue." {
+    }
+    
+    sense definition="To follow as an example; to imitate." {
+    }
+    
+    sense definition="To follow with enmity; to persecute; to call to account." {
+      
+      example sentence="The servant is not greater than his lord. If they have pursued me, they shall pursue you also." {
+        citation source="Wyclif (John xv. 20)."
+      }
+    }
   }
-
-  phrase key="Pursuivant" {
-    definition "To follow with a view to overtake; to follow eagerly, or with haste; to chase; as, to pursue a hare. We happiness pursue; we fly from pain. --Prior. The happiness of men lies in purswing, Not in possessing. --Longfellow"
+  
+  part-of-speech pos="intransitive verb" {
+    
+    sense definition="To go in pursuit; to follow." {
+      
+      example sentence="The wicked flee when no man pursueth." {
+        citation source="Prov. xxviii. 1."
+      }
+      
+      example sentence="Men hotly pursued after the objects of their ambition." {
+        citation source="Earle."
+      }
+    }
+    
+    sense definition="To go on; to proceed, especially in argument or discourse; to continue." {
+      
+      example sentence="I have, pursues Carneades, wondered chemists should not consider." {
+        citation source="Boyle."
+      }
+    }
+    
+    sense definition="To follow a matter judicially, as a complaining party; to act as a prosecutor." {
+    }
   }
-
 }
